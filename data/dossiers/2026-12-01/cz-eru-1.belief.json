@@ -1,0 +1,181 @@
+{
+ "claim": "cz-eru-1",
+ "model": "claude-opus-5-5",
+ "started_at": "2026-11-28T19:23:40+01:00",
+ "finished_at": "2026-11-28T19:24:15+01:00",
+ "steps": [
+  {
+   "n": 1,
+   "action": "data",
+   "target": "node scripts/refdata/slip.mjs other-scheduled",
+   "found": "Slip rate for other-scheduled events 0.087 (11/126); prior: ~9% no publication, final vs draft roughly a coin flip with equal-or-lower slightly favoured.",
+   "belief": {
+    "p": 0.5,
+    "confidence": "low",
+    "for": [
+     "other-scheduled slip rate 0.087 — pipeline/reference-data/schedule-slip.json"
+    ],
+    "against": [
+     "Final figures can move either way from the draft"
+    ],
+    "open": [
+     "Draft figure and ERÚ's own guidance",
+     "Whether final already published",
+     "Historic draft-vs-final differences"
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "action": "search",
+   "target": "ERÚ cenové rozhodnutí 2027 regulovaná složka elektřina domácnosti",
+   "found": "Found Ekonomický deník report on the 2027 draft (+2.8% NN).",
+   "belief": {
+    "p": 0.52,
+    "confidence": "low",
+    "for": [
+     "other-scheduled slip rate 0.087"
+    ],
+    "against": [
+     "Draft can change after comments (deadline 11 Nov); DSOs lobby for higher allowed costs — https://ekonomickydenik.cz/platby-za-site-vzrostou-3-procenta/"
+    ],
+    "open": [
+     "Read draft report details",
+     "Has final been published?"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "action": "read",
+   "target": "https://ekonomickydenik.cz/platby-za-site-vzrostou-3-procenta/",
+   "found": "Draft: NN +2.8%, ERÚ says rise should not exceed 3%; system services -26%; comments to 11 Nov; final at end of November.",
+   "belief": {
+    "p": 0.55,
+    "confidence": "low",
+    "for": [
+     "2026-10-29 ERÚ draft: NN regulated component +2.8% avg; ERÚ says rise 'should not exceed 3%'; system services price -26% — https://ekonomickydenik.cz/platby-za-site-vzrostou-3-procenta/"
+    ],
+    "against": [
+     "Draft can change after comments (deadline 11 Nov); DSOs lobby for higher allowed costs — https://ekonomickydenik.cz/platby-za-site-vzrostou-3-procenta/"
+    ],
+    "open": [
+     "Has final been published?",
+     "Historic draft-vs-final drift"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "action": "search",
+   "target": "ERÚ cenový výměr 2027 listopad 2026 regulovaná cena elektřiny vzroste",
+   "found": "Only draft-stage articles; no final 2027 decision reported.",
+   "belief": {
+    "p": 0.55,
+    "confidence": "low",
+    "for": [
+     "2026-10-29 ERÚ draft: NN regulated component +2.8% avg; ERÚ says rise 'should not exceed 3%'; system services price -26% — https://ekonomickydenik.cz/platby-za-site-vzrostou-3-procenta/"
+    ],
+    "against": [
+     "Draft can change after comments (deadline 11 Nov); DSOs lobby for higher allowed costs — https://ekonomickydenik.cz/platby-za-site-vzrostou-3-procenta/"
+    ],
+    "open": [
+     "Read latest draft coverage",
+     "Precedent of final timing"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "action": "read",
+   "target": "https://www.seznamzpravy.cz/clanek/ekonomika-finance-elektrina-zdrazi-domacnosti-si-priplati-i-nekolik-tisic-319315",
+   "found": "2 Nov: households +2.8% per draft, distribution +4.9%; definitive at end of November.",
+   "belief": {
+    "p": 0.56,
+    "confidence": "low",
+    "for": [
+     "2026-10-29 ERÚ draft: NN regulated component +2.8% avg; ERÚ says rise 'should not exceed 3%'; system services price -26% — https://ekonomickydenik.cz/platby-za-site-vzrostou-3-procenta/",
+     "2026-11-02 draft confirmed: households +2.8%, distribution +4.9%; final 'at end of November' — https://www.seznamzpravy.cz/clanek/ekonomika-finance-elektrina-zdrazi-domacnosti-si-priplati-i-nekolik-tisic-319315"
+    ],
+    "against": [
+     "Draft can change after comments (deadline 11 Nov); DSOs lobby for higher allowed costs — https://ekonomickydenik.cz/platby-za-site-vzrostou-3-procenta/"
+    ],
+    "open": [
+     "Precedent: timing and drift of final 2026 decisions"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "action": "search",
+   "target": "ERÚ zveřejnil cenové výměry na rok 2027 elektřina plyn",
+   "found": "No final 2027 decisions yet; 2026 final release (28 Nov 2025) found.",
+   "belief": {
+    "p": 0.57,
+    "confidence": "low",
+    "for": [
+     "2026-10-29 ERÚ draft: NN regulated component +2.8% avg; ERÚ says rise 'should not exceed 3%'; system services price -26% — https://ekonomickydenik.cz/platby-za-site-vzrostou-3-procenta/",
+     "2026-11-02 draft confirmed: households +2.8%, distribution +4.9%; final 'at end of November' — https://www.seznamzpravy.cz/clanek/ekonomika-finance-elektrina-zdrazi-domacnosti-si-priplati-i-nekolik-tisic-319315"
+    ],
+    "against": [
+     "Draft can change after comments (deadline 11 Nov); DSOs lobby for higher allowed costs — https://ekonomickydenik.cz/platby-za-site-vzrostou-3-procenta/",
+     "Search 2026-11-28 found no final 2027 decision published yet; event still ahead"
+    ],
+    "open": [
+     "2026 final figure and timing"
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "action": "read",
+   "target": "https://zpravy.kurzy.cz/838904-eru-vydal-cenove-vymery-kterymi-stanovi-regulovane-ceny-elektriny-a-plynu-na-rok-2026/",
+   "found": "2026 finals published 28 Nov 2025, NN +1.1%; ERÚ publishes on time, and retains state-funded POZE assumption.",
+   "belief": {
+    "p": 0.6,
+    "confidence": "medium",
+    "for": [
+     "2026-10-29 ERÚ draft: NN regulated component +2.8% avg; ERÚ says rise 'should not exceed 3%'; system services price -26% — https://ekonomickydenik.cz/platby-za-site-vzrostou-3-procenta/",
+     "2026-11-02 draft confirmed: households +2.8%, distribution +4.9%; final 'at end of November' — https://www.seznamzpravy.cz/clanek/ekonomika-finance-elektrina-zdrazi-domacnosti-si-priplati-i-nekolik-tisic-319315",
+     "2025-11-28 precedent: ERÚ published final 2026 decisions on 28 Nov (NN +1.1%), i.e. on time before 30 Nov — https://zpravy.kurzy.cz/838904-eru-vydal-cenove-vymery-kterymi-stanovi-regulovane-ceny-elektriny-a-plynu-na-rok-2026/"
+    ],
+    "against": [
+     "Draft can change after comments (deadline 11 Nov); DSOs lobby for higher allowed costs — https://ekonomickydenik.cz/platby-za-site-vzrostou-3-procenta/",
+     "Search 2026-11-28 found no final 2027 decision published yet; event still ahead",
+     "Power price rise from Gulf crisis could raise cost of network losses in the final"
+    ],
+    "open": [
+     "Draft-vs-final drift in 2026 not verified",
+     "Any late change in state POZE funding in 2027 budget"
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "action": "submit",
+   "target": "",
+   "found": "p_blind 0.60.",
+   "belief": {
+    "p": 0.6,
+    "confidence": "medium",
+    "for": [
+     "2026-10-29 ERÚ draft: NN regulated component +2.8% avg; ERÚ says rise 'should not exceed 3%'; system services price -26% — https://ekonomickydenik.cz/platby-za-site-vzrostou-3-procenta/",
+     "2026-11-02 draft confirmed: households +2.8%, distribution +4.9%; final 'at end of November' — https://www.seznamzpravy.cz/clanek/ekonomika-finance-elektrina-zdrazi-domacnosti-si-priplati-i-nekolik-tisic-319315",
+     "2025-11-28 precedent: ERÚ published final 2026 decisions on 28 Nov (NN +1.1%), i.e. on time before 30 Nov — https://zpravy.kurzy.cz/838904-eru-vydal-cenove-vymery-kterymi-stanovi-regulovane-ceny-elektriny-a-plynu-na-rok-2026/"
+    ],
+    "against": [
+     "Draft can change after comments (deadline 11 Nov); DSOs lobby for higher allowed costs — https://ekonomickydenik.cz/platby-za-site-vzrostou-3-procenta/",
+     "Search 2026-11-28 found no final 2027 decision published yet; event still ahead",
+     "Power price rise from Gulf crisis could raise cost of network losses in the final"
+    ],
+    "open": [
+     "Draft-vs-final drift in 2026 not verified",
+     "Any late change in state POZE funding in 2027 budget"
+    ]
+   }
+  }
+ ],
+ "p_blind": 0.6,
+ "p": 0.6,
+ "p_note": "Signals file: no market, no model; earlier figures concern supplier prices, not ERÚ. No change."
+}

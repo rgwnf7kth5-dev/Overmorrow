@@ -1,0 +1,189 @@
+{
+ "claim": "icc-duterte-1",
+ "model": "claude-opus-5-5",
+ "started_at": "2026-11-28T19:24:15+01:00",
+ "finished_at": "2026-11-28T19:24:55+01:00",
+ "steps": [
+  {
+   "n": 1,
+   "action": "data",
+   "target": "node scripts/refdata/slip.mjs other-scheduled",
+   "found": "Slip rate 0.087; prior from ICC practice: most accused present plead themselves, but this accused waives often and claims unfitness.",
+   "belief": {
+    "p": 0.4,
+    "confidence": "low",
+    "for": [
+     "other-scheduled slip rate 0.087",
+     "ICC accused usually plead in person at trial opening (Ongwen, Al Hassan, Yekatom)"
+    ],
+    "against": [
+     "Duterte has waived appearances; defence claims cognitive decline"
+    ],
+    "open": [
+     "Attendance order for 30 Nov",
+     "Plea procedure",
+     "His conduct at in-person hearings"
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "action": "search",
+   "target": "Duterte ICC trial opening 30 November attend plead",
+   "found": "Found Vera Files (court requires daily attendance) and ICC media advisory.",
+   "belief": {
+    "p": 0.42,
+    "confidence": "low",
+    "for": [
+     "ICC accused usually plead in person"
+    ],
+    "against": [
+     "Defence claims cognitive decline"
+    ],
+    "open": [
+     "Read attendance ruling",
+     "Read ICC advisory"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "action": "read",
+   "target": "https://verafiles.org/articles/icc-requires-duterte-to-appear-daily-for-his-trial-starting-nov-30",
+   "found": "Korner: attendance expected daily once trial starts; waiver granted only for the 2 Nov conference.",
+   "belief": {
+    "p": 0.47,
+    "confidence": "low",
+    "for": [
+     "2026-11-02 Trial Chamber III: attendance expected daily once trial starts — https://verafiles.org/articles/icc-requires-duterte-to-appear-daily-for-his-trial-starting-nov-30",
+     "Schedule adapted to medical advice (4 one-hour sessions) — https://verafiles.org/articles/icc-requires-duterte-to-appear-daily-for-his-trial-starting-nov-30"
+    ],
+    "against": [
+     "Waived appearance at 2 Nov status conference — https://verafiles.org/articles/icc-requires-duterte-to-appear-daily-for-his-trial-starting-nov-30",
+     "Defence claims cognitive decline"
+    ],
+    "open": [
+     "Plea procedure",
+     "Behaviour at in-person hearing"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "action": "search",
+   "target": "Duterte plea \"not guilty\" ICC trial Haynes November 2026",
+   "found": "No report of planned plea stance; fitness disputes recur.",
+   "belief": {
+    "p": 0.45,
+    "confidence": "low",
+    "for": [
+     "2026-11-02 Trial Chamber III: attendance expected daily once trial starts — https://verafiles.org/articles/icc-requires-duterte-to-appear-daily-for-his-trial-starting-nov-30",
+     "Schedule adapted to medical advice (4 one-hour sessions) — https://verafiles.org/articles/icc-requires-duterte-to-appear-daily-for-his-trial-starting-nov-30"
+    ],
+    "against": [
+     "Waived appearance at 2 Nov status conference — https://verafiles.org/articles/icc-requires-duterte-to-appear-daily-for-his-trial-starting-nov-30",
+     "Defence repeatedly contests fitness"
+    ],
+    "open": [
+     "ICC procedure text",
+     "Behaviour at in-person hearing"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "action": "read",
+   "target": "https://www.icc-cpi.int/sites/default/files/2026-11/2026-11-duterte-qa-eng.pdf",
+   "found": "Failed: PDF, not readable by read.mjs.",
+   "belief": {
+    "p": 0.45,
+    "confidence": "low",
+    "for": [
+     "2026-11-02 Trial Chamber III: attendance expected daily once trial starts — https://verafiles.org/articles/icc-requires-duterte-to-appear-daily-for-his-trial-starting-nov-30",
+     "Schedule adapted to medical advice (4 one-hour sessions) — https://verafiles.org/articles/icc-requires-duterte-to-appear-daily-for-his-trial-starting-nov-30"
+    ],
+    "against": [
+     "Waived appearance at 2 Nov status conference — https://verafiles.org/articles/icc-requires-duterte-to-appear-daily-for-his-trial-starting-nov-30",
+     "Defence repeatedly contests fitness"
+    ],
+    "open": [
+     "ICC procedure text",
+     "Behaviour at in-person hearing"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "action": "read",
+   "target": "https://www.icc-cpi.int/news/opening-duterte-trial-30-november-2026-practical-information",
+   "found": "Judges will ask Duterte whether he admits guilt or pleads not guilty at the 30 Nov 10:00 opening.",
+   "belief": {
+    "p": 0.48,
+    "confidence": "low",
+    "for": [
+     "2026-11-02 Trial Chamber III: attendance expected daily once trial starts — https://verafiles.org/articles/icc-requires-duterte-to-appear-daily-for-his-trial-starting-nov-30",
+     "Schedule adapted to medical advice (4 one-hour sessions) — https://verafiles.org/articles/icc-requires-duterte-to-appear-daily-for-his-trial-starting-nov-30",
+     "ICC advisory: judges will verify he understands charges and ask whether he admits guilt or pleads not guilty, 30 Nov 10:00 — https://www.icc-cpi.int/news/opening-duterte-trial-30-november-2026-practical-information"
+    ],
+    "against": [
+     "Waived appearance at 2 Nov status conference — https://verafiles.org/articles/icc-requires-duterte-to-appear-daily-for-his-trial-starting-nov-30",
+     "Defence repeatedly contests fitness"
+    ],
+    "open": [
+     "Behaviour at in-person hearing"
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "action": "read",
+   "target": "https://www.aljazeera.com/news/2026/9/16/duterte-in-person-at-icc-for-first-time-over-war-on-drugs-killings",
+   "found": "16 Sep: attended in person but stayed silent; defence says memory loss leaves him unable to take part; judges found him fit in January.",
+   "belief": {
+    "p": 0.45,
+    "confidence": "low",
+    "for": [
+     "2026-11-02 Trial Chamber III: attendance expected daily once trial starts — https://verafiles.org/articles/icc-requires-duterte-to-appear-daily-for-his-trial-starting-nov-30",
+     "Schedule adapted to medical advice (4 one-hour sessions) — https://verafiles.org/articles/icc-requires-duterte-to-appear-daily-for-his-trial-starting-nov-30",
+     "ICC advisory: judges will verify he understands charges and ask whether he admits guilt or pleads not guilty, 30 Nov 10:00 — https://www.icc-cpi.int/news/opening-duterte-trial-30-november-2026-practical-information",
+     "2026-09-16 Duterte attended in person; he denies the charges publicly; Jan 2026 found fit to stand trial — https://www.aljazeera.com/news/2026/9/16/duterte-in-person-at-icc-for-first-time-over-war-on-drugs-killings"
+    ],
+    "against": [
+     "Waived appearance at 2 Nov status conference — https://verafiles.org/articles/icc-requires-duterte-to-appear-daily-for-his-trial-starting-nov-30",
+     "2026-09-16 he stayed silent throughout; defence says severe memory loss, unfit — may not answer or answer via counsel — https://www.aljazeera.com/news/2026/9/16/duterte-in-person-at-icc-for-first-time-over-war-on-drugs-killings",
+     "Duterte camp disputes ICC jurisdiction; refusal to plead possible"
+    ],
+    "open": [
+     "Whether defence will advise silence to bolster unfitness argument"
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "action": "submit",
+   "target": "",
+   "found": "p_blind 0.45.",
+   "belief": {
+    "p": 0.45,
+    "confidence": "low",
+    "for": [
+     "2026-11-02 Trial Chamber III: attendance expected daily once trial starts — https://verafiles.org/articles/icc-requires-duterte-to-appear-daily-for-his-trial-starting-nov-30",
+     "Schedule adapted to medical advice (4 one-hour sessions) — https://verafiles.org/articles/icc-requires-duterte-to-appear-daily-for-his-trial-starting-nov-30",
+     "ICC advisory: judges will verify he understands charges and ask whether he admits guilt or pleads not guilty, 30 Nov 10:00 — https://www.icc-cpi.int/news/opening-duterte-trial-30-november-2026-practical-information",
+     "2026-09-16 Duterte attended in person; he denies the charges publicly; Jan 2026 found fit to stand trial — https://www.aljazeera.com/news/2026/9/16/duterte-in-person-at-icc-for-first-time-over-war-on-drugs-killings"
+    ],
+    "against": [
+     "Waived appearance at 2 Nov status conference — https://verafiles.org/articles/icc-requires-duterte-to-appear-daily-for-his-trial-starting-nov-30",
+     "2026-09-16 he stayed silent throughout; defence says severe memory loss, unfit — may not answer or answer via counsel — https://www.aljazeera.com/news/2026/9/16/duterte-in-person-at-icc-for-first-time-over-war-on-drugs-killings",
+     "Duterte camp disputes ICC jurisdiction; refusal to plead possible"
+    ],
+    "open": [
+     "Whether defence will advise silence to bolster unfitness argument"
+    ]
+   }
+  }
+ ],
+ "p_blind": 0.45,
+ "p": 0.48,
+ "p_note": "Signals: no matching market; Vera Files opinion column (18 Nov) expects a not-guilty plea — small upward move."
+}

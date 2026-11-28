@@ -1,0 +1,176 @@
+{
+ "claim": "gulf-ukmto-1",
+ "model": "claude-opus-5-5",
+ "started_at": "2026-11-28T19:24:55+01:00",
+ "finished_at": "2026-11-28T19:25:30+01:00",
+ "steps": [
+  {
+   "n": 1,
+   "action": "data",
+   "target": "slip_class none; no reference class in pipeline/reference-data/",
+   "found": "No base rate; prior from knowledge of an active Iran-linked campaign against shipping.",
+   "belief": {
+    "p": 0.35,
+    "confidence": "low",
+    "for": [
+     "Active Gulf conflict and US blockade of Iran (claim text)"
+    ],
+    "against": [
+     "One-day window; attacks are clustered"
+    ],
+    "open": [
+     "Recent daily rate of qualifying UKMTO reports",
+     "Any de-escalation"
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "action": "data",
+   "target": "grep ukmto|hormuz pipeline/reference-data, scripts/refdata",
+   "found": "No UKMTO series in reference data.",
+   "belief": {
+    "p": 0.35,
+    "confidence": "low",
+    "for": [
+     "Active Gulf conflict (claim text)"
+    ],
+    "against": [
+     "One-day window; clustering"
+    ],
+    "open": [
+     "Recent daily rate of UKMTO reports"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "action": "search",
+   "target": "UKMTO incident vessel Strait of Hormuz November 2026",
+   "found": "Many 2026 UKMTO-reported projectile hits and small-craft attacks near Hormuz, including November.",
+   "belief": {
+    "p": 0.4,
+    "confidence": "low",
+    "for": [
+     "Repeated 2026 UKMTO-reported hits near Hormuz"
+    ],
+    "against": [
+     "One-day window; clustering"
+    ],
+    "open": [
+     "November frequency"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "action": "read",
+   "target": "https://www.ukmto.org/recent-incidents",
+   "found": "Failed: HTTP 403.",
+   "belief": {
+    "p": 0.4,
+    "confidence": "low",
+    "for": [
+     "Repeated 2026 UKMTO-reported hits near Hormuz"
+    ],
+    "against": [
+     "One-day window; clustering"
+    ],
+    "open": [
+     "November frequency"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "action": "search",
+   "target": "UKMTO reports vessel attacked boarded Gulf of Oman Hormuz late November 2026",
+   "found": "Gulf News pieces on JMIC Update 111 (5 Nov) and 18 Nov tanker hit.",
+   "belief": {
+    "p": 0.4,
+    "confidence": "low",
+    "for": [
+     "Repeated 2026 UKMTO-reported hits near Hormuz"
+    ],
+    "against": [
+     "One-day window; clustering"
+    ],
+    "open": [
+     "Read JMIC counts"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "action": "read",
+   "target": "https://gulfnews.com/business/energy/hormuz-attacks-rise-as-iran-steps-up-pressure-on-shipping-ukmto-warns-1.500737866 ; https://gulfnews.com/world/gulf/oman/tanker-hit-by-unknown-projectile-near-oman-in-latest-hormuz-attack-1.500752860 (one read.mjs call, two pages)",
+   "found": "4 Hormuz + 2 Gulf attacks in late Oct–early Nov; 2 hits 16 Nov, 1 hit 18 Nov.",
+   "belief": {
+    "p": 0.42,
+    "confidence": "low",
+    "for": [
+     "2026-11-05 JMIC Update 111: 4 Hormuz attacks in 96h (1–3 Nov), 2 in Arabian Gulf; 8 Gulf attacks since 7 Oct; IRGC attacks continue — https://gulfnews.com/business/energy/hormuz-attacks-rise-as-iran-steps-up-pressure-on-shipping-ukmto-warns-1.500737866",
+     "2026-11-16 two tankers hit near Khasab; 2026-11-18 tanker hit 6nm N of Khasab (delayed report) — https://gulfnews.com/world/gulf/oman/tanker-hit-by-unknown-projectile-near-oman-in-latest-hormuz-attack-1.500752860"
+    ],
+    "against": [
+     "Attacks clustered: known incident-days in 1–19 Nov roughly 5–6 of 19 (~30%)",
+     "Traffic very low (single to low-double-digit transits/day) limits targets — https://gulfnews.com/business/energy/hormuz-attacks-rise-as-iran-steps-up-pressure-on-shipping-ukmto-warns-1.500737866",
+     "US/allied blockade interdictions excluded"
+    ],
+    "open": [
+     "Activity 20–28 Nov",
+     "Any ceasefire/de-escalation"
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "action": "search",
+   "target": "UKMTO JMIC advisory 27 November 2026 Hormuz attacks",
+   "found": "Headlines 'three tanker attacks in a day raise Hormuz threat to severe' and 'maritime threat remains severe after Hormuz attack' (Siasat, undated in results); no de-escalation.",
+   "belief": {
+    "p": 0.43,
+    "confidence": "low",
+    "for": [
+     "2026-11-05 JMIC Update 111: 4 Hormuz attacks in 96h (1–3 Nov), 2 in Arabian Gulf; 8 Gulf attacks since 7 Oct; IRGC attacks continue — https://gulfnews.com/business/energy/hormuz-attacks-rise-as-iran-steps-up-pressure-on-shipping-ukmto-warns-1.500737866",
+     "2026-11-16 two tankers hit near Khasab; 2026-11-18 tanker hit 6nm N of Khasab (delayed report) — https://gulfnews.com/world/gulf/oman/tanker-hit-by-unknown-projectile-near-oman-in-latest-hormuz-attack-1.500752860",
+     "Siasat headlines: threat 'severe', 3 tanker attacks in a day — https://www.siasat.com/maritime-threat-remains-severe-after-strait-of-hormuz-attack-3531918/"
+    ],
+    "against": [
+     "Attacks clustered: known incident-days in 1–19 Nov roughly 5–6 of 19 (~30%)",
+     "Traffic very low (single to low-double-digit transits/day) limits targets — https://gulfnews.com/business/energy/hormuz-attacks-rise-as-iran-steps-up-pressure-on-shipping-ukmto-warns-1.500737866",
+     "US/allied blockade interdictions excluded"
+    ],
+    "open": [
+     "Activity 20–28 Nov"
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "action": "submit",
+   "target": "",
+   "found": "p_blind 0.43 (forced at step limit).",
+   "belief": {
+    "p": 0.43,
+    "confidence": "low",
+    "for": [
+     "2026-11-05 JMIC Update 111: 4 Hormuz attacks in 96h (1–3 Nov), 2 in Arabian Gulf; 8 Gulf attacks since 7 Oct; IRGC attacks continue — https://gulfnews.com/business/energy/hormuz-attacks-rise-as-iran-steps-up-pressure-on-shipping-ukmto-warns-1.500737866",
+     "2026-11-16 two tankers hit near Khasab; 2026-11-18 tanker hit 6nm N of Khasab (delayed report) — https://gulfnews.com/world/gulf/oman/tanker-hit-by-unknown-projectile-near-oman-in-latest-hormuz-attack-1.500752860",
+     "Siasat headlines: threat 'severe' — https://www.siasat.com/maritime-threat-remains-severe-after-strait-of-hormuz-attack-3531918/"
+    ],
+    "against": [
+     "Attacks clustered: known incident-days in 1–19 Nov roughly 5–6 of 19 (~30%)",
+     "Traffic very low (single to low-double-digit transits/day) limits targets — https://gulfnews.com/business/energy/hormuz-attacks-rise-as-iran-steps-up-pressure-on-shipping-ukmto-warns-1.500737866",
+     "US/allied blockade interdictions excluded"
+    ],
+    "open": [
+     "Activity 20–28 Nov"
+    ]
+   }
+  }
+ ],
+ "p_blind": 0.43,
+ "p": 0.55,
+ "p_note": "Signals: Polymarket weekly UKMTO-notice ladder 23–29 Nov shifted up (12–15 notices 0.365 from 0.185); own record: same question happened 5 of 6 times, YES on 26 and 27 Nov; no de-escalation priced. Raised to 0.55."
+}
