@@ -1,0 +1,32 @@
+{
+ "claim": "Bart De Wever offers his government's resignation to King Philippe by 23:59 on Monday 30 November 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-11-28T19:19:11Z",
+   "ambiguous": true,
+   "scenario": "If a qualifying source establishes that the offer was made at 23:59:30 Brussels time, one reader could count it because the criterion includes the 23:59 minute, while another could exclude it because the explicit event window ends at 23:59:00.",
+   "yes_requires": "Bart De Wever must actually offer his government's resignation to King Philippe on Monday, 30 November 2026, within the specified Brussels-time window. The King's response does not matter. A threat, a promise to resign later, a request for an audience, or a coalition party's departure does not count on its own.",
+   "decided_by": "An announcement by the Royal Palace or the Prime Minister's office, or a report by at least one of VRT NWS, De Standaard, Le Soir, RTBF or Belga, establishing that the offer occurred within the window"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-11-28T19:19:16Z",
+   "ambiguous": true,
+   "scenario": "The claim title states 'by 23:59 on Monday 30 November 2026', whereas the criterion and event window restrict the qualifying timeframe to solely Monday 30 November 2026 (00:00 to 23:59). If Bart De Wever offers his government's resignation on Saturday 28 November or Sunday 29 November 2026, two careful readers would disagree on whether this resolves as YES (based on the claim's 'by' wording and common forecasting expectations) or NO (based on a strict reading of the 24-hour event window in the criterion).",
+   "yes_requires": "Prime Minister Bart De Wever must offer the resignation of his government to King Philippe specifically on Monday, 30 November 2026 (between 00:00 and 23:59 Europe/Brussels time), regardless of whether the King accepts, refuses, or holds it in abeyance.",
+   "decided_by": "Official announcements from the Royal Palace or the Prime Minister's office, or reports from VRT NWS, De Standaard, Le Soir, RTBF, or Belga."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-11-28T19:22:31Z",
+   "ambiguous": true,
+   "scenario": "On the evening of 30 November the King receives De Wever. The Palace and the Prime Minister's office say only that he briefed the King and that the matter is under consideration, without saying a resignation was tendered. VRT NWS reports that he offered the government's resignation, while De Standaard and Belga report a crisis audience with no formal offer. One careful reader treats the single VRT report as enough for YES; another treats the official statements and contrary reports as an audience without a resignation, which the criterion excludes, and resolves NO.",
+   "yes_requires": "Between 00:00 and 23:59 Europe/Brussels on Monday 30 November 2026, Prime Minister Bart De Wever must tender the resignation of his government to King Philippe, and that act must be announced by the Royal Palace or the Prime Minister's office or reported by at least one of VRT NWS, De Standaard, Le Soir, RTBF, or Belga. Acceptance, refusal, or holding the offer in abeyance still counts; a threat, ",
+   "decided_by": "Announcement by the Royal Palace or the Prime Minister's office, or a report by any one of VRT NWS, De Standaard, Le Soir, RTBF, or Belga — not by whether the King accepts."
+  }
+ ]
+}

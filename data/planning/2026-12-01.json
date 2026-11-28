@@ -319,7 +319,7 @@
        "source": "La Gazette France (AFP), 13 May 2026; no wider sourced class of ≥10 found",
        "hint": {
         "class": "Sarkozy's own earlier criminal appeals",
-        "rate": 1.0,
+        "rate": 1,
         "n": 2
        }
       },
@@ -454,7 +454,22 @@
        "p_if_held": 0.93,
        "p_if_not_held": 0
       },
-      "disagreement": null
+      "disagreement": null,
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-28T19:08:32Z",
+         "p_blind": 0.86,
+         "p": 0.86,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      },
      "probability": 0.87
     },
@@ -480,7 +495,7 @@
      "depends": {
       "on": "fr-sarkozy-1",
       "p_if": 0.55,
-      "p_if_not": 0.0
+      "p_if_not": 0
      },
      "cs": {
       "label": "Sarkozy dostane nejméně pět let",
@@ -516,7 +531,7 @@
          "reference-data"
         ],
         "p_if_blind": 0.6,
-        "p_if_not_blind": 0.0,
+        "p_if_not_blind": 0,
         "p_blind": 0.444,
         "reason_blind": "Given conviction: first instance 5y ferme, prosecution asks 7y on four counts; 5y partly suspended still YES. Appeal courts often trim (Bygmalion was reduced), age 71 and conspiracy-only outcome could give 4y; lean YES modestly.",
         "searches": 0,
@@ -527,7 +542,7 @@
          "signals"
         ],
         "p_if": 0.6,
-        "p_if_not": 0.0,
+        "p_if_not": 0,
         "p": 0.444,
         "reason": "Given conviction: first instance 5y ferme, prosecution 7y on four counts; partly suspended 5y still YES; trimming to 4y on age or conspiracy-only plausible. No market and no earlier figures; unchanged."
        },
@@ -540,7 +555,7 @@
          "dossier"
         ],
         "p_if_blind": 0.5,
-        "p_if_not_blind": 0.0,
+        "p_if_not_blind": 0,
         "p_blind": 0.415,
         "reason_blind": "Five years ferme at first instance, seven requested, no detention sought. Appeal courts often trim; age 71 and conspiracy-only outcome point below five; conviction on more counts points at or above. Roughly even.",
         "searches": 10,
@@ -551,7 +566,7 @@
          "signals"
         ],
         "p_if": 0.5,
-        "p_if_not": 0.0,
+        "p_if_not": 0,
         "p": 0.415,
         "reason": "Five years ferme at first instance, seven requested; trimming for age or conspiracy-only outcome vs heavier on more counts roughly balance. No market, no earlier figures; unchanged."
        },
@@ -564,7 +579,7 @@
          "reference-data"
         ],
         "p_if_blind": 0.52,
-        "p_if_not_blind": 0.0,
+        "p_if_not_blind": 0,
         "p_blind": 0.385,
         "reason_blind": "Against: appeal courts often trim (Bygmalion cut on appeal), age 71, conspiracy-only could give 3-4 years. For: 5 firm at first instance, 7 sought on four counts, partly suspended 5+ still YES. Not guilty or not held is NO by rule.",
         "searches": 0,
@@ -575,7 +590,7 @@
          "signals"
         ],
         "p_if": 0.52,
-        "p_if_not": 0.0,
+        "p_if_not": 0,
         "p": 0.385,
         "reason": "No signal, no earlier figures: blind stands. Appeal courts often trim (Bygmalion), age 71, conspiracy-only could give 3-4 years; but 5 firm at first instance, 7 sought, partly suspended 5+ still YES. Not guilty or not held is NO."
        },
@@ -590,7 +605,7 @@
          "reference-data"
         ],
         "p_if": 0.58,
-        "p_if_not": 0.0,
+        "p_if_not": 0,
         "p": 0.452,
         "reason": "Given conviction, 5y first instance and 7y requested make >=5 more likely than not; appeal trimming for age (71) or conspiracy-only to 4y is the main NO path. Main NO means no verdict or acquittal, so 0. No earlier figures.",
         "blind": "none (anchor works from the signals)",
@@ -608,7 +623,7 @@
          "reference-data"
         ],
         "p_if_blind": 0.55,
-        "p_if_not_blind": 0.0,
+        "p_if_not_blind": 0,
         "p_blind": 0.451,
         "reason_blind": "First instance gave 5 years (firm); prosecution asked 7 on appeal. Appeal court could trim below 5 or partly suspend; if convicted about even-to-better odds of at least 5 with firm part.",
         "searches": 5,
@@ -619,7 +634,7 @@
          "signals"
         ],
         "p_if": 0.55,
-        "p_if_not": 0.0,
+        "p_if_not": 0,
         "p": 0.451,
         "reason": "First instance 5 years firm, 7 sought; no market or earlier figures; unchanged."
        }
@@ -634,13 +649,28 @@
       "calibrated": null,
       "spread_if": {
        "p_if": 0.1,
-       "p_if_not": 0.0
+       "p_if_not": 0
       },
       "disagreement": null,
       "baseline": {
        "status_quo": "yes",
        "why": "The first-instance sentence was five years without suspension; an appeal court that simply upholds it gives YES.",
        "set_by": "desk, before the forecasters reported"
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-28T19:08:34Z",
+         "p_blind": 0.56,
+         "p": 0.62,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
       }
      },
      "probability": 0.48
@@ -878,7 +908,49 @@
         "steps": 8,
         "searches": 2,
         "trace": "data/dossiers/2026-12-01/icc-duterte-1.belief.json"
-       }
+       },
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-28T19:08:29Z",
+         "p_blind": 0.78,
+         "p": 0.78,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-11-28T19:10:07Z",
+         "p": 0.88,
+         "searches": 5,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-01/icc-duterte-1.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-28T19:11:12Z",
+         "p": 0.82,
+         "searches": 8,
+         "sources": 12,
+         "trace": "data/dossiers/2026-12-01/icc-duterte-1.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-11-28T19:10:56Z",
+         "p": 0.67,
+         "searches": 9,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-01/icc-duterte-1.research.json"
+        }
+       ]
       }
      },
      "probability": 0.55
@@ -1104,7 +1176,7 @@
      "quantiles": {
       "q10": 86.4,
       "q50": 150.4,
-      "q90": 312.0
+      "q90": 312
      }
     }
    ],
@@ -1329,7 +1401,49 @@
         "steps": 8,
         "searches": 3,
         "trace": "data/dossiers/2026-12-01/gulf-ukmto-1.belief.json"
-       }
+       },
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-28T19:08:27Z",
+         "p_blind": 0.56,
+         "p": 0.57,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-11-28T19:11:47Z",
+         "p": 0.55,
+         "searches": 5,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-01/gulf-ukmto-1.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-28T19:12:15Z",
+         "p": 0.38,
+         "searches": 6,
+         "sources": 19,
+         "trace": "data/dossiers/2026-12-01/gulf-ukmto-1.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-11-28T19:14:33Z",
+         "p": 0.55,
+         "searches": 24,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-01/gulf-ukmto-1.research.json"
+        }
+       ]
       }
      },
      "probability": 0.68
@@ -1555,7 +1669,22 @@
        "p_if_held": 0.89,
        "p_if_not_held": 0
       },
-      "disagreement": null
+      "disagreement": null,
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-28T19:08:35Z",
+         "p_blind": 0.8,
+         "p": 0.79,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      },
      "probability": 0.85
     }
@@ -1789,7 +1918,49 @@
         "steps": 8,
         "searches": 3,
         "trace": "data/dossiers/2026-12-01/cz-eru-1.belief.json"
-       }
+       },
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-28T19:08:30Z",
+         "p_blind": 0.68,
+         "p": 0.56,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-11-28T19:10:38Z",
+         "p": 0.7,
+         "searches": 6,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-01/cz-eru-1.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-28T19:11:40Z",
+         "p": 0.85,
+         "searches": 9,
+         "sources": 13,
+         "trace": "data/dossiers/2026-12-01/cz-eru-1.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-11-28T19:12:40Z",
+         "p": 0.76,
+         "searches": 9,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-01/cz-eru-1.research.json"
+        }
+       ]
       }
      },
      "probability": 0.6
@@ -1920,7 +2091,7 @@
         ],
         "q10": 2.16,
         "q50": 2.58,
-        "q90": 3.0,
+        "q90": 3,
         "reason": "No poll; reference 2.8. Centre ~1 scale below on November fuel-price falls and FR/ES undershoots; our FR/ES ranges this week centred 2.5-3.6 scales too high, so lower tail kept fat. No earlier figures in this case. Width 4.2 scales."
        },
        {
@@ -1977,7 +2148,7 @@
         ],
         "q10_blind": 2.4,
         "q50_blind": 2.7,
-        "q90_blind": 3.0,
+        "q90_blind": 3,
         "reason_blind": "Oct CPI 2.8% (Sep 3.3%, energy-driven, fuel discount from Oct); no Nov consensus found; slight drift down; stats-release slip ~0.2%.",
         "searches": 4,
         "at": "2026-11-28T19:20:55+01:00",
@@ -1988,7 +2159,7 @@
         ],
         "q10": 2.4,
         "q50": 2.7,
-        "q90": 3.0,
+        "q90": 3,
         "reason": "Oct 2.8% (Sep 3.3); no consensus or market found; kept 2.7 centre; French/Spanish prints fell under our centres, so no upward lean."
        }
       ],
@@ -2229,7 +2400,22 @@
        "p_if_not_held": 0,
        "note": "forecasters' p_held 0.870 (base-rate, adversarial) is below the calibrated figure; p_held raised to keep the product equal to the published figure"
       },
-      "disagreement": null
+      "disagreement": null,
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-28T19:08:53Z",
+         "p_blind": 0.83,
+         "p": 0.82,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      },
      "probability": 0.92
     },
@@ -2445,6 +2631,21 @@
        "finding": "The facts were already in the dossier (Le Soir 28 Nov on Rousseau; Government Office results pages for the cabinet class); no new search was needed. Outsider reran on the union of facts.",
        "sources": [
         "data/dossiers/2026-12-01/cz-insurers-bill-1.md"
+       ]
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-28T19:08:58Z",
+         "p_blind": 0.88,
+         "p": 0.87,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
        ]
       }
      },
@@ -2680,7 +2881,51 @@
        "p_if_not_held": 0,
        "note": "forecasters' p_held 0.710 (base-rate, adversarial) is below the calibrated figure; p_held raised to keep the product equal to the published figure"
       },
-      "disagreement": null
+      "disagreement": null,
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-28T19:08:58Z",
+         "p_blind": 0.72,
+         "p": 0.75,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-11-28T19:13:58Z",
+         "p": 0.75,
+         "searches": 6,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-01/be-budget-1.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-28T19:14:53Z",
+         "p": 0.82,
+         "searches": 12,
+         "sources": 11,
+         "trace": "data/dossiers/2026-12-01/be-budget-1.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-11-28T19:16:11Z",
+         "p": 0.76,
+         "searches": 13,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-01/be-budget-1.research.json"
+        }
+       ]
+      }
      },
      "probability": 0.83
     },
@@ -2784,7 +3029,7 @@
          "reference-data"
         ],
         "p_if_blind": 0.24,
-        "p_if_not_blind": 0.0,
+        "p_if_not_blind": 0,
         "p_blind": 0.168,
         "reason_blind": "Rousseau told activists he will not go, repeats 1000 per cent; Bouchez refuses guarantees. Case for YES: weekend partial guarantee (1.15bn from the wealthy already offered), stand-in such as a deputy PM, cost of being blamed for the fall. No meeting means NO by criterion.",
         "searches": 0,
@@ -2795,7 +3040,7 @@
          "signals"
         ],
         "p_if": 0.24,
-        "p_if_not": 0.0,
+        "p_if_not": 0,
         "p": 0.168,
         "reason": "Rousseau told activists he will not go and Bouchez refuses guarantees; for YES a weekend partial guarantee, a stand-in, or fear of blame. No meeting means NO by criterion. Nothing in signals or earlier figures bears on attendance; unchanged."
        },
@@ -2810,7 +3055,7 @@
          "reference-data"
         ],
         "p_if": 0.3,
-        "p_if_not": 0.0,
+        "p_if_not": 0,
         "p": 0.222,
         "reason": "Rousseau told activists he will not go, newsletter repeats conditions, VRT calls attendance unlikely and no guarantees offered; a weekend partial deal or a stand-in remains possible. No meeting means NO.",
         "blind": "none (anchor works from the signals)",
@@ -2828,7 +3073,7 @@
          "reference-data"
         ],
         "p_if_blind": 0.82,
-        "p_if_not_blind": 0.0,
+        "p_if_not_blind": 0,
         "p_blind": 0.59,
         "reason_blind": "If the presidents' meeting happens, Vooruit as coalition party likely attends; sulking/boycott risk.",
         "searches": 4,
@@ -2840,7 +3085,7 @@
          "union-of-facts"
         ],
         "p_if": 0.2,
-        "p_if_not": 0.0,
+        "p_if_not": 0,
         "p": 0.16,
         "reason": "Rousseau told activists he will not go and VRT calls it unlikely; others refuse his guarantees; but a stand-in or weekend deal would count as attending.",
         "rounds": [
@@ -2849,7 +3094,7 @@
           "at": "2026-11-28T19:20:55+01:00",
           "reason": "first round without the shared dossier (own research and signals only)",
           "p_if": 0.85,
-          "p_if_not": 0.0
+          "p_if_not": 0
          }
         ]
        }
@@ -2876,6 +3121,50 @@
        "finding": "The facts were already in the dossier (Le Soir 28 Nov on Rousseau; Government Office results pages for the cabinet class); no new search was needed. Outsider reran on the union of facts.",
        "sources": [
         "data/dossiers/2026-12-01/be-vooruit-1.md"
+       ]
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-28T19:09:01Z",
+         "p_blind": 0.22,
+         "p": 0.22,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-11-28T19:15:21Z",
+         "p": 0.32,
+         "searches": 5,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-01/be-vooruit-1.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-28T19:15:40Z",
+         "p": 0.3,
+         "searches": 8,
+         "sources": 11,
+         "trace": "data/dossiers/2026-12-01/be-vooruit-1.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-11-28T19:16:34Z",
+         "p": 0.27,
+         "searches": 13,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-01/be-vooruit-1.research.json"
+        }
        ]
       }
      },
@@ -3078,7 +3367,22 @@
        "p_if": 0.08,
        "p_if_not": 0.11
       },
-      "disagreement": null
+      "disagreement": null,
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-28T19:09:03Z",
+         "p_blind": 0.12,
+         "p": 0.06,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      },
      "probability": 0.07
     }
@@ -3344,7 +3648,22 @@
       "dossier": "data/dossiers/2026-12-01/cn-pmi-1.md",
       "signals": "data/dossiers/2026-12-01/cn-pmi-1.signals.md",
       "disagreement": null,
-      "derived_note": "node scripts/refdata/models.mjs derive 48.44 49.4 50.33 \"<\" 49.95 = 0.7757"
+      "derived_note": "node scripts/refdata/models.mjs derive 48.44 49.4 50.33 \"<\" 49.95 = 0.7757",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-28T19:09:20Z",
+         "p_blind": 0.85,
+         "p": 0.85,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      },
      "probability": 0.78
     }
@@ -3576,7 +3895,51 @@
        "p_if_held": 0.834,
        "p_if_not_held": 0
       },
-      "disagreement": null
+      "disagreement": null,
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-28T19:09:25Z",
+         "p_blind": 0.73,
+         "p": 0.74,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-11-28T19:12:45Z",
+         "p": 0.59,
+         "searches": 5,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-01/in-gdp-1.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-28T19:13:26Z",
+         "p": 0.68,
+         "searches": 4,
+         "sources": 13,
+         "trace": "data/dossiers/2026-12-01/in-gdp-1.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-11-28T19:14:53Z",
+         "p": 0.73,
+         "searches": 12,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-01/in-gdp-1.research.json"
+        }
+       ]
+      }
      },
      "probability": 0.83
     }
@@ -3804,7 +4167,22 @@
        "p_if_held": 0.539,
        "p_if_not_held": 0
       },
-      "disagreement": null
+      "disagreement": null,
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-28T19:09:35Z",
+         "p_blind": 0.09,
+         "p": 0.07,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      },
      "probability": 0.06
     }
@@ -4036,7 +4414,22 @@
        "p_if_held": 0.883,
        "p_if_not_held": 0
       },
-      "disagreement": null
+      "disagreement": null,
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-28T19:09:34Z",
+         "p_blind": 0.79,
+         "p": 0.8,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      },
      "probability": 0.88
     }
@@ -4496,5 +4889,36 @@
    "why": "covered within gulf-shipping (interdictions excluded from its criterion)",
    "topic": "security"
   }
- ]
+ ],
+ "external_run": {
+  "at": "2026-11-28T19:22:31Z",
+  "providers": [
+   "openai gpt-6.2-sol",
+   "google gemini-4-argon",
+   "xai grok-4.7"
+  ],
+  "binary_claims": 15,
+  "forecasts": 15,
+  "contested": [
+   "icc-duterte-1",
+   "cz-eru-1",
+   "gulf-ukmto-1",
+   "in-gdp-1",
+   "be-budget-1",
+   "be-vooruit-1"
+  ],
+  "research": 18,
+  "wording_flags": [
+   {
+    "claim": "be-budget-resign-1",
+    "flagged_by": [
+     "openai",
+     "google",
+     "xai"
+    ],
+    "file": "data/dossiers/2026-12-01/be-budget-resign-1.wording.json"
+   }
+  ],
+  "failed": []
+ }
 }

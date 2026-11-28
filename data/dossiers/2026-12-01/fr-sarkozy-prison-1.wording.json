@@ -1,0 +1,32 @@
+{
+ "claim": "The Paris Court of Appeal sentences Nicolas Sarkozy on 30 November 2026 to a prison term of at least five years that is not entirely suspended.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-11-28T19:16:39Z",
+   "ambiguous": true,
+   "scenario": "If Le Monde and Le Figaro both publish the same AFP dispatch and no other qualifying source reports the sentence, one reader could count two named outlets while another counts only one reporting source, AFP. If the court delivers the decision within the window but the second qualifying report appears after midnight, readers could also differ on whether the deadline applies to the reports or only to the decision.",
+   "yes_requires": "The Paris Court of Appeal must deliver its decision in Sarkozy’s Libyan-financing appeal between 13:00 and 23:59 Paris time on 30 November 2026 and impose a total prison term of at least five years, with some portion not suspended. At least two qualifying sources must report the sentence. Immediate detention, electronic monitoring, and any further appeal do not affect the result.",
+   "decided_by": "The Paris Court of Appeal decides the sentence. At least two of AFP (including its coverage carried by other outlets), Le Monde, Le Figaro, franceinfo, Libération, or the BBC must confirm it."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-11-28T19:16:43Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Between 13:00 and 23:59 Paris time on 30 November 2026, the Paris Court of Appeal must sentence Nicolas Sarkozy in the Libyan-financing appeal to a total prison term of five years or more, with at least part of the sentence not suspended.",
+   "decided_by": "The Paris Court of Appeal, as reported by at least two of the following sources: AFP (including as carried by other outlets), Le Monde, Le Figaro, franceinfo, Libération, or the BBC."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-11-28T19:18:33Z",
+   "ambiguous": true,
+   "scenario": "Le Figaro and franceinfo publish only the same AFP dispatch describing a qualifying sentence, with no separate staff reporting. One reader counts two listed outlets and resolves YES; another treats both as a single AFP source and resolves NO.",
+   "yes_requires": "Between 13:00 and 23:59 Paris time on 30 November 2026, the Paris Court of Appeal, in the Libyan-financing appeal, delivers a sentence of imprisonment totalling five years or more of which at least some part is not suspended, and that outcome is reported by at least two of AFP (as carried by Le Monde, Le Figaro, franceinfo or others), Le Monde, Le Figaro, franceinfo, Libération and the BBC.",
+   "decided_by": "Reports from at least two of those named outlets, with AFP counting when carried by another publisher; not the court record alone, detention or tagging orders, or any Cour de cassation appeal."
+  }
+ ]
+}

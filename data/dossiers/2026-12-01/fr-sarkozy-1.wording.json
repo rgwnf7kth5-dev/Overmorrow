@@ -1,0 +1,32 @@
+{
+ "claim": "The Paris Court of Appeal finds Nicolas Sarkozy guilty of at least one offence in its verdict on the alleged Libyan financing of his 2007 presidential campaign, delivered on Monday 30 November 2026.",
+ "runs": [
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-11-28T19:16:41Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Paris Court of Appeal must deliver its verdict between 13:00 and 23:59 Paris time on 30 November 2026 in the case regarding the alleged Libyan financing of the 2007 presidential campaign, finding Nicolas Sarkozy guilty of at least one offence, regardless of the sentence or any further appeal.",
+   "decided_by": "The Paris Court of Appeal, as reported by at least two of the specified news sources (AFP, Le Monde, Le Figaro, franceinfo, Libération, or the BBC)."
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-11-28T19:16:41Z",
+   "ambiguous": true,
+   "scenario": "If the only coverage is an AFP dispatch republished by Le Monde, one reader could count AFP and Le Monde as two listed sources, while another could count the republished dispatch as a single AFP report.",
+   "yes_requires": "Between 13:00 and 23:59 Paris time on 30 November 2026, the Paris Court of Appeal must deliver its decision in the appeal over the alleged Libyan financing of the 2007 campaign and find Nicolas Sarkozy guilty of at least one offence. At least two listed sources must report the guilty finding. The sentence and any later appeal to the Cour de cassation do not affect the result.",
+   "decided_by": "The Paris Court of Appeal determines the verdict. Reports from AFP, Le Monde, Le Figaro, franceinfo, Libération or the BBC establish whether the reporting requirement is met."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-11-28T19:18:33Z",
+   "ambiguous": true,
+   "scenario": "Within the window, Le Monde and Le Figaro publish only the same AFP dispatch saying the court found Sarkozy guilty, with no other listed outlet reporting. One reader counts that as a single AFP source, so the two-source bar fails; another counts Le Monde and Le Figaro as two listed sources that reported the finding.",
+   "yes_requires": "Between 13:00 and 23:59 Paris time on 30 November 2026, the Paris Court of Appeal delivers its decision in the appeal on the alleged Libyan financing of the 2007 campaign and declares Nicolas Sarkozy guilty of at least one offence, any sentence, with that result reported by at least two of AFP (including as carried by another outlet), Le Monde, Le Figaro, franceinfo, Libération and the BBC. A late",
+   "decided_by": "The Paris Court of Appeal's guilt declaration, treated as established only if at least two of AFP, Le Monde, Le Figaro, franceinfo, Libération and the BBC report it."
+  }
+ ]
+}

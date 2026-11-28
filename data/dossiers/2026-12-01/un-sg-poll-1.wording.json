@@ -1,0 +1,32 @@
+{
+ "claim": "Rebeca Grynspan again receives more \"encourage\" votes than any other candidate in the UN Security Council's tenth straw poll for Secretary-General on Monday 30 November 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-11-28T19:16:54Z",
+   "ambiguous": true,
+   "scenario": "Two named outlets report a tally with Grynspan alone in first place, and two others report a tally with her tied for first. Security Council Report does not publish a tally. One reader could resolve YES because two outlets support the winning tally; another could reject YES because there is no majority and the designated tiebreaker is unavailable.",
+   "yes_requires": "The UN Security Council holds its tenth Secretary-General straw poll between 15:00 and 23:59 New York time on 30 November 2026, Grynspan has not withdrawn, and the qualifying leaked tally shows her receiving strictly more encourage votes than every other candidate. A tie for first or a formal vote on a draft resolution does not qualify.",
+   "decided_by": "The leaked tally must be reported by at least two of the six named outlets. If the outlets disagree, the majority tally controls; on an even split, Security Council Report's tally controls."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-11-28T19:17:03Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The UN Security Council must hold its tenth straw poll for Secretary-General candidates between 15:00 and 23:59 New York time on Monday, 30 November 2026, and the leaked tally reported by at least two of the six named outlets (1 for 8 Billion, PassBlue, Security Council Report, Reuters, AP, AFP) must show Rebeca Grynspan receiving strictly more 'encourage' votes than every other candidate.",
+   "decided_by": "The leaked vote tallies reported by at least two of the specified news and policy outlets (with ties between reporting outlets broken by a majority of them, or by Security Council Report on an even sp"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-11-28T19:20:26Z",
+   "ambiguous": true,
+   "scenario": "The tenth straw poll occurs inside the window and at least two listed outlets agree Grynspan has strictly more encourage votes than every other candidate, but she withdraws later that day before 23:59 New York time. One reader applies the explicit NO-if-withdrawn condition as of the deadline; the other treats withdrawal as disqualifying only if it precedes the poll, so the agreed tally still resolves YES.",
+   "yes_requires": "The Security Council holds its tenth Secretary-General straw poll, not a formal vote on a draft resolution, between 15:00 and 23:59 New York time on 30 November 2026, and the leaked tally reported by at least two of 1 for 8 Billion, PassBlue, Security Council Report (What's in Blue), Reuters, AP, and AFP shows Rebeca Grynspan with strictly more encourage votes than every other candidate. If those ",
+   "decided_by": "Reports from the named outlets of the leaked tally (majority of those reporting, with Security Council Report breaking an even split), not an official UN count."
+  }
+ ]
+}

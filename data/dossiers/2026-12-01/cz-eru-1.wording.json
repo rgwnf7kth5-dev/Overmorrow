@@ -1,0 +1,32 @@
+{
+ "claim": "ERÚ's final 2027 price decisions set the change in the regulated component of the electricity price for households and small businesses (low-voltage level) at or below the +2.8% average it proposed.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-11-28T19:17:08Z",
+   "ambiguous": true,
+   "scenario": "ERÚ publishes the decisions on time, but its written release gives no single percentage. At the press conference ERÚ states an NN average of +2.9%, while ČTK’s first report gives a household average of +2.8%. One reader could resolve NO using the official press-conference figure; another could resolve YES because the absence of a single percentage in the written release explicitly triggers the ČTK fallback.",
+   "yes_requires": "ERÚ publishes its final 2027 price decisions between 19:00 Prague time on 28 November 2026 and 23:59 Prague time on 30 November 2026, inclusive, and the applicable average year-on-year change in the regulated electricity price component is +2.8% or lower.",
+   "decided_by": "ERÚ’s publication establishes whether the final decisions were issued on time. The percentage comes from ERÚ’s press release or press conference: use the low-voltage (NN) figure, or the household figu"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-11-28T19:17:16Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Energy Regulatory Office (ERÚ) must publish its final 2027 price decisions by 23:59 Prague time on November 30, 2026, and state in its press release or press conference (or via ČTK fallback) that the average year-on-year change in the regulated component of the electricity price at the low-voltage level (or for households) is +2.8% or lower.",
+   "decided_by": "The Energy Regulatory Office (ERÚ) via its official press release or press conference, with the Czech News Agency (ČTK) as a fallback source."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-11-28T19:18:54Z",
+   "ambiguous": true,
+   "scenario": "The press release states a regulated-component average of +2.5% while the press conference states +3.1% for the same average; the criterion accepts either source and does not say which controls if they differ.",
+   "yes_requires": "Inside the window and by 23:59 Prague time on 30 Nov 2026, ERÚ publishes its final 2027 cenové výměry, and the average year-on-year change in the regulated component of the low-voltage electricity price that ERÚ states (the NN figure, or the domácnosti figure if that is stated instead of NN) in its press release or press conference is +2.8% or lower, including no change, a smaller rise, or a fall;",
+   "decided_by": "ERÚ's stated figure in its press release or at its press conference; ČTK only if ERÚ's own release gives no single percentage."
+  }
+ ]
+}

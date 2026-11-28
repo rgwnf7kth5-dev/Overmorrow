@@ -1,0 +1,32 @@
+{
+ "claim": "Statistics Canada's first estimate of real GDP growth in the third quarter of 2026, published at 08:30 ET on Monday 30 November 2026, is at least 0.5% at an annualised rate.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-11-28T19:20:43Z",
+   "ambiguous": true,
+   "scenario": "If The Daily publishes a qualifying first estimate later than 08:30 ET but still within the event window, a reader treating 08:30 as a requirement of the claim could say NO, while a reader applying the explicit criterion would say YES because it requires only publication within the window.",
+   "yes_requires": "Within the specified November 30, 2026 Eastern Time window, Statistics Canada must publish in The Daily its first income and expenditure accounts estimate of Q3 2026 real GDP, stating annualised quarter-over-quarter growth of at least 0.5% to one decimal place.",
+   "decided_by": "Statistics Canada's first Q3 2026 GDP release in The Daily, using the annualised rate as printed rather than recalculating it."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-11-28T19:20:44Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Statistics Canada must publish its first estimate of Q3 2026 real GDP (income and expenditure accounts) in The Daily on 30 November 2026 (Eastern time), and the stated annualised quarter-on-quarter growth rate (to one decimal place) must be 0.5% or higher.",
+   "decided_by": "Statistics Canada's publication 'The Daily'"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-11-28T19:22:16Z",
+   "ambiguous": true,
+   "scenario": "The Daily reports real GDP rose 0.2% in Q3 2026 without labelling that figure annualised and does not state an annualised rate in the article, while a linked table shows 0.8% annualised. One reader treats the missing stated annualised rate as YES failing (and thus NO); the other treats the table’s 0.8% as the rate published with the release and resolves YES.",
+   "yes_requires": "On 30 November 2026 (Eastern time, inside the stated window), Statistics Canada publishes its first Q3 2026 real GDP estimate (income and expenditure accounts) and the annualised quarter-on-quarter growth rate stated to one decimal place in The Daily is 0.5% or more.",
+   "decided_by": "Statistics Canada, by the annualised rate it states in The Daily"
+  }
+ ]
+}
