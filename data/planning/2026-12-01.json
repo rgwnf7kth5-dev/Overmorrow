@@ -773,108 +773,155 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-11-28T19:14:01+01:00",
+        "at_blind": "2026-11-28T21:18:59+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.5,
-        "reason_blind": "Opening held ~0.93 (slip 0.087, fitness ruled, allocations set 26 Nov). Present ~0.78: daily attendance required but he waived 3 of 5 earlier hearings, age 81. Pleads himself if present ~0.7: ICC accused usually do, but he stayed silent in Sept and defence contests comprehension.",
+        "p_blind": 0.57,
+        "reason_blind": "Held: slip 0.087 -> 0.91. Attendance: wider class 0.92, but -1 logit for waivers (2/4 status confs, skipped confirmation), age 81, 25 Nov cognitive filing; daily attendance required -> 0.85. Personal NG plea given present ~0.74 (Ntaganda yes, Al Hassan declined; silence/counsel/jurisdiction-refusal risk). 0.91x0.63=0.57",
         "searches": 0,
-        "at": "2026-11-28T19:16:13+01:00",
+        "at": "2026-11-28T21:20:25+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.5,
-        "reason": "Opening held ~0.93; present ~0.78 (attendance required, but waived 3 of 5 earlier hearings, age 81); pleads himself if present ~0.7. Signals add only an opinion column; no earlier figures in this case; unchanged.",
-        "p_held": 0.93,
-        "p_if_held": 0.54
+        "p": 0.57,
+        "reason": "Held 0.91 (slip 0.087). Present ~0.85 (class 0.92 less 1 logit for waivers, age 81, cognitive filing; attendance required). Personal NG plea if present ~0.74 (Ntaganda yes, Al Hassan declined; silence/counsel risk). 0.91x0.63=0.57. Signals: no matching market or model, no earlier figures in this case; unchanged.",
+        "p_held": 0.91,
+        "p_if_held": 0.63,
+        "rounds": [
+         {
+          "p": 0.5,
+          "at": "2026-11-28T19:16:13+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-11-28T19:14:26+01:00",
+        "at_blind": "2026-11-28T21:19:30+01:00",
         "inputs_blind": [
          "own-research",
          "dossier"
         ],
-        "p_blind": 0.5,
-        "reason_blind": "Opening 10:00, fit ruling 8 Oct, daily attendance required; attended Sept hearing silently, waived others. Held ~0.92, present ~0.82, pleads himself ~0.67 (most ICC accused answer, but silence/counsel/refusal plausible).",
-        "p_own": 0.5,
-        "searches": 10,
-        "at": "2026-11-28T19:16:37+01:00",
+        "p_blind": 0.46,
+        "reason_blind": "Opens on time ~0.91 (slip 0.087, no signs); present ~0.85 (attendance ordered, attended Sep/Oct, but 81 and waived often); personally says not guilty given present ~0.6: silent at all hearings, 25 Nov filing pushes limited understanding, Al Hassan declined to plead. 0.91*0.85*0.6=0.46.",
+        "p_own": 0.58,
+        "searches": 4,
+        "at": "2026-11-28T21:20:33+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "p": 0.5,
-        "reason": "Held ~0.92, present ~0.82 (attendance required, mixed record), pleads himself ~0.67. Signals hold no matching market and no earlier figures; unchanged."
+        "p": 0.46,
+        "reason": "Signals add nothing: no matching market, no models, no earlier figures in this case. Keep blind chain: opens ~0.91, present ~0.85, personally pleads not guilty given present ~0.6 (silent at all hearings, 25 Nov filing stresses limited understanding, Al Hassan declined to plead).",
+        "rounds": [
+         {
+          "p": 0.5,
+          "at": "2026-11-28T19:16:37+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-11-28T19:13:45+01:00",
+        "at_blind": "2026-11-28T21:18:56+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.45,
-        "reason_blind": "Three hurdles: opens (slip 0.087, slightly trimmed after 26 Nov orders); he sits in court (waived several hearings, 81, frail; attendance now required, ~0.75); answers plea himself, not counsel, silence or defiant speech (~0.65; most ICC accused plead in person).",
+        "p_blind": 0.42,
+        "reason_blind": "Three gates. Held 0.90 (slip 0.087; 25 Nov defence filing on cognition not yet ruled on). Present given held 0.75: attendance ordered, came 16 Sep and 13 Oct, but waived 2 Nov and confirmation, medical exit open. Says not guilty himself given present 0.63: ICC norm (Ntaganda) vs Al Hassan no plea, counsel answering, silence or off-script reply. 0.90x0.75x0.63=0.42.",
         "searches": 0,
-        "at": "2026-11-28T19:17:00+01:00",
+        "at": "2026-11-28T21:20:42+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.45,
-        "reason": "No matching market, no earlier figures: blind stands. Three hurdles: opens (slip trimmed after 26 Nov orders); present (waived several hearings, 81, attendance now required, ~0.75); answers plea himself rather than counsel, silence or defiant speech (~0.65).",
-        "p_held": 0.93,
-        "p_if_held": 0.48
+        "p": 0.42,
+        "reason": "Unchanged: signals hold no matching market, bookmaker or model, and the case record has no earlier figures. Held 0.90 (slip 0.087, 25 Nov cognition filing unruled). Present 0.75: ordered, came 16 Sep and 13 Oct, waived 2 Nov. Says not guilty himself 0.63: ICC norm vs Al Hassan no plea, counsel answering, silence. Product 0.42.",
+        "p_held": 0.9,
+        "p_if_held": 0.47,
+        "rounds": [
+         {
+          "p": 0.45,
+          "at": "2026-11-28T19:17:00+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
         "searches": 0,
-        "at": "2026-11-28T19:14:09+01:00",
+        "at": "2026-11-28T21:18:54+01:00",
         "inputs": [
          "dossier",
          "signals",
          "reference-data"
         ],
-        "p": 0.55,
-        "reason": "0.913 x 0.80 x 0.75 = 0.55. Attendance mandated from 30 Nov; he maintains innocence; risks are waiver, silence or counsel answering. Markets only on eventual conviction, no match; no earlier figures.",
+        "p": 0.52,
+        "reason": "No matching market (signals: none). Chain: opens on day 0.95 (slip 0.087 cut; allocations set 26 Nov) x present at plea 0.80 (attendance required, attended 2 of last 3; 25 Nov cognitive filing) x says not guilty himself 0.68 (silent in Sept; Al Hassan no-plea precedent). No case record or earlier figures.",
         "blind": "none (anchor works from the signals)",
         "anchor": {
-         "kind": "model",
-         "detail": "Chain: P(held) 0.913 (slip.mjs other-scheduled) x P(present) 0.80 (reference class scheduled-appearance 0.92, cut for repeated waivers, age 81, but Chamber requires daily attendance) x P(pleads himself | present) 0.75."
-        }
+         "kind": "reference-class rate",
+         "detail": "P(held)=1-0.087 slip rate adjusted up to 0.95; x P(present|held)=0.80 (wider class 0.92 cut for repeated waivers, age 81); x P(own NG plea|present)=0.68; 0.95*0.80*0.68=0.517 -> 0.52"
+        },
+        "rounds": [
+         {
+          "p": 0.55,
+          "at": "2026-11-28T19:14:09+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-11-28T19:13:38+01:00",
+        "at_blind": "2026-11-28T21:18:59+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.5,
-        "reason_blind": "Trial opening fixed by ICC since May; other-scheduled slip ~9% plus risk he waives attendance, fitness issues, or answers via counsel; he likely pleads not guilty himself if present. Little own evidence.",
-        "searches": 5,
-        "at": "2026-11-28T19:17:15+01:00",
+        "p_blind": 0.82,
+        "reason_blind": "ICC confirmed opening 30 Nov 10:00, plea first; Chamber requires daily attendance, Duterte attended prior conferences. Risks: slip ~9% (other-scheduled), health at 81, refusal/plea via counsel/jurisdiction stance, ~4% each. ~0.82.",
+        "p_own": 0.82,
+        "searches": 2,
+        "at": "2026-11-28T21:23:17+01:00",
         "inputs": [
          "own-research",
          "reference-data",
-         "signals"
+         "signals",
+         "union-of-facts"
         ],
-        "p": 0.5,
-        "reason": "No market; a commentator expects a not-guilty plea; risk is attendance or fitness waiver and slip. No earlier figures; unchanged."
+        "p": 0.75,
+        "reason": "Union adds: waiver history, did not speak on 16 Sept, defence 25 Nov filing says cognitive impairment may limit his ability to answer the Court. Panel found him fit and attendance is required, but silence or plea via counsel is a real NO path. Lowered from 0.82.",
+        "rounds": [
+         {
+          "p": 0.5,
+          "at": "2026-11-28T19:17:15+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         },
+         {
+          "p": 0.82,
+          "at": "2026-11-28T21:20:47+01:00",
+          "reason": "evening check, first final estimate, before the union of facts (the outsider had not found the facts the others held)"
+         }
+        ]
        }
       ],
-      "missing": [],
+      "missing": [
+       {
+        "step": "research",
+        "why": "Evening check 28 Nov: the ICC's November 2026 Q&A on the trial (https://www.icc-cpi.int/sites/default/files/2026-11/2026-11-duterte-qa-eng.pdf) could not be read (read.mjs does not open PDFs); it may say how the plea is taken. Left to the morning run."
+       }
+      ],
       "combination": {
        "method": "calibrated",
        "weights": {
@@ -890,15 +937,18 @@
        },
        "version": "2026-11-28"
       },
-      "spread": 0.1,
-      "combined": 0.5,
-      "calibrated": 0.547,
+      "spread": 0.33,
+      "combined": 0.549,
+      "calibrated": 0.61,
       "decomposition": {
-       "p_held": 0.93,
-       "p_if_held": 0.591,
+       "p_held": 0.905,
+       "p_if_held": 0.674,
        "p_if_not_held": 0
       },
-      "disagreement": null,
+      "disagreement": {
+       "cause": "inputs",
+       "note": "Evening check 28 Nov: after the rerun on the added facts the spread was 40 points. The outsider (no dossier) had not found Duterte's waiver record, his silence on 16 Sept or the defence filing of 25 Nov and put 82%; it was given the union of facts without anyone's numbers and reran once (75%; first figure in its rounds). The remaining spread of 33 points is a genuine difference in judgement on whether a required attendance and the ICC norm outweigh the waiver record and the cognition filing; the targeted research found no fact that settles it, so the evidence is mixed."
+      },
       "shadow": {
        "sequential": {
         "model": "claude-opus-5-5",
@@ -951,9 +1001,54 @@
          "trace": "data/dossiers/2026-12-01/icc-duterte-1.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-11-28T21:26:17+01:00",
+       "providers": [
+        "openai",
+        "xai",
+        "google"
+       ],
+       "facts_listed": 20,
+       "leads_distinct": 13,
+       "already_in_dossier": 6,
+       "facts_confirmed": 7,
+       "added": [
+        "https://www.abs-cbn.com/news/nation/2026/11/26/-cognitive-impairment-hinders-duterte-ability-to-join-icc-trial-defense-1732",
+        "https://www.abs-cbn.com/news/nation/2026/11/27/duterte-at-icc-schedule-of-trial-2228",
+        "https://www.thestar.com.my/news/world/2026/11/27/explainer-rodrigo-duterte039s-icc-trial-what-to-know",
+        "https://www.philstar.com/banat/balita/2026/11/03/2567484/icc-requires-duterte-attend-trial-proper/amp",
+        "https://www.icc-cpi.int/news/situation-philippines-rodrigo-roa-duterte-fit-stand-trial",
+        "https://www.icc-cpi.int/news/al-hassan-trial-opens-international-criminal-court",
+        "https://www.icc-cpi.int/news/ntaganda-trial-opens-international-criminal-court"
+       ],
+       "reforecast": true,
+       "before": 0.5,
+       "material": [
+        "Duterte's defence, in a pre-trial filing dated 25 November 2026, told the ICC that his cognitive impairment makes his ability to participate 'extremely limited', that his ability to contribute to his defence is 'virtually non-existent', that his understanding of the charges 'remains superficial', and cited a neurologist saying his ability to 'answer the Court' may be reduced."
+       ],
+       "after": 0.549,
+       "published": {
+        "before": 0.55,
+        "after": 0.61
+       }
+      },
+      "research": {
+       "at": "2026-11-28T21:24:43+01:00",
+       "question": "Is there any dated report from 25-28 Nov 2026 of (a) the Chamber ruling on or responding to the defence's 25 Nov cognitive-impairment filing (adjustment, excusal, or order on how the plea will be taken); (b) the defence, the Duterte family or spokespeople saying whether he will be in the courtroom on Monday and whether he will enter the plea himself or through counsel; (c) the ICC spokesperson or Registry saying how the plea will be taken?",
+       "finding": "No report found of a Chamber ruling or response to the 25 Nov filing; Asia Daily (27 Nov) repeats that the Chamber had not yet ruled, as ABS-CBN reported on 27 Nov (already in the dossier). No statement was found from Haynes, the family or spokespeople on whether Duterte will be in court Monday or who will answer the plea; Sara Duterte's 27 Nov remarks (via PiQ Markets) were about the fairness of the trial, not his attendance or the plea. Philstar (26 Nov) restates that he 'has been ordered to attend the trial in person every day'. Global1.news (28 Nov) writes that he 'will step into the courtroom ... to enter his plea', but it is a generic explainer with no named source and adds nothing on how the plea will be taken. An ICC Q&A PDF dated November 2026 (icc-cpi.int/sites/default/files/2026-11/2026-11-duterte-qa-eng.pdf) showed up in search, but the reader could not open it (PDF) and downloading it was not permitted, so I do not know what it says. It is the one unread lead on (c).",
+       "decisive": false,
+       "searches": 6,
+       "sources": [
+        "https://www.philstar.com/headlines/2026/11/26/2572788/999-filipinos-unharmed-duterte-camp-previews-icc-defense-ahead-trial",
+        "https://asiadaily.org/news/20858/",
+        "https://global1.news/duterte-to-enter-plea-on-first-day-of-trial",
+        "https://piqmarkets.com/story/sara-duterte-says-she-does-not-expect-fair-icc-trial-for-her-father",
+        "https://www.icc-cpi.int/sites/default/files/2026-11/2026-11-duterte-qa-eng.pdf"
+       ]
       }
      },
-     "probability": 0.55
+     "probability": 0.61
     }
    ],
    "rank": 2
@@ -1275,101 +1370,137 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-11-28T19:14:01+01:00",
+        "at_blind": "2026-11-28T21:18:54+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.58,
-        "reason_blind": "Own daily record 20/30 (0.67), 9/14 last two weeks, Mondays 3/4. Moved down for the lull since 26 Nov (27-28 Nov empty so far) and late-report/attribution risk; escalation context and no ceasefire keep it above half.",
+        "p_blind": 0.56,
+        "reason_blind": "Own daily record 20/30=0.67 (n=30; 14d 9/14). Logit 0.71. Lull: 27-28 Nov empty in area, first empty pair since 14-15 Nov (-0.3). Resolution read ~07:00 GST 1 Dec, before typical late reports that fed the record (-0.15). Iranian navy vow to break blockade, 17 tankers struck in Nov (+0.0 net, already in rate). ~0.26 logit -> 0.56.",
         "searches": 0,
-        "at": "2026-11-28T19:16:13+01:00",
+        "at": "2026-11-28T21:20:52+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.6,
-        "reason": "Own daily record 20/30 (0.67), 9/14 recent, cut for lull since 26 Nov. Our earlier figures ran ~6 points below outcomes (same question 5/6 yes), so nudged up 2 points; Red Zone 80-95% weekly view and no de-escalation priced support it."
+        "p": 0.56,
+        "reason": "Own daily record 20/30=0.67, logit 0.71; lull 27-28 Nov empty in area (-0.3); resolution read soon after window, before late reports (-0.15) -> 0.56. No market matches (UKMTO ladder counts all regions/notices); earlier figures n=3 resolved, too few to recalibrate, so unchanged.",
+        "rounds": [
+         {
+          "p": 0.6,
+          "at": "2026-11-28T19:16:13+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-11-28T19:14:26+01:00",
+        "at_blind": "2026-11-28T21:19:41+01:00",
         "inputs_blind": [
          "own-research",
          "dossier"
         ],
-        "p_blind": 0.58,
-        "reason_blind": "Own record 20/30 and 9/14 days with qualifying UKMTO/JMIC incidents; Mondays 3/4; but lull since 26 Nov (27-28 Nov empty so far) and US interdictions excluded. Slightly below base.",
-        "p_own": 0.62,
-        "searches": 10,
-        "at": "2026-11-28T19:16:37+01:00",
+        "p_blind": 0.56,
+        "reason_blind": "Own research: near-daily UKMTO-reported Hormuz strikes in Nov (17 tankers 1-26 Nov, triple hit 22/23 Nov, 26 Nov projectile), no ceasefire found -> p_own 0.66. Dossier: 20/30 days (0.67), 9/14, Mondays 3/4, but 27-28 Nov both empty (first 2-day lull since 14-15 Nov), US interdictions excluded, late-report risk -> 0.56.",
+        "p_own": 0.66,
+        "searches": 4,
+        "at": "2026-11-28T21:21:06+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "p": 0.59,
-        "reason": "Daily record 20/30, 9/14, Mondays 3/4; lull since 26 Nov. Our earlier figures (~60-65%) ran 6 points under outcomes, a small nudge up offset by the lull; no matching market."
+        "p": 0.57,
+        "reason": "Base 20/30 days (0.67), no ceasefire or end of blockade priced (0.9% by 30 Nov), Iran vows to break blockade; offset by 27-28 Nov lull and late-report risk. No matching market; earlier figures (n=3, 2/3 right, 27 Nov likely NO) too few to shift, so only +1pt from 0.56.",
+        "rounds": [
+         {
+          "p": 0.59,
+          "at": "2026-11-28T19:16:37+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-11-28T19:13:45+01:00",
+        "at_blind": "2026-11-28T21:18:55+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.6,
-        "reason_blind": "Own daily record 20/30 and 9/14, Mondays 3/4. Against: lull since 26 Nov (27-28 Nov empty so far), strict exclusion of US interdictions and unconfirmed IRGC mine claims, late-report risk. Threat still SEVERE, 17 tankers hit in November.",
+        "p_blind": 0.58,
+        "reason_blind": "Own record 20/30 (0.67), 9/14 last 14 days. Case for NO: 27 and 28 Nov both empty (first quiet pair since 14-15 Nov, traffic down to 32/day), record includes late-filled days (22 Nov posted 2 days late) that a 1 Dec 07:00 GST read would miss, strict criterion (bare/military notices, IRGC claims excluded). Iran navy threat argues up. Net 0.58.",
         "searches": 0,
-        "at": "2026-11-28T19:17:00+01:00",
+        "at": "2026-11-28T21:21:16+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.61,
-        "reason": "Own record 20/30, 9/14; no matching market. Earlier figures ran 6 points under outcomes on 3 resolved, too few to move more than a point. Against: lull since 26 Nov, 27 Nov looks NO, strict exclusions, late reports. No de-escalation priced."
+        "p": 0.58,
+        "reason": "No market matches; unchanged. Own record 20/30 (0.67), 9/14, but 27-28 Nov both empty, late-posted reports can miss the 1 Dec read, strict criterion. Case record: earlier figures averaged 60-66% with 2 of 3 right, and 28/29 Nov now look NO, so I take no upward correction from the '6 points more yes' note. Red Zone 80-95% by 4 Dec fits a modest daily rate.",
+        "rounds": [
+         {
+          "p": 0.61,
+          "at": "2026-11-28T19:17:00+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
         "searches": 0,
-        "at": "2026-11-28T19:14:09+01:00",
+        "at": "2026-11-28T21:19:02+01:00",
         "inputs": [
          "dossier",
          "signals",
          "reference-data"
         ],
-        "p": 0.57,
-        "reason": "Start 0.64; lull since 26 Nov (27-28 Nov empty so far) and late-report risk pull down; no de-escalation priced (blockade end 0.009). Earlier figures ran ~6 pts under outcomes, so modest cut only.",
+        "p": 0.58,
+        "reason": "No market matches (UKMTO notice ladder counts all regions, closes 29 Nov). Anchor: own 30-day record 20/30, Laplace 0.66. Minus ~0.25 logit for lull (27-28 Nov empty, last hit 26 Nov) and ~0.15 for late reports missing the 1 Dec read; Iranian navy threats keep risk up. Earlier figures: 2/3 right, slight yes bias, n too small to shift.",
         "blind": "none (anchor works from the signals)",
         "anchor": {
          "kind": "reference-class rate",
-         "detail": "Own daily record gulf-daily-merchant-incident 9/14 = 0.64 (14-27 Nov), 20/30 = 0.67; Polymarket UKMTO-notices ladder and Hormuz/blockade markets do not match the one-day window."
-        }
+         "detail": "gulf-daily-merchant-incident 29 Oct-27 Nov: 20/30; (20+1)/(30+2)=0.656, logit 0.65; -0.25 lull, -0.15 late-report/resolution timing -> logit 0.25 -> 0.56; Monday 3/4 and 5/7 last week nudge to 0.58"
+        },
+        "rounds": [
+         {
+          "p": 0.57,
+          "at": "2026-11-28T19:14:09+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-11-28T19:13:38+01:00",
+        "at_blind": "2026-11-28T21:18:57+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.5,
-        "reason_blind": "No reliable own evidence on current incident tempo under the blockade; broad criterion (any projectile, boarding, Iranian seizure in wide area) but excludes US interdictions. Roughly even.",
-        "searches": 5,
-        "at": "2026-11-28T19:17:15+01:00",
+        "p_blind": 0.68,
+        "reason_blind": "Active Iran-war Hormuz crisis: UKMTO warnings 216-26 by 21 Nov, attacks/mine hits near Khasab 17-22 Nov, Iran restricting transit. Claim file cites own 14-day record 0.67 per day (20/30). Strict exclusions (blockade, Gulf of Aden) trim slightly; delayed reports help.",
+        "p_own": 0.68,
+        "searches": 3,
+        "at": "2026-11-28T21:21:23+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "p": 0.65,
-        "reason": "Our earlier figures on this question averaged 66% yes and it happened 5 of 6 times; outcomes ran 6 points more often yes than stated. Analysts see 80-95% for a strike within a week. Raised from 0.50."
+        "p": 0.63,
+        "reason": "Case record: past same-question 5 of 6 yes, but 27 and 28 Nov look NO, and no market matches or prices de-escalation (blockade end 0.9%). Slight cut from 0.68 for the recent quiet days; crisis tempo still high.",
+        "rounds": [
+         {
+          "p": 0.65,
+          "at": "2026-11-28T19:17:15+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        }
       ],
       "missing": [],
@@ -1388,9 +1519,9 @@
        },
        "version": "2026-11-28"
       },
-      "spread": 0.08,
-      "combined": 0.604,
-      "calibrated": 0.68,
+      "spread": 0.07,
+      "combined": 0.584,
+      "calibrated": 0.655,
       "disagreement": null,
       "shadow": {
        "sequential": {
@@ -1444,9 +1575,38 @@
          "trace": "data/dossiers/2026-12-01/gulf-ukmto-1.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-11-28T21:26:17+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 19,
+       "leads_distinct": 19,
+       "already_in_dossier": 13,
+       "facts_confirmed": 5,
+       "added": [
+        "https://x.com/UK_MTO",
+        "https://www.khaleejtimes.com/world/mena/is-strait-of-hormuz-open-today-ships-still-crossing-as-tanker-attacks-disrupt-traffic",
+        "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade",
+        "https://gcaptain.com/hormuz-tanker-traffic-rises-this-month-even-as-attacks-increase/",
+        "https://dosadinews.net/hormuz-the-iranian-army-says-it-shot-down-an-enemy-reconnaissance-drone/"
+       ],
+       "reforecast": true,
+       "before": 0.604,
+       "material": [
+        "As of 20:13Z on 28 Nov (00:13 GST 29 Nov), UKMTO's X account showed no product newer than Warning 225-26 Update 001 (Gulf of Aden hijack), so no UKMTO notice for an incident in the claim area was posted during Gulf day Sat 28 Nov; the latest numbered products remain 224-26 (military-forces advisory) and 225-26."
+       ],
+       "after": 0.584,
+       "published": {
+        "before": 0.68,
+        "after": 0.66
+       }
       }
      },
-     "probability": 0.68
+     "probability": 0.66
     }
    ],
    "rank": 4
@@ -1783,105 +1943,147 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-11-28T19:14:01+01:00",
+        "at_blind": "2026-11-28T21:18:56+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.54,
-        "reason_blind": "Statutory end-November deadline and set press conference. Hint: final at or below proposal 2/3 electricity, 4/5 with gas. POZE downward driver gone, wholesale loss costs and distributor comments push up; ERÚ said 'should not exceed 3%'. Near coin flip, slight YES.",
+        "p_blind": 0.65,
+        "reason_blind": "No class >=10; hint n=5 4/5 finals <=proposal (Laplace 0.71), elec n=3 2/3. Slip 0.087 cut to 0.04 by dated invitation + statutory Nov deadline. If held: ties count, unrounded 2.795% gives small cushion; minus: POZE downside gone, wholesale-driven loss costs, distributor claims; chair aims low. 0.96x0.68=0.65",
         "searches": 0,
-        "at": "2026-11-28T19:16:13+01:00",
+        "at": "2026-11-28T21:21:28+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.54,
-        "reason": "Statutory deadline, press conference set. Final at or below proposal 2/3 (4/5 with gas); POZE downward driver gone, wholesale and distributor pressure up. No market; earlier figures were on supplier prices, not relevant; unchanged.",
-        "p_held": 0.98,
-        "p_if_held": 0.55
+        "p": 0.65,
+        "reason": "Hint n=5 4/5 finals <=proposal (Laplace 0.71); slip 0.087 cut to 0.04 by dated invitation + statutory deadline. If held: ties count, 2.795% cushion; minus POZE downside gone, wholesale loss costs, distributor claims. 0.96x0.68=0.65. Signals: no market; earlier figures were on supplier price lists, a different question, so no change.",
+        "p_held": 0.96,
+        "p_if_held": 0.68,
+        "rounds": [
+         {
+          "p": 0.54,
+          "at": "2026-11-28T19:16:13+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-11-28T19:14:26+01:00",
+        "at_blind": "2026-11-28T21:19:35+01:00",
         "inputs_blind": [
          "own-research",
          "dossier"
         ],
-        "p_blind": 0.52,
-        "reason_blind": "Press conference 30 Nov 10:00, statutory deadline, held ~0.97. Final at or below proposal 2 of 3 years, but POZE downside driver gone and Gulf-driven loss costs plus distributor comments push up; proposal said under 3%. Near even.",
-        "p_own": 0.5,
-        "searches": 10,
-        "at": "2026-11-28T19:16:37+01:00",
+        "p_blind": 0.6,
+        "reason_blind": "Draft +2.8% (unrounded 2.795%); presser set Mon 30 Nov, statutory deadline, slip ~4%. Finals at/below draft 2 of 3 yrs; POZE downside lever gone (state pays). Upside risk: loss costs after Gulf price spike, distributor comments; +2.85% rounds NO. Political push to keep low. 0.96 x ~0.63.",
+        "p_own": 0.62,
+        "searches": 4,
+        "at": "2026-11-28T21:21:40+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "p": 0.52,
-        "reason": "Held ~0.97; final at or below proposal 2 of 3 years, but POZE driver gone and wholesale/distributor pressure up. Earlier figures were on supplier prices, not informative; no market."
+        "p": 0.6,
+        "reason": "Draft +2.8% (unrounded 2.795%); presser Mon 30 Nov, statutory deadline, slip ~4%. Finals at/below draft 2 of 3 yrs; POZE lever gone. Upside risk from loss costs after Gulf spike, distributor comments; >=2.85% is NO. No markets; earlier case figures were about supplier price lists, a different question, so no change.",
+        "rounds": [
+         {
+          "p": 0.52,
+          "at": "2026-11-28T19:16:37+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-11-28T19:13:45+01:00",
+        "at_blind": "2026-11-28T21:18:55+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.48,
-        "reason_blind": "Final at or below proposal 2 of 3 years (n=3 hint, 4/5 with gas). Against: POZE downward driver gone, Gulf-driven loss costs up, distributor comments, +2.9 is NO. For: ERÚ said under 3%, usual savings. Dated invitation, statutory deadline.",
+        "p_blind": 0.6,
+        "reason_blind": "Case for NO: draft is 2.795% unrounded, so only +0.06pt of drift gives 2.9; POZE cut that lowered 2026 is gone; wholesale-driven loss costs and distributor comments push up (2025: +1pt). Against: 2/3 years (4/5 with gas) final at or below draft, chair wants minimum rise, political pressure. Held 0.97 (statutory deadline, dated invite) x 0.62.",
         "searches": 0,
-        "at": "2026-11-28T19:17:00+01:00",
+        "at": "2026-11-28T21:21:51+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.48,
-        "reason": "No market; earlier figures concern supplier price lists, nothing taken. Final at or below proposal 2 of 3 years (hint). Against: POZE driver gone, loss costs up, distributor comments, +2.9 is NO. For: ERÚ said under 3%. Dated invitation, statutory deadline.",
-        "p_held": 0.96,
-        "p_if_held": 0.5
+        "p": 0.6,
+        "reason": "Unchanged from blind: no market or model matches; earlier figures in the case record concern suppliers' price lists, a different question, so I take nothing from them. Draft 2.795% leaves only +0.06pt headroom, POZE cut gone, loss costs and distributor comments push up; but 2/3 years (4/5 with gas) final at or below draft. Held 0.97 x 0.62.",
+        "p_held": 0.97,
+        "p_if_held": 0.62,
+        "rounds": [
+         {
+          "p": 0.48,
+          "at": "2026-11-28T19:17:00+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
-        "searches": 0,
-        "at": "2026-11-28T19:14:09+01:00",
+        "searches": 1,
+        "at": "2026-11-28T21:19:46+01:00",
         "inputs": [
          "dossier",
          "signals",
          "reference-data"
         ],
-        "p": 0.55,
-        "reason": "Model ~0.50 at threshold; hint 4/5 finals at or below proposals lifts it, offset by POZE no longer a downward driver and higher wholesale loss costs. Statutory deadline makes slip small. Earlier figures were a different question.",
+        "p": 0.47,
+        "reason": "No market matches. Model: final ~ N(2.9, 1.0) vs cut 2.85 (proposal unrounded 2.795%) -> P(<=)=0.48; mild upward drift from wholesale-driven loss costs and distributor comments, POZE downside gone; x~0.97 held (statutory Nov deadline, dated invitation). Earlier case figures were on supplier prices, not this question.",
         "blind": "none (anchor works from the signals)",
         "anchor": {
          "kind": "model",
-         "detail": "models.mjs release 2.85 2.85 0.8 = 0.50 (final centred on +2.8% proposal, proposal-to-final sd ~0.8 pt, rounding threshold 2.85); x P(held) ~0.97 (statutory end-November deadline, dated press conference)."
-        }
+         "detail": "models.mjs release 2.9 2.85 1.0 -> 0.52 above, so 0.48 at or below; x0.97 held (slip 0.087 discounted for statutory deadline) = 0.47"
+        },
+        "rounds": [
+         {
+          "p": 0.55,
+          "at": "2026-11-28T19:14:09+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-11-28T19:13:38+01:00",
+        "at_blind": "2026-11-28T21:19:04+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.62,
-        "reason_blind": "Final decisions normally match or slightly undercut the proposed average; risk is timing (2021 release came 1 Dec) and slip ~9%; figure at or below 2.8% likely ~85% if published.",
-        "searches": 5,
-        "at": "2026-11-28T19:17:15+01:00",
+        "p_blind": 0.8,
+        "reason_blind": "ERÚ must issue finals by 30 Nov (slip class ~9%); proposal +2.8% (27 Oct). Finals were below proposal in 2024 and 2026, ~1pt above in 2025. No news of changes found; wording risk (NN vs households) small. 0.91 held x ~0.88 at-or-below.",
+        "p_own": 0.8,
+        "searches": 2,
+        "at": "2026-11-28T21:23:25+01:00",
         "inputs": [
          "own-research",
          "reference-data",
-         "signals"
+         "signals",
+         "union-of-facts"
         ],
-        "p": 0.62,
-        "reason": "No market; earlier figures were on supplier price lists, not ERÚ, so I take nothing from them. Unchanged."
+        "p": 0.5,
+        "reason": "Draft is +2.795% unrounded, so only ~+0.05pt of upward drift flips to NO. POZE lever that cut 2026 is gone; loss costs and distributor pressure push up, chair wants low. Held ~0.93; at-or-below 2.8 ~0.55.",
+        "rounds": [
+         {
+          "p": 0.62,
+          "at": "2026-11-28T19:17:15+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         },
+         {
+          "p": 0.8,
+          "at": "2026-11-28T21:21:56+01:00",
+          "reason": "evening check, first final estimate, before the union of facts (the outsider had not found the facts the others held)"
+         }
+        ]
        }
       ],
       "missing": [],
@@ -1900,15 +2102,18 @@
        },
        "version": "2026-11-28"
       },
-      "spread": 0.14,
-      "combined": 0.542,
-      "calibrated": 0.602,
+      "spread": 0.18,
+      "combined": 0.565,
+      "calibrated": 0.631,
       "decomposition": {
-       "p_held": 0.972,
-       "p_if_held": 0.617,
+       "p_held": 0.965,
+       "p_if_held": 0.653,
        "p_if_not_held": 0
       },
-      "disagreement": null,
+      "disagreement": {
+       "cause": "inputs",
+       "note": "Evening check 28 Nov: after the rerun on the added facts the spread was 33 points. The outsider (no dossier) did not have the unrounded draft figure (+2.795%) or the loss of the POZE lever and put 80%; it was given the union of facts without anyone's numbers and reran once (50%; first figure in its rounds). The final spread is 18 points; the targeted research found no fact that settles it."
+      },
       "shadow": {
        "sequential": {
         "model": "claude-opus-5-5",
@@ -1961,9 +2166,57 @@
          "trace": "data/dossiers/2026-12-01/cz-eru-1.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-11-28T21:26:17+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 19,
+       "leads_distinct": 15,
+       "already_in_dossier": 9,
+       "facts_confirmed": 5,
+       "added": [
+        "https://porovnanienergii.cz/poradna/ceny-energii-2027-co-se-meni",
+        "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-vlada-chysta-pri-dalsim-zdrazovani-energii-zastropovani-jejich-cen-319986",
+        "https://www.seznamzpravy.cz/clanek/ekonomika-vlada-schvalila-upravu-pro-regulaci-cen-elektriny-a-zastropovani-prijmu-vyrobcu-320088",
+        "https://eru.gov.cz/inovace-tarifni-struktury-na-hladinach-vn-vvn-na-zmenu-smlouvy-o-pripojeni-zbyvaji-podnikum-necele",
+        "https://eru.gov.cz/eru-vydal-sest-novych-cenovych-vymeru-na-rok-2027"
+       ],
+       "reforecast": true,
+       "before": 0.542,
+       "material": [
+        "A price-comparison site's table of ERÚ's 27 Oct 2026 draft gives the average total regulated electricity price at low voltage as 2,791.46 CZK/MWh incl. 21% VAT in 2026 and 2,869.49 in 2027 (i.e. 2,306.99 -> 2,371.48 CZK/MWh excl. VAT), an unrounded rise of 2.795% shown as +2.8%; components: distribution 2,542.26 -> 2,665.94 (+4.9%), system services 198.73 -> 146.94 (-26.1%), POZE 0 -> 0, non-network infrastructure 50.46 -> 56.60 (+12.2%)."
+       ],
+       "after": 0.565,
+       "published": {
+        "before": 0.6,
+        "after": 0.63
+       }
+      },
+      "research": {
+       "at": "2026-11-28T21:25:30+01:00",
+       "question": "Is there any dated report or official text from 11-28 Nov 2026 indicating whether ERU's final 2027 low-voltage regulated electricity change will be above, or at/below, the +2.8% draft (comment settlement, ERU statements, distributor/CEPS revisions, media previews), and what was the exact 2025-price proposal vs final?",
+       "finding": "No dated item from 11-28 Nov 2026 indicating the direction of the final figure was found. ERU's news list (aktuality), front page and public-consultation list (read 2026-11-28T20:24Z) show no settlement of comments (vyporadani pripominek) for the 2027 electricity price decision and no new statement by Sefranek or Kebort on changes since the draft; searches returned only the late-October draft coverage already in the dossier, and nothing from distributors, CEPS or the named outlets previewing Monday. For 2025 prices (autumn 2024) the exact NN/household proposal average was again not found: Seznam Zpravy (5 Nov 2024) gives only 'jednotky procent' and per-tariff examples (CEZ Distribuce D02d +0.16% incl. VAT); the final was +1.4% NN (tzb-info republication of the ERU release). One side note: Ekonomicky denik's report on the 2026 final (28 Nov 2025) said households would pay '2.6 to 3%' more although ERU's headline NN figure that day was +1.1%, showing that media can quote figures that differ from ERU's NN average (relevant to the criterion's wording, not to direction). Nothing found settles the disagreement.",
+       "decisive": false,
+       "searches": 6,
+       "sources": [
+        "https://eru.gov.cz/aktuality",
+        "https://eru.gov.cz/",
+        "https://eru.gov.cz/verejne-konzultacni-procesy",
+        "https://ekonomickydenik.cz/platby-za-site-vzrostou-3-procenta/",
+        "https://ekonomickydenik.cz/regulovane-platby-plyn-vzrostou-eru/",
+        "https://ekonomickydenik.cz/regulovane-ceny-elektriny-zdrazi-pro-domacnosti/",
+        "https://www.seznamzpravy.cz/clanek/ekonomika-finance-spocitano-tolik-muzete-po-novem-roce-platit-za-elektrinu-a-plyn-263769",
+        "https://www.tzb-info.cz/ceny-paliv-a-energii/27806-eru-zverejnil-regulovane-slozky-cen-elektriny-a-plynu-na-rok-2025",
+        "https://www.seznamzpravy.cz/clanek/ekonomika-finance-regulovane-cena-energii-stoupne-urad-vydal-navrh-cen-pro-pristi-rok-290415",
+        "https://www.ceskenoviny.cz/zpravy/2640236"
+       ]
       }
      },
-     "probability": 0.6
+     "probability": 0.63
     }
    ],
    "rank": 6
@@ -2925,6 +3178,27 @@
          "trace": "data/dossiers/2026-12-01/be-budget-1.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-11-28T21:26:17+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 16,
+       "leads_distinct": 11,
+       "already_in_dossier": 7,
+       "facts_confirmed": 4,
+       "added": [
+        "https://www.vrt.be/vrtnws/nl/liveblog/mahdi-roept-rousseau-op-om-maandag-naar-overleg-te-komen-probe~1793247532380/",
+        "https://www.redactie24.be/politiek/wat-de-mogelijkheden-nog-zijn-nu-conner-rousseau-maandag-naar-kernkabinet-weigert-te-gaan-195400",
+        "https://news.belgium.be/nl/toekenning-voorlopige-twaalfden-voor-januari-februari-en-maart-2027",
+        "https://www.rtl.be/actu/belgique/politique/budget-federal-bart-de-wever-remet-les-presidents-de-la-majorite-autour-de-la/2026-11-26/article/807901"
+       ],
+       "reforecast": false,
+       "before": 0.736,
+       "note": "No confirmed fact is material to the outcome; the evening figure stands."
       }
      },
      "probability": 0.83
@@ -3166,6 +3440,26 @@
          "trace": "data/dossiers/2026-12-01/be-vooruit-1.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-11-28T21:26:17+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 15,
+       "leads_distinct": 13,
+       "already_in_dossier": 8,
+       "facts_confirmed": 3,
+       "added": [
+        "https://www.vrt.be/vrtnws/nl/liveblog/mahdi-roept-rousseau-op-om-maandag-naar-overleg-te-komen-probe~1793247532380/",
+        "https://www.sudinfo.be/id1231844/article/2026-11-27/budget-federal-conner-rousseau-menace-de-boycotter-la-reunion-de-lundi-mais",
+        "https://news.belgium.be/nl/toekenning-voorlopige-twaalfden-voor-januari-februari-en-maart-2027"
+       ],
+       "reforecast": false,
+       "before": 0.239,
+       "note": "No confirmed fact is material to the outcome; the evening figure stands."
       }
      },
      "depends": {
@@ -3179,8 +3473,8 @@
      "id": "be-budget-resign-1",
      "kind": "binary",
      "label": "De Wever offers resignation to the King",
-     "text": "Bart De Wever offers his government's resignation to King Philippe by 23:59 on Monday 30 November 2026.",
-     "criterion": "YES if, between 00:00 and 23:59 on Mon 30 Nov 2026 (Europe/Brussels), Prime Minister Bart De Wever tenders (offers) the resignation of his government to King Philippe, as announced by the Royal Palace or the Prime Minister's office or reported by at least one of VRT NWS, De Standaard, Le Soir, RTBF or Belga, whether the King accepts it, refuses it or holds it in abeyance. A threat or announcement that he will resign later, a request for an audience without a resignation, or one party's departure from the coalition without the resignation being offered does not count. NO otherwise.",
+     "text": "Bart De Wever offers his government's resignation to King Philippe on Monday 30 November 2026.",
+     "criterion": "YES if, on Mon 30 Nov 2026 between 00:00 and midnight at the end of that day (Europe/Brussels), Prime Minister Bart De Wever tenders (offers) the resignation of his government to King Philippe, as announced by the Royal Palace or the Prime Minister's office or reported by at least one of VRT NWS, De Standaard, Le Soir, RTBF or Belga, whether the King accepts it, refuses it or holds it in abeyance. An offer made before Monday 30 Nov, or after midnight at the end of it, does not count. If the Royal Palace or the Prime Minister's office states what happened at an audience, that statement decides. If neither says a resignation was offered and the named outlets contradict one another, the claim is YES only if at least two of them report that the resignation was offered and no official denial is reported. A threat or announcement that he will resign later, a request for an audience without a resignation, or one party's departure from the coalition without the resignation being offered does not count. NO otherwise.",
      "resolution_source": "https://www.monarchie.be/en/agenda ; https://www.vrt.be/vrtnws/nl/ ; https://www.lesoir.be/",
      "schedule": "speculative",
      "slip_class": "none",
@@ -3201,8 +3495,8 @@
      },
      "cs": {
       "label": "De Wever nabídne králi demisi",
-      "text": "Bart De Wever do pondělí 30. listopadu 2026 do 23:59 nabídne králi Filipovi demisi své vlády.",
-      "criterion": "ANO, pokud mezi 0:00 a 23:59 v pondělí 30. listopadu 2026 (bruselského času) premiér Bart De Wever podá (nabídne) králi Filipovi demisi své vlády, jak oznámí královský palác nebo premiérův úřad či jak informuje alespoň jedno z médií VRT NWS, De Standaard, Le Soir, RTBF nebo Belga, bez ohledu na to, zda ji král přijme, odmítne nebo ponechá v zásobě. Pohrůžka či ohlášení pozdější demise, žádost o audienci bez podání demise ani odchod jedné strany z koalice bez nabídnuté demise se nepočítají. Jinak NE."
+      "text": "Bart De Wever v pondělí 30. listopadu 2026 nabídne králi Filipovi demisi své vlády.",
+      "criterion": "ANO, pokud v pondělí 30. listopadu 2026 mezi 0:00 a půlnocí na konci tohoto dne (bruselského času) premiér Bart De Wever podá (nabídne) králi Filipovi demisi své vlády, jak oznámí královský palác nebo premiérův úřad či jak informuje alespoň jedno z médií VRT NWS, De Standaard, Le Soir, RTBF nebo Belga, bez ohledu na to, zda ji král přijme, odmítne nebo ponechá v zásobě. Demise nabídnutá před pondělím 30. listopadu nebo až po půlnoci na jeho konci se nepočítá. Pokud královský palác nebo premiérův úřad sdělí, co se na audienci stalo, rozhoduje jejich sdělení. Pokud ani jeden z nich nabídnutí demise neoznámí a uvedená média si odporují, platí ANO jen tehdy, když o nabídnuté demisi informují alespoň dvě z nich a žádné neuvádí oficiální popření. Pohrůžka či ohlášení pozdější demise, žádost o audienci bez podání demise ani odchod jedné strany z koalice bez nabídnuté demise se nepočítají. Jinak NE."
      },
      "forecast": {
       "baseline": {
@@ -3384,7 +3678,18 @@
        ]
       }
      },
-     "probability": 0.07
+     "probability": 0.07,
+     "wording_check": {
+      "at": "2026-11-28T21:26:17+01:00",
+      "flagged_by": [
+       "openai",
+       "google",
+       "xai"
+      ],
+      "changed": true,
+      "was": "YES if, between 00:00 and 23:59 on Mon 30 Nov 2026 (Europe/Brussels), Prime Minister Bart De Wever tenders (offers) the resignation of his government to King Philippe, as announced by the Royal Palace or the Prime Minister's office or reported by at least one of VRT NWS, De Standaard, Le Soir, RTBF or Belga, whether the King accepts it, refuses it or holds it in abeyance. A threat or announcement that he will resign later, a request for an audience without a resignation, or one party's departure from the coalition without the resignation being offered does not count. NO otherwise.",
+      "why": "All three models named real cases the criterion did not settle: an offer in the last minute of Monday (the window ended at 23:59), an offer already on Saturday or Sunday (the claim text said 'by 23:59 on Monday', the criterion only Monday), and an audience after which one outlet reports a resignation while the Palace, the Prime Minister's office or other outlets do not. The claim text now says 'on Monday' as the criterion always did, the window runs to midnight, and official statements decide when reports conflict. What is forecast (an offer of resignation on Monday 30 Nov) is unchanged."
+     }
     }
    ],
    "rank": 9
@@ -3770,105 +4075,141 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-11-28T19:13:57+01:00",
+        "at_blind": "2026-11-28T21:19:01+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.79,
-        "reason_blind": "Release model 7.6 vs 7.35, sd 0.4 gives 0.73; Reuters poll undershot outcome in 10/12 quarters, so shift mean up ~0.15 and widen: ~0.79. ICRA 7.5 and high 8.2% base limit further rise. Slip stats-release 0.002.",
+        "p_blind": 0.78,
+        "reason_blind": "Class beats-threshold 14/12 n=26 (0.54, logit 0.16). Threshold 7.35 effective vs consensus 7.6 (Reuters/Mint/MC; 7.7 ET/Informist/BS): pReleaseAbove sd 0.4 = 0.73, +0.85 logit. Polls undershot 10/12 qtrs: +0.3. Weak farm, high WPI deflator, PMI down offset by IIP/core 8%+. Slip 0.002. ~0.78.",
         "searches": 0,
-        "at": "2026-11-28T19:18:11+01:00",
+        "at": "2026-11-28T21:22:05+01:00",
         "inputs": [
          "dossier",
-         "signals",
-         "reference-data"
+         "reference-data",
+         "signals"
         ],
-        "p": 0.79,
-        "reason": "Release model 7.6 vs 7.35, sd 0.4 gives 0.73; Reuters poll undershot outcome in 10/12 quarters, so shift mean up ~0.15 and widen: ~0.79. ICRA 7.5 and high 8.2% base limit further rise. Slip stats-release 0.002. Signals: no market, no earlier figures; unchanged.",
+        "p": 0.78,
+        "reason": "Class 14/12 n=26 (logit 0.16); threshold 7.35 vs consensus 7.6-7.7, pReleaseAbove sd 0.4 = 0.73 (+0.85); polls undershot 10/12 qtrs (+0.3); weak farm/high WPI vs IIP/core 8%+. Slip 0.002. Signals: no market, only point forecasts already in dossier; no earlier figures in case record. Unchanged 0.78.",
         "p_held": 0.998,
-        "p_if_held": 0.79
+        "p_if_held": 0.78,
+        "rounds": [
+         {
+          "p": 0.79,
+          "at": "2026-11-28T19:18:11+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-11-28T19:14:35+01:00",
+        "at_blind": "2026-11-28T21:19:36+01:00",
         "inputs_blind": [
          "own-research",
          "dossier"
         ],
         "p_blind": 0.76,
-        "reason_blind": "Reuters median 7.6, ET 7.7, ICRA 7.5, BoB 7.4, DEA 7.35, RBI 7.2; threshold 7.4 is 0.5 scale below consensus; poll undershot outcome 10 of 12 quarters. Normal, mean ~7.7, sd ~0.45 gives ~0.76; slip negligible.",
-        "p_own": 0.68,
-        "searches": 8,
-        "at": "2026-11-28T19:18:41+01:00",
+        "reason_blind": "Polls cluster 7.6-7.7 (Reuters 7.6, n=43, 6.6-8.2; ET/Informist/BS 7.7; Mint, Moneycontrol 7.6); need >=7.35. Poll undershot outcome 10/12 qtrs. Assume mean ~7.75, sd ~0.6 -> ~0.75. Strong IIP/core/mfg data offset weak farm and high WPI deflator. Release confirmed by PIB invite; slip 0.002.",
+        "p_own": 0.73,
+        "searches": 3,
+        "at": "2026-11-28T21:22:16+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
         "p": 0.76,
-        "reason": "No market or earlier figures. Reuters 7.6/ET 7.7 medians, threshold 7.4 is 0.5 scale below, poll undershot 10 of 12 quarters; high base (8.2) and weak farm output limit upside. Unchanged 0.76."
+        "reason": "Polls 7.6-7.7 median (Reuters 7.6, 6.6-8.2; ET/Informist/BS 7.7; Mint/Moneycontrol 7.6); need >=7.35. Poll undershot 10/12 qtrs; mean ~7.75, sd ~0.6 -> ~0.75. Strong IIP/core data vs weak farm, high WPI. Release confirmed; slip 0.002. Signals: no market, no earlier figures in case record; no change.",
+        "rounds": [
+         {
+          "p": 0.76,
+          "at": "2026-11-28T19:18:41+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-11-28T19:13:45+01:00",
+        "at_blind": "2026-11-28T21:18:53+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.71,
-        "reason_blind": "Threshold 0.2 below Reuters median 7.6; polls undershot 10/12 quarters. Case for NO: 8.2 base, farm 0.2%, rising inflation lifts deflator (past upside surprises leaned on low deflator), RBI 7.2, FinMin 7.35. Surprise sd about 0.55.",
+        "p_blind": 0.67,
+        "reason_blind": "Case for NO: RBI 7.2, FinMin 7.35, BoB 7.4-7.5, ICRA 7.5; WPI 10.4% deflator drag, monsoon 87% LPA, services PMI 58.7->54.2, capex +2.8%, base 8.1. But 5 polls median 7.6-7.7, polls undershot 10 of 12 quarters. Normal(7.65, sd 0.6) above 7.35 = 0.69; shade for official forecasts. Slip 0.002, presser confirmed.",
         "searches": 0,
-        "at": "2026-11-28T19:20:20+01:00",
+        "at": "2026-11-28T21:22:24+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.71,
-        "reason": "No market. Threshold 0.2 below Reuters median 7.6; polls undershot 10/12 quarters. Against: 8.2 base, farm 0.2%, higher deflator, RBI 7.2, FinMin 7.35; surprise sd about 0.55. No earlier figures in this case; unchanged.",
+        "p": 0.67,
+        "reason": "Signals add nothing: no market, no bookmaker, no earlier figures in the case record. Unchanged: NO case is RBI 7.2, FinMin 7.35, WPI 10.4% deflator drag, weak monsoon, services PMI drop, base 8.1; against it 5 polls median 7.6-7.7 and polls undershot 10 of 12 quarters. Normal(7.65, sd 0.6) above 7.35 = 0.69, shaded. Slip 0.002.",
         "p_held": 0.99,
-        "p_if_held": 0.72
+        "p_if_held": 0.68,
+        "rounds": [
+         {
+          "p": 0.71,
+          "at": "2026-11-28T19:20:20+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
         "searches": 0,
-        "at": "2026-11-28T19:15:10+01:00",
+        "at": "2026-11-28T21:18:55+01:00",
         "inputs": [
          "dossier",
          "signals",
          "reference-data"
         ],
-        "p": 0.75,
-        "reason": "Release model: consensus 7.6, threshold 7.35, sd 0.4 gives 0.73 (0.68 at pooled sd 0.55); ET median 7.7 and polls undershooting in 10 of 12 quarters tilt up, high 8.2% base and weak farm output tilt down. Slip 0.002 negligible. No market.",
+        "p": 0.73,
+        "reason": "No market matches (signals). Model: consensus 7.6 (polls 7.6-7.7), need >=7.35 at 1dp, sd 0.5-0.6 gives 0.65-0.69; nudged up for polls undershooting 10/12 quarters and strong Q2 IIP/core data, tempered by drought farm output and high base; slip 0.2%, date confirmed by PIB invite. No earlier figures in case record.",
         "blind": "none (anchor works from the signals)",
         "anchor": {
          "kind": "model",
-         "detail": "models.mjs release 7.6 7.35 0.4 = 0.734"
-        }
+         "detail": "models.mjs release 7.6 7.35 0.5 = 0.69; release 7.6 7.35 0.64 = 0.65; bias-adjusted release 7.7 7.35 0.6 = 0.72; x (1-0.002 slip) -> ~0.73 after upward-skew adjustment"
+        },
+        "rounds": [
+         {
+          "p": 0.75,
+          "at": "2026-11-28T19:15:10+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-11-28T19:13:26+01:00",
+        "at_blind": "2026-11-28T21:18:58+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.3,
-        "reason_blind": "Q1 FY27 growth ebbed; Q2 FY26 base high (8.2%); no consensus found; 7.4 threshold likely above typical forecasts; slip 0.2%.",
-        "searches": 4,
-        "at": "2026-11-28T19:20:55+01:00",
+        "p_blind": 0.68,
+        "reason_blind": "Mint poll of 14 economists median 7.6% (range 7.2-8.0); others 7.5-7.7; threshold 7.4 means actual >=7.35. Normal(7.55, sd~0.4) gives ~0.68-0.70. Slip rate for stats-release ~0.002, negligible. Weak monsoon is a downside risk.",
+        "p_own": 0.68,
+        "searches": 2,
+        "at": "2026-11-28T21:22:32+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "p": 0.66,
-        "reason": "Consensus 7.6 (Reuters range 6.6-8.2), RBI 7.2, MoF 7.35; threshold 7.4 just under centre; sd ~0.4; slip 0.2%. No earlier figures."
+        "p": 0.74,
+        "reason": "Signals: Reuters median 7.6, ET 7.7, Nasdaq 7.6, ICRA 7.5; RBI 7.2 lower. Normal(7.63, sd 0.4) vs 7.35 cutoff ~0.75. No market; no earlier figures or case record.",
+        "rounds": [
+         {
+          "p": 0.66,
+          "at": "2026-11-28T19:20:55+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        }
       ],
       "missing": [],
@@ -3887,12 +4228,12 @@
        },
        "version": "2026-11-28"
       },
-      "spread": 0.13,
-      "combined": 0.736,
-      "calibrated": 0.827,
+      "spread": 0.11,
+      "combined": 0.738,
+      "calibrated": 0.828,
       "decomposition": {
-       "p_held": 0.996,
-       "p_if_held": 0.834,
+       "p_held": 0.994,
+       "p_if_held": 0.835,
        "p_if_not_held": 0
       },
       "disagreement": null,
@@ -3939,6 +4280,46 @@
          "trace": "data/dossiers/2026-12-01/in-gdp-1.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-11-28T21:26:17+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 22,
+       "leads_distinct": 29,
+       "already_in_dossier": 5,
+       "facts_confirmed": 16,
+       "added": [
+        "https://www.moneycontrol.com/news/business/economy/moneycontrol-poll-gdp-growth-likely-to-ease-to-7-6-in-q2-most-economists-expect-policy-rate-at-6-by-march-2027-14090163.html",
+        "https://www.livemint.com/economy/indias-q2-gdp-growth-to-slow-marginally-to-7-6-shows-mint-poll-11795598155206.html",
+        "https://www.informistmedia.com/MoneyWire/64989/Informist-Poll-India-s-Q2-GDP-growth-may-ease-to-three-quarter-low-of-7-7-37-",
+        "https://www.business-standard.com/economy/news/robust-demand-likely-kept-q2-gdp-growth-resilient-amid-global-uncertainty-126112200828_1.html",
+        "https://www.businesstoday.in/latest/economy/story/indias-gdp-growth-likely-to-stay-above-7-in-q2fy27-despite-headwinds-569788-2026-11-27",
+        "https://money.rediff.com/news/market/india-s-q2-gdp-growth-seen-at-7-6-driven-by-investments-ind-ra/58802320261126",
+        "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63744",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2329475&lang=2&reg=48",
+        "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2339126&lang=1&reg=1",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2340329&lang=1&reg=3",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336328&reg=48&lang=2",
+        "https://www.pib.gov.in/MediaInvitationShare.aspx?InvitationID=159438&lang=1&reg=3",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2304949&lang=1&reg=3"
+       ],
+       "reforecast": true,
+       "before": 0.736,
+       "material": [
+        "A Moneycontrol poll of 22 economists published on 27 Nov 2026 put the median forecast for July–September 2026 real GDP growth at 7.6%, with estimates ranging from 7% to 8% and 18 of the 22 above the RBI's 7.2% projection.",
+        "A Mint poll of 14 economists published on 26 Nov 2026 put the median forecast for Q2 FY2026-27 real GDP growth at 7.6%, with a range of 7.2% to 8%.",
+        "The RBI Governor's statement of 7 Oct 2026 reported the services PMI averaged 54.2 in Q2 2026-27 against 58.7 in Q1 and the manufacturing PMI 53.8 against 54.6, and the MPC raised the repo rate by 25 bps to 5.50%.",
+        "Informist reported on 17 Nov 2026 that IIP growth in July–September 2026 was 7.3%, against 5.4% a year earlier, and that Q2 WPI and CPI inflation were 10.36% and 4.94%; southwest monsoon rainfall was 87% of the long-period average, the lowest in 11 years; Centre's capex growth fell to 2.8% in the quarter (ICRA)."
+       ],
+       "after": 0.738,
+       "published": {
+        "before": 0.83,
+        "after": 0.83
+       }
       }
      },
      "probability": 0.83
