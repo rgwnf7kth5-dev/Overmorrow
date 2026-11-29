@@ -1,0 +1,32 @@
+{
+ "claim": "South Korea's exports in November 2026 rise by at least 90 per cent year on year, according to the trade ministry's preliminary monthly release of 1 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-11-29T19:17:34Z",
+   "ambiguous": true,
+   "scenario": "If the release prints only dollar values and they imply an increase of 89.96%, one reader could round to 90.0% and resolve YES, while another could compare the unrounded result with the 90.0% threshold and resolve NO. The one-decimal rule explicitly refers to the printed rate, not the calculated fallback.",
+   "yes_requires": "MOTIR must publish its preliminary monthly trade release on 1 December 2026 Seoul time, and the release must report November 2026 total exports in US dollars as up at least 90.0% year on year. If only the dollar value is printed, calculate the change using the November 2025 value in the same release, or $61.04 billion if that value is absent.",
+   "decided_by": "MOTIR’s original preliminary monthly trade release and its Seoul-time publication date. Later revisions do not count. No release that day means NO; a published but unreadable release leaves the claim "
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-11-29T19:17:42Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "South Korea's preliminary monthly trade release for November 2026 must be published on December 1, 2026 (Asia/Seoul time) and report a year-on-year change in total US dollar exports of +90.0% or higher.",
+   "decided_by": "The preliminary monthly trade release published by South Korea's Ministry of Trade, Industry and Energy (referred to as MOTIR in the criterion) on December 1, 2026."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-11-29T19:19:53Z",
+   "ambiguous": true,
+   "scenario": "The 1 Dec 2026 release prints only dollar totals, or prints growth at a precision other than one decimal, and the change versus the specified November 2025 base falls strictly between +89.9% and +90.0% (for example +89.95%). One reader rounds to one decimal and resolves YES at +90.0%; another applies the +90.0%/+89.9% cutoffs to the unrounded figure and does not resolve YES.",
+   "yes_requires": "MOTIR's preliminary monthly trade release must appear on 1 December 2026 (Asia/Seoul) and print a year-on-year change in November 2026 total exports, in US dollars, of +90.0% or more at one decimal; if only the dollar value is printed, that value must be at least 90.0% above the November 2025 total in the same release, or above $61.04bn if that base is absent. Later revisions do not count.",
+   "decided_by": "The year-on-year total-export figure (or the dollar values used to compute it) printed in MOTIR's preliminary monthly trade release published on 1 December 2026, Asia/Seoul time."
+  }
+ ]
+}

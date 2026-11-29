@@ -1,0 +1,32 @@
+{
+ "claim": "The ISM Manufacturing PMI for November 2026, published on 1 December, is 54.5 or higher.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-11-29T19:17:23Z",
+   "ambiguous": true,
+   "scenario": "If ISM postpones the report to December 2, one reader would resolve it as Pending under the criterion for a report not released on December 1, while another would resolve it as NO under the rule for an event that does not happen within the window.",
+   "yes_requires": "The November 2026 ISM Manufacturing Report On Business must be released from 10:00 a.m. through 11:59 p.m. New York time on December 1, 2026, and its initially published headline Manufacturing PMI must be 54.5 or higher. Later revisions do not count.",
+   "decided_by": "The original headline PMI published by the Institute for Supply Management or reported by one of the listed outlets: Reuters, Bloomberg, CNBC, MarketWatch, investingLive, or Newsquawk."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-11-29T19:17:27Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The headline Manufacturing PMI for November 2026 in the ISM Manufacturing Report On Business released on December 1, 2026 must be 54.5 or higher.",
+   "decided_by": "The Institute for Supply Management (ISM) or reporting from a major outlet (Reuters, Bloomberg, CNBC, MarketWatch, investingLive, Newsquawk)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-11-29T19:18:18Z",
+   "ambiguous": true,
+   "scenario": "If the report is not released on 1 Dec 2026, the criterion says Pending while the event-window rule says NO, so two careful readers would resolve the same facts differently.",
+   "yes_requires": "The headline Manufacturing PMI for November 2026 in ISM's Manufacturing ISM Report On Business, released on 1 December 2026, is 54.5 or higher as published by ISM or reported by a listed major outlet; later revisions do not count.",
+   "decided_by": "ISM's published report, or a report of that headline figure by Reuters, Bloomberg, CNBC, MarketWatch, investingLive, or Newsquawk."
+  }
+ ]
+}

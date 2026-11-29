@@ -1,0 +1,32 @@
+{
+ "claim": "China's private RatingDog general manufacturing PMI (S&P Global, successor to the Caixin PMI) for November 2026 comes in below October's 52.0.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-11-29T19:17:49Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "S&P Global publishes the November 2026 RatingDog China General Manufacturing PMI on December 1, 2026, Beijing time, and the headline reading in that release is 51.9 or lower to one decimal place.",
+   "decided_by": "The original S&P Global release timestamp and headline reading. A reading of 52.0 or higher, or no release on December 1 Beijing time, means NO. A release published that day but not yet readable remai"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-11-29T19:17:55Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The headline RatingDog China General Manufacturing PMI for November 2026 must be published on December 1, 2026 (Beijing time) with an initial reported value of 51.9 or lower (to one decimal place).",
+   "decided_by": "S&P Global's official release of the RatingDog China General Manufacturing PMI for November 2026."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-11-29T19:19:30Z",
+   "ambiguous": true,
+   "scenario": "The release is timestamped or posted on 1 Dec 2026 Beijing time but the headline number is not readable until 2 Dec. One reader treats pending as temporary and resolves from that number because the release appeared in-window; the other applies the window rule and resolves NO because a readable print did not occur inside 1 Dec Asia/Shanghai.",
+   "yes_requires": "The headline RatingDog China General Manufacturing PMI for November 2026, published by S&P Global on 1 Dec 2026 Beijing time and stated to one decimal, is 51.9 or lower.",
+   "decided_by": "That S&P Global headline RatingDog manufacturing PMI release; NBS, services/composite PMIs, and later revisions do not decide."
+  }
+ ]
+}

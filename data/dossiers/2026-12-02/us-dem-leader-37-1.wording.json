@@ -1,0 +1,32 @@
+{
+ "claim": "In the Senate Democratic leader election on Tuesday 1 December 2026, Chuck Schumer receives at least 37 votes (two-thirds of the 55 voters) on the first ballot.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-11-29T19:15:14Z",
+   "ambiguous": true,
+   "scenario": "If Politico reports 38 first-ballot votes and Punchbowl News reports 36, but AP gives no count, the criterion does not say which report controls. It also refers to an evidence deadline without specifying when it falls, so readers could disagree on whether a late report counts or the claim remains Pending.",
+   "yes_requires": "The Senate Democratic caucus must hold its leader election within the stated December 1, 2026 window (New York time), and a qualifying source must report that Chuck Schumer received at least 37 votes on the first or only ballot, or that he was elected without opposition by acclamation or voice vote.",
+   "decided_by": "Reports from AP, The New York Times, Politico, CNN, Punchbowl News, or the caucus. AP's figure controls if reports conflict and AP gives a figure. An approximate count qualifies only if it establishes"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-11-29T19:15:16Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Chuck Schumer must either receive at least 37 votes on the first (or only) ballot of the Senate Democratic caucus leader election held on December 1, 2026, or be elected by acclamation or voice vote without opposition on that date.",
+   "decided_by": "Reports from the Senate Democratic caucus, the Associated Press (AP), The New York Times, Politico, CNN, or Punchbowl News (with AP acting as the tiebreaker if reports conflict)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-11-29T19:16:20Z",
+   "ambiguous": true,
+   "scenario": "Politico reports 38 first-ballot votes, CNN reports 36, and AP says only that Schumer won, with no tally. One reader treats Politico's uncontradicted-by-AP 38 as YES; another treats the conflict as unresolved and CNN's 36 as a reported total of 36 or fewer, so NO.",
+   "yes_requires": "On 1 Dec 2026, in the Senate Democratic caucus leader election, Schumer's first (or only) ballot total is 37 or more as reported by AP, the New York Times, Politico, CNN, Punchbowl News, or the caucus, or he is elected that day by acclamation or voice vote without opposition. If those reports conflict, AP's figure controls; a reported total of 36 or fewer, or no such election that day, is NO.",
+   "decided_by": "AP when listed reports conflict; otherwise AP, the New York Times, Politico, CNN, Punchbowl News, or the caucus."
+  }
+ ]
+}

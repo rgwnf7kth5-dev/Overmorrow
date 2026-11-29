@@ -1,0 +1,32 @@
+{
+ "claim": "Chuck Schumer is elected leader of the Senate Democratic caucus for the 120th Congress in the caucus vote held on Tuesday 1 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-11-29T19:15:14Z",
+   "ambiguous": true,
+   "scenario": "The criterion refers to an evidence deadline but does not specify it. If the caucus elects Schumer on December 1 and the first qualifying report appears several days later, two readers using different evidence deadlines could resolve the same facts as YES and Pending, respectively.",
+   "yes_requires": "The Senate Democratic caucus completes a leadership election for the 120th Congress within the stated December 1, 2026 window in New York time and elects Chuck Schumer as Democratic leader by secret ballot, voice vote, or acclamation. A qualifying source must report the result.",
+   "decided_by": "The Senate Democratic caucus decides who is elected. The result must be confirmed by AP, The New York Times, Politico, CNN, Punchbowl News, or a statement from the caucus or Schumer’s office."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-11-29T19:15:15Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Senate Democratic caucus must hold a leadership election on December 1, 2026 (America/New_York time), and elect Chuck Schumer as Democratic leader for the 120th Congress via secret ballot, voice vote, or acclamation.",
+   "decided_by": "A leadership vote by the Senate Democratic caucus, as reported by AP, the New York Times, Politico, CNN, Punchbowl News, or an official statement from the caucus or Schumer's office."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-11-29T19:17:08Z",
+   "ambiguous": true,
+   "scenario": "Schumer's office says he was elected Democratic leader on 1 Dec 2026, while AP or another listed outlet reports only a straw poll, an unfinished ballot, or a postponement, and nothing later settles whether a formal leadership election was completed that day; one reader treats the office statement as enough for YES and the other applies the NO conditions.",
+   "yes_requires": "On 1 Dec 2026 (America/New_York), within the stated window, the Senate Democratic caucus completes a leadership election in which Chuck Schumer is elected Democratic leader by secret ballot, voice vote, or acclamation, and that result is reported by AP, the New York Times, Politico, CNN, Punchbowl News, or a statement of the caucus or Schumer's office.",
+   "decided_by": "AP, the New York Times, Politico, CNN, Punchbowl News, or a statement of the Senate Democratic caucus or Schumer's office"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "claim": "UKMTO or JMIC reports at least one attack, explosion, mine strike, projectile or drone hit, armed hostile approach, boarding, hijacking or seizure involving a merchant vessel in the Strait of Hormuz, the Persian Gulf, the Gulf of Oman, the Arabian Sea, the Gulf of Aden, the Bab el-Mandeb or the Red Sea that took place on Tuesday 1 December 2026 (00:00–23:59 Gulf time); interdictions by US or allied forces enforcing the blockade of Iran do not count.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-11-29T19:15:38Z",
+   "ambiguous": true,
+   "scenario": "If the only qualifying incident occurred at 23:59:30 Gulf Standard Time on 1 December, one reader could count it because the criterion says 'through 23:59' and treats 20:00 UTC as the rollover to 2 December. Another could exclude it because the explicit event window ends at 23:59:00.",
+   "yes_requires": "At least one UKMTO- or JMIC-reported attack, explosion, mine strike, projectile or drone hit, armed approach involving gunfire or an attempted boarding, boarding, hijacking, or seizure involving a merchant vessel in the listed waters on 1 December 2026 Gulf Standard Time (UTC+4). A reported nearby projectile or explosion counts even without damage. US or allied interdictions enforcing the blockade",
+   "decided_by": "UKMTO or JMIC reporting, either directly through the specified UKMTO channels or as quoted by an eligible news outlet. The incident time, not the publication time, controls; a report giving only an in"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-11-29T19:15:44Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "UKMTO or JMIC must report at least one qualifying maritime incident (attack, explosion, mine strike, projectile or drone hit, armed hostile approach with weapons fire or boarding attempt, boarding, hijacking, or seizure) involving a merchant vessel in the Strait of Hormuz, Persian Gulf, Gulf of Oman, Arabian Sea, Gulf of Aden, Bab el-Mandeb, or Red Sea that occurred on 1 December 2026 between 00:0",
+   "decided_by": "Official reports from UKMTO (via ukmto.org or its X account) or JMIC, or quotes of UKMTO/JMIC reports by wire services or established news outlets (such as gCaptain, Lloyd's List, Khaleej Times, Gulf "
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-11-29T19:17:18Z",
+   "ambiguous": true,
+   "scenario": "UKMTO (quoted by a listed outlet) reports that on 1 Dec a commercial dhow or a ship boarded by British or Israeli warships was diverted in the Gulf of Oman, described only as support for a US maritime operation, without the words ‘US’ or ‘allied’ and without stating that the mission was enforcement of a blockade of Iranian ports. One reader counts a boarding of a merchant vessel; the other excludes it as a non-merchant craft or as an allied blockade interdiction.",
+   "yes_requires": "UKMTO or JMIC reports that a merchant vessel in the Strait of Hormuz, Persian (Arabian) Gulf, Gulf of Oman, Arabian Sea (including waters around Socotra), Gulf of Aden, Bab el-Mandeb or Red Sea was involved in an attack, explosion, mine strike, projectile or drone hit, armed hostile approach (weapons fire or a boarding attempt), boarding, hijacking or seizure between 00:00 and 23:59 Gulf Standard ",
+   "decided_by": "The content of UKMTO or JMIC reports as shown on ukmto.org or UKMTO’s X account, or as quoted by a wire, gCaptain, Lloyd’s List, Khaleej Times, Gulf News, Arab News, Iran International, Middle East Ey"
+  }
+ ]
+}

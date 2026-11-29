@@ -1,0 +1,32 @@
+{
+ "claim": "The French Interior Ministry's nationwide count of demonstrators for the public-sector day of action, strikes and protests on Tuesday 1 December 2026 is at least 100,000.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-11-29T19:17:13Z",
+   "ambiguous": true,
+   "scenario": "An eligible outlet reports 98,000 before noon, then at 12:10 reports that the ministry gave it a revised count of 101,000 at 11:55. One reader resolves YES because the revision was given before noon; another resolves NO because the revision was not published by noon. The wording does not explicitly say whether the publication must also meet the cutoff.",
+   "yes_requires": "The public-sector day of action must take place in France on Tuesday 1 December 2026 within the stated Paris-time window. The last nationwide demonstrator count given by the Interior Ministry by noon Paris time on 2 December must be at least 100,000 and cover the day's marches and rallies, including Paris.",
+   "decided_by": "The Interior Ministry's nationwide count, either published by the ministry or reported as a national figure attributed to the ministry or authorities by AFP, Le Monde, franceinfo, BFMTV, Le Figaro, Le"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-11-29T19:17:20Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The French Interior Ministry's latest nationwide count of demonstrators for the public-sector day of action on Tuesday, 1 December 2026 (including Paris), as published by the ministry or reported by specified major French media outlets by 12:00 Paris time on 2 December 2026, must be 100,000 or more.",
+   "decided_by": "The French Interior Ministry (ministère de l'Intérieur / Beauvau), as published directly or reported by AFP, Le Monde, franceinfo, BFMTV, Le Figaro, Le Parisien, or ICI."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-11-29T19:18:04Z",
+   "ambiguous": true,
+   "scenario": "The ministry or a listed outlet reports only 'environ 100 000', 'près de 100 000', or a range such as 80,000–120,000, or city totals with a 'selon les autorités' sum but no single official national total. One reader treats that as 100,000 or more (YES); another treats it as not clearly at least 100,000, or as not a ministry national figure, so NO or still pending.",
+   "yes_requires": "The public-sector day of action occurs on 1 Dec 2026 (Paris), and the Interior Ministry's own nationwide demonstrator total for that day's marches and rallies in France, published by the ministry or reported by AFP, Le Monde, franceinfo, BFMTV, Le Figaro, Le Parisien or ICI, is 100,000 or more; if more than one ministry figure appears, the last one given by 12:00 Paris time on 2 Dec 2026 must meet",
+   "decided_by": "The French Interior Ministry's stated national figure (ministère de l'Intérieur, Beauvau, or a national 'selon le ministère'/'selon les autorités' figure), as published by the ministry or relayed by t"
+  }
+ ]
+}
