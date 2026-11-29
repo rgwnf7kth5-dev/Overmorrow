@@ -4593,6 +4593,58 @@
           "note": "Netanyahu offered on 28 Nov to let Eisenkot serve first as PM in a unity government; Eisenkot vows to present a government by 6 Dec without an extension, and the bloc aims to swear it in from 2 Dec. UTJ's rabbis decide on Sunday.",
           "note_cs": "Netanjahu 28. listopadu nabídl, že by Eisenkot byl v jednotné vládě premiérem jako první; Eisenkot slibuje představit vládu do 6. prosince bez prodloužení mandátu a blok ji chce nechat složit slib od 2. prosince. Rabíni UTJ rozhodnou v neděli.",
           "market_note": "Anchor read polymarket 'Next Israeli government formed by December 31, 2026? (0.735) / by February 28, 2027? (0.85); interpolated to 31 Jan, partial match' at 0.79 (2026-11-28T18:14:13Z); question or deadline does not match the criterion exactly, so not recorded as the market."
+        },
+        {
+          "at": "2026-11-29T20:20:00+01:00",
+          "p": 0.62,
+          "combined": 0.618,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.65,
+              "reason": "Israeli elections 1999-2022 (n=10): 8 formed a government within 96 days (2019 twice failed). Start ~0.8; cut for fragile Eisenkot-Bennett-UTJ-Ra'am arithmetic and collapsed unity talks.",
+              "at": "2026-11-29T19:26:48+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.5,
+              "reason": "Unity talks with Likud collapsed; Eisenkot mandate to 6 Dec (+14-day extension possible) racing Bennett/UTJ/Ra'am deals; Haredi draft demands unresolved. Failure paths still leave Knesset-stage options before 31 Jan.",
+              "at": "2026-11-29T19:26:50+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.55,
+              "reason": "Against: unity talks dead, Bennett unsigned, UTJ draft demands clash with partners, Raam dependence. For: Eisenkot extension, second mandate and 21-day period all fit before 31 Jan; fresh-election fear.",
+              "at": "2026-11-29T19:26:26+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.8,
+              "reason": "Polymarket 'formed by' ladder: 81% by 31 Dec, 82% by 28 Feb, so ~81% by 31 Jan; shaded slightly for unsigned Bennett deal and UTJ draft demands.",
+              "at": "2026-11-29T19:28:26+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.55,
+              "reason": "Israeli formations nearly always end in a government, but Likud route dead; Eisenkot needs Bennett, UTJ draft terms and Ra'am backing; failure means another election. 65 days of runway.",
+              "at": "2026-11-29T19:26:16+01:00"
+            }
+          ],
+          "market": {
+            "source": "polymarket",
+            "p": 0.815,
+            "url": "https://polymarket.com/event/next-israeli-government-formed-by",
+            "read_at": "2026-11-29T19:20:00+01:00",
+            "note": "Interpolated: Dec 31 0.81 (liq ~$35k, vol $151k), Feb 28 0.82 (liq ~$25k); Dec 6 0.44, Dec 15 0.645. 'Formed' ~ sworn in; deadline differs, bracketed."
+          },
+          "note": "The Netanyahu–Eisenkot unity talks ended on 29 Nov with 'serious gaps' and no further meetings planned; Eisenkot is racing to close deals with Bennett, the Democrats and UTJ for a government backed by Ra'am before his 6 Dec deadline. Bennett wants a Haredi conscription framework before signing; UTJ demands an exemption without sanctions.",
+          "note_cs": "Jednání Netanjahua s Eisenkotem o vládě národní jednoty skončilo 29. listopadu „vážnými rozpory“ a další schůzky se neplánují. Eisenkot se snaží do konce mandátu 6. prosince uzavřít dohody s Bennettem, Demokraty a UTJ pro vládu podporovanou stranou Ra'am. Bennett chce před podpisem vidět rámec odvodů ultraortodoxních mužů, UTJ žádá výjimku bez sankcí.",
+          "market_note": "Anchor read Polymarket 'Next Israeli government formed by…' (31 Dec 0.81, 28 Feb 0.82; interpolated 0.815 for 31 Jan) at 19:20 CET; 'formed' approximates the confidence vote and the deadlines are bracketed. Four forecasters weight the collapse of the unity talks and the unsigned Bennett deal more than the market, which was priced before the 29 Nov collapse had settled."
         }
       ],
       "result": null
@@ -8420,6 +8472,57 @@
           "note": "Weekly re-forecast: the Student List holds 140 of 250 seats, rejects working with SNS and says it is close to a government line-up (N1, 21 Nov); no prime minister named yet.",
           "note_cs": "Týdenní přepočet: Studentská kandidátka má 140 z 250 mandátů, spolupráci s SNS odmítá a podle svých slov je blízko sestavení vlády (N1, 21. listopadu); premiér zatím jmenován nebyl.",
           "adjustment": "Ensemble 0.014 clamped to the board minimum of 0.03."
+        },
+        {
+          "at": "2026-11-29T20:20:00+01:00",
+          "p": 0.03,
+          "combined": 0.013,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.01,
+              "reason": "Student List holds the majority and is forming its own government; no path for a Vucic-led cabinet by 31 Jan.",
+              "at": "2026-11-29T19:26:48+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.02,
+              "reason": "Student List holds the majority and is forming a government; no path for a Vučić-led cabinet visible.",
+              "at": "2026-11-29T19:26:50+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.01,
+              "reason": "Only path is Student List majority collapsing and SNS assembling one around Vučić within nine weeks; Saičić says government forms before the deadline. Near zero.",
+              "at": "2026-11-29T19:26:26+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.01,
+              "reason": "Polymarket prices Vučić as next Serbian PM at 1.35% with a longer horizon; Student List majority forming government. Near zero.",
+              "at": "2026-11-29T19:28:26+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.02,
+              "reason": "Vučić is not on any known path to the premiership; Student List leads formation. Only a surprise manoeuvre would do it.",
+              "at": "2026-11-29T19:26:16+01:00"
+            }
+          ],
+          "market": {
+            "source": "polymarket",
+            "p": 0.0135,
+            "url": "https://polymarket.com/event/next-prime-minister-of-serbia-20260629223938642",
+            "read_at": "2026-11-29T19:20:00+01:00",
+            "note": "Liq $71k, vol $2.8m; closes Jul 2028, so broader than our 31 Jan deadline."
+          },
+          "note": "Weekly re-forecast. No change: the Student List holds the parliamentary majority and is forming its own government; no path to the premiership for Vučić is reported.",
+          "note_cs": "Týdenní přepočet. Beze změny: Studentská kandidátka má v parlamentu většinu a sestavuje vlastní vládu; o žádné cestě Vučiće do čela vlády se nepíše."
         }
       ],
       "result": null
@@ -8988,6 +9091,58 @@
           "note": "Re-forecast after the market check: the matching Kalshi contract trades at 0.58; the forecasters stay lower because the Senate votes on 9 Dec, leaving only the last two weeks of December for a 49.3 in this year, and last year a special law came first with 49.3 only in January.",
           "note_cs": "Přepočet po kontrole trhu: odpovídající kontrakt na Kalshi stojí na 0,58; prognostici zůstávají níže, protože Senát hlasuje 9. prosince, takže na článek 49.3 letos zbývají jen poslední dva prosincové týdny, a loni nejdřív přišel zvláštní zákon a 49.3 až v lednu.",
           "market_note": "We stay below Kalshi's 0.58: only a late-December window remains after the Senate vote of 9 Dec, and in 2024 and 2025 a special law came first and 49.3 only in January or February; ordinances are another route. A slip into January resolves NO."
+        },
+        {
+          "at": "2026-11-29T20:20:00+01:00",
+          "p": 0.29,
+          "combined": 0.289,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.35,
+              "reason": "Minority-era PLFs 2022-2025 (n=4): 49.3 on PLF before 31 Dec in 2 (Borne), not in 2024-25 (used Jan/Feb). Ordinance route and late calendar trim below 50%.",
+              "at": "2026-11-29T19:26:48+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.3,
+              "reason": "Public Sénat: Senate vote 9 Dec, CMP mid-Dec, 70-day ordinance window opens 17 Dec; last year 49.3 slipped to January after a loi spéciale. Ordinances now openly considered.",
+              "at": "2026-11-29T19:26:50+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.15,
+              "reason": "For: 49.3 taboo broken last January, final reading could fall before Christmas. Against: last year it came only in January after a special law; ordinances now floated; Senate runs to 9 Dec.",
+              "at": "2026-11-29T19:26:26+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.52,
+              "reason": "Kalshi 58% for 49.3 on 2027 PLF before 1 Jan, but very thin; ordinance route (Art. 47) is a live alternative, and Polymarket gives 43% budget passes by 31 Dec.",
+              "at": "2026-11-29T19:28:26+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.2,
+              "reason": "Lecornu avoided 49.3 on the last budget and is openly considering Art. 47 ordinances; 49.3 on PLF by 31 Dec possible but not favoured.",
+              "at": "2026-11-29T19:26:16+01:00"
+            }
+          ],
+          "market": {
+            "source": "kalshi",
+            "p": 0.58,
+            "url": "https://kalshi.com/markets/kxfrance493",
+            "read_at": "2026-11-29T19:20:00+01:00",
+            "note": "Exact question/deadline match, but volume only ~$590; low weight."
+          },
+          "note": "Weekly re-forecast. Public Sénat and LCP report that budget ordinances under Article 47 (70-day window from 17 Dec) are now openly discussed as an alternative to 49.3; Lecornu does not rule out this 'emergency tool'. The Senate votes the budget on 9 Dec, the joint committee meets in mid-December.",
+          "note_cs": "Týdenní přepočet. Public Sénat a LCP uvádějí, že se jako alternativa k článku 49.3 otevřeně zvažuje přijetí rozpočtu nařízeními podle článku 47 (70denní lhůta od 17. prosince); Lecornu tento „nouzový nástroj“ nevylučuje. Senát hlasuje o rozpočtu 9. prosince, smírčí komise zasedne v polovině prosince.",
+          "market_note": "Kalshi kxfrance493 (exact match) at 0.58 but with about $590 of volume: given little weight. The forecasters weight the Article 47 ordinance route and last year's January timing."
         }
       ],
       "result": null
@@ -15595,6 +15750,58 @@
           "market": null,
           "note": "Re-forecast after the King again declined to accept the resignation on 23 Nov and De Wever set a de facto 1 January deadline (provisional twelfths); a collapse at that point could be formally accepted only after 31 Dec. Five party leaders met on 24 Nov.",
           "note_cs": "Nová předpověď poté, co král 23. listopadu opět nepřijal demisi a De Wever si stanovil faktickou lhůtu do 1. ledna (rozpočtové provizorium); případný pád by tak mohl být formálně přijat až po 31. prosinci."
+        },
+        {
+          "at": "2026-11-29T20:20:00+01:00",
+          "p": 0.25,
+          "combined": 0.251,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.27,
+              "reason": "Belgian precedents (Leterme 2010, Michel 2018): second resignation accepted within days. P(collapse by 31 Dec) ~0.35 given Vooruit boycott, x ~0.75 acceptance; Belgian coalitions often patch budget rows.",
+              "at": "2026-11-29T19:26:48+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.33,
+              "reason": "Vooruit boycott threat for 30 Nov leaders' meeting; collapse plausible, but King refused resignation once and a partner swap (Open VLD) or abeyance could avoid formal acceptance.",
+              "at": "2026-11-29T19:26:50+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.2,
+              "reason": "For: Vooruit boycott threat, Bouchez refusal, second resignation harder to refuse. Against: King refused on 6 Nov, Belgian brinkmanship usually ends in a deal, nobody gains from elections; abeyance does not count.",
+              "at": "2026-11-29T19:26:26+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.25,
+              "reason": "Polymarket snap election called by 31 Dec at 10.5% (narrower outcome). Acute 30 Nov crisis with Vooruit boycott; King already refused once, so acceptance needs a definitive collapse.",
+              "at": "2026-11-29T19:28:26+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.22,
+              "reason": "Acute crisis on 30 Nov but Belgian coalitions usually patch up via guarantees; formal accepted resignation by 31 Dec needs a real break.",
+              "at": "2026-11-29T19:26:16+01:00"
+            }
+          ],
+          "market": {
+            "source": "polymarket",
+            "p": 0.105,
+            "url": "https://polymarket.com/event/belgium-snap-election-called-by-december-31",
+            "read_at": "2026-11-29T19:20:00+01:00",
+            "note": "Proxy only: snap election call, not resignation acceptance; liq $6.7k, vol $44k. Resignation accepted is a superset-ish, so priced above."
+          },
+          "note": "De Wever has called coalition leaders to a meeting on Mon 30 Nov at 14:00; Vooruit says Rousseau will not attend without guarantees on wage indexation and a millionaires' tax, which MR rejects. An early collapse is now possible; the King refused the resignation once before.",
+          "note_cs": "De Wever svolal předsedy koaličních stran na pondělí 30. listopadu ve 14:00. Vooruit tvrdí, že Rousseau bez záruk ohledně valorizace mezd a daně z milionářů nepřijde; MR je odmítá. Předčasný pád vlády je nyní možný; král už jednou demisi nepřijal.",
+          "market_note": "No direct market; the anchor's proxy (Polymarket snap election called by 31 Dec, 0.105) is a narrower outcome than an accepted resignation."
         }
       ]
     },
@@ -16899,6 +17106,58 @@
           "note": "The student movement named Radomir Saičić as its candidate on 27 Nov and starts collecting signatures on 29 Nov; candidacies close on 6 Dec, before the SNS decides on 13 Dec whether to run.",
           "note_cs": "Studentské hnutí 27. listopadu ohlásilo kandidaturu Radomira Saičiće a 29. listopadu začíná sbírat podpisy; kandidatury se uzavírají 6. prosince, dřív než SNS 13. prosince rozhodne, zda kandidáta postaví.",
           "market_note": "Anchor read polymarket 'Will Radomir Saičić win the next Serbia presidential election? (winner only, no deadline; partial match)' at 0.95 (2026-11-28T18:14:23Z); question or deadline does not match the criterion exactly, so not recorded as the market."
+        },
+        {
+          "at": "2026-11-29T20:20:00+01:00",
+          "p": 0.77,
+          "combined": 0.769,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.8,
+              "reason": "Parties winning an outright parliamentary majority usually carry a presidential vote two months later; SNS may boycott. Residual risk: runoff timing, disputes, result declaration slipping past 24 Jan.",
+              "at": "2026-11-29T19:26:48+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.7,
+              "reason": "Election 27 Dec, runoff ~early Jan fits deadline; Student List won parliament and Saičić's signatures under way; Vučić leans to SNS boycott. Risks: SNS candidate, turnout, delays.",
+              "at": "2026-11-29T19:26:50+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.8,
+              "reason": "Against: SNS may field a strong candidate, RIK disputes or repeat voting could push declaration past 24 Jan. For: fresh landslide, Vučić leans to boycott, 27 Dec vote leaves runoff room.",
+              "at": "2026-11-29T19:26:26+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.9,
+              "reason": "Polymarket: Saičić 96% to win next presidential election. Discounted for 24 Jan declaration deadline (27 Dec vote, possible runoff) and SNS decision still pending.",
+              "at": "2026-11-29T19:28:26+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.55,
+              "reason": "Saičić signature drive on; Vučić leans to boycott, but SNS may field another candidate; election 27 Dec, runoff by ~10 Jan leaves time.",
+              "at": "2026-11-29T19:26:16+01:00"
+            }
+          ],
+          "market": {
+            "source": "polymarket",
+            "p": 0.9625,
+            "url": "https://polymarket.com/event/next-serbia-presidential-election-winner-20260629192336823",
+            "read_at": "2026-11-29T19:20:00+01:00",
+            "note": "Liq $35k, vol $279k; closes May 2027, no 24 Jan deadline."
+          },
+          "note": "Signature collection for Saičić began on 29 Nov. Vučić said on 27 Nov that the SNS will decide by the candidacy deadline of 6 Dec whether to run; he personally opposes taking part. Election on 27 Dec; a run-off in early January would still fit the 24 Jan deadline.",
+          "note_cs": "Sběr podpisů pro Saičiće začal 29. listopadu. Vučić 27. listopadu řekl, že SNS rozhodne o účasti do uzávěrky kandidátek 6. prosince; sám je proti. Volby se konají 27. prosince, případné druhé kolo začátkem ledna by se do lhůty 24. ledna stále vešlo.",
+          "market_note": "Polymarket's winner market (0.9625) closes in May 2027 and has no 24 Jan deadline; our criterion also needs the result declared by 24 Jan, including a possible run-off."
         }
       ]
     },
@@ -17316,6 +17575,91 @@
         }
       ],
       "result": null
+    },
+    {
+      "id": "cz-zuna-out-jan",
+      "scope": "cz",
+      "topic": "Czech politics: Defence Minister Zůna",
+      "question": "Will Jaromír Zůna cease to be Czech Minister of Defence by 31 January 2027?",
+      "question_cs": "Přestane Jaromír Zůna do 31. ledna 2027 zastávat funkci ministra obrany?",
+      "criterion": "Yes if, between 29 Nov 2026 20:00 and 31 Jan 2027 23:59 CET, Jaromír Zůna stops being Minister of Defence of the Czech Republic: the President dismisses him on the Prime Minister's proposal (Art. 74 of the Constitution), the President accepts his resignation (Art. 73), he is moved to another post and someone else is appointed or entrusted with the Ministry of Defence, or he dies or becomes permanently unable to serve. The effective date is the one stated by the Prague Castle (hrad.cz) or the government (vlada.cz), or as reported by ČTK. An announced resignation or a PM's proposal that has not taken effect by the deadline does not count. A resignation of the whole government does not count while Zůna stays in office pending a new cabinet. Otherwise no.",
+      "criterion_cs": "Ano, pokud mezi 29. listopadem 2026, 20:00, a 31. lednem 2027, 23:59 SEČ, přestane Jaromír Zůna zastávat funkci ministra obrany České republiky: prezident republiky ho na návrh předsedy vlády odvolá (čl. 74 Ústavy), přijme jeho demisi (čl. 73), Zůna přejde do jiné funkce a ministrem obrany bude jmenován nebo řízením resortu pověřen někdo jiný, nebo zemře či se funkce trvale nemůže ujímat. Rozhodující je den účinnosti uvedený Pražským hradem (hrad.cz) nebo vládou (vlada.cz), případně podle zpravodajství ČTK. Pouze ohlášená demise nebo návrh premiéra, který do lhůty nenabude účinnosti, se nepočítá. Demise celé vlády se nepočítá, pokud Zůna funkci vykonává až do jmenování nové vlády. Jinak ne.",
+      "resolution_source": "https://www.hrad.cz/cs/pro-media/tiskove-zpravy ; https://vlada.gov.cz/cz/clenove-vlady/ ; https://www.ceskenoviny.cz/",
+      "opened": "2026-11-29",
+      "resolves_by": "2027-01-31T23:59:00+01:00",
+      "background": "On 29 Nov 2026 President Pavel publicly criticised Defence Minister Jaromír Zůna (SPD) as destructive and harmful to the country. Under the Constitution the President dismisses a minister only on the Prime Minister's proposal (Art. 74). Zůna survived earlier calls to go (December 2025, April and May 2026).",
+      "sources": [
+        {
+          "title": "ČTK: Prezident označil působení Zůny za destruktivní, ministr kritiku odmítl (29 Nov 2026)",
+          "url": "https://www.ceskenoviny.cz/zpravy/prezident-oznacil-pusobeni-zuny-za-destruktivni-ministr-kritiku-odmitl/2908277"
+        },
+        {
+          "title": "ČT24: Zůna v čele obrany dle Pavla škodí Česku. Okamura kritiku označil za pochvalu práce SPD (29 Nov 2026)",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pusobeni-zuny-v-cele-obrany-je-destruktivni-a-skodi-cesku-rekl-pavel-380052"
+        },
+        {
+          "title": "Novinky: Politologové: Pohár trpělivosti přetekl, Pavel chce, aby Babiš vzal SPD obranu (29 Nov 2026)",
+          "url": "https://www.novinky.cz/clanek/domaci-politologove-pohar-trpelivosti-pretekl-pavel-chce-aby-babis-vzal-spd-obranu-40611086"
+        },
+        {
+          "title": "Aktuálně: Pavel se opřel do ministra Zůny. Škodí České republice, řekl (29 Nov 2026)",
+          "url": "https://zpravy.aktualne.cz/domaci/skodi-ceske-republice-rekl-prezident-pavel-o-pusobeni-zuny/r~aaa2923d655e5da25839527137509870/"
+        }
+      ],
+      "base_rate": {
+        "class": "single Czech minister leaving office within about two months (judgement of the base-rate forecaster; no class of ten in pipeline/reference-data)",
+        "rate": 0.04,
+        "n": null,
+        "source": "board base-rate forecaster, 29 Nov 2026"
+      },
+      "result": null,
+      "history": [
+        {
+          "at": "2026-11-29T20:20:00+01:00",
+          "p": 0.05,
+          "combined": 0.047,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.05,
+              "reason": "Czech single-minister exit over two months ~3-5%; presidential TV attacks (Zeman-Petricek) rarely trigger exits. Coalition and SPD defend Zuna; political scientists expect no action.",
+              "at": "2026-11-29T19:26:48+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.04,
+              "reason": "Pavel's attack lacks constitutional power; coalition (ANO, Motoristé, SPD) closed ranks and analysts expect no Babiš move; Zůna survived prior rounds.",
+              "at": "2026-11-29T19:26:50+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.05,
+              "reason": "For: president escalation, earlier resignation rumours, uncleared deputies, Babiš overrode him before. Against: SPD owns the post and relishes the attack, coalition closed ranks, he survived three earlier rounds.",
+              "at": "2026-11-29T19:26:26+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.04,
+              "reason": "No market. Pavel cannot dismiss; coalition partners defended Zůna, Babiš silent, analysts expect no action; Zůna survived earlier rounds. Background turnover risk only.",
+              "at": "2026-11-29T19:28:26+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.06,
+              "reason": "Presidential criticism cannot remove him; coalition defends Zůna, SPD owns portfolio, he survived earlier rounds. Low base rate plus background turnover.",
+              "at": "2026-11-29T19:26:16+01:00"
+            }
+          ],
+          "market": null,
+          "note": "New question. On 29 Nov President Pavel called Defence Minister Zůna's recent conduct 'destructive, harmful to the Czech Republic'; Zůna, SPD leader Okamura and Macinka rejected the criticism, ANO did not comment. Only the PM can propose a dismissal (Art. 74); SPD has defended Zůna through three earlier rounds of criticism.",
+          "note_cs": "Nová otázka. Prezident Pavel 29. listopadu označil působení ministra obrany Zůny za „destruktivní, škodící České republice“; Zůna, předseda SPD Okamura a Macinka kritiku odmítli, ANO se nevyjádřilo. Odvolání může navrhnout jen premiér (čl. 74 Ústavy); SPD Zůnu hájila už při třech předchozích vlnách kritiky."
+        }
+      ]
     }
   ]
 }

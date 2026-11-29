@@ -1,0 +1,86 @@
+# fr-strike-1
+_(Converted by the desk from an interval to a yes/no claim on 29 Nov 19:10 CET because of the edition's limit of three interval claims; after round one the main claim was set at 80,000 (fr-strike-1) and the 100,000 claim became the dependent claim fr-strike-100-1, which uses this dossier. The number-forecast section below remains as background.)_
+- **Claim:** The French Interior Ministry's nationwide count of demonstrators for the public-sector day of action, strikes and protests on Tuesday 1 December 2026 is at least 80,000. (Dependent claim fr-strike-100-1: the same count is at least 100,000.)
+- **Criterion:** YES if the nationwide number of demonstrators in France on Tue 1 Dec 2026 (all marches and rallies that day, Paris included), as given by the Interior Ministry ("ministère de l'Intérieur", "Beauvau", or "selon le ministère"/"selon les autorités" as a national figure) and published by the ministry or reported by AFP, Le Monde, franceinfo, BFMTV, Le Figaro, Le Parisien or ICI, is 80,000 or more (100,000 for fr-strike-100-1). If several ministry figures appear, the last one given by 12:00 Paris time on 2 Dec 2026 counts. Union, organiser, Occurrence or media counts and strike rates do not count. NO if the figure is below the threshold, or if no day of action takes place on 1 Dec. If it takes place but the ministry gives no national figure by 12:00 on 2 Dec, the claim stays pending, not NO.
+- **Event window:** 2026-12-01T00:00:00+01:00 to 2026-12-01T23:59:00+01:00 (Europe/Paris)
+- **Deadline for evidence:** 2026-12-02T12:00:00+01:00; resolves by 2026-12-03T05:00:00+01:00
+- **Written at:** 2026-11-29T18:10:00Z
+
+## Schedule
+- Joint union communiqué (all eight civil-service unions): "Les organisations syndicales CGT, FO, CFDT, UNSA, FSU, Solidaires, CFE-CGC et FA-FP appellent l'ensemble des agentes et agents publics à une nouvelle journée d'action le mardi 1 er décembre 2026, et à participer sur tout le territoire aux rassemblements, aux initiatives et aux grèves partout où c'est possible." — FSU https://fsu.fr/communique-intersyndical-salaires-le-1er-decembre-pour-la-revalorisation-des-grilles-indiciaires-et-du-point-dindice/ (published 2026-11-21T17:27Z, modified 2026-11-25T10:31Z, read 2026-11-29T17:55:47Z).
+- FO confederation, 24 Nov: "La Confédération Force Ouvrière appelle les agents de la Fonction publique à la grève et à la mobilisation ce 1 er décembre pour se faire entendre !" — https://www.force-ouvriere.fr/augmentation-des-salaires-du-concret-et-vite (published 2026-11-24T09:32Z, read 2026-11-29T17:55:49Z).
+- UNSA Fonction publique, 27 Nov ("La réunion de la honte"): after a meeting at the ministry of Action and Public Accounts the unions walked out unanimously over "l'absence de propositions écrites et de mandat"; "Elles confirment leur appel à la mobilisation du 1er décembre." — https://www.unsa-fp.org/ (front-page summary of https://www.unsa-fp.org/article/La-reunion-de-la-honte, published 2026-11-27T14:56Z, read 2026-11-29T17:55:34Z).
+- CGT confederation: "Public, privé, jeunes et retraité·es : faisons ensemble du 1er décembre un moment …"; "Le 1er décembre, soyons créatifs avec nos mobilisations et revendications : manifestations, pancartes, débrayages d'une heure le matin ou à une pause, dépôts symboliques d'outils…" — https://www.cgt.fr/actualites/france/mobilisation-salaires/1er-decembre-nos-salaires-naugmenteront-quavec-la-greve-et-la-mobilisation (no date shown, read 2026-11-29T17:57:00Z).
+- FEC-FO (private-sector employees' federation) calls its members to support "les mobilisations organisées partout en France le 1 er décembre par la grève et les manifestations" — https://www.force-ouvriere.fr/1er-decembre-maintenons-la-pression (published 2026-11-25T04:00Z, read 2026-11-29T17:56:49Z).
+- AFP agenda (Boursorama): "PARIS - Appel à une nouvelle journée de grèves et de manifestations dans la fonction publique en France" — https://www.boursorama.com/bourse/actualites/agenda-france-international-semaine-du-30-novembre-9aa9776e87a5fcaa12d695ed03660228 (published 2026-11-27T17:17+01:00, read 2026-11-29T17:58:07Z).
+- Toute l'Europe agenda: "Mardi 1er décembre , les huit principales organisations syndicales de la fonction publique française appellent à une journée nationale de grève et de manifestations." — https://www.touteleurope.eu/economie-et-social/l-agenda-europeen-les-principaux-evenements-prevus-du-30-novembre-au-6-decembre-2026/ (published 2026-11-27T08:31Z, read 2026-11-29T17:55:30Z).
+
+## Facts
+- Demands (joint communiqué above): unfreeze and raise the point d'indice and index it to inflation, first grid revaluations, open a recast of the pay grids, abolish the "jour de carence"; the government has announced it will meet the unions again on 11 December; "plus de 600 000 agents" would reach the Smic only through a differential allowance — FSU page above "Le gouvernement a annoncé recevoir à nouveau les organisations syndicales le 11 décembre."
+- The Smic rises on 1 December (CGT: "+ 1,6 %, qui relève le Smic net à environ 1 502€ mensuels au 1er décembre") — CGT page above. FO says "plus d'1,2 million d'agents vont se retrouver sous le Smic au 1 er décembre" — FO page above.
+- Professional elections in the civil service are due at the end of 2026 ("Plus de 5,8 millions d'agent·es de la fonction publique seront appelé·es à voter cette fin d'année 2026") — CGT page above. (Exact voting dates not checked.)
+- 29 Sep 2026 (first civil-service day, same eight unions): Interior Ministry 206,000 demonstrators, 30,000 in Paris (CGT: more than 300,000); final strike rates state civil service 9.96%, territorial 7.25%, hospital 4.10%; teachers 13.71% at midday (Education Ministry) — AFP via Banque des Territoires https://www.banquedesterritoires.fr/725-de-grevistes-dans-la-fonction-publique-territoriale (published 2026-09-29 23:25, read 2026-11-29T17:56:02Z) "Selon le ministère de l'Intérieur, 206.000 personnes ont manifesté, dont 30.000 dans la capitale".
+- 29 Sep midday rates (DGAFP): state civil service 9.64%, territorial 5.68%, hospital 4.5%; Acteurs Publics called it a "grey" rather than "black" day; the 5 Dec 2024 day had 18.8% across the civil service — https://acteurspublics.fr/articles/la-greve-dans-la-fonction-publique-reste-limitee-avec-une-mobilisation-plus-forte-au-sein-de-letat-que-dans-les-autres-versants/ (published 2026-09-29T13:31Z, read 2026-11-29T17:55:56Z) "la direction générale de l'administration et de la fonction publique (DGAFP) recense 9,64 % de grévistes".
+- 5 Nov 2026 (interprofessional day, all major unions): Interior Ministry about 575,000 (65,000 in Paris), CGT nearly 1.6 million — franceinfo, per our resolution of fr-strike-2 (data/resolutions/2026-11-06.json; https://www.franceinfo.fr/economie/greve/greve/pres-de-1-6-million-de-personnes-ont-defile-en-france-lors-de-la-mobilisation-du-5-novembre-selon-la-cgt-575-000-selon-le-ministere-de-l-interieur_8269868.html). State civil service strike rate "près de 10%" — ICI page below.
+- 17 Nov 2026 (eight civil-service unions, CGT also calling): Interior Ministry 146,000, 28,000 in Paris (CGT: more than 500,000); teachers 3.76%, all Education staff 3.14% (Snes-FSU: 20% in collèges/lycées); state civil service 2.59% (partial), hospital 3.93%, territorial 1.96% — ICI https://www.ici.fr/infos/economie-social/direct-mobilisation-du-17-novembre-suivez-la-nouvelle-journee-de-greve-et-de-manifestations-3379678 (published 2026-11-17T07:37+01:00, modified 2026-11-17T22:38+01:00, read 2026-11-29T17:56:03Z) "Selon le ministère de l'Intérieur, 146.000 manifestants se sont mobilisés, dont 28.000 à Paris".
+- Before 17 Nov, a police source expected "entre 220 000 et 300 000 en France" and 40,000–80,000 in Paris; the outcome (146,000) was well below — Public Sénat https://www.publicsenat.fr/actualites/societe/smicardisation-tassement-des-salaires-les-fonctionnaires-appellent-a-la-mobilisation-ce-mardi-17-novembre (published 2026-11-17T11:53Z, read 2026-11-29T17:56:48Z) "Quelque 40 000 à 80 000 personnes sont attendues dans la capitale, et entre 220 000 et 300 000 en France, selon l'estimation d'une source policière à l'AFP."
+- The 1 Dec call was issued on Fri 20 Nov ("Les syndicats représentants les salariés de la fonction publique ont lancé ce vendredi un appel pour une nouvelle journée de grève, le 1er décembre") — ICI page above (entry of 20/11/2026 14:58).
+- Saturday "actes" of the wider social movement have shrunk: Interior Ministry 146,000 (7 Nov), 106,000 (14 Nov), 82,500 (21 Nov) — our resolutions fr-acte4-count-1 and fr-acte6-count-22 and series `fr-acte-interior-ministry-count-2026`.
+- Comparable public-sector days by Interior Ministry count: 29 Sep 206,000 → 17 Nov 146,000 (−29%). The 1 Dec call is worded as "journée d'action … rassemblements, initiatives et grèves partout où c'est possible", and the CGT asks for "débrayages d'une heure", i.e. lighter forms than a full strike day.
+- No police or intelligence expectation for 1 Dec found by the time of writing.
+
+## Base rate
+- Same question asked before in this case (fr-strike, ministry count thresholds): 5 Nov ≥350k happened; 17 Nov ≥300k did not (case ledger: "happened 0 of 1 times" for the fr-strike match; hint, n = 1–2).
+- Interval record in a related series (`fr-acte-interior-ministry-count-2026`, Saturday actes): n = 2, both first prints below our stand-in consensus (146 vs 320; 82.5 vs 106) — hint (n = 2).
+- Wider class: none of ≥10 cases in pipeline/reference-data for French protest counts. Schedule slip class strike-or-protest: 0/19 slipped (see below). This case differs in being the fourth civil-service day in ten weeks with a softer call.
+
+## Case record
+## Case record: fr-social-movement-2026
+Earlier claims of this running story in our editions, oldest first (11; 0 still pending). Outcomes are from data/resolutions.
+- edition 2026-11-06 (events of 2026-11-05), fr-budget-1: Assemblée rejects PLF 2027 Part 1 — happened
+- edition 2026-11-06 (events of 2026-11-05), fr-sncf-1: SNCF plan cancels 1 in 3 TGVs — did not happen
+- edition 2026-11-06 (events of 2026-11-05), fr-strike-2: French Interior counts 350,000 marchers — happened
+- edition 2026-11-07 (events of 2026-11-06), fr-tgvm-1: TGV M makes its inaugural run — happened
+- edition 2026-11-08 (events of 2026-11-07), fr-acte4-count-1: Act IV, Interior Ministry count — measured 146
+- edition 2026-11-08 (events of 2026-11-07), fr-acte4-route-2: Act IV march in Paris on an authorised route — did not happen
+- edition 2026-11-08 (events of 2026-11-07), fr-acte4-unions-3: French unions call next date — did not happen
+- edition 2026-11-10 (events of 2026-11-09), fr-smic-boost-10: Extra Smic rise announced — happened
+- edition 2026-11-10 (events of 2026-11-09), fr-strike-call-10: Unions call new strike day — happened
+- edition 2026-11-18 (events of 2026-11-17), fr-strike-18: French ministry counts 300,000+ protesters — did not happen
+- edition 2026-11-22 (events of 2026-11-21), fr-acte6-count-22: Act VI, ministry count — measured 82.5
+Same question asked before (fr-strike, matched by claim id: check that the earlier claims ask the same thing, thresholds included): happened 0 of 1 times (fewer than ten cases: a hint, not a rate).
+
+## Schedule slip
+- `node scripts/refdata/slip.mjs strike-or-protest`: strike-or-protest, prior 0.15, own 0/19, rate 0.036 [estimate]. The day was reconfirmed on 27 Nov after a failed ministry meeting; no sign it will move.
+
+## Number forecast (interval / release claims only)
+- No forecast exists. Stand-in consensus: 146 thousand = Interior Ministry count of the last comparable day (17 Nov 2026, ICI/AFP). The trend between the two civil-service-only days (206 → 146, −29%) would give about 104.
+- Scale: 50 thousand, basis "published": the change between the two sourced comparable ministry counts (29 Sep 206k → 17 Nov 146k, 60k) and the scale used for the last Saturday count of similar size (51 for 106k, series `fr-acte-interior-ministry-count-2026`). Series itself: n = 2, no usable rms (124 driven by one 320→146 miss).
+- `node scripts/refdata/models.mjs quantiles 146 50 1.6` → q10 43.5, q50 146, q90 248.5.
+
+## Risks
+- The ministry sometimes gives only a Paris figure (préfecture de police) late in the evening; the national figure normally comes the same evening.
+- Broader participation (CGT private-sector "débrayages", FEC-FO, students) could lift the count; lighter forms (one-hour stoppages, rallies) may lower it.
+- Possible new government announcement before 1 Dec (the next meeting is set for 11 Dec).
+
+## Sources
+- https://fsu.fr/ ; https://fsu.fr/communique-intersyndical-salaires-le-1er-decembre-pour-la-revalorisation-des-grilles-indiciaires-et-du-point-dindice/
+- https://www.force-ouvriere.fr/ ; https://www.force-ouvriere.fr/augmentation-des-salaires-du-concret-et-vite ; https://www.force-ouvriere.fr/1er-decembre-maintenons-la-pression
+- https://www.unsa-fp.org/ ; https://www.unsa-fp.org/article/La-reunion-de-la-honte (body did not render beyond the tag list)
+- https://ufsecgt.fr/ (no matching links)
+- https://www.cgt.fr/ ; https://www.cgt.fr/actualites/france/mobilisation-salaires/1er-decembre-nos-salaires-naugmenteront-quavec-la-greve-et-la-mobilisation
+- https://www.ici.fr/infos/economie-social/direct-mobilisation-du-17-novembre-suivez-la-nouvelle-journee-de-greve-et-de-manifestations-3379678
+- https://www.banquedesterritoires.fr/725-de-grevistes-dans-la-fonction-publique-territoriale
+- https://acteurspublics.fr/articles/la-greve-dans-la-fonction-publique-reste-limitee-avec-une-mobilisation-plus-forte-au-sein-de-letat-que-dans-les-autres-versants/ ; https://acteurspublics.fr/ (no matching links)
+- https://www.publicsenat.fr/actualites/societe/smicardisation-tassement-des-salaires-les-fonctionnaires-appellent-a-la-mobilisation-ce-mardi-17-novembre
+- https://www.franceinfo.fr/economie/greve/ (rendered only navigation)
+- https://www.boursorama.com/bourse/actualites/agenda-france-international-semaine-du-30-novembre-9aa9776e87a5fcaa12d695ed03660228
+- https://www.touteleurope.eu/economie-et-social/l-agenda-europeen-les-principaux-evenements-prevus-du-30-novembre-au-6-decembre-2026/
+- data/resolutions/2026-11-06.json, data/resolutions/2026-11-18.json, data/dossiers/2026-11-18/fr-strike-18.md
+
+## Added by the desk's research step (evening of 29 Nov)
+- No police/renseignement estimate for 1 Dec found (Google News FR "grève 1er décembre" and "source policière" lists, read 2026-11-29T18:20Z; WebSearch "source policière … 1er décembre": only older days).
+- Transport: no disruption expected. BFM/AFP https://www.bfmtv.com/economie/entreprises/transports/les-trains-prevus-seront-assures-la-sncf-et-la-ratp-estiment-que-la-greve-du-mardi-1er-decembre-n-aura-pas-d-impact-sur-le-trafic_AD-202611290303.html (published 2026-11-29T15:47+01:00, read 2026-11-29T18:21:14Z) "Nous n'avons pas eu de remontée ou de préavis pour cette journée, donc normalement cela n'aura pas d'impact sur le trafic TGV et Intercités" (SNCF); RATP: "pas d'impact" on metro and RER. Linternaute (27 Nov) "aucun préavis national spécifique n'a été déposé pour la SNCF ou la RATP. Seule la CGT Cheminots participera".
+- Private-sector call is the same as on 17 Nov, not a new widening: same BFM/AFP piece "deux des principaux syndicats ont appelé le privé à les rejoindre … Comme le 17 novembre, fonctionnaires et salariés devraient de nouveau faire front commun". Sud Ouest/AFP https://www.sudouest.fr/societe/greves-et-manifestations/salaires-nouvelle-journee-de-greve-et-de-manifestations-dans-le-public-et-le-prive-mardi-31715320.php (published 2026-11-29T07:41+01:00, read 2026-11-29T18:20:45Z): Binet hopes for a "changement d'échelle"; "Nous allons multiplier les débrayages, les assemblées générales, les initiatives revendicatives"; Unef + intersyndicale jeunesse (Unef, USL, Fage, Union étudiante) will take part, "la jeunesse sera massivement dans la rue".
+- Linternaute https://www.linternaute.com/actualite/societe/11315789-greve-du-1er-decembre-transports-ecoles-secteur-prive-des-rassemblements-partout-ou-c-est-possible/ (published 2026-11-27T10:50+01:00, read 2026-11-29T18:20:45Z) "La CFDT, la CGT et l'UNSA ont également appelé les salariés du secteur privé à rejoindre la journée de grève"; CFDT Interco calls staff to "cesser le travail le mardi 1er décembre 2026"; Paris march République → Nation. No count of planned rallies given (CGT map carte.cgt.fr).
+- Teachers: SNES-FSU https://www.snes.edu/agissons/campagnes/le-1er-decembre-dans-laction-pour-le-degel-du-point-dindice/ (published 2026-11-29T17:43Z, read 2026-11-29T18:21:20Z) "appelle à la mobilisation sous des formes diverses (rassemblements, grèves …) le mardi 1er décembre" (not a headline strike call, unlike "En grève le 17 novembre"). FSU-SNUipp https://fsu-snuipp.fr/article/le-1er-decembre-mobilisons-nous (published 2026-11-23/24, read 2026-11-29T18:21:26Z) "la mobilisation doit être massive"; asks teachers to file intention-to-strike declarations "pour tout le reste de la période"; professional elections 3–10 Dec. SE-UNSA headline "en grève le 1er décembre" (Google News, 27 Nov). Local school closures announced (e.g. Ville d'Orléans "écoles : grève mardi 1er décembre", 27 Nov; Mantes-la-Jolie accueil, Infos Yvelines 29 Nov).
