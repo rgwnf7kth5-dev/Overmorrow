@@ -98,13 +98,96 @@
         "disagree": [],
         "note": "Both models report Bárta as the Zpěvák winner, matching ČTK and Novinky."
       }
+    },
+    {
+      "claim": "eu-summit-28",
+      "outcome": "no",
+      "evidence": "https://tass.com/world/2225609",
+      "note": "consilium.europa.eu refused scripted reading (403); TASS and Euromaidan Press (27 Nov) both quote Costa at the closing press conference that 24 member states supported the €45bn loan proposal and \"we will revert to this question in December\", which the criterion lists as NO; no agreement was announced in the window.",
+      "resolved_at": "2026-11-29T05:06:00+01:00",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both models cite the same Costa remarks (24 states in support, revert in December), matching TASS and Euromaidan Press."
+      }
+    },
+    {
+      "claim": "cz-refinery-pass-28",
+      "outcome": "yes",
+      "evidence": "https://www.psp.cz/sqw/hlasy.sqw?G=89237",
+      "note": "The PSP desk snapshot (complete roll-call file for 27 Nov, checked 29 Nov 02:58) records vote No. 209 (ID 89237) at 14:05, final passage of print 311, adopted with 89 ano to 41 ne; psp.cz itself was unreachable from here, and ČTK (27 Nov 14:23) reports the Chamber passed the refinery tax unchanged.",
+      "resolved_at": "2026-11-29T05:06:00+01:00",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "google"
+        ],
+        "disagree": [
+          "openai"
+        ],
+        "note": "OpenAI read the print history as showing no final passage; psp.cz is unreachable from here, but the snapshot roll call 89237 (final passage, adopted) and ČTK both show the bill passed on 27 Nov, so the outcome stands."
+      }
+    },
+    {
+      "claim": "cz-refinery-tax-28",
+      "outcome": "no",
+      "evidence": "https://www.psp.cz/sqw/hlasy.sqw?G=89237",
+      "note": "The final passage vote on print 311 (No. 209, ID 89237, 14:05 on 27 Nov) in the PSP snapshot shows 89 ano, one short of the 90 the criterion requires; ČTK also reports 89 coalition deputies voted for it.",
+      "resolved_at": "2026-11-29T05:06:00+01:00",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both models answer no; Google cites the same vote No. 209 with 89 in favour, OpenAI wrongly reads no passage at all, which still gives no."
+      }
+    },
+    {
+      "claim": "gulf-ukmto-28",
+      "outcome": "no",
+      "evidence": "https://x.com/UK_MTO",
+      "note": "ukmto.org refused scripted reading (403); the UKMTO X feed shows no warning between 223-26 (incident of 25 Nov) and 225-26 (boarding off Balhaf, Gulf of Aden, 28 Nov, excluded) apart from Advisory 224-26, and House of Saud (updated 28 Nov) notes no UKMTO advisory confirmed the IRGC-claimed mine explosion of 27 Nov, which as an Iranian claim does not count.",
+      "resolved_at": "2026-11-29T05:06:00+01:00",
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both models report no qualifying UKMTO/JMIC incident dated 27 Nov; Google dates Advisory 224-26 to 26 Nov and describes it as a cargo vessel and military forces incident, which the criterion excludes."
+      }
+    },
+    {
+      "claim": "fr-sp-28",
+      "outcome": "no",
+      "evidence": "https://www.boursorama.com/bourse/actualites/s-p-assortit-la-note-souveraine-de-la-france-d-une-perspective-negative-480ecf2212c42e72497c6bc0bc15ec88",
+      "note": "Reuters (via Boursorama, 27 Nov 23:34) reports S&P affirmed France at A+ on Friday but revised the outlook to negative, an outlook revision that the criterion counts as NO.",
+      "resolved_at": "2026-11-29T05:06:00+01:00",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both models report A+ affirmed with the outlook revised from stable to negative on 27 Nov (Le Monde, Reuters/AFP)."
+      }
     }
   ],
   "meta": {
     "unreachable": [
       "www.electionresults.govt.nz (403)",
       "tn.nova.cz (403)",
-      "rheinmetall.com (no release found)"
+      "rheinmetall.com (no release found)",
+      "www.psp.cz (connection reset)",
+      "www.consilium.europa.eu (403)",
+      "www.ukmto.org (403)"
     ],
     "pending": []
   }
