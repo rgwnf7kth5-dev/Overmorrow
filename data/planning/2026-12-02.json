@@ -924,7 +924,7 @@
      },
      "dossier": "data/dossiers/2026-12-02/il-coalition-1.md",
      "signals": "data/dossiers/2026-12-02/il-coalition-1.signals.md",
-     "probability": 0.41,
+     "probability": 0.29,
      "forecast": {
       "baseline": {
        "status_quo": "yes",
@@ -954,102 +954,136 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-11-29T19:09:49+01:00",
+        "at_blind": "2026-11-29T21:17:16+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.5,
-        "reason_blind": "Class coalition-deal-short-window 0.30 (n=20). Up ~0.85 log-odds: same-bloc allies, reported 'by tomorrow' target, 6 Dec mandate, unity track dead. Bennett's conscription precondition and 'Wednesday at latest' keep it near even.",
+        "p_blind": 0.28,
+        "reason_blind": "Class coalition-deal-announced-short-window own record 3/20 (0.15). +1.2 log-odds: same-bloc allies, 'significant progress', 'by tomorrow/Monday' targets, 6 Dec mandate. -0.4: Kan says Bennett won't sign before Haredim, who await draft-law backing; i24 no breakthrough; bloc's own target allows Wednesday, swearing-in Thursday. Slip other-scheduled 0.085.",
         "searches": 0,
-        "at": "2026-11-29T19:14:58+01:00",
+        "at": "2026-11-29T21:21:21+01:00",
         "inputs": [
          "dossier",
-         "signals",
-         "reference-data"
+         "reference-data",
+         "signals"
         ],
-        "p": 0.48,
-        "reason": "Class 0.30 raised for allied bloc, 'by tomorrow' target, 6 Dec mandate; no deadline market, and confidence vote by 31 Dec only 0.715 tempers it. Our earlier figures here were well calibrated (Brier 0.078), no shift.",
-        "p_held": 0.51,
-        "p_if_held": 0.95
+        "p": 0.28,
+        "reason": "No market matches the signature-by-1-Dec question; B'Yachad-in-government 0.855 has no deadline, so it is context only. Our earlier figures (4 resolved, Brier 0.078, 12 points under-yes) are too few and too unrelated to justify a shift. Blind figure stands: class 3/20, plus same-bloc deadline pressure, minus Bennett's sign-after-Haredim condition.",
+        "p_held": 0.3,
+        "p_if_held": 0.95,
+        "rounds": [
+         {
+          "p": 0.48,
+          "at": "2026-11-29T19:14:58+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-11-29T19:10:56+01:00",
+        "at_blind": "2026-11-29T21:17:36+01:00",
         "inputs_blind": [
          "own-research",
          "dossier"
         ],
-        "p_blind": 0.48,
-        "reason_blind": "Haaretz/Euronews: sides optimistic of a deal by Monday, unity track collapsed, 6 Dec mandate deadline; but Bennett demands a conscription framework first, tied to UTJ talks, and Israeli signings often slip.",
-        "searches": 3,
-        "at": "2026-11-29T19:16:09+01:00",
+        "p_blind": 0.3,
+        "reason_blind": "Talks advanced, deal possible 'as early as Monday' (Haaretz), unity track dead, mandate ends 6 Dec. But Bennett won't sign before Haredim sign, Haredim won't sign without draft plan backing, no rabbinic green light (Kan via JFeed); swearing-in eyed Thursday 3 Dec so signing may slip to Wednesday. Base rate short-window coalition deals 0.30.",
+        "p_own": 0.42,
+        "searches": 4,
+        "at": "2026-11-29T21:21:34+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "p": 0.48,
-        "reason": "Markets only long-run (Together in government 0.855), no deadline match; signature hinges on Bennett's conscription condition. Our earlier figures in this case were well calibrated (Brier 0.078), no adjustment."
+        "p": 0.3,
+        "reason": "No market matches the signature-by-1-Dec question; Together-in-government 0.855 and Eisenkot-PM 0.91 bear on the outcome, not the timing. Our earlier figures (4 resolved, 3 right, 12-point yes lean) are too few and too unlike this claim to move me. Bennett-Haredi signing standoff and a Thursday swearing-in target still point to slippage.",
+        "rounds": [
+         {
+          "p": 0.48,
+          "at": "2026-11-29T19:16:09+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-11-29T19:09:44+01:00",
+        "at_blind": "2026-11-29T21:17:06+01:00",
         "inputs_blind": [
          "dossier",
-         "own-research",
          "reference-data"
         ],
-        "p_blind": 0.33,
-        "reason_blind": "Case for NO: Bennett wants conscription framework first, tied to unfinished UTJ talks; bloc target allows Wednesday; mandate runs to 6 Dec; class rate 0.3. For YES: allies, progress, unity track dead, target Monday.",
+        "p_blind": 0.25,
+        "reason_blind": "No signing is scheduled; Kan reports a circular standoff (Bennett signs only after Haredim, rabbis withhold green light), bloc target allows Wednesday, mandate runs to 6 Dec. Case for YES: Thursday swearing-in target, threat to proceed without Bennett, Monday optimism. Short-window coalition class 0.30 (3/20); slip 0.085-0.188 understates an unscheduled signing.",
         "searches": 0,
-        "at": "2026-11-29T19:17:17+01:00",
+        "at": "2026-11-29T21:21:43+01:00",
         "inputs": [
          "dossier",
-         "signals",
-         "own-research",
-         "reference-data"
+         "reference-data",
+         "signals"
         ],
-        "p": 0.33,
-        "reason": "Markets price B'Yachad in government at 0.855 but with no date; Bennett's conscription precondition and Wednesday fallback favour slip past Tuesday. Our earlier figures concern other events and ran slightly low; no change.",
-        "p_held": 0.37,
-        "p_if_held": 0.9
+        "p": 0.25,
+        "reason": "Unchanged: no market matches the signature-by-Tuesday question; B'Yachad-in-government 0.855 has no deadline and fits a 2-5 Dec signing. Circular Bennett-Haredi standoff, Wednesday slack and 6 Dec mandate keep NO likelier. From our earlier figures I take only a weak yes-lean (12 points on n=4), too thin to move on.",
+        "p_held": 0.27,
+        "p_if_held": 0.93,
+        "rounds": [
+         {
+          "p": 0.33,
+          "at": "2026-11-29T19:17:17+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
-        "searches": 0,
-        "at": "2026-11-29T19:09:48+01:00",
+        "searches": 1,
+        "at": "2026-11-29T21:17:52+01:00",
         "inputs": [
          "dossier",
          "signals",
          "reference-data"
         ],
-        "p": 0.48,
-        "reason": "No matching market (B'Yachad-in-government 0.855 is context). Class 0.30 (n=20) raised: allied parties, 'significant progress', reported sign-by-30-Nov target, 6 Dec mandate; held back by Bennett's conscription precondition and 'Wednesday at the latest'. Earlier figures well calibrated; no adjustment.",
-        "blind": "none (anchor works from the signals)"
+        "p": 0.35,
+        "reason": "No matching market. Base rate 0.30 for short-window deals; raised for allied parties, Monday optimism (Haaretz), swearing-in targeted for Thursday and mandate ending 6 Dec; cut for Kan's report that Bennett will sign only after the Haredim, who are stalled on the draft. Our earlier figures ran 12 points low on yes, so a small nudge up.",
+        "blind": "none (anchor works from the signals)",
+        "rounds": [
+         {
+          "p": 0.48,
+          "at": "2026-11-29T19:09:48+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-11-29T19:09:39+01:00",
+        "at_blind": "2026-11-29T21:17:11+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.3,
-        "reason_blind": "29 Nov talks Yashar-B'Yachad made significant progress but no signing; Bennett wants a conscription framework first; mandate lapses about 6 Dec, extendable, so no rush to sign by 1 Dec.",
-        "searches": 1,
-        "at": "2026-11-29T19:17:55+01:00",
+        "p_blind": 0.4,
+        "reason_blind": "Talks 29 Nov made significant progress, both sides optimistic of deal by Monday; but unsigned, Bennett wants a haredi conscription framework first, finance portfolio and Netanyahu rotation friction; deadline 6 Dec plus 14-day extension removes urgency. Signature needed, not understanding.",
+        "searches": 2,
+        "at": "2026-11-29T21:21:54+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "p": 0.27,
-        "reason": "No market matches the deadline; earlier Knesset figures were decent but leaned slightly low on yes; still no signing on 29 Nov and extension available."
+        "p": 0.4,
+        "reason": "Markets do not match the signature-by-1-Dec question; earlier figures (4 resolved, yes-lean 12 points) are too thin to move me. Both sides hoped for a Monday deal, but Bennett's conscription precondition and the 6 Dec deadline with extension keep signing by Tuesday below even.",
+        "rounds": [
+         {
+          "p": 0.27,
+          "at": "2026-11-29T19:17:55+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        }
       ],
       "missing": [],
@@ -1068,17 +1102,18 @@
        },
        "version": "2026-11-29"
       },
-      "combined": 0.404,
-      "calibrated": 0.414,
-      "spread": 0.21,
+      "combined": 0.314,
+      "calibrated": 0.294,
+      "spread": 0.15,
       "decomposition": {
-       "p_held": 0.439,
-       "p_if_held": 0.934,
-       "p_if_not_held": 0
+       "p_held": 0.285,
+       "p_if_held": 0.999,
+       "p_if_not_held": 0,
+       "note": "Evening check 29 Nov: the calibrated figure lies slightly above the forecasters' p_held, so p_if_held is capped at 0.999; the product is within the 2-point tolerance."
       },
       "disagreement": {
        "cause": "genuine",
-       "note": "Spread 21 points on the same facts: three forecasters read the reported plan to sign as near even, the adversarial forecaster and the outsider weight Bennett's precondition on a draft framework. Research found no scheduled signing; the evidence is mixed."
+       "note": "Evening check 29 Nov: after the rerun on the added facts the five estimates span 15 points (0.25–0.40), down from 21. The outsider (no dossier) did not have Kan's report that Bennett signs only after the Haredi parties and stays highest; the spread is within the limits, so no union-of-facts round was run."
       },
       "research": {
        "at": "2026-11-29T18:23:30Z",
@@ -1134,6 +1169,32 @@
          "trace": "data/dossiers/2026-12-02/il-coalition-1.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-11-29T21:27:06+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 16,
+       "leads_distinct": 16,
+       "already_in_dossier": 11,
+       "facts_confirmed": 4,
+       "added": [
+        "https://www.jfeed.com/news-israel/bennett-chareidim-eisenkot-coalition-standoff",
+        "https://www.jfeed.com/news-israel/eisenkot-government-swearing-in-thursday",
+        "https://www.i24news.co.il/news/news/politics/yesh-beyachad-coalition-agreement-talks"
+       ],
+       "reforecast": true,
+       "before": 0.404,
+       "after": 0.314,
+       "material": [
+        "Kan 11 via JFeed, 29 Nov 21:43 Israel time: Bennett will not sign before the Haredi parties sign, and the Haredi parties will not sign until every bloc party backs the draft-law plan; Rabbi Hirsch withholds approval.",
+        "JFeed, 29 Nov 19:30 Israel time: Eisenkot's camp aims at a swearing-in on Thursday 3 Dec and says it will form the government without Bennett or UTJ if either misses the deadline."
+       ],
+       "published_before": 0.41,
+       "published_after": 0.29
       }
      }
     },
@@ -1341,7 +1402,7 @@
      }
     }
    ],
-   "rationale": "Awaited signing: Israeli media said Eisenkot hoped to sign with Bennett by 30 Nov; Haaretz 'as early as Monday', but Bennett wants a Haredi draft framework first. Class coalition-deal-announced-short-window 0.30 (n = 20). Forecasters 0.27–0.48 (genuine disagreement), calibrated 0.41. Formal notice of a formed government that day 0.12.",
+   "rationale": "Awaited signing: Israeli media said Eisenkot hoped to sign with Bennett by 30 Nov; Haaretz 'as early as Monday', but Bennett wants a Haredi draft framework first. Class coalition-deal-announced-short-window 0.30 (n = 20). Forecasters 0.27–0.48 (genuine disagreement), calibrated 0.41. Formal notice of a formed government that day 0.12. Evening check 29 Nov: Kan 11 (via JFeed) reports that Bennett will not sign before the Haredi parties, who await rabbinic approval, and Eisenkot's camp targets a swearing-in on Thursday 3 Dec; all five forecasters reran: 0.25–0.40, calibrated 0.29.",
    "awaited": {
     "what": "A coalition agreement between Eisenkot's Yashar and Bennett's B'Yachad, which Israeli media reported Eisenkot hoped to sign by Monday 30 Nov (Haaretz: 'as early as Monday') to swear in a government by the end of the week.",
     "source": "https://www.euronews.com/2026/11/29/netanyahu-eisenkot-meeting-ends-without-deal-on-formation-of-new-government"
@@ -1828,6 +1889,26 @@
          "trace": "data/dossiers/2026-12-02/gulf-ukmto-1.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-11-29T21:27:06+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 19,
+       "leads_distinct": 14,
+       "already_in_dossier": 9,
+       "facts_confirmed": 3,
+       "added": [
+        "https://english.aawsat.com/world/5347031-jmic-17-tankers-hit-strait-hormuz-november",
+        "https://envantermedya.com/en/en-strait-of-hormuz-oil-tankers-fire-latest-attacks/",
+        "https://hormuz.now/"
+       ],
+       "reforecast": false,
+       "before": 0.62,
+       "note": "No confirmed fact is material to the outcome; the evening figure stands."
       }
      }
     }
@@ -2109,7 +2190,7 @@
      },
      "dossier": "data/dossiers/2026-12-02/cz-portal-1.md",
      "signals": "data/dossiers/2026-12-02/cz-portal-1.signals.md",
-     "probability": 0.6,
+     "probability": 0.87,
      "forecast": {
       "baseline": {
        "status_quo": "no",
@@ -2143,99 +2224,135 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-11-29T19:10:07+01:00",
+        "at_blind": "2026-11-29T21:17:14+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.55,
-        "reason_blind": "No class of 10+; outage-resolved class 1/0 and NIA 12h outage are technical. Defacement plus NUKIB forensics slows restart, but ~60h window with two working days pushes for login restoration. Stay mid-range.",
+        "p_blind": 0.8,
+        "reason_blind": "Class outage-declared-resolved-by-date (own record 1/1, prior 0.5, n<10, no wider class) starts at 0.50. Dated fact: DIA on 29 Nov evening hoped to restart Monday 30 Nov morning, leaving ~1.5 days slack to the Tuesday deadline; Czech precedents restored within hours. Forensic clearance after defacement and login-specific requirement temper: +1.4 log-odds.",
         "searches": 0,
-        "at": "2026-11-29T19:14:13+01:00",
+        "at": "2026-11-29T21:19:22+01:00",
         "inputs": [
          "dossier",
-         "signals",
-         "reference-data"
+         "reference-data",
+         "signals"
         ],
-        "p": 0.55,
-        "reason": "No market or model; no class of 10+, so stay mid-range: forensic clearance after defacement vs two working days of pressure. No earlier figures of ours in this case."
+        "p": 0.8,
+        "reason": "Signals add nothing: no market, no bookmaker or model, and no earlier figures of ours in this case, so nothing to anchor or revise against. Blind figure stands: class outage-declared-resolved-by-date starts at 0.50; DIA hoped to restart Monday morning, ~1.5 days before the deadline; forensic clearance and login requirement temper.",
+        "rounds": [
+         {
+          "p": 0.55,
+          "at": "2026-11-29T19:14:13+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-11-29T19:13:26+01:00",
+        "at_blind": "2026-11-29T21:17:37+01:00",
         "inputs_blind": [
          "own-research",
          "dossier"
         ],
-        "p_blind": 0.6,
-        "reason_blind": "Preventive shutdown after defacement, no data leak per DIA; two working days give strong pressure to restore, but forensic clearance with NUKIB and login (NIA) restart may take longer than 2.5 days.",
-        "searches": 2,
-        "at": "2026-11-29T19:15:19+01:00",
+        "p_blind": 0.72,
+        "reason_blind": "DIA spokesman (ČTK/ČT24, Sunday evening) hopes for restart Monday morning, no firm date; ~40h buffer to Tuesday 23:59; two working days push restoration. Against: defacement (title changed) plus NÚKIB forensics can drag on days; staged restart without login possible. Prior state outages short but technical/DDoS.",
+        "p_own": 0.7,
+        "searches": 3,
+        "at": "2026-11-29T21:19:33+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "p": 0.6,
-        "reason": "No market or model; preventive shutdown after defacement, two working days of pressure versus forensic clearance with NUKIB; there are no earlier figures in this case."
+        "p": 0.72,
+        "reason": "Signals are empty: no market and no bookmaker; we have no earlier figures in this case, so nothing to anchor or reconcile. Blind view holds: DIA hopes for a Monday-morning restart with about 40h of buffer, against forensic delay after the defacement and a possible restart without login.",
+        "rounds": [
+         {
+          "p": 0.6,
+          "at": "2026-11-29T19:15:19+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-11-29T19:09:51+01:00",
+        "at_blind": "2026-11-29T21:17:08+01:00",
         "inputs_blind": [
-         "dossier"
+         "dossier",
+         "reference-data"
         ],
-        "p_blind": 0.48,
-        "reason_blind": "Defacement with NUKIB involved, three services shut preventively, no restart date: forensic clearance can take days. Against: no data leak claimed, two working days of pressure, about 60 hours left.",
+        "p_blind": 0.7,
+        "reason_blind": "DIA hopes for restart Monday morning, leaving ~40h buffer; no data leak claimed; vandal-style defacement; working days press. Against: only a hope, no firm date; defacement implies write access needing forensic clearance with NUKIB; staged restart without login would not count; no reference class (n=1 technical outage, 12h).",
         "searches": 0,
-        "at": "2026-11-29T19:16:29+01:00",
+        "at": "2026-11-29T21:19:48+01:00",
         "inputs": [
          "dossier",
+         "reference-data",
          "signals"
         ],
-        "p": 0.48,
-        "reason": "No market and no earlier figures of ours in this case. Defacement plus NUKIB forensics and no announced restart date argue for days offline; working-day pressure and no reported data leak argue for a quick restart."
+        "p": 0.7,
+        "reason": "Unchanged from blind: signals hold no market, bookmaker or model, and no earlier figures of ours exist in this case, so nothing to take from them. DIA hopes for Monday-morning restart with ~40h buffer; against it, no firm date, forensic clearance with NUKIB after defacement, possible staged restart without login.",
+        "rounds": [
+         {
+          "p": 0.48,
+          "at": "2026-11-29T19:16:29+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
         "searches": 0,
-        "at": "2026-11-29T19:10:00+01:00",
+        "at": "2026-11-29T21:17:08+01:00",
         "inputs": [
          "dossier",
-         "signals"
+         "signals",
+         "reference-data"
         ],
-        "p": 0.55,
-        "reason": "No market or model. Defacement with preventive shutdown and NUKIB forensics slows restart, but two working days and heavy public use push DIA to restore login within ~60 hours. No earlier figures in this case.",
-        "blind": "none (anchor works from the signals)"
+        "p": 0.78,
+        "reason": "No market matches (signals searched three times); no fitting model. DIA said on 29 Nov evening it hopes to restart Monday morning, which leaves about 40 hours of slack. Two working days add pressure, and no data leaked. Defacement forensics, a possible partial restart without login, or a slip push it down. We have no earlier figures in this case.",
+        "blind": "none (anchor works from the signals)",
+        "rounds": [
+         {
+          "p": 0.55,
+          "at": "2026-11-29T19:10:00+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-11-29T19:10:10+01:00",
+        "at_blind": "2026-11-29T21:17:17+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.75,
-        "reason_blind": "Cyberattack outages of Czech state portals usually last hours to a couple of days; 2.5 days to restore login is likely. No direct reporting found.",
+        "p_blind": 0.88,
+        "reason_blind": "Defacement (Gothic Panda banner), DIA says no data leak, services shut preventively; spokesman Palata said Sunday evening they hope for relaunch Monday morning. Roughly 2 days of buffer to Tuesday midnight; typical government web restores after defacement take 1-3 days. Risk: forensic delay or login/NIA staying off.",
         "searches": 2,
-        "at": "2026-11-29T19:25:11+01:00",
+        "at": "2026-11-29T21:19:53+01:00",
         "inputs": [
          "own-research",
          "reference-data",
-         "signals",
-         "union-of-facts"
+         "signals"
         ],
-        "p": 0.55,
-        "reason": "Defacement means a possible compromise needing forensic checks; no restoration time given and eDoklady also off; the only precedent was a 12-hour technical outage. About 2 days remain.",
+        "p": 0.88,
+        "reason": "Unchanged: signals show no markets or models, and no earlier figures in this case. Rests on DIA's Sunday-evening hope for a Monday-morning relaunch, no data leak, and about two days of buffer to Tuesday midnight.",
         "rounds": [
          {
           "at": "2026-11-29T19:17:30+01:00",
           "reason": "first final round without the shared dossier (own research and signals only), before the union of facts",
           "p": 0.75
+         },
+         {
+          "p": 0.55,
+          "at": "2026-11-29T19:25:11+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
          }
         ]
        }
@@ -2256,22 +2373,48 @@
        },
        "version": "2026-11-29"
       },
-      "combined": 0.546,
-      "calibrated": 0.603,
-      "spread": 0.12,
+      "combined": 0.784,
+      "calibrated": 0.868,
+      "spread": 0.18,
       "disagreement": {
-       "cause": "inputs",
-       "note": "Round-one spread of 27 points came from the outsider (0.75), which works without the dossier and lacked the evening facts (portal still down at 19:19 CET, no restoration time). It reran once on the union of facts (0.55); its first figure is in rounds. The research step found nothing decisive; the evidence is mixed."
+       "cause": "genuine",
+       "note": "Evening check 29 Nov: after the rerun on the added facts the five estimates span 18 points (0.70–0.88) on the same decisive fact, DIA's hope of a restart on Monday morning; all five, the outsider included, had it. The difference is how much a hope without a firm date is worth against forensic clearance after a defacement and a possible restart without login. The targeted research found no newer statement and no fact that settles it; the evidence is mixed."
       },
       "research": {
-       "at": "2026-11-29T18:23:30Z",
-       "question": "Is Portál občana back online with login this evening, or has DIA/NÚKIB said it stays down for forensic work, and when it returns?",
-       "finding": "The portal was still down at about 19:20 Prague time. DIA's site banner still apologises for the 'dočasná nedostupnost' and says 'Další informace připravujeme', and the ČT24 evening round-up (18:42 CET) says it is 'dočasně nedostupný'. No restoration date, no statement on how far the compromise went and no forensic timeline from DIA, the Interior Ministry, NÚKIB or the government. The Wayback Machine has no capture since 25 Nov.",
+       "at": "2026-11-29T20:26:00Z",
+       "question": "Which fact would settle whether Portál občana (offline since 29 Nov 2026 after an attempted cyberattack/defacement) is public again with working login by 23:59 Prague time on Tue 1 Dec 2026: is there any statement newer than ČTK's 20:24 update on restart timing, login/NIA restoration or a staged restart; is the portal reachable now; and how long did comparable defaced state portals stay offline?",
+       "finding": "No statement newer than ČTK's 20:24 update was found: DIA's website news item and its X timeline (read 20:23-20:25 UTC) still carry only the Sunday-morning text ending 'Další informace připravujeme', and ČT24's version (modified 20:42 CET) repeats Palata's 'Doufáme, že to bude již zítra (v pondělí) ráno' with no firm date and nothing on login or a staged restart. At 20:22-20:24 UTC obcan.portal.gov.cz, portal.gov.cz and edoklady.gov.cz were unreachable (TLS connection reset / timeout), while the NIA identity portal identita.gov.cz was up and serving its login page, so the identity provider itself does not appear to have been taken down. The closest comparable is the same 'Gothic Panda Enterprises' signature defacing the Andorran police site on Saturday 28 Nov; Andorra's government preventively disabled govern.ad and other portals with 'no deadline' to restore, and govern.ad was still showing a maintenance page at 20:24 UTC Sunday (more than 24 hours on), whereas Diari d'Andorra's defaced news site was back after about 2-3 hours. The fact that would settle the forecasters' disagreement is whether DIA actually restarts Portál občana with Identita občana login on Monday 30 Nov, or announces a firm date or staged plan; that fact does not exist yet.",
        "sources": [
         "https://www.dia.gov.cz/cs/aktuality/pokus-o-kyberneticky-utok-na-portal-obcana",
-        "https://ct24.ceskatelevize.cz/clanek/media/souhrn-zasadni-udalosti-nedele-29-listopadu-380059",
+        "https://x.com/agentura_dia",
+        "https://ct24.ceskatelevize.cz/clanek/domaci/portal-obcana-celil-pokusu-o-kyberneticky-utok-preventivne-je-nepristupny-380051",
+        "https://www.ceskenoviny.cz/zpravy/portal-obcana-zustane-po-kyberutoku-nepristupny-zrejme-do-pondelniho-rana/2908251",
+        "https://archiv.hn.cz/c1-67966130-kyberneticky-utok-na-portal-obcana-je-nedostupny-stejne-tak-je-preventivne-vypnuty-portal-verejne-spravy",
         "https://www.lupa.cz/aktuality/dulezite-statni-online-sluzby-nefunguji-resi-se-pokus-o-kyberneticky-utok/",
-        "https://www.ceskenoviny.cz/"
+        "https://ekonomickydenik.cz/kyberutok-portal-obcana-gothic-panda-hackeri/",
+        "https://www.svetandroida.cz/portal-obcana-kyberneticky-utok/",
+        "https://www.ceska-justice.cz/2026/11/portal-obcana-kyberutok-gothic-panda/",
+        "https://www.identita.gov.cz/",
+        "https://elperiodic.ad/societat/govern-desactiva-preventivament-els-seus-webs-despres-del-ciberatac-atac-a-la-pagina-del-cos-de-policia/",
+        "https://www.diariandorra.ad/nacional/261129/web-diari-recupera-normalitat-despres-l-atac-hacker-gothic-panda_209924.html",
+        "https://www.govern.ad/",
+        "https://oit.colorado.gov/press-release/coloradogov-state-web-portal-homepage-resumes-normal-operation-after-cybersecurity"
+       ],
+       "searches": 5,
+       "decisive": false,
+       "by": "claude-opus-5-5",
+       "earlier": [
+        {
+         "at": "2026-11-29T18:23:30Z",
+         "question": "Is Portál občana back online with login this evening, or has DIA/NÚKIB said it stays down for forensic work, and when it returns?",
+         "finding": "The portal was still down at about 19:20 Prague time. DIA's site banner still apologises for the 'dočasná nedostupnost' and says 'Další informace připravujeme', and the ČT24 evening round-up (18:42 CET) says it is 'dočasně nedostupný'. No restoration date, no statement on how far the compromise went and no forensic timeline from DIA, the Interior Ministry, NÚKIB or the government. The Wayback Machine has no capture since 25 Nov.",
+         "sources": [
+          "https://www.dia.gov.cz/cs/aktuality/pokus-o-kyberneticky-utok-na-portal-obcana",
+          "https://ct24.ceskatelevize.cz/clanek/media/souhrn-zasadni-udalosti-nedele-29-listopadu-380059",
+          "https://www.lupa.cz/aktuality/dulezite-statni-online-sluzby-nefunguji-resi-se-pokus-o-kyberneticky-utok/",
+          "https://www.ceskenoviny.cz/"
+         ]
+        }
        ]
       },
       "shadow": {
@@ -2317,11 +2460,37 @@
          "trace": "data/dossiers/2026-12-02/cz-portal-1.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-11-29T21:27:06+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 13,
+       "leads_distinct": 13,
+       "already_in_dossier": 7,
+       "facts_confirmed": 7,
+       "added": [
+        "https://www.ceskenoviny.cz/zpravy/portal-obcana-celil-pokusu-o-kyberneticky-utok-preventivne-je-nepristupny/2908251",
+        "https://archiv.hn.cz/c1-67966130-kyberneticky-utok-na-portal-obcana-je-nedostupny-stejne-tak-je-preventivne-vypnuty-portal-verejne-spravy",
+        "https://www.ceska-justice.cz/2026/11/portal-obcana-kyberutok-gothic-panda/",
+        "https://www.dia.gov.cz/cs/aktuality/pokus-o-kyberneticky-utok-na-portal-obcana"
+       ],
+       "reforecast": true,
+       "before": 0.546,
+       "after": 0.784,
+       "material": [
+        "ČTK, updated 20:24 Prague time on 29 Nov: DIA spokesman Jakub Palata said the services are still offline, there is no firm restart date, and DIA hopes to restart them on Monday morning, 30 Nov; the first official timing, inside the window."
+       ],
+       "published_before": 0.6,
+       "published_after": 0.87
       }
      }
     }
    ],
-   "rationale": "Portál občana down since Sunday morning after a defacement; no restoration time from DIA as of Sunday evening. No class of ten cases; the one precedent (NIA outage, Oct 2025) lasted about 12 hours. Forecasters 0.48–0.60 after the outsider's union-of-facts round, calibrated 0.60."
+   "rationale": "Portál občana down since Sunday morning after a defacement; no restoration time from DIA as of Sunday evening. No class of ten cases; the one precedent (NIA outage, Oct 2025) lasted about 12 hours. Forecasters 0.48–0.60 after the outsider's union-of-facts round, calibrated 0.60. Evening check 29 Nov: DIA's spokesman told ČTK (20:24) that DIA hopes to restart the services on Monday morning, with no firm date; all five forecasters reran: 0.70–0.88, calibrated 0.87. Research found no newer statement; evidence mixed on what a hope is worth."
   },
   {
    "id": "fr-public-strike",
@@ -2638,6 +2807,27 @@
          "trace": "data/dossiers/2026-12-02/fr-strike-1.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-11-29T21:27:06+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 20,
+       "leads_distinct": 15,
+       "already_in_dossier": 10,
+       "facts_confirmed": 4,
+       "added": [
+        "https://www.cfdt-ufetam.org/ou-manifester-la-carte-des-manifestations-du-mardi-1er-decembre/",
+        "https://www.cfdt-ufetam.org/mobilisation-du-1er-decembre-2026-preavis-de-greve/",
+        "https://grenoble.snes.edu/1er-decembre-pour-les-salaires-les-pensions-et-le-point-d-indice.html",
+        "https://www.cnews.fr/france/2026-11-29/mobilisation-sociale-membres-du-public-et-du-prive-lyceens-et-etudiants-de"
+       ],
+       "reforecast": false,
+       "before": 0.674,
+       "note": "No confirmed fact is material to the outcome; the evening figure stands."
       }
      }
     },
@@ -3609,7 +3799,7 @@
      },
      "dossier": "data/dossiers/2026-12-02/cn-caixin-1.md",
      "signals": "data/dossiers/2026-12-02/cn-caixin-1.signals.md",
-     "probability": 0.68,
+     "probability": 0.67,
      "forecast": {
       "baseline": {
        "status_quo": "unclear",
@@ -3643,100 +3833,136 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-11-29T19:10:02+01:00",
+        "at_blind": "2026-11-29T21:17:09+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.62,
-        "reason_blind": "Model gives 84% below 52.0 from consensus 51.5, but four of four prints beat consensus by ~0.45, centring near 51.9; m/m falls 2/4. Tariff threat on exports leans YES. Net 62%.",
+        "p_blind": 0.64,
+        "reason_blind": "Consensus 51.5 (Reuters/Nasdaq), threshold 51.95 = 1 sd (0.45) above: 0.84 unbiased. But 4/4 beats of +0.4-0.5 (bias-centred: 0.50); Nov 2025 missed by 0.6. Half-bias mean ~51.75 gives ~0.67. Goldman 52.2/seasonal-up nudges down; EPMI -7.4 nudges up. Slip 0.002.",
         "searches": 0,
-        "at": "2026-11-29T19:14:39+01:00",
+        "at": "2026-11-29T21:20:40+01:00",
         "inputs": [
          "dossier",
-         "signals",
-         "reference-data"
+         "reference-data",
+         "signals"
         ],
-        "p": 0.62,
-        "reason": "No market; consensus 51.5 with a persistent +0.45 beat bias centres near threshold; unchanged. Our earlier figures concern the NBS index only (one October range missed low), not informative here.",
+        "p": 0.64,
+        "reason": "No market or bookmaker price exists, so the blind figure stands: consensus 51.5 against the 51.95 threshold, discounted for four straight beats of +0.4 to +0.5, with Goldman's 52.2 and the EPMI drop offsetting each other. Our earlier figures cover only the NBS index (one resolved claim) and carry no information on RatingDog. Slip 0.002.",
         "p_held": 0.998,
-        "p_if_held": 0.62
+        "p_if_held": 0.64,
+        "rounds": [
+         {
+          "p": 0.62,
+          "at": "2026-11-29T19:14:39+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-11-29T19:11:52+01:00",
+        "at_blind": "2026-11-29T21:17:40+01:00",
         "inputs_blind": [
          "own-research",
          "dossier"
         ],
-        "p_blind": 0.6,
-        "reason_blind": "Consensus 51.5 below 52.0, momentum easing and confidence low, US tariff threat; but four straight upside beats of ~0.45 put a typical print right at the threshold.",
-        "searches": 2,
-        "at": "2026-11-29T19:15:47+01:00",
+        "p_blind": 0.57,
+        "reason_blind": "Oct 52.0 near series high (Jul 50.9, Aug 51.5, Sep 52.1); consensus 51.5 but four straight +0.4-0.5 beats put the print near 51.95. EPMI fell 7.4 to 50.6, Nov 2025 fell 0.7, export-order growth slowing; Goldman sees 52.2 and exact 52.0 resolves NO. Net slight YES lean.",
+        "p_own": 0.56,
+        "searches": 6,
+        "at": "2026-11-29T21:20:57+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "p": 0.6,
-        "reason": "No market; consensus 51.5 favours YES but four straight ~0.45 upside beats land near 52.0. Earlier figures concern the NBS index only, giving little guidance; unchanged."
+        "p": 0.57,
+        "reason": "No markets or published models; earlier figures cover only the NBS index (one resolved claim, one range miss), so they say nothing about RatingDog and justify no move. Blind case stands: consensus 51.5 vs persistent ~0.45 beats, threshold 51.95, EPMI seasonal drop vs Goldman 52.2.",
+        "rounds": [
+         {
+          "p": 0.6,
+          "at": "2026-11-29T19:15:47+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-11-29T19:09:46+01:00",
+        "at_blind": "2026-11-29T21:17:06+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.6,
-        "reason_blind": "Consensus 51.5 is below 52.0, but the index beat consensus by 0.4-0.5 four times of four, which puts a repeat at 51.9-52.0; exactly 52.0 is NO. Tariff threat weighs on export orders.",
+        "p_blind": 0.59,
+        "reason_blind": "Consensus 51.5 (Reuters, n=4) favours YES, but the series beat consensus by 0.4-0.5 in all four known 2026 months, Goldman forecasts 52.2, October exports +35%, and exactly 52.0 is NO. Centre ~51.75, sd ~0.5. Against: Nov 2025 missed by 0.6, EPMI fell, tariff threat. Slip 0.002.",
         "searches": 0,
-        "at": "2026-11-29T19:16:51+01:00",
+        "at": "2026-11-29T21:21:02+01:00",
         "inputs": [
          "dossier",
-         "signals",
-         "reference-data"
+         "reference-data",
+         "signals"
         ],
-        "p": 0.6,
-        "reason": "No market; unchanged. Consensus 51.5 against four straight beats of 0.4-0.5, which lands at the 52.0 edge. Our earlier figures concern the official index only and gave an October range that missed low, so nothing transferable.",
+        "p": 0.59,
+        "reason": "Unchanged: signals hold no market, bookmaker or model on this index. Earlier figures concern only the official NBS index (one resolved claim, October range missed low), so I take nothing from them for RatingDog. Consensus 51.5 against four straight 0.4-0.5 beats and Goldman's 52.2; exactly 52.0 is NO. Slip 0.002.",
         "p_held": 0.998,
-        "p_if_held": 0.6
+        "p_if_held": 0.59,
+        "rounds": [
+         {
+          "p": 0.6,
+          "at": "2026-11-29T19:16:51+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
         "searches": 0,
-        "at": "2026-11-29T19:09:53+01:00",
+        "at": "2026-11-29T21:17:06+01:00",
         "inputs": [
          "dossier",
          "signals",
          "reference-data"
         ],
-        "p": 0.68,
-        "reason": "No market; release model (51.5, 51.95, sd 0.45) 0.84 for below, but four straight +0.4-0.5 beats; half-weighting that bias gives ~0.67. Our earlier figures concern the NBS index, not informative here.",
-        "blind": "none (anchor works from the signals)"
+        "p": 0.64,
+        "reason": "No market. Release model, consensus 51.5, threshold 51.95: P(below) 0.84 plain, 0.73 widened (sd 0.72); shifting centre to 51.75 for four straight +0.4–0.5 beats and Goldman's 52.2 call gives 0.63. EPMI drop and Nov-2025 miss offset seasonal-upside claim. Earlier figures are NBS-only, so they set nothing here.",
+        "blind": "none (anchor works from the signals)",
+        "rounds": [
+         {
+          "p": 0.68,
+          "at": "2026-11-29T19:09:53+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-11-29T19:10:00+01:00",
+        "at_blind": "2026-11-29T21:17:13+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.55,
-        "reason_blind": "No specific research; October 52.0 is elevated, slight mean reversion; strict below-52.0 threshold near coin flip.",
-        "searches": 0,
-        "at": "2026-11-29T19:17:44+01:00",
+        "p_blind": 0.56,
+        "reason_blind": "Oct RatingDog 52.0 (Sep 52.1) is a high level; official NBS fell to 49.3 in Oct (-0.8). No November consensus found. Exact 52.0 resolves NO, so slight lean to YES from mean reversion.",
+        "searches": 3,
+        "at": "2026-11-29T21:21:13+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "p": 0.55,
-        "reason": "No market; keep mean-reversion view. Earlier figures concern NBS index, not RatingDog."
+        "p": 0.56,
+        "reason": "No market or bookmaker line; earlier figures concern the official NBS index (Nov centre 49.4, flat vs 49.3), so no reason to move. Oct 52.0 is high, exact 52.0 resolves NO, slight lean to a lower print.",
+        "rounds": [
+         {
+          "p": 0.55,
+          "at": "2026-11-29T19:17:44+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        }
       ],
       "missing": [],
@@ -3755,12 +3981,12 @@
        },
        "version": "2026-11-29"
       },
-      "combined": 0.611,
-      "calibrated": 0.683,
-      "spread": 0.13,
+      "combined": 0.6,
+      "calibrated": 0.671,
+      "spread": 0.08,
       "decomposition": {
        "p_held": 0.998,
-       "p_if_held": 0.681,
+       "p_if_held": 0.671,
        "p_if_not_held": 0
       },
       "release": {
@@ -3813,11 +4039,41 @@
          "trace": "data/dossiers/2026-12-02/cn-caixin-1.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-11-29T21:27:06+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 17,
+       "leads_distinct": 17,
+       "already_in_dossier": 6,
+       "facts_confirmed": 9,
+       "added": [
+        "https://longbridge.com/zh-CN/news/307012979",
+        "https://investinglive.com/news/china-sp-global-rating-dog-manufacturing-pmi-499-expected-505-20251201/",
+        "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261127_1965949.html",
+        "https://www.ksat.com/news/2026/11/10/chinas-trade-surplus-surpasses-1-trillion-for-a-2nd-straight-year-as-exports-surge-35/",
+        "https://www.stats.gov.cn/english/PressRelease//202611/t20261116_1965843.html",
+        "https://www.bifu.co/news/detail/china-private-sector-pmi-expected-to-show-slower-growth-in-october",
+        "https://www.thestar.com.my/business/business-news/2026/11/02/china-factory-growth-slows-in-october-as-export-orders-ease-private-pmi-shows"
+       ],
+       "reforecast": true,
+       "before": 0.611,
+       "after": 0.6,
+       "material": [
+        "ETNet via Longbridge, 27 Nov: Goldman Sachs forecasts the November RatingDog PMI at 52.2, above October's 52.0, the first named forecast on the other side of the threshold from the 51.5 consensus.",
+        "Same report: the November strategic emerging industries PMI fell 7.4 points to 50.6, put down mainly to seasonality; the only November factory survey out so far."
+       ],
+       "published_before": 0.68,
+       "published_after": 0.67
       }
      }
     }
    ],
-   "rationale": "RatingDog (ex-Caixin) PMI consensus 51.5 vs previous 52.0, one scale (0.45) apart; four straight beats of about 0.45. Forecasters 0.55–0.68, calibrated 0.68. The official NBS PMI (30 Nov) is known to the morning run."
+   "rationale": "RatingDog (ex-Caixin) PMI consensus 51.5 vs previous 52.0, one scale (0.45) apart; four straight beats of about 0.45. Forecasters 0.55–0.68, calibrated 0.68. The official NBS PMI (30 Nov) is known to the morning run. Evening check 29 Nov: Goldman Sachs forecasts 52.2 (ETNet, 27 Nov) against the 51.5 consensus, and the November emerging-industries PMI fell 7.4 points to 50.6; all five forecasters reran: 0.56–0.64, calibrated 0.67."
   },
   {
    "id": "eu-telecoms-council",
@@ -3876,7 +4132,7 @@
      },
      "dossier": "data/dossiers/2026-12-02/eu-telecoms-1.md",
      "signals": "data/dossiers/2026-12-02/eu-telecoms-1.signals.md",
-     "probability": 0.85,
+     "probability": 0.95,
      "forecast": {
       "baseline": {
        "status_quo": "yes",
@@ -3908,100 +4164,136 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-11-29T19:10:07+01:00",
+        "at_blind": "2026-11-29T21:17:08+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.74,
-        "reason_blind": "General approaches put on a Council agenda are usually agreed (Coreper pre-cooks); slip class eu-council-adoption 0.075. Discount for unread agenda (could be progress report) and 'tenteront' wording. No class of 10+: capped within 15-85%.",
+        "p_blind": 0.86,
+        "reason_blind": "No sourced outcome class; slip eu-council-adoption 0.075 (own 0/2, n small; wider other-scheduled 0.085). Dated facts: Coreper I approved Irish compromise 20 Nov; Council doc 15995/26 of 23 Nov titled 'General approach' filed for 1 Dec with Italy/Luxembourg statements; diplomat 'pretty confident'. Minus residual reservations (FR/ES/SE earlier).",
         "searches": 0,
-        "at": "2026-11-29T19:14:13+01:00",
+        "at": "2026-11-29T21:19:57+01:00",
         "inputs": [
          "dossier",
-         "signals",
-         "reference-data"
+         "reference-data",
+         "signals"
         ],
-        "p": 0.74,
-        "reason": "No market. Slip 0.075 class; held-and-GA-item uncertainty (agenda unread, \"tenteront\") gives 0.92 x 0.80. No earlier figures of ours in this case.",
-        "p_held": 0.92,
-        "p_if_held": 0.8
+        "p": 0.86,
+        "reason": "Signals add nothing: no market or model, and we have no earlier figures in this case, so nothing to anchor on. Blind figure stands: slip 0.075; Coreper I approved compromise 20 Nov; doc 15995/26 titled 'General approach' filed for 1 Dec; diplomat 'pretty confident'; residual reservations.",
+        "p_held": 0.93,
+        "p_if_held": 0.92,
+        "rounds": [
+         {
+          "p": 0.74,
+          "at": "2026-11-29T19:14:13+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-11-29T19:13:26+01:00",
+        "at_blind": "2026-11-29T21:17:55+01:00",
         "inputs_blind": [
          "own-research",
          "dossier"
         ],
-        "p_blind": 0.78,
-        "reason_blind": "AFP and Toute l'Europe agendas say ministers will try to adopt a common position; urgency from May 2027 expiry; Council documents exist; risk the item is only a progress report or open issues on EU-operator share.",
-        "searches": 1,
-        "at": "2026-11-29T19:15:19+01:00",
+        "p_blind": 0.92,
+        "reason_blind": "Council doc 15995/26 (24 Nov) says Coreper agreed to submit the text to the 1 Dec Council for a general approach; it is listed as a GA item, not a progress report. Italy and Luxembourg filed statements. Agence Europe reports some reservations remain but a diplomat is 'pretty confident'. GAs that Coreper has cleared rarely fail; the May 2027 expiry adds pressure.",
+        "p_own": 0.9,
+        "searches": 3,
+        "at": "2026-11-29T21:20:11+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "p": 0.78,
-        "reason": "No market; agendas say ministers will try to adopt a position, urgency from May 2027 expiry, risk of only a progress report; there are no earlier figures in this case."
+        "p": 0.92,
+        "reason": "The signals add no market or bookmaker figure, and we have no earlier figures in this case, so there is nothing to anchor on and no reason to move. The estimate stays at 0.92: Coreper cleared the text (doc 15995/26) and filed it for a 1 Dec general approach; some reservations remain but are covered by statements.",
+        "rounds": [
+         {
+          "p": 0.78,
+          "at": "2026-11-29T19:15:19+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-11-29T19:09:51+01:00",
+        "at_blind": "2026-11-29T21:17:05+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.7,
-        "reason_blind": "Agendas say ministers will try to agree; Council agenda unread, so item could be a progress report or debate; security-committee work ran into November. Yet listed general approaches usually pass; 2027 expiry presses. Held 0.92, if held 0.76.",
+        "p_blind": 0.89,
+        "reason_blind": "Against: Coreper rejected first compromise 18 Nov; Agence Europe 27 Nov cites continuing reservations, presidency only 'hopes'; Italy and Luxembourg statements; Council agenda page unread; same-day evidence deadline. For: Coreper I approved revised text 20 Nov; doc 15995/26 titled 'General approach' filed for 1 Dec. Slip class rate 0.075 (0/2).",
         "searches": 0,
-        "at": "2026-11-29T19:16:29+01:00",
+        "at": "2026-11-29T21:20:25+01:00",
         "inputs": [
          "dossier",
-         "signals",
-         "reference-data"
+         "reference-data",
+         "signals"
         ],
-        "p": 0.7,
-        "reason": "No market and no earlier figures of ours. Strongest NO case: Council agenda unread, so the item may be a progress report; \"will try\" wording. Listed general approaches usually pass and the 2027 expiry presses.",
-        "p_held": 0.92,
-        "p_if_held": 0.76
+        "p": 0.89,
+        "reason": "Unchanged from blind: signals hold no market, bookmaker or model, and no earlier figures of ours in this case, so nothing to take from them. Coreper I approved revised text 20 Nov; doc 15995/26 'General approach' filed for 1 Dec. Against: 18 Nov rejection, continuing reservations, Italy/Luxembourg statements, same-day evidence deadline.",
+        "p_held": 0.94,
+        "p_if_held": 0.95,
+        "rounds": [
+         {
+          "p": 0.7,
+          "at": "2026-11-29T19:16:29+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
         "searches": 0,
-        "at": "2026-11-29T19:10:00+01:00",
+        "at": "2026-11-29T21:17:07+01:00",
         "inputs": [
          "dossier",
          "signals",
          "reference-data"
         ],
-        "p": 0.78,
-        "reason": "No market. Two press agendas list a common-position attempt; general approaches put to ministers usually pass. Slip rate 0.075, unreadable Council agenda and 'tenteront' plus security-share dispute trim it. No earlier figures in this case.",
-        "blind": "none (anchor works from the signals)"
+        "p": 0.9,
+        "reason": "No market or fitting model; reason from facts. Coreper I approved the Irish compromise on 20 Nov, Council doc 15995/26 is titled 'General approach' for 1 Dec with Italian and Luxembourg statements (abstention-style signals), diplomat 'pretty confident'. Discount for slip (~0.075) and lingering reservations. No earlier figures of ours in this case.",
+        "blind": "none (anchor works from the signals)",
+        "rounds": [
+         {
+          "p": 0.78,
+          "at": "2026-11-29T19:10:00+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-11-29T19:10:10+01:00",
+        "at_blind": "2026-11-29T21:17:10+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.8,
-        "reason_blind": "Council adoption slip rate ~7.5%; urgent 2 GHz file presumably scheduled for general approach; no direct check done.",
-        "searches": 0,
-        "at": "2026-11-29T19:17:30+01:00",
+        "p_blind": 0.86,
+        "reason_blind": "General approach is the stated aim on the 1 Dec TTE agenda; Irish presidency is on its third compromise text; operator authorisations expire May 2027, so urgency is high. Council GAs on agenda usually pass; slip class estimate 0.075; residual risk from open fee and sovereignty issues.",
+        "searches": 1,
+        "at": "2026-11-29T21:20:35+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "p": 0.8,
-        "reason": "No market or earlier figures; blind view unchanged."
+        "p": 0.86,
+        "reason": "No earlier figures in this case and no markets or bookmakers, so no reason to move; stays on the agenda aim of a general approach on 1 Dec, third compromise text, May 2027 expiry urgency, slip rate 0.075.",
+        "rounds": [
+         {
+          "p": 0.8,
+          "at": "2026-11-29T19:17:30+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        }
       ],
       "missing": [],
@@ -4020,13 +4312,14 @@
        },
        "version": "2026-11-29"
       },
-      "combined": 0.762,
-      "calibrated": 0.848,
-      "spread": 0.1,
+      "combined": 0.888,
+      "calibrated": 0.949,
+      "spread": 0.06,
       "decomposition": {
-       "p_held": 0.92,
-       "p_if_held": 0.924,
-       "p_if_not_held": 0
+       "p_held": 0.935,
+       "p_if_held": 0.999,
+       "p_if_not_held": 0,
+       "note": "Evening check 29 Nov: the calibrated figure lies slightly above the forecasters' p_held, so p_if_held is capped at 0.999; the product is within the 2-point tolerance."
       },
       "disagreement": null,
       "shadow": {
@@ -4072,11 +4365,40 @@
          "trace": "data/dossiers/2026-12-02/eu-telecoms-1.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-11-29T21:27:06+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 20,
+       "leads_distinct": 16,
+       "already_in_dossier": 2,
+       "facts_confirmed": 6,
+       "added": [
+        "https://agenceurope.eu/en/bulletin/article/13986/5/mobile-satellite-services-eu-states-agree-compromise-ahead-of-1-december-telecommunications-council",
+        "https://www.parlament.gv.at/gegenstand/XXVIII/EU/106657",
+        "https://agenceurope.eu/en/bulletin/article/118882/3",
+        "https://agenceurope.eu/en/bulletin/article/13984/13/irish-presidency-of-eu-council-compromise-on-mobile-satellite-services-mss-rejected-by-france-spain-and-sweden",
+        "https://agenceurope.eu/en/bulletin/article/13985/7/mobile-satellite-services-meps-ready-to-open-negotiations-with-council-of-eu",
+        "https://ts2.tech/en/eu-ministers-target-december-1-agreement-on-mobile-satellite-spectrum-rules/"
+       ],
+       "reforecast": true,
+       "before": 0.762,
+       "after": 0.888,
+       "material": [
+        "Agence Europe, 20 Nov: Coreper I approved the Irish presidency's revised compromise on the mobile satellite services regulation.",
+        "Council document 15995/26 of 23 Nov is titled 'General approach' and filed for the TTE Council of 1 Dec, with statements by Italy and Luxembourg; the item is not a progress report."
+       ],
+       "published_before": 0.85,
+       "published_after": 0.95
       }
      }
     }
    ],
-   "rationale": "Telecoms Council aims at a general approach on the 2 GHz mobile satellite services regulation (licences of Viasat and EchoStar expire May 2027); agenda from Toute l'Europe/AFP, the Council page refused our reader. Slip class eu-council-adoption 0.075. Forecasters 0.70–0.80, calibrated 0.85."
+   "rationale": "Telecoms Council aims at a general approach on the 2 GHz mobile satellite services regulation (licences of Viasat and EchoStar expire May 2027); agenda from Toute l'Europe/AFP, the Council page refused our reader. Slip class eu-council-adoption 0.075. Forecasters 0.70–0.80, calibrated 0.85. Evening check 29 Nov: Coreper I approved the revised compromise on 20 Nov (Agence Europe) and Council document 15995/26 files the text for a general approach on 1 Dec; all five forecasters reran: 0.86–0.92, calibrated 0.95."
   }
  ],
  "dropped": [
