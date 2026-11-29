@@ -16842,6 +16842,58 @@
           "note": "Final polls before the 29 Nov election diverge: Demócrata average gives PP+Vox 191 seats, SW Demoscopia 172 with the PSOE ahead, CIS a 10-point PSOE lead; even with a right-wing majority, an investiture by 31 Jan must fit between the Cortes constituting about 23 Dec and the holidays.",
           "note_cs": "Poslední průzkumy před volbami 29. listopadu se rozcházejí: průměr Demócrata dává PP a Vox 191 křesel, SW Demoscopia 172 s náskokem PSOE, CIS desetibodový náskok PSOE; i při pravicové většině se musí volba premiéra do 31. ledna vejít mezi ustavení Cortes kolem 23. prosince a svátky.",
           "market_note": "Polymarket (Feijóo next PM, 0.895) has no deadline; this question needs an investiture by 31 Jan, so the market is only a ceiling."
+        },
+        {
+          "at": "2026-11-29T21:52:30+01:00",
+          "p": 0.65,
+          "combined": 0.655,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.65,
+              "reason": "Clear-bloc investitures historically land 1-6 weeks after constitution (2011: 7 days; 2019: Christmas, 5 weeks). 39-day window fits. Risks: 30% count, Vox yes vote essential, coalition haggling over holidays.",
+              "at": "2026-11-29T21:51:55+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.62,
+              "reason": "At 30% count PP+Vox=181 (+UPN 2), clear majority; but Vox yes votes essential (abstention fails), regional talks dragged months, and Cortes only 23 Dec with holidays leaves ~5 weeks.",
+              "at": "2026-11-29T21:52:03+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.52,
+              "reason": "PP+Vox 181 on only 30% counted; thin cushion. Cortes sit 23 Dec, leaving 39 holiday days; Vox with 49 seats can drag talks as in regions; 2019 and 2023 investitures took 5-9 weeks.",
+              "at": "2026-11-29T21:52:02+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.82,
+              "reason": "Polymarket 97.75% Feijóo next PM (no deadline). Discounted for 30%-count shifts, Vox deal friction and Christmas slippage after 23 Dec Cortes; 2011 precedent shows majority investiture within a week.",
+              "at": "2026-11-29T21:52:26+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.62,
+              "reason": "PP+Vox+UPN about 183 on 30% count gives arithmetic path; Vox likely backs Feijoo, but count may shift and Vox price talks plus holidays could push the vote past 31 Jan.",
+              "at": "2026-11-29T21:52:30+01:00"
+            }
+          ],
+          "market": {
+            "source": "polymarket",
+            "p": 0.9775,
+            "url": "https://polymarket.com/event/next-prime-minister-of-spain-20260625005215443",
+            "read_at": "2026-11-29T20:52:05.080Z",
+            "note": "Next PM of Spain, Feijóo Yes; no 31 Jan deadline; closes 2026-11-30T04:59Z; vol ~3.8M"
+          },
+          "note": "Spain voted on 29 Nov with turnout near 79%. Provisional results with just over 30% of votes counted (BBC, 20:40 GMT): PP 132, PSOE 120, Vox 49, UPN 2 — PP and Vox above the 176-seat majority. Feijóo still needs Vox's yes votes and an investiture vote after the Cortes convene on 23 Dec.",
+          "note_cs": "Ve Španělsku se 29. listopadu volilo při účasti blízko 79 %. Podle předběžných výsledků po sečtení necelé třetiny hlasů (BBC, 21:40 SEČ) má PP 132 mandátů, PSOE 120, Vox 49 a UPN 2, takže PP a Vox mají dohromady víc než potřebných 176 křesel. Feijóo ale potřebuje kladné hlasy Voxu a hlasování o důvěře po ustavení Cortes 23. prosince.",
+          "market_note": "Polymarket 'Next Prime Minister of Spain?' Feijóo 0.9775 (read 20:52Z, volume about $3.8m) has no 31 Jan deadline; our criterion needs the investiture vote by 31 Jan, after the Cortes convene on 23 Dec and a PP–Vox agreement, with less than a third of the vote counted."
         }
       ]
     },
