@@ -1,0 +1,32 @@
+{
+ "claim": "The European Commission adopts its energy security package, including a legislative proposal that revises or replaces the EU gas security-of-supply rules (Regulation (EU) 2017/1938), at its College meeting on Wednesday 2 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-11-30T19:17:45Z",
+   "ambiguous": true,
+   "scenario": "If the College adopts the package on 2 December but the first qualifying publication is dated 3 December, one reader could treat the claim as Pending because the package was adopted but the documents were not yet readable that day. Another could resolve NO because the required publication did not occur within the event window.",
+   "yes_requires": "Within the stated 2 December 2026 Brussels-time window, the Commission must publish an energy security package through a press release, Daily News item, or EUR-Lex/COM document dated that day. The package must contain at least one proposal for a regulation that revises, replaces, or repeals Regulation (EU) 2017/1938 on security of gas supply.",
+   "decided_by": "European Commission publication records establish the date and package contents; the legislative proposal establishes whether it revises, replaces, or repeals Regulation (EU) 2017/1938."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-11-30T19:17:53Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "On 2 December 2026 (Europe/Brussels), the European Commission must adopt and publish (via press release, Daily News, or a EUR-Lex/COM document dated 2 December 2026) an energy security package containing at least one proposal for a regulation that revises, replaces, or repeals Regulation (EU) 2017/1938 on security of gas supply.",
+   "decided_by": "Official publications by the European Commission (press release, Daily News, or EUR-Lex/COM documents)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-11-30T19:19:06Z",
+   "ambiguous": true,
+   "scenario": "A 2 December 2026 press release or Daily News item says the College adopted an energy-security package including a proposal for a regulation that revises or replaces Regulation (EU) 2017/1938, but the proposal text is not attached and is not readable on EUR-Lex that day. One reader treats the announcement as a qualifying publication that contains the proposal and resolves YES; another treats the proposal as not yet contained in a readable document and resolves Pending, or NO once the window ends without the text.",
+   "yes_requires": "On 2 December 2026 (Europe/Brussels), the European Commission publishes a press release, Daily News item, or EUR-Lex/COM document dated that day presenting an energy-security package that contains at least one proposal for a regulation revising, replacing, or repealing Regulation (EU) 2017/1938.",
+   "decided_by": "The European Commission’s publications of that date (press release, Daily News, or EUR-Lex/COM document), under the stated criterion."
+  }
+ ]
+}

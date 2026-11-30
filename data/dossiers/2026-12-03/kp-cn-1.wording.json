@@ -1,0 +1,32 @@
+{
+ "claim": "By 23:59 Beijing time on Wednesday 2 December 2026, Kim Jong Un and Xi Jinping hold talks in China during Kim's state visit, as reported by Xinhua or KCNA.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-11-30T19:17:11Z",
+   "ambiguous": true,
+   "scenario": "If Xinhua reports that the leaders stopped and spoke briefly at a reception but does not characterize the encounter as talks or a meeting, one reader could count it as a meeting 'in any format,' while another could treat it as an incidental exchange.",
+   "yes_requires": "After Kim Jong Un enters China for the state visit, he and Xi Jinping must meet in China in any format between 00:00 Beijing time on December 1 and 23:59 Beijing time on December 2, 2026. A qualifying report may be published after the deadline if the meeting itself occurred within the window.",
+   "decided_by": "Reporting by Xinhua or KCNA, or by an established outlet quoting either agency."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-11-30T19:17:29Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Kim Jong Un and Xi Jinping must hold a meeting in any format in China during Kim's visit, taking place no later than 23:59 Beijing time (UTC+8) on 2 December 2026, and this meeting must be reported by Xinhua or KCNA.",
+   "decided_by": "Xinhua or KCNA (or an established news outlet quoting either)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-11-30T19:18:06Z",
+   "ambiguous": true,
+   "scenario": "They meet in China inside the window, but Xinhua and KCNA never say so and only a disputably 'established' outlet covers it, or a later agency report says they talked during a visit that continues past 2 December without dating the meeting before 23:59. YES is report-triggered and NO is event-triggered, so one careful reader can resolve YES and another NO on the same facts; a brief greeting, or a visit not labeled a state visit, creates the same split.",
+   "yes_requires": "Xinhua or KCNA, or an established outlet quoting either, reports that Kim Jong Un and Xi Jinping held a meeting in any format in China after Kim entered China and by 23:59 Beijing time (UTC+8) on 2 December 2026, with that meeting inside 2026-12-01 00:00 to 2026-12-02 23:59 Asia/Shanghai. A later report still counts if it places the talks inside the window.",
+   "decided_by": "Xinhua or KCNA, or an established outlet quoting either."
+  }
+ ]
+}

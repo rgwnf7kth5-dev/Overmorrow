@@ -1,0 +1,32 @@
+{
+ "claim": "By 23:59 Beijing time on Wednesday 2 December 2026, China and North Korea sign at least one agreement, treaty or cooperation document, or issue a joint statement, during Kim Jong Un's state visit, as reported by Xinhua or KCNA.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-11-30T19:17:16Z",
+   "ambiguous": true,
+   "scenario": "If the only accessible report is from a longstanding but little-known specialist outlet quoting KCNA, one reader might consider that outlet established and resolve YES, while another might reject it as an ineligible source and resolve NO. The criterion does not define what makes an outlet established.",
+   "yes_requires": "After Kim Jong Un enters China for his state visit, and within the stated Beijing-time window from 00:00 on December 1 through 23:59 on December 2, 2026, the two sides must sign at least one agreement, treaty, memorandum, or other cooperation document, or issue a joint statement, declaration, or communiqué. A qualifying source must report the signing or issuance. Separate national readouts, statem",
+   "decided_by": "Reporting from Xinhua or KCNA, or from an established outlet quoting either agency."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-11-30T19:17:19Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "China and North Korea must sign at least one agreement, treaty, memorandum, or cooperation document, or issue a joint statement, declaration, or communiqué during Kim Jong Un's state visit to China by 23:59 Beijing time on December 2, 2026, as reported by Xinhua or KCNA.",
+   "decided_by": "Xinhua or KCNA (or an established news outlet quoting either)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-11-30T19:18:29Z",
+   "ambiguous": true,
+   "scenario": "Kim enters China on 30 November 2026 and Xinhua reports a memorandum signed that evening, before 1 December 00:00 Beijing time. One reader applies the criterion's span from entry through 23:59 on 2 December and resolves YES; another applies the event window's rule that the claim is NO unless the signing occurs inside 1–2 December and resolves NO.",
+   "yes_requires": "Xinhua or KCNA, or an established outlet quoting either, reports that during Kim Jong Un's state visit to China the two sides signed at least one agreement, treaty, memorandum or other cooperation document (by leaders, ministers or agencies), or issued a joint statement, joint declaration or joint communiqué, and that the signing or issuance occurred after Kim's entry into China and by 23:59 Beiji",
+   "decided_by": "Reports by Xinhua or KCNA, or by an established outlet quoting either; a signing or issuance not so reported does not count."
+  }
+ ]
+}

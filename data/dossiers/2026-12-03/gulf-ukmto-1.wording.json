@@ -1,0 +1,32 @@
+{
+ "claim": "UKMTO or JMIC reports at least one attack, explosion, mine strike, projectile or drone hit, armed hostile approach, boarding, hijacking or seizure involving a merchant vessel in the Strait of Hormuz, the Persian Gulf, the Gulf of Oman, the Arabian Sea, the Gulf of Aden, the Bab el-Mandeb or the Red Sea that took place on Wednesday 2 December 2026 (00:00–23:59 Gulf time); interdictions by US or allied forces enforcing the blockade of Iran do not count.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-11-30T19:17:26Z",
+   "ambiguous": true,
+   "scenario": "If the only report places an explosion two nautical miles from a merchant vessel without calling it a near miss, one reader could count it as close enough while another could exclude it. The criterion gives no distance threshold for 'close to.'",
+   "yes_requires": "At least one qualifying incident involving a merchant vessel must occur in one of the listed waters during the 2 December 2026 Gulf Standard Time window (UTC+4), and UKMTO or JMIC must report it within the allowed 72-hour resolution period. Qualifying incidents include attacks, explosions, mine strikes, projectile or drone hits, armed craft firing on or attempting to board a vessel, boardings, hij",
+   "decided_by": "The resolver uses UKMTO or JMIC reporting, either directly through the specified official channels or as quoted by a wire service or established outlet. The incident time, not the publication time, de"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-11-30T19:17:32Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "UKMTO or JMIC (or an established news outlet quoting them) reports a qualifying incident (attack, explosion, mine strike, projectile/drone hit, close explosion/projectile, hostile approach with fire or boarding attempt, boarding, hijacking, or seizure) involving a merchant vessel in the specified Middle Eastern waters that occurred on 2 December 2026 between 00:00 and 23:59 UTC+4, excluding interd",
+   "decided_by": "Reports by UKMTO or JMIC (via ukmto.org, UKMTO's X account, or established news outlets quoting them) published within 72 hours after the event window."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-11-30T19:18:30Z",
+   "ambiguous": true,
+   "scenario": "UKMTO reports a projectile or explosion a few nautical miles from a fishing dhow or small commercial craft as suspicious activity with no damage, or a US or partner boarding without saying it enforced the Iran blockade. One reader treats that distance as 'close' and the craft as a merchant vessel, or the boarding as a countable seizure; another treats the distance as not close, a dhow or fishing vessel as not a merchant vessel, or the boarding as an excluded blockade interdiction.",
+   "yes_requires": "UKMTO or JMIC reports at least one qualifying incident involving a merchant vessel in the Strait of Hormuz, Persian (Arabian) Gulf, Gulf of Oman, Arabian Sea (including waters around Socotra), Gulf of Aden, Bab el-Mandeb, or Red Sea that occurred between 00:00 and 23:59 Gulf Standard Time (UTC+4) on 2 December 2026. Qualifying incidents are an attack, explosion, mine strike, projectile or drone hi",
+   "decided_by": "UKMTO or JMIC reporting on ukmto.org, UKMTO's X account, or a wire or established outlet quoting UKMTO or JMIC, applied by the claim resolver"
+  }
+ ]
+}

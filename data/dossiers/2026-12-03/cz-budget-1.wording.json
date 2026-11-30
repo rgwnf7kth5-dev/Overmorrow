@@ -1,0 +1,32 @@
+{
+ "claim": "The Chamber of Deputies approves the government's 2027 state budget bill (print 324) in its third reading on Wednesday 2 December 2026 (final vote by 23:59 Prague time).",
+ "runs": [
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-11-30T19:17:04Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Czech Chamber of Deputies must hold the final vote on and approve the 2027 state budget bill (sněmovní tisk 324) as a whole in its third reading between 00:00 and 23:59 on 2 December 2026 (Europe/Prague time).",
+   "decided_by": "The psp.cz vote record or stenographic record, or reports from ČTK, ČT24, or another major Czech outlet."
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-11-30T19:17:04Z",
+   "ambiguous": true,
+   "scenario": "If the third reading is interrupted, then resumes later on 2 December and the bill passes before the deadline, one reader could resolve YES because the final vote met the deadline, while another could resolve NO because the criterion explicitly lists interruption before the final vote as a NO condition.",
+   "yes_requires": "The Czech Chamber of Deputies holds the final third-reading vote on the government's 2027 state budget bill (print 324) as a whole and approves it within the specified 2 December 2026 window, Prague time.",
+   "decided_by": "The Chamber's vote, as documented in the official psp.cz vote or stenographic record or reported by ČTK, ČT24, or another major Czech outlet."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-11-30T19:17:40Z",
+   "ambiguous": true,
+   "scenario": "Third reading of tisk 324 begins on 1 December, is adjourned overnight, and the final vote approving the bill as a whole is recorded on psp.cz at 15:00 on 2 December. One reader treats that in-window approving vote as YES; another treats the NO clause as controlling because third reading was not opened on 2 December, or because it was adjourned before the final vote. The same split arises if psp.cz and ČTK disagree on the result or timestamp, since no source has priority.",
+   "yes_requires": "Between 00:00 and 23:59 Europe/Prague on Wednesday 2 December 2026, the Chamber of Deputies holds the final vote on the government's 2027 state budget bill, sněmovní tisk 324, as a whole in third reading, and that vote approves the bill.",
+   "decided_by": "The psp.cz vote record or stenographic record, or a report by ČTK, ČT24, or another major Czech outlet."
+  }
+ ]
+}

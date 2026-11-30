@@ -1,0 +1,32 @@
+{
+ "claim": "Inditex reports, in its nine-month results of 2 December 2026, that store and online sales in constant currency grew by at least 8% in the first weeks of the fourth quarter (from 1 November 2026).",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-11-30T19:18:54Z",
+   "ambiguous": true,
+   "scenario": "If a same-day correction changes the figure from 8.0% to 7.9% and the press release and CNMV filing show different versions, one reader could use the press release and the other the filing. The criterion does not specify which source or version takes precedence.",
+   "yes_requires": "Inditex must publish its Interim Nine Months 2026 Results within the stated Europe/Madrid window on 2 December 2026. The headline trading update must print constant-currency growth of at least 8% for combined store and online sales from 1 November 2026 through the latest date named in that sentence, compared with the same period in 2025. The shorter bracketed period does not count.",
+   "decided_by": "The figure as printed in the headline trading update of Inditex’s official results press release or CNMV filing."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-11-30T19:18:59Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Inditex must publish its 'Interim Nine Months 2026 Results' on 2 December 2026 (Europe/Madrid time) reporting that store and online sales in constant currency grew by 8% or higher for the period starting 1 November 2026 and ending on the latest date named in the headline trading-update sentence, compared to the same period in 2025.",
+   "decided_by": "The Inditex 'Interim Nine Months 2026 Results' press release or CNMV filing published on 2 December 2026."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-11-30T19:20:42Z",
+   "ambiguous": true,
+   "scenario": "The release has two non-bracketed constant-currency store-and-online trading sentences from 1 November 2026 that end on different dates and straddle 8% (for example a lead line of 7.5% to 30 November and another of 8.5% to 8 December). One reader treats only the visual headline sentence as the 'headline trading-update sentence' and resolves NO; the other treats the sentence naming the latest date as that sentence and resolves YES.",
+   "yes_requires": "On 2 December 2026 (Europe/Madrid), Inditex's 'Interim Nine Months 2026 Results' press release or CNMV filing prints a constant-currency store-and-online sales growth rate versus the same period of 2025, for 1 November 2026 through the latest date named in the headline trading-update sentence, and that printed figure is 8% or higher.",
+   "decided_by": "The figure as printed in that Inditex press release / CNMV filing of 2 Dec 2026, not later commentary, reported-currency growth, a shorter bracketed period, Q3, profit, or margins."
+  }
+ ]
+}

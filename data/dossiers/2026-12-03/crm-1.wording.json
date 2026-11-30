@@ -1,0 +1,32 @@
+{
+ "claim": "Salesforce's third-quarter fiscal 2027 revenue, reported on Wednesday 2 December 2026 after the US close, is at least $11.46 billion (the midpoint of its own guidance range of $11.42–11.50 billion).",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-11-30T19:18:41Z",
+   "ambiguous": true,
+   "scenario": "If the initial press release table shows $11,459 million and a corrected table in a same-day Form 8-K shows $11,460 million, one reader could use the figure first reported and resolve NO, while another could use the corrected figure and resolve YES. The criterion does not specify which version controls.",
+   "yes_requires": "Salesforce releases results within the specified December 2, 2026 Pacific-time window, and the financial-statement table shows GAAP total revenues of at least US$11,460 million for the quarter ended October 31, 2026.",
+   "decided_by": "The release time and the total revenues line in Salesforce’s official earnings press release or Form 8-K financial-statement table, not the guidance range or the press release headline."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-11-30T19:18:45Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Salesforce must release its Q3 FY2027 earnings on December 2, 2026 (Pacific Time), and the financial-statement table in the press release or Form 8-K must report GAAP total revenues for the quarter ended October 31, 2026, of $11,460 million or more.",
+   "decided_by": "The financial-statement table in Salesforce's Q3 FY2027 earnings press release or Form 8-K."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-11-30T19:19:55Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Salesforce's press release or Form 8-K published on 2 Dec 2026 (Pacific time) prints GAAP total revenues for the quarter ended 31 Oct 2026 of $11,460 million or more in the financial-statement table.",
+   "decided_by": "The total-revenues figure printed in that financial-statement table in the Salesforce press release / Form 8-K of 2 Dec 2026 (Pacific time)."
+  }
+ ]
+}

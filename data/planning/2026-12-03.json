@@ -308,7 +308,7 @@
          "source": "pipeline/reference-data/cz-chamber.json final_votes_on_bills",
          "hint": {
           "class": "state budget third readings dealt with at their meeting",
-          "rate": 1.0,
+          "rate": 1,
           "n": 5
          }
         }
@@ -444,7 +444,7 @@
        "source": "pipeline/reference-data/cz-chamber.json final_votes_on_bills",
        "hint": {
         "class": "state budget third readings dealt with at their meeting",
-        "rate": 1.0,
+        "rate": 1,
         "n": 5
        }
       },
@@ -496,6 +496,50 @@
       "rerun": {
        "at": "2026-11-30T19:20:00+01:00",
        "why": "v5 research step: spread above 15 points; the research agent found facts (union of facts given to all five, numbers removed); earlier figures kept in each agent's rounds."
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-30T19:08:48Z",
+         "p_blind": 0.58,
+         "p": 0.7,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-11-30T19:10:02Z",
+         "p": 0.86,
+         "searches": 7,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-03/cz-budget-1.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-30T19:10:20Z",
+         "p": 0.87,
+         "searches": 6,
+         "sources": 10,
+         "trace": "data/dossiers/2026-12-03/cz-budget-1.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-11-30T19:11:20Z",
+         "p": 0.6,
+         "searches": 14,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-03/cz-budget-1.research.json"
+        }
+       ]
       }
      }
     },
@@ -571,7 +615,7 @@
          "source": "pipeline/reference-data/cz-chamber.json contested_full_house_votes",
          "hint": {
           "class": "this coalition's budget votes reaching 105",
-          "rate": 0.0,
+          "rate": 0,
           "n": 2
          }
         }
@@ -584,14 +628,14 @@
          "own-research"
         ],
         "p_if_blind": 0.25,
-        "p_if_not_blind": 0.0,
+        "p_if_not_blind": 0,
         "reason_blind": "Own research: March 2026 final budget vote got 103 yes; first reading of this budget 93 yes with Majerová and Ševčík abstaining, so the ceiling is about 106 and 105 needs at most one further coalition absence. Dossier adds Ševčík's explicit 'will not vote for' and a full-house class median of 106, but conditioned on full attendance; late-day vote lowers attendance. p_if_not is 0 by construction (no vote on 2 Dec means NO).",
         "rounds": [
          {
           "stage": "signals (round one, before the research step)",
           "at": "2026-11-30T19:06:30+01:00",
           "p_if": 0.25,
-          "p_if_not": 0.0,
+          "p_if_not": 0,
           "reason": "Ševčík says he will vote no and Majerová abstained in the first reading, so the ceiling is about 106. The March final vote got 103 and the first reading 93, so 105 needs near-perfect coalition attendance. Signals: no market. The case record shows our earlier 105 claim (51%) failed, which supports staying low. p_if_not is 0 by construction."
          }
         ],
@@ -605,7 +649,7 @@
         ],
         "reason": "The new facts are about timing, which is already in cz-budget-1. If the vote happens on Wednesday it comes before 19:00, which may help attendance a little, but Ševčík's announced no leaves a ceiling of about 106 (March: 103). p_if unchanged; p_if_not is 0 by construction.",
         "p_if": 0.25,
-        "p_if_not": 0.0
+        "p_if_not": 0
        },
        {
         "role": "adversarial",
@@ -649,7 +693,7 @@
           "stage": "signals (round one, before the research step)",
           "at": "2026-11-30T19:07:52+01:00",
           "p_if": 0.35,
-          "p_if_not": 0.0,
+          "p_if_not": 0,
           "reason": "No market. Binomial model (models.mjs atleast 107 p 105; Ševčík out): 0.37 at 97% per-deputy turnout, 0.50 at 97.5%, 0.64 at 98%. Correlated absence, Majerová's October abstention, and ministers' absences pull this down. Precedents (103 in March, 93 in October; full-house class median 106) and our missed 51% cz-budget-105 argue for the low end. p_if_not is 0 by the criterion."
          }
         ],
@@ -663,7 +707,7 @@
         ],
         "reason": "The new rule means any final vote on the day comes before 19:00 (or 21:00), so no late-night attendance drop; that is a small plus. The binomial model with Ševčík out (107 deputies, at least 105 needed) still gives 0.37-0.64 for per-deputy rates of 97-98%. Correlated absences, Majerová's earlier abstention and the 103/93 precedents keep this near the low end. p_if_not is 0 by the criterion.",
         "p_if": 0.36,
-        "p_if_not": 0.0
+        "p_if_not": 0
        },
        {
         "role": "outsider",
@@ -717,7 +761,7 @@
        "source": "pipeline/reference-data/cz-chamber.json contested_full_house_votes",
        "hint": {
         "class": "this coalition's budget votes reaching 105",
-        "rate": 0.0,
+        "rate": 0,
         "n": 2
        }
       },
@@ -739,6 +783,21 @@
       "rerun": {
        "at": "2026-11-30T19:20:00+01:00",
        "why": "v5 research step: spread above 15 points; the research agent found facts (union of facts given to all five, numbers removed); earlier figures kept in each agent's rounds."
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-30T19:08:47Z",
+         "p_blind": 0.18,
+         "p": 0.25,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
       }
      }
     }
@@ -825,7 +884,7 @@
          "source": "scripts/refdata/slip.mjs summit-or-visit",
          "hint": {
           "class": "Kim China trips where he met Xi during the visit",
-          "rate": 1.0,
+          "rate": 1,
           "n": 6
          }
         }
@@ -925,7 +984,7 @@
        "source": "scripts/refdata/slip.mjs summit-or-visit",
        "hint": {
         "class": "Kim China trips where he met Xi during the visit",
-        "rate": 1.0,
+        "rate": 1,
         "n": 6
        }
       },
@@ -958,6 +1017,21 @@
        "p_if_held": 0.999,
        "p_if_not_held": 0,
        "note": "The calibration map lifts the published figure above the forecasters' own p_held (0.935); p_held is raised to fit the published figure with p_if_held capped at 0.999."
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-30T19:08:45Z",
+         "p_blind": 0.93,
+         "p": 0.88,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
       }
      }
     },
@@ -1023,7 +1097,7 @@
          "source": "dossier (general news record, approximate)",
          "hint": {
           "class": "Xi-Kim meetings with a signed document or joint statement",
-          "rate": 0.0,
+          "rate": 0,
           "n": 7
          }
         }
@@ -1129,7 +1203,7 @@
        "source": "dossier (general news record, approximate)",
        "hint": {
         "class": "Xi-Kim meetings with a signed document or joint statement",
-        "rate": 0.0,
+        "rate": 0,
         "n": 7
        }
       },
@@ -1147,6 +1221,21 @@
        "status_quo": "no",
        "why": "No signed text came out of any of the seven earlier Xi–Kim meetings; YES needs something new.",
        "set_by": "desk, before the forecasters reported"
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-30T19:08:43Z",
+         "p_blind": 0.22,
+         "p": 0.22,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
       }
      }
     }
@@ -1359,7 +1448,22 @@
        "why": "Attacks have been reported on most days for a month; if the pattern continues, YES.",
        "set_by": "desk, before the forecasters reported"
       },
-      "disagreement": null
+      "disagreement": null,
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-30T19:08:55Z",
+         "p_blind": 0.68,
+         "p": 0.68,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     }
    ],
@@ -1577,6 +1681,21 @@
        "p_held": 0.995,
        "p_if_held": 0.975,
        "p_if_not_held": 0
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-30T19:08:35Z",
+         "p_blind": 0.95,
+         "p": 0.95,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
       }
      }
     }
@@ -1663,7 +1782,7 @@
          "source": "node scripts/refdata/slip.mjs eu-commission-adoption: prior 0.12 slip, own 0/6",
          "hint": {
           "class": "eu-commission-adoption own record",
-          "rate": 1.0,
+          "rate": 1,
           "n": 6
          }
         }
@@ -1760,7 +1879,7 @@
        "source": "node scripts/refdata/slip.mjs eu-commission-adoption: prior 0.12 slip, own 0/6",
        "hint": {
         "class": "eu-commission-adoption own record",
-        "rate": 1.0,
+        "rate": 1,
         "n": 6
        }
       },
@@ -1792,6 +1911,21 @@
        "p_held": 0.745,
        "p_if_held": 0.966,
        "p_if_not_held": 0
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-30T19:09:00Z",
+         "p_blind": 0.85,
+         "p": 0.78,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
       }
      }
     }
@@ -1882,7 +2016,7 @@
          "source": "usoud.cz Podrobne_grafy_a_statistiky_do_roku_2020.pdf p.13 (via dossier)",
          "hint": {
           "class": "cz-us-cro-own (senate judgments granting in part)",
-          "rate": 1.0,
+          "rate": 1,
           "n": 1
          }
         }
@@ -1981,7 +2115,7 @@
        "source": "usoud.cz Podrobne_grafy_a_statistiky_do_roku_2020.pdf p.13 (via dossier)",
        "hint": {
         "class": "cz-us-cro-own (senate judgments granting in part)",
-        "rate": 1.0,
+        "rate": 1,
         "n": 1
        }
       },
@@ -2026,6 +2160,50 @@
         "https://www.epravo.cz/_dataPublic/sbirky/2026/Sb_2026_112_PZZ.pdf",
         "https://www.usoud.cz/fileadmin/user_upload/Tiskova_mluvci/Navrhy/2026/Pl._%C3%9AS_11_26_n%C3%A1vrh.pdf",
         "https://www.ochrance.cz/uploads-import/ESO/Vyj%C3%A1d%C5%99en%C3%AD%206-2026-SZD-NL-2%20(2).pdf"
+       ]
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-30T19:09:13Z",
+         "p_blind": 0.48,
+         "p": 0.6,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-11-30T19:10:40Z",
+         "p": 0.46,
+         "searches": 6,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-03/cz-autism-1.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-30T19:11:34Z",
+         "p": 0.58,
+         "searches": 17,
+         "sources": 11,
+         "trace": "data/dossiers/2026-12-03/cz-autism-1.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-11-30T19:12:27Z",
+         "p": 0.58,
+         "searches": 17,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-03/cz-autism-1.research.json"
+        }
        ]
       }
      }
@@ -2115,7 +2293,7 @@
          "source": "pipeline/reference-classes.json",
          "hint": {
           "class": "Czech state-service outages restored within a day (NIA Oct 2025, procurement portal Jan 2026)",
-          "rate": 1.0,
+          "rate": 1,
           "n": 2
          }
         }
@@ -2212,7 +2390,7 @@
        "source": "pipeline/reference-classes.json",
        "hint": {
         "class": "Czech state-service outages restored within a day (NIA Oct 2025, procurement portal Jan 2026)",
-        "rate": 1.0,
+        "rate": 1,
         "n": 2
        }
       },
@@ -2254,6 +2432,50 @@
         "https://ct24.ceskatelevize.cz/clanek/media/souhrn-zasadni-udalosti-pondeli-30-listopadu-380083",
         "https://ct24.ceskatelevize.cz/tema/edoklady-17142",
         "https://www.ceskenoviny.cz/zpravy/experti-napadeni-portalu-obcana-je-zavazne/2908251"
+       ]
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-30T19:09:18Z",
+         "p_blind": 0.72,
+         "p": 0.85,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-11-30T19:11:48Z",
+         "p": 0.75,
+         "searches": 4,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-03/cz-edoklady-1.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-30T19:12:26Z",
+         "p": 0.78,
+         "searches": 10,
+         "sources": 11,
+         "trace": "data/dossiers/2026-12-03/cz-edoklady-1.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-11-30T19:13:11Z",
+         "p": 0.64,
+         "searches": 13,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-03/cz-edoklady-1.research.json"
+        }
        ]
       }
      }
@@ -2549,6 +2771,50 @@
       "rerun": {
        "at": "2026-11-30T19:20:00+01:00",
        "why": "v5 research step: spread above 15 points; the research agent found facts (union of facts given to all five, numbers removed); earlier figures kept in each agent's rounds."
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-30T19:09:19Z",
+         "p_blind": 0.65,
+         "p": 0.62,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-11-30T19:12:58Z",
+         "p": 0.71,
+         "searches": 7,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-03/ua-drones-1.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-30T19:13:14Z",
+         "p": 0.65,
+         "searches": 8,
+         "sources": 22,
+         "trace": "data/dossiers/2026-12-03/ua-drones-1.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-11-30T19:14:26Z",
+         "p": 0.66,
+         "searches": 18,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-03/ua-drones-1.research.json"
+        }
+       ]
       }
      }
     }
@@ -2651,7 +2917,7 @@
         "inputs_blind": [
          "own-research"
         ],
-        "q10_blind": 0.0,
+        "q10_blind": 0,
         "q50_blind": 0.4,
         "q90_blind": 0.85,
         "reason_blind": "Own research: June quarter +0.4% q/q, RBA Nov SMP says growth slowed to a little below potential but stronger than expected on data-centre investment; own-research median 0.4. Dossier: aggregator consensus 0.5, NAB 0.4 with a -1.2pp net-export drag offset by business investment; median 0.4 is within half a scale (0.205) of consensus; width 0.85 >= 4.1 x 0.205.",
@@ -2663,7 +2929,7 @@
          "signals"
         ],
         "reason": "June quarter 0.4; NAB 0.4 vs early consensus 0.5; large net-export drag offset by data-centre investment; width meets 4.1 x 0.205. Signals: no market, only the same NAB/aggregator figures, unchanged. Case record: new case, nothing to take.",
-        "q10": 0.0,
+        "q10": 0,
         "q50": 0.4,
         "q90": 0.85
        },
@@ -2714,7 +2980,7 @@
          "own-research",
          "reference-data"
         ],
-        "q10_blind": 0.0,
+        "q10_blind": 0,
         "q50_blind": 0.4,
         "q90_blind": 0.8,
         "reason_blind": "RBA Nov SMP: growth slowed to a little below potential this year but activity a bit stronger than expected with very strong data-centre investment; ABS June qtr was 0.4 per CommBank headline. Centre 0.4.",
@@ -2819,7 +3085,7 @@
      "unit": "thousand",
      "quantiles": {
       "q10": -129.1,
-      "q50": 84.0,
+      "q50": 84,
       "q90": 297.3
      },
      "scale": 104,
@@ -3222,6 +3488,50 @@
        "p_held": 0.996,
        "p_if_held": 0.824,
        "p_if_not_held": 0
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-30T19:09:20Z",
+         "p_blind": 0.75,
+         "p": 0.78,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-11-30T19:13:59Z",
+         "p": 0.77,
+         "searches": 7,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-03/crm-1.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-30T19:14:21Z",
+         "p": 0.75,
+         "searches": 12,
+         "sources": 15,
+         "trace": "data/dossiers/2026-12-03/crm-1.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-11-30T19:15:38Z",
+         "p": 0.64,
+         "searches": 15,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-03/crm-1.research.json"
+        }
+       ]
       }
      }
     }
@@ -3474,6 +3784,50 @@
        "p_held": 0.99,
        "p_if_held": 0.788,
        "p_if_not_held": 0
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-30T19:09:22Z",
+         "p_blind": 0.62,
+         "p": 0.68,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-11-30T19:15:00Z",
+         "p": 0.74,
+         "searches": 4,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-03/itx-1.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-11-30T19:15:31Z",
+         "p": 0.56,
+         "searches": 11,
+         "sources": 16,
+         "trace": "data/dossiers/2026-12-03/itx-1.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-11-30T19:16:58Z",
+         "p": 0.36,
+         "searches": 15,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-03/itx-1.research.json"
+        }
+       ]
       }
      }
     }
@@ -3639,9 +3993,9 @@
          "own-research",
          "reference-data"
         ],
-        "q10_blind": 43.0,
-        "q50_blind": 45.0,
-        "q90_blind": 47.0,
+        "q10_blind": 43,
+        "q50_blind": 45,
+        "q90_blind": 47,
         "reason_blind": "Cenovy vestnik 126/2026 gave 45.68 for 19 Nov; a ceskenoviny headline suggests diesel dropped under 46 after a long time. Level for 2 Dec is unverified, so centre near 45 with a wide band; surprise scale not known without dossier.",
         "searches": 2,
         "at": "2026-11-30T19:10:57+01:00",
@@ -3651,7 +4005,7 @@
         ],
         "reason": "Our earlier figure for this claim was centre 42.68 (range 41.39-43.96) and earlier daily ranges contained the measured value both times, so I take that as better informed than my 45 guess and shade between them. The note that outcomes ran above our figures on other claims is yes/no, not about this level.",
         "q10": 41.3,
-        "q50": 43.0,
+        "q50": 43,
         "q90": 44.7
        }
       ],
@@ -4083,5 +4437,26 @@
    },
    "why": "Round one came out at 44%; reframed to 8% (itx-1)."
   }
- ]
+ ],
+ "external_run": {
+  "at": "2026-11-30T19:20:42Z",
+  "providers": [
+   "openai gpt-6.2-sol",
+   "google gemini-4-argon",
+   "xai grok-4.7"
+  ],
+  "binary_claims": 12,
+  "forecasts": 12,
+  "contested": [
+   "cz-budget-1",
+   "cz-autism-1",
+   "cz-edoklady-1",
+   "ua-drones-1",
+   "crm-1",
+   "itx-1"
+  ],
+  "research": 18,
+  "wording_flags": [],
+  "failed": []
+ }
 }

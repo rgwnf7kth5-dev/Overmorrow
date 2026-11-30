@@ -1,0 +1,32 @@
+{
+ "claim": "In the third reading on Wednesday 2 December 2026, the Chamber of Deputies approves the 2027 state budget bill (print 324) with at least 105 votes in favour.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-11-30T19:17:04Z",
+   "ambiguous": true,
+   "scenario": "If the bill is approved with at least 105 votes at 23:59:30 Prague time, one reader could count it because '23:59' can mean the entire final minute of the day, while another could exclude it because the explicit event window ends at 23:59:00.",
+   "yes_requires": "On 2 December 2026 in Europe/Prague, within the stated event window, the Chamber of Deputies must approve the government's 2027 state budget bill (print 324) as a whole in the final third-reading vote, with at least 105 deputies voting 'ano'. Amendment and procedural votes do not count.",
+   "decided_by": "The official psp.cz record of the final vote, or a report from ČTK, ČT24, or another major Czech outlet that gives the number of votes in favour."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-11-30T19:17:05Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Czech Chamber of Deputies must approve the 2027 state budget bill (print 324) as a whole in its final third-reading vote on 2 December 2026 (Europe/Prague time), with at least 105 deputies voting 'ano' (in favour).",
+   "decided_by": "The official vote record of the Chamber of Deputies on psp.cz, or reporting by ČTK, ČT24, or another major Czech news outlet."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-11-30T19:17:41Z",
+   "ambiguous": true,
+   "scenario": "psp.cz records 104 'ano' while ČTK or ČT24 reports 105, or only a borderline outlet gives a count of at least 105 while the named sources are silent or disagree, so one reader treats any listed report of at least 105 as YES and another treats the official record or the lack of a clearly major source as NO.",
+   "yes_requires": "Between 00:00 and 23:59 on 2 Dec 2026 (Europe/Prague), the Chamber of Deputies approves the government's 2027 state budget bill (sněmovní tisk 324) as a whole in the final third-reading vote, with at least 105 deputies voting 'ano', and that 'ano' count is shown on the psp.cz vote record or reported by ČTK, ČT24, or another major Czech outlet. Amendment and procedural votes do not count.",
+   "decided_by": "The psp.cz vote record, or ČTK, ČT24, or another major Czech outlet that states the number of 'ano' votes"
+  }
+ ]
+}
