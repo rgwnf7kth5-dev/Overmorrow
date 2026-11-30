@@ -217,7 +217,7 @@
     "reach": 4,
     "uncertainty": 4
    },
-   "event": "The Chamber of Deputies holds the third reading of the government's 2027 state budget (print 324) on Wednesday 2 December under the budget timetable: about 150 amendments shifting over CZK 380bn, a deficit of CZK 386bn. The ANO–SPD–Motoristé coalition has 108 of 200 seats; SPD-club MP Miroslav Ševčík says he will vote against. Since the August 2026 change to the Rules of Procedure, Wednesday third readings run 09:00–19:00 and can be extended to 21:00 only if fewer than two clubs object; an unfinished reading would move to Friday 4 Dec.",
+   "event": "The Chamber of Deputies holds the third reading of the government's 2027 state budget (print 324) on Wednesday 2 December under the budget timetable: about 150 amendments shifting over CZK 380bn, a deficit of CZK 386bn. The ANO–SPD–Motoristé coalition has 108 of 200 seats; SPD-club MP Miroslav Ševčík says he will vote against. The August 2026 limit on Wednesday third readings (09:00–19:00, to 21:00 unless two clubs object) does not apply to the state budget bill (Rules of Procedure § 106(1)); under § 53(1) the sitting day ends at 21:00 unless the Chamber decides otherwise by majority. The Speaker says the coalition will take the pension valorisation bill first on Wednesday; an unfinished reading would move to Friday 4 Dec.",
    "title_cs": "Sněmovna ve středu ve třetím čtení hlasuje o rozpočtu na rok 2027",
    "event_key": "cz-budget-2027-third-reading-2026-12-02",
    "case_key": "cz-budget-2027",
@@ -268,46 +268,63 @@
      },
      "dossier": "data/dossiers/2026-12-03/cz-budget-1.md",
      "signals": "data/dossiers/2026-12-03/cz-budget-1.signals.md",
-     "probability": 0.55,
+     "probability": 0.65,
      "forecast": {
       "agents": [
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-11-30T19:02:07+01:00",
+        "at_blind": "2026-11-30T21:19:48+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.69,
-        "reason_blind": "Passage itself is near-certain from the wider class (0.97, n=34) and a 108-seat coalition where Sevcik's no does not matter. The risk is timing: slip class gives only 0.089, but dated facts (both earlier readings of this bill over-ran, ~150 amendments vs ~120 in March's 9.5 h day, 23 speakers, the 19:00/21:00 Wednesday final-vote limit, Wed day order listing third readings only as 'případně', a competing pension third reading) justify a larger timing discount, so p_held 0.70. Case record: the closest earlier claim (second reading done on its Wednesday) failed on timing.",
-        "rounds": [
-         {
-          "stage": "signals (round one, before the research step)",
-          "at": "2026-11-30T19:05:56+01:00",
-          "p": 0.67,
-          "reason": "Passage itself is near-certain (class 0.97, n=34; the coalition has 108 seats). The risk is timing: dated facts (both earlier readings over-ran, ~150 amendments, 23 speakers, the Wednesday final-vote time limit, 'případně' in the day order, a competing pension bill) justify a bigger timing discount than the 0.089 slip rate. Signals: no matching market; the forecast board's 0.92 is for passage by year-end, not this one day. Case record: our figures in this case ran 13 points too high and the same-Wednesday second-reading claim failed on timing, so I lower p_held slightly from 0.70 to 0.68."
-         }
-        ],
+        "p_blind": 0.3,
+        "reason_blind": "Start: passage 0.97 (n=34) x held 0.91 (slip cz-chamber-budget) = ~0.88. Dated facts cut it: Act 157/2026 bars third readings after 21:00 and two clubs can block running past 19:00; Speaker said 30 Nov pensions go first on Wed; ~150 amendments (Mar 2026: ~120 took 9.5 h, vote ~18:30); Schillerova to comment on each; 23 speakers; both earlier readings overran. Friday is next slot. Log-odds -2.8.",
         "searches": 0,
-        "at": "2026-11-30T19:18:36+01:00",
+        "at": "2026-11-30T21:31:41+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals",
          "union-of-facts"
         ],
-        "reason": "Passage itself stays near-certain; the question is timing. New dated fact: § 95a (Act 157/2026) applies to the budget with a hard 19:00 Wednesday limit. Extension to 21:00 can be blocked by any two of the five opposition clubs, and an unfinished reading moves to Fri 4 Dec, as happened on 13 May. Earlier budget final votes came at about 21:00 (2023) and 21:36 (2024), and the shortest, March 2026, needed about 9.5 hours with fewer amendments than the ~150 now. A 09:00 start leaves only about 10 hours, so I cut the chance the vote happens on Wednesday (p_held) from 0.68 to 0.55. No obstruction has been announced, which keeps it near even.",
-        "p": 0.54,
-        "p_held": 0.55,
-        "p_if_held": 0.985,
+        "p": 0.6,
+        "reason": "Rules s.106(1) exempt the budget from the s.95a 19:00/21:00 cap; coalition can extend by majority (2025 budget voted 21:36). Base ~0.88. Budget 3rd readings ended same day 3 of 3 (Nov 2023, Dec 2024, Mar 2026). Against: pensions go first Wed (Okamura 30 Nov), Babis says opposition is blocking the Chamber, ~150 amendments, this bill's 2nd reading ran past midnight. Earlier figures ran high on same-day calls, so kept moderate.",
+        "p_held": 0.85,
+        "p_if_held": 0.71,
+        "rounds": [
+         {
+          "stage": "signals (round one, before the research step)",
+          "at": "2026-11-30T19:05:56+01:00",
+          "p": 0.67,
+          "reason": "Passage itself is near-certain (class 0.97, n=34; the coalition has 108 seats). The risk is timing: dated facts (both earlier readings over-ran, ~150 amendments, 23 speakers, the Wednesday final-vote time limit, 'případně' in the day order, a competing pension bill) justify a bigger timing discount than the 0.089 slip rate. Signals: no matching market; the forecast board's 0.92 is for passage by year-end, not this one day. Case record: our figures in this case ran 13 points too high and the same-Wednesday second-reading claim failed on timing, so I lower p_held slightly from 0.70 to 0.68."
+         },
+         {
+          "stage": "evening desk",
+          "p": 0.54,
+          "at": "2026-11-30T19:18:36+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         },
+         {
+          "stage": "evening check, on the vendors' confirmed facts, before the disagreement research",
+          "p": 0.28,
+          "at": "2026-11-30T21:23:21+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "No market. Base ~0.88 (passage 33/34 x held 0.91) cut by dated facts: Act 157/2026 bars third readings after 21:00, two clubs can block past 19:00; Speaker (30 Nov) puts pensions first Wed; ~150 amendments vs ~120 taking 9.5 h in March; minister to answer each. Our earlier figures ran 13 pts high and missed the same-day second-reading call, so I trim slightly; year-end 0.92 is a different window."
+         }
+        ],
         "base_rate": {
-         "class": "cz bills with a third-reading vote that passed (current term)",
-         "rate": 0.971,
+         "class": "Czech bills with a third-reading vote that passed, current term, times P(budget item held as scheduled)",
+         "rate": 0.88,
          "n": 34,
-         "source": "pipeline/reference-data/cz-chamber.json final_votes_on_bills",
+         "source": "pipeline/reference-data/cz-chamber.json final_votes_on_bills (33/34); scripts/refdata/slip.mjs cz-chamber-budget 0.089",
          "hint": {
-          "class": "state budget third readings dealt with at their meeting",
+          "class": "state budget third readings dealt with at their meeting (2021-25 and current term)",
           "rate": 1,
           "n": 5
          }
@@ -316,112 +333,185 @@
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-11-30T19:05:03+01:00",
+        "at_blind": "2026-11-30T21:20:49+01:00",
         "inputs_blind": [
-         "own-research"
+         "own-research",
+         "dossier"
         ],
-        "p_blind": 0.6,
-        "p_dossier": 0.55,
-        "reason_blind": "Blind: coalition has 108 seats, March 2026 budget passed in a one-day third reading (103 votes); I could not confirm scheduling or obstruction plans, and searches returned stale results. Dossier: item 126 is listed 'od St 2. 12.' but not fixed at a time, ~150 amendments (March: ~120 votes in 9.5 h), both earlier readings of this bill overran, and the August rules cap Wednesday final votes at 19:00 (21:00 conditionally) — enough timing risk to shave a little; passage itself on the day is not in doubt.",
+        "p_blind": 0.27,
+        "reason_blind": "ČTK 29 Nov: third reading on Wed 2 Dec; coalition 107+Pražák, so passage itself is near-certain. But Act 157/2026 caps Wed third readings at 19:00 (21:00 only if fewer than two clubs object, and five opposition clubs exist). Okamura 30 Nov: pension bill goes first. March 2026 budget third reading took ~9.5h with ~120 votes; now ~150 amendments, 23 speakers, minister to comment on each. Overrun to Fri 4 Dec likely.",
+        "p_own": 0.65,
+        "searches": 7,
+        "at": "2026-11-30T21:31:54+01:00",
+        "inputs": [
+         "own-research",
+         "dossier",
+         "signals",
+         "union-of-facts"
+        ],
+        "p": 0.45,
+        "reason": "§106(1) exempts the budget from the 19:00/21:00 third-reading cap; under §53(1) the coalition majority (107+Pražák) can sit late, as in 2024 (vote 21:36). Passage itself is near-certain. But Okamura (30 Nov) puts the pension bill first; March 2026 budget third reading took ~9.5h for ~120 votes, now ~150 amendments and 23 speakers; Babiš says opposition is blocking the Chamber; second reading ended at 00:06. Final vote before midnight is roughly a coin flip.",
         "rounds": [
          {
           "stage": "signals (round one, before the research step)",
           "at": "2026-11-30T19:06:30+01:00",
           "p": 0.52,
           "reason": "Passage itself is near-certain: the coalition holds 108 seats and the March 2026 budget went through in one day. The question is whether the final vote comes on 2 Dec. About 150 amendments, both earlier readings overrunning and the Wednesday 19:00/21:00 final-vote limit make that close. Signals: no market. Our year-end board figure (0.92) does not bear on the single day. Our case record shows the same-day reading claim (cz-budget-26, 57%) failed and outcomes ran 13 points toward NO, so I trim slightly from 0.55."
+         },
+         {
+          "stage": "evening desk",
+          "p": 0.42,
+          "at": "2026-11-30T19:18:55+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         },
+         {
+          "stage": "evening check, on the vendors' confirmed facts, before the disagreement research",
+          "p": 0.25,
+          "at": "2026-11-30T21:23:28+01:00",
+          "inputs": [
+           "own-research",
+           "dossier",
+           "signals"
+          ],
+          "reason": "Coalition 107+Pražák makes passage near-certain, but Act 157/2026 ends Wed third readings at 19:00 (21:00 blocked if two clubs object); Okamura 30 Nov says pension bill comes first; March 2026 budget third reading took ~9.5h for ~120 votes, now ~150 amendments and 23 speakers. No market; our earlier figures ran optimistic on timing (cz-budget-26 at 57% failed), so I shade slightly down."
          }
-        ],
-        "searches": 8,
-        "at": "2026-11-30T19:18:55+01:00",
-        "inputs": [
-         "own-research",
-         "dossier",
-         "signals",
-         "union-of-facts"
-        ],
-        "reason": "The new § 95a sets a hard Wednesday window of 09:00–19:00. Any two opposition clubs can block the extension to 21:00, so in practice the limit is 19:00, with Friday as the fallback. Earlier budget final votes came at ~21:00 (2023) and 21:36 (2024), outside this window, and only the March 2026 one (~9.5 h, before 18:35) would fit. This time there are about 150 amendments and 23 registered speakers, and both earlier readings of this bill overran. No obstruction is announced, but the opposition only has to talk past 19:00. This moves me below even from 0.52.",
-        "p": 0.42
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-11-30T19:01:59+01:00",
+        "at_blind": "2026-11-30T21:19:42+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.77,
-        "reason_blind": "Case for NO: both earlier readings of this bill ran over (first took two days, second closed at 00:06), there are about 150 amendments and 23 speakers, the Wednesday day order does not fix item 126 at an hour, a pension third reading competes, and the August rule change caps final votes at 19:00/21:00 with Friday as the fallback day. Against that: the March 2026 third reading took one day (9.5 h, vote before 18:35), no obstruction is announced and 108 seats make defeat very unlikely. I put the same-day final vote at about 0.79, lower than the 0.91 the class slip rate of 0.089 alone would give, and passage if held at 0.98.",
+        "p_blind": 0.42,
+        "reason_blind": "Act 157/2026: third readings Wed 09:00-19:00, to 21:00 only if fewer than two clubs object (opposition has five). Okamura 30 Nov: pension bill comes before the budget on Wed. March 2026 budget alone took 9.5 h with 120 votes; now 150 amendments, 23 speakers, minister to comment on each. Both earlier readings overran; Fri 4 Dec is the fallback. Passage itself near certain (107+1), ČTK says Wednesday; timing is the risk.",
+        "searches": 0,
+        "at": "2026-11-30T21:32:06+01:00",
+        "inputs": [
+         "dossier",
+         "reference-data",
+         "signals",
+         "union-of-facts"
+        ],
+        "p": 0.67,
+        "reason": "Rules s.106(1) exclude s.95a for the budget: no 19:00/21:00 veto; under s.53(1) the coalition majority can sit late (2025 budget vote at 21:36). Against: Okamura 30 Nov puts the pension bill first; Babis says the opposition is blocking the Chamber; 150 amendments, 23 speakers, minister to comment on each; March took 9.5 h; second reading closed after midnight, and a vote after 23:59 is NO. Passage near certain (107+1).",
+        "p_held": 0.68,
+        "p_if_held": 0.98,
         "rounds": [
          {
           "stage": "signals (round one, before the research step)",
           "at": "2026-11-30T19:06:55+01:00",
           "p": 0.75,
           "reason": "Case for NO: both earlier readings of this bill ran over (first took two days, second closed at 00:06), there are about 150 amendments and 23 speakers, the Wednesday day order does not fix item 126 at an hour, a pension third reading competes, and the August rule change caps final votes at 19:00/21:00 with Friday as the fallback day. Against that: the March 2026 third reading took one day (9.5 h, vote before 18:35), no obstruction is announced and 108 seats make defeat very unlikely. I put the same-day final vote at about 0.79, lower than the 0.91 the class slip rate of 0.089 alone would give, and passage if held at 0.98. Step 2: no market; our year-end board figure of 0.92 has a different deadline. From the case record I take that our figures in this story ran 13 points too high and the one same-day-reading claim (57%) failed after midnight, so I shade down two points."
+         },
+         {
+          "stage": "evening desk",
+          "p": 0.61,
+          "at": "2026-11-30T19:19:17+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         },
+         {
+          "stage": "evening check, on the vendors' confirmed facts, before the disagreement research",
+          "p": 0.4,
+          "at": "2026-11-30T21:23:38+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "Act 157/2026: third readings Wed 09:00-19:00, to 21:00 only if fewer than two clubs object. Okamura 30 Nov: pension bill goes before the budget on Wed. March 2026 budget alone took 9.5 h; now 150 amendments, 23 speakers, minister to comment on each. Fri 4 Dec is the fallback. Passage itself near certain (107+1). No market. From our earlier figures: our 57% on the same-day second reading missed, so I shade the timing down slightly."
          }
-        ],
-        "searches": 0,
-        "at": "2026-11-30T19:19:17+01:00",
-        "inputs": [
-         "dossier",
-         "reference-data",
-         "signals",
-         "union-of-facts"
-        ],
-        "reason": "The research step settles the open point: the 19:00 limit applies to the budget, the extension to 21:00 can be blocked by any two of five opposition clubs, and nothing may be voted after 21:00, with Friday as the next slot. That leaves a ten-hour window for a reading that took about 9.5 hours in March with fewer amendments (about 120 against about 150 now), and the 2023 and 2024 final votes came at about 21:00 and 21:36, which would now be too late; an unfinished Wednesday third reading already moved to Friday in May. The opposition can push the vote to Friday cheaply without announcing obstruction, so I cut the chance of a same-day final vote from 0.77 to 0.62; passage if held stays at 0.98. The case record (our figures 13 points too high, the same-day second-reading claim missed) points the same way.",
-        "p": 0.61,
-        "p_held": 0.62,
-        "p_if_held": 0.98
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
+        "searches": 0,
+        "at": "2026-11-30T21:32:21+01:00",
+        "inputs": [
+         "dossier",
+         "signals",
+         "reference-data",
+         "union-of-facts"
+        ],
+        "p": 0.63,
+        "reason": "Rules s.106(1) exempts the budget third reading from the s.95a 19/21h cap; s.53(1) limits can be lifted by coalition majority (2025 budget passed 21:36). Pension bill goes first Wed (Okamura, 30 Nov); Babis says opposition blocks Chamber. March 2026 budget third reading ~9.5h; now ~150 amendments. Second reading closed 00:06, so midnight is a real risk. Passage near-certain (107+Prazak).",
+        "blind": "none (anchor works from the signals)",
+        "anchor": {
+         "kind": "model",
+         "detail": "No matching market. leadabove on hours: available 09:00-23:59 (~15h) minus needed (pension ~2-3h + budget ~9-10h), lead mean 2.5h, sd 3.5h -> 0.76; x0.90 coalition willing to sit late rather than defer to Fri, x0.98 passes -> ~0.67; minus ~4 pts since our earlier figures in this case ran too high."
+        },
         "rounds": [
          {
           "stage": "signals (round one, before the research step)",
           "at": "2026-11-30T19:07:52+01:00",
           "p": 0.55,
           "reason": "No market matches; the only anchor is our own board's 0.92 for passage by 31 Dec, and the 108-seat coalition makes the outcome close to certain if the vote is held. The question is whether it happens on Wednesday. The March precedent was done in one day (~9.5 h), but now there are ~150 amendments, 23 speakers, a possible 19:00/21:00 cap on Wednesday final votes, and both earlier readings of this bill ran over (the same-day cz-budget-26 failed after midnight). The case record (outcomes 13 points more often no than our figures, both misses on timing/votes) argues for discounting the same-day leg, so I put it well below the board figure."
+         },
+         {
+          "stage": "evening desk",
+          "p": 0.42,
+          "at": "2026-11-30T19:19:37+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         },
+         {
+          "stage": "evening check, on the vendors' confirmed facts, before the disagreement research",
+          "p": 0.38,
+          "at": "2026-11-30T21:20:40+01:00",
+          "inputs": [
+           "dossier",
+           "signals",
+           "reference-data"
+          ],
+          "reason": "Act 157/2026: Wed third readings 09-19, to 21 only if <2 clubs object, never after 21. Okamura (30 Nov): pension bill goes first on Wed. March 2026 budget third reading took ~9.5h for ~120 votes; now ~150 amendments and Schillerova vows to comment on each. Both earlier readings ran over. Passage itself near-certain (107+Prazak). Time model ~0.45, cut for our past optimism on this story."
          }
-        ],
-        "searches": 0,
-        "at": "2026-11-30T19:19:37+01:00",
-        "inputs": [
-         "signals",
-         "dossier",
-         "reference-data",
-         "union-of-facts"
-        ],
-        "reason": "Act 157/2026 now sets a hard 09:00-19:00 Wednesday window for third readings, with no budget exception. Extension to 21:00 can be blocked by any two clubs (the opposition has five), and anything unfinished goes to Fri 4 Dec. Of three recent budget final votes, two came around or after 21:00 (2023, 2024) and only March 2026 finished within ~9.5 h. This bill carries ~150 amendments against ~120 then, and its earlier readings both ran over. The 92% year-end board figure still means passage on the day is likely if time allows, but the 10-hour window is tight, so I cut from 0.55 to 0.42.",
-        "p": 0.42
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-11-30T19:01:19+01:00",
+        "at_blind": "2026-11-30T21:22:47+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.6,
-        "reason_blind": "Searches gave no dated schedule; coalition majority and 2nd reading passed, but opposition obstruction/slip risk for a one-day window.",
+        "p_blind": 0.78,
+        "reason_blind": "Plan since Sept (Ekonomicky denik 2026-09-02) put third reading on 2 Dec; CTK 26 Nov says it is to happen 'next week'. Stages so far ran on time: 1st reading vote 22 Oct (93 coalition yes), 2nd reading ended after midnight 26 Nov. Coalition has a majority; 2024 third reading took ~5 h. Risks: exact start day not confirmed, opposition obstruction (~150 amendments) pushing the vote past midnight. Slip prior 9%.",
+        "searches": 5,
+        "at": "2026-11-30T21:32:29+01:00",
+        "inputs": [
+         "own-research",
+         "reference-data",
+         "union-of-facts"
+        ],
+        "p": 0.55,
+        "reason": "Plan since Sept and CTK 26 Nov put the third reading in the week of 2 Dec; coalition (~107-108) has a majority even with Sevcik against. But the pension bills come first on 2 Dec, ~150 amendments (March 2026: 9.5 h for ~120), opposition obstruction, and the 21:00 limit can be lifted only by majority vote. Final vote before 23:59 is plausible but tight; Friday 4 Dec is the fallback slot.",
         "rounds": [
          {
           "stage": "signals (round one, before the research step)",
           "at": "2026-11-30T19:08:21+01:00",
           "p": 0.55,
           "reason": "Board puts year-end passage at 0.92 but a single-day window carries slip risk; earlier figures leaned the wrong way on the budget-day questions, so I trim slightly."
+         },
+         {
+          "stage": "evening desk",
+          "p": 0.52,
+          "at": "2026-11-30T19:19:53+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         },
+         {
+          "stage": "evening check, on the vendors' confirmed facts, before the disagreement research",
+          "p": 0.78,
+          "at": "2026-11-30T21:22:47+01:00",
+          "inputs": [
+           "own-research",
+           "reference-data"
+          ],
+          "reason": "Plan since Sept (Ekonomicky denik 2026-09-02) put third reading on 2 Dec; CTK 26 Nov says it is to happen 'next week'. Stages so far ran on time: 1st reading vote 22 Oct (93 coalition yes), 2nd reading ended after midnight 26 Nov. Coalition has a majority; 2024 third reading took ~5 h. Risks: exact start day not confirmed, opposition obstruction (~150 amendments) pushing the vote past midnight. Slip prior 9%."
          }
-        ],
-        "searches": 16,
-        "at": "2026-11-30T19:19:53+01:00",
-        "inputs": [
-         "own-research",
-         "signals",
-         "union-of-facts"
-        ],
-        "reason": "Hard 21:00 cutoff and an extension the opposition can block; the 2026 budget took about 9.5 hours (done before 18:35), so it fits 09:00-19:00 only if obstruction stays modest. No obstruction announced; the fallback slot is Fri 4 Dec.",
-        "p": 0.52
+        ]
        }
       ],
       "market": null,
@@ -436,14 +526,23 @@
       },
       "dossier": "data/dossiers/2026-12-03/cz-budget-1.md",
       "signals": "data/dossiers/2026-12-03/cz-budget-1.signals.md",
-      "missing": [],
+      "missing": [
+       {
+        "step": "outsider's estimate after the signals file (evening check rerun)",
+        "why": "The outsider agent's read of the signals file and of the case-record block was refused by the run's permission check, and the refusal was not worked around. Its figure is therefore its estimate on own research and the union of facts, without the signals; the signals file for this claim lists no matching market."
+       },
+       {
+        "step": "programme of the Chamber for Wed 2 Dec (order of items, starting hour of the budget)",
+        "why": "psp.cz was unreachable for every agent of the evening check (connection reset); the order rests on the Speaker's statement to ČTK of 30 Nov. Two vendor leads that point to psp.cz (compiled amendments circulated on 30 Nov at 18:46; the 38th sitting opening on Thu 3 Dec at 09:00) could not be confirmed."
+       }
+      ],
       "base_rate": {
-       "class": "cz bills with a third-reading vote that passed (current term)",
-       "rate": 0.971,
+       "class": "Czech bills with a third-reading vote that passed, current term, times P(budget item held as scheduled)",
+       "rate": 0.88,
        "n": 34,
-       "source": "pipeline/reference-data/cz-chamber.json final_votes_on_bills",
+       "source": "pipeline/reference-data/cz-chamber.json final_votes_on_bills (33/34); scripts/refdata/slip.mjs cz-chamber-budget 0.089",
        "hint": {
-        "class": "state budget third readings dealt with at their meeting",
+        "class": "state budget third readings dealt with at their meeting (2021-25 and current term)",
         "rate": 1,
         "n": 5
        }
@@ -463,39 +562,38 @@
        },
        "version": "2026-11-30"
       },
-      "combined": 0.502,
-      "calibrated": 0.546,
-      "spread": 0.19,
+      "combined": 0.582,
+      "calibrated": 0.649,
+      "spread": 0.22,
       "baseline": {
        "status_quo": "yes",
        "why": "The timetable puts the final vote on Wednesday; if the sitting simply proceeds as scheduled and the coalition votes as it has, the bill passes that day.",
        "set_by": "desk, before the forecasters reported"
       },
       "disagreement": {
-       "cause": "genuine",
-       "note": "Final estimates span 19 points; the research step found no fact that settles the difference beyond the Wednesday time limit, which all five then used. Same facts, different judgement: the evidence is mixed."
+       "cause": "inputs",
+       "note": "Evening check 30 Nov: after the rerun on the vendors' facts the five estimates spanned 53 points (0.25–0.78): the outsider, working without the dossier, did not have the Wednesday time limit the other four relied on. The research step then found that the limit does not apply to the budget (Rules of Procedure § 106(1) excludes § 95a for the state budget bill), which corrects the dossier. All five got the union of facts, numbers removed, and reran once: 0.45–0.67, a span of 22 points, within the limit. What remains is judgement on whether the pension bill first and about 150 amendments leave time for a final vote before midnight."
       },
       "decomposition": {
-       "p_held": 0.585,
-       "p_if_held": 0.939,
+       "p_held": 0.76,
+       "p_if_held": 0.855,
        "p_if_not_held": 0
       },
       "research": {
-       "at": "2026-11-30T19:18:00+01:00",
-       "question": "Will the Chamber reach the final vote on the 2027 budget (print 324) on Wed 2 Dec before midnight? Does the Aug 2026 Wednesday time limit apply; is a time fixed; any obstruction; how long past budget third readings took.",
-       "finding": "RULE (settles the legal question): Act 157/2026 Sb. (made available 31 Aug 2026, in force on the 15th day after promulgation) rewrites § 95a of the Rules of Procedure: \"Nerozhodla-li Sněmovna jinak (§ 54 odst. 4), projednávají se třetí čtení návrhů zákonů ve středu v době od 9 hodin do 19 hodin a v pátek od 9 hodin do 14 hodin ... Sněmovna může rozhodnout o vyčlenění jiných hodin pro třetí čtení návrhů zákonů, třetí čtení návrhů zákonů se však nemohou projednávat po 21. hodině. O návrhu, aby se třetí čtení návrhů zákonů projednávala v čase od 19 hodin do 21 hodin, nelze hlasovat, vznesou-li proti takovému návrhu námitku nejméně dva poslanecké kluby.\" (PDF https://www.epravo.cz/_dataPublic/sbirky/2026/Sb_2026_157_PZZ.pdf, read 2026-11-30T18:15Z). § 95a speaks of third readings of 'návrhy zákonů' with no exception for the state budget bill; the amendment's budget-specific changes (§ 102(3), § 106, new § 106a/106b) do not touch timing. I did not read the consolidated §§ 101-106 to rule out a separate budget timing rule, but none appears in the amending act. Consequence: on Wed 2 Dec the third reading may run 9:00-19:00; 19:00-21:00 only by Chamber vote that any two clubs (opposition has five) can block by objection; never after 21:00. If unfinished it would continue on the next third-reading slot (Fri 4 Dec 9-14 per agenda), not after 21:00 on Wednesday. HARMONOGRAM: psp.cz unreachable (connection reset); no fixed time for the final vote found beyond the desk snapshot ('dle harm",
+       "at": "2026-11-30T21:29:09+01:00",
+       "question": "Does the Wednesday third-reading time limit (19:00, at most 21:00 with a two-club veto) under § 95a as rewritten by Act 157/2026 actually bind the state budget third reading on 2 Dec, and is there a fixed programme for that day?",
+       "finding": "The consolidated Rules of Procedure (Act 90/1995, version in force from 15 Sep 2026, i.e. after Act 157/2026) say in § 106(1) that § 95a and § 54(4) sentences 5-7 do NOT apply to the third reading of the state budget bill. So the dossier's 19:00/21:00 third-reading cut-off with a two-club veto does not govern print 324. The only remaining clock is the general § 53(1): the day ends at 21:00 and votes on bills must start by 19:00, but the Chamber may decide otherwise on a motion by one fifth of deputies or two clubs, which the coalition can carry alone with no opposition veto (cf. 2025 budget final vote at 21:36). Not found: the hour the budget starts on Wed 2 Dec, or any opposition obstruction announcement for it; psp.cz still unreachable. ČTK 30 Nov: Babis says the opposition is blocking the Chamber; ANO club chair Mala on Friday announced possible further rules changes.",
        "sources": [
-        "https://www.epravo.cz/_dataPublic/sbirky/2026/Sb_2026_157_PZZ.pdf",
-        "https://advokatnidenik.cz/2026/08/28/prezident-podepsal-zmeny-snemovnich-pravidel-k-omezeni-moznych-obstrukci/",
-        "https://www.ceskenoviny.cz/zpravy/2445378",
-        "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2023/poslanecka-snemovna-schvalila-statni-rozpocet-pro-53897",
-        "https://www.ceskenoviny.cz/zpravy/2603600",
-        "https://www.psp.cz/sqw/text/hlasy.sqw?G=84257"
-       ]
+        "https://www.podnikatel.cz/zakony/zakon-o-jednacim-radu-poslanecke-snemovny/f1609409/",
+        "https://www.podnikatel.cz/zakony/zakon-o-jednacim-radu-poslanecke-snemovny/f1609345/",
+        "https://www.podnikatel.cz/zakony/zakon-o-jednacim-radu-poslanecke-snemovny/f1609060/",
+        "https://www.ceskenoviny.cz/zpravy/2908616"
+       ],
+       "decisive": true
       },
       "rerun": {
-       "at": "2026-11-30T19:20:00+01:00",
-       "why": "v5 research step: spread above 15 points; the research agent found facts (union of facts given to all five, numbers removed); earlier figures kept in each agent's rounds."
+       "at": "2026-11-30T21:35:05+01:00",
+       "why": "Evening check: (1) confirmed facts from the vendors' leads were material (Speaker Okamura on 30 Nov: the pension bill goes before the budget on Wednesday; the minister's promise to comment on every amendment), so the five forecasters reran; (2) the v5 research step, run because their estimates spanned 53 points, found that § 106(1) of the Rules of Procedure exempts the budget's third reading from the § 95a hours the dossier had relied on, so all five reran once more on the union of facts (numbers removed). The figures of the evening desk and of the first evening-check round are kept in each agent's rounds."
       },
       "shadow": {
        "external": [
@@ -540,6 +638,35 @@
          "trace": "data/dossiers/2026-12-03/cz-budget-1.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-11-30T21:35:05+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 17,
+       "leads_distinct": 16,
+       "already_in_dossier": 6,
+       "facts_confirmed": 4,
+       "added": [
+        "https://www.ceskenoviny.cz/zpravy/2908616",
+        "https://www.blesk.cz/clanek/zpravy-politika/853462/rozpoctova-bitva-pokracuje-poslanci-se-ve-druhem-cteni-pusti-do-navrhu-rozpoctu.html",
+        "https://www.ceskenoviny.cz/zpravy/2908005",
+        "https://www.impuls.cz/zpravy/domaci/druhe-cteni-rozpoctu-na-2027-navrhy-poslancu-na-presuny-penez/"
+       ],
+       "reforecast": true,
+       "before": 0.502,
+       "after": 0.582,
+       "material": [
+        "ČTK, 30 Nov 12:24: Speaker Okamura says the coalition plans to take the pension valorisation bill on Wednesday before the budget.",
+        "Blesk, 25 Nov: Finance Minister Schillerová promised to comment in detail on every amendment in the third reading.",
+        "Found by our own research step after the rerun (not a vendor lead): § 106(1) of the Rules of Procedure, in force from 15 Sep 2026, excludes § 95a for the third reading of the state budget bill, so the 19:00/21:00 Wednesday limit the dossier relied on does not apply; the coalition can extend the sitting by majority under § 53(1)."
+       ],
+       "published_before": 0.55,
+       "published_after": 0.65,
+       "after_vendor_facts_only": 0.417
       }
      }
     },
@@ -802,7 +929,7 @@
      }
     }
    ],
-   "rationale": "Five forecasters 0.42–0.61, geometric mean 0.502, calibrated 0.546 → 55%. Base rate: cz bills with a third-reading vote that passed (current term). No matching market."
+   "rationale": "Five forecasters 0.45–0.67, geometric mean 0.582, calibrated 0.649 → 65% (evening check of 30 Nov, rerun on facts confirmed from the vendors' leads; evening desk: 55%). Base rate: cz bills with a third-reading vote that passed (current term). No matching market."
   },
   {
    "id": "kp-cn",
@@ -1985,115 +2112,161 @@
      },
      "dossier": "data/dossiers/2026-12-03/cz-autism-1.md",
      "signals": "data/dossiers/2026-12-03/cz-autism-1.signals.md",
-     "probability": 0.59,
+     "probability": 0.48,
      "forecast": {
       "agents": [
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-11-30T19:02:07+01:00",
+        "at_blind": "2026-11-30T21:19:39+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.6,
-        "reason_blind": "Start from 0.545 for plenary judgments granting at least in part (a scheduled nález excludes dismissal). Adjusted up about 0.4 log-odds because the Ombudsman and deputy children's ombudsman support annulment on the merits, partial annulment of words counts, and the rule distinguishes by a disability manifestation; risks are rejection with a conforming reading or declaration without annulment. Slip rate 0.072 gives p_held 0.93. No case record.",
+        "p_blind": 0.46,
+        "reason_blind": "Plenary nálezy 2003-2020 granted at least in part 199/365 (0.545). Ombudsman backed annulment 26 Mar 2026 (+0.2 lo); government entered as side participant 23 Mar 2026, likely to defend (-0.1); IV. ÚS 2467/25 (17 Sep 2025) applied a rationality test to car-allowance limits (-0.3). If held ~0.50; slip class cz-court-ruling 0.072, so held 0.93. 0.50 x 0.93 = 0.46.",
         "searches": 0,
-        "at": "2026-11-30T19:05:56+01:00",
+        "at": "2026-11-30T21:24:10+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "reason": "Start from 0.545 (plenary judgments granted at least in part). Adjusted up about 0.4 log-odds because the Ombudsman supports annulment and a partial annulment also counts. A slip rate of 0.072 gives p_held 0.93. Signals: no market or model; there is no earlier figure in this case, so nothing changes.",
-        "p": 0.6,
+        "p": 0.46,
+        "reason": "Plenary nálezy 2003-2020 granted at least in part 199/365 (0.545). Ombudsman backed annulment 26 Mar 2026; government joined as side participant 23 Mar 2026; IV. ÚS 2467/25 (17 Sep 2025) used a rationality test on car-allowance limits. If held ~0.50; held 0.93 (slip 0.072). No markets; we have no earlier figures in this case, so nothing to take from them.",
         "p_held": 0.93,
-        "p_if_held": 0.645,
+        "p_if_held": 0.5,
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.6,
+          "at": "2026-11-30T19:05:56+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ],
         "base_rate": {
-         "class": "ÚS plenary cases decided by judgment (nález), granted at least in part, 2003-2020",
+         "class": "Czech Constitutional Court plenary cases decided by nález, granted at least in part, 2003-2020",
          "rate": 0.545,
          "n": 365,
-         "source": "usoud.cz Podrobne_grafy_a_statistiky_do_roku_2020.pdf p.13 (via dossier)",
+         "source": "https://www.usoud.cz/fileadmin/user_upload/ustavni_soud_www/Statistika/Podrobne_grafy_a_statistiky_do_roku_2020.pdf p.13",
          "hint": {
-          "class": "cz-us-cro-own (senate judgments granting in part)",
-          "rate": 1,
-          "n": 1
+          "class": "senators' petitions in plenary (no sourced outcomes)",
+          "rate": 0,
+          "n": 0
          }
         }
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-11-30T19:05:03+01:00",
+        "at_blind": "2026-11-30T21:20:25+01:00",
         "inputs_blind": [
-         "own-research"
+         "own-research",
+         "dossier"
         ],
-        "p_blind": 0.45,
-        "p_dossier": 0.5,
-        "reason_blind": "Own research: petition by senators (Feb 2026) to annul point 5(c), Ombudsman and children's ombudsman as side participants support annulling the aggression words; Court is often deferential on social-benefit design. Dossier: pronouncement is a nález (so dismissal is excluded), plenary nález grant rate 0.545 (2003–2020), slip ~7%; partial annulment counts YES. Net about even.",
+        "p_blind": 0.4,
+        "reason_blind": "ÚS set a public nález for Pl. ÚS 11/26 on 2 Dec 09:00 (overview 27 Nov), so no dismissal; plenary nálezy granted at least in part 54.5% (2003-20). Ombudsman backs partial annulment; any words count. Against: government entered as side participant 23 Mar 2026, IV. ÚS 2467/25 (Sep 2025) applied only a rationality test to the car allowance list, ÚS rejected senators on parental allowance (2021); slip ~5%.",
+        "p_own": 0.45,
         "searches": 4,
-        "at": "2026-11-30T19:06:30+01:00",
+        "at": "2026-11-30T21:24:19+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "reason": "The scheduled nález rules out dismissal. Plenary nálezy granted at least in part 0.545 of the time (2003–2020). The Ombudsman supports annulling the aggression wording, and a partial annulment counts YES. Against that, the Court is often deferential on benefit design, and there is about 7% slip risk. Signals: no market and no earlier figures in this case, so no change.",
-        "p": 0.5
+        "p": 0.4,
+        "reason": "Public nález set for 2 Dec 09:00 (overview 27 Nov), so no dismissal; plenary nálezy granted at least in part 54.5% (2003-20); Ombudsman backs partial annulment and any words count. Against: government entered 23 Mar 2026, IV. ÚS 2467/25 (Sep 2025) used only a rationality test for the car allowance, senators lost on parental allowance 2021; slip ~5%. No markets, and we have no earlier figures in this case, so nothing to take from them.",
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.5,
+          "at": "2026-11-30T19:06:30+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-11-30T19:01:59+01:00",
+        "at_blind": "2026-11-30T21:19:44+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.42,
-        "reason_blind": "Plenary judgments grant at least in part 54.5% of the time (199 of 365) and the Ombudsman backs the petition, which is the case for YES. The case for NO: in social-benefit law the Court applies a lenient rationality test, and aggression that rules out public transport is a rational link to a mobility allowance; annulling the whole point would take the benefit from those who have it, and deleting only words would make the Court a positive legislator, so rejection with an interpretive reading is a live outcome. Slip of a programmed pronouncement two days out is small (about 4%).",
+        "p_blind": 0.4,
+        "reason_blind": "Plenary judgments 2003-2020 granted at least in part 199/365 (0.545). Against: 17 Sep 2025 panel (IV. US 2467/25) upheld the closed list under the lenient rationality test; government entered on 23 Mar 2026, usually to defend; annulling words widens a benefit, annulling the whole point removes it. For YES: Ombudsman backs it (26 Mar 2026), treatment condition touches autonomy, partial annulment counts. Slip 0.072.",
         "searches": 0,
-        "at": "2026-11-30T19:06:55+01:00",
+        "at": "2026-11-30T21:24:27+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "reason": "Plenary judgments grant at least in part 54.5% of the time (199 of 365) and the Ombudsman backs the petition, which is the case for YES. The case for NO: in social-benefit law the Court applies a lenient rationality test, and aggression that rules out public transport is a rational link to a mobility allowance; annulling the whole point would take the benefit from those who have it, and deleting only words would make the Court a positive legislator, so rejection with an interpretive reading is a live outcome. Slip of a programmed pronouncement two days out is small (about 4%). Step 2: signals hold no market or model and the case has no earlier figures, so nothing changes.",
-        "p": 0.42,
-        "p_held": 0.96,
-        "p_if_held": 0.44
+        "p": 0.4,
+        "reason": "Plenary judgments 2003-2020 granted at least in part 199/365 (0.545). Against: 17 Sep 2025 panel (IV. US 2467/25) upheld the closed list under the lenient rationality test; government entered on 23 Mar 2026, usually to defend; annulling words widens a benefit, annulling the whole point removes it. For YES: Ombudsman backs it (26 Mar 2026), partial annulment counts. Slip 0.072. No markets and no earlier figures of ours, so nothing taken from them.",
+        "p_held": 0.93,
+        "p_if_held": 0.43,
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.42,
+          "at": "2026-11-30T19:06:55+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
         "searches": 0,
-        "at": "2026-11-30T19:07:52+01:00",
+        "at": "2026-11-30T21:20:17+01:00",
         "inputs": [
-         "signals",
          "dossier",
+         "signals",
          "reference-data"
         ],
-        "reason": "No market or model, and no earlier figures (new case). Anchor: plenary nález granted at least in part 199/365 (0.545). Adjusted up modestly: the Ombudsman supports annulment, the rule draws a disability-based distinction, and partial annulment also counts. Reduced for slip (~0.07) and the chance of a constitution-conforming rejection.",
-        "p": 0.56
+        "p": 0.5,
+        "reason": "Nález set for 2 Dec rules out dismissal; plenary nálezy 2003-20 granted at least in part 199/365 (0.545). Ombudsman (26 Mar) backs annulment; govt joined on 23 Mar, likely to defend; a 2025 panel ruling applied only a rationality test to car-allowance limits. The rule splits one listed group by aggression, which is harder to defend. Slip risk ~5%. No earlier figures of ours in this case.",
+        "blind": "none (anchor works from the signals)",
+        "anchor": {
+         "kind": "model",
+         "detail": "No market found (Ústavní soud autismus; Czech court ruling December 2026; plus signals searches). Base-rate anchor 0.545 (ÚS plenary nálezy granting at least in part, 2003-2020), minus ~5% slip, minus a little for govt intervention and the rationality-test precedent, plus a little for Ombudsman support -> 0.50."
+        },
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.56,
+          "at": "2026-11-30T19:07:52+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-11-30T19:01:19+01:00",
+        "at_blind": "2026-11-30T21:22:09+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.6,
-        "reason_blind": "Court-filed petition with ombudsman support; plenum pronouncements scheduled usually annul at least in part; no ruling text found.",
-        "searches": 16,
-        "at": "2026-11-30T19:08:21+01:00",
+        "p_blind": 0.52,
+        "reason_blind": "Confirmed on usoud.cz weekly schedule: public pronouncement of Pl. ÚS 11/26 on 2 Dec 2026 09:00 (rapporteur Přibáň); slip class rate about 7%. Petition by 24-25 senators (Feb-Mar 2026) asks annulment with one-year deferral of point 5(c); equality argument, 'despite established treatment' and aggression conditions look weak. No outcome signal public; abstract-review petitions succeed in part roughly 40-50% when plenum rules after a hearing.",
+        "searches": 2,
+        "at": "2026-11-30T21:22:09+01:00",
         "inputs": [
          "own-research",
-         "signals"
+         "reference-data"
         ],
-        "reason": "Signals add nothing (no markets, no earlier figures); estimate unchanged.",
-        "p": 0.6
+        "p": 0.52,
+        "reason": "Confirmed on usoud.cz weekly schedule: public pronouncement of Pl. ÚS 11/26 on 2 Dec 2026 09:00 (rapporteur Přibáň); slip class rate about 7%. Petition by 24-25 senators (Feb-Mar 2026) asks annulment with one-year deferral of point 5(c); equality argument, 'despite established treatment' and aggression conditions look weak. No outcome signal public; abstract-review petitions succeed in part roughly 40-50% when plenum rules after a hearing.",
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.6,
+          "at": "2026-11-30T19:08:21+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        }
       ],
       "market": null,
@@ -2107,16 +2280,21 @@
       },
       "dossier": "data/dossiers/2026-12-03/cz-autism-1.md",
       "signals": "data/dossiers/2026-12-03/cz-autism-1.signals.md",
-      "missing": [],
+      "missing": [
+       {
+        "step": "outsider's estimate after the signals file (evening check rerun)",
+        "why": "The outsider agent's read of the signals file and of the case-record block was refused by the run's permission check, and the refusal was not worked around. Its figure is therefore its blind estimate (own research and reference data), without the signals; the signals file for this claim lists no matching market."
+       }
+      ],
       "base_rate": {
-       "class": "ÚS plenary cases decided by judgment (nález), granted at least in part, 2003-2020",
+       "class": "Czech Constitutional Court plenary cases decided by nález, granted at least in part, 2003-2020",
        "rate": 0.545,
        "n": 365,
-       "source": "usoud.cz Podrobne_grafy_a_statistiky_do_roku_2020.pdf p.13 (via dossier)",
+       "source": "https://www.usoud.cz/fileadmin/user_upload/ustavni_soud_www/Statistika/Podrobne_grafy_a_statistiky_do_roku_2020.pdf p.13",
        "hint": {
-        "class": "cz-us-cro-own (senate judgments granting in part)",
-        "rate": 1,
-        "n": 1
+        "class": "senators' petitions in plenary (no sourced outcomes)",
+        "rate": 0,
+        "n": 0
        }
       },
       "combination": {
@@ -2134,21 +2312,18 @@
        },
        "version": "2026-11-30"
       },
-      "combined": 0.536,
-      "calibrated": 0.591,
-      "spread": 0.18,
+      "combined": 0.456,
+      "calibrated": 0.483,
+      "spread": 0.12,
       "baseline": {
        "status_quo": "no",
        "why": "The provision stays in force unless the Court acts; YES needs a change.",
        "set_by": "desk, before the forecasters reported"
       },
-      "disagreement": {
-       "cause": "genuine",
-       "note": "Final estimates span 18 points; the research step found no fact that settles the difference. Same facts, different judgement: the evidence is mixed."
-      },
+      "disagreement": null,
       "decomposition": {
-       "p_held": 0.947,
-       "p_if_held": 0.623,
+       "p_held": 0.93,
+       "p_if_held": 0.516,
        "p_if_not_held": 0
       },
       "research": {
@@ -2205,11 +2380,41 @@
          "trace": "data/dossiers/2026-12-03/cz-autism-1.research.json"
         }
        ]
+      },
+      "rerun": {
+       "at": "2026-11-30T21:35:05+01:00",
+       "why": "Evening check: confirmed facts from the vendors' leads were material (the government entered the proceedings as a side participant on 23 Mar 2026; a panel of the Court in September 2025 applied only a rationality test to the car allowance's closed list), so the five forecasters reran on the dossier with the added facts; the evening desk's figures are kept in each agent's rounds. The span is 12 points, so no research step was due."
+      },
+      "external_check": {
+       "at": "2026-11-30T21:35:05+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 11,
+       "leads_distinct": 8,
+       "already_in_dossier": 5,
+       "facts_confirmed": 2,
+       "added": [
+        "https://vlada.gov.cz/cz/media-centrum/aktualne/vysledky-jednani-vlady-23--brezna-2026-226011/",
+        "https://www.paragrafiq.cz/judikatura/us/iv-us-2467-25"
+       ],
+       "reforecast": true,
+       "before": 0.536,
+       "after": 0.456,
+       "material": [
+        "vlada.gov.cz, 23 Mar 2026: the government approved entering Pl. ÚS 11/26 as a side participant (the dossier had 'not found'); its position is not stated on the page.",
+        "IV. ÚS 2467/25, 17 Sep 2025: a panel dismissed a challenge to the car allowance's closed list of disabilities, applying only a rationality test."
+       ],
+       "published_before": 0.59,
+       "published_after": 0.48,
+       "note": "After the rerun the figure is at or below 50%. The evening check did not move the threshold or turn the claim round, because that would change what is being forecast; under the publisher's rule of 16 Nov (claims framed on the likelier side) this is left to the morning run."
       }
      }
     }
    ],
-   "rationale": "Five forecasters 0.42–0.60, geometric mean 0.536, calibrated 0.591 → 59%. Base rate: ÚS plenary cases decided by judgment (nález), granted at least in part, 2003-2020. No matching market."
+   "rationale": "Five forecasters 0.40–0.52, geometric mean 0.456, calibrated 0.483 → 48% (evening check of 30 Nov, rerun on facts confirmed from the vendors' leads; evening desk: 59%). Base rate: ÚS plenary cases decided by judgment (nález), granted at least in part, 2003-2020. No matching market."
   },
   {
    "id": "cz-edoklady",
@@ -2264,35 +2469,43 @@
      },
      "dossier": "data/dossiers/2026-12-03/cz-edoklady-1.md",
      "signals": "data/dossiers/2026-12-03/cz-edoklady-1.signals.md",
-     "probability": 0.74,
+     "probability": 0.71,
      "forecast": {
       "agents": [
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-11-30T19:02:07+01:00",
+        "at_blind": "2026-11-30T21:19:39+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.57,
-        "reason_blind": "No wider class exists, so I stay inside 15-85% and near the 0.5 class prior. DIA says all three services are technically ready and there are two more full days, which pushes up; but the hoped-for Monday restart failed, police and NÚKIB are involved, the restart is a security clearance decision, and eDoklady could follow the portal later. No resolved case record yet (cz-portal-1 pending).",
+        "p_blind": 0.6,
+        "reason_blind": "No class of 10+; outage-declared-resolved-by-date is own record 1/0, start 0.5 (capped 15-85%). Hint n=2: state outages fixed within a day, but this one is past 36h. 30 Nov 20:21 ČTK: DIA deputy says fault fixed, NÚKIB testing, back 'within days at most' (+0.7). Monday-morning hope already slipped, police/NÚKIB clearance and possible eDoklady-later or staged restart (-0.3). About 2 days left.",
         "searches": 0,
-        "at": "2026-11-30T19:05:56+01:00",
+        "at": "2026-11-30T21:24:35+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "reason": "With no wider class I stay within 15–85%. DIA says the services are technically ready and there are two more days, but the planned Monday restart failed and police and NÚKIB are involved. Signals: no market. Case record: our only earlier figure (87% that Portál občana is back by Tuesday) is still pending, so it tells us nothing yet. Unchanged.",
-        "p": 0.57,
+        "p": 0.6,
+        "reason": "No class of 10+, start 0.5. 30 Nov 20:21 ČTK: DIA deputy says fault fixed, NÚKIB testing, back 'within days at most' (+0.7). Monday-morning target slipped; clearance and staged or eDoklady-later restart risk (-0.3). No markets. Our 87% for Portál občana by 1 Dec is a different, pending question set before Monday's slip, so it adds little.",
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.57,
+          "at": "2026-11-30T19:05:56+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ],
         "base_rate": {
-         "class": "none of >=10 cases; own class outage-declared-resolved-by-date",
+         "class": "outage-declared-resolved-by-date (no wider class of 10+)",
          "rate": 0.5,
          "n": 1,
-         "source": "pipeline/reference-classes.json",
+         "source": "pipeline/reference-classes.json (own record 1/0)",
          "hint": {
-          "class": "Czech state-service outages restored within a day (NIA Oct 2025, procurement portal Jan 2026)",
+          "class": "Czech state online service outages restored (NIA Oct 2025, procurement portal Jan 2026)",
           "rate": 1,
           "n": 2
          }
@@ -2301,73 +2514,112 @@
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-11-30T19:05:03+01:00",
+        "at_blind": "2026-11-30T21:20:12+01:00",
         "inputs_blind": [
-         "own-research"
+         "own-research",
+         "dossier"
         ],
-        "p_blind": 0.6,
-        "p_dossier": 0.68,
-        "reason_blind": "Own research (Lupa, ČTK 30 Nov): all three services still down Monday, DIA says they are 'technically ready' and are taking steps for safe reopening and evidence preservation; police and NÚKIB involved. Dossier adds that the attacker only reached the portal's CMS, separate from citizen data, and DIA had hoped for a Monday restart; two more full days for a restart that DIA already treats as near makes YES more likely than not, with the risk that eDoklady come back later than the portals.",
+        "p_blind": 0.62,
+        "reason_blind": "30 Nov 20:21 ČTK: DIA deputy Fišer says fault identified and believed fixed, NÚKIB security-testing before restart, services back 'within days at most'; DIA said 30 Nov all three technically ready. Breach hit only the portal CMS, so eDoklady risk is low. But Monday-morning target already slipped, police evidence work, no date, and eDoklady may lag the portal. About two days left.",
+        "p_own": 0.6,
         "searches": 4,
-        "at": "2026-11-30T19:06:30+01:00",
+        "at": "2026-11-30T21:24:45+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "reason": "DIA says all three services are technically ready, and the breach reached only the portal's content system. The two full days left favour a restart, but the police/NÚKIB case and a possible staged restart (eDoklady after the portal) remain risks. Signals: no market. Our only earlier figure, 87% on Portál občana by Tuesday, is still pending, and DIA already missed its own Monday target, so I trim slightly.",
-        "p": 0.66
+        "p": 0.63,
+        "reason": "30 Nov 20:21 ČTK: DIA's Fišer says fault fixed, NÚKIB testing before restart, back 'within days at most'; breach hit only the portal CMS. Monday target slipped, no date, eDoklady may lag the portal. No markets exist; our earlier 87% was for the portal by Tuesday and came before Monday's slip, so I give it little weight. About two days left.",
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.66,
+          "at": "2026-11-30T19:06:30+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-11-30T19:01:59+01:00",
+        "at_blind": "2026-11-30T21:24:53+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.66,
-        "reason_blind": "DIA says all three services are technically ready and the breach touched only the content system, which with over two more days points to a restart in the window. The case for NO: DIA already missed its own Monday-morning hope, police and NUKIB treat it as a live incident so restart depends on clearance not on a fix, and eDoklady may come back later than the portal or in stages. No reference class of ten exists; the two earlier outages were technical and ended within a day.",
+        "p_blind": 0.52,
+        "reason_blind": "30 Nov 20:21 CTK: DIA deputy Fiser says fault identified and believed fixed, services back 'within days at most', NUKIB now security-testing the whole system. For YES: fix done, attack hit only the CMS, two full working days left. Against: DIA missed its Monday-morning hope and the 'analyses end in the afternoon' target; restart now hangs on outside clearance (NUKIB, police), no date given, 'order of days' is not 'tomorrow'.",
         "searches": 0,
-        "at": "2026-11-30T19:06:55+01:00",
+        "at": "2026-11-30T21:24:59+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "reason": "DIA says all three services are technically ready and the breach touched only the content system, which with over two more days points to a restart in the window. The case for NO: DIA already missed its own Monday-morning hope, police and NUKIB treat it as a live incident so restart depends on clearance not on a fix, and eDoklady may come back later than the portal or in stages. No reference class of ten exists; the two earlier outages were technical and ended within a day. Step 2: no market; the only earlier figure in the case (87% for the portal by Tuesday) is still pending, so I take nothing from it and keep my estimate.",
-        "p": 0.66
+        "p": 0.52,
+        "reason": "30 Nov 20:21 CTK: DIA deputy Fiser says fault identified and believed fixed, services back 'within days at most', NUKIB security-testing the whole system. Two working days remain. Against: DIA missed its Monday-morning hope and the afternoon target; restart hangs on outside clearance, no date. No markets. Our earlier 87% for the portal by 1 Dec predates those misses, so I take from it only a warning against trusting DIA's timing.",
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.66,
+          "at": "2026-11-30T19:06:55+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
-        "searches": 0,
-        "at": "2026-11-30T19:07:52+01:00",
+        "searches": 1,
+        "at": "2026-11-30T21:20:25+01:00",
         "inputs": [
+         "dossier",
          "signals",
-         "dossier"
+         "reference-data"
         ],
-        "reason": "No market. The anchor is our own pending 87% for Portál občana back by Tuesday night. eDoklady gets one more day but needs login plus ID display for the public. DIA says all three services are technically ready, and the attack hit only the CMS, not citizen data. DIA's hoped-for Monday restart slipped, and police/NÚKIB clearance can extend the outage, so I set this somewhat below that figure.",
-        "p": 0.74
+        "p": 0.72,
+        "reason": "30 Nov 20:21 ČTK: DIA deputy Fišer says fault found and believed fixed, NÚKIB testing whole system, services back 'within days at most'; DIA says all three technically ready. Still down after ~36h; DIA's Monday-morning hope slipped; police/NÚKIB clearance can drag; eDoklady could lag the portal. Two days left, high public pressure. No market or model; earlier 87% portal figure taken only as a sign we expected a quick restart.",
+        "blind": "none (anchor works from the signals)",
+        "anchor": {
+         "kind": "none",
+         "detail": "No matching market (searches: eDoklady, Czech cyberattack, Czech digital ID, Portal obcana, Czech hack); no odds; no fitting model or reference class of >=10. Judgement from dated DIA/ČTK statements and n=2 prior outage hint."
+        },
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.74,
+          "at": "2026-11-30T19:07:52+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-11-30T19:01:19+01:00",
+        "at_blind": "2026-11-30T21:22:00+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.55,
-        "reason_blind": "No current reporting found; past eDoklady outages lasted hours, but a cyberattack shutdown may take days.",
-        "searches": 16,
-        "at": "2026-11-30T19:08:21+01:00",
+        "p_blind": 0.66,
+        "reason_blind": "Attack 29 Nov; all three services still down 30 Nov. On 30 Nov DIA deputy director Fiser (ČT24/Nova) said the flaw is fixed, NUKIB security testing runs before relaunch, services back 'at most within days'. DIA spokesman: all three services technically ready. Two full days remain to 2 Dec 23:59, but security caution and a possible staggered restart (eDoklady last) could slip it.",
+        "searches": 3,
+        "at": "2026-11-30T21:22:00+01:00",
         "inputs": [
          "own-research",
-         "signals"
+         "reference-data"
         ],
-        "reason": "Our own 2 Dec figure of 87% on the portal restoration suggests recovery expected; eDoklady may lag the portal, so I raise modestly.",
-        "p": 0.65
+        "p": 0.66,
+        "reason": "Attack 29 Nov; all three services still down 30 Nov. On 30 Nov DIA deputy director Fiser (ČT24/Nova) said the flaw is fixed, NUKIB security testing runs before relaunch, services back 'at most within days'. DIA spokesman: all three services technically ready. Two full days remain to 2 Dec 23:59, but security caution and a possible staggered restart (eDoklady last) could slip it.",
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.65,
+          "at": "2026-11-30T19:08:21+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        }
       ],
       "market": null,
@@ -2382,14 +2634,19 @@
       },
       "dossier": "data/dossiers/2026-12-03/cz-edoklady-1.md",
       "signals": "data/dossiers/2026-12-03/cz-edoklady-1.signals.md",
-      "missing": [],
+      "missing": [
+       {
+        "step": "outsider's estimate after the signals file (evening check rerun)",
+        "why": "The outsider agent's read of the signals file and of the case-record block was refused by the run's permission check, and the refusal was not worked around. Its figure is therefore its blind estimate (own research and reference data), without the signals; the signals file for this claim lists no matching market."
+       }
+      ],
       "base_rate": {
-       "class": "none of >=10 cases; own class outage-declared-resolved-by-date",
+       "class": "outage-declared-resolved-by-date (no wider class of 10+)",
        "rate": 0.5,
        "n": 1,
-       "source": "pipeline/reference-classes.json",
+       "source": "pipeline/reference-classes.json (own record 1/0)",
        "hint": {
-        "class": "Czech state-service outages restored within a day (NIA Oct 2025, procurement portal Jan 2026)",
+        "class": "Czech state online service outages restored (NIA Oct 2025, procurement portal Jan 2026)",
         "rate": 1,
         "n": 2
        }
@@ -2409,9 +2666,9 @@
        },
        "version": "2026-11-30"
       },
-      "combined": 0.658,
-      "calibrated": 0.741,
-      "spread": 0.17,
+      "combined": 0.628,
+      "calibrated": 0.706,
+      "spread": 0.2,
       "baseline": {
        "status_quo": "no",
        "why": "The app is offline; YES needs DIA to reopen it.",
@@ -2419,20 +2676,24 @@
       },
       "disagreement": {
        "cause": "genuine",
-       "note": "Final estimates span 17 points; the research step found no fact that settles the difference. Same facts, different judgement: the evidence is mixed."
+       "note": "Evening check 30 Nov: after the rerun on the added facts the five estimates span 20 points (0.52–0.72) on the same decisive fact, the DIA deputy director's statement on Monday evening that the fault is fixed and the services should return 'within days at most'; all five, the outsider included, had it. They differ on how much a restart that hangs on NÚKIB's sign-off, after two missed targets, can be expected by Wednesday night. The research step found nothing newer; the spread is within the limit, so no union-of-facts round was run. The evidence is mixed."
       },
       "research": {
-       "at": "2026-11-30T19:18:00+01:00",
-       "question": "Latest status of eDoklady after the 29 Nov cyberattack: back up? restart date announced?",
-       "finding": "No change since the dossier: still down, no restart date. DIA article (dated 29 Nov, updated) read 2026-11-30T18:14:41Z: 'Všechny tři služby již máme technicky připravené a nyní podnikáme kroky, aby jejich opětovné zpřístupnění bylo bezpečné ... Usilovně pracujeme na tom, aby všechny portály byly dostupné co nejdříve.' DIA site banner at the same time: 'Omlouváme za dočasnou nedostupnost Portálu občana, Portálu veřejné správy a eDokladů'. Lupa.cz article last modified 2026-11-30T10:03+01:00, newest update '30. 11. 8:10 ... stále nedostupné' (read 18:14:47Z). ČT24 evening summary published 2026-11-30T18:29+01:00: 'Mluvčí DIA Jakub Palata ráno uvedl, že po útoku jsou nadále nedostupné Portál občana, Portál veřejné správy a eDoklady.' (read 18:16:32Z). ČTK front page (read 18:14:55Z): newest item on the attack still 'Experti: Napadení Portálu občana je závažné' (16:01). Novinky front page (18:14:56Z) and iDNES domestic section (18:16Z): no item on eDoklady. One web search: no restoration report.",
+       "at": "2026-11-30T21:28:44+01:00",
+       "question": "Is there any statement newer than ČTK's 20:21 item that dates the eDoklady restart, says the three services restart in stages, or shows eDoklady already back on 30 Nov evening?",
+       "finding": "None found. As of 20:28Z on 30 Nov the DIA news page still shows the outage banner, DIA's X timeline has no restart post, and ČTK's newest item is still the 20:21 story. Echo24 (21:07) and Deník N (20:22) repeat the 20:21 ČTK text: Fišer to TV Nova, 'maximálně v řádu dní', fault believed fixed, NÚKIB and others testing 'celého systému' before restart. No day is named, and no staging or order is given. Every source treats the three services as one block. No source says why eDoklady specifically was switched off beyond 'z preventivních důvodů', or what its restart needs. The only Czech precedents found were DDoS outages of hours (Interior Ministry, Apr 2022) and a 2-hour precautionary shutdown of the government web (Oct 2026). Neither was a CMS intrusion like this one. tn.nova.cz refused scripted reading.",
        "sources": [
-        "https://www.dia.gov.cz/cs/aktuality/pokus-o-kyberneticky-utok-na-portal-obcana",
+        "https://www.echo24.cz/a/HntXw/zpravy-domov-dia-edoklady-portal-obcana-chyba-opravena-sluzby-stale-nedostupne-nekolik-dni",
+        "https://denikn.cz/minuta/2274637",
+        "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-portal-obcana-a-verejne-spravy-a-edoklady-zustavaji-nadale-nedostupne-321806",
         "https://www.dia.gov.cz/cs/aktuality",
-        "https://www.lupa.cz/aktuality/dulezite-statni-online-sluzby-nefunguji-resi-se-pokus-o-kyberneticky-utok/",
-        "https://ct24.ceskatelevize.cz/clanek/media/souhrn-zasadni-udalosti-pondeli-30-listopadu-380083",
-        "https://ct24.ceskatelevize.cz/tema/edoklady-17142",
-        "https://www.ceskenoviny.cz/zpravy/experti-napadeni-portalu-obcana-je-zavazne/2908251"
-       ]
+        "https://x.com/agentura_dia",
+        "https://www.ceskenoviny.cz/",
+        "https://zpravy.aktualne.cz/domaci/vypadek-edokladu-komplikuje-zivot-policie-ma-pro-cechy-dulezite-doporuceni/r~aaa29a7617e95163ffce5de7fb3506d1/?lp=1",
+        "https://www.ceskenoviny.cz/zpravy/weby-vnitra-maji-vypadek-kvuli-kybernetickemu-utoku/2197946",
+        "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-o-chybe-se-vedelo-expert-popisuje-co-muzou-hackeri-udelat-s-weby-318502"
+       ],
+       "decisive": false
       },
       "shadow": {
        "external": [
@@ -2477,11 +2738,40 @@
          "trace": "data/dossiers/2026-12-03/cz-edoklady-1.research.json"
         }
        ]
+      },
+      "rerun": {
+       "at": "2026-11-30T21:35:05+01:00",
+       "why": "Evening check: a confirmed fact from the vendors' leads was material (ČTK, 30 Nov 20:21: DIA's deputy director says the fault is identified and believed fixed, NÚKIB is testing, the services should be back within days at most), so the five forecasters reran on the dossier with the added facts; the evening desk's figures are kept in each agent's rounds."
+      },
+      "external_check": {
+       "at": "2026-11-30T21:35:05+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 14,
+       "leads_distinct": 10,
+       "already_in_dossier": 6,
+       "facts_confirmed": 3,
+       "added": [
+        "https://www.ceskenoviny.cz/zpravy/-portal-obcana-a-verejne-spravy-a-edoklady-zustavaji-po-kyberutoku-dal-nedostupne/2908251",
+        "https://x.com/agentura_dia/status/2127473517243548125",
+        "https://denikn.cz/2273765/kdo-jsou-hackeri-kteri-zautocili-na-portal-obcana-osobni-udaje-nemaji-tvrdi-agentura/"
+       ],
+       "reforecast": true,
+       "before": 0.658,
+       "after": 0.628,
+       "material": [
+        "ČTK, 30 Nov 20:21: DIA deputy director Matouš Fišer told TV Nova the fault is identified and believed fixed, NÚKIB and others are security-testing the whole system, and the three services should be back 'within days at most'."
+       ],
+       "published_before": 0.74,
+       "published_after": 0.71
       }
      }
     }
    ],
-   "rationale": "Five forecasters 0.57–0.74, geometric mean 0.658, calibrated 0.741 → 74%. Base rate: none of >=10 cases; own class outage-declared-resolved-by-date. No matching market."
+   "rationale": "Five forecasters 0.52–0.72, geometric mean 0.628, calibrated 0.706 → 71% (evening check of 30 Nov, rerun on facts confirmed from the vendors' leads; evening desk: 74%). Base rate: none of >=10 cases; own class outage-declared-resolved-by-date. No matching market."
   },
   {
    "id": "ua-war",
@@ -2815,6 +3105,25 @@
          "trace": "data/dossiers/2026-12-03/ua-drones-1.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-11-30T21:35:05+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 23,
+       "leads_distinct": 13,
+       "already_in_dossier": 11,
+       "facts_confirmed": 2,
+       "added": [
+        "https://www.ukrinform.net/rubric-ato/4190076-ukrainian-forces-strike-yeysk-airfield-in-russias-krasnodar-krai.html",
+        "https://www.ukrinform.net/rubric-ato/4189900-ukrainian-forces-neutralize-1600-russian-drones-in-one-week-including-871-jetpowered-ones.html"
+       ],
+       "reforecast": false,
+       "before": 0.587,
+       "note": "No confirmed fact is material to the outcome (every nightly total the models named matches the dossier's series; nothing on a pause or a change of tempo for the night of 1–2 Dec); the evening figure stands."
       }
      }
     }
@@ -3291,12 +3600,31 @@
      },
      "dossier": "data/dossiers/2026-12-03/crm-1.md",
      "signals": "data/dossiers/2026-12-03/crm-1.signals.md",
-     "probability": 0.82,
+     "probability": 0.43,
      "forecast": {
       "agents": [
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
+        "at_blind": "2026-11-30T21:19:46+01:00",
+        "inputs_blind": [
+         "dossier",
+         "reference-data"
+        ],
+        "p_blind": 0.66,
+        "reason_blind": "Class company-results-beat-threshold 11/13 (threshold = Zacks/FactSet consensus $11.46bn). CRM 8-K tables: 6 of 8 quarters at/above guide midpoint (misses -$7M, -$6M; recent beats +$21M, +$78M, +$35M). Deals closed 1 and 10 Sep as guided; slip ~0.4%. Down ~0.6 log-odds: broad dollar 118.4 (26 Aug) to 122.7 (13 Nov) is a headwind of tens of $M vs a ~$50M typical beat.",
+        "searches": 0,
+        "at": "2026-11-30T21:32:38+01:00",
+        "inputs": [
+         "dossier",
+         "reference-data",
+         "signals",
+         "union-of-facts"
+        ],
+        "p": 0.42,
+        "reason": "Q3 guide (8-K 26 Aug) assumed $0M FX; EUR/USD fell from ~1.166 to 1.11-1.127 in Sep-Oct (3-5%), a headwind of very roughly $60-100M. In Q4 FY25 a ~1pt FX hit left revenue $7M under midpoint. CRM's typical beat over midpoint is ~$50M (6/8 quarters, class 11/13), so the FX gap roughly cancels it. Consensus = threshold $11.46bn; no revenue market; no earlier figures of ours in this case.",
+        "p_held": 0.996,
+        "p_if_held": 0.42,
         "rounds": [
          {
           "stage": "blind on the earlier threshold $11.50bn (top of guidance)",
@@ -3308,34 +3636,53 @@
           "at": "2026-11-30T19:08:35+01:00",
           "p": 0.5,
           "reason": "Wider class (11/13) concerns consensus thresholds; the top of a narrow $80M guidance range is a harder bar, so I take the full one-unit cut (to ~0.67) and go further on dated facts: Q2 FY27 ($11.3B) landed inside its range, not above, and Q3 revenue depends on Contentful/Fin closing in the quarter plus FX. Recent headlines sit inside or just above the range, so roughly a coin flip. Slip 0.004 (company-event 0/40); Case record: new case. Signals: markets cover EPS (beat 0.895 vs $3.47) and cRPO only, not revenue vs guidance; an expected EPS beat says little about revenue at the top of the range. Case record: new case. Unchanged."
+         },
+         {
+          "stage": "evening desk",
+          "p": 0.72,
+          "at": "2026-11-30T19:12:46+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         },
+         {
+          "stage": "evening check, on the vendors' confirmed facts, before the disagreement research",
+          "p": 0.67,
+          "at": "2026-11-30T21:23:47+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "Class 11/13 beats of consensus-level thresholds; CRM 6/8 quarters at/above guide midpoint per 8-Ks, misses only -$6M/-$7M; consensus $11.46bn equals threshold. Dollar up ~3.6% since 26 Aug guide trims it. Signals: no revenue market; Polymarket EPS-beat 0.895 (thin) is mildly supportive only. Earlier figures: none in this case, so nothing taken from them."
          }
         ],
-        "searches": 0,
-        "at": "2026-11-30T19:12:46+01:00",
-        "inputs": [
-         "dossier",
-         "reference-data",
-         "signals"
-        ],
-        "reason": "The midpoint of guidance is close to a consensus-type bar, so the wider class (11 of 13) fits better than it did for the top of the range. I cut about half a log-odds unit for dated risks: Q3 revenue depends on Contentful/Fin closing in the quarter, the dollar is stronger, and Q2 FY27 landed inside the range rather than clearly above it. Signals cover EPS and cRPO only; new case. Slip 0.004.",
-        "p": 0.72,
-        "p_held": 0.996,
-        "p_if_held": 0.72,
         "base_rate": {
-         "class": "company-results-beat-threshold",
-         "rate": 0.846,
+         "class": "company-results-beat-threshold (own record, consensus-based thresholds)",
+         "rate": 0.85,
          "n": 13,
-         "source": "pipeline/reference-classes.json own record 11/2 (consensus thresholds)",
-         "hint": {
-          "class": "salesforce revenue vs own guidance range, one-decimal headlines (dossier)",
-          "rate": 0.6,
-          "n": 5
-         }
+         "source": "pipeline/reference-classes.json own_record 11 yes / 2 no; company-specific 6/8 above guidance midpoint from 8-K exhibits in dossier"
         }
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
+        "at_blind": "2026-11-30T21:20:31+01:00",
+        "inputs_blind": [
+         "own-research",
+         "dossier"
+        ],
+        "p_blind": 0.5,
+        "reason_blind": "8-K tables: revenue beat guidance midpoint in 6 of last 8 quarters (+21 to +109M); the 2 misses (-7M Q4 FY25, -6M Q3 FY26) came with a stronger dollar. Q2 FY27 was +35M. Contentful (1 Sep) and Fin (10 Sep) closed as guided. Zacks/FactSet consensus 27 Nov = $11.46bn, the midpoint. Broad dollar index 118.4 (26 Aug) to 122.7 (13 Nov) implies an FX headwind of tens of millions, eating the usual beat.",
+        "p_own": 0.65,
+        "searches": 7,
+        "at": "2026-11-30T21:32:51+01:00",
+        "inputs": [
+         "own-research",
+         "dossier",
+         "signals",
+         "union-of-facts"
+        ],
+        "p": 0.38,
+        "reason": "The Q3 guide (26 Aug) assumed $0M FX at EUR/USD ~1.166. The euro fell to 1.124 by 1 Oct and held 1.11-1.127 in October. With ~$3.9bn/qtr from outside the Americas (Q2 FY27), I put the unguided headwind at ~$50-90M. The usual beat of the midpoint is +$21-109M (6 of 8). In Q4 FY25 a ~$90M FX hit left revenue $7M short. Consensus sits at the midpoint. The deals closed as guided.",
         "rounds": [
          {
           "stage": "blind on the earlier threshold $11.50bn (top of guidance)",
@@ -3347,21 +3694,48 @@
           "at": "2026-11-30T19:09:01+01:00",
           "p": 0.45,
           "reason": "Threshold is top of the $11.42-11.50bn guide, which assumes Contentful and Fin close in Q3 and carries FX headwind; recent headlines sat at or slightly above range tops. Signals: only EPS and cRPO markets (EPS beat 0.895, cRPO mostly 15-17% vs ~14% guide), which hint at a solid quarter but do not decide revenue; left unchanged. Case record: new case, nothing to take."
+         },
+         {
+          "stage": "evening desk",
+          "p": 0.72,
+          "at": "2026-11-30T19:12:59+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         },
+         {
+          "stage": "evening check, on the vendors' confirmed facts, before the disagreement research",
+          "p": 0.51,
+          "at": "2026-11-30T21:23:56+01:00",
+          "inputs": [
+           "own-research",
+           "dossier",
+           "signals"
+          ],
+          "reason": "8-K tables: revenue beat midpoint in 6 of 8 quarters; the two misses (-7M, -6M) came with a stronger dollar, and the dollar index rose 118.4 to 122.7 from 26 Aug to 13 Nov. Consensus 27 Nov = $11.46bn, the midpoint. Both deals closed in early Sept as guided. Thin Polymarket cRPO odds favour 15-17% vs a 14% guide, a slight plus. There are no earlier figures of ours in this case, so I take nothing from them."
          }
-        ],
-        "searches": 4,
-        "at": "2026-11-30T19:12:59+01:00",
-        "inputs": [
-         "own-research",
-         "dossier",
-         "signals"
-        ],
-        "reason": "Threshold is now the $11.46bn guidance midpoint. Salesforce's recent headline revenues sat at or above the top of their guided ranges (Q2/Q3 FY26) and Q2 FY27 landed inside the range. The guide includes Contentful and Fin closing in Q3, so a late close plus a stronger dollar are the main ways to miss. The signals (EPS beat priced at 0.895, cRPO markets above the ~14% guide) point to a solid quarter.",
-        "p": 0.72
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
+        "at_blind": "2026-11-30T21:19:39+01:00",
+        "inputs_blind": [
+         "dossier",
+         "reference-data"
+        ],
+        "p_blind": 0.55,
+        "reason_blind": "8-K tables: revenue was at or above the guidance midpoint in 6 of the last 8 quarters (misses: Q4 FY25 -$7M, Q3 FY26 -$6M, the same quarter a year ago); Q2 FY27 +$35M. Both deals closed 1 and 10 Sep 2026. Against: the broad dollar index reportedly rose from 118.4 (26 Aug) to 122.7 (13 Nov), a headwind that could remove a typical $35-100M beat; consensus sits exactly at $11.46bn. Slip risk 0.004.",
+        "searches": 0,
+        "at": "2026-11-30T21:33:05+01:00",
+        "inputs": [
+         "dossier",
+         "reference-data",
+         "signals",
+         "union-of-facts"
+        ],
+        "p": 0.4,
+        "reason": "The 26 Aug 2026 guide assumed $0M FX at EUR/USD ~1.166; the euro fell to 1.124 by 1 Oct and held 1.11-1.127 in October, so the quarter average is ~2% lower: by own arithmetic a $50-80M unbudgeted headwind. Beats over the midpoint were +$35M (Q2 FY27), +$78M, +$21M; a similar FX surprise in Q4 FY25 gave -$7M. 6 of 8 quarters at or above midpoint and closed deals keep it near even. Nothing from earlier figures (new case).",
+        "p_held": 0.996,
+        "p_if_held": 0.4,
         "rounds": [
          {
           "stage": "blind on the earlier threshold $11.50bn (top of guidance)",
@@ -3373,44 +3747,90 @@
           "at": "2026-11-30T19:09:30+01:00",
           "p": 0.35,
           "reason": "The threshold is the top of the guided range. Case for yes: conservative guidance and headline revenue at or just above the top in Q2 and Q3 FY26. Case against, stronger: Q2 FY27 landed inside its range, the range already counts on two acquisitions closing in the quarter, and the company flagged a currency headwind. Signals: the markets found are on EPS and cRPO, not revenue (an 0.895 price for an EPS beat says little about revenue against the top of guidance), so the figure is unchanged; the case record is empty (new case), so I take nothing from it."
+         },
+         {
+          "stage": "evening desk",
+          "p": 0.68,
+          "at": "2026-11-30T19:13:15+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         },
+         {
+          "stage": "evening check, on the vendors' confirmed facts, before the disagreement research",
+          "p": 0.55,
+          "at": "2026-11-30T21:24:04+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "8-K tables: revenue at or above the guidance midpoint in 6 of the last 8 quarters (misses: Q4 FY25 -$7M, Q3 FY26 -$6M, the same quarter a year ago); Q2 FY27 +$35M; both deals closed 1 and 10 Sep 2026. Against: broad dollar index reportedly 118.4 (26 Aug) to 122.7 (13 Nov), enough to erase a typical beat; consensus exactly $11.46bn. No market on revenue (EPS and cRPO only); no earlier figures of ours in this case, so nothing taken from them."
          }
-        ],
-        "searches": 0,
-        "at": "2026-11-30T19:13:15+01:00",
-        "inputs": [
-         "dossier",
-         "reference-data",
-         "signals"
-        ],
-        "reason": "The threshold is now the midpoint of the guided range (11.46). Salesforce guides conservatively and headline revenue was at or above the range in Q2 and Q3 FY26, so landing at or above the midpoint is the usual result. Case against: Q2 FY27 printed 11.3 against a midpoint of 11.31, so it may have come in below it; the range counts on two acquisitions closing in the quarter; and the company flagged a currency headwind. Signals hold no revenue market (only EPS and cRPO); the case record is empty, so I take nothing from it.",
-        "p": 0.68,
-        "p_held": 0.995,
-        "p_if_held": 0.685
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
+        "searches": 0,
+        "at": "2026-11-30T21:33:21+01:00",
+        "inputs": [
+         "dossier",
+         "signals",
+         "reference-data",
+         "union-of-facts"
+        ],
+        "p": 0.48,
+        "reason": "Q3 guide (26 Aug) assumed $0M FX at rates of the day; EUR/USD 1.166 then, 1.124 on 1 Oct, 1.11-1.127 in Oct (3-5% lower). Q4 FY25 analog: ~1pt FX hit, revenue -$7M vs midpoint. Last 8 quarters vs midpoint +109,-7,+94,+101,-6,+21,+78,+35 $M; recent beats smaller. Consensus $11.46bn = midpoint (Zacks 27 Nov). Model centre ~$11.455bn gives 0.46; thin Kalshi >$11.47bn 0.59 (pre-FX facts) nudges up. New case.",
+        "blind": "none (anchor works from the signals)",
+        "anchor": {
+         "kind": "model",
+         "detail": "models.mjs release 11.455 11.46 0.055 = 0.464. Centre = midpoint 11.46 + underlying beat ~+60-90M (8-quarter record) minus unguided FX headwind ~-60-100M (EUR 3-5% below guide-day rate, Q4 FY25 analog ~1pt); sd 55M widened for FX uncertainty. Cross-check: Kalshi KXCRMREV-27Q3-11470M Yes 0.59, ~$33 volume, illiquid."
+        },
         "rounds": [
          {
           "stage": "signals, earlier threshold $11.50bn (top of guidance)",
           "at": "2026-11-30T19:10:33+01:00",
           "p": 0.4,
           "reason": "No market prices revenue versus guidance. The Polymarket non-GAAP EPS beat (0.895) and the Kalshi EPS/cRPO ladders do not match, and EPS beats are much more common than revenue landing at the top of an $80M range. Q2 FY27 landed inside its range ($11.3B vs 11.27-11.35), and Q3 guidance assumes the Contentful/Fin deals close in Q3, so a late close is downside. That makes reaching or exceeding the top of the range slightly less likely than not. New case with no earlier figures."
+         },
+         {
+          "stage": "evening desk",
+          "p": 0.7,
+          "at": "2026-11-30T19:13:33+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         },
+         {
+          "stage": "evening check, on the vendors' confirmed facts, before the disagreement research",
+          "p": 0.6,
+          "at": "2026-11-30T21:21:05+01:00",
+          "inputs": [
+           "dossier",
+           "signals",
+           "reference-data"
+          ],
+          "reason": "8-K tables: last 8 quarters vs guidance midpoint +109,-7,+94,+101,-6,+21,+78,+35 $M (6/8 at/above; same quarter last year -6). Zacks 27 Nov and FactSet consensus $11.46bn = midpoint. Dollar index 118.4 to 122.7 since guide (Compound, 17 Nov) is a headwind; Contentful/Fin closed in Q3 as assumed. Model centre $11.475bn, sd $50M gives 0.62; thin Kalshi >$11.47bn at 0.59. New case, no earlier figures."
          }
-        ],
-        "searches": 0,
-        "at": "2026-11-30T19:13:33+01:00",
-        "inputs": [
-         "signals",
-         "dossier",
-         "reference-data"
-        ],
-        "reason": "Threshold is now the guidance midpoint ($11.46bn). No revenue market exists; the Polymarket EPS beat at 0.895 is a loose, upward-biased proxy. Recent headline revenues sat inside or above the guided range, and landing at least at the midpoint is the usual outcome for Salesforce. The main downside is that the guidance includes Contentful/Fin contributions conditional on a Q3 close, and late closes or FX could cut tens of millions. New case with no earlier figures.",
-        "p": 0.7
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
+        "at_blind": "2026-11-30T21:22:14+01:00",
+        "inputs_blind": [
+         "own-research",
+         "reference-data"
+        ],
+        "p_blind": 0.72,
+        "reason_blind": "Q3 guide $11.42-11.50B (26 Aug 2026), midpoint 11.46 equals Alphastreet consensus (24 Nov). Q2 FY27 came in at about $11.35B against a guide of $11.27-11.35B, i.e. top of range, well above midpoint. Q3 FY26 landed near midpoint (slightly below). Guide includes Contentful/Fin closings, a small timing risk. Release date 2 Dec confirmed. Upward-skewed beats make at-or-above midpoint likely.",
+        "searches": 4,
+        "at": "2026-11-30T21:33:29+01:00",
+        "inputs": [
+         "own-research",
+         "reference-data",
+         "signals",
+         "union-of-facts"
+        ],
+        "p": 0.4,
+        "reason": "Typical beat vs midpoint is +20 to +100M (6 of 8 at or above). But the guide assumed $0M FX at 26 Aug rates; the dollar then rose roughly 3-4% (EUR/USD 1.166 to about 1.12, broad index 118.4 to 122.7). With roughly a quarter to a third of revenue non-USD, that is a headwind of about $60-100M, similar to the two misses (FX moved against). Deals closed as guided. Net expected about -20M vs midpoint, wide spread.",
         "rounds": [
          {
           "stage": "blind on the earlier threshold $11.50bn (top of guidance)",
@@ -3422,15 +3842,25 @@
           "at": "2026-11-30T19:10:57+01:00",
           "p": 0.4,
           "reason": "Only EPS and cRPO markets exist, none on revenue vs guidance; EPS beat priced about 0.9 does not imply revenue at the top of the range. No earlier figures in this case."
+         },
+         {
+          "stage": "evening desk",
+          "p": 0.82,
+          "at": "2026-11-30T19:13:44+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         },
+         {
+          "stage": "evening check, on the vendors' confirmed facts, before the disagreement research",
+          "p": 0.74,
+          "at": "2026-11-30T21:25:35+01:00",
+          "inputs": [
+           "own-research",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "Q3 guide $11.42-11.50B (26 Aug 2026); Q2 printed about $11.35B on a $11.27-11.35B guide, top of range; consensus $11.46B equals midpoint. Polymarket EPS-beat market 0.895 (30 Nov) shows a confident beat view, though EPS not revenue. No earlier figures of ours in this case, so nothing taken from them. Small deal-timing and FX risk."
          }
-        ],
-        "searches": 0,
-        "at": "2026-11-30T19:13:44+01:00",
-        "inputs": [
-         "signals"
-        ],
-        "reason": "Threshold is now the guidance midpoint 11.46 in a 11.42-11.50 range; Salesforce usually reports at or above the midpoint of its own revenue guidance, and the EPS-beat market (about 0.9) is consistent. Previous 0.40 was for the top of the range.",
-        "p": 0.82
+        ]
        }
       ],
       "market": null,
@@ -3450,15 +3880,10 @@
        }
       ],
       "base_rate": {
-       "class": "company-results-beat-threshold",
-       "rate": 0.846,
+       "class": "company-results-beat-threshold (own record, consensus-based thresholds)",
+       "rate": 0.85,
        "n": 13,
-       "source": "pipeline/reference-classes.json own record 11/2 (consensus thresholds)",
-       "hint": {
-        "class": "salesforce revenue vs own guidance range, one-decimal headlines (dossier)",
-        "rate": 0.6,
-        "n": 5
-       }
+       "source": "pipeline/reference-classes.json own_record 11 yes / 2 no; company-specific 6/8 above guidance midpoint from 8-K exhibits in dossier"
       },
       "combination": {
        "method": "calibrated",
@@ -3475,9 +3900,9 @@
        },
        "version": "2026-11-30"
       },
-      "combined": 0.731,
-      "calibrated": 0.82,
-      "spread": 0.14,
+      "combined": 0.416,
+      "calibrated": 0.429,
+      "spread": 0.1,
       "baseline": {
        "status_quo": "unclear",
        "why": "Revenue landing at or above the guidance midpoint is common but not the rule; Q2 landed inside its range.",
@@ -3486,7 +3911,7 @@
       "disagreement": null,
       "decomposition": {
        "p_held": 0.996,
-       "p_if_held": 0.824,
+       "p_if_held": 0.432,
        "p_if_not_held": 0
       },
       "shadow": {
@@ -3532,11 +3957,68 @@
          "trace": "data/dossiers/2026-12-03/crm-1.research.json"
         }
        ]
+      },
+      "research": {
+       "at": "2026-11-30T21:30:12+01:00",
+       "question": "Was Salesforce's Q3 FY27 revenue guide built on FX rates that the dollar's rise over Aug-Oct 2026 has since overtaken, as in the two quarters that fell short of the midpoint?",
+       "finding": "The Q3 FY27 guide (8-K, 26 Aug 2026) assumed $0M Y/Y FX at then-current rates, so it has no FX cushion. EUR/USD was ~1.166 on 26 Aug, fell ~2.5% in September to 1.1243 on 1 Oct (down 4.05% y/y), then held 1.11-1.127 through October, about 3-5% below the guidance-day rate (own arithmetic). That is an FX headwind the guide did not include. In miss quarter Q4 FY25 the guide assumed only a $25M headwind; reported growth was 8% vs 9% CC (~1pt, roughly $90M by own arithmetic) and revenue came in $7M under the midpoint. In Q3 FY26 the guide assumed a $75M tailwind and the dollar rose 1.6% in Oct 2025; the outcome (9% Y/Y, 8% CC) does not show a clear FX shortfall. No new consensus or pre-announcement found. Salesforce's revenue share outside the Americas was not read.",
+       "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000187/crm-q2fy27xexhibit991.htm",
+        "https://www.tradingkey.com/news/forex/262133243-fxstr",
+        "https://www.morningstar.com/news/dow-jones/202610019589/euro-loses-078-to-11243-data-talk",
+        "https://www.khaleejtimes.com/business/dollar-hits-17-month-high-versus-euro-as-bond-selloff-lifts-yields",
+        "https://www.bbva.es/en/empresas/productos/negocio-internacional/noticias-comex/actualidad-mercado-fx-nov26.html",
+        "https://www.sec.gov/Archives/edgar/data/1108524/000110852424000033/crm-q3fy25xexhibit991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000083/crm-q2fy26xexhibit991.htm",
+        "https://www.salesforce.com/news/press-releases/2025/02/26/fy25-q4-earnings/",
+        "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000234/crm-q3fy26xexhibit991.htm",
+        "https://www.bloomberglinea.com/mercados/el-dolar-cierra-su-segundo-mejor-mes-del-ano-y-consolida-su-repunte-global/"
+       ],
+       "decisive": true
+      },
+      "rerun": {
+       "at": "2026-11-30T21:35:05+01:00",
+       "why": "Evening check: (1) confirmed facts from the vendors' leads were material (consensus $11.46bn, exactly the threshold; the eight-quarter record against the guidance midpoint from the 8-K tables, with last year's October quarter $6M under it; the dollar's rise since the guide), so the five forecasters reran; (2) the v5 research step, run because their estimates spanned 23 points, found that the guide of 26 Aug assumed no currency effect at that day's rates and that the euro has since fallen 3–5% against the dollar, so all five reran once more on the union of facts (numbers removed). The figures of the evening desk and of the first evening-check round are kept in each agent's rounds."
+      },
+      "external_check": {
+       "at": "2026-11-30T21:35:05+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 18,
+       "leads_distinct": 17,
+       "already_in_dossier": 5,
+       "facts_confirmed": 11,
+       "added": [
+        "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000234/crm-q3fy26xexhibit991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000187/crm-q2fy27xexhibit991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000056/crm-q4fy26xexhibit991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1108524/000110852424000033/crm-q3fy25xexhibit991.htm",
+        "https://www.zacks.com/stock/news/3036304/salesforce-before-q3-earnings-release-should-you-buy-the-stock-now",
+        "https://getcompound.ai/news/salesforce-q3-earnings-preview",
+        "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000195/forms-8xcontentfulequitypl.htm",
+        "https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/"
+       ],
+       "reforecast": true,
+       "before": 0.731,
+       "after": 0.416,
+       "material": [
+        "Zacks, 27 Nov, and FactSet via Compound, 17 Nov: consensus for the quarter's revenue is $11.46bn, exactly the threshold.",
+        "8-K tables: revenue at or above the guidance midpoint in 6 of the last 8 quarters; the same quarter a year ago was $6M under it, which contradicts the dossier's 'inside or just above'.",
+        "Compound, 17 Nov: the Fed's broad dollar index rose from 118.4 on the guidance date to 122.7 on 13 Nov.",
+        "Found by our own research step after the rerun (not a vendor lead): the guide of 26 Aug 2026 assumed '$0M Y/Y FX' at that day's rates (8-K exhibit); EUR/USD was about 1.166 then, 1.1243 on 1 Oct and 1.11–1.127 through October."
+       ],
+       "published_before": 0.82,
+       "published_after": 0.43,
+       "after_vendor_facts_only": 0.618,
+       "note": "After the rerun the figure is at or below 50%. The evening check did not move the threshold or turn the claim round, because that would change what is being forecast; under the publisher's rule of 16 Nov (claims framed on the likelier side) this is left to the morning run."
       }
      }
     }
    ],
-   "rationale": "Five forecasters 0.68–0.82, geometric mean 0.731, calibrated 0.82 → 82%. Base rate: company-results-beat-threshold. No matching market."
+   "rationale": "Five forecasters 0.38–0.48, geometric mean 0.416, calibrated 0.429 → 43% (evening check of 30 Nov, rerun on facts confirmed from the vendors' leads; evening desk: 82%). Base rate: company-results-beat-threshold. No matching market."
   },
   {
    "id": "itx-results",
@@ -3587,12 +4069,30 @@
      },
      "dossier": "data/dossiers/2026-12-03/itx-1.md",
      "signals": "data/dossiers/2026-12-03/itx-1.signals.md",
-     "probability": 0.78,
+     "probability": 0.5,
      "forecast": {
       "agents": [
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
+        "at_blind": "2026-11-30T21:19:43+01:00",
+        "inputs_blind": [
+         "dossier",
+         "reference-data"
+        ],
+        "p_blind": 0.56,
+        "reason_blind": "No wider class (>=10) exists; Inditex start-of-quarter updates were >=8% in 4 of 5 read (9%, 11.5%, 10.6%, 9%; 6% miss), Laplace ~0.71, slip risk 0.004. Dated broker notes pull down: Citi 30 Nov 7% for November, JPM 23 Nov +8%, Bernstein 25 Nov Q4 consensus 7.8%, warm weather and tough +10.6% comp. Brokers undershot past prints (Sabadell >7% vs 10.6%), so estimate sits just above even.",
+        "searches": 0,
+        "at": "2026-11-30T21:22:53+01:00",
+        "inputs": [
+         "dossier",
+         "reference-data",
+         "signals"
+        ],
+        "p": 0.56,
+        "reason": "Inditex start-of-quarter updates >=8% in 4 of 5 (no wider class; slip 0.004). Dated notes pull down: Citi 30 Nov 7% for November, JPM 23 Nov +8%, Bernstein 25 Nov Q4 consensus 7.8%, warm weather, tough +10.6% comp; brokers undershot before (Sabadell >7% vs 10.6%). No markets found; we have no earlier figures in this new case, so nothing taken from them.",
+        "p_held": 0.996,
+        "p_if_held": 0.56,
         "rounds": [
          {
           "stage": "blind on the earlier threshold 9%",
@@ -3604,26 +4104,21 @@
           "at": "2026-11-30T19:08:35+01:00",
           "p": 0.45,
           "reason": "Hint class 3 of 5 updates at 9% or more; the latest (Aug-Sep 2026) printed exactly 9%, so the threshold sits on the recent run-rate. Against it, the comparison base for the same weeks is a strong 10.6% (2025), versus 9% comps for the Q3 start; Black Friday falls inside the window both years. Small risk (~1%) the release omits the figure or the date slips (0.004). Signals: no market and no 2026 preview. Case record: new case. Unchanged."
+         },
+         {
+          "stage": "evening desk",
+          "p": 0.68,
+          "at": "2026-11-30T19:12:46+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
          }
         ],
-        "searches": 0,
-        "at": "2026-11-30T19:12:46+01:00",
-        "inputs": [
-         "dossier",
-         "reference-data",
-         "signals"
-        ],
-        "reason": "4 of the 5 updates read were 8% or more (only the 6% of mid-2025 fell short), and the latest prints and H1 run-rate (9-9.5%) sit about 1 pp above the new bar. Against it: the same weeks of 2025 grew 10.6%, a hard comparison, and a four-week print can swing by several points. There is a small chance (~1%) the figure is missing or the date slips. No market and no preview; new case.",
-        "p": 0.68,
-        "p_held": 0.99,
-        "p_if_held": 0.69,
         "base_rate": {
-         "class": "none of >=10 (company-results-beat-threshold is consensus-based, not comparable); bounded 0.15-0.85",
-         "rate": 0.5,
-         "n": 0,
-         "source": "dossier; pipeline/reference-classes.json",
+         "class": "none wider (>=10 cases) found; start from capped small-class rate",
+         "rate": 0.71,
+         "n": 5,
+         "source": "dossier: Inditex start-of-quarter constant-currency updates 2025-2026 (Inditex releases); pipeline/reference-classes.json has no comparable class",
          "hint": {
-          "class": "Inditex start-of-quarter cc sales update >= 8%",
+          "class": "Inditex start-of-quarter constant-currency store and online sales update >=8%",
           "rate": 0.8,
           "n": 5
          }
@@ -3632,6 +4127,23 @@
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
+        "at_blind": "2026-11-30T21:20:41+01:00",
+        "inputs_blind": [
+         "own-research",
+         "dossier"
+        ],
+        "p_blind": 0.5,
+        "reason_blind": "Broker November estimates bracket 8%: Citi 7% (30 Nov), Bestinver 7% (23 Nov), JPM 8% (23 Nov); Bernstein (25 Nov) calls 7.8% Q4 consensus reasonable, citing warm November in Spain and the tough +10.6% comp. Against that, Inditex's start-of-quarter prints have beaten forecasts: 11.5% vs 8% expected (Jun 2026), 10.6% vs >7% (Dec 2025), 9% at start of Q3 2026. Black Friday falls in both windows. A coin flip.",
+        "p_own": 0.5,
+        "searches": 6,
+        "at": "2026-11-30T21:23:03+01:00",
+        "inputs": [
+         "own-research",
+         "dossier",
+         "signals"
+        ],
+        "p": 0.5,
+        "reason": "Broker November estimates bracket 8%: Citi 7% (30 Nov), Bestinver 7% (23 Nov), JPM 8% (23 Nov), Q4 consensus 7.8% (Bernstein, 25 Nov), with warm Spanish weather and a +10.6% comp. Inditex's start-of-quarter prints have beaten forecasts (11.5% vs 8% Jun 2026; 10.6% vs >7% Dec 2025). No market found; our earlier figures give nothing to take, since this case has none. A coin flip.",
         "rounds": [
          {
           "stage": "blind on the earlier threshold 9%",
@@ -3643,21 +4155,36 @@
           "at": "2026-11-30T19:09:01+01:00",
           "p": 0.52,
           "reason": "9% sits at the recent cc run-rate (H1 +9.2%, start of Q3 +9%) against a tough 10.6% base from last year; cold late November helps. Signals: no market or preview, so unchanged. Case record: new case, nothing to take."
+         },
+         {
+          "stage": "evening desk",
+          "p": 0.72,
+          "at": "2026-11-30T19:12:59+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
          }
-        ],
-        "searches": 4,
-        "at": "2026-11-30T19:12:59+01:00",
-        "inputs": [
-         "own-research",
-         "dossier",
-         "signals"
-        ],
-        "reason": "Threshold is now 8% cc. Recent start-of-quarter prints were 9%, 11.5%, 10.6%, 9% and 6%, so 4 of 5 were at or above 8%; H1 2026 cc was +9.2%. The 10.6% comparison base and calendar or weather swings make a four-week print under 8% plausible but not likely. No market or preview.",
-        "p": 0.72
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
+        "at_blind": "2026-11-30T21:19:40+01:00",
+        "inputs_blind": [
+         "dossier",
+         "reference-data"
+        ],
+        "p_blind": 0.45,
+        "reason_blind": "Broker estimates for the first Q4 weeks: Citi 7% (30 Nov), J.P. Morgan 8% (23 Nov), Bernstein calls Q4 consensus 7.8% reasonable and cites warm November in Spain and the 10.6% comparison (25 Nov). That points just under 8%. Case for YES: last year Sabadell said >7% and the print was 10.6%; the last three updates were 9% or more; a whole-percent print rounds 7.5 up to 8. Slip risk about 0.4%. Near even, slightly below.",
+        "searches": 0,
+        "at": "2026-11-30T21:23:11+01:00",
+        "inputs": [
+         "dossier",
+         "reference-data",
+         "signals"
+        ],
+        "p": 0.45,
+        "reason": "Broker estimates for the first Q4 weeks: Citi 7% (30 Nov), J.P. Morgan 8% (23 Nov), Bernstein calls Q4 consensus 7.8% reasonable, citing warm November in Spain and the 10.6% comparison (25 Nov). That points just under 8%. For YES: last year Sabadell said >7% and the print was 10.6%; the last three updates were 9% or more; a whole-percent print rounds 7.5 up. No markets found; nothing taken from earlier figures, as this is a new case.",
+        "p_held": 0.996,
+        "p_if_held": 0.45,
         "rounds": [
          {
           "stage": "blind on the earlier threshold 9%",
@@ -3669,44 +4196,65 @@
           "at": "2026-11-30T19:09:30+01:00",
           "p": 0.43,
           "reason": "Case for yes: the last three start-of-quarter prints were 9% or more, H1 constant-currency growth was 9.2%, and a whole-percent print rounds 8.5 up to 9. Case against: last year's base for these weeks is 10.6%, the latest print was exactly 9%, and a four-week figure swings with weather and calendar. Signals: no market, no bookmaker and no 2026 analyst preview, so nothing changes; the case record is empty (new case), so I take nothing from it."
+         },
+         {
+          "stage": "evening desk",
+          "p": 0.72,
+          "at": "2026-11-30T19:13:15+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
          }
-        ],
-        "searches": 0,
-        "at": "2026-11-30T19:13:15+01:00",
-        "inputs": [
-         "dossier",
-         "reference-data",
-         "signals"
-        ],
-        "reason": "The threshold is now 8%. Four of the five start-of-quarter prints read were 9% or more, H1 constant-currency growth was 9.2%, and a whole-percent print rounds 7.5 up to 8. Case against: last year's base for these weeks is 10.6%, one of the five prints was 6%, a four-week figure swings with weather and calendar, and analysts described a cooling consumer and cost pressure at the half year. Signals hold no market or 2026 preview; the case record is empty, so I take nothing from it.",
-        "p": 0.72,
-        "p_held": 0.99,
-        "p_if_held": 0.73
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
+        "searches": 0,
+        "at": "2026-11-30T21:20:31+01:00",
+        "inputs": [
+         "dossier",
+         "signals",
+         "reference-data"
+        ],
+        "p": 0.47,
+        "reason": "Broker estimates for early Q4: Citi 7% for Nov (30 Nov), JPM +8% (23 Nov), Bernstein Q4 consensus 7.8% (25 Nov), citing warm weather and tough +10.6% comp. Model centre 7.7%, sd 2pp, gives 45% for >=8%. Nudged up slightly: Inditex start-of-quarter prints were 9%+ in 3 of last 3, and 2025's preview (>7%) undershot 10.6%. No earlier figures of ours in this case to weigh.",
+        "blind": "none (anchor works from the signals)",
+        "anchor": {
+         "kind": "model",
+         "detail": "models.mjs release 7.7 7.95 2.0 -> 0.450 (sd 1.5 -> 0.434); centre = mean of Citi 7%, JPM 8%, consensus 7.8%; no matching market found (markets.mjs search inditex, 'zara sales')."
+        },
         "rounds": [
          {
           "stage": "signals, earlier threshold 9%",
           "at": "2026-11-30T19:10:33+01:00",
           "p": 0.45,
           "reason": "No market or published preview for the start-of-Q4 figure, so the anchor is Inditex's own recent prints: 9% (Aug-Sep 2026), about 9.5% in Q2, and 9.2% for H1 in constant currency. The threshold sits right at that run-rate, while the comparison base (10.6% for 1 Nov-1 Dec 2025) is the hardest of the year, which tilts slightly below 9%. Inditex's habit of round-number prints puts real mass exactly at 9. New case with no earlier figures."
+         },
+         {
+          "stage": "evening desk",
+          "p": 0.73,
+          "at": "2026-11-30T19:13:33+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
          }
-        ],
-        "searches": 0,
-        "at": "2026-11-30T19:13:33+01:00",
-        "inputs": [
-         "signals",
-         "dossier",
-         "reference-data"
-        ],
-        "reason": "Threshold is now 8%. No market or preview exists; the anchor is Inditex's own start-of-quarter prints of 9, 11.5, 9, 10.6 and 6 (4 of 5 at 8% or more) and a 2026 constant-currency run-rate of about 9-9.5%. The 10.6% comparison base for the same weeks of 2025 is the main risk and could pull the print to 7-8%. A four-week window is also noisy because of weather and Black Friday timing. New case with no earlier figures.",
-        "p": 0.73
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
+        "at_blind": "2026-11-30T21:22:04+01:00",
+        "inputs_blind": [
+         "own-research",
+         "reference-data"
+        ],
+        "p_blind": 0.38,
+        "reason_blind": "H1 2026 release (Sept 2026): H1 constant-currency +9.2%, 1 Aug-7 Sep +9%. Comparable start of Q4 2025 was +10.6% (1 Nov-1 Dec 2025), a hard comp vs 6% a year earlier for the Q3 start. JP Morgan (25 Nov 2026) expects Q3 +8.5% cc and flags softer momentum into early Q4. 8% is near the centre; harder comp tilts slightly below.",
+        "searches": 3,
+        "at": "2026-11-30T21:22:04+01:00",
+        "inputs": [
+         "own-research",
+         "reference-data"
+        ],
+        "p": 0.38,
+        "reason": "H1 2026 release (Sept 2026): H1 constant-currency +9.2%, 1 Aug-7 Sep +9%. Comparable start of Q4 2025 was +10.6% (1 Nov-1 Dec 2025), a hard comp vs 6% a year earlier for the Q3 start. JP Morgan (25 Nov 2026) expects Q3 +8.5% cc and flags softer momentum into early Q4. 8% is near the centre; harder comp tilts slightly below.",
         "rounds": [
          {
           "stage": "blind on the earlier threshold 9%",
@@ -3718,15 +4266,14 @@
           "at": "2026-11-30T19:10:57+01:00",
           "p": 0.38,
           "reason": "No market or 2026 preview of the start-of-Q4 figure; stays near my prior around the 9% threshold. New case, no earlier figures."
+         },
+         {
+          "stage": "evening desk",
+          "p": 0.62,
+          "at": "2026-11-30T19:13:44+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
          }
-        ],
-        "searches": 0,
-        "at": "2026-11-30T19:13:44+01:00",
-        "inputs": [
-         "signals"
-        ],
-        "reason": "With my centre near 9% and no market or preview, an 8% bar sits about one point below the median, so a modest majority; wide uncertainty on the Q4-start print keeps it from going higher.",
-        "p": 0.62
+        ]
        }
       ],
       "market": null,
@@ -3743,15 +4290,23 @@
        {
         "step": "blind estimates on the reframed threshold",
         "why": "Round one was run on the threshold 9%; its combined figure came out below 50%, so the desk moved the threshold towards the likelier side (publisher's rule of 16 Nov) and the same five forecasters re-estimated after having seen the signals file. Their blind figures on the earlier threshold are kept in rounds."
+       },
+       {
+        "step": "outsider's estimate after the signals file (evening check rerun)",
+        "why": "The outsider agent's read of the signals file and of the case-record block was refused by the run's permission check, and the refusal was not worked around. Its figure is therefore its blind estimate (own research and reference data), without the signals; the signals file for this claim lists no matching market."
+       },
+       {
+        "step": "evening check: one vendor lead not confirmed",
+        "why": "Cinco Días (23 Nov, Spanish apparel sales +1.5% in spring/summer 2026) returned HTTP 403 and no other outlet carried it; four old Inditex releases were read but dropped because the pages carry no publication date."
        }
       ],
       "base_rate": {
-       "class": "none of >=10 (company-results-beat-threshold is consensus-based, not comparable); bounded 0.15-0.85",
-       "rate": 0.5,
-       "n": 0,
-       "source": "dossier; pipeline/reference-classes.json",
+       "class": "none wider (>=10 cases) found; start from capped small-class rate",
+       "rate": 0.71,
+       "n": 5,
+       "source": "dossier: Inditex start-of-quarter constant-currency updates 2025-2026 (Inditex releases); pipeline/reference-classes.json has no comparable class",
        "hint": {
-        "class": "Inditex start-of-quarter cc sales update >= 8%",
+        "class": "Inditex start-of-quarter constant-currency store and online sales update >=8%",
         "rate": 0.8,
         "n": 5
        }
@@ -3771,18 +4326,21 @@
        },
        "version": "2026-11-30"
       },
-      "combined": 0.695,
-      "calibrated": 0.782,
-      "spread": 0.11,
+      "combined": 0.472,
+      "calibrated": 0.505,
+      "spread": 0.18,
       "baseline": {
        "status_quo": "yes",
        "why": "Recent start-of-quarter updates ran at about 9%; if the trend holds, YES.",
        "set_by": "desk, before the forecasters reported"
       },
-      "disagreement": null,
+      "disagreement": {
+       "cause": "genuine",
+       "note": "Evening check 30 Nov: after the rerun on the added facts the five estimates span 18 points (0.38–0.56). All five had the broker estimates of 7–8% for November (the outsider found J.P. Morgan's on its own); they differ on how much to trust previews that undershot the printed figure in December 2025 and June 2026. The research step found Spanish October fashion sales down 3.6% (Acotex) and two more cases of brokers undershooting, nothing that settles it; the spread is within the limit, so no union-of-facts round was run. The evidence is mixed."
+      },
       "decomposition": {
-       "p_held": 0.99,
-       "p_if_held": 0.788,
+       "p_held": 0.996,
+       "p_if_held": 0.502,
        "p_if_not_held": 0
       },
       "shadow": {
@@ -3828,11 +4386,58 @@
          "trace": "data/dossiers/2026-12-03/itx-1.research.json"
         }
        ]
+      },
+      "research": {
+       "at": "2026-11-30T21:28:24+01:00",
+       "question": "Is there dated evidence, beyond the 7-8% broker estimates, on whether Inditex's 1 Nov-~1 Dec 2026 constant-currency store and online sales growth will print at 8% or more?",
+       "finding": "No new broker estimate for November 2026 was found (RBC updated forecasts on 23 Nov but the article gives no figures; Jefferies, 5 Nov, forecasts Q3 at 9.5% vs 8.4% consensus, but gives no November figure). Spanish hard data point down: Acotex (6 Nov 2026) put Spanish fashion retail sales at -3.6% in October 2026, the worst month of the year, after -2.8% in September, against a November 2025 base of +5.7%. Acotex also warned that the general election on 29 Nov 2026 falls on Black Friday weekend and could slow spending. Broker undershooting has happened before: Renta 4 forecast +7.5% for Q3 2026 and the 1 Aug-7 Sep print was +9%; in Sept 2025 Renta 4 forecast 7.3% and the print was 9%. No AEMET, H&M or Black Friday sales data for November 2026 was found.",
+       "sources": [
+        "https://fashionunited.es/noticias/empresas/el-comercio-de-moda-hunde-sus-ventas-un-3-6-por-ciento-a-las-puertas-del-black-friday/2026110651157",
+        "https://www.r4.com/articulos-y-analisis/valores/inditex-resultados-2t26-en-linea-a-nivel-operativo-buen-inicio-de-las-ventas-3t26-mantiene-objetivos-2026e",
+        "https://www.cronista.com/espana/economia-finanzas/inditex-se-dispara-en-bolsa-la-textil-modera-su-crecimiento-pero-atrae-por-su-buen-comienzo-del-tercer-trimestre/",
+        "https://www.bloomberglinea.com/negocios/la-duena-de-zara-obtiene-un-impulso-con-ventas-trimestrales-mejores-de-lo-esperado/",
+        "https://www.ad-hoc-news.de/boerse/news/corporate-news/inditex-stock-jefferies-keeps-buy-call-before-december-results/70462823",
+        "https://www.ad-hoc-news.de/boerse/news/corporate-news/inditex-stock-rbc-updates-forecasts-ahead-of-nine-month-results/70550540"
+       ],
+       "decisive": false
+      },
+      "rerun": {
+       "at": "2026-11-30T21:35:05+01:00",
+       "why": "Evening check: confirmed facts from the vendors' leads were material (the first published estimates of the start-of-Q4 figure: Citi 7% for November, J.P. Morgan +8%, Bernstein on a 7.8% Q4 consensus), so the five forecasters reran on the dossier with the added facts; the evening desk's figures are kept in each agent's rounds."
+      },
+      "external_check": {
+       "at": "2026-11-30T21:35:05+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 21,
+       "leads_distinct": 13,
+       "already_in_dossier": 4,
+       "facts_confirmed": 4,
+       "added": [
+        "https://www.merca2.es/2026/11/30/inditex-examina-bolsa-2517813/",
+        "https://www.webull.com/news/15983375896241152",
+        "https://www.yanxiangreport.com/report/N558IGWTPABCTMDC",
+        "https://www.economiadigital.es/galicia/empresas/bernstein-respalda-inditex-sostiene-deberia-alcanzar-220-000-millones-valor-bolsa.html"
+       ],
+       "reforecast": true,
+       "before": 0.695,
+       "after": 0.472,
+       "material": [
+        "Merca2, 30 Nov: Citi estimates 7% constant-currency growth for November, then 8.5% in December and January.",
+        "J.P. Morgan preview of 23 Nov (read on a report aggregator): current trading +8%, against a 'particularly tough' 10.6% comparison.",
+        "MT Newswires, 25 Nov: Bernstein calls a 7.8% fourth-quarter consensus reasonable and cites warm November weather in Spain and softer Spanish volumes."
+       ],
+       "published_before": 0.78,
+       "published_after": 0.5,
+       "note": "After the rerun the figure is at or below 50%. The evening check did not move the threshold or turn the claim round, because that would change what is being forecast; under the publisher's rule of 16 Nov (claims framed on the likelier side) this is left to the morning run."
       }
      }
     }
    ],
-   "rationale": "Five forecasters 0.62–0.73, geometric mean 0.695, calibrated 0.782 → 78%. Base rate: none of >=10 (company-results-beat-threshold is consensus-based, not comparable); bounded 0.15-0.85. No matching market."
+   "rationale": "Five forecasters 0.38–0.56, geometric mean 0.472, calibrated 0.505 → 50% (evening check of 30 Nov, rerun on facts confirmed from the vendors' leads; evening desk: 78%). Base rate: none of >=10 (company-results-beat-threshold is consensus-based, not comparable); bounded 0.15-0.85. No matching market."
   },
   {
    "id": "cz-fuel-prices",
