@@ -1,0 +1,704 @@
+{
+ "edition": "2026-12-02",
+ "frozen_at": "2026-11-30T12:33:00+01:00",
+ "revisions": [
+  {
+   "claim": "il-coalition-1",
+   "probability": 0.06,
+   "kind": "forecast",
+   "reason": "Israel's Kan, reported on Monday by the Times of Israel and Reuters, said Bennett told Eisenkot he would not sign before reviewing a Yashar–United Torah Judaism deal on conscription, which was still being negotiated, while Bennett kept talking to Netanyahu's camp about a unity government (forecasters 0.13, 0.13, 0.10, 0.13, 0.05).",
+   "reason_cs": "Izraelská stanice Kan podle pondělních zpráv Times of Israel a agentury Reuters uvedla, že Bennett Eisenkotovi vzkázal, že nic nepodepíše, dokud neuvidí dohodu jeho strany Jašar se Sjednoceným judaismem Tóry o odvodech, o níž se teprve jedná; Bennett zároveň dál jedná s Netanjahuovým táborem o vládě národní jednoty (odhady prognostiků 0,13, 0,13, 0,10, 0,13, 0,05).",
+   "sources": [
+    {
+     "title": "Reuters explainer via WHTC: Is Israel's Eisenkot close to forming a government? (30 Nov 10:19 UTC)",
+     "url": "https://whtc.com/2026/11/30/explainer-is-israels-eisenkot-close-to-forming-a-government/"
+    },
+    {
+     "title": "ANI via The Tribune, citing Times of Israel: Netanyahu, Bennett continue talks on unity govt (30 Nov)",
+     "url": "https://www.tribuneindia.com/news/world/netanyahu-bennett-continue-talks-on-unity-govt-despite-stalled-negotiations-with-eisenkot"
+    },
+    {
+     "title": "Ynetnews: Behind closed doors: how Eisenkot and the ultra-Orthodox are trying to hammer out a coalition deal (30 Nov 08:10 UTC)",
+     "url": "https://www.ynetnews.com/article/syjg2i5y7e"
+    }
+   ]
+  },
+  {
+   "claim": "il-coalition-2",
+   "probability": 0.01,
+   "kind": "forecast",
+   "reason": "A government can be announced only after Bennett signs, and on Monday he made his signature conditional on first reviewing a Yashar–United Torah Judaism deal that was still under negotiation, according to Kan as reported by the Times of Israel and Reuters (forecasters 0.03, 0.03, 0.03, 0.04, 0.04).",
+   "reason_cs": "Vládu lze ohlásit až po Bennettově podpisu a ten jej v pondělí podle stanice Kan, jak ji citovaly Times of Israel a Reuters, podmínil tím, že nejprve posoudí dohodu Jašaru se Sjednoceným judaismem Tóry, o níž se stále jedná (odhady prognostiků 0,03, 0,03, 0,03, 0,04, 0,04).",
+   "sources": [
+    {
+     "title": "Reuters explainer via WHTC: Is Israel's Eisenkot close to forming a government? (30 Nov 10:19 UTC)",
+     "url": "https://whtc.com/2026/11/30/explainer-is-israels-eisenkot-close-to-forming-a-government/"
+    },
+    {
+     "title": "ANI via The Tribune, citing Times of Israel: Netanyahu, Bennett continue talks on unity govt (30 Nov)",
+     "url": "https://www.tribuneindia.com/news/world/netanyahu-bennett-continue-talks-on-unity-govt-despite-stalled-negotiations-with-eisenkot"
+    },
+    {
+     "title": "Ynetnews: Behind closed doors: how Eisenkot and the ultra-Orthodox are trying to hammer out a coalition deal (30 Nov 08:10 UTC)",
+     "url": "https://www.ynetnews.com/article/syjg2i5y7e"
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "claim": "cz-portal-1",
+   "at": "2026-11-30T12:32:00+01:00",
+   "agents": [
+    {
+     "role": "base-rate",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-11-30T12:23:07+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.77,
+     "reason_blind": "No class with n>=10 (own outage record n=1). Prior about 0.85 from working-day pressure. If YES, 45% chance the restart would have come by 12:30 Monday, so LR 0.55 (odds 5.7 to 3.1). 'Technically prepared' and a CMS-only breach support YES; no restart date.",
+     "rounds": [
+      {
+       "at": "2026-11-30T12:23:12+01:00",
+       "inputs": [
+        "dossier",
+        "reference-data",
+        "overnight-facts",
+        "signals"
+       ],
+       "p": 0.77,
+       "reason": "Signals hold no market, bookmaker or model; no earlier figures in this case, so no anchoring on the morning 87%. Blind figure stands: about 35 working hours left against a missed Monday-morning restart."
+      }
+     ],
+     "at": "2026-11-30T12:25:56+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals",
+      "union-of-facts"
+     ],
+     "p": 0.82,
+     "reason": "After F5 (ČT24 12:18): the attack path was mapped on Sunday and DIA is making the services available again, so restoration is under way; +0.3 log-odds on 0.77. A police (NCTEKK) evidence hold and no stated time keep the risk that login stays off past Tuesday.",
+     "p_held": 0.85,
+     "p_if_held": 0.965
+    },
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-11-30T12:24:00+01:00",
+     "inputs_blind": [
+      "own-research",
+      "overnight-facts",
+      "dossier"
+     ],
+     "p_blind": 0.82,
+     "searches": 7,
+     "reason_blind": "Still down at ~12:18: ČT24 (10:06, mod 12:18) https://ct24.ceskatelevize.cz/clanek/domaci/portaly-obcana-a-verejne-spravy-a-edoklady-zustavaji-po-kyberutoku-dal-nedostupne-380071; ČTK 07:52/08:08; Lupa 08:10; Novinky 07:22. Services 'technically prepared', only the CMS breached, evidence being secured. ~35h left; silence LR ~0.7 (odds 6.7 to 4.7).",
+     "rounds": [
+      {
+       "at": "2026-11-30T12:24:30+01:00",
+       "inputs": [
+        "own-research",
+        "overnight-facts",
+        "dossier",
+        "signals"
+       ],
+       "p": 0.82,
+       "reason": "Signals empty: no market, no model, no earlier figures. Portal still down at midday after the hoped-for morning restart slipped (LR ~0.7); services ready, breach limited to CMS, ~35h remain."
+      }
+     ],
+     "at": "2026-11-30T12:26:02+01:00",
+     "inputs": [
+      "own-research",
+      "overnight-facts",
+      "dossier",
+      "signals",
+      "union-of-facts"
+     ],
+     "p": 0.82,
+     "reason": "F5 was already in my research: 'Služby zpřístupňují' paraphrases DIA's morning line and gives no time. The NCTEKK inquiry could delay a little, but the services are said to be ready and ~35h remain. Keep 0.82."
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-11-30T12:23:06+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.79,
+     "reason_blind": "Case for NO: hoped-for Monday restart missed, no date, evidence preservation and NÚKIB clearance can drag, CMS breach may force a rebuild, login could lag. Against: 'technically prepared', CMS separate from citizen data, 36 working hours left. Passed hope LR about 0.6.",
+     "rounds": [
+      {
+       "at": "2026-11-30T12:23:10+01:00",
+       "inputs": [
+        "dossier",
+        "reference-data",
+        "overnight-facts",
+        "signals"
+       ],
+       "p": 0.79,
+       "reason": "Signals hold no market or earlier figures. Missed Monday-morning hope (LR ~0.6) cuts 87% to about 80%; tail risk from open-ended security sign-off."
+      }
+     ],
+     "at": "2026-11-30T12:26:07+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals",
+      "union-of-facts"
+     ],
+     "p": 0.81,
+     "reason": "ČT24 at 12:18: attack path mapped Sunday and DIA is making the services available again, slightly outweighing the NCTEKK probe's evidence drag. Still down, no time given; 35 hours remain.",
+     "p_held": 0.84,
+     "p_if_held": 0.96
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "rounds": [
+      {
+       "at": "2026-11-30T12:24:00+01:00",
+       "inputs": [
+        "signals",
+        "overnight-facts",
+        "dossier",
+        "reference-data"
+       ],
+       "p": 0.6,
+       "reason": "No market. Lognormal time to restore from Sun ~07:00, median 36-48h, sigma 1.0-1.3, given still down at Mon 12:00: P(up by Tue 23:59) 0.37-0.53; raised to 0.6 for 'technically prepared' and CMS-only breach; capped by the missed Monday-morning hope (LR ~0.65)."
+      }
+     ],
+     "at": "2026-11-30T12:26:14+01:00",
+     "inputs": [
+      "signals",
+      "overnight-facts",
+      "dossier",
+      "reference-data",
+      "union-of-facts"
+     ],
+     "p": 0.78,
+     "reason": "Raised from the 0.6 model anchor: DIA says the services are being made available again and the attack path was mapped on Sunday, so the restart is under way with ~35h left. Below 0.87: no time given, NCTEKK evidence work, a phased restart could leave login off."
+    },
+    {
+     "role": "outsider",
+     "model": "claude-sonnet-5-5",
+     "at_blind": "2026-11-30T12:24:00+01:00",
+     "inputs_blind": [
+      "own-research",
+      "reference-data"
+     ],
+     "p_blind": 0.55,
+     "searches": 5,
+     "reason_blind": "As of 12:18 the portal, Portál veřejné správy and eDoklady were still down; the Monday-morning return slipped. Typical recovery after such intrusions 2-4 days; ~36h remain; login may return only partially. Sources: ČT24 article 380071, ceskenoviny.cz, novinky.cz.",
+     "rounds": [
+      {
+       "at": "2026-11-30T12:30:00+01:00",
+       "inputs": [
+        "own-research",
+        "reference-data",
+        "signals"
+       ],
+       "p": 0.55,
+       "reason": "Signals show no market, bookmaker or earlier forecast; estimate stays at 0.55."
+      }
+     ],
+     "at": "2026-11-30T12:26:19+01:00",
+     "inputs": [
+      "own-research",
+      "reference-data",
+      "signals",
+      "union-of-facts"
+     ],
+     "p": 0.72,
+     "reason": "Given the union of facts: breach in a separate CMS, services technically prepared and being made available, so reopening within a day or two is likely; no time given and the morning target slipped; login may return only in part."
+    }
+   ],
+   "combined": 0.7923,
+   "calibrated": 0.8772,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "base-rate": 1,
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1,
+     "outsider": 1
+    },
+    "platt": {
+     "a": 0.1716,
+     "b": 1.3408
+    },
+    "version": "2026-11-30"
+   },
+   "published": 0.87,
+   "spread": 0.1,
+   "market_search": "markets.mjs search 'Czech portal', 'Portal obcana' (anchor, 2026-11-30T11:23Z): only unrelated UEFA Euro 2028 markets; nothing matches.",
+   "market": null,
+   "decomposition": {
+    "morning": {
+     "p_held": 0.9,
+     "p_if_held": 0.967
+    },
+    "afternoon": {
+     "p_held": 0.91,
+     "p_if_held": 0.965
+    },
+    "p_if_not_held": 0,
+    "factor": "p_held",
+    "note": "Timing fact (missed hoped-for Monday restart, no new time) offset by ČT24's 'services are being made available again'; login risk (p_if_held) unchanged."
+   },
+   "silence": {
+    "used": true,
+    "rule": "2a.1(a): DIA had named Monday morning (a hope) and that time passed",
+    "likelihood_ratios": {
+     "base-rate": 0.55,
+     "evidence": 0.7,
+     "adversarial": 0.6,
+     "anchor": 0.65
+    }
+   },
+   "disagreement": {
+    "cause": "inputs",
+    "note": "Round one spanned 0.27 (0.55-0.82): the red team found that ČT24's 12:18 update ('Služby zpřístupňují', NCTEKK investigating) had not been weighed by most forecasters. All five reran once on the union of facts (first numbers in rounds); final spread 0.10. No forecaster relied on a market; none exists."
+   },
+   "research": {
+    "at": "2026-11-30T12:25:09+01:00",
+    "question": "Has DIA, NÚKIB or a minister given a restart time for Portál občana, or said login will stay off, and is the portal or eDoklady partly back?",
+    "finding": "Nothing decisive: no restart time and no statement on login (Identita občana/NIA). As of ČT24 12:18 all three services were still down; ČT24 says DIA is making the services available again; NCTEKK police are investigating; no minister has commented.",
+    "sources": [
+     {
+      "title": "ČT24: Kvůli kyberútoku nelze dál využívat eDoklady a poskytovat výpisy z registru zbraní (10:06, upd. 12:18)",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/portaly-obcana-a-verejne-spravy-a-edoklady-zustavaji-po-kyberutoku-dal-nedostupne-380071"
+     },
+     {
+      "title": "Novinky.cz: Výpadek po kyberútoku trvá (07:42)",
+      "url": "https://www.novinky.cz/clanek/internet-a-pc-portal-obcana-i-edoklady-jsou-po-utoku-stale-nedostupne-40611128"
+     }
+    ]
+   },
+   "red_team": {
+    "model": "claude-opus-5-5",
+    "at": "2026-11-30T12:24:43+01:00",
+    "case_for_morning": "DIA says all three services are 'technically prepared'; ČT24's 12:18 update adds 'Služby zpřístupňují' (they are reopening the services). Two working days, eDoklady down and no gun-register extracts put heavy pressure on DIA. No data leak, only the separate CMS hit, ~35h left. Missing a Monday-morning hope by a few hours is weak evidence (LR near 0.8).",
+    "case_for_larger": "The police cybercrime unit (NCTEKK) is investigating and DIA is securing evidence; forensic clearance, not engineering, sets the timing and can run for days. DIA missed its own target and gives no time. A staged reopening with NIA login last could fail the criterion.",
+    "verdict": "The case for the morning figure is somewhat stronger; the first-round 0.81 overshot. Both cases rest on ČT24 facts the forecasters had not weighed, so the claim went back to the forecasters (UPDATE 2a.3); after the rerun the calibrated figure is 0.88, within the display threshold of the morning 0.87. No revision.",
+    "unweighed_facts": true,
+    "first_round": {
+     "agents": {
+      "base-rate": 0.77,
+      "evidence": 0.82,
+      "adversarial": 0.79,
+      "anchor": 0.6,
+      "outsider": 0.55
+     },
+     "calibrated": 0.8054
+    },
+    "sources": [
+     {
+      "title": "ČT24 (mod 12:18)",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/portaly-obcana-a-verejne-spravy-a-edoklady-zustavaji-po-kyberutoku-dal-nedostupne-380071"
+     },
+     {
+      "title": "ČTK: Portál občana a veřejné správy a eDoklady zůstávají po kyberútoku nedostupné",
+      "url": "https://www.ceskenoviny.cz/zpravy/portal-obcana-a-verejne-spravy-a-edoklady-zustavaji-po-kyberutoku-nedostupne-/2908251"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "title": "ČTK: Portál občana a veřejné správy a eDoklady zůstávají po kyberútoku nedostupné (30 Nov 07:52)",
+     "url": "https://www.ceskenoviny.cz/zpravy/portal-obcana-a-verejne-spravy-a-edoklady-zustavaji-po-kyberutoku-nedostupne-/2908251"
+    },
+    {
+     "title": "Lupa.cz update 30 Nov 08:10",
+     "url": "https://www.lupa.cz/aktuality/dulezite-statni-online-sluzby-nefunguji-resi-se-pokus-o-kyberneticky-utok/"
+    },
+    {
+     "title": "DIA notice (updated 30 Nov)",
+     "url": "https://www.dia.gov.cz/cs/aktuality/pokus-o-kyberneticky-utok-na-portal-obcana"
+    }
+   ],
+   "outcome": "below threshold: morning 0.87 stands"
+  },
+  {
+   "claim": "il-coalition-1",
+   "at": "2026-11-30T12:32:00+01:00",
+   "agents": [
+    {
+     "role": "base-rate",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-11-30T12:27:58+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.13,
+     "reason_blind": "Short-window deal class 0.3 (n=20). Reuters/Kan/ToI: Bennett won't sign until he reviews a Yashar-UTJ draft deal, which is unresolved, and Netanyahu-Bennett talks continue, so p_held falls. The 'Wednesday at the latest' target sits outside the window.",
+     "at": "2026-11-30T12:28:25+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.13,
+     "reason": "No market matches the deadline; B'Yachad in government 0.855 has no date. Our earlier figures in this case: n=4, too few to correct. Blind figure kept.",
+     "p_held": 0.14,
+     "p_if_held": 0.93
+    },
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-11-30T12:28:01+01:00",
+     "inputs_blind": [
+      "own-research",
+      "overnight-facts",
+      "dossier"
+     ],
+     "p_blind": 0.13,
+     "searches": 8,
+     "reason_blind": "Bennett won't sign before reviewing a Yashar-UTJ draft deal (ToI; Reuters via WHTC 30 Nov 10:19Z). UTJ talks still on the legal formula, education and religion deferred (ynetnews.com/article/syjg2i5y7e, 08:10Z). Bennett-Netanyahu contacts via Dermer (Tribune 08:22Z). No signing scheduled.",
+     "at": "2026-11-30T12:28:26+01:00",
+     "inputs": [
+      "own-research",
+      "overnight-facts",
+      "dossier",
+      "signals"
+     ],
+     "p": 0.13,
+     "reason": "No market matches; B'Yachad in next government 0.855 and confidence vote by 31 Dec 0.715 support an eventual deal, not one by Tuesday. The UTJ precondition makes a 2-5 Dec signature likelier."
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-11-30T12:27:58+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.1,
+     "reason_blind": "Case for YES: UTJ draft text nearly done after a five-hour session, mandate ends 6 Dec, night signings common. But Bennett sequences behind a Yashar-UTJ deal not cleared by the rabbis and keeps talking to Netanyahu via Dermer: two steps in 35 hours.",
+     "at": "2026-11-30T12:28:01+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.1,
+     "reason": "No matching market. Our case record ran 12 points low on yes, but n=4. Bennett's condition and the Netanyahu channel keep a signature before Tuesday midnight unlikely; Wednesday-Thursday likelier.",
+     "p_held": 0.11,
+     "p_if_held": 0.93
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-11-30T12:28:00+01:00",
+     "inputs": [
+      "signals",
+      "overnight-facts",
+      "dossier",
+      "reference-data"
+     ],
+     "p": 0.13,
+     "reason": "No market on this bilateral signature; Polymarket 'government formed by 6 Dec' (0.25) needs a sworn-in government by a later deadline (ET). Hazard model to the 6 Dec mandate end, with Bennett's sequencing behind an unresolved Yashar-UTJ deal and continuing unity talks: p_held for ~36h falls from 20% to 13%."
+    },
+    {
+     "role": "outsider",
+     "model": "claude-sonnet-5-5",
+     "at_blind": "2026-11-30T13:33:00+02:00",
+     "inputs_blind": [
+      "own-research",
+      "reference-data"
+     ],
+     "p_blind": 0.07,
+     "searches": 3,
+     "reason_blind": "Eisenkot about 13 seats short; Bennett's contacts with Netanyahu fuel tension in the bloc (saudigazette.com.sa/article/666358). Talks continuing, no signed deals; an in-principle deal would not count.",
+     "at": "2026-11-30T13:36:00+02:00",
+     "inputs": [
+      "own-research",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.05,
+     "reason": "No market matches; Kalshi 0.08 for a Likud-Yashar government before Feb 2027, Polymarket 0.715 for a confidence vote by 31 Dec point to a later formation. A signature by 1 Dec is unlikely."
+    }
+   ],
+   "combined": 0.1026,
+   "calibrated": 0.0609,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "base-rate": 1,
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1,
+     "outsider": 1
+    },
+    "platt": {
+     "a": 0.1716,
+     "b": 1.3408
+    },
+    "version": "2026-11-30"
+   },
+   "published": 0.06,
+   "spread": 0.08,
+   "market_search": "markets.mjs search 'Eisenkot', 'Israel government' (anchor, 2026-11-30T11:28Z): Netanyahu-Eisenkot rotation deal markets; Polymarket 'Next Israeli government formed by' Nov 30 0.009, Dec 6 0.25 (vol ~65k), Dec 15 0.61, Dec 31 0.755; Yashar in government 0.89, Ra'am 0.51. None asks about a Yashar-B'Yachad signature or a notice to the President by 1 Dec.",
+   "market": null,
+   "decomposition": {
+    "morning": {
+     "p_held": 0.208,
+     "p_if_held": 0.963
+    },
+    "afternoon": {
+     "p_held": 0.124,
+     "p_if_held": 0.483
+    },
+    "p_if_not_held": 0,
+    "factor": "p_held",
+    "note": "The new facts are about timing: Bennett's signature now waits on a Yashar-UTJ deal and his review of it. p_held is the geometric mean of base-rate and adversarial; p_if_held is scaled so the product equals the calibrated figure (EDITOR step 4), which is why it falls below the forecasters' 0.93."
+   },
+   "disagreement": {
+    "cause": "genuine",
+    "note": "Spread 0.08 (0.05-0.13). The outsider, without the dossier, is lowest. No forecaster rests mainly on a market; none matches the claim."
+   },
+   "red_team": {
+    "model": "claude-opus-5-5",
+    "at": "2026-11-30T12:28:56+01:00",
+    "unweighed_facts": false,
+    "sources": [
+     {
+      "title": "Reuters explainer via WHTC: Is Israel's Eisenkot close to forming a government? (30 Nov 10:19 UTC)",
+      "url": "https://whtc.com/2026/11/30/explainer-is-israels-eisenkot-close-to-forming-a-government/"
+     },
+     {
+      "title": "ANI via The Tribune, citing Times of Israel: Netanyahu, Bennett continue talks on unity govt (30 Nov)",
+      "url": "https://www.tribuneindia.com/news/world/netanyahu-bennett-continue-talks-on-unity-govt-despite-stalled-negotiations-with-eisenkot"
+     }
+    ],
+    "case_for_morning": "The morning figure already priced Bennett's precondition (Ynet 29 Nov: he insists on reviewing a conscription framework); Kan's version may be the same Sunday-night story. Yashar-UTJ drafting is moving, the mandate ends 6 Dec, a swearing-in by week's end means signatures by 1-2 Dec, and Israeli deals are often signed late at night. Extremizing a correlated pool of 0.10 to 0.06 is over-confident.",
+    "case_for_larger": "Signing now needs three steps in about 34 hours: a Yashar-UTJ draft deal (UTJ divided; education and religion deferred), Bennett's review, then B'Yachad's signature. Bennett still talks to Netanyahu through Dermer and Likud wants him to stall. The bloc's own target allowed 'Wednesday at the latest'. No signing scheduled on Monday afternoon.",
+    "verdict": "The cut is right in direction: the new facts turn the precondition into a firm chain through UTJ, which moves p_held. The case for going further is stronger than the case for the morning figure; the red team would defend 8-10% (the geometric mean) more easily than the calibrated 6%. The earliest copies of the Kan report found are 08:22Z and 10:19Z, after the freeze."
+   },
+   "sources": [
+    {
+     "title": "Reuters explainer via WHTC: Is Israel's Eisenkot close to forming a government? (30 Nov 10:19 UTC)",
+     "url": "https://whtc.com/2026/11/30/explainer-is-israels-eisenkot-close-to-forming-a-government/"
+    },
+    {
+     "title": "ANI via The Tribune, citing Times of Israel: Netanyahu, Bennett continue talks on unity govt (30 Nov)",
+     "url": "https://www.tribuneindia.com/news/world/netanyahu-bennett-continue-talks-on-unity-govt-despite-stalled-negotiations-with-eisenkot"
+    },
+    {
+     "title": "Ynetnews: Behind closed doors: how Eisenkot and the ultra-Orthodox are trying to hammer out a coalition deal (30 Nov 08:10 UTC)",
+     "url": "https://www.ynetnews.com/article/syjg2i5y7e"
+    }
+   ]
+  },
+  {
+   "claim": "il-coalition-2",
+   "at": "2026-11-30T12:32:00+01:00",
+   "agents": [
+    {
+     "role": "base-rate",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-11-30T12:27:58+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.03,
+     "reason_blind": "Needs every deal including B'Yachad, which waits on UTJ. Targets point to a swearing-in on 3-7 Dec, so notification probably after 1 Dec; a minority route without Bennett is also unlikely by Tuesday.",
+     "at": "2026-11-30T12:28:25+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.03,
+     "reason": "No matching market. Our earlier figures in this case: 4 resolved, too few to shift. Unchanged.",
+     "p_held": 0.13,
+     "p_if_held": 0.23
+    },
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-11-30T12:28:01+01:00",
+     "inputs_blind": [
+      "own-research",
+      "overnight-facts",
+      "dossier"
+     ],
+     "p_blind": 0.03,
+     "searches": 8,
+     "reason_blind": "Needs all deals done (B'Yachad and UTJ or Ra'am), none signed; the UTJ formula is unfinished (ynetnews.com/article/syjg2i5y7e). Ynet 29 Nov: swearing-in aimed for next Monday; notification most likely 2-6 Dec.",
+     "at": "2026-11-30T12:28:26+01:00",
+     "inputs": [
+      "own-research",
+      "overnight-facts",
+      "dossier",
+      "signals"
+     ],
+     "p": 0.03,
+     "reason": "No matching market; confidence-vote-by-31-Dec 0.715 is about the eventual outcome, not timing. Notification by Tuesday night needs Bennett and UTJ to sign within ~34h."
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-11-30T12:27:58+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.03,
+     "reason_blind": "Notification needs a majority route: UTJ and/or Ra'am plus B'Yachad, none signed. Only path is a surprise minority announcement without Bennett, which the camp floated for Wednesday-Thursday or next Monday.",
+     "at": "2026-11-30T12:28:01+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.03,
+     "reason": "No matching market. Formal notice by Tuesday midnight needs every deal closed within 35 hours while Bennett and UTJ hold out. Small tail for an announcement without Bennett.",
+     "p_held": 0.11,
+     "p_if_held": 0.27
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-11-30T12:28:00+01:00",
+     "inputs": [
+      "signals",
+      "overnight-facts",
+      "dossier",
+      "reference-data"
+     ],
+     "p": 0.04,
+     "reason": "Polymarket 'formed by 6 Dec' 0.25 differs: sworn-in government, 6 Dec deadline, ET. This claim needs only the notice by 1 Dec Israel time, which needs Bennett or UTJ to sign first; reports aim for a vote on 3 Dec at the earliest. About a quarter of a 13% signing chance, pushed down by F1/F2: 4%."
+    },
+    {
+     "role": "outsider",
+     "model": "claude-sonnet-5-5",
+     "at_blind": "2026-11-30T13:33:00+02:00",
+     "inputs_blind": [
+      "own-research",
+      "reference-data"
+     ],
+     "p_blind": 0.05,
+     "searches": 3,
+     "reason_blind": "Eisenkot far short of 61; Bennett and Likud dynamics unresolved; mandate to 6 Dec, so a success notice more likely near the deadline.",
+     "at": "2026-11-30T13:36:00+02:00",
+     "inputs": [
+      "own-research",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.04,
+     "reason": "Markets (no second mandate 0.79, confidence vote by 31 Dec 0.715, Kalshi Likud-Yashar 0.08) do not match the claim; success by 1 Dec unlikely."
+    }
+   ],
+   "combined": 0.0337,
+   "calibrated": 0.013,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "base-rate": 1,
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1,
+     "outsider": 1
+    },
+    "platt": {
+     "a": 0.1716,
+     "b": 1.3408
+    },
+    "version": "2026-11-30"
+   },
+   "published": 0.01,
+   "spread": 0.01,
+   "market_search": "markets.mjs search 'Eisenkot', 'Israel government' (anchor, 2026-11-30T11:28Z): Netanyahu-Eisenkot rotation deal markets; Polymarket 'Next Israeli government formed by' Nov 30 0.009, Dec 6 0.25 (vol ~65k), Dec 15 0.61, Dec 31 0.755; Yashar in government 0.89, Ra'am 0.51. None asks about a Yashar-B'Yachad signature or a notice to the President by 1 Dec.",
+   "market": null,
+   "decomposition": {
+    "morning": {
+     "p_held": 0.208,
+     "p_if_held": 0.288
+    },
+    "afternoon": {
+     "p_held": 0.124,
+     "p_if_held": 0.081
+    },
+    "p_if_not_held": 0,
+    "factor": "p_held",
+    "note": "p_held taken from il-coalition-1, same event; the notice needs the signatures first."
+   },
+   "disagreement": {
+    "cause": "genuine",
+    "note": "Spread 0.01 (0.03-0.04)."
+   },
+   "red_team": {
+    "model": "claude-opus-5-5",
+    "at": "2026-11-30T12:28:56+01:00",
+    "unweighed_facts": false,
+    "sources": [
+     {
+      "title": "Reuters explainer via WHTC: Is Israel's Eisenkot close to forming a government? (30 Nov 10:19 UTC)",
+      "url": "https://whtc.com/2026/11/30/explainer-is-israels-eisenkot-close-to-forming-a-government/"
+     },
+     {
+      "title": "ANI via The Tribune, citing Times of Israel: Netanyahu, Bennett continue talks on unity govt (30 Nov)",
+      "url": "https://www.tribuneindia.com/news/world/netanyahu-bennett-continue-talks-on-unity-govt-despite-stalled-negotiations-with-eisenkot"
+     }
+    ],
+    "case_for_morning": "Kan's condition makes a notice more likely once Bennett signs: a B'Yachad signature would come with a Yashar-UTJ deal already in hand, so Eisenkot could notify within hours. At 1% the conditional chance of a notice given a signature is only about 17%, too low for that ordering; 2-3% fits better.",
+    "case_for_larger": "A notice needs every deal signed, possibly a Ra'am arrangement, and a formal notice, not 'about to form'. The stated plan is a swearing-in at the end of the week, putting the notice on 2-4 Dec. With a signature itself at 6-10% and none scheduled, near zero is defensible.",
+    "verdict": "Cutting from 6% is justified by the same p_held driver. The red team would put it at 2-3% rather than the calibrated 1%, to stay consistent with il-coalition-1; no new Monday facts found."
+   },
+   "sources": [
+    {
+     "title": "Reuters explainer via WHTC: Is Israel's Eisenkot close to forming a government? (30 Nov 10:19 UTC)",
+     "url": "https://whtc.com/2026/11/30/explainer-is-israels-eisenkot-close-to-forming-a-government/"
+    },
+    {
+     "title": "ANI via The Tribune, citing Times of Israel: Netanyahu, Bennett continue talks on unity govt (30 Nov)",
+     "url": "https://www.tribuneindia.com/news/world/netanyahu-bennett-continue-talks-on-unity-govt-despite-stalled-negotiations-with-eisenkot"
+    },
+    {
+     "title": "Ynetnews: Behind closed doors: how Eisenkot and the ultra-Orthodox are trying to hammer out a coalition deal (30 Nov 08:10 UTC)",
+     "url": "https://www.ynetnews.com/article/syjg2i5y7e"
+    }
+   ]
+  }
+ ],
+ "factcheck": {
+  "flags": 3,
+  "checked": 3,
+  "wrong": 2,
+  "right": 1,
+  "open": 0
+ },
+ "meta": {
+  "unreachable": [
+   "portal.gov.cz (connection reset)",
+   "cgtetat.fr (connection reset)",
+   "timesofisrael.com (HTTP 403)",
+   "israel.com (HTTP 429)",
+   "newsdrum.in (HTTP 403)"
+  ],
+  "not_revised": "cz-portal-1 recomputed (still offline at midday, DIA gave no time after hoping for a Monday-morning restart; ČT24 12:18: services being made available again, NCTEKK police investigating): calibrated 0.88 against the morning 0.87, below the threshold. us-dem-leader: no report that the Tuesday caucus vote has moved; nothing new on the count. fr-strike: no new union or government statement found; the fact-check found no new premise. cz-diesel-max: the Finance Ministry had not yet published the cap for 1 December by 12:30 (page still showed 28-30 Nov). gulf-ukmto: not rechecked; the claim concerns incidents on 1 Dec itself. Data releases (ea-hicp, kr-exports, us-ism, cn-caixin, cz-gdp) all fall due on 1 Dec. No events newly announced for 1 Dec that merit an added story.",
+  "factcheck_note": "fr-public-strike: wrong - '600,000 already reach the minimum only through a top-up allowance' (the unions' statement gives it as the number who will do so even after the announced measures); wrong - 'the third civil-service day of action this autumn' (the unions count 29 September, 5 November and 17 November before 1 December; 5 November was a cross-sector day). Right in substance - 'turnout continued a downward trend': the 575,000 of 5 November counted a cross-sector day with private-sector unions, students and pensioners; the civil-service-only days went from 206,000 to 146,000. Corrections filed; none is a premise of a forecast (the 5 November figure was already in the dossier)."
+ }
+}
