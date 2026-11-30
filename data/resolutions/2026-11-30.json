@@ -1,0 +1,218 @@
+{
+  "edition": "2026-11-30",
+  "results": [
+    {
+      "resolved_at": "2026-11-30T05:06:00+01:00",
+      "claim": "es-seats-30",
+      "outcome": "measured",
+      "value": 186,
+      "evidence": "https://resultados-elecciones.rtve.es/generales/2026/congreso/",
+      "note": "Interior Ministry site is a script page with no readable data; RTVE's results page (source: Ministerio del Interior, over 99% counted per RTVE live) gives PP 132, UPN-PP 2 and Vox 52 seats, 186 in total.",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both models give PP 132 + UPN-PP 2 + Vox 52 = 186 from RTVE's rendering of the ministry count."
+      }
+    },
+    {
+      "resolved_at": "2026-11-30T05:06:00+01:00",
+      "claim": "es-majority-30",
+      "outcome": "yes",
+      "evidence": "https://resultados-elecciones.rtve.es/generales/2026/congreso/",
+      "note": "RTVE's rendering of the ministry's provisional count (over 99% counted) gives PP 132 + UPN-PP 2 + Vox 52 = 186 seats, above 176.",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both models report 186 seats for PP, UPN-PP and Vox from the RTVE/ministry provisional count."
+      }
+    },
+    {
+      "resolved_at": "2026-11-30T05:06:00+01:00",
+      "claim": "es-pp-first-30",
+      "outcome": "yes",
+      "evidence": "https://resultados-elecciones.rtve.es/generales/2026/congreso/",
+      "note": "RTVE's rendering of the ministry's provisional count gives the PP 132 seats (134 with UPN-PP) against 116 for PSOE, the most seats.",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both models report PP 132 (134 with UPN-PP) against PSOE 116."
+      }
+    },
+    {
+      "resolved_at": "2026-11-30T05:06:00+01:00",
+      "claim": "il-utj-30",
+      "outcome": "no",
+      "evidence": "https://www.ynetnews.com/article/r1lp1u5k7l",
+      "note": "Ynet (30 Nov) and Jerusalem Post (29 Nov) report Eisenkot meeting UTJ members and talks with UTJ already in progress since before the window (JPost, 28 Nov), but no authorisation by the Degel HaTorah rabbis or a Council of Torah Sages, nor a formal opening with such approval, on 28-29 Nov in pages that could be read; read as NO because the talks predate the window.",
+      "held": false,
+      "ambiguous": true,
+      "second_opinion": {
+        "agree": [],
+        "disagree": [
+          "openai",
+          "google"
+        ],
+        "note": "Both models say UTJ and Yashar formally opened talks on 29 Nov after an earlier rabbinic go-ahead, citing a Times of Israel liveblog that refused scripted reading; the readable JPost and Ynet pages show only continuing meetings, so NO stands, marked ambiguous on whether continued talks count as a formal opening."
+      }
+    },
+    {
+      "resolved_at": "2026-11-30T05:06:00+01:00",
+      "claim": "ch-arms-30",
+      "outcome": "yes",
+      "evidence": "https://www.srf.ch/news/abstimmungssonntag-stimmbevoelkerung-sagt-ja-zur-aenderung-des-kriegsmaterialgesetzes",
+      "note": "The FSO dashboard was unreachable and admin.ch shows no figures; SRF reports the official provisional result of 54.3% yes for the War Material Act amendment.",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both models cite SRF's 54.3% yes."
+      }
+    },
+    {
+      "resolved_at": "2026-11-30T05:06:00+01:00",
+      "claim": "ch-fireworks-30",
+      "outcome": "yes",
+      "evidence": "https://www.srf.ch/news/abstimmungssonntag-volk-und-staende-nehmen-feuerwerksinitiative-deutlich-an",
+      "note": "SRF reports the fireworks initiative accepted with 59.8% yes and by all cantons (FSO dashboard unreachable; Keystone-SDA via blue News reports the cantonal majority per the FSO).",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both models cite SRF: 59.8% yes and all cantons in favour."
+      }
+    },
+    {
+      "resolved_at": "2026-11-30T05:06:00+01:00",
+      "claim": "ch-ahv-share-30",
+      "outcome": "measured",
+      "value": 44.8,
+      "evidence": "https://www.srf.ch/news/abstimmungssonntag-die-finanzierung-der-13-ahv-wird-von-volk-und-staenden-abgelehnt",
+      "note": "FSO dashboard unreachable; SRF reports the AHV VAT decree rejected by 55.2% of voters, i.e. a yes share of 44.8% (complement of the published no share).",
+      "held": true,
+      "ambiguous": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both models give 44.80% yes, consistent with SRF's 55.2% no; the FSO dashboard pages they cite rendered no data here."
+      }
+    },
+    {
+      "resolved_at": "2026-11-30T05:06:00+01:00",
+      "claim": "ch-ahv-30",
+      "outcome": "yes",
+      "evidence": "https://www.srf.ch/news/abstimmungssonntag-die-finanzierung-der-13-ahv-wird-von-volk-und-staenden-abgelehnt",
+      "note": "SRF reports the decree rejected by 55.2% of voters and by 24 of 26 cantons, so it failed both majorities.",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both models cite SRF: 55.2% no and 24 of 26 cantons against."
+      }
+    },
+    {
+      "resolved_at": "2026-11-30T05:06:00+01:00",
+      "claim": "ch-fairness-share-30",
+      "outcome": "measured",
+      "value": 41.1,
+      "evidence": "https://www.srf.ch/news/abstimmungssonntag-stimmvolk-sagt-nein-zur-initiative-gegen-heiratsstrafe",
+      "note": "FSO dashboard unreachable; SRF reports the Fairness initiative rejected with a no share of 58.9%, i.e. a yes share of 41.1% (complement of the published no share).",
+      "held": true,
+      "ambiguous": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both models give 41.12% yes, consistent with SRF's 58.9% no; the FSO pages they cite rendered no data here."
+      }
+    },
+    {
+      "resolved_at": "2026-11-30T05:06:00+01:00",
+      "claim": "md-gagauzia-30",
+      "outcome": "yes",
+      "evidence": "https://www.moldpres.md/rom/politica/video-rezultate-preliminare-alexandr-stoianoglo-iese-invingator-in-turul-doi-al-alegerilor-pentru-functia-de-bascan-al-uta-gagauzia",
+      "note": "The CEC results page is a script page with no readable data; Moldpres reports Stoianoglo the winner on preliminary results and turnout (33.6%) above the validity threshold, and NewsMaker gives the CEC count with all 67 protocols: Stoianoglo 58.71% to Gagauz 41.29%.",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both models cite Moldpres: all 67 protocols, Stoianoglo 24,861 to 17,485 votes."
+      }
+    },
+    {
+      "resolved_at": "2026-11-30T05:06:00+01:00",
+      "claim": "si-ljubljana-30",
+      "outcome": "no",
+      "evidence": "https://www.rtvslo.si/slovenija/lokalne-volitve-2026/mestne-obcine/ljubljana/ljubljana-je-po-dvajsetih-letih-dobila-novega-zupana-vodil-jo-bo-luka-mesec/801676",
+      "note": "DVK site refused scripted reading; RTV Slovenija reports the DVK partial unofficial count with 99% of votes counted giving Luka Mesec 51.45%, and Janković conceded.",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both models report Mesec 51.45% to 48.55% with 99.99% counted."
+      }
+    },
+    {
+      "resolved_at": "2026-11-30T05:06:00+01:00",
+      "claim": "cz-tunnels-30",
+      "outcome": "yes",
+      "evidence": "https://www.ceskenoviny.cz/zpravy/pisarecky-tunel-v-brne-je-znovu-otevreny-oprava-se-protahla-o-devet-dni/2904123",
+      "note": "ČTK reports the Pisárecký tunnel, closed in both directions, reopened to drivers on 29 Nov with the first cars entering at about 17:45.",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both models report the reopening on the evening of 29 Nov (Novinky: both tubes at 17:44)."
+      }
+    }
+  ],
+  "meta": {
+    "unreachable": [
+      "www.abstimmungen.admin.ch (proxy 502)",
+      "www.opec.org (403 on press-release index and most pr-detail pages)",
+      "resultados.29neleccionesgenerales.es (script page, no data)",
+      "pvgagauzia.cec.md (script page, no data)",
+      "volitve.dvk-rs.si (403)",
+      "www.timesofisrael.com (403)"
+    ],
+    "pending": [
+      "opec-q1-30",
+      "opec-2027-30"
+    ],
+    "pending_note": "OPEC: opec.org index refused (403); the readable part of the 42nd ONOMM release (pr-detail/628) shows only item 7 (next meeting 6 June 2027), items 1-6 did not render, and no wire report of the text was found; retry next run."
+  }
+}

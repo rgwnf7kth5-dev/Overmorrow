@@ -69,6 +69,8 @@ We said the unemployment-benefit cut would stay stuck in the Chamber on 23 Octob
 
 ## Claim design
 
+- 2026-11-30 · il-utj-30 (edition 2026-11-30): "formally open coalition negotiations with that approval" did not say whether further meetings in talks already under way before the window (JPost, 28 Nov) count as a formal opening, and the one report calling the 29 Nov meeting the first formal talks (Times of Israel) could not be read; name a datable act (a published rabbinic ruling, a signed negotiating framework) and say that talks begun before the window do not count.
+
 - 2026-11-01: us-midterms-early-40m-28 was voided: its criterion needed the figure of a tracker update that the source does not keep (no history, no archive), so the claim could not be checked after the fact. A criterion must name a figure that will still be readable when the resolver comes, or name the archive (Wayback) and require it at freeze.
 
 - 2026-10-27 · ca-toronto-chow-reelected, cz-babis-algeria-arrival-noon: resolved as ambiguous because the primary source (toronto.ca results; a time-stamped arrival report) could not be read; name a secondary fallback with timestamps in the criterion.
@@ -260,3 +262,9 @@ The cabinet approved joining the second round of the EU's SAFE defence loans on 
 - Audit · not run in this pass (step 3a left to the main session).
 - Coverage · edition 2026-11-29: see data/coverage/2026-11-29.json.
 - Pending · none of the due claims; au-victoria-29, dz-turnout-29 and gulf-ukmto-29 of edition 2026-11-29 are not yet due.
+
+### 2026-11-30 run
+- **si-ljubljana-30 (edition 2026-11-30, 78%, did not happen; held true).** Luka Mesec beat Zoran Janković in the Ljubljana runoff with 51.45% at 99% counted (RTV Slovenija), ending Janković's twenty years as mayor. The 78% rested on Janković's 35-26 first-round lead and the final-poll-leader-wins class, but the only runoff poll (Ninamedia, 12-14 Oct) had Janković ahead by just 2.6 points among decided voters, Janković's first-round vote was his lowest ever, the transfers from the other centre-left candidates (Svoboda's Boštjančič, with Šarec publicly backing Mesec; Rop) ran towards Mesec, and right-of-centre voters, over-represented among "neither" answers, largely stayed home after Janša's call. Wrong base rate more than bad luck: a long-serving incumbent at 35% in round one, facing a consolidating opponent with a near-tied runoff poll, is closer to a toss-up (about 55-60%) than to the generic leader-wins rate; final-poll-leader-wins should not be applied to runoffs whose own poll is within 3 points.
+- Audit · `node scripts/audit.mjs sample` returned []; nothing to audit.
+- Coverage · edition 2026-11-30: see data/coverage/2026-11-30.json.
+- Pending · opec-q1-30 and opec-2027-30: opec.org refused the index (403) and the 42nd ONOMM release (pr-detail/628) rendered only item 7 (next meeting 6 June 2027); no wire copy of the decision found; 72-hour point 3 Dec 05:00. dz-turnout-29 and gulf-ukmto-29 (edition 2026-11-29) fell due at 05:00 and were not in this run's list; left for the next run.
