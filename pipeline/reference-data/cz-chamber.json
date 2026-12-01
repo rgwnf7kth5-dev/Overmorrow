@@ -9,8 +9,8 @@
       "https://www.psp.cz/eknih/cdrom/opendata/tisky.zip",
       "https://www.psp.cz/eknih/cdrom/opendata/schuze.zip"
     ],
-    "downloaded": "2026-11-30",
-    "generated": "2026-11-30T16:07:01.553Z"
+    "downloaded": "2026-12-01",
+    "generated": "2026-12-01T01:57:23.513Z"
   },
   "coalition_definitions": "Coalition membership is club membership (zarazeni.unl, cl_funkce = 0) in the listed clubs at the time of each vote. Periods start at the appointment of the government; the Pirates’ exit is dated by the end of Ivan Bartoš’s ministerial functions in zarazeni.unl (2024-09-30 20:00).",
   "terms": [
@@ -797,12 +797,12 @@
       "final_votes_on_bills": {
         "definition": "Unit = a bill (sněmovní tisk of kind 1 government bill, 2 other bill, 3 state budget) on which at least one valid vote (not declared void in zmatecne.unl, not a manual R vote) was held under an agenda item of type 5 (third reading) during the term. \"Passed\" = the bill history (hist.unl) records a transition out of a third-reading state with action 22 \"souhlas\" (approved) dated within the term. Bills with third-reading votes but no such transition either failed the final vote or had their third reading interrupted and not completed; they are listed in not_passed_examples so each can be checked. Bills approved already in first reading under §90(2) are counted separately (approved_in_first_reading_s90) because failures of such votes are not recorded in hist.unl.",
         "bills_with_third_reading_votes": 34,
-        "passed": 33,
-        "share_passed": 0.9706,
+        "passed": 34,
+        "share_passed": 1,
         "by_kind": {
           "government_bills": {
             "n": 23,
-            "share_passed": 0.9565
+            "share_passed": 1
           },
           "other_bills": {
             "n": 10,
@@ -828,21 +828,7 @@
           "q90": 68,
           "max": 76
         },
-        "not_passed_examples": [
-          {
-            "print": 311,
-            "kind": "government bill",
-            "title": "Novela z. o daních z příjmů",
-            "last_third_reading_vote": {
-              "date": "2026-11-27",
-              "result": "adopted",
-              "yes": 89,
-              "no": 41,
-              "present": 155,
-              "label": "Novela z. o daních z příjmů**"
-            }
-          }
-        ]
+        "not_passed_examples": []
       },
       "first_reading": {
         "definition": "Unit = a bill whose first reading reached a decisive outcome within the term (last such transition in hist.unl from a first-reading state). In the Czech first reading there is no vote to \"approve\": the bill is referred to committee unless a motion to reject (zamítnout) or return (vrátit) is carried, or, under §90(2), approved outright. share_approved = (referred_to_committee + approved_in_first_reading_s90) / all decisive outcomes excluding withdrawals.",
