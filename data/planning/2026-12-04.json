@@ -1077,8 +1077,8 @@
      "id": "huang-oath-3",
      "kind": "binary",
      "label": "Huang is sworn in before testifying",
-     "text": "Jensen Huang testifies in person and under oath (sworn in by the chair) at the US Senate Banking Committee's public hearing \"Protecting America's AI Advantage: Oversight of U.S. Export Controls\" on Thursday 3 December 2026.",
-     "criterion": "YES if Huang appears in person in Dirksen 106 on 3 Dec and takes an oath or affirmation before testifying, as shown by the committee webcast/transcript or by two reputable outlets reporting he was \"sworn in\"/\"under oath\". NO if he testifies without being sworn, or testifies only remotely. NO also if the hearing does not take place on 3 Dec or he does not appear.",
+     "text": "Jensen Huang testifies in person and under oath (sworn in before he testifies) at the US Senate Banking Committee's public hearing \"Protecting America's AI Advantage: Oversight of U.S. Export Controls\" on Thursday 3 December 2026.",
+     "criterion": "YES if Huang appears in person in the committee's hearing room on 3 Dec (Dirksen 106 as announced, or another room if the committee moves the hearing) and takes an oath or affirmation before testifying, whoever administers it (the chair, another senator presiding, or the clerk), as shown by the committee webcast/transcript or by two reputable outlets reporting he was \"sworn in\"/\"under oath\". Where the webcast or transcript is available it decides; the two-outlet route applies only if neither can be consulted by the deadline. NO if he testifies without being sworn, or testifies only remotely. NO also if the hearing does not take place on 3 Dec or he does not appear.",
      "resolution_source": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
      "schedule": "official",
      "slip_class": "other-scheduled",
@@ -1092,8 +1092,8 @@
      "resolves_by": "2026-12-04T05:00:00+01:00",
      "cs": {
       "label": "Huang složí přísahu před svou výpovědí",
-      "text": "Jensen Huang ve čtvrtek 3. prosince 2026 osobně a pod přísahou (předseda ho vyzve ke složení přísahy) vypovídá na veřejném slyšení bankovního výboru amerického Senátu „Protecting America's AI Advantage: Oversight of U.S. Export Controls“.",
-      "criterion": "ANO, pokud se Huang 3. 12. dostaví osobně do místnosti Dirksen 106 a před výpovědí složí přísahu nebo slib, podle záznamu či přepisu výboru nebo podle dvou renomovaných médií, která uvedou, že vypovídal pod přísahou. NE, pokud vypovídá bez přísahy nebo jen na dálku. NE také tehdy, pokud se slyšení 3. 12. nekoná nebo se Huang nedostaví."
+      "text": "Jensen Huang ve čtvrtek 3. prosince 2026 osobně a pod přísahou (přísahu složí před svou výpovědí) vypovídá na veřejném slyšení bankovního výboru amerického Senátu „Protecting America's AI Advantage: Oversight of U.S. Export Controls“.",
+      "criterion": "ANO, pokud se Huang 3. 12. dostaví osobně do jednací místnosti výboru (podle oznámení Dirksen 106, případně jiná místnost, pokud výbor slyšení přesune) a před výpovědí složí přísahu nebo slib, ať už ho k tomu vyzve kdokoli (předseda, jiný předsedající senátor nebo tajemník výboru), podle záznamu či přepisu výboru nebo podle dvou renomovaných médií, která uvedou, že vypovídal pod přísahou. Je-li záznam nebo přepis dostupný, rozhoduje on; dvě média stačí jen tehdy, když do uzávěrky nelze nahlédnout ani do jednoho. NE, pokud vypovídá bez přísahy nebo jen na dálku. NE také tehdy, pokud se slyšení 3. 12. nekoná nebo se Huang nedostaví."
      },
      "dossier": "data/dossiers/2026-12-04/huang-oath-3.md",
      "signals": "data/dossiers/2026-12-04/huang-oath-3.signals.md",
@@ -1286,6 +1286,18 @@
         }
        ]
       }
+     },
+     "wording_check": {
+      "at": "2026-12-01T21:26:09+01:00",
+      "flagged_by": [
+       "openai",
+       "google",
+       "xai"
+      ],
+      "changed": true,
+      "was": "YES if Huang appears in person in Dirksen 106 on 3 Dec and takes an oath or affirmation before testifying, as shown by the committee webcast/transcript or by two reputable outlets reporting he was \"sworn in\"/\"under oath\". NO if he testifies without being sworn, or testifies only remotely. NO also if the hearing does not take place on 3 Dec or he does not appear.",
+      "was_text": "Jensen Huang testifies in person and under oath (sworn in by the chair) at the US Senate Banking Committee's public hearing \"Protecting America's AI Advantage: Oversight of U.S. Export Controls\" on Thursday 3 December 2026.",
+      "why": "Three real gaps. The text said \"sworn in by the chair\" while the criterion did not say who must administer the oath (a clerk or another presiding senator may); the criterion named Dirksen 106 with no rule for a moved hearing; and it gave no rule for a webcast that conflicts with press reports. The criterion now says that any administrator counts, that the committee's actual room counts, and that the webcast or transcript decides. The question forecast (is Huang sworn before testifying in person on 3 Dec) is unchanged, so the forecasters were not rerun."
      }
     }
    ],
@@ -1344,68 +1356,75 @@
      },
      "dossier": "data/dossiers/2026-12-04/eu-jha-3.md",
      "signals": "data/dossiers/2026-12-04/eu-jha-3.signals.md",
-     "probability": 0.88,
+     "probability": 0.93,
      "forecast": {
       "agents": [
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-01T19:06:06+01:00",
+        "at_blind": "2026-12-01T21:19:26+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "reason_blind": "No sourced wider class; my estimate for items listed for political agreement at a scheduled Council is ~0.85, with slip class eu-council-adoption 0.075. QMV (no veto), the end-of-year legal deadline and the 2026 pool agreed on time at the 8 Dec 2025 Council over HU/SK support it; texts still at REV 2 on 30 Nov and disputes over the derogation decision pull it down a little.",
+        "reason_blind": "No sourced wider class (>=10); start from eu-council-adoption slip class (items listed for agreement are taken/agreed that day, ~0.92). Hint n=1: 2026 pool agreed on schedule 8 Dec 2025 by QMV over HU/SK. Added section: revised Council agenda dated 1 Dec still lists pool for political agreement Thursday with vote possible (QMV, no veto); Estonia, Lithuania, Cyprus all expect agreement 3 Dec; end-of-year legal deadline. Against: texts at REV 2, six full-deduction requests, Coreper 2 Dec still open.",
         "searches": 0,
-        "at": "2026-12-01T19:09:51+01:00",
+        "at": "2026-12-01T21:21:11+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "reason": "Unchanged: estimated ~0.85 class for items listed for Council political agreement, QMV and year-end deadline, versus texts still at REV 2; no market found. Our earlier figures: none for this case.",
-        "p_blind": 0.8,
-        "p": 0.8,
+        "reason": "Signals add nothing: no matching market, and our earlier figures/case record show a new case with no prior claims. Unchanged from blind: eu-council-adoption class ~0.92 taken; 2026 pool agreed on schedule by QMV; revised agenda of 1 Dec keeps the pool for political agreement Thursday with vote possible; Estonia, Lithuania, Cyprus expect agreement 3 Dec; year-end deadline. Risks: REV 2 texts, six full-deduction requests, Coreper 2 Dec outcome.",
+        "p_blind": 0.88,
+        "p": 0.88,
         "p_held": 0.93,
-        "p_if_held": 0.86,
+        "p_if_held": 0.95,
         "base_rate": {
-         "class": "Council reaches political agreement on an item listed for agreement at a scheduled Council (estimate)",
-         "rate": 0.85,
-         "n": null,
-         "source": "own estimate; no sourced class in reference data",
+         "class": "eu-council-adoption (item listed for adoption/political agreement at a scheduled Council is agreed that day)",
+         "rate": 0.925,
+         "n": 8,
+         "source": "pipeline/reference-data/schedule-slip.json (prior 0.10 est., prior_n 6, own 0/2; slip.mjs rate 0.075); no >=10 class sourced in reference-data or reference-classes.json",
          "slip": {
           "class": "eu-council-adoption",
           "rate": 0.075
          },
          "hint": {
-          "class": "annual solidarity pool agreed at first scheduled JHA Council",
+          "class": "Annual Solidarity Pool agreed at first scheduled JHA Council",
           "rate": 1,
           "n": 1
          }
-        }
+        },
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.8,
+          "p_blind": 0.8,
+          "at": "2026-12-01T19:09:51+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-01T19:08:00+01:00",
+        "at_blind": "2026-12-01T21:19:43+01:00",
         "inputs_blind": [
          "own-research",
          "dossier"
         ],
-        "reason_blind": "Home affairs day is Thu 3 Dec with 'political agreement' on the 2027 pool listed on Coreper of 2 Dec; QMV (no veto) and an end-of-year legal deadline; the 2026 pool was agreed at the first scheduled JHA (8 Dec 2025) over HU/SK. Texts still at REV 2 and derogation disputes (PL, CZ, AT, HR, BG, EE) leave some slip risk; slip class rate 0.075.",
-        "searches": 1,
-        "at": "2026-12-01T19:11:22+01:00",
+        "reason_blind": "Precedent: 2026 pool agreed at first scheduled JHA (8 Dec 2025) by QMV over HU/SK. QMV means no veto; end-of-year legal deadline. Own research: IEU agenda and 1 Dec reports say ministers aim for political agreement Thursday. Added section: revised agenda CM 4999/1/26 REV 1 (1 Dec) keeps pool on Thu 3 Dec for political agreement with vote possible; Lithuania expects decision on 3 Dec; size ~35,000/EUR700m. Risks: texts still at REV 2, six full-deduction requests, slip rate ~7.5%.",
+        "searches": 3,
+        "at": "2026-12-01T21:21:20+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "reason": "Political agreement is listed for the 3 Dec home-affairs day, QMV applies, there is a year-end deadline, and the 2026 pool was agreed at the first try; texts at REV 2 and derogation disputes leave slip risk. No earlier figures in this case.",
-        "p_blind": 0.83,
-        "p": 0.83,
+        "reason": "No market and no earlier figures (new case), so nothing to anchor against; blind stands. 2026 pool agreed at first scheduled JHA by QMV; no veto possible; end-of-year legal deadline. Revised agenda of 1 Dec keeps the pool on Thu 3 Dec for political agreement with a vote possible; Lithuania and Cyprus expect a decision that day. Risks: texts at REV 2, six full-deduction requests, slip rate ~7.5%, chance the agreement wording is unclear.",
+        "p_blind": 0.87,
+        "p": 0.87,
         "p_own": 0.85,
-        "p_held": 0.88,
-        "p_if_held": 0.95,
         "base_rate": {
          "class": "eu-council-adoption slip (schedule held)",
          "rate": 0.925,
@@ -1416,29 +1435,38 @@
           "rate": 1,
           "n": 1
          }
-        }
+        },
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.83,
+          "p_blind": 0.83,
+          "at": "2026-12-01T19:11:22+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-01T19:06:36+01:00",
+        "at_blind": "2026-12-01T21:19:15+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "reason_blind": "Counter-case: texts were still being redrafted (REV 2) on 30 Nov and go back to Coreper on 2 Dec, pledges may fall short of the 30,000/EUR 600m floor after only ~1,300 relocations in year one, six states seek deductions, and the legal deadline is year-end, so ministers could hold only a debate and finish by written procedure or on a later date. Against that, QMV applies (no veto for HU/SK), the Coreper agenda of 30 Nov lists the item for 'Political agreement', and the 2026 pool was agreed at the first scheduled Council on 8 Dec 2025.",
+        "reason_blind": "Case for NO: texts still at REV 2 and back at Coreper 2 Dec; six states (BG, CZ, EE, HR, AT, PL) all seek full deductions from a larger 35,000/EUR 700m pool, so pledges may fall short and the item could be downgraded to a debate or pushed to a later Council/written procedure before 31 Dec; slip class 0.075. Against: QMV (HU/SK cannot block), year-end legal deadline, 1 Dec revised agenda still says political agreement on Thursday, 2026 pool agreed at first scheduled Council (n=1), Lithuania/Estonia/Cyprus expect 3 Dec.",
         "searches": 0,
-        "at": "2026-12-01T19:12:29+01:00",
+        "at": "2026-12-01T21:21:28+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "reason": "Signals add nothing; QMV, the Coreper listing for political agreement and the 8 Dec 2025 precedent against texts still at REV 2 and a year-end rather than 3 Dec legal deadline. No earlier figures in this case.",
-        "p_blind": 0.8,
-        "p": 0.8,
+        "reason": "No market or consensus in the signals file and no earlier figures in this case (new case), so nothing moves me from the blind figure. NO case: texts at REV 2 and back at Coreper 2 Dec, six states seeking full deductions from a 35,000/EUR 700m pool, possible downgrade to debate or slip to written procedure; slip class 0.075. YES case: QMV, year-end deadline, 1 Dec revised agenda keeps political agreement on Thursday, 2026 pool agreed at first scheduled Council (n=1), capitals expect 3 Dec.",
+        "p_blind": 0.84,
+        "p": 0.84,
         "p_held": 0.92,
-        "p_if_held": 0.87,
+        "p_if_held": 0.91,
         "base_rate": {
          "class": "eu-council-adoption: listed Council item agreed on the scheduled day (estimate, slip 0.075)",
          "rate": 0.9,
@@ -1449,45 +1477,60 @@
           "rate": 1,
           "n": 1
          }
-        }
+        },
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.8,
+          "p_blind": 0.8,
+          "at": "2026-12-01T19:12:29+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
         "searches": 0,
-        "at": "2026-12-01T19:06:17+01:00",
+        "at": "2026-12-01T21:19:13+01:00",
         "inputs": [
          "dossier",
          "signals",
          "reference-data"
         ],
         "blind": "none (anchor works from the signals)",
-        "reason": "Started at 1 minus the eu-council-adoption slip rate (0.075) and the 2026 precedent (the pool was agreed by QMV at the first scheduled JHA Council on 8 Dec 2025, 1/1). QMV removes a veto and there is a year-end legal deadline, but the texts were still at REV 2 on 30 Nov and there are disputes over the derogation decision, so this is discounted to about 0.72. No earlier figures in this case.",
+        "reason": "Base-rate anchor 0.86 (no market). Small upward adjustment: Council agenda CM 4999/1/26 REV 1 dated 1 Dec still lists the pool on Thursday for political agreement with vote possible; QMV means HU/SK cannot block; end-of-year legal deadline; Lithuania/Estonia expect decision on 3 Dec. Downside: texts at REV 2, six states seek full deductions, Coreper 2 Dec still pending. Our earlier figures: none, new case.",
         "anchor": {
          "kind": "base-rate",
-         "detail": "slip.mjs eu-council-adoption 0.075; hint 2026 pool agreed on schedule 1/1"
+         "detail": "No matching market (signals: none). Slip class eu-council-adoption rate 0.075 -> p_held 0.925; p_if_held ~0.93 from hint class n=1 (2026 pool agreed at first scheduled JHA, 8 Dec 2025, by QMV over HU/SK) shrunk toward a generic ~0.9 for items listed 'Political agreement' at scheduled Councils. Anchor 0.925*0.93 = 0.86."
         },
-        "p": 0.72,
-        "p_held": 0.925,
-        "p_if_held": 0.78
+        "p": 0.87,
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.72,
+          "at": "2026-12-01T19:06:17+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-01T19:08:00+01:00",
+        "at_blind": "2026-12-01T21:19:31+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "reason_blind": "Last year the JHA Council agreed the 2026 solidarity pool on 8 Dec 2025 (QMV, reduced commitments); the 2027 decision is on the agenda and class eu-council-adoption slips 0.075-0.10 (n=2, hint), widened to wider Council-adoption experience, minus risk of postponement on pool size.",
-        "searches": 1,
-        "at": "2026-12-01T19:13:52+01:00",
+        "reason_blind": "Slip class eu-council-adoption 7.5%, but the only precedent (2026 pool) was sought at the 8 Dec 2025 JHA and ended up closed by written procedure on 22 Dec despite objections (HU, SK; 4 abstentions), so agenda-slippage risk is real. Status quo is Coreper sending 2027 pool to ministers; QMV, adoption or political agreement both count. Could not read Council page (403); no 2026 news found on blockers.",
+        "searches": 2,
+        "at": "2026-12-01T21:21:35+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "reason": "No new signal beyond last year agreement on 8 Dec 2025 and the class; no earlier figures in this case.",
+        "reason": "No market or earlier figures (new case), so unchanged from blind. Slip class 7.5%, but last year's pool missed the 8 Dec JHA and went to written procedure on 22 Dec; Coreper has now sent the 2027 text to ministers, and QMV means objections from HU/SK cannot block it.",
         "p_blind": 0.78,
         "p": 0.78,
         "base_rate": {
@@ -1500,7 +1543,16 @@
           "rate": 1,
           "n": 2
          }
-        }
+        },
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.78,
+          "p_blind": 0.78,
+          "at": "2026-12-01T19:13:52+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        }
       ],
       "market": null,
@@ -1516,12 +1568,16 @@
       "signals": "data/dossiers/2026-12-04/eu-jha-3.signals.md",
       "missing": [],
       "base_rate": {
-       "class": "EU Council adoptions held on the scheduled day (slip class eu-council-adoption)",
+       "class": "eu-council-adoption (item listed for adoption/political agreement at a scheduled Council is agreed that day)",
        "rate": 0.925,
-       "n": 2,
-       "source": "node scripts/refdata/slip.mjs eu-council-adoption (estimate)",
+       "n": 8,
+       "source": "pipeline/reference-data/schedule-slip.json (prior 0.10 est., prior_n 6, own 0/2; slip.mjs rate 0.075); no >=10 class sourced in reference-data or reference-classes.json",
+       "slip": {
+        "class": "eu-council-adoption",
+        "rate": 0.075
+       },
        "hint": {
-        "class": "annual solidarity pool agreed at the first Council where scheduled",
+        "class": "Annual Solidarity Pool agreed at first scheduled JHA Council",
         "rate": 1,
         "n": 1
        }
@@ -1546,13 +1602,13 @@
        },
        "version": "2026-12-01"
       },
-      "combined": 0.788,
-      "calibrated": 0.88,
-      "spread": 0.11,
+      "combined": 0.851,
+      "calibrated": 0.93,
+      "spread": 0.1,
       "disagreement": null,
       "decomposition": {
        "p_held": 0.925,
-       "p_if_held": 0.951,
+       "p_if_held": 1,
        "p_if_not_held": 0
       },
       "shadow": {
@@ -1598,11 +1654,41 @@
          "trace": "data/dossiers/2026-12-04/eu-jha-3.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-01T21:26:09+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 18,
+       "leads_distinct": 14,
+       "already_in_dossier": 6,
+       "facts_confirmed": 7,
+       "added": [
+        "https://data.consilium.europa.eu/doc/document/CM-4999-2026-REV-1/en/pdf",
+        "https://data.consilium.europa.eu/doc/document/CM-4999-2026-INIT/en/pdf",
+        "https://www.riigikogu.ee/en/pressiteated/the-european-union-affairs-committee-supported-estonias-application-for-derogation-from-the-migration-contribution/",
+        "https://www.delfi.lt/en/politics/govt-backs-financial-contribution-to-eu-solidarity-pool-instead-of-accepting-migrants-120339232",
+        "https://www.stockwatch.com.cy/en/news/ioannides-travels-for-working-visit-to-paris-and-brussels-for-jha-council",
+        "https://www.parlament.gv.at/dokument/XXVIII/EU/103451/imfname_11702112.pdf",
+        "https://data.consilium.europa.eu/doc/document/CM-4743-2026-INIT/en/pdf"
+       ],
+       "reforecast": true,
+       "before": 0.788,
+       "after": 0.851,
+       "material": [
+        "Council revised provisional agenda CM 4999/1/26 REV 1 of 1 Dec: the 2027 pool decision and the linked derogation decision stay on Thursday 3 Dec (Home Affairs) for political agreement, with a vote possible.",
+        "Riigikogu, 20 Nov: all six states with a significant migratory situation (EE, BG, CZ, HR, AT, PL) seek full deductions; Estonia's memo puts the 2027 pool at 35,000 relocations and/or EUR 700m."
+       ],
+       "published_before": 0.88,
+       "published_after": 0.93
       }
      }
     }
    ],
-   "rationale": "Five forecasters 0.72–0.83, geometric mean 0.788, calibrated 0.88 → 88%. Coreper listed the pool for political agreement and QMV suffices, as for the 2026 pool; texts were still at REV 2 two days before. Main risk: talks slipping to a later Council."
+   "rationale": "Rerun after the evening check. Five forecasters 0.78–0.88, geometric mean 0.851, calibrated 0.93 → 93%. The Council's revised agenda of 1 Dec keeps the pool on Thursday for political agreement with a vote possible, QMV suffices and the 2026 pool was agreed the same way; six states seek full deductions and the texts were still at REV 2. Main risk: talks slipping to a later Council or to written procedure."
   },
   {
    "id": "ua-war",
@@ -1878,6 +1964,24 @@
          "trace": "data/dossiers/2026-12-04/ua-drones-3.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-01T21:26:09+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 19,
+       "leads_distinct": 13,
+       "already_in_dossier": 12,
+       "facts_confirmed": 1,
+       "added": [
+        "https://www.rbc.ua/rus/news/zelenskiy-poperediv-masovaniy-udar-rf-nayblizhchimi-1796070114.html"
+       ],
+       "reforecast": false,
+       "before": 0.48,
+       "note": "No confirmed fact is material: every nightly total the models named matches the dossier's series, and the one fact added (Zelensky's warning of 30 Nov that strikes may come in the coming nights) is already in the dossier in other words. The evening figure stands."
       }
      }
     }
@@ -1937,59 +2041,72 @@
      },
      "dossier": "data/dossiers/2026-12-04/gulf-ukmto-3.md",
      "signals": "data/dossiers/2026-12-04/gulf-ukmto-3.signals.md",
-     "probability": 0.59,
+     "probability": 0.69,
      "forecast": {
       "agents": [
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-01T19:06:07+01:00",
+        "at_blind": "2026-12-01T21:19:27+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "reason_blind": "The own daily record shows a qualifying UKMTO/JMIC incident on 21/30 days (0.70, 29 Oct–27 Nov) and 10/14 on 17–30 Nov. Since 29 Nov there have been three quiet days (29 Nov, 30 Nov, and 1 Dec so far). Hormuz transits are down to about 3 a day, so there are fewer targets. Recent incidents were reported 1–3 days late, and the evidence deadline is 4 Dec 07:00 GST. Against that, Iran vows to counter the blockade and the Houthis threaten Saudi Red Sea ports. I move about −0.8 log-odds from 0.70.",
+        "reason_blind": "Own daily record, n=30, 0.70; corrected for added UKMTO times (Khasab hit moves 27->28 Nov GST, Limah/Dibba to 29 Nov) 16-30 Nov stays 11/15, 30-day ~20/30 (0.67). Down ~0.4 log-odds: 30 Nov none, 1 Dec none so far, JMIC 29 Nov saw no confirmed Hormuz attacks in 72h, tempo easing; partly offset by IRGC vows to counter blockade, Houthi threats, rising escorted transits (36/day = targets). Late-report risk small vs 72h limit.",
         "searches": 0,
-        "at": "2026-12-01T19:10:19+01:00",
+        "at": "2026-12-01T21:22:17+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "reason": "No market matches. Our earlier figures ran 10 points too high (Brier 0.260, about coin level), and the same-id record is 5 of 7. Three quiet days, near-zero transits and late reporting outweigh the 0.70 30-day rate, so I lower 0.52 to 0.48.",
-        "p_blind": 0.52,
-        "p": 0.48,
+        "reason": "Own daily record ~0.67-0.70 (n=30), corrected for UKMTO incident times (27 Nov no, 28 and 29 Nov yes; 16-30 Nov 11/15). Down ~0.4 log-odds for 30 Nov and 1 Dec quiet so far and JMIC seeing no confirmed Hormuz attacks in 72h, partly offset by Iranian vows against the blockade, Houthi threats and more escorted transits. No matching market. Our earlier figures ran ~10 points above outcomes (2/4 right, Brier 0.26), and the climb to 80% lacks support, so I stay below them.",
+        "p_blind": 0.58,
+        "p": 0.57,
         "base_rate": {
-         "class": "Gulf days with UKMTO/JMIC-reported qualifying merchant incident (own daily record)",
-         "rate": 0.7,
+         "class": "gulf-daily-merchant-incident (own daily record, Gulf days with UKMTO/JMIC-reported merchant incident)",
+         "rate": 0.67,
          "n": 30,
-         "source": "dossier daily record / data/dossiers/2026-12-03/gulf-ukmto-1.md",
+         "source": "dossier daily record 29 Oct-27 Nov (21/30) corrected by added-section incident times; 16-30 Nov corrected 11/15",
+         "slip": {
+          "class": "none",
+          "rate": null
+         },
          "hint": {
-          "class": "gulf-ukmto same-id claims",
+          "class": "same-id gulf-ukmto resolved claims",
           "rate": 0.71,
           "n": 7
          }
-        }
+        },
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.48,
+          "p_blind": 0.52,
+          "at": "2026-12-01T19:10:19+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-01T19:07:00+01:00",
+        "at_blind": "2026-12-01T21:19:36+01:00",
         "inputs_blind": [
          "own-research",
          "dossier"
         ],
-        "reason_blind": "Own daily record 21/30 (0.70) and 10/14 for 17-30 Nov, moved down about half a log-odds unit for the first three-day quiet run (29 Nov-1 Dec none found), only ~3 Hormuz transits a day and reporting lags of 1-3 days against a 4 Dec 07:00 GST evidence deadline; upside from Houthi threats to Saudi Red Sea ports and Iran's vow to break the blockade.",
-        "searches": 2,
-        "at": "2026-12-01T19:11:48+01:00",
+        "reason_blind": "Own research (Palaemon week 48): qualifying UKMTO incidents on 4 of 7 Gulf days 23-29 Nov. Dossier daily record, corrected by added section (late-reported hits move to 28/29 Nov, 27 Nov becomes no), gives 11/15 for 16-30 Nov, ~0.70 over 30 days. Discounted for the current lull (none dated 30 Nov or 1 Dec so far), JMIC noting no confirmed Hormuz attacks in a 72h stretch, talk of reopening; partly offset by late reports routinely filling days, rising US-assisted transits (targets) and Houthi/piracy threats in the wider area.",
+        "searches": 3,
+        "at": "2026-12-01T21:22:21+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "reason": "Daily record 0.70 lowered for the three-day quiet run, very low transits and reporting lag before the 4 Dec 07:00 GST deadline; 'Our earlier figures' ran about 10 points above outcomes (Brier 0.26), so I shade down slightly.",
-        "p_blind": 0.55,
-        "p": 0.52,
+        "reason": "No matching market. Corrected daily record gives 11/15 qualifying Gulf days (16-30 Nov), ~0.70 over 30 days, but the latest dated incident is 03:00 GST 29 Nov, with none for 30 Nov or 1 Dec so far and reopening talk; late reports often fill days, US-assisted transits are rising and Houthi/pirate risk persists in the wider area. Our earlier figures ran about 10 points above outcomes (2 of 4 resolved right, Brier 0.26), so I do not move up toward them.",
+        "p_blind": 0.57,
+        "p": 0.55,
         "p_own": 0.55,
         "base_rate": {
          "class": "Gulf days with UKMTO/JMIC-reported merchant incident (own record)",
@@ -2001,27 +2118,36 @@
           "rate": 0.71,
           "n": 7
          }
-        }
+        },
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.52,
+          "p_blind": 0.55,
+          "at": "2026-12-01T19:11:48+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-01T19:06:28+01:00",
+        "at_blind": "2026-12-01T21:19:17+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "reason_blind": "Daily record 21/30 (0.70) and 10/14 for 17-30 Nov, but no UKMTO-dated incident found for 29 or 30 Nov or yet 1 Dec, and transits are down to about 3 a day (few targets). Four of the roughly ten qualifying days in the last two weeks were filled by reports posted one to three days late, so an incident on 3 Dec may well not be reported by the time of resolution (gulf-ukmto-28 was resolved no before a late report).",
+        "reason_blind": "Corrected daily record (added section moves Khasab hit to 28 Nov GST, Limah/Dibba to 29 Nov): 16-30 Nov still 11/15 (0.73), 30-day 0.70. Case for NO: 30 Nov and 1 Dec so far empty, 27 Nov now a no, so 3 of last 5 days quiet; UKMTO posts two to three days late, risking the 72-hour limit; unconfirmed IRGC mine claims do not count; reopening and Houthi peace proposals. Against: 36 assisted transits a day, severe threat, Iran vows to counter blockade, wide area.",
         "searches": 0,
-        "at": "2026-12-01T19:12:59+01:00",
+        "at": "2026-12-01T21:22:34+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "reason": "No matching market; daily record 0.70 over 30 days cut for three quiet days, about 3 transits a day and UKMTO posting four of the last 11 qualifying days one to three days late; our earlier figures averaged 65% for yes with outcomes 10 points more often no (2 of 4 right), and the desk's figures have climbed to 80% while the quiet spell lengthened, so I stay below even.",
-        "p_blind": 0.47,
-        "p": 0.47,
+        "reason": "No matching market. Corrected daily record 16-30 Nov is 11/15 (0.73), 30-day 0.70. Case for NO: 27 Nov, 30 Nov and 1 Dec so far empty; UKMTO posts up to three days late, near the 72-hour limit; IRGC mine claims unconfirmed; reopening and Houthi peace proposals. For YES: 36 assisted transits a day, severe threat, Iran vowing to counter the blockade, wide area. Our earlier figures ran about 10 points too high on four resolved claims, so I stay slightly under the rate.",
+        "p_blind": 0.66,
+        "p": 0.65,
         "base_rate": {
          "class": "Gulf days with a UKMTO/JMIC-reported qualifying merchant incident, 29 Oct-27 Nov 2026",
          "rate": 0.7,
@@ -2032,45 +2158,71 @@
           "rate": 0.71,
           "n": 7
          }
-        }
+        },
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.47,
+          "p_blind": 0.47,
+          "at": "2026-12-01T19:12:59+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
         "searches": 0,
-        "at": "2026-12-01T19:06:17+01:00",
+        "at": "2026-12-01T21:19:24+01:00",
         "inputs": [
          "dossier",
          "signals",
          "reference-data"
         ],
         "blind": "none (anchor works from the signals)",
-        "reason": "Started at the own daily record (21/30 = 0.70; 10/14 for 17-30 Nov). Moved down for the first three-day quiet run since mid-November (29 Nov-1 Dec, none found yet), very low transits (3 on 29 Nov) and reporting lags that may push a 3 Dec incident past the deadline. Upside is Iran's vow to counter the blockade and Houthi threats. Our earlier figures ran 10 points too high (2/4 right), which supports the cut.",
+        "reason": "Corrected record gives ~0.71 qualifying days (n=14-30). Adjusted down: no UKMTO-reported incident dated after 03:00 GST 29 Nov through 1 Dec evening (~2.8 days), JMIC noted no confirmed Hormuz attacks in its 72h window, unconfirmed reopening talk; partly offset by IRGC vows to counter blockade, tug targeting, ~36 escorted transits/day as targets, Houthi threats. Our earlier figures averaged 65% yes with outcomes 10 points more often no and Brier 0.26, so I shade below the raw rate rather than above it.",
         "anchor": {
          "kind": "base-rate",
-         "detail": "own daily record of UKMTO-reported qualifying days 21/30 (0.70), 10/14 for 17-30 Nov"
+         "detail": "No matching market (only Hormuz-normalisation and Bab el-Mandeb closure markets). Base rate from dossier daily record recomputed with the added-section UTC times: 27 Nov -> no, 28 Nov yes (Khasab 00:18 GST + Aden boarding), 29 Nov yes (Limah 01:00, Dibba 03:00 GST), 30 Nov no: 16-30 Nov 11/15 = 0.73; 17-30 Nov 10/14 = 0.71; 30-day old area 21/30 = 0.70. Anchor 0.70, then -0.55 log-odds for current quiet spell and late-report risk."
         },
-        "p": 0.56
+        "p": 0.57,
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.56,
+          "at": "2026-12-01T19:06:17+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-01T19:08:00+01:00",
+        "at_blind": "2026-12-01T21:19:24+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "reason_blind": "Blockade of Iran context and widened area incl. Red Sea and Gulf of Aden make UKMTO incidents frequent, but a specific single day with a merchant-vessel incident reported is not certain; no fresh counts checked.",
-        "searches": 0,
-        "at": "2026-12-01T19:14:21+01:00",
+        "reason_blind": "Searches show a sustained 2026 tempo of UKMTO-reported attacks, projectile hits, armed-skiff approaches and boardings across Hormuz, Gulf of Oman, Arabian Sea, Gulf of Aden and Red Sea through late November. Claim desk baseline says incidents on most days. Single-day window with strict qualifying types (fire/boarding, not mere suspicious approach) and late-reporting allowance; no confirmed Dec 1-2 data found, so I discount somewhat from a near-daily rate.",
+        "searches": 2,
+        "at": "2026-12-01T21:22:43+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "reason": "Our earlier gulf-ukmto figures averaged 65% for yes and it happened 5 of 7 times, with 2 of 4 recent days resolved yes; I move up from 0.5 to 0.62.",
-        "p_blind": 0.5,
-        "p": 0.62
+        "reason": "No matching market. Case record shows roughly 4-5 of the last 7 Gulf days with a qualifying UKMTO incident (24 Nov no, 25, 26 yes, 27 no, 28, 29 yes, 30 apparently no) and 5 of 7 on the same question: about 65-70%, below my blind near-daily 80%. Our earlier morning figures ran about 10 points too high, so I do not go higher; late reports and ongoing tempo keep it well above even.",
+        "p_blind": 0.8,
+        "p": 0.68,
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.62,
+          "p_blind": 0.5,
+          "at": "2026-12-01T19:14:21+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        }
       ],
       "market": null,
@@ -2084,12 +2236,26 @@
       },
       "dossier": "data/dossiers/2026-12-04/gulf-ukmto-3.md",
       "signals": "data/dossiers/2026-12-04/gulf-ukmto-3.signals.md",
-      "missing": [],
+      "missing": [
+       {
+        "step": "evening check: leads not confirmed",
+        "why": "ukmto.org PDFs, seatrade-maritime.com and soundingmaps.com returned HTTP 403 and most Google redirect links failed (403 or timeout); the lead about a Houthi evacuation warning for Ras Isa could not be confirmed and was dropped. UKMTO's incident times were read on three pages that reproduce the warnings."
+       }
+      ],
       "base_rate": {
-       "class": "days with a qualifying UKMTO/JMIC incident, last 30 days",
-       "rate": 0.7,
+       "class": "gulf-daily-merchant-incident (own daily record, Gulf days with UKMTO/JMIC-reported merchant incident)",
+       "rate": 0.67,
        "n": 30,
-       "source": "data/dossiers/2026-12-04/gulf-ukmto-3.md"
+       "source": "dossier daily record 29 Oct-27 Nov (21/30) corrected by added-section incident times; 16-30 Nov corrected 11/15",
+       "slip": {
+        "class": "none",
+        "rate": null
+       },
+       "hint": {
+        "class": "same-id gulf-ukmto resolved claims",
+        "rate": 0.71,
+        "n": 7
+       }
       },
       "baseline": {
        "status_quo": "yes",
@@ -2111,9 +2277,9 @@
        },
        "version": "2026-12-01"
       },
-      "combined": 0.53,
-      "calibrated": 0.592,
-      "spread": 0.15,
+      "combined": 0.605,
+      "calibrated": 0.687,
+      "spread": 0.13,
       "disagreement": null,
       "shadow": {
        "external": [
@@ -2158,11 +2324,39 @@
          "trace": "data/dossiers/2026-12-04/gulf-ukmto-3.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-01T21:26:09+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 17,
+       "leads_distinct": 21,
+       "already_in_dossier": 7,
+       "facts_confirmed": 5,
+       "added": [
+        "https://www.defconlevel.com/alert/2026-11-30-united-kingdom-maritime-trade-operations-ukmto-ukmto-warning-228-26",
+        "https://english.aawsat.com/world/5347031-jmic-17-tankers-hit-strait-hormuz-november",
+        "https://x.com/sentdefender/status/2125986712203432276",
+        "https://palaemonmaritime.com/post/maritime-security-report-23rd-29th-november-2026"
+       ],
+       "reforecast": true,
+       "before": 0.53,
+       "after": 0.605,
+       "material": [
+        "UKMTO warnings 226-26, 227-26 and 228-26 (posted 30 Nov) carry incident times that put the Khasab tanker on Sat 28 Nov and the Limah tanker and Dibba tug on Sun 29 Nov in Gulf time: the dossier's daily record had 27 Nov yes and 29 Nov no, so the quiet spell is two days, not three.",
+        "JMIC Update 118 (Asharq Al-Awsat, 29 Nov): US-assisted Hormuz transits averaged about 36 a day on 26–28 Nov, against the dossier's \"3 transits, fewer targets\"."
+       ],
+       "published_before": 0.59,
+       "published_after": 0.69,
+       "note": "The dossier's daily record and its case-record note are corrected by the added section, not rewritten: by UKMTO's incident times Fri 27 Nov has no dated incident (the NO for gulf-ukmto-28 stands) and Sun 29 Nov has two (the pending gulf-ukmto-30 looks yes). For the resolver."
       }
      }
     }
    ],
-   "rationale": "Five forecasters 0.47–0.62, geometric mean 0.53, calibrated 0.592 → 59%. A qualifying incident on 21 of the last 30 days, but three quiet days in a row and very little traffic; our earlier figures ran about 10 points high. Main risk: a lull in Iranian attacks."
+   "rationale": "Rerun after the evening check. Five forecasters 0.55–0.68, geometric mean 0.605, calibrated 0.687 → 69%. UKMTO's own incident times correct our daily record: 11 of the last 15 Gulf days had a qualifying incident, the quiet spell began only on 29 Nov after 03:00, and escorted traffic is about 36 ships a day. Our earlier figures ran about 10 points high. Main risk: a lull in Iranian attacks, or a report posted too late."
   },
   {
    "id": "tsla-agm",
@@ -2198,7 +2392,7 @@
      "kind": "binary",
      "label": "Denholm re-elected with under 70% support",
      "text": "At Tesla's 2026 annual meeting on Thursday 3 December 2026, shareholders re-elect board chair Robyn Denholm, but with less than 70% support.",
-     "criterion": "YES if Tesla's results (Form 8-K Item 5.07, or results announced at the meeting) show Denholm elected AND votes FOR ÷ (FOR + AGAINST + ABSTAIN) < 70.0% (broker non-votes excluded; this matches Tesla's \"majority of shares present\" standard, under which abstentions count against). NO if she gets 70.0% or more. If she is not elected, the claim is NO because the \"re-elected\" part fails. If the meeting is not held on 3 Dec (postponed or adjourned without the director vote), the claim is NO.",
+     "criterion": "YES if the director vote is held at Tesla's annual meeting on 3 Dec 2026 and Tesla's results show Denholm elected AND votes FOR ÷ (FOR + AGAINST + ABSTAIN) < 70.0% (broker non-votes excluded; this matches Tesla's \"majority of shares present\" standard, under which abstentions count against). The vote must take place on 3 Dec; the counts may be published later: the final counts in Tesla's Form 8-K (Item 5.07) decide, and figures announced at the meeting are used only if no 8-K has been filed by the deadline (if the two differ, the 8-K prevails). Pending if she is announced as elected but no counts are available by the deadline. NO if she gets 70.0% or more. If she is not elected, the claim is NO because the \"re-elected\" part fails. If the meeting is not held on 3 Dec (postponed or adjourned without the director vote), the claim is NO.",
      "resolution_source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001318605&type=8-K",
      "schedule": "official",
      "slip_class": "company-event",
@@ -2213,7 +2407,7 @@
      "cs": {
       "label": "Denholm znovu zvolena s podporou pod 70 %",
       "text": "Na výroční valné hromadě Tesly ve čtvrtek 3. prosince 2026 akcionáři znovu zvolí předsedkyni správní rady Robyn Denholm, ale s podporou nižší než 70 %.",
-      "criterion": "ANO, pokud výsledky Tesly (formulář 8-K, bod 5.07, nebo výsledky oznámené na valné hromadě) ukážou, že Denholm byla zvolena A ZÁROVEŇ hlasy PRO ÷ (PRO + PROTI + ZDRŽEL SE) < 70,0 % (hlasy makléřů bez pokynu se nezapočítávají; odpovídá to pravidlu Tesly o „většině přítomných akcií“, podle něhož se zdržení počítá jako hlas proti). NE, pokud získá 70,0 % či více. Pokud zvolena není, tvrzení je NE, protože neplatí část „znovu zvolí“. Pokud se valná hromada 3. 12. nekoná (odklad nebo přerušení bez hlasování o členech rady), tvrzení je NE."
+      "criterion": "ANO, pokud se hlasování o členech rady uskuteční na valné hromadě Tesly 3. 12. 2026 a výsledky Tesly ukážou, že Denholm byla zvolena A ZÁROVEŇ hlasy PRO ÷ (PRO + PROTI + ZDRŽEL SE) < 70,0 % (hlasy makléřů bez pokynu se nezapočítávají; odpovídá to pravidlu Tesly o „většině přítomných akcií“, podle něhož se zdržení počítá jako hlas proti). Hlasovat se musí 3. 12.; počty hlasů mohou být zveřejněny později: rozhodují konečné počty ve formuláři 8-K (bod 5.07) a čísla oznámená na valné hromadě se použijí jen tehdy, pokud do uzávěrky žádný formulář 8-K podán nebyl (liší-li se, platí 8-K). Nerozhodnuto, pokud je oznámeno její zvolení, ale do uzávěrky nejsou k dispozici počty hlasů. NE, pokud získá 70,0 % či více. Pokud zvolena není, tvrzení je NE, protože neplatí část „znovu zvolí“. Pokud se valná hromada 3. 12. nekoná (odklad nebo přerušení bez hlasování o členech rady), tvrzení je NE."
      },
      "dossier": "data/dossiers/2026-12-04/tsla-3.md",
      "signals": "data/dossiers/2026-12-04/tsla-3.signals.md",
@@ -2470,7 +2664,39 @@
          "trace": "data/dossiers/2026-12-04/tsla-3.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-01T21:26:09+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 20,
+       "leads_distinct": 14,
+       "already_in_dossier": 9,
+       "facts_confirmed": 4,
+       "added": [
+        "https://www.sec.gov/Archives/edgar/data/1318605/000156459023007379/tsla-8k_20230516.htm",
+        "https://www.sec.gov/Archives/edgar/data/1318605/000156459017012264/tsla-8k_20170609.htm",
+        "https://financefeeds.com/tesla-stock-annual-meeting-december-3-vote/",
+        "https://stocktwits.com/news-articles/markets/equity/cathie-wood-defends-tesla-chair-robyn-denholm-shareholder-vote-tsla-stock-worst-year-since-2022/cNP657RR9o3"
+       ],
+       "reforecast": false,
+       "before": 0.444,
+       "note": "No confirmed fact is material: the 2023 count for Denholm on Tesla's 8-K (73.93% on the claim's denominator) confirms the dossier's figure, and the rest is background (her 2017 result, market-wide retail turnout, ARK's support with under 0.1% of the shares). The evening figure stands. Not confirmed: her 2020 result (EDGAR full-text search returned HTTP 500)."
       }
+     },
+     "wording_check": {
+      "at": "2026-12-01T21:26:09+01:00",
+      "flagged_by": [
+       "openai",
+       "google",
+       "xai"
+      ],
+      "changed": true,
+      "was": "YES if Tesla's results (Form 8-K Item 5.07, or results announced at the meeting) show Denholm elected AND votes FOR ÷ (FOR + AGAINST + ABSTAIN) < 70.0% (broker non-votes excluded; this matches Tesla's \"majority of shares present\" standard, under which abstentions count against). NO if she gets 70.0% or more. If she is not elected, the claim is NO because the \"re-elected\" part fails. If the meeting is not held on 3 Dec (postponed or adjourned without the director vote), the claim is NO.",
+      "why": "Two real gaps: the criterion did not say whether the counts, and not only the vote, had to be published inside the event window (Tesla usually files the 8-K a day or more after the meeting), and it named two sources without saying which decides if they differ. It now says the vote must be held on 3 Dec, the 8-K's final counts decide, meeting figures are a fallback, and an election announced without counts is pending. The question forecast is unchanged, so the forecasters were not rerun."
      }
     }
    ],
@@ -3038,68 +3264,75 @@
      },
      "dossier": "data/dossiers/2026-12-04/cz-chamber38-3.md",
      "signals": "data/dossiers/2026-12-04/cz-chamber38-3.signals.md",
-     "probability": 0.56,
+     "probability": 0.68,
      "forecast": {
       "agents": [
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-01T19:06:06+01:00",
+        "at_blind": "2026-12-01T21:19:14+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "reason_blind": "Wider class: government bills' second readings on an approved agenda done at that meeting, current term 29/63 (0.46), 9th term 0.70; slip class cz-chamber-gov-bill-reading 0.615 slip (own 6/9). Moved up ~0.5 log-odds: item 1 of a short coalition-called extraordinary sitting with 4 speakers (36th sitting finished its single second reading in ~4 h, 13 Nov), but capped by opening 30-min agenda speeches (24 Nov: ~5 h), 14:30 interpellations and a possible late budget night on Wednesday.",
+        "reason_blind": "Slip class cz-chamber-gov-bill-reading: slips 0.615 (6/9 own), so held 0.385; wider class gov second readings dealt with at meeting 0.46 (n=63, current term). Hint class (n=2, 2/2 first items of coalition extraordinary sittings done) +~0.7 logit. Dated facts up: item 1 with 4 speakers, 36th finished in ~4h, all clubs voted 108-0 for CBAM in July. Down: 30-min opening speeches (24 Nov ~5h), 14:30 interpellations, late Wednesday budget, and added section's next-week extraordinary sittings reducing pressure to sit Thursday evening.",
         "searches": 0,
-        "at": "2026-12-01T19:09:51+01:00",
+        "at": "2026-12-01T21:20:36+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "reason": "Unchanged from step 1: 0.46 current-term class (slip 0.615) moved up for item 1 of a short coalition-called extraordinary sitting, held back by opening-speech obstruction, 14:30 interpellations and Wednesday budget spillover; no market. Our earlier figures: none in this case, so nothing to correct for.",
-        "p_blind": 0.59,
-        "p": 0.59,
-        "p_held": 0.6,
-        "p_if_held": 0.98,
+        "reason": "No markets or consensus; no earlier figures in this case (new case), so nothing to anchor against. Slip class held 0.385 and wider class 0.46 (n=63), raised by hint 2/2 and dated facts: item 1 with 4 speakers, 36th sitting's single second reading done in ~4h, CBAM backed 108-0 by all clubs in July. Held back by 30-min opening speeches, 14:30 interpellations, a possibly late Wednesday budget night, and next-week extraordinary sittings as a fallback.",
+        "p_blind": 0.62,
+        "p": 0.62,
+        "p_held": 0.64,
+        "p_if_held": 0.97,
         "base_rate": {
-         "class": "government bills' second readings completed at the meeting (current term)",
+         "class": "cz-chamber government bills' second readings on approved agenda dealt with at that meeting (current term)",
          "rate": 0.46,
          "n": 63,
-         "source": "pipeline/reference-data/cz-chamber.json agenda_items.government_bills_second_reading",
+         "source": "pipeline/reference-data/cz-chamber.json agenda_items.government_bills_second_reading (9th term 259/368=0.704)",
          "slip": {
           "class": "cz-chamber-gov-bill-reading",
           "rate": 0.615
          },
          "hint": {
-          "class": "first-listed bill items of coalition-called extraordinary sittings completed",
+          "class": "first-listed bill items of coalition-called extraordinary sittings completed at the sitting",
           "rate": 1,
           "n": 2
          }
-        }
+        },
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.59,
+          "p_blind": 0.59,
+          "at": "2026-12-01T19:09:51+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-01T19:08:00+01:00",
+        "at_blind": "2026-12-01T21:19:51+01:00",
         "inputs_blind": [
          "own-research",
          "dossier"
         ],
-        "reason_blind": "CBAM is item 1 of the coalition-called 38th sitting (Thu 09:00, 4 registered speakers) and the 36th extraordinary sitting closed its single second reading within ~4 h; but an opening sitting allows 30-min agenda speeches (24 Nov: ~5 h before first agenda vote), the 37th's oral interpellations are fixed at 14:30 and a late budget night precedes it. Wider class government second readings dealt with at the meeting 0.70 (9th term n=368) / 0.46 (current n=63); first-item status lifts it.",
-        "searches": 1,
-        "at": "2026-12-01T19:11:22+01:00",
+        "reason_blind": "Own research: 2026 opposition obstruction at sitting openings (8.5h agenda on 23 Jun); psp.cz unreachable; p_own 0.6. Dossier: CBAM is item 1, 4 speakers; the 36th extraordinary sitting finished its second reading ~4h after opening; coalition majority can sit evenings. CBAM passed first reading 108-0, all clubs in favour, so there is little reason to fight the item itself. Risks: 30-minute opening speeches (5h on 24 Nov), 14:30 interpellations, late budget Wednesday. Added section: extra sittings possible next week, so less pressure to finish Thursday. Slip 0.615.",
+        "searches": 3,
+        "at": "2026-12-01T21:20:49+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "reason": "CBAM is item 1 of the coalition-called 38th sitting with 4 registered speakers, and the 36th sitting closed its second reading in about 4 h; against that stand opening-speech obstruction (about 5 h on 24 Nov) and the 14:30 interpellations. No earlier figures in this case.",
-        "p_blind": 0.6,
-        "p": 0.6,
-        "p_own": 0.55,
-        "p_held": 0.65,
-        "p_if_held": 0.92,
+        "reason": "No market or consensus exists, and there are no earlier figures in this case (new case), so nothing shifts the blind estimate. CBAM is item 1 with 4 speakers and passed first reading 108-0 with every club in favour. The 36th extraordinary sitting finished a similar second reading about 4h after opening. Risks: opening-day obstruction of up to 5h, the 14:30 interpellations, a late budget night on Wednesday, and the option of extra sittings next week, which lowers the pressure to sit late on Thursday.",
+        "p_blind": 0.71,
+        "p": 0.71,
+        "p_own": 0.6,
         "base_rate": {
          "class": "government bills' second readings on an approved agenda dealt with at that meeting, 9th term",
          "rate": 0.704,
@@ -3110,29 +3343,38 @@
           "rate": 1,
           "n": 2
          }
-        }
+        },
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.6,
+          "p_blind": 0.6,
+          "at": "2026-12-01T19:11:22+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-01T19:06:36+01:00",
+        "at_blind": "2026-12-01T21:19:15+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "reason_blind": "Counter-case for NO is the stronger one: slip class 0.615 (6/9 own), a new sitting opens with 30-minute agenda speeches (24 Nov opening: ~5 h before the first agenda vote), the 37th has an 11:00 slot and 14:30 interpellations the same day, and a late or unfinished budget night on Wed can eat Thursday. For YES: item is first with 4 speakers, the 36th extraordinary sitting closed its second reading 4 h after opening, the opposition has no stated quarrel with CBAM and the coalition can sit into the evening as on 26 Nov.",
+        "reason_blind": "Slip class rate 0.615; current-term second readings dealt with 29/63. Case for NO: new sitting opens with 30-minute priority speeches (24 Nov: ~5 h before first vote), opposition blocking all week, 37th's own Thursday items at 11:00 and interpellations 14:30, budget night Wednesday, and Okamura's 30 Nov remark that extra sittings next week are ready, weakening the need for a Thursday evening. For YES: item 1, 4 speakers, 108-0 first reading, 36th precedent done in 4 h, coalition majority on hours.",
         "searches": 0,
-        "at": "2026-12-01T19:12:29+01:00",
+        "at": "2026-12-01T21:20:57+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "reason": "Signals add nothing (no markets); slip class 0.615 and opening-speech obstruction on a day shared with the 37th sitting weigh against first place on the agenda and the 36th-sitting precedent. No earlier figures in this case to lean on.",
-        "p_blind": 0.4,
-        "p": 0.4,
-        "p_held": 0.42,
-        "p_if_held": 0.95,
+        "reason": "No market or consensus, and no earlier figures in this case (new case), so nothing moves me from the blind estimate. Slip class 0.615; current-term second readings dealt with 29/63. NO case: 30-minute priority speeches at a new sitting's opening (24 Nov: ~5 h), opposition blocking all week, 37th's Thursday items and 14:30 interpellations, budget night Wednesday, extra sittings next week available. YES case: item 1, 4 speakers, 108-0 first reading, 36th precedent done in 4 h, coalition majority on hours.",
+        "p_blind": 0.54,
+        "p": 0.54,
+        "p_held": 0.64,
+        "p_if_held": 0.85,
         "base_rate": {
          "class": "government bill second readings on an approved agenda dealt with at that meeting, current term",
          "rate": 0.46,
@@ -3143,47 +3385,62 @@
           "rate": 1,
           "n": 2
          }
-        }
+        },
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.4,
+          "p_blind": 0.4,
+          "at": "2026-12-01T19:12:29+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
         "searches": 0,
-        "at": "2026-12-01T19:06:17+01:00",
+        "at": "2026-12-01T21:19:21+01:00",
         "inputs": [
          "dossier",
          "signals",
          "reference-data"
         ],
         "blind": "none (anchor works from the signals)",
-        "reason": "Started at the cz-chamber-gov-bill-reading slip class (0.615; own 6/9); item 1 with 4 speakers and a coalition-called extraordinary sitting (36th finished its second reading in about 4 h) argue up, while 30-minute opening speeches (5 h on 24 Nov), the 14:30 interpellations and a possible budget spill-over from Wednesday argue down, so these roughly cancel. No earlier figures in this case.",
+        "reason": "Item 1 of a short coalition-called sitting; 36th precedent finished its single second reading by 13:17, CBAM passed first reading 108-0 so little substantive opposition. Main risk is opposition 30-minute opening speeches pushing agenda approval toward the 14:30 interpellations; Okamura's planned extra sittings next week make an evening push less necessary. No earlier figures in this case to weigh.",
         "anchor": {
-         "kind": "base-rate",
-         "detail": "slip.mjs cz-chamber-gov-bill-reading rate 0.615 (6/9); hint: first items of coalition-called extraordinary sittings 2/2"
+         "kind": "model",
+         "detail": "No market in signals. Two-path timing model: P(38th agenda approved by ~13:30, given opening-speech precedents 36th: 2h12m, 37th: ~5h) 0.65 x P(item 1, 4 speakers, cross-party-supported CBAM bill, closed before 14:30 interpellations) 0.88 = 0.57; plus 0.35 x P(Chamber returns to 38th after interpellations and finishes by 23:59) 0.30 = 0.105; total ~0.68, trimmed for reorder/budget-spillover risk. Cross-check: wider class completion 0.46-0.70 (slip class rate 0.615 slips), small item-1 class 2/2."
         },
-        "p": 0.6,
-        "p_held": 0.62,
-        "p_if_held": 0.97
+        "p": 0.66,
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.6,
+          "at": "2026-12-01T19:06:17+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-01T19:08:00+01:00",
+        "at_blind": "2026-12-01T21:19:35+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "reason_blind": "Class cz-chamber-gov-bill-reading slips 0.615 (6/9, prior 0.60), so held about 0.39; an extraordinary sitting on the same day as the budget endgame and an opposition-contested agenda add risk, no dated fact found to move it.",
+        "reason_blind": "Slip class cz-chamber-gov-bill-reading: 6/9 slipped (rate 0.615), so about 0.39 baseline for on-time completion. Print 114 had first reading 14 Jul, both committees recommended approval in Sept; no sign of contested content, and it is item 1 of the order, which helps. Could not reach psp.cz or find reporting on the 38th sitting's agenda or opposition obstruction. Small uplift for item-1 position and committee support.",
         "searches": 1,
-        "at": "2026-12-01T19:13:52+01:00",
+        "at": "2026-12-01T21:21:04+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "reason": "No new information beyond the class (cz-chamber-gov-bill-reading slips 6/9) and the budget endgame crowding Thursday; no earlier figures in this case.",
-        "p_blind": 0.38,
-        "p": 0.36,
+        "reason": "Slip class cz-chamber-gov-bill-reading 6/9 slipped (0.615), baseline about 0.39 on time; item 1 of the order and committee approval in Sept lift it somewhat. Signals file and case record add nothing: no markets, no earlier figures in this case, so no adjustment from them.",
+        "p_blind": 0.45,
+        "p": 0.45,
         "base_rate": {
          "class": "cz-chamber-gov-bill-reading",
          "rate": 0.385,
@@ -3194,7 +3451,16 @@
           "rate": 0.385,
           "n": 9
          }
-        }
+        },
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.36,
+          "p_blind": 0.38,
+          "at": "2026-12-01T19:13:52+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        }
       ],
       "market": null,
@@ -3208,14 +3474,23 @@
       },
       "dossier": "data/dossiers/2026-12-04/cz-chamber38-3.md",
       "signals": "data/dossiers/2026-12-04/cz-chamber38-3.signals.md",
-      "missing": [],
+      "missing": [
+       {
+        "step": "evening check: print history of print 114 and the speakers registered for item 1",
+        "why": "psp.cz reset every connection during the evening check (curl error 35, also public.psp.cz), so the vendors' leads resting on it (a new amendment by Eva Fialová filed on 1 Dec at 16:52; the October amendments; two registered speakers where our snapshot has four) could not be confirmed and were not added. iROZHLAS returned HTTP 403 and no other outlet carried its statement that the opposition clubs can take successive two-hour recesses."
+       }
+      ],
       "base_rate": {
-       "class": "government-bill second readings completed at their meeting, current term",
+       "class": "cz-chamber government bills' second readings on approved agenda dealt with at that meeting (current term)",
        "rate": 0.46,
        "n": 63,
-       "source": "pipeline/reference-data/cz-chamber.json (via dossier)",
+       "source": "pipeline/reference-data/cz-chamber.json agenda_items.government_bills_second_reading (9th term 259/368=0.704)",
+       "slip": {
+        "class": "cz-chamber-gov-bill-reading",
+        "rate": 0.615
+       },
        "hint": {
-        "class": "first-listed bill items of coalition-called extraordinary sittings completed",
+        "class": "first-listed bill items of coalition-called extraordinary sittings completed at the sitting",
         "rate": 1,
         "n": 2
        }
@@ -3240,17 +3515,18 @@
        },
        "version": "2026-12-01"
       },
-      "combined": 0.51,
-      "calibrated": 0.564,
-      "spread": 0.24,
+      "combined": 0.599,
+      "calibrated": 0.68,
+      "spread": 0.26,
       "disagreement": {
        "cause": "genuine",
-       "note": "Same facts, different weight on the opening-speech risk and Thursday's crowded schedule; the research step found no decisive fact (opposition leaders used their priority right on 1 Dec but the agenda fight took only about two hours)."
+       "note": "Same facts, different weight on how long the opening of the 38th sitting will take and on Thursday's crowded schedule; the outsider, who by design works without the dossier, stays near the slip-class rate. A second research step during the evening check (20:27Z) again found no decisive fact: no opposition or coalition statement about Thursday's sitting, and the lead about successive two-hour recesses could not be confirmed."
       },
       "decomposition": {
-       "p_held": 0.51,
-       "p_if_held": 1,
-       "p_if_not_held": 0
+       "p_held": 0.7,
+       "p_if_held": 0.97,
+       "p_if_not_held": 0,
+       "note": "The base-rate and adversarial forecasters gave p_held 0.64 (geometric mean); the calibration map lifts the published figure to 0.68, above that, so p_held is scaled up with it and p_if_held is set at the base-rate forecaster's 0.97."
       },
       "research": {
        "at": "2026-12-01T18:18:00Z",
@@ -3260,7 +3536,24 @@
         "https://www.ceskenoviny.cz/zpravy/trestnost-pridani-omamne-latky-do-napoje-je-ve-snemovne-pred-zaverem-schvalovani/2909018",
         "https://www.ceskenoviny.cz/zpravy/pred-zaverecnym-hlasovanim-o-rozpoctu-projedna-snemovna-prispevek-duchodcum/2909226",
         "https://www.ceskenoviny.cz/zpravy/snemovna-ve-ctvrtek-projedna-na-mimoradne-schuzi-16-novel-z-prava-eu/2907572"
-       ]
+       ],
+       "evening_check": {
+        "at": "2026-12-01T20:25:30Z",
+        "question": "Which dated fact would settle how long the opening of the 38th extraordinary sitting (Thu 3 Dec 2026) takes before item 1 (CBAM print 114, second reading) can be closed?",
+        "finding": "No opposition or coalition statement specifically about Thursday's 38th sitting was found; the iROZHLAS 'ten hours of recesses' piece was not found in any mirror. Pages read show: the coalition has already voted down opposition club recess requests (23 Oct, requests totalling over eight hours) and Malá said on 27 Nov the coalition will 'certainly' vote on recesses, which caps the recess route. ODS's Benda said on 27 Nov the Chamber will not work normally until the ČT/ČRo fee bill is withdrawn. On 1 Dec the agenda fight took about two hours; Malá hinted at a deal to avoid night sittings if there is no obstruction; Kupka proposed taking the budget at the start of Wednesday.",
+        "decisive": false,
+        "sources": [
+         "https://www.ceskenoviny.cz/",
+         "https://www.ceskenoviny.cz/zpravy/trestnost-pridani-omamne-latky-do-napoje-je-ve-snemovne-pred-zaverem-schvalovani/2909018",
+         "https://denikn.cz/minuta/",
+         "https://denikn.cz/minuta/2271755",
+         "https://www.ceskenoviny.cz/zpravy/mala-vinila-snemovni-opozici-z-neustalych-obstrukci-opozice-se-ohradila/2907416",
+         "https://cnn.iprima.cz/totalni-chaos-krik-a-bouchani-do-lavic-ve-snemovne-koalice-zablokovala-opozici-pauzy-schuze-525280",
+         "https://www.ceskenoviny.cz/zpravy/snemovna-prerusila-debatu-o-rozpoctu-opozice-si-vyzadala-prestavky/2890454",
+         "https://www.echo24.cz/a/HHhBS/zpravy-domov-okamura-snemovna-parlament-spd-sankce-eu-smernice-legislativa-novely-obstrukce-koalice-opozice-brusel",
+         "WebSearch x4: iROZHLAS headline; opposition recesses/obstruction Thursday; 16 EU bills + recesses; opposition not blocking EU directives"
+        ]
+       }
       },
       "shadow": {
        "external": [
@@ -3305,11 +3598,38 @@
          "trace": "data/dossiers/2026-12-04/cz-chamber38-3.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-01T21:26:09+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 16,
+       "leads_distinct": 17,
+       "already_in_dossier": 4,
+       "facts_confirmed": 4,
+       "added": [
+        "https://www.ceskenoviny.cz/zpravy/2908616",
+        "https://parlametr.cz/hlasovani/88269",
+        "https://world-parliament.org/initiative/16202/114-3-usneseni-rv-k-tisku-114-0",
+        "https://denikn.cz/minuta/2275662/"
+       ],
+       "reforecast": true,
+       "before": 0.51,
+       "after": 0.599,
+       "material": [
+        "ČTK, 30 Nov 12:24: Speaker Okamura says the coalition is considering up to two extraordinary sittings next week, depending on how this week's plenary goes.",
+        "Confirmed but judged not material: the first-reading vote of 14 Jul 2026 was 108 for, 0 against, with all eight clubs voting for (ParlaMetr); several forecasters nevertheless cite it as a reason that the bill itself is not contested."
+       ],
+       "published_before": 0.56,
+       "published_after": 0.68
       }
      }
     }
    ],
-   "rationale": "Five forecasters 0.36–0.60, geometric mean 0.51, calibrated 0.564 → 56%. Government-bill second readings finished at their meeting about half the time this term, but this one is item 1 of a short coalition-called sitting; opening-speech obstruction and the 14:30 interpellations are the risk. Evidence is mixed (forecasters 36–60%)."
+   "rationale": "Rerun after the evening check. Five forecasters 0.45–0.71, geometric mean 0.599, calibrated 0.68 → 68%. Item 1 of a short coalition-called sitting with four speakers, and the bill went to committee in July by 108 votes to none; against that stand opening-speech obstruction, the 14:30 interpellations and, new tonight, the Speaker's plan for extra sittings next week, which gives the coalition a fallback. Evidence is mixed (forecasters 45–71%)."
   },
   {
    "id": "ry-results",
@@ -3364,64 +3684,77 @@
      },
      "dossier": "data/dossiers/2026-12-04/ry-3.md",
      "signals": "data/dossiers/2026-12-04/ry-3.signals.md",
-     "probability": 0.87,
+     "probability": 0.9,
      "forecast": {
       "agents": [
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-01T19:06:07+01:00",
+        "at_blind": "2026-12-01T21:19:12+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "reason_blind": "Our own class company-results-beat-threshold is 11/13 (0.85) for consensus-based thresholds. Here the threshold is about C$0.10 below a derived consensus of C$4.15, and RBC beat in 7 of 8 quarters (mean +6.7%, C$ surprises +0.12 to +0.32). On the other side, the C$ consensus is not sourced directly and could be as low as C$3.95, and Q3 had a record capital-markets quarter that Q4 may not repeat. A normal centred on consensus with sd 0.23 gives 0.67; adding the beat bias lifts it to about 0.8. Slip: company-event 0.004.",
+        "reason_blind": "Class company-results-beat-threshold 11/13 (85%) at consensus thresholds; here threshold C$4.05 sits C$0.09 below the now directly sourced C$4.14 consensus (added section, Stocktrades 30 Nov), easier than class. RBC hint: beat 7/8, C$ LSEG beats +0.12 to +0.32. Normal model at consensus gives 0.67, with beat bias ~0.81+. Offsets: Q4 seasonal dip (already in consensus), expected PCL growth, possible restructuring charge (may not be adjusted out), capital-markets slowdown. Slip 0.004.",
         "searches": 0,
-        "at": "2026-12-01T19:10:19+01:00",
+        "at": "2026-12-01T21:21:40+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "reason": "Signals change nothing: no EPS market. The Q3 whisper ran above consensus and the actual beat both. I keep 0.8 from the own class (11/13) and RBC's 7 of 8 beats, with the threshold about C$0.10 below a derived consensus. Our earlier figures: none, new case.",
-        "p_blind": 0.8,
-        "p": 0.8,
+        "reason": "Class company-results-beat-threshold 85% (n=13) at consensus thresholds; C$4.05 is C$0.09 below the sourced C$4.14 consensus, and RBC beat 7 of 8 quarters by C$0.12-0.32. Offsets: expected PCL growth, possible restructuring charge, capital-markets slowdown. No matching market; Q3 whisper above consensus fits beat pattern. Our earlier figures: none, new case, so nothing to anchor to. Slip 0.004.",
+        "p_blind": 0.86,
+        "p": 0.86,
         "p_held": 0.996,
-        "p_if_held": 0.8,
+        "p_if_held": 0.865,
         "base_rate": {
-         "class": "company-results-beat-threshold (own record)",
+         "class": "company-results-beat-threshold",
          "rate": 0.85,
          "n": 13,
-         "source": "pipeline/reference-classes.json",
+         "source": "pipeline/reference-classes.json via dossier (own record 11/2)",
+         "slip": {
+          "class": "company-event",
+          "rate": 0.004
+         },
          "hint": {
-          "class": "RBC adjusted EPS above consensus, last 8 quarters (US$ basis)",
+          "class": "RBC adjusted EPS above consensus, last 8 quarters (Earnings Whispers US$)",
           "rate": 0.875,
           "n": 8
          }
-        }
+        },
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.8,
+          "p_blind": 0.8,
+          "at": "2026-12-01T19:10:19+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-01T19:07:00+01:00",
+        "at_blind": "2026-12-01T21:19:36+01:00",
         "inputs_blind": [
          "own-research",
          "dossier"
         ],
-        "reason_blind": "Analysts' average adjusted EPS C$4.14 (stocktrades, as of 26 Nov), so C$4.05 is ~0.45 typical surprises (C$0.20) below consensus; RBC beat 7 of last 8 quarters by mean +6.7%; risk from rising PCLs and possible restructuring/severance costs (BofA flags layoffs at RBC) if not adjusted out.",
-        "searches": 2,
-        "at": "2026-12-01T19:11:48+01:00",
+        "reason_blind": "Own research: Q3 adj EPS C$4.28 (beat ~C$4.08), date confirmed 3 Dec 06:00 ET; claim file gives consensus ~C$4.14, so threshold sits ~2% below. RBC beat 7 of 8 quarters (mean +6.7%). Added section confirms C$ consensus 4.14 (removes C$3.95 risk) but flags Q4-below-Q3 seasonality, slower capital markets, rising PCLs at RBC and possible restructuring costs that may not be adjusted out. Slip ~0.4%. Net ~0.81.",
+        "searches": 3,
+        "at": "2026-12-01T21:21:48+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "reason": "Analysts' average C$4.14 puts C$4.05 about half a typical surprise below consensus, and RBC beat in 7 of 8 quarters; PCL and restructuring risk remain; no matching market; 'Our earlier figures': none (new case).",
-        "p_blind": 0.82,
-        "p": 0.82,
-        "p_own": 0.82,
-        "p_held": 0.998,
-        "p_if_held": 0.82,
+        "reason": "No matching market; EW US$2.94 consensus is consistent with C$4.14 (Stocktrades), threshold ~2% below. RBC beat 7 of 8 quarters by a mean +6.7% and the Q3 whisper ran above consensus. Downside risks: Q4 seasonality, softer capital markets, rising PCLs at RBC and possible restructuring costs left in adjusted EPS. Slip ~0.4%. No earlier figures in this case (new case), so nothing to reconcile. Blind estimate kept.",
+        "p_blind": 0.81,
+        "p": 0.81,
+        "p_own": 0.84,
+        "p_held": 0.996,
+        "p_if_held": 0.81,
         "base_rate": {
          "class": "company-results-beat-threshold (own record)",
          "rate": 0.85,
@@ -3432,29 +3765,38 @@
           "rate": 0.875,
           "n": 8
          }
-        }
+        },
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.82,
+          "p_blind": 0.82,
+          "at": "2026-12-01T19:11:48+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-01T19:06:28+01:00",
+        "at_blind": "2026-12-01T21:19:18+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "reason_blind": "Case against: the C$ consensus is only derived (C.95-4.15; the Q3 actual US$/C$ ratio gives about C.10), Q3's C.28 rested on a record capital-markets quarter, the shares have drifted -9.2% since 27 Aug and Q4 carries year-end items and credit provisions. Still RBC beat in 7 of 8 quarters (mean +6.7%) and the threshold sits about C/bin/bash.05-0.10 below the likely consensus, own class 11/13.",
+        "reason_blind": "Added section confirms C$ consensus 4.14 (26 Nov), so threshold is 0.09 (2%) below it; removes the 3.95 reading. RBC beat 7 of 8, C$ surprises +0.12 to +0.32. Case for NO: Q4 below Q3 at 15/24 bank reports, Reuters 1 Dec expects slower capital markets and higher PCLs at RBC, possible restructuring/severance costs not excluded from adjusted EPS, year-end comp; a miss of 2%+ happens roughly one time in five. Slip 0.02 class, date confirmed.",
         "searches": 0,
-        "at": "2026-12-01T19:12:59+01:00",
+        "at": "2026-12-01T21:22:00+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "reason": "No matching market; only the US$2.94 consensus again (the Q3 whisper of 3.01 was also beaten at 3.07), so the blind figure stands: threshold C$0.05-0.10 under a derived consensus, 7/8 beat record, against an unsourced C$ consensus and a -9.2% share drift; no earlier figures of ours in this case (new case).",
-        "p_blind": 0.7,
-        "p": 0.7,
-        "p_held": 0.995,
-        "p_if_held": 0.7,
+        "reason": "No matching market and no earlier figures in this case (new case), so nothing to update on; blind estimate stands. C$ consensus 4.14 puts the threshold 2% below it; RBC beat 7 of 8 with C$ surprises +0.12 to +0.32. Case for NO: Q4 below Q3 at 15/24 bank reports, slower capital markets and higher PCLs expected at RBC, possible severance costs inside adjusted EPS, year-end items. Date confirmed; slip class 0.02.",
+        "p_blind": 0.76,
+        "p": 0.76,
+        "p_held": 0.99,
+        "p_if_held": 0.77,
         "base_rate": {
          "class": "company-results-beat-threshold (own record, consensus-based thresholds)",
          "rate": 0.85,
@@ -3465,53 +3807,79 @@
           "rate": 0.875,
           "n": 8
          }
-        }
+        },
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.7,
+          "p_blind": 0.7,
+          "at": "2026-12-01T19:12:59+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
         "searches": 0,
-        "at": "2026-12-01T19:06:17+01:00",
+        "at": "2026-12-01T21:19:12+01:00",
         "inputs": [
          "dossier",
          "signals",
          "reference-data"
         ],
         "blind": "none (anchor works from the signals)",
-        "reason": "The model centred at the derived consensus C$4.15 with sd 0.20 gives 0.69. Centred at consensus plus RBC's typical beat (+0.15, 7/8 beats) with sd 0.25 it gives 0.84. We blend to 0.76 because the C$ consensus itself is uncertain (3.95-4.15 depending on the FX ratio used). No earlier figures in this case.",
+        "reason": "Sourced consensus C$4.14 sits C$0.09 above threshold; RBC beats persistently (+0.21 mean C$ surprise), so I shrink that bias by roughly three-quarters rather than take it all. Partial offsets: expected slower capital markets, rising PCLs and possible restructuring charges (may not be excluded from adjusted EPS), though consensus already partly reflects a Q4 dip below Q3. Release date confirmed; slip negligible. Our earlier figures in this case: none, new case.",
         "anchor": {
          "kind": "model",
-         "detail": "models.mjs release 4.15 4.05 0.2 = 0.69; release 4.30 4.05 0.25 = 0.84"
+         "detail": "No liquid market matches (only Kalshi mention markets). Release-surprise model: sourced C$ consensus 4.14 (Stocktrades, analysts' avg 26 Nov), threshold 4.05, sd 0.20 -> P=0.674 (models.mjs release 4.14 4.05 0.2). Adjusted for RBC beat bias (C$ surprises +0.32/+0.12/+0.20, 7 of 8 US$ beats) by shifting centre about +0.05 to 4.19 with sd 0.22 -> 0.738; minus slip 0.004 (company-event 0/40)."
         },
-        "p": 0.76,
+        "p": 0.73,
         "p_held": 0.996,
-        "p_if_held": 0.76
+        "p_if_held": 0.735,
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.76,
+          "at": "2026-12-01T19:06:17+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-01T19:08:00+01:00",
+        "at_blind": "2026-12-01T21:19:20+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "reason_blind": "RBC Q3 2026 adjusted diluted EPS was C$4.28 (+11% YoY, +10% QoQ, beat consensus); Q4 threshold 4.05 is about 5% below Q3 level, a drop that would need a large trading or provisioning hit; company-event slip 0/40.",
-        "searches": 2,
-        "at": "2026-12-01T19:14:21+01:00",
+        "reason_blind": "Consensus about C$4.14 (per claim file), threshold 2% below. Big six all beat estimates last quarter; RBC typically beats by 2-5%. Risks: restructuring charge or higher provisions/rate-assumption changes, trading slowdown, and small release-date slip risk (company-event, low). Reporting scheduled 3 Dec per claim.",
+        "searches": 1,
+        "at": "2026-12-01T21:22:08+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "reason": "Consensus US$2.94 converts to about C$4.10 (Q3 US$3.07 = C$4.28), so 4.05 sits just below consensus, and RBC beat Q3 by ~6% (US$3.07 vs 2.89); no earlier RBC figures in the ledger.",
-        "p_blind": 0.93,
-        "p": 0.8,
+        "reason": "No market on EPS threshold. US$2.94 consensus is consistent with about C$4.1; threshold roughly 2% below consensus, RBC beat in Q3 (3.07 vs 2.89 US) and all big six beat last quarter. Risks: restructuring or provision charges, trading slowdown, small date-slip risk. No earlier figures in this case (new case), so nothing to adjust from.",
+        "p_blind": 0.87,
+        "p": 0.87,
         "base_rate": {
          "class": "company-event held",
          "rate": 0.996,
          "n": 40,
          "source": "slip.mjs"
-        }
+        },
+        "rounds": [
+         {
+          "stage": "evening desk",
+          "p": 0.8,
+          "p_blind": 0.93,
+          "at": "2026-12-01T19:14:21+01:00",
+          "reason": "evening desk, before the evening check added the facts confirmed from the vendors' leads"
+         }
+        ]
        }
       ],
       "market": null,
@@ -3525,14 +3893,23 @@
       },
       "dossier": "data/dossiers/2026-12-04/ry-3.md",
       "signals": "data/dossiers/2026-12-04/ry-3.signals.md",
-      "missing": [],
+      "missing": [
+       {
+        "step": "evening check: leads not confirmed",
+        "why": "RBC's own PDFs cannot be read with scripts/read.mjs (the fiscal 2024 third-to-fourth-quarter fall and a provisions lead), and the LSEG consensus attributed to BNN Bloomberg is not in that page's readable text; these leads were dropped."
+       }
+      ],
       "base_rate": {
-       "class": "company results beating a threshold set below consensus (our own record)",
+       "class": "company-results-beat-threshold",
        "rate": 0.85,
        "n": 13,
-       "source": "pipeline/reference-classes.json company-results-beat-threshold",
+       "source": "pipeline/reference-classes.json via dossier (own record 11/2)",
+       "slip": {
+        "class": "company-event",
+        "rate": 0.004
+       },
        "hint": {
-        "class": "RBC quarters beating consensus",
+        "class": "RBC adjusted EPS above consensus, last 8 quarters (Earnings Whispers US$)",
         "rate": 0.875,
         "n": 8
        }
@@ -3557,13 +3934,13 @@
        },
        "version": "2026-12-01"
       },
-      "combined": 0.779,
-      "calibrated": 0.872,
-      "spread": 0.12,
+      "combined": 0.812,
+      "calibrated": 0.9,
+      "spread": 0.14,
       "disagreement": null,
       "decomposition": {
-       "p_held": 0.996,
-       "p_if_held": 0.874,
+       "p_held": 0.993,
+       "p_if_held": 0.906,
        "p_if_not_held": 0
       },
       "shadow": {
@@ -3609,11 +3986,38 @@
          "trace": "data/dossiers/2026-12-04/ry-3.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-01T21:26:09+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 15,
+       "leads_distinct": 12,
+       "already_in_dossier": 4,
+       "facts_confirmed": 5,
+       "added": [
+        "https://www.stocktrades.ca/canadian-bank-earnings-preview-q4-2026/",
+        "https://www.sec.gov/Archives/edgar/data/1000275/000119312526073265/d52068dex991.htm",
+        "https://www.bnnbloomberg.ca/investing/2026/12/01/canadas-big-banks-expected-to-wrap-year-on-soft-note-amid-trade-uncertainty-rate-challenges/",
+        "https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130a-eng.htm"
+       ],
+       "reforecast": true,
+       "before": 0.779,
+       "after": 0.812,
+       "material": [
+        "Stocktrades.ca, 30 Nov: analysts' average for RBC's Q4 2026 EPS is C$4.14 (as of 26 Nov); the dossier had the C$ consensus only as a derived range."
+       ],
+       "published_before": 0.87,
+       "published_after": 0.9,
+       "note": "One confirmed lead was dropped because the page carries no publication date: Yahoo Finance's live analyst-estimates page for RY (read 2026-12-01T20:13:50Z). It was not added to the dossier and not given to the forecasters."
       }
      }
     }
    ],
-   "rationale": "Five forecasters 0.70–0.82, geometric mean 0.779, calibrated 0.872 → 87%. Consensus about C$4.14 against a C$4.05 threshold, and seven beats in eight quarters; the C$ consensus is thinly sourced. Main risk: provisions or restructuring charges left in adjusted EPS."
+   "rationale": "Rerun after the evening check. Five forecasters 0.73–0.87, geometric mean 0.812, calibrated 0.9 → 90%. A directly sourced consensus of C$4.14 against a C$4.05 threshold, and seven beats in eight quarters. Main risk: provisions or restructuring charges left in adjusted EPS, and a softer quarter for capital markets."
   },
   {
    "id": "us-ism",
@@ -4498,5 +4902,22 @@
    }
   ],
   "failed": []
+ },
+ "evening_check": {
+  "at": "2026-12-01T21:26:09+01:00",
+  "started_at": "2026-12-01T21:10:00+01:00",
+  "claims": 6,
+  "reran": [
+   "cz-chamber38-3",
+   "eu-jha-3",
+   "ry-3",
+   "gulf-ukmto-3"
+  ],
+  "wording": [
+   "huang-oath-3",
+   "tsla-3"
+  ],
+  "agents": 27,
+  "note": "Fact agents on claude-opus-5-5 (one per claim); 20 forecasters (base-rate, evidence and anchor on claude-opus-5-5, adversarial on claude-fable-5-2, outsider on claude-sonnet-5-5), blind estimate written to a file before the signals were shown; one disagreement research agent for cz-chamber38-3. No vendor figure was shown to any agent."
  }
 }

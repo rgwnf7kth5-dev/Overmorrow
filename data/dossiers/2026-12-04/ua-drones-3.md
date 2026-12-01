@@ -91,3 +91,7 @@ Same question asked before (ua-drones, matched by claim id: check that the earli
 
 ## Unreachable
 - None tonight.
+
+## Added after the vendors' search (evening of 2026-12-01)
+Leads named by other vendors' models in their own search; each fact below was confirmed by our own agent on the page cited. Leads that could not be confirmed on a page, undated pages, forecasts, prices and opinions were dropped. Facts judged material to the claim are marked.
+- On the evening of 30 November 2026 President Zelensky said Ukrainian intelligence had clear information that Russia was preparing new strikes, which 'may come as early as the coming nights'; RBC-Ukraine headlined it as a warning of a massive strike in the coming nights. He also complained that Patriot systems were running out of missiles. — https://www.rbc.ua/rus/news/zelenskiy-poperediv-masovaniy-udar-rf-nayblizhchimi-1796070114.html (published 2026-11-30T22:22:22+02:00 (page metadata, published field), read 2026-12-01T20:13:28Z): "'У нас є чітка інформація розвідки про підготовку росіянами нових ударів. На жаль, вони можуть бути вже найближчими ночами', - каже він." **Note against the dossier above:** Qualifies the dossier's wording ('further strikes on bridges and logistics'): RBC reports the warning as of strikes possibly 'in the coming nights', with no specific targets in this report.
