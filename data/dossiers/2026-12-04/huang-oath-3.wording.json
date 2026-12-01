@@ -1,0 +1,32 @@
+{
+ "claim": "Jensen Huang testifies in person and under oath (sworn in by the chair) at the US Senate Banking Committee's public hearing \"Protecting America's AI Advantage: Oversight of U.S. Export Controls\" on Thursday 3 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-01T19:17:57Z",
+   "ambiguous": true,
+   "scenario": "If the webcast shows Huang testifying in person after a committee clerk administers the oath, one reader could resolve YES because the criterion does not specify who administers it, while another could resolve NO because the claim expressly says he is sworn in by the chair.",
+   "yes_requires": "Jensen Huang must appear in person in Dirksen 106 at the named U.S. Senate Banking Committee hearing and take an oath or affirmation before testifying, all within the stated December 3, 2026 window (Eastern Standard Time). The claim also specifies that the chair swears him in.",
+   "decided_by": "The committee webcast or transcript, or two reputable outlets reporting that Huang was sworn in or testified under oath. A remote-only appearance, unsworn testimony, nonappearance, or a hearing that d"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-01T19:18:03Z",
+   "ambiguous": true,
+   "scenario": "The hearing is relocated at the last minute to a different room (e.g., an overflow room like Hart 216 instead of Dirksen 106), or the ranking member/acting chair administers the oath instead of the official committee chair, causing conflict between the specific wording of the claim and the criterion.",
+   "yes_requires": "Jensen Huang must physically appear in Dirksen 106 on December 3, 2026, take an oath or affirmation (sworn in by the chair), and testify at the Senate Banking Committee hearing.",
+   "decided_by": "The Senate Banking Committee webcast or transcript, or reports from two reputable news outlets."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-01T19:19:36Z",
+   "ambiguous": true,
+   "scenario": "The webcast shows Huang testifying in Dirksen 106 with no oath or affirmation administered, while two reputable outlets still report he was under oath. One reader treats the outlet path as enough for YES; the other applies the explicit NO for testifying without being sworn and treats the webcast as controlling, since the criterion gives no conflict rule.",
+   "yes_requires": "Jensen Huang appears in person in Dirksen 106 on 3 December 2026 within the America/New_York window and takes an oath or affirmation before testifying, as shown by the committee webcast or transcript or by two reputable outlets reporting he was sworn in or under oath.",
+   "decided_by": "The Senate Banking Committee webcast or transcript, or alternatively two reputable outlets reporting that he was sworn in or under oath."
+  }
+ ]
+}

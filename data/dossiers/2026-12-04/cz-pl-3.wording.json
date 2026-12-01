@@ -1,0 +1,32 @@
+{
+ "claim": "At the Czech–Polish intergovernmental consultations in Warsaw on Thursday 3 December 2026, the two governments (or their ministers) sign at least one written document — an agreement, memorandum, joint declaration or action plan — by 23:59 Warsaw time.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-01T19:19:18Z",
+   "ambiguous": true,
+   "scenario": "The consultations take place as scheduled, and a listed source reports that Czech and Polish ministers signed a bilateral memorandum at a separate, unrelated ceremony that day. One reader could count it because the criterion specifies the date and signatories but does not expressly require a link to the consultations. Another could exclude it because the claim says the signing must occur 'at' the consultations.",
+   "yes_requires": "The consultations must take place in Warsaw on 3 December 2026. During the stated Warsaw-time window, the two prime ministers or ministerial representatives (ministers or deputy ministers) from both governments must sign at least one qualifying Czech–Polish bilateral document. A joint statement published without signatures also counts if a qualifying source reports that both prime ministers adopte",
+   "decided_by": "Reporting from vlada.gov.cz, gov.pl, a Czech or Polish ministry, ČTK, ČT24, PAP, or TVP."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-01T19:19:24Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "On 3 December 2026 (00:00–23:59 Europe/Warsaw), the prime ministers, ministers, or deputy ministers of the Czech Republic and Poland must sign at least one written bilateral document (or adopt a joint statement via both PMs) during the intergovernmental consultations.",
+   "decided_by": "Reports from vlada.gov.cz, gov.pl, a Czech or Polish ministry, ČTK, ČT24, PAP, or TVP."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-01T19:20:18Z",
+   "ambiguous": true,
+   "scenario": "Listed sources agree a joint text was issued that day but disagree or use near-synonyms: one says the PMs 'approved' or 'agreed' it, or that secretaries of state signed, while another never says it was signed or adopted by both prime ministers, so one reader counts YES and the other NO.",
+   "yes_requires": "On 3 Dec 2026 from 00:00 through 23:59 Europe/Warsaw, the Czech–Polish intergovernmental consultations take place and at least one written bilateral Czech–Polish (or government/ministry) document—treaty, agreement, memorandum, joint declaration/statement, action plan, protocol, or letter of intent—is signed by both prime ministers or by ministers/deputy ministers of both governments, as reported b",
+   "decided_by": "Reports from vlada.gov.cz, gov.pl, a Czech or Polish ministry, ČTK, ČT24, PAP, or TVP, with no ranking if those sources differ."
+  }
+ ]
+}

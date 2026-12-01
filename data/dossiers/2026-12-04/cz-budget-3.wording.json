@@ -1,0 +1,32 @@
+{
+ "claim": "The Chamber of Deputies approves the government's 2027 state budget bill (print 324) in its third reading by 23:59 on Thursday 3 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-01T19:17:50Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Czech Chamber of Deputies must hold and pass the final third-reading vote on the government's 2027 state budget bill (print 324) as a whole between 06:00 on 2 December and 23:59 on 3 December 2026, Prague time. A later report counts if the vote itself took place within that window.",
+   "decided_by": "The Chamber's final vote, as documented by the psp.cz voting or stenographic record or reported by ČTK, ČT24, or another major Czech outlet."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-01T19:17:51Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Czech Chamber of Deputies must hold and pass the final third-reading vote on the 2027 state budget bill (print 324) as a whole between 06:00 on 2 December 2026 and 23:59 on 3 December 2026 (Europe/Prague).",
+   "decided_by": "The official Chamber of Deputies vote or stenographic record on psp.cz, or reporting by ČTK, ČT24, or another major Czech news outlet."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-01T19:19:05Z",
+   "ambiguous": true,
+   "scenario": "ČTK and ČT24 report on 3 Dec that the Chamber approved tisk 324 in third reading, while the psp.cz record shows only chapter or amendment votes that day and that the vote on the bill as a whole was adjourned to 4 Dec. One reader treats the outlet reports as enough for YES under the stated 'or'; the other treats the missing whole-bill vote on psp.cz as NO.",
+   "yes_requires": "Inside 06:00 on 2 Dec 2026 to 23:59 on 3 Dec 2026 (Europe/Prague), the Chamber of Deputies holds the final third-reading vote on the government's 2027 state budget bill (sněmovní tisk 324) as a whole and that vote approves the bill, as shown by the psp.cz vote or stenographic record or reported by ČTK, ČT24, or another major Czech outlet. A report published after 23:59 still counts if the vote its",
+   "decided_by": "The psp.cz vote record or stenographic record, or reporting by ČTK, ČT24, or another major Czech outlet; no single source is given priority if they conflict."
+  }
+ ]
+}
