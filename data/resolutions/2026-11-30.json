@@ -198,6 +198,54 @@
         "disagree": [],
         "note": "Both models report the reopening on the evening of 29 Nov (Novinky: both tubes at 17:44)."
       }
+    },
+    {
+      "resolved_at": "2026-12-01T05:14:00+01:00",
+      "claim": "ec-guayaquil-30",
+      "outcome": "yes",
+      "evidence": "https://www.primicias.ec/politica/elecciones/seccionales-adelantadas-2027/resultados-elecciones-seccionales-junta-electoral-escrutinio-reacciones-ecuador-30noviembre-138305/",
+      "note": "CNE portal not read; Primicias reports the CNE count at 98.30% of actas processed at 22:20 on 30 Nov with Viteri 36.29% (465,479) ahead of Icaza 35.97% (461,452), and El Comercio gives the same lead at 97.96%.",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both models cite the same El Comercio/Primicias CNE count with Viteri narrowly ahead."
+      }
+    },
+    {
+      "resolved_at": "2026-12-01T05:14:00+01:00",
+      "claim": "ec-quito-30",
+      "outcome": "yes",
+      "evidence": "https://www.primicias.ec/politica/elecciones/seccionales-adelantadas-2027/resultados-cne-quito-alcalde-conteo-29noviembre-candidatos-138176/",
+      "note": "Primicias reports the CNE count with 99.25% of actas processed at 07:00 on 30 Nov giving Pabel Muñoz 39.87% against 21.14% for Harold Burbano.",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both models report Muñoz first with about 39.9% on the CNE count."
+      }
+    },
+    {
+      "resolved_at": "2026-12-01T05:14:00+01:00",
+      "claim": "us-ng25-30",
+      "outcome": "yes",
+      "evidence": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+      "note": "NASA's release states Cygnus XL launched at 10:47 a.m. EST Sunday 29 Nov aboard a Falcon 9 from SLC-40 at Cape Canaveral.",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both models cite NASA's 10:47 EST liftoff on 29 Nov."
+      }
     }
   ],
   "meta": {
@@ -207,12 +255,14 @@
       "resultados.29neleccionesgenerales.es (script page, no data)",
       "pvgagauzia.cec.md (script page, no data)",
       "volitve.dvk-rs.si (403)",
-      "www.timesofisrael.com (403)"
+      "www.timesofisrael.com (403)",
+      "www.ukmto.org (403 on warning PDFs)"
     ],
     "pending": [
       "opec-q1-30",
-      "opec-2027-30"
+      "opec-2027-30",
+      "gulf-ukmto-30"
     ],
-    "pending_note": "OPEC: opec.org index refused (403); the readable part of the 42nd ONOMM release (pr-detail/628) shows only item 7 (next meeting 6 June 2027), items 1-6 did not render, and no wire report of the text was found; retry next run."
+    "pending_note": "OPEC: opec.org still refuses scripted reading (403) and items 1-6 of the 29 Nov releases did not render; AFP via Gulf News says only that the decision on baselines was put off, which does not settle the January 2027 levels. gulf-ukmto-30: UKMTO Warning 226-26 (time-late, published 30 Nov) could not be opened (403) and no outlet giving its UTC time was found. Retry next run; 72 hours run out at 05:00 on 3 Dec."
   }
 }
