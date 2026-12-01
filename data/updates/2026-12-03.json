@@ -1,0 +1,580 @@
+{
+ "edition": "2026-12-03",
+ "frozen_at": "2026-12-01T12:45:00+01:00",
+ "revisions": [
+  {
+   "claim": "kp-cn-1",
+   "probability": 0.99,
+   "kind": "confirmation",
+   "reason": "Xinhua reported on Tuesday 1 December that Xi Jinping held talks with Kim Jong Un in Beijing, and CCTV said the talks had concluded (forecasters 0.99, 0.99, 0.99, 0.99, 0.98).",
+   "reason_cs": "Agentura Nová Čína v úterý 1. prosince oznámila, že Si Ťin-pching vedl v Pekingu rozhovory s Kim Čong-unem, a televize CCTV uvedla, že rozhovory skončily (odhady prognostiků 0,99, 0,99, 0,99, 0,99, 0,98).",
+   "sources": [
+    {
+     "title": "Xinhua: Xi holds talks with DPRK top leader (1 Dec 16:47 Beijing)",
+     "url": "https://english.news.cn/20261201/73639d9aecbc417191c436e59a579e28/c.html"
+    },
+    {
+     "title": "Yonhap: Xi Jinping, N. Korea's Kim conclude talks: China's CCTV (1 Dec 19:57 KST)",
+     "url": "https://en.yna.co.kr/view/AEN20261201012200315?section=nk/nk"
+    }
+   ]
+  },
+  {
+   "claim": "kp-cn-sign-1",
+   "probability": 0.08,
+   "kind": "forecast",
+   "reason": "Xi and Kim held and concluded their talks in Beijing on Tuesday 1 December, and neither Xinhua nor CCTV, as relayed by Yonhap, reported any document signed or joint statement after them (forecasters 0.10, 0.12, 0.10, 0.12, 0.20).",
+   "reason_cs": "Si Ťin-pching a Kim Čong-un vedli a ukončili rozhovory v Pekingu už v úterý 1. prosince a agentura Nová Čína ani televize CCTV podle agentury Yonhap po nich nezmínily žádný podepsaný dokument ani společné prohlášení (odhady prognostiků 0,10, 0,12, 0,10, 0,12, 0,20).",
+   "sources": [
+    {
+     "title": "Xinhua: Xi holds talks with DPRK top leader (1 Dec 16:47 Beijing)",
+     "url": "https://english.news.cn/20261201/73639d9aecbc417191c436e59a579e28/c.html"
+    },
+    {
+     "title": "Yonhap: Xi Jinping, N. Korea's Kim conclude talks: China's CCTV (1 Dec 19:57 KST)",
+     "url": "https://en.yna.co.kr/view/AEN20261201012200315?section=nk/nk"
+    },
+    {
+     "title": "Yonhap (7th LD): N. Korean leader in Beijing on 1st state visit for talks with Xi",
+     "url": "https://en.yna.co.kr/view/AEN20261201000357315?section=national/diplomacy"
+    }
+   ]
+  },
+  {
+   "claim": "cz-edoklady-1",
+   "probability": 0.99,
+   "kind": "confirmation",
+   "reason": "The Digital and Information Agency restored eDoklady, Portál občana and Portál veřejné správy shortly after 09:00 on Tuesday 1 December, and Lupa.cz reported them available to users again (forecasters 0.96, 0.95, 0.97, 0.95, 0.93).",
+   "reason_cs": "Digitální a informační agentura krátce po deváté hodině v úterý 1. prosince obnovila provoz eDokladů, Portálu občana a Portálu veřejné správy a Lupa.cz informovala, že jsou uživatelům opět dostupné (odhady prognostiků 0,96, 0,95, 0,97, 0,95, 0,93).",
+   "sources": [
+    {
+     "title": "Lupa.cz: Portál občana i eDoklady jsou opět dostupné (1 Dec 11:22)",
+     "url": "https://www.lupa.cz/aktuality/portal-obcana-i-edoklady-jsou-opet-dostupne-kvuli-utoku-nefungovaly-dva-dny/"
+    },
+    {
+     "title": "ČT24 (ČTK): Portály občana a veřejné správy a eDoklady postupně obnovují provoz (1 Dec 09:26)",
+     "url": "https://ct24.ceskatelevize.cz/clanek/domaci/portaly-obcana-a-verejne-spravy-a-edoklady-postupne-obnovuji-provoz-380105"
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "claim": "kp-cn-1",
+   "at": "2026-12-01T12:26:00+01:00",
+   "agents": [
+    {
+     "role": "base-rate",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-01T12:22:10+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.99,
+     "reason_blind": "F1 Xinhua (the resolution source) reports Xi and Kim held talks in Beijing on Tue 1 Dec; F2/F3 Yonhap/CCTV confirm they concluded. Inside the window, so the criterion is met; only resolver or wording risk remains.",
+     "at": "2026-12-01T12:22:40+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.99,
+     "reason": "Signals: no matching market or model, no earlier figures. Xinhua has reported the talks on 1 Dec, inside the window.",
+     "p_held": 0.99,
+     "p_if_held": 0.99,
+     "base_rate": {
+      "class": "summit-or-visit slip class",
+      "rate": 0.994,
+      "n": 46
+     }
+    },
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-01T12:22:30+01:00",
+     "inputs_blind": [
+      "own-research",
+      "overnight-facts"
+     ],
+     "p_blind": 0.99,
+     "searches": 3,
+     "reason_blind": "Xinhua 16:47 Beijing 1 Dec: Xi held talks in Beijing on Tuesday with Kim; Yonhap 19:57 KST: CCTV says talks concluded. Criterion met.",
+     "at": "2026-12-01T12:23:10+01:00",
+     "inputs": [
+      "own-research",
+      "overnight-facts",
+      "dossier",
+      "signals"
+     ],
+     "p": 0.99,
+     "reason": "Already resolved in substance: Xinhua reported the Xi–Kim talks held in Beijing on 1 Dec, inside the window; postponement and secrecy risks no longer apply.",
+     "sources": [
+      "https://english.news.cn/20261201/73639d9aecbc417191c436e59a579e28/c.html",
+      "https://en.yna.co.kr/view/AEN20261201012200315?section=nk/nk"
+     ]
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-01T12:22:05+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.99,
+     "reason_blind": "Xinhua itself reports talks held on Tue 1 Dec in Beijing; counter-case only a retraction or resolver error; a full day of margin, no time-zone edge.",
+     "at": "2026-12-01T12:22:20+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.99,
+     "reason": "Signals hold nothing to move it. Criterion met by the Xinhua report; residual is resolver or reporting error.",
+     "p_held": 0.99,
+     "p_if_held": 0.99
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-01T12:23:15+01:00",
+     "inputs": [
+      "signals",
+      "dossier",
+      "overnight-facts"
+     ],
+     "p": 0.99,
+     "reason": "Polymarket 'Kim visits China by 31 Dec' at 0.35 (read 11:24Z) asks a different question (visit by year-end, not talks by 2 Dec) and is stale against the confirmed arrival; not used. Xinhua report meets the criterion.",
+     "market_note": "Market asks whether Kim visits China by 31 Dec 2026; criterion differs (talks by 23:59 Beijing 2 Dec, reported by Xinhua/KCNA)."
+    },
+    {
+     "role": "outsider",
+     "model": "claude-sonnet-5-5",
+     "at_blind": "2026-12-01T12:22:15+01:00",
+     "inputs_blind": [
+      "own-research",
+      "reference-data"
+     ],
+     "p_blind": 0.8,
+     "searches": 4,
+     "reason_blind": "Claim presupposes an ongoing Kim state visit; if so, talks with Xi are the core event and nearly always reported by Xinhua/KCNA.",
+     "at": "2026-12-01T12:25:00+01:00",
+     "inputs": [
+      "own-research",
+      "reference-data",
+      "signals",
+      "union-of-facts"
+     ],
+     "p": 0.98,
+     "reason": "Xinhua reported Xi held talks with Kim in Beijing on 1 Dec, inside the window. Residual risk only in how the resolver reads the claim.",
+     "rounds": [
+      {
+       "at": "2026-12-01T12:22:20+01:00",
+       "inputs": [
+        "own-research",
+        "reference-data",
+        "signals"
+       ],
+       "p": 0.65,
+       "reason": "Own searches found no evidence of a December visit; discounted for that."
+      }
+     ],
+     "sources": [
+      "https://english.news.cn/20261201/73639d9aecbc417191c436e59a579e28/c.html",
+      "https://en.yna.co.kr/view/AEN20261201012200315?section=nk/nk"
+     ]
+    }
+   ],
+   "combined": 0.9885,
+   "calibrated": 0.9981,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "base-rate": 1,
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1,
+     "outsider": 1
+    },
+    "platt": {
+     "a": 0.2044,
+     "b": 1.3645
+    }
+   },
+   "published": 0.99,
+   "morning": 0.96,
+   "red_team": {
+    "case_for_morning": "Little case: Xinhua's own text says Xi held talks in Beijing on Tuesday with Kim, which meets the criterion verbatim; only resolver error on a stub article remains.",
+    "case_for_further": "Nothing is left to happen; only resolution-process error remains, which fits above 0.99, but 0.99 is the cap.",
+    "stronger": "further (bounded by the 0.99 cap)",
+    "factor": "p_held (the event has taken place)"
+   },
+   "market": {
+    "p": 0.35,
+    "read_at": "2026-12-01T11:24:00Z",
+    "url": "https://polymarket.com/event/kim-jong-un-visits-china-by",
+    "note": "Different question (visit by 31 Dec); not used."
+   },
+   "disagreement": {
+    "cause": "inputs",
+    "note": "Round one: the outsider's own searches did not find the 1 December reports (0.65, 0.35, 0.50); given the union of facts without numbers it reran once (first numbers kept in rounds). Final spread 0.01."
+   },
+   "decomposition": {
+    "morning": {
+     "p_held": 0.961,
+     "p_if_held": 0.999
+    },
+    "afternoon": {
+     "p_held": 0.999,
+     "p_if_held": 0.999
+    }
+   }
+  },
+  {
+   "claim": "kp-cn-sign-1",
+   "at": "2026-12-01T12:26:00+01:00",
+   "agents": [
+    {
+     "role": "base-rate",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-01T12:22:10+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.1,
+     "reason_blind": "No Xi–Kim meeting has produced a signed text (0 of 7, incl. Xi's June 2026 state visit); across Kim's summits about 4 of 17. Talks concluded on 1 Dec and first reports mention no signing or joint statement.",
+     "at": "2026-12-01T12:22:40+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.1,
+     "reason": "Signals: no market, no prior figures. Not lower because a state visit can still bring agency-level documents reported late by Xinhua or KCNA.",
+     "p_held": 0.99,
+     "p_if_held": 0.1,
+     "base_rate": {
+      "class": "Kim Jong Un leader summits producing a signed text or joint statement",
+      "rate": 0.24,
+      "n": 17,
+      "hint": {
+       "class": "Xi–Kim meetings",
+       "rate": 0,
+       "n": 7
+      }
+     }
+    },
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-01T12:22:30+01:00",
+     "inputs_blind": [
+      "own-research",
+      "overnight-facts"
+     ],
+     "p_blind": 0.13,
+     "searches": 6,
+     "reason_blind": "Talks are over (Xinhua flash 16:47 Beijing; Yonhap/CCTV 19:57 KST); no signing or joint statement found in English or Chinese Xinhua, Yonhap or NK News as of 11:23Z. Day 2 and the full readout still to come.",
+     "at": "2026-12-01T12:23:10+01:00",
+     "inputs": [
+      "own-research",
+      "overnight-facts",
+      "dossier",
+      "signals"
+     ],
+     "p": 0.12,
+     "reason": "Dossier: 0 of 7 Xi–Kim meetings produced a signed document or joint statement; talks ended without a reported signing. Residual: documents listed in a full readout or on day 2.",
+     "sources": [
+      "https://english.news.cn/20261201/73639d9aecbc417191c436e59a579e28/c.html",
+      "https://en.yna.co.kr/view/AEN20261201012200315?section=nk/nk"
+     ]
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-01T12:22:05+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.1,
+     "reason_blind": "Chinese readouts normally name a signing ceremony right after talks; none in first reports. YES path: fuller readout, KCNA on Wednesday morning, ministerial signings or a joint statement on day 2.",
+     "at": "2026-12-01T12:22:20+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.1,
+     "reason": "Visit is held, so all risk is in the outcome: first reports silent on documents, Xi–Kim record 0/7; 'consensus' language in a readout does not count.",
+     "p_held": 0.99,
+     "p_if_held": 0.1
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-01T12:23:15+01:00",
+     "inputs": [
+      "signals",
+      "dossier",
+      "overnight-facts"
+     ],
+     "p": 0.12,
+     "reason": "No market. Reference rate: none of 7 Xi–Kim meetings yielded a signed text, about 4 of 17 Kim summits overall; talks ended (F3) with no signing in first reports, and Chinese practice puts witnessed signings right after the talks. Down from 0.22."
+    },
+    {
+     "role": "outsider",
+     "model": "claude-sonnet-5-5",
+     "at_blind": "2026-12-01T12:22:15+01:00",
+     "inputs_blind": [
+      "own-research",
+      "reference-data"
+     ],
+     "p_blind": 0.5,
+     "searches": 4,
+     "reason_blind": "Given a state visit, documents or a joint statement are plausible; the 2019 and 2025 Kim–Xi meetings produced none.",
+     "at": "2026-12-01T12:25:00+01:00",
+     "inputs": [
+      "own-research",
+      "reference-data",
+      "signals",
+      "union-of-facts"
+     ],
+     "p": 0.2,
+     "reason": "First reports of the talks mention no signing or joint statement, and 0 of 7 Xi–Kim meetings produced one; a cooperation document on 2 Dec is possible but not the base case.",
+     "rounds": [
+      {
+       "at": "2026-12-01T12:22:20+01:00",
+       "inputs": [
+        "own-research",
+        "reference-data",
+        "signals"
+       ],
+       "p": 0.35,
+       "reason": "No confirmation of a December visit found in own searches."
+      }
+     ],
+     "sources": [
+      "https://en.yna.co.kr/view/AEN20261201012200315?section=nk/nk"
+     ]
+    }
+   ],
+   "combined": 0.1242,
+   "calibrated": 0.0787,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "base-rate": 1,
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1,
+     "outsider": 1
+    },
+    "platt": {
+     "a": 0.2044,
+     "b": 1.3645
+    }
+   },
+   "published": 0.08,
+   "morning": 0.22,
+   "red_team": {
+    "case_for_morning": "Kim stays in Beijing through Wednesday; ministerial or agency signings on day two would count, and KCNA's full readout comes on Wednesday morning. A missing mention in a CCTV flash is weak evidence.",
+    "case_for_further": "Talks concluded with no signing or joint statement in Xinhua, CCTV or Yonhap; Chinese practice holds signings right after talks with the leaders present; Xi–Kim record 0/7; day two is mostly protocol. 0.08–0.10 is defensible.",
+    "stronger": "further (modestly)",
+    "factor": "p_if_held (p_held is now about 1)"
+   },
+   "disagreement": {
+    "cause": "inputs",
+    "note": "Round one: the outsider's own searches did not find the 1 December reports (0.65, 0.35, 0.50); given the union of facts without numbers it reran once (first numbers kept in rounds). Final spread 0.10."
+   },
+   "decomposition": {
+    "morning": {
+     "p_held": 0.961,
+     "p_if_held": 0.229
+    },
+    "afternoon": {
+     "p_held": 0.999,
+     "p_if_held": 0.08
+    }
+   }
+  },
+  {
+   "claim": "cz-edoklady-1",
+   "at": "2026-12-01T12:26:00+01:00",
+   "agents": [
+    {
+     "role": "base-rate",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-01T12:22:10+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.96,
+     "reason_blind": "F6 ČT24/ČTK: DIA announced restoration of Portál občana, PVS and eDoklady on 1 Dec morning; F7 Lupa 11:22: eDoklady available to users again, for some gradually. Meets the criterion unless login or ID display is broken.",
+     "at": "2026-12-01T12:22:40+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.96,
+     "reason": "Signals: no markets. Major outlets citing DIA report public restoration on 1 Dec, inside the window; small discount for the 'gradual' wording.",
+     "base_rate": {
+      "class": "state digital service restored after an announced outage (own record)",
+      "rate": 0.5,
+      "n": 1
+     }
+    },
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-01T12:22:30+01:00",
+     "inputs_blind": [
+      "own-research",
+      "overnight-facts"
+     ],
+     "p_blind": 0.95,
+     "searches": 2,
+     "reason_blind": "Lupa.cz 11:22 CET 1 Dec: DIA restored Portál občana, eDoklady and Portál veřejné správy; available to users again, gradually for some. Login and ID display not stated explicitly.",
+     "at": "2026-12-01T12:23:10+01:00",
+     "inputs": [
+      "own-research",
+      "overnight-facts",
+      "dossier",
+      "signals"
+     ],
+     "p": 0.95,
+     "reason": "Public restoration reported inside the window; remaining risk only a strict reading of 'log in and show ID' given the gradual roll-out; a later outage does not undo YES.",
+     "sources": [
+      "https://www.lupa.cz/aktuality/portal-obcana-i-edoklady-jsou-opet-dostupne-kvuli-utoku-nefungovaly-dva-dny/",
+      "https://ct24.ceskatelevize.cz/clanek/domaci/portaly-obcana-a-verejne-spravy-a-edoklady-postupne-obnovuji-provoz-380105"
+     ]
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-01T12:22:05+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.97,
+     "reason_blind": "NO case: 'gradual' start-up means login or ID display is not general, or eDoklady lags the portals; still 36 hours to fix. Later shutdown does not undo YES.",
+     "at": "2026-12-01T12:22:20+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.97,
+     "reason": "Named outlets and DIA report eDoklady back for users on 1 Dec; residual is the restart being judged partial through 23:59 on 2 Dec."
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-01T12:23:15+01:00",
+     "inputs": [
+      "signals",
+      "dossier",
+      "overnight-facts"
+     ],
+     "p": 0.95,
+     "reason": "No market (search for eDoklady empty). Lupa.cz and ČT24/ČTK report eDoklady available to users again; residual risk that login and ID display are not yet generally working."
+    },
+    {
+     "role": "outsider",
+     "model": "claude-sonnet-5-5",
+     "at_blind": "2026-12-01T12:22:15+01:00",
+     "inputs_blind": [
+      "own-research",
+      "reference-data"
+     ],
+     "p_blind": 0.55,
+     "searches": 2,
+     "reason_blind": "Past eDoklady/NIA outages lasted about 12 hours; recovery after a cyberattack may take longer, but the window is long.",
+     "at": "2026-12-01T12:25:00+01:00",
+     "inputs": [
+      "own-research",
+      "reference-data",
+      "signals",
+      "union-of-facts"
+     ],
+     "p": 0.93,
+     "reason": "Lupa and ČT24/ČTK report DIA restored Portál občana and eDoklady on 1 Dec, after the window opened. Small risk of patchy recovery.",
+     "rounds": [
+      {
+       "at": "2026-12-01T12:22:20+01:00",
+       "inputs": [
+        "own-research",
+        "reference-data",
+        "signals"
+       ],
+       "p": 0.5,
+       "reason": "Found no reporting on the attack or restoration."
+      }
+     ],
+     "sources": [
+      "https://www.lupa.cz/aktuality/portal-obcana-i-edoklady-jsou-opet-dostupne-kvuli-utoku-nefungovaly-dva-dny/"
+     ]
+    }
+   ],
+   "combined": 0.9537,
+   "calibrated": 0.987,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "base-rate": 1,
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1,
+     "outsider": 1
+    },
+    "platt": {
+     "a": 0.2044,
+     "b": 1.3645
+    }
+   },
+   "published": 0.99,
+   "morning": 0.72,
+   "red_team": {
+    "case_for_morning": "Lupa says the services may come up gradually for some; if login or ID display still fails, a resolver could hesitate. The vendors' counter-arguments predate the restart.",
+    "case_for_further": "Criterion is met if eDoklady is available to the public at any time before 23:59 on 2 Dec, per DIA or ČTK/ČT24/Lupa; both name eDoklady as available again; a later outage does not undo it.",
+    "stronger": "further",
+    "factor": "p_held (the restart has happened)"
+   },
+   "disagreement": {
+    "cause": "inputs",
+    "note": "Round one: the outsider's own searches did not find the 1 December reports (0.65, 0.35, 0.50); given the union of facts without numbers it reran once (first numbers kept in rounds). Final spread 0.04."
+   }
+  }
+ ],
+ "factcheck": {
+  "flags": 3,
+  "checked": 3,
+  "wrong": 2,
+  "right": 1,
+  "open": 0
+ },
+ "meta": {
+  "unreachable": [
+   "psp.cz (connection reset)"
+  ],
+  "not_revised": "cz-budget-1, cz-budget-votes-1: no new report since the freeze on the Wednesday order of business (the Chamber resumes at 14:00 on 1 Dec; psp.cz unreachable). eu-energy-1: no change to the College agenda found. pl-nbp-1, cz-autism-1, itx-1, crm-1, gulf-ukmto-1: nothing new. cz-diesel-max-1: the Finance Ministry publishes the cap for 2 Dec at about 14:00, after this update. au-gdp-1, us-adp-1: releases come after this update; no new input since the freeze.",
+  "factcheck_notes": "cz-edoklady 'attempted cyberattack': wrong (DIA's update of 30 Nov calls it a cyberattack; attackers entered the CMS) → correction. cz-edoklady '100,000 voters at the municipal elections': right in substance (the estimate covers the joint 9–10 Oct voting of municipal and first-round Senate elections, the same polling). kp-cn 'six previous trips termed working visits': wrong (Xinhua termed the March 2018 trip an unofficial visit) → correction."
+ }
+}
