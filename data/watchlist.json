@@ -1489,6 +1489,51 @@
           "market": null,
           "note": "Weekly re-forecast. The government extended fuel price caps to 31 Dec (23 Nov) and the caps keep falling (petrol CZK 38.80, diesel 43.07 per litre); October inflation was 2.4%; no change.",
           "note_cs": "Týdenní přepočet. Vláda 23. listopadu prodloužila cenové stropy pohonných hmot do 31. prosince a stropy dál klesají (benzin 38,80 Kč, nafta 43,07 Kč za litr); říjnová inflace činila 2,4 %; beze změny."
+        },
+        {
+          "at": "2026-12-02T19:50:00+01:00",
+          "p": 0.04,
+          "combined": 0.037,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.03,
+              "reason": "pReleaseAbove(consensus ~2.55, 2.95, sd ~0.2) ≈ 2%; stats-release slip negligible; Oct was 2.4% and fuel caps fell through November.",
+              "at": "2026-12-02T19:42:33+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.05,
+              "reason": "All November forecasts are 2.4-2.7% (ČNB 2.7) after 2.4% in October, and fuel caps kept falling through November; reaching 3.0% would need a 0.3pp+ surprise above the highest forecast.",
+              "at": "2026-12-02T19:42:48+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.03,
+              "reason": "Counter-case needs a 0.4pp+ miss versus every bank forecast (2.4-2.7%) with fuel caps falling through November; flash-to-final revisions are tiny. Floor.",
+              "at": "2026-12-02T19:42:24+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.04,
+              "reason": "No market; model anchor is the bank consensus 2.4-2.7% (ČNB 2.7) with a typical flash forecast error of ~0.2-0.3 pp, so >=3.0% needs a 2-3 sigma surprise; fuel caps keep pushing down.",
+              "at": "2026-12-02T19:44:58+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.04,
+              "reason": "Bank forecasts 2.4-2.7% vs 3.0% threshold; a 0.4pp+ surprise is rare.",
+              "at": "2026-12-02T19:45:36+01:00"
+            }
+          ],
+          "market": null,
+          "note": "Weekly re-forecast. Bank forecasts for the November flash (4 Dec) run 2.4–2.7% after October's 2.4%; fuel prices fell in November and the price caps rise only from 3 Dec, which affects December. A 3.0% final figure would need a surprise of about three times the usual size.",
+          "note_cs": "Týdenní přepočet. Odhady bank pro předběžný údaj za listopad (4. 12.) se pohybují mezi 2,4 a 2,7 % po říjnových 2,4 %; pohonné hmoty v listopadu zlevnily a cenové stropy rostou až od 3. 12., což se projeví v prosinci. Definitivní údaj 3,0 % by vyžadoval zhruba trojnásobné překvapení oproti obvyklému."
         }
       ],
       "result": null
@@ -2029,6 +2074,58 @@
           "market": null,
           "note": "Second reading ended on 27 Nov with coalition amendments softening the cut; the third reading may not start before 5 Dec, so the next regular slot is 15–18 Dec unless an extraordinary sitting is called.",
           "note_cs": "Druhé čtení skončilo 27. listopadu s koaličními návrhy, které škrt zmírňují; třetí čtení nemůže začít před 5. prosincem, takže nejbližší řádný termín je 15.–18. prosince, pokud nebude svolána mimořádná schůze."
+        },
+        {
+          "at": "2026-12-02T19:50:00+01:00",
+          "p": 0.86,
+          "combined": 0.863,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.87,
+              "reason": "Third readings that are voted pass ~99%; coalition-called extraordinary sitting on 9 Dec behaves like a fixed slot (slip ~0.31), with the 15–18 Dec regular sitting as a second chance, so ~1-0.31*0.4.",
+              "at": "2026-12-02T19:42:33+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.88,
+              "reason": "An extraordinary sitting on 9 Dec is scheduled for the third reading of the softened version agreed by the coalition and SPD, with 15-18 Dec as a fallback; the main risk is obstruction or the agenda slipping.",
+              "at": "2026-12-02T19:42:48+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.84,
+              "reason": "Case for no: opposition obstruction at the 9 Dec extraordinary sitting with a crowded agenda and the budget competing. But coalition+SPD have a deal, a softened text and a fallback slot on 15-18 Dec.",
+              "at": "2026-12-02T19:42:24+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.86,
+              "reason": "No market. The coalition called an extraordinary sitting for 9 Dec for the third reading, with 15-18 Dec as fallback; it has a majority and the softened bill, so only obstruction or a coalition rift stands in the way.",
+              "at": "2026-12-02T19:44:58+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.86,
+              "reason": "Third reading scheduled 9 Dec at coalition's request with softened amendment; majority coalition, three weeks of slack.",
+              "at": "2026-12-02T19:45:36+01:00",
+              "rounds": [
+                {
+                  "p": 0.45,
+                  "at": "2026-12-02T19:42:09+01:00",
+                  "reason": "Government majority and first reading done, but Czech bills often slip past year-end."
+                }
+              ]
+            }
+          ],
+          "market": null,
+          "note": "Speaker Okamura called an extraordinary sitting for Wed 9 Dec on the coalition's initiative with the third reading of the benefit cut, softened by a coalition amendment for over-52s and parents and carers (ČTK, 2 Dec). A fixed slot with a coalition majority, and further third-reading days on 16 and 18 Dec as fallback.",
+          "note_cs": "Předseda Sněmovny Okamura na popud koalice svolal na středu 9. prosince mimořádnou schůzi se třetím čtením snížení podpor v nezaměstnanosti, zmírněného koaličním pozměňovacím návrhem pro lidi nad 52 let a rodiče a pečující (ČTK, 2. 12.). Pevný termín, koaliční většina a v záloze další dny třetích čtení 16. a 18. prosince."
         }
       ],
       "result": null
@@ -6501,6 +6598,64 @@
           },
           "note": "Weekly re-forecast. Fighting escalated again on 25 Nov (Iranian strikes on US bases and Gulf sites, another tanker hit a mine, the US told citizens to leave Iran); Ghalibaf rules out talks until Iran's seven conditions are met; Qatar's prime minister keeps mediating after meeting Rubio on 24 Nov.",
           "note_cs": "Týdenní přepočet. Boje se 25. listopadu znovu vystupňovaly (íránské údery na americké základny a cíle v Zálivu, další tanker najel na minu, USA vyzvaly své občany k odchodu z Íránu); Kalíbáf vylučuje jednání, dokud nebude splněno sedm íránských podmínek; katarský premiér po schůzce s Rubiem 24. listopadu dál zprostředkovává."
+        },
+        {
+          "at": "2026-12-02T19:50:00+01:00",
+          "p": 0.08,
+          "combined": 0.079,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.07,
+              "reason": "Active hostilities, Trump says he no longer seeks a deal and Ghalibaf conditions talks; confirmed negotiation rounds during open fighting are rare within a month.",
+              "at": "2026-12-02T19:42:33+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.07,
+              "reason": "Trump says he is not seeking a deal, fighting and mining are escalating, and Iran conditions talks on its seven demands; a confirmed same-venue round by 31 Dec would require a sharp turn.",
+              "at": "2026-12-02T19:42:48+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.05,
+              "reason": "Case for yes: Ghalibaf still calls dialogue a priority and Qatar mediates, and Trump reverses quickly. But active strikes, a blockade and Trump saying he wants no deal leave four weeks for a jointly confirmed same-venue round.",
+              "at": "2026-12-02T19:42:24+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.08,
+              "reason": "Polymarket 'next US-Iran senior diplomatic meeting by 31 Dec' 0.095; our criterion also needs both governments to confirm, and Trump now says he is not seeking a deal while strikes and mining continue.",
+              "at": "2026-12-02T19:44:58+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.15,
+              "reason": "Trump says he is not seeking a deal, blockade and ship attacks continue; only Ghalibaf signals dialogue; joint confirmation of a same-venue round within four weeks is unlikely.",
+              "at": "2026-12-02T19:45:36+01:00",
+              "rounds": [
+                {
+                  "p": 0.4,
+                  "at": "2026-12-02T19:42:09+01:00",
+                  "reason": "Rounds have occurred repeatedly in 2026 but with deadlocks; joint confirmation required."
+                }
+              ]
+            }
+          ],
+          "market": {
+            "source": "polymarket",
+            "kind": "exchange",
+            "url": "https://polymarket.com/event/next-us-iran-senior-diplomatic-meeting-byptptpt",
+            "p": 0.095,
+            "read_at": "2026-12-02T18:42Z"
+          },
+          "note": "Weekly re-forecast. On 2 Dec Trump said he is not looking for a deal and Iran's speaker Ghalibaf threatened Gulf oil exports unless the US lifts its naval blockade (Al Jazeera); an LNG tanker was hit leaving Hormuz the same day. Qatar and Pakistan are still trying to revive talks, with no date.",
+          "note_cs": "Týdenní přepočet. Trump 2. prosince řekl, že o dohodu neusiluje, a íránský předseda parlamentu Ghalíbáf pohrozil vývozu ropy ze Zálivu, pokud USA nezruší námořní blokádu (Al-Džazíra); týž den byl při výjezdu z Hormuzu zasažen tanker s LNG. Katar a Pákistán se dál snaží rozhovory obnovit, termín není."
         }
       ],
       "result": null
@@ -9258,6 +9413,64 @@
           "note": "Weekly re-forecast. Public Sénat and LCP report that budget ordinances under Article 47 (70-day window from 17 Dec) are now openly discussed as an alternative to 49.3; Lecornu does not rule out this 'emergency tool'. The Senate votes the budget on 9 Dec, the joint committee meets in mid-December.",
           "note_cs": "Týdenní přepočet. Public Sénat a LCP uvádějí, že se jako alternativa k článku 49.3 otevřeně zvažuje přijetí rozpočtu nařízeními podle článku 47 (70denní lhůta od 17. prosince); Lecornu tento „nouzový nástroj“ nevylučuje. Senát hlasuje o rozpočtu 9. prosince, smírčí komise zasedne v polovině prosince.",
           "market_note": "Kalshi kxfrance493 (exact match) at 0.58 but with about $590 of volume: given little weight. The forecasters weight the Article 47 ordinance route and last year's January timing."
+        },
+        {
+          "at": "2026-12-02T19:50:00+01:00",
+          "p": 0.59,
+          "combined": 0.595,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.55,
+              "reason": "Cabinet has authorised 49.3 and Lecornu says he could use it to pass on time; the new Assembly reading after the 9 Dec Senate vote and CMP falls in mid/late December, but last year a special law came first and Art. 47 ordinances open from 17 Dec.",
+              "at": "2026-12-02T19:42:33+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.6,
+              "reason": "The cabinet authorised 49.3 on the PLF and Lecornu says he could use it to pass the budget on time; after the Senate vote on 9 Dec and a likely failed joint committee, a new-reading 49.3 before 31 Dec is the stated path, though ordinances after 17 Dec or a special law remain alternatives.",
+              "at": "2026-12-02T19:42:48+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.62,
+              "reason": "Case for no: after the Senate vote on 9 Dec and the CMP the Assembly reading may slip into January (as last year) or Lecornu may wait for ordinances after 17 Dec, especially without a PS non-censure deal. But the cabinet has now authorised 49.3 on the PLF and he says he may use it to finish on time.",
+              "at": "2026-12-02T19:42:24+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.55,
+              "reason": "Kalshi KXFRANCE493 0.58; the cabinet authorised 49.3 on the PLF on 2 Dec and Lecornu says he could use it, but the new Assembly reading after the 9 Dec Senate vote and CMP leaves a tight window and ordinances remain an option.",
+              "at": "2026-12-02T19:44:58+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.65,
+              "reason": "Cabinet authorised 49.3 on PLF on 2 Dec and Lecornu says he could use it; ordinance route after 17 Dec is the alternative and PS talks are open.",
+              "at": "2026-12-02T19:45:36+01:00",
+              "rounds": [
+                {
+                  "p": 0.3,
+                  "at": "2026-12-02T19:42:09+01:00",
+                  "reason": "Lecornu used 49.3 on the 2026 budget but now faces pressure to avoid it; uncertain."
+                }
+              ]
+            }
+          ],
+          "market": {
+            "source": "kalshi",
+            "kind": "exchange",
+            "url": "https://kalshi.com/markets/kxfrance493",
+            "p": 0.58,
+            "read_at": "2026-12-02T18:42Z"
+          },
+          "note": "On 2 Dec the cabinet authorised Prime Minister Lecornu to use Article 49.3 on both budget bills; Lecornu has not ruled out ordinances. The Assembly takes up the social-security budget again on 7 Dec, the Senate adopts the state budget on 9 Dec and the 70-day limit ends on 17 Dec (Public Sénat).",
+          "note_cs": "Vláda 2. prosince zmocnila premiéra Lecornua k použití článku 49.3 u obou rozpočtových zákonů; Lecornu nevyloučil ani nařízení. Národní shromáždění se k rozpočtu sociálního zabezpečení vrátí 7. prosince, Senát přijme státní rozpočet 9. prosince a sedmdesátidenní lhůta končí 17. prosince (Public Sénat)."
         }
       ],
       "result": null
@@ -14752,6 +14965,51 @@
           "market": null,
           "note": "Weekly re-forecast. Nothing material; Fico threatens a veto at the EU summit over Ukraine financing.",
           "note_cs": "Týdenní přepočet. Nic podstatného; Fico na summitu EU hrozí vetem kvůli financování Ukrajiny."
+        },
+        {
+          "at": "2026-12-02T19:50:00+01:00",
+          "p": 0.04,
+          "combined": 0.036,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.03,
+              "reason": "No motion or resignation in sight; base rate of a PM exit in two months without a trigger is ~2–3%, and early elections would keep him in office past January.",
+              "at": "2026-12-02T19:42:33+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.04,
+              "reason": "Coalition friction but no no-confidence motion or resignation in sight; even early elections would leave Fico in office past January.",
+              "at": "2026-12-02T19:42:48+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.04,
+              "reason": "Nothing new; even early elections would leave Fico in office past January, so only a health event or sudden resignation counts.",
+              "at": "2026-12-02T19:42:24+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.04,
+              "reason": "No matching market found; nothing new, base rate for a sitting PM leaving within two months with no active crisis.",
+              "at": "2026-12-02T19:44:58+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.03,
+              "reason": "Low base rate for a sitting PM leaving in two months.",
+              "at": "2026-12-02T19:45:36+01:00"
+            }
+          ],
+          "market": null,
+          "note": "Weekly re-forecast; no new development found.",
+          "note_cs": "Týdenní přepočet; nic nového jsme nenašli."
         }
       ]
     },
@@ -15038,6 +15296,57 @@
           },
           "note": "Weekly re-forecast. No new reporting on Hegseth's position; he visited Caracas on 18 Nov; Kalshi's price for his departure before February fell from 0.29 to 0.19.",
           "note_cs": "Týdenní přepočet. O Hegsethově postavení nic nového; 18. listopadu navštívil Caracas; Kalshi ocenil jeho odchod do února 0,19 místo 0,29."
+        },
+        {
+          "at": "2026-12-02T19:50:00+01:00",
+          "p": 0.1,
+          "combined": 0.098,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.09,
+              "reason": "Cabinet-secretary departure base rate ~4–6% per two months, raised for a contested secretary ahead of a Democratic House; no new reporting.",
+              "at": "2026-12-02T19:42:33+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.1,
+              "reason": "No new reporting on pressure since the impeachment referral and Trump backs him; residual risk from the new Congress in January or a sudden dismissal (Kalshi was about 0.19 a week ago).",
+              "at": "2026-12-02T19:42:48+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.12,
+              "reason": "Case for yes: post-midterm cabinet turnover and a hostile incoming Congress. But Trump praised him, the impeachment route is dead and a wartime change is unattractive; no new reporting.",
+              "at": "2026-12-02T19:42:24+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.14,
+              "reason": "Kalshi 'out before Feb 1, 2027' 0.17 (0.07 before Jan 1; Polymarket by 31 Dec 0.065); shaded slightly down as no new reporting on his position.",
+              "at": "2026-12-02T19:44:58+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.06,
+              "reason": "Low monthly base rate for cabinet departures.",
+              "at": "2026-12-02T19:45:36+01:00"
+            }
+          ],
+          "market": {
+            "source": "kalshi",
+            "kind": "exchange",
+            "url": "https://kalshi.com/markets/kxhegsethout",
+            "p": 0.17,
+            "read_at": "2026-12-02T18:42Z"
+          },
+          "note": "Weekly re-forecast; no new step towards his departure found since 25 Nov, and two months remain.",
+          "note_cs": "Týdenní přepočet; od 25. listopadu jsme nenašli žádný nový krok k jeho odchodu, do termínu zbývají dva měsíce."
         }
       ],
       "result": null
@@ -15992,6 +16301,52 @@
           },
           "note": "Lower: on 30 Nov Vooruit's Rousseau skipped De Wever's party-leaders meeting but called his proposals 'a step in our direction' (VRT); the King has held back the resignation and De Wever's own 1 January deadline means a collapse would most likely be accepted only after 31 Dec. Polymarket 'government falls by 31 Dec' 13% (thin).",
           "note_cs": "Níže: Rousseau (Vooruit) 30. listopadu na schůzku předsedů stran nepřišel, De Weverovy návrhy ale označil za „krok naším směrem“ (VRT); král demisi zatím nepřijal a De Weverova vlastní lhůta 1. ledna znamená, že pád vlády by byl nejspíš přijat až po 31. prosinci. Polymarket „vláda padne do 31. 12.“ 13 % (malý objem)."
+        },
+        {
+          "at": "2026-12-02T19:50:00+01:00",
+          "p": 0.08,
+          "combined": 0.082,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.1,
+              "reason": "The King has held the resignation in abeyance, Vooruit says it will return to talks, and De Wever's own deadline is 1 Jan, so a formally accepted resignation before 31 Dec is unlikely.",
+              "at": "2026-12-02T19:42:33+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.08,
+              "reason": "Vooruit says it will return to the talks, the other parties say work continues, the King has not accepted the resignation, and the 1 Jan deadline De Wever set pushes any formal acceptance past 31 Dec.",
+              "at": "2026-12-02T19:42:48+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.07,
+              "reason": "Case for yes: Vooruit still outside the talks and collapse fears persist. But Vooruit says it will return if invited, the King has twice held the resignation and De Wevers own deadline is 1 January, so formal acceptance by 31 Dec is unlikely.",
+              "at": "2026-12-02T19:42:24+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.13,
+              "reason": "Kalshi 'Belgian government collapse before 1 Jan' 0.25, but our criterion needs the King to accept the resignation, and Vooruit says it will return to budget talks; shaded well below the market.",
+              "at": "2026-12-02T19:44:58+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.05,
+              "reason": "Fragile coalition but low base rate over one month.",
+              "at": "2026-12-02T19:45:36+01:00"
+            }
+          ],
+          "market": null,
+          "note": "Vooruit said on 2 Dec it would rejoin budget talks if invited, on indexation and a millionaires' tax; the King has still not accepted the resignation and the monitoring committee puts the minimum effort at €8.4bn (VRT, 2 Dec).",
+          "note_cs": "Vooruit 2. prosince uvedl, že se k rozpočtovým jednáním vrátí, bude-li pozván, s požadavky na indexaci a daň z milionářů; král demisi stále nepřijal a monitorovací výbor vyčíslil minimální úsporné úsilí na 8,4 miliardy eur (VRT, 2. 12.).",
+          "market_note": "The Kalshi market asks whether the government collapses, a wider event than the King accepting De Wever's resignation or his ceasing to be prime minister by 31 Dec."
         }
       ]
     },
@@ -16791,6 +17146,57 @@
           "market": null,
           "note": "Weekly re-forecast. No exchange has started two weeks after the agreement of 11–14 Nov on at least 1,000 prisoners each; 20 days remain to the 15 Dec deadline.",
           "note_cs": "Týdenní přepočet. Dva týdny po dohodě z 11.–14. listopadu o výměně nejméně 1000 zajatců na každé straně výměna nezačala; do 15. prosince zbývá 20 dní."
+        },
+        {
+          "at": "2026-12-02T19:50:00+01:00",
+          "p": 0.18,
+          "combined": 0.181,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.3,
+              "reason": "Agreed 1,000+ swaps have been executed before (May 2025), but this one has slipped three weeks with no start; 13 days left, so negotiation-type slip dominates.",
+              "at": "2026-12-02T19:42:33+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.3,
+              "reason": "The 1,000+ per side swap agreed on 11-14 Nov has still not started three weeks later and my search found no date; 13 days remain and big swaps can run in stages announced as one, but the delay points to slippage past 15 Dec.",
+              "at": "2026-12-02T19:42:48+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.12,
+              "reason": "Case for yes: both sides confirmed 1,000+ and staged swaps can complete in days once started. But three weeks have passed with no first stage and 13 days remain; large agreed swaps have often slipped.",
+              "at": "2026-12-02T19:42:24+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.25,
+              "reason": "Polymarket 'major prisoner exchange by 15 Dec' 0.20 (any exchange by 15 Dec 0.59); three weeks after the 1,000-each agreement nothing has moved, so a completed 1,000+ swap in 13 days is unlikely though staging as one agreed swap helps.",
+              "at": "2026-12-02T19:44:58+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.06,
+              "reason": "1000-for-1000 swaps are rare; short window.",
+              "at": "2026-12-02T19:45:36+01:00"
+            }
+          ],
+          "market": {
+            "source": "polymarket",
+            "kind": "exchange",
+            "url": "https://polymarket.com/event/russia-x-ukraine-major-prisoner-exchange-byptptpt",
+            "p": 0.2,
+            "read_at": "2026-12-02T18:42Z"
+          },
+          "note": "Weekly re-forecast. No exchange agreed in Abu Dhabi on 11 Nov has taken place and no date has been announced; 13 days remain, and an exchange of at least 1,000 for 1,000 would have to happen in one or a few rounds by 15 Dec.",
+          "note_cs": "Týdenní přepočet. Výměna dohodnutá 11. listopadu v Abú Zabí se zatím neuskutečnila a termín nebyl oznámen; zbývá 13 dní a výměna nejméně 1000 za 1000 by musela proběhnout v jednom či několika kolech do 15. prosince."
         }
       ]
     },
@@ -17131,6 +17537,59 @@
           "note": "Lower: near-final seats give PP 132 and Vox 52 (184 of 350); Sánchez has quit as PSOE leader. But the Cortes constitute only on 23 Dec, consultations and the holidays follow, and Feijóo needs Vox's yes votes while Vox is expected to demand ministries, so a vote by 31 Jan is about even. Forecasters span 35–86% (genuine: same facts, different judgement of the timetable; the outsider was rerun once with the union of facts).",
           "note_cs": "Níže: podle téměř konečných výsledků má PP 132 a Vox 52 mandátů (184 z 350); Sánchez odstoupil z čela PSOE. Cortes se ale ustaví až 23. prosince, následují konzultace a svátky a Feijóo potřebuje hlasy Voxu pro, který bude podle očekávání žádat ministerstva; hlasování do 31. ledna je tak zhruba nejisté. Prognostici se rozcházejí mezi 35 a 86 % (skutečná neshoda nad časovým plánem; outsider byl jednou přepočítán se společnými fakty).",
           "market_note": "Polymarket 'Sánchez out as PM by 31 Jan' 0.87 ($68k) prices the eventual change of government; we put more weight on the timetable: Cortes constituted 23 Dec, royal consultations, the holidays and a PP–Vox deal on ministries must all fit before 31 Jan, and the market's own '15 Jan' rung is only 0.355."
+        },
+        {
+          "at": "2026-12-02T19:50:00+01:00",
+          "p": 0.49,
+          "combined": 0.485,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.55,
+              "reason": "PP+Vox hold 184; precedents show investiture 1–6 weeks after the Cortes constitute (2011: 1 week, 2019: 5 weeks over the holidays), so 23 Dec to 31 Jan is feasible, but formal PP–Vox talks have not started and Vox may bargain for ministries.",
+              "at": "2026-12-02T19:42:33+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.5,
+              "reason": "PP and Vox have 184 seats and Vox wants a quick deal, but formal talks have not started, the Cortes constitute only on 23 Dec and the holidays follow; a late-January investiture is plausible but tight, and Vox demands could slow it.",
+              "at": "2026-12-02T19:42:48+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.45,
+              "reason": "Case for no: formal PP-Vox talks have not begun, Vox has dragged regional deals for months and wants ministries, and only about five weeks follow the 23 Dec constitution, including holidays and royal consultations. Case for yes: 184 seats, Vox wants a quick deal and 2011/2019 show investiture within weeks is feasible.",
+              "at": "2026-12-02T19:42:24+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.58,
+              "reason": "Polymarket gives Feijóo 0.975 to be next PM with no deadline; the question is timing: Cortes constitute 23 Dec, then consultations and holidays, and PP-Vox negotiations have not formally started (2023: ~6 weeks from constitution to the vote).",
+              "at": "2026-12-02T19:44:58+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.35,
+              "reason": "PP and Vox are in contact and Vox wants a quick deal, but formal talks have not started and PP needs Vox; Cortes open 23 Dec leaves about five weeks for an investiture to succeed.",
+              "at": "2026-12-02T19:45:36+01:00",
+              "rounds": [
+                {
+                  "p": 0.03,
+                  "at": "2026-12-02T19:42:09+01:00",
+                  "reason": "No path to an investiture majority absent a new election."
+                }
+              ]
+            }
+          ],
+          "market": null,
+          "note": "PP and Vox confirm contacts but have named no negotiating teams (RTVE, 2 Dec); the new Cortes open on 23 Dec, leaving about five weeks for an investiture vote, with the holidays in between.",
+          "note_cs": "Lidová strana a Vox potvrzují kontakty, vyjednávací týmy ale nejmenovaly (RTVE, 2. 12.); nové Cortes se sejdou 23. prosince, na investituru tak zbývá asi pět týdnů včetně svátků.",
+          "market_note": "The market prices the next prime minister with no deadline; our question asks for an investiture vote by 31 Jan 2027, so timing is the open part."
         }
       ]
     },
@@ -17447,6 +17906,65 @@
           "note": "Signature collection for Saičić began on 29 Nov. Vučić said on 27 Nov that the SNS will decide by the candidacy deadline of 6 Dec whether to run; he personally opposes taking part. Election on 27 Dec; a run-off in early January would still fit the 24 Jan deadline.",
           "note_cs": "Sběr podpisů pro Saičiće začal 29. listopadu. Vučić 27. listopadu řekl, že SNS rozhodne o účasti do uzávěrky kandidátek 6. prosince; sám je proti. Volby se konají 27. prosince, případné druhé kolo začátkem ledna by se do lhůty 24. ledna stále vešlo.",
           "market_note": "Polymarket's winner market (0.9625) closes in May 2027 and has no 24 Jan deadline; our criterion also needs the result declared by 24 Jan, including a possible run-off."
+        },
+        {
+          "at": "2026-12-02T19:50:00+01:00",
+          "p": 0.57,
+          "combined": 0.572,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.6,
+              "reason": "Saičić is registered; if the SNS stays out (Vučić opposes running) he is a strong favourite against Dačić, if SNS fields a candidate it is closer to even; a January run-off still fits the deadline.",
+              "at": "2026-12-02T19:42:33+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.5,
+              "reason": "Saičić is registered with 62k signatures, Dačić is running and SNS is undecided with Vučić favouring a boycott; without an SNS candidate Saičić is favourite in a run-off before 24 Jan, but an SNS entry would make it a toss-up or worse.",
+              "at": "2026-12-02T19:42:48+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.5,
+              "reason": "Case for no: the regime can back Dacic or a late SNS name with its full machine, and result disputes or reruns could push the declaration past 24 Jan. Case for yes: Saicic registered with 62,000 signatures against a demobilised, undecided SNS.",
+              "at": "2026-12-02T19:42:24+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.87,
+              "reason": "Polymarket has Saičić at 0.964 to win the next election (no deadline); discounted for a possible run-off and declaration timing before 24 Jan and for the SNS still deciding whether to field Ragus.",
+              "at": "2026-12-02T19:44:58+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.3,
+              "reason": "Election 27 Dec with Student List candidate Saicic registered and a split field; runoff would fall before 24 Jan, but incumbent camp advantage keeps it below even.",
+              "at": "2026-12-02T19:45:36+01:00",
+              "rounds": [
+                {
+                  "p": 0.18,
+                  "at": "2026-12-02T19:42:09+01:00",
+                  "reason": "Vucic-aligned incumbent advantage; student list a challenger with uncertain timing."
+                }
+              ]
+            }
+          ],
+          "market": {
+            "source": "polymarket",
+            "kind": "exchange",
+            "url": "https://polymarket.com/event/next-serbia-presidential-election-winner-20260629192336823",
+            "p": 0.964,
+            "read_at": "2026-12-02T18:42Z"
+          },
+          "note": "The Student List filed Radomir Saičić's candidacy with more than 62,000 signatures on 1 Dec; the Socialists nominated Dačić and Vučić's SNS has not yet named its candidate; registration closes 6 Dec (B92). The forecasters disagree widely on the same facts; the evidence is mixed.",
+          "note_cs": "Studentská kandidátka 1. prosince podala kandidaturu Radomira Saičiće s více než 62 000 podpisy; socialisté nominovali Dačiće a Vučićova SNS kandidáta zatím nevybrala; registrace končí 6. prosince (B92). Prognostici se na stejných faktech výrazně rozcházejí; podklady jsou smíšené.",
+          "market_note": "The market prices the eventual winner with no deadline and does not settle on our date; the forecasters (0.30–0.87) disagree on how much the Student List's poll lead survives a two-round race against an SNS-backed candidate not yet named."
         }
       ]
     },
