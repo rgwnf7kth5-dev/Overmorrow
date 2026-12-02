@@ -1,0 +1,32 @@
+{
+ "claim": "The Reserve Bank of India raises its repo rate by 25 basis points to 5.75% at the end of its monetary-policy meeting on Friday 4 December 2026, and all six members of the Monetary Policy Committee vote for the increase.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-02T19:18:32Z",
+   "ambiguous": true,
+   "scenario": "The RBI announces the exact hike on 4 December without disclosing the vote, and the later MPC minutes confirm a 6–0 vote. One reader resolves YES because the instruction to wait for the minutes implies they can establish unanimity; another resolves NO because the explicit YES condition requires unanimity to be stated in a 4 December release.",
+   "yes_requires": "On 4 December 2026, within the stated Asia/Kolkata window, the RBI raises the policy repo rate by exactly 25 basis points, from 5.50% to 5.75%, and all six MPC members vote for that exact move. Votes on the policy stance do not count. If rbi-4 resolves NO, this claim also resolves NO.",
+   "decided_by": "The RBI’s Monetary Policy Statement, MPC resolution, or Governor’s statement on 4 December establishes the rate decision and the repo-rate vote if disclosed. If the vote is not disclosed that day, the"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-02T19:18:33Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "On 4 December 2026 (Asia/Kolkata), the Reserve Bank of India must set the policy repo rate at 5.75% (an increase of 25 basis points) AND all six members of the Monetary Policy Committee must vote (6-0) specifically for that 25 basis point increase.",
+   "decided_by": "The RBI Monetary Policy Statement, MPC resolution, or the Governor's statement on 4 December 2026 (or the MPC minutes due around 18 December 2026 if the vote breakdown is not stated on 4 December)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-02T19:19:57Z",
+   "ambiguous": true,
+   "scenario": "On 4 Dec 2026 the RBI sets the repo rate at 5.75% after a 25 bp rise but does not disclose the vote; minutes on 18 Dec show 6–0 for that increase. One reader follows the criterion’s pending-until-minutes rule and resolves YES; another applies the event-window rule that the claim is NO unless the event occurs on 4 Dec and resolves NO.",
+   "yes_requires": "On 4 Dec 2026 (Asia/Kolkata) the RBI sets the policy repo rate at 5.75% by a 25 bp increase, and that day’s Monetary Policy Statement, MPC resolution, or Governor’s statement says the six MPC members voted 6–0 for that repo-rate increase (not merely the stance). If that +25 bp decision is announced that day but the vote is omitted, the later MPC minutes must show the same 6–0 repo-rate vote.",
+   "decided_by": "The RBI Monetary Policy Statement, MPC resolution, or Governor’s statement of 4 Dec 2026 (Asia/Kolkata); if the rate move is announced then but the repo-rate vote is unstated, the MPC minutes (expecte"
+  }
+ ]
+}

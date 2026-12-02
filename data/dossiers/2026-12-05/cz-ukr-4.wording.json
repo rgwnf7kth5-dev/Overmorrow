@@ -1,0 +1,32 @@
+{
+ "claim": "The Chamber of Deputies passes the government bill tightening temporary protection for Ukrainian refugees (print 213) in the third reading on Friday 4 December 2026.",
+ "runs": [
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-02T19:18:41Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Czech Chamber of Deputies must hold the final third-reading vote on Parliamentary Print 213 between 00:00 and 23:59 on 4 December 2026 (Europe/Prague), and a majority of present deputies must vote in favour of passing the bill.",
+   "decided_by": "The official voting and print history records of the Chamber of Deputies on psp.cz (or reports by ČTK or ČT24 if psp.cz is unreachable)."
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-02T19:18:41Z",
+   "ambiguous": true,
+   "scenario": "If the Chamber passes print 213 that day but the official roll call is filed under a sitting number other than 37, one reader could treat '37th sitting' as a pointer to the expected record and resolve YES, while another could treat it as a requirement and resolve NO.",
+   "yes_requires": "On Friday 4 December 2026, within the stated Europe/Prague window, the Chamber of Deputies holds the final third-reading vote on print 213 and more than half of the deputies present vote in favour. An amendment or procedural vote does not count.",
+   "decided_by": "The official psp.cz roll-call record and bill history. If psp.cz is unreachable, a ČTK or ČT24 report confirming passage that day can establish YES. Delayed publication alone leaves the claim pending,"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-02T19:23:53Z",
+   "ambiguous": true,
+   "scenario": "The final vote on print 213 is held on 4 Dec 2026 and a majority of those present vote in favour, with the print history showing third-reading approval, but the sitting is not numbered the 37th and the roll-call is not hlasování no. 37. One reader treats the parenthetical 'hlasování 37th sitting, 4 Dec' as a required identifier and resolves NO; another treats it as a non-binding pointer to that day's psp.cz record and resolves YES.",
+   "yes_requires": "Between 00:00 and 23:59 Europe/Prague on Friday 4 December 2026, the Chamber of Deputies holds the final third-reading vote (závěrečné hlasování, souhlas s návrhem zákona) on sněmovní tisk 213, the cited government bill, and a majority of deputies present vote in favour, as shown by that day's psp.cz roll-call and by the print history recording third reading as approved (3. čtení … schváleno). If ",
+   "decided_by": "The psp.cz roll-call and print-history record of the Chamber of Deputies for 4 Dec 2026; ČTK or ČT24 only if psp.cz is unreachable. A late psp.cz posting leaves the claim pending rather than NO."
+  }
+ ]
+}

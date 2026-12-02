@@ -1,0 +1,32 @@
+{
+ "claim": "The 33rd OSCE Ministerial Council in Lugano adopts, by consensus, a decision on the OSCE Chairmanship in 2027 by the end of the meeting on Friday 4 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-02T19:20:14Z",
+   "ambiguous": true,
+   "scenario": "An official OSCE journal records adoption at the Friday closing session and gives the date as 4 December but no clock time. One reader treats the dated session record as sufficient for YES; another reads the pending rule as requiring an explicit adoption time and leaves the claim pending.",
+   "yes_requires": "The Lugano OSCE Ministerial Council formally adopts by consensus a decision naming the participating State that will chair the OSCE in 2027, either on its own or as part of a multi-year package, within the stated 3–4 December 2026 window in Europe/Zurich time. A chair’s statement, an agreement in principle, or adoption after the window does not count.",
+   "decided_by": "The OSCE Ministerial Council makes the decision. Adoption is verified by an OSCE decision text, journal, or press release; by the Swiss FDFA; or by two independent outlets from the criterion’s list."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-02T19:20:21Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Between 2026-12-03 00:00 and 2026-12-04 23:59 (Europe/Zurich), the OSCE Ministerial Council in Lugano must adopt a formal decision naming the participating State that will hold the OSCE Chairpersonship in 2027 (either alone or as part of a multi-year package).",
+   "decided_by": "Official OSCE publications (osce.org decision text, MC journal, or press release), the Swiss FDFA, or reporting by at least two specified major news outlets (Keystone-SDA, RSI/SRF, Reuters, AFP, AP)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-02T19:22:08Z",
+   "ambiguous": true,
+   "scenario": "The FDFA and an OSCE press release say the Lugano council adopted a consensus decision naming a state for 2027, while the MC journal records only a chair's statement or an agreement in principle and no MC decision. One reader treats the press release or FDFA as enough for YES; the other applies the explicit NO for a chair's statement or agreement in principle.",
+   "yes_requires": "Between 2026-12-03 00:00 and 2026-12-04 23:59 Europe/Zurich, the OSCE Ministerial Council in Lugano adopts a decision that names the participating State to hold the OSCE Chairpersonship in 2027, alone or in a package covering later years, as shown by an OSCE decision text, MC journal, or press release, or by the Swiss FDFA, or by two independent major outlets from Keystone-SDA, RSI/SRF, Reuters, A",
+   "decided_by": "OSCE publications (osce.org decision text, MC journal, or press release) or the Swiss FDFA, or failing those, two independent outlets from the named list."
+  }
+ ]
+}

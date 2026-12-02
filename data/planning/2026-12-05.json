@@ -1032,7 +1032,22 @@
        "p_if_held": 0.784,
        "p_if_not_held": 0
       },
-      "spread": 0.07
+      "spread": 0.07,
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-02T19:09:14Z",
+         "p_blind": 0.62,
+         "p": 0.7,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     },
     {
@@ -1275,6 +1290,50 @@
       "disagreement": {
        "cause": "genuine",
        "note": "p_if ran from 0.45 to 0.68 on the same facts: whether a split among economists between 25 and 50 bp shows up as a dissent at the MPC. The research step found no MPC member on record since the October minutes and six unanimous rate votes in a row (Dec 2025–Oct 2026), with dissents on size in Jun 2025 and Dec 2024; not decisive, so the spread stands and the evidence is mixed."
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-02T19:09:17Z",
+         "p_blind": 0.38,
+         "p": 0.48,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-02T19:10:34Z",
+         "p": 0.55,
+         "searches": 7,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-05/rbi-vote-4.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-02T19:10:38Z",
+         "p": 0.44,
+         "searches": 5,
+         "sources": 12,
+         "trace": "data/dossiers/2026-12-05/rbi-vote-4.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-02T19:11:52Z",
+         "p": 0.48,
+         "searches": 10,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-05/rbi-vote-4.research.json"
+        }
+       ]
       }
      }
     }
@@ -1549,7 +1608,51 @@
        "p_if_not_held": 0
       },
       "adjustment": "The calibration (Platt map, pipeline/calibration.json 2026-12-02) lifts the ensemble from 0.612 to 0.699, above the forecasters' own chance that the vote is held on the day (p_held 0.645, geometric mean of base-rate and adversarial); the decomposition cannot reach the published figure with p_if_held ≤ 1. Published figure = the calibrated ensemble as the method requires; the timing part is the forecasters' own.",
-      "spread": 0.08
+      "spread": 0.08,
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-02T19:09:22Z",
+         "p_blind": 0.78,
+         "p": 0.78,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-02T19:14:43Z",
+         "p": 0.9,
+         "searches": 7,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-05/cz-ukr-4.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-02T19:15:59Z",
+         "p": 0.72,
+         "searches": 12,
+         "sources": 12,
+         "trace": "data/dossiers/2026-12-05/cz-ukr-4.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-02T19:17:30Z",
+         "p": 0.64,
+         "searches": 19,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-05/cz-ukr-4.research.json"
+        }
+       ]
+      }
      }
     },
     {
@@ -1775,6 +1878,50 @@
       "disagreement": {
        "cause": "inputs",
        "note": "Round one: the outsider gave p_if 0.88 / p_if_not 0.40 against 0.38–0.50 / 0.05 for the others; it did not know the 14:00 Friday close, the obstruction of 27 Nov and that prints 47 and 285 moved to 9 Dec. It reran once with the union of facts and gave 0.50 / 0.12; its first figures are in its rounds."
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-02T19:09:16Z",
+         "p_blind": 0.52,
+         "p": 0.42,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-02T19:13:44Z",
+         "p": 0.78,
+         "searches": 7,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-05/cz-block-4.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-02T19:14:05Z",
+         "p": 0.58,
+         "searches": 22,
+         "sources": 19,
+         "trace": "data/dossiers/2026-12-05/cz-block-4.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-02T19:16:18Z",
+         "p": 0.67,
+         "searches": 13,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-05/cz-block-4.research.json"
+        }
+       ]
       }
      }
     }
@@ -2036,6 +2183,50 @@
         "https://kyivindependent.com/fire-in-9-story-kyiv-residential-building-as-russian-daytime-attack-kills-1-injures-7/",
         "https://www.washingtonexaminer.com/opinion/beltway-confidential/4542196/why-russia-bombing-ukraine-daylight/"
        ]
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-02T19:09:08Z",
+         "p_blind": 0.52,
+         "p": 0.48,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-02T19:11:09Z",
+         "p": 0.48,
+         "searches": 4,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-05/ua-drones-4.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-02T19:11:47Z",
+         "p": 0.52,
+         "searches": 9,
+         "sources": 24,
+         "trace": "data/dossiers/2026-12-05/ua-drones-4.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-02T19:13:01Z",
+         "p": 0.44,
+         "searches": 12,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-05/ua-drones-4.research.json"
+        }
+       ]
       }
      }
     }
@@ -2285,7 +2476,22 @@
        "version": "2026-12-02"
       },
       "calibrated": 0.694,
-      "spread": 0.06
+      "spread": 0.06,
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-02T19:09:01Z",
+         "p_blind": 0.65,
+         "p": 0.65,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     }
    ],
@@ -2537,7 +2743,51 @@
        "p_if_held": 0.933,
        "p_if_not_held": 0
       },
-      "spread": 0.12
+      "spread": 0.12,
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-02T19:09:38Z",
+         "p_blind": 0.77,
+         "p": 0.78,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-02T19:12:39Z",
+         "p": 0.42,
+         "searches": 7,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-05/br-stf-4.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-02T19:12:57Z",
+         "p": 0.65,
+         "searches": 8,
+         "sources": 13,
+         "trace": "data/dossiers/2026-12-05/br-stf-4.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-02T19:16:27Z",
+         "p": 0.43,
+         "searches": 12,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-05/br-stf-4.research.json"
+        }
+       ]
+      }
      }
     }
    ],
@@ -3022,7 +3272,22 @@
        "p_if_held": 0.989,
        "p_if_not_held": 0
       },
-      "spread": 0.13
+      "spread": 0.13,
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-02T19:09:33Z",
+         "p_blind": 0.92,
+         "p": 0.91,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     },
     {
@@ -3249,6 +3514,21 @@
       "disagreement": {
        "cause": "inputs",
        "note": "Round one spanned 50–85%: the outsider, without the dossier, did not know the Council note of 20 Nov saying unanimity will not be reached and inviting ministers to register its absence. It reran once with the union of facts (numbers removed) and gave 86%; its first figure is in its rounds."
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-02T19:09:48Z",
+         "p_blind": 0.88,
+         "p": 0.92,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
       }
      }
     }
@@ -3512,7 +3792,22 @@
        "p_if_held": 0.444,
        "p_if_not_held": 0
       },
-      "spread": 0.05
+      "spread": 0.05,
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-02T19:09:49Z",
+         "p_blind": 0.58,
+         "p": 0.58,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     }
    ],
@@ -3777,7 +4072,51 @@
        "p_if_held": 0.693,
        "p_if_not_held": 0
       },
-      "spread": 0.08
+      "spread": 0.08,
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-02T19:09:47Z",
+         "p_blind": 0.62,
+         "p": 0.64,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-02T19:16:54Z",
+         "p": 0.62,
+         "searches": 5,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-05/ca-lfs-4.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-02T19:17:18Z",
+         "p": 0.58,
+         "searches": 6,
+         "sources": 16,
+         "trace": "data/dossiers/2026-12-05/ca-lfs-4.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-02T19:18:26Z",
+         "p": 0.63,
+         "searches": 9,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-05/ca-lfs-4.research.json"
+        }
+       ]
+      }
      }
     }
    ],
@@ -4032,7 +4371,22 @@
        "p_if_held": 0.693,
        "p_if_not_held": 0
       },
-      "spread": 0.07
+      "spread": 0.07,
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-02T19:09:44Z",
+         "p_blind": 0.58,
+         "p": 0.62,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     }
    ],
@@ -4430,5 +4784,36 @@
    },
    "why": "The session runs to 15 Dec; only the rapporteur’s vote is due on 4 Dec (br-stf-4)."
   }
- ]
+ ],
+ "external_run": {
+  "at": "2026-12-02T19:23:53Z",
+  "providers": [
+   "openai gpt-6.2-sol",
+   "google gemini-4-argon",
+   "xai grok-4.7"
+  ],
+  "binary_claims": 12,
+  "forecasts": 12,
+  "contested": [
+   "rbi-vote-4",
+   "ua-drones-4",
+   "br-stf-4",
+   "cz-block-4",
+   "cz-ukr-4",
+   "ca-lfs-4"
+  ],
+  "research": 18,
+  "wording_flags": [
+   {
+    "claim": "jha-parent-4",
+    "flagged_by": [
+     "openai",
+     "google",
+     "xai"
+    ],
+    "file": "data/dossiers/2026-12-05/jha-parent-4.wording.json"
+   }
+  ],
+  "failed": []
+ }
 }

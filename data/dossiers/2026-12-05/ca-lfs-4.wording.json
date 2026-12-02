@@ -1,0 +1,32 @@
+{
+ "claim": "Statistics Canada's Labour Force Survey for November 2026, published on Friday 4 December, shows employment rising from October (a month-on-month change above zero).",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-02T19:20:26Z",
+   "ambiguous": true,
+   "scenario": "If the release is postponed to December 7, within the edition's resolution window, and reports a gain of 10,000 jobs, one reader would resolve YES under the criterion's late-release rule, while another would resolve NO because no release occurred within the December 4 event window.",
+   "yes_requires": "Statistics Canada must publish its November 2026 Labour Force Survey in The Daily, and the first published seasonally adjusted change in total employment from October to November must be at least +100. Later revisions do not count. The criterion allows a late release, but the event-window rule requires the release to occur between 08:30 and 23:59 Toronto time on December 4, 2026.",
+   "decided_by": "Statistics Canada's first publication of Labour Force Survey, November 2026 in The Daily: its publication timestamp and its reported seasonally adjusted month-on-month change in total employment."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-02T19:20:36Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The seasonally adjusted month-on-month change in total employment for November 2026 must be reported as above zero (+100 or more) in the initial release of Statistics Canada's The Daily 'Labour Force Survey, November 2026' on December 4, 2026.",
+   "decided_by": "Statistics Canada's initial publication of The Daily 'Labour Force Survey, November 2026'."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-02T19:21:23Z",
+   "ambiguous": true,
+   "scenario": "The release is postponed and does not appear on 4 Dec 2026, then later shows a positive change. The criterion says the claim stays pending, or is void only if it slips past the edition window, and is never NO merely because it is late, while the event-window rule says the claim is NO if the event does not occur in the window.",
+   "yes_requires": "Statistics Canada's first publication of The Daily \"Labour Force Survey, November 2026\" on 4 Dec 2026 reports a seasonally adjusted month-on-month change in total employment for November 2026 that is above zero, published as +100 or more.",
+   "decided_by": "That first Statistics Canada Daily release; later revisions do not count."
+  }
+ ]
+}
