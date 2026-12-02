@@ -1,0 +1,357 @@
+{
+ "edition": "2026-12-04",
+ "frozen_at": "2026-12-02T12:27:00+01:00",
+ "revisions": [
+  {
+   "claim": "cz-budget-3",
+   "probability": 0.97,
+   "kind": "forecast",
+   "reason": "The Chamber passed the pension bill that stood before the budget on Wednesday morning and voted, with 66 of the 105 deputies present in favour, to sit past 21:00 so it can approve the 2027 budget the same day (forecasters 0.93, 0.92, 0.89, 0.94, 0.85).",
+   "reason_cs": "Sněmovna ve středu dopoledne schválila důchodovou novelu, která byla na pořadu před rozpočtem, a hlasy 66 ze 105 přítomných si odhlasovala jednání i po 21. hodině, aby mohla rozpočet na rok 2027 schválit ještě týž den (odhady prognostiků 0,93, 0,92, 0,89, 0,94, 0,85).",
+   "sources": [
+    {
+     "title": "ČT24: Poslanci schválili reformu penzí, čeká je i státní rozpočet (2 Dec, updated 09:10)",
+     "url": "https://ct24.ceskatelevize.cz/clanek/domaci/poslanci-budou-schvalovat-reformu-penzi-i-statni-rozpocet-380135"
+    },
+    {
+     "title": "ČTK: Sněmovna dnes může kvůli schvalování rozpočtu znovu jednat i v noci (2 Dec 09:24)",
+     "url": "https://www.ceskenoviny.cz/zpravy/-koalice-opet-zamezila-snaze-opozice-o-projednani-okamurova-konce-v-cele-snemovny/2909226"
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "claim": "cz-budget-3",
+   "at": "2026-12-02T12:26:00+01:00",
+   "agents": [
+    {
+     "role": "base-rate",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-02T12:23:55+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.94,
+     "reason_blind": "Budget third readings on a meeting's agenda were dealt with at that meeting 5/5, bills reaching a third-reading vote pass 0.97–0.99, slip rate 0.089. F1 and F2 move timing: the pension bill, the main threat to Wednesday's slot, passed on Wednesday morning, the budget is next, a night sitting is authorised and Thursday is spare. Outcome risk stays small.",
+     "at": "2026-12-02T12:24:00+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.93,
+     "reason": "Earlier figures in this case ran 13 points too optimistic, almost all on readings that overran their day, so I trim slightly; this time the pension bottleneck is cleared with 1.5 days left. No markets.",
+     "p_held": 0.95,
+     "p_if_held": 0.98,
+     "base_rate": {
+      "class": "cz-chamber state_budget_third_reading dealt with at meeting (9th+10th term)",
+      "rate": 1,
+      "n": 5
+     }
+    },
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-02T12:23:58+01:00",
+     "inputs_blind": [
+      "own-research",
+      "overnight-facts"
+     ],
+     "p_blind": 0.93,
+     "searches": 2,
+     "reason_blind": "Pension bill passed third reading; budget third reading next with a night sitting voted 66/105; coalition about 107–108 against 92, and Thursday is a buffer. Remaining risk: ~140 amendment votes plus filibuster pushing the vote to Friday.",
+     "at": "2026-12-02T12:24:17+01:00",
+     "inputs": [
+      "own-research",
+      "overnight-facts",
+      "dossier",
+      "signals"
+     ],
+     "p": 0.92,
+     "reason": "Dossier: recent budget third readings finished the day they started and the majority can sit overnight without an opposition veto. Earlier figures erred toward yes on timing, so I trim. New facts move timing, not outcome; no report of a final vote as of 12:24.",
+     "sources": [
+      "https://ct24.ceskatelevize.cz/clanek/domaci/poslanci-budou-schvalovat-reformu-penzi-i-statni-rozpocet-380135",
+      "https://www.ceskenoviny.cz/zpravy/-koalice-opet-zamezila-snaze-opozice-o-projednani-okamurova-konce-v-cele-snemovny/2909226",
+      "https://www.novinky.cz/clanek/ekonomika-duchodci-dostanou-prispevek-dva-tisice-korun-poslanci-schvalili-i-pridavani-po-osmdesatce-40611601"
+     ]
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-02T12:23:51+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.9,
+     "reason_blind": "Case for a slip: class rate 0.089, 27 speakers, ~140 amendment votes, both earlier readings overran, Thursday crowded (38th sitting 09:00, interpellations 14:30). Against: pensions already passed, night sitting carried, window runs to Thursday night.",
+     "at": "2026-12-02T12:23:53+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.89,
+     "reason": "No market; shaded a point because earlier figures in this case ran ~13 points too high for yes. Remaining risk is an obstruction-driven overnight break with resumption on Friday.",
+     "p_held": 0.91,
+     "p_if_held": 0.98
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-02T12:24:55+01:00",
+     "inputs": [
+      "signals",
+      "dossier",
+      "overnight-facts"
+     ],
+     "p": 0.94,
+     "reason": "No market covers the claim; anchor is the dossier's timing base rate plus new facts: pensions passed (F2), night sitting voted (F1), Thursday fallback; last three budgets finished third reading in one day of 5–9.5 hours.",
+     "market_note": null
+    },
+    {
+     "role": "outsider",
+     "model": "claude-sonnet-5-5",
+     "at_blind": "2026-12-02T12:24:06+01:00",
+     "inputs_blind": [
+      "own-research",
+      "reference-data"
+     ],
+     "p_blind": 0.86,
+     "searches": 3,
+     "reason_blind": "Budget set for third reading Wed after pensions; coalition pushed through night sitting; Thursday buffer; slip rate 0.089. Disclosure: first command printed the claim JSON with earlier agents' blocks, so not fully blind.",
+     "at": "2026-12-02T12:24:06+01:00",
+     "inputs": [
+      "own-research",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.85,
+     "reason": "Earlier figures on this question ran ~13 points too yes-leaning (0 of 3), so I trim a point while staying above the Wed-only 66%.",
+     "sources": [
+      "https://www.forum24.cz/zive-snemovna-rozhodne-o-rozpoctu-se-schodkem-386-miliard-poslance-ceka-i-duchodova-novela"
+     ]
+    }
+   ],
+   "combined": 0.9106,
+   "calibrated": 0.9672,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "base-rate": 1,
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1,
+     "outsider": 1
+    },
+    "platt": {
+     "a": 0.2215,
+     "b": 1.3624
+    },
+    "version": "2026-12-02"
+   },
+   "published": 0.97,
+   "morning": 0.87,
+   "red_team": {
+    "case_for_morning": "Thursday is crowded (38th sitting at 09:00, interpellations at 14:30); with about 140 amendment votes, 27 speakers and both earlier readings of this bill overrunning their day, a filibuster into the night followed by a night break could leave the final vote without a Thursday slot. The vote to sit past 21:00 shows intent, not a cap on debate.",
+    "case_for_further": "The risk that drove the morning discount, the pension bill eating Wednesday, is gone: it passed by about 09:10 and the budget has all of Wednesday and Thursday ahead, with no opposition veto on sitting late; the last three budget third readings took 5–9.5 hours, and approval once held is near certain.",
+    "stronger": "The revision: about 36 hours available against a 5–9.5-hour precedent; 0.97 is about right and should not go higher, since a long filibuster plus an agreed night break remains a ~3% path to Friday. Four searches found no obstruction plan, defection or agreed break.",
+    "factor": "p_held (0.874 → about 0.975); p_if_held unchanged at 0.995."
+   },
+   "market": null,
+   "disagreement": {
+    "cause": "genuine",
+    "note": "Spread 0.09 (0.85–0.94), within the limit; the outsider is lowest on the case record."
+   },
+   "decomposition": {
+    "morning": {
+     "p_held": 0.874,
+     "p_if_held": 0.995
+    },
+    "afternoon": {
+     "p_held": 0.975,
+     "p_if_held": 0.995
+    },
+    "note": "The forecasters' geometric means were p_held 0.93 and p_if_held 0.98; as in the morning, the calibrated figure is above their product, so p_held is scaled to keep the product equal to the published 0.97."
+   }
+  },
+  {
+   "claim": "india-rs-3",
+   "at": "2026-12-02T12:26:00+01:00",
+   "agents": [
+    {
+     "role": "base-rate",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-02T12:23:55+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.73,
+     "reason_blind": "Modi-era amendment bills taken up in the Rajya Sabha after Lok Sabha passage passed in the scheduled sitting 4/4 (wider class ~0.97); outcome lowered to ~0.86 for thin arithmetic (159–174 vs ~163). F3/F4 move timing: a 16-hour debate begun after 14:00 Wed puts the divisions late Thursday, risking a run past 23:59 IST.",
+     "at": "2026-12-02T12:24:00+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.73,
+     "reason": "No earlier figures in this case; no markets; unsourced remarks and vote projections are not new facts, so the blind figure stands.",
+     "p_held": 0.85,
+     "p_if_held": 0.86,
+     "base_rate": {
+      "class": "constitutional amendment bills voted in Rajya Sabha after Lok Sabha passage (wider class)",
+      "rate": 0.97,
+      "n": 105,
+      "hint": {
+       "class": "Modi-era amendments voted in the scheduled Rajya Sabha sitting",
+       "rate": 1,
+       "n": 4
+      }
+     }
+    },
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-02T12:23:58+01:00",
+     "inputs_blind": [
+      "own-research",
+      "overnight-facts"
+     ],
+     "p_blind": 0.78,
+     "searches": 2,
+     "reason_blind": "The Hindu live (13:21 IST, PTI): BJD formally announced support; with NDA+nominated ~151, DMK 8, YSRCP 4, BRS 3 support is ~170 vs ~163 needed. Timing is the main risk: debate began ~14:16 IST Wed with 16 hours allotted.",
+     "at": "2026-12-02T12:24:17+01:00",
+     "inputs": [
+      "own-research",
+      "overnight-facts",
+      "dossier",
+      "signals"
+     ],
+     "p": 0.8,
+     "reason": "No earlier figures; dossier's 4/4 record and the Lok Sabha voting on schedule despite disruption; BJD support moves the outcome up, the late start keeps a real chance of slipping past midnight Thursday.",
+     "sources": [
+      "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece"
+     ]
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-02T12:23:51+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.84,
+     "reason_blind": "16 hours of debate from 14:00 Wed then special-majority divisions on each clause put the final vote late Thursday, with real risk of running past 23:59 IST or disruption; arithmetic thin. Against: moved on schedule with fixed allocation, YSRCP and BRS committed, absences lower the bar.",
+     "at": "2026-12-02T12:23:53+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.84,
+     "reason": "Signals hold no market, only projections already in the dossier; no earlier figures in this case.",
+     "p_held": 0.9,
+     "p_if_held": 0.93
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-02T12:24:55+01:00",
+     "inputs": [
+      "signals",
+      "dossier",
+      "overnight-facts"
+     ],
+     "p": 0.88,
+     "reason": "No market covers the claim (searches 11:24Z found only unrelated markets). Binomial attendance model by party (NDA+nominated 151, DMK 8, YSRCP 4, BRS 3, BJD 5 at 75%) against ~73 opposed passes two-thirds of present and voting in nearly every draw; main risk is timing near 23:59 IST.",
+     "market_note": null
+    },
+    {
+     "role": "outsider",
+     "model": "claude-sonnet-5-5",
+     "at_blind": "2026-12-02T12:24:06+01:00",
+     "inputs_blind": [
+      "own-research",
+      "reference-data"
+     ],
+     "p_blind": 0.88,
+     "searches": 2,
+     "reason_blind": "Rajya Sabha took the bill up today for a 16-hour debate; NDA projects ~175 vs 163 needed; window to 23:59 Thu fits; risks thin margin, BJD wobble, slip ~0.085. Disclosure: first command printed earlier agents' blocks, so not fully blind.",
+     "at": "2026-12-02T12:24:06+01:00",
+     "inputs": [
+      "own-research",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.88,
+     "reason": "No earlier figures for this case; ETV counts match my own; a day of buffer remains.",
+     "sources": [
+      "https://www.thehansindia.com/news/cities/new-delhi/rajya-sabha-constitution-amendment-bill-delimitation-bill-union-territories-laws-bill-taken-up-for-discussion-1147777",
+      "https://newsonair.gov.in/rajya-sabha-takes-up-constitution-132nd-amendment-delimitation-uts-laws-bills-for-consideration-and-passing/"
+     ]
+    }
+   ],
+   "combined": 0.8327,
+   "calibrated": 0.9174,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "base-rate": 1,
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1,
+     "outsider": 1
+    },
+    "platt": {
+     "a": 0.2215,
+     "b": 1.3624
+    },
+    "version": "2026-12-02"
+   },
+   "published": 0.88,
+   "morning": 0.88,
+   "market": null,
+   "disagreement": {
+    "cause": "genuine",
+    "note": "Spread 0.15 (0.73–0.88); base-rate weighs the late start of a 16-hour debate most heavily. Calibrated 0.917 is 3.7 points and 0.42 in log-odds from the morning 0.88: below the display threshold, morning figure stands."
+   },
+   "decomposition": {
+    "morning": {
+     "p_held": 0.902,
+     "p_if_held": 0.976
+    },
+    "afternoon": {
+     "p_held": 0.875,
+     "p_if_held": 0.894
+    },
+    "note": "Geometric means of the base-rate and adversarial factors; the new facts (debate taken up after 14:00 Wed with 16 hours allotted; BJD support reported) move p_held down slightly and do not settle p_if_held."
+   }
+  }
+ ],
+ "factcheck": {
+  "flags": 2,
+  "checked": 2,
+  "wrong": 1,
+  "right": 0,
+  "open": 1
+ },
+ "meta": {
+  "unreachable": [
+   "psp.cz (connection reset)"
+  ],
+  "not_revised": "india-rs-3: recomputed (calibrated 0.917), below the display threshold; the Rajya Sabha took up the bills after 14:00 IST Wed with 16 hours allotted, vote expected Thursday. huang-3, huang-oath-3: committee page unchanged (Thu 3 Dec 10:00, Dirksen 106, sole witness Huang). eu-jha-3, gulf-ukmto-3, tsla-3, cz-pl-3, cz-chamber38-3, ry-3, us-claims-3, us-ism-3, tr-cpi-3: nothing new found since the freeze.",
+  "factcheck_notes": "in-parliament '11 abstentions' in the April Lok Sabha vote: wrong (Indian Express: 298–230, zero abstentions, 11 MPs absent) → correction. us-huang 'Scott invited Huang on 13 November': open; the flag's source does not concern the hearing, and the committee made the request public on 13 November (Fortune, @BankingGOP), while the letter's own date could not be read."
+ }
+}
