@@ -1076,166 +1076,243 @@
      "signals": "data/dossiers/2026-12-05/rbi-vote-4.signals.md",
      "depends": {
       "on": "rbi-4",
-      "p_if": 0.558,
+      "p_if": 0.714,
       "p_if_not": 0
      },
-     "probability": 0.44,
+     "probability": 0.56,
      "forecast": {
       "agents": [
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-02T19:05:18+01:00",
+        "at_blind": "2026-12-02T21:18:10+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "reason_blind": "Given +25bp, unanimity needs all three hawkish-leaning members (Gupta, I. Bhattacharyya, S. Bhattacharya) to forgo 50 and both doves to forgo a pause; October was 6-0 but own unanimity class is 1/2 and outside disagreement on size is wide, so ~even.",
+        "reason_blind": "Wider class (Policy Edge, 1 Dec 2026, added fact): >70% of MPC meetings with CPI >6% unanimous; 8 straight unanimous rate votes since Aug 2025 incl. Oct 2026 hike (+0.3). Given +25bp, doves Kumar/Singh are satisfied; RBI-internal members rarely dissent; only risk is a hawk (e.g. S. Bhattacharya) voting 50bp amid 25/50 split and generalising inflation (25 Nov bulletin) (-0.25). Slip 0.005. p_if_not=0 by criterion.",
+        "p_if_blind": 0.78,
+        "p_if_not_blind": 0,
+        "p_blind": 0.608,
         "searches": 0,
-        "at": "2026-12-02T19:36:37+01:00",
+        "at": "2026-12-02T21:22:36+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "reason": "No market or forecaster on the vote split. October's 6-0 is offset by wide disagreement on size, so unanimity given +25bp stays about even. No earlier figures.",
-        "p_held": 0.995,
-        "p_if_blind": 0.5,
-        "p_if_not_blind": 0,
-        "p_if": 0.5,
+        "reason": "Class: >70% of RBI MPC meetings with CPI >6% unanimous (Policy Edge, 1 Dec 2026); 8 straight unanimous rate votes incl. Oct 2026 hike. Given +25bp, doves content and internal members rarely dissent; risk is a hawk voting 50bp amid 25/50 split and generalising inflation. Signals: no vote-split market (Polymarket only on size, +25 at 0.735), nothing to move on; new case, no earlier figures to take. p_if_not=0 by criterion.",
+        "p_if": 0.78,
         "p_if_not": 0,
+        "p": 0.608,
+        "p_held": 0.995,
         "base_rate": {
-         "class": "central-bank-unanimity-stated",
-         "rate": 0.5,
-         "n": 2,
-         "source": "pipeline/reference-classes.json",
+         "class": "RBI MPC meetings held with CPI inflation above 6% that were unanimous on the repo rate",
+         "rate": 0.72,
+         "n": "not stated by source (implied >=10)",
+         "source": "https://www.policyedge.in/p/rbis-mpc-voting-record-how-dissent-shapes-monetary-policy-signals via dossier added facts",
          "hint": {
-          "class": "RBI hiking-cycle unanimous votes",
+          "class": "RBI MPC rate votes in current hiking cycle",
           "rate": 1,
           "n": 1
          }
         },
-        "p": 0.39,
-        "p_blind": 0.39
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-02T19:36:37+01:00",
+          "p": 0.39,
+          "reason": "No market or forecaster on the vote split. October's 6-0 is offset by wide disagreement on size, so unanimity given +25bp stays about even. No earlier figures.",
+          "p_if": 0.5,
+          "p_if_not": 0
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-02T19:05:50+01:00",
+        "at_blind": "2026-12-02T21:18:59+01:00",
         "inputs_blind": [
          "own-research",
          "dossier"
         ],
-        "reason_blind": "October hike was 6-0, but with outside economists split 25 vs 50, a 25bp decision invites a hawkish 50bp dissent (Gupta, I. Bhattacharyya, S. Bhattacharya flagged real rates); doves Kumar/Singh unlikely to vote hold with CPI above 6%. NO by definition if rbi-4 fails.",
-        "searches": 0,
-        "at": "2026-12-02T19:37:02+01:00",
+        "reason_blind": "Given +25bp: Oct 7 hike was 6-0; Ram Singh backs 'incremental, mild' hikes; Oct CPI 6.09% (Nov 12) kills a dovish hold vote. Risk is a hawk voting 50 (forecasters split 25/50). Added fact weighed up: PolicyEdge (1 Dec) shows 8 straight unanimous rate votes and >70% unanimity when CPI>6%, 2022's early hikes unanimous; RBI bulletin (25 Nov) on generalisation undercuts Kumar dovishness. 0.62 own -> 0.72.",
+        "p_if_blind": 0.72,
+        "p_if_not_blind": 0,
+        "p_blind": 0.562,
+        "p_if_own": 0.62,
+        "p_if_not_own": 0,
+        "searches": 6,
+        "at": "2026-12-02T21:22:49+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "reason": "No vote market or forecaster; size split among economists still argues for a possible 50bp dissent if 25 is chosen. No earlier figures in this case.",
-        "p_if_blind": 0.45,
-        "p_if_not_blind": 0.01,
-        "p_if": 0.45,
-        "p_if_not": 0.01,
+        "reason": "Given +25bp: Oct 2026 hike 6-0; 8 straight unanimous rate votes (PolicyEdge, 1 Dec); >70% unanimity with CPI>6%; Oct CPI 6.09% and RBI bulletin generalisation make a dovish hold vote unlikely. Main risk a hawk voting 50: Polymarket prices 50+ at 0.245 and Nomura leans 50, so size is a live debate; trimmed 0.72 to 0.68. No vote market. New case, nothing to take from earlier figures.",
+        "p_if": 0.68,
+        "p_if_not": 0,
+        "p": 0.53,
         "base_rate": {
-         "class": "central-bank-unanimity-stated",
-         "rate": 0.5,
-         "n": 2,
-         "source": "pipeline/reference-classes.json",
+         "class": "RBI MPC meetings with CPI above 6% (PolicyEdge authors' count)",
+         "rate": 0.7,
+         "n": null,
+         "source": "https://www.policyedge.in/p/rbis-mpc-voting-record-how-dissent-shapes-monetary-policy-signals (via dossier added facts)",
          "hint": {
-          "class": "RBI rate votes this cycle unanimous",
+          "class": "RBI MPC rate votes, current hiking cycle",
           "rate": 1,
           "n": 1
          }
         },
-        "p": 0.353,
-        "p_blind": 0.353
+        "sources": [
+         "https://www.deccanherald.com/business/rbi-mpc-meeting-2026-repo-rate-hiked-by-25-basis-points-to-55-gdp-growth-forecast-raised-to-71-for-fy27-lending-rate-home-loan-auto-loan-newsalert-4173194",
+         "https://lapaasvoice.com/nomura-expects-25-bps-rbi-rate-hike-in-december-as-inflation-risks-rise/",
+         "https://upstox.com/news/business-news/financial-regulations/rbi-mpc-member-warns-projected-inflation-could-turn-real-policy-rate-negative/article-202177/",
+         "https://theprint.in/economy/higher-inflation-price-pressure-spillover-led-to-rbi-hiking-rate-mpc-minutes/3078049/",
+         "https://univest.in/blogs/rbi-policy-december-2026-preview",
+         "https://www.billcut.com/blogs/rbi-policy-december-2026/",
+         "https://theprint.in/economy/indias-october-retail-inflation-breaches-rbis-6-ceiling-odds-of-december-repo-rate-hike-rise/3097181/",
+         "https://econotimes.com/SBI-Research-Sees-25-Basis-Point-RBI-Rate-Hike-in-December-1776213"
+        ],
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-02T19:37:02+01:00",
+          "p": 0.353,
+          "reason": "No vote market or forecaster; size split among economists still argues for a possible 50bp dissent if 25 is chosen. No earlier figures in this case.",
+          "p_if": 0.45,
+          "p_if_not": 0.01
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-02T19:05:23+01:00",
+        "at_blind": "2026-12-02T21:18:08+01:00",
         "inputs_blind": [
-         "dossier"
+         "dossier",
+         "reference-data"
         ],
-        "reason_blind": "If the MPC picks 25 bp while outside economists are split on size, a single vote for 50 (S. Bhattacharya on real rates, or a hawkish internal member) is quite plausible, though internal members rarely break with the Governor and October was 6-0; the two doves have no reason to vote against 25. If rbi-4 fails the claim is NO by definition.",
+        "reason_blind": "Given +25 bp. Case for a split: economists divided 25 vs 50 (BusinessLine 2 Dec), S. Bhattacharya doubted real rates in Oct minutes, Kumar/Singh opposed the stance 4-2, 2022 cycle saw late-hike dissents. Against: Oct hike 6-0; added fact (Policy Edge, 1 Dec) of eight unanimous rate votes since Aug 2025 and >70% unanimity with CPI above 6%, weighed as the main class though unchecked; RBI bulletin on generalisation weakens a hold dissent. Slip 0.005.",
+        "p_if_blind": 0.72,
+        "p_if_not_blind": 0,
+        "p_blind": 0.562,
         "searches": 0,
-        "at": "2026-12-02T19:37:52+01:00",
+        "at": "2026-12-02T21:23:02+01:00",
         "inputs": [
          "dossier",
+         "reference-data",
          "signals"
         ],
-        "reason": "No market or forecaster on the vote split, so blind stands: with a 25 bp outcome a single vote for 50 is a live risk given the split among outside economists; no earlier figures in this case.",
-        "p_if_blind": 0.55,
-        "p_if_not_blind": 0.01,
-        "p_if": 0.55,
-        "p_if_not": 0.01,
+        "reason": "Given +25 bp: Oct 2026 hike was 6-0 and Policy Edge (1 Dec, unchecked) counts eight unanimous rate votes since Aug 2025 and >70% unanimity with CPI above 6%. Against: economists split 25 vs 50, S. Bhattacharya doubted real rates in Oct, Kumar/Singh opposed the stance 4-2. Signals: no market on the vote; Polymarket +25 at 0.735 vs +50 at 0.245 and Nomura 60% for 50 show a close size call, so a 50 bp dissent is a touch likelier: 0.72 to 0.70. New case, nothing to take from earlier figures.",
+        "p_if": 0.7,
+        "p_if_not": 0,
+        "p": 0.546,
+        "p_held": 0.99,
+        "p_if_held": 0.7,
         "base_rate": {
-         "class": "central-bank-unanimity-stated",
-         "rate": 0.5,
-         "n": 2,
-         "source": "pipeline/reference-classes.json via dossier",
+         "class": "RBI MPC meetings with inflation above 6% that were unanimous on the rate (Policy Edge authors' count, unverified)",
+         "rate": 0.7,
+         "n": null,
+         "source": "https://www.policyedge.in/p/rbis-mpc-voting-record-how-dissent-shapes-monetary-policy-signals via dossier",
          "hint": {
-          "class": "RBI rate votes this hiking cycle",
+          "class": "RBI MPC rate votes since Aug 2025 unanimous",
           "rate": 1,
-          "n": 1
+          "n": 8
          }
         },
-        "p": 0.431,
-        "p_blind": 0.431
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-02T19:37:52+01:00",
+          "p": 0.431,
+          "reason": "No market or forecaster on the vote split, so blind stands: with a 25 bp outcome a single vote for 50 is a live risk given the split among outside economists; no earlier figures in this case.",
+          "p_if": 0.55,
+          "p_if_not": 0.01
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
+        "blind": "none (anchor works from the signals)",
         "searches": 0,
-        "at": "2026-12-02T19:06:00+01:00",
+        "at": "2026-12-02T21:18:01+01:00",
         "inputs": [
          "dossier",
          "signals",
          "reference-data"
         ],
-        "reason": "Given a 25bp hike, unanimity is the habit under Malhotra (October 6-0), but the 25-vs-50 split among outside economists and hawkish signals from Gupta, I. Bhattacharyya and S. Bhattacharya make a size dissent plausible, so 0.60. If rbi-4 is NO the claim is NO by criterion. New case, no earlier figures.",
-        "p_if": 0.6,
-        "p_if_not": 0.01,
+        "reason": "No market on the vote (Polymarket only on size: +25 0.735), so base-rate anchor: Policy Edge (1 Dec) counts >70% of RBI MPC meetings with CPI >6% unanimous, 8 straight unanimous rate votes incl. Oct 2026 6-0 hike. Trim slightly: 25-vs-50 split among economists makes a hawk 50bp vote plausible; Oct CPI 6.1% and generalising makes a dovish hold vote unlikely. Earlier figures: new case, nothing to take. p_if_not 0 (logically NO).",
+        "p_if": 0.72,
+        "p_if_not": 0,
+        "p": 0.562,
         "anchor": {
          "kind": "base-rate",
-         "detail": "October 2026 vote unanimous (1/1); no market on vote split (Polymarket +25bp 0.735 is only the upper bound)"
+         "detail": "Policy Edge 2026-12-01: >70% of MPC meetings with inflation above 6% unanimous; last 8 rate votes unanimous (authors' counts, not checked vs RBI)"
         },
         "base_rate": {
-         "class": "RBI MPC rate vote unanimous, this cycle",
-         "rate": 1,
-         "n": 1,
-         "source": "dossier",
-         "hint": null
+         "class": "RBI MPC rate votes at meetings with CPI inflation above 6%",
+         "rate": 0.72,
+         "n": null,
+         "source": "https://www.policyedge.in/p/rbis-mpc-voting-record-how-dissent-shapes-monetary-policy-signals (via dossier added facts); n not stated, '>70%'"
         },
-        "blind": "none (anchor works from the signals)",
-        "p": 0.47
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-02T19:06:00+01:00",
+          "p": 0.47,
+          "reason": "Given a 25bp hike, unanimity is the habit under Malhotra (October 6-0), but the 25-vs-50 split among outside economists and hawkish signals from Gupta, I. Bhattacharyya and S. Bhattacharya make a size dissent plausible, so 0.60. If rbi-4 is NO the claim is NO by criterion. New case, no earlier figures.",
+          "p_if": 0.6,
+          "p_if_not": 0.01
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-02T19:05:12+01:00",
+        "at_blind": "2026-12-02T21:20:25+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "reason_blind": "October hike was 6-0; if they hike 25bp likely unanimous though a 50bp or hold dissent possible.",
-        "searches": 0,
-        "at": "2026-12-02T19:38:43+01:00",
+        "reason_blind": "Given a 25bp hike to 5.75: the Oct 7 2026 hike to 5.50 was 6-0 (minutes 21 Oct), though 4-2 on stance (Singh, Kumar opposed); Gupta and Bhattacharya flagged more hikes (Swarajya, 22 Oct). Same direction, small size, so unanimity likely; residual risk of a dove voting hold. Slip risk 0.5%. If rbi-4 is NO, claim is NO by criterion.",
+        "p_if_blind": 0.75,
+        "p_if_not_blind": 0,
+        "p_blind": 0.585,
+        "searches": 4,
+        "at": "2026-12-02T21:24:22+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "reason": "Oct hike was unanimous; no vote market; some risk of a 50bp-leaning dissent.",
-        "p_if_blind": 0.75,
-        "p_if_not_blind": 0,
+        "reason": "Oct 7 hike to 5.50 was 6-0 (minutes 21 Oct); same-direction small moves usually unanimous. But Polymarket (2 Dec) gives 50bp+ 24.5% vs 25bp 73.5%, so a 25bp outcome may leave a hawk voting 50 (counts NO); hence lowered from 0.75. No vote-split market or bookmaker. New case, no earlier figures to take. If rbi-4 NO, claim NO.",
         "p_if": 0.68,
         "p_if_not": 0,
         "p": 0.53,
-        "p_blind": 0.585
+        "base_rate": {
+         "class": "central-bank-decision slip",
+         "rate": 0.005,
+         "n": 19,
+         "source": "slip.mjs central-bank-decision",
+         "hint": null
+        },
+        "sources": [
+         "https://www.corplawupdates.in/updates/rbi-mpc-minutes-october-2026-repo-rate-5-50-rate-cuts-off-table",
+         "https://swarajyamag.com/economy/rbi-signals-further-rate-hikes-as-inflation-nears-6-per-cent-ceiling",
+         "https://www.khaleejtimes.com/business/markets-bet-on-reserve-bank-of-india-rate-hike-as-inflation-pressure-builds"
+        ],
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-02T19:38:43+01:00",
+          "p": 0.53,
+          "reason": "Oct hike was unanimous; no vote market; some risk of a 50bp-leaning dissent.",
+          "p_if": 0.68,
+          "p_if_not": 0
+         }
+        ]
        }
       ],
       "market": null,
@@ -1251,12 +1328,12 @@
       "signals": "data/dossiers/2026-12-05/rbi-vote-4.signals.md",
       "missing": [],
       "base_rate": {
-       "class": "central-bank-unanimity-stated",
-       "rate": 0.5,
-       "n": 2,
-       "source": "pipeline/reference-classes.json",
+       "class": "RBI MPC meetings held with CPI inflation above 6% that were unanimous on the repo rate",
+       "rate": 0.72,
+       "n": "not stated by source (implied >=10)",
+       "source": "https://www.policyedge.in/p/rbis-mpc-voting-record-how-dissent-shapes-monetary-policy-signals via dossier added facts",
        "hint": {
-        "class": "RBI hiking-cycle unanimous votes",
+        "class": "RBI MPC rate votes in current hiking cycle",
         "rate": 1,
         "n": 1
        }
@@ -1266,14 +1343,14 @@
        "why": "Requires a hike (a change) with a unanimous vote.",
        "set_by": "desk, before the forecasters reported"
       },
-      "combined": 0.434,
+      "combined": 0.557,
       "decomposition": {
        "p_held": 0.995,
-       "p_if_held": 0.442,
+       "p_if_held": 0.563,
        "p_if_not_held": 0
       },
-      "adjustment": "Dependent claim (METHODOLOGY 20): published figure = rbi-4 (0.78) × p_if (0.558) + (1 − 0.78) × p_if_not (0); p_if and p_if_not are the geometric means of the five forecasters' odds. Agent p = the main figure applied to each forecaster's p_if and p_if_not.",
-      "spread": 0.177,
+      "adjustment": "Dependent claim (METHODOLOGY 20): published figure = rbi-4 (0.78) × p_if (0.714) + (1 − 0.78) × p_if_not (0); p_if and p_if_not are the geometric means of the five forecasters' odds. Agent p = the main figure applied to each forecaster's p_if and p_if_not. Rerun in the evening check of 2026-12-02 on the dossier with the facts confirmed from the vendors' leads.",
+      "spread": 0.078,
       "research": {
        "at": "2026-12-02T18:42:00Z",
        "question": "Is any MPC member on record since the October 2026 minutes favouring 50 bp or a pause? How often has the MPC rate vote been unanimous over the last ~10 meetings?",
@@ -1334,6 +1411,32 @@
          "trace": "data/dossiers/2026-12-05/rbi-vote-4.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-02T21:28:47+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 19,
+       "leads_distinct": 12,
+       "already_in_dossier": 6,
+       "facts_confirmed": 2,
+       "added": [
+        "https://www.policyedge.in/p/rbis-mpc-voting-record-how-dissent-shapes-monetary-policy-signals",
+        "https://indianexpress.com/article/business/india-retail-inflation-november-2026-rbi-report-10978576/"
+       ],
+       "reforecast": true,
+       "before": 0.434,
+       "after": 0.557,
+       "published_before": 0.44,
+       "published_after": 0.56,
+       "material": [
+        "Policy Edge, 1 Dec: no dissent on the repo rate at the last eight MPC meetings (since August 2025), and more than 70% of meetings held with inflation above 6% were unanimous (the authors' counts, not checked against RBI records).",
+        "Indian Express, 25 Nov, on the RBI's November bulletin: food-price pressure stayed broad-based to 19 November and October inflation (6.1%) became more generalised."
+       ],
+       "note": "Five forecasters rerun (blind without the signals file, then final; the outsider without the dossier). Policy Edge (1 Dec): eight straight unanimous rate votes and more than 70% unanimity with inflation above 6%, a wider class than the dossier's n = 1. Dependent claim: before/after are the combined figure; p_if 0.558 → 0.714, p_if_not 0 → 0, main claim rbi-4 0.78 → 0.78."
       }
      }
     }
@@ -1397,162 +1500,217 @@
      },
      "dossier": "data/dossiers/2026-12-05/cz-ukr-4.md",
      "signals": "data/dossiers/2026-12-05/cz-ukr-4.signals.md",
-     "probability": 0.7,
+     "probability": 0.62,
      "forecast": {
       "agents": [
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-02T19:05:10+01:00",
+        "at_blind": "2026-12-02T21:18:06+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "reason_blind": "Wider class: fixed-slot bill items dealt with at the meeting 0.738 (logit +1.04); per-day and slip class cz-chamber-fixed-slot (0.31 slip) plus the 1/2 Friday hint pull down ~0.3 logit to ~0.68 held; item 1 with 2 speakers and a 129-0 slot vote incl. ODS/STAN offsets further cuts. Passage if voted ~0.98 (23/23 gov bills, coalition 108).",
+        "reason_blind": "Class: 9th-term bills with fixed slot dealt with at meeting 262/355 (0.738); slip cz-chamber-fixed-slot 0.314. -0.3 lo: claim needs same day, 14:00 Friday cutoff; added ČTK 27 Nov fact that opposition can block extension past 14:00, plus obstruction posture, slipped once 6 Nov. +0.3 lo: item 1, 2 speakers, slot 129-0 with ODS/STAN; 8 amendments only. Passage if voted 0.99 (23/23).",
+        "p_blind": 0.66,
         "searches": 0,
-        "at": "2026-12-02T19:36:54+01:00",
+        "at": "2026-12-02T21:20:46+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "reason": "No market or model. Our earlier figures in this case ran 32 points too high on Friday Chamber passages (6 Nov all no), so I trim the held probability from 0.68 to 0.62.",
-        "p_blind": 0.66,
-        "p": 0.6,
-        "p_held": 0.62,
-        "p_if_held": 0.98,
+        "reason": "Fixed-slot bill items dealt with at meeting 262/355 (0.738); slip class 0.314. Item 1 of Friday block, 2 speakers, slot carried 129-0 with ODS/STAN (+); same-day need, 14:00 cutoff the opposition can block (ČTK 27 Nov), obstruction, slipped 6 Nov (-). Passage if voted 0.99. No market; earlier figures in this case ran 32 pts too high on yes (cz-chamber-any-1 76% missed), so trimmed from 0.66.",
+        "p": 0.62,
+        "p_held": 0.63,
+        "p_if_held": 0.99,
         "base_rate": {
-         "class": "9th term bill items with fixed slot dealt with at the meeting",
+         "class": "cz-chamber bill items with fixed slot dealt with at meeting (9th term)",
          "rate": 0.738,
          "n": 355,
-         "source": "pipeline/reference-data/cz-chamber.json",
+         "source": "pipeline/reference-data/cz-chamber.json agenda_items.bill_items_with_fixed_slot",
          "hint": {
           "class": "first item of this term's Friday third-reading block finished same day",
           "rate": 0.5,
           "n": 2
          }
-        }
+        },
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-02T19:36:54+01:00",
+          "p": 0.6,
+          "reason": "No market or model. Our earlier figures in this case ran 32 points too high on Friday Chamber passages (6 Nov all no), so I trim the held probability from 0.68 to 0.62."
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-02T19:06:28+01:00",
+        "at_blind": "2026-12-02T21:19:07+01:00",
         "inputs_blind": [
          "own-research",
          "dossier"
         ],
-        "reason_blind": "Item 1 of a fixed Friday block (slot carried 129-0 with ODS/STAN votes), only 2 registered speakers, coalition 108/200 and passage near-certain once voted; risk is opposition obstruction (fee-bill fight, agenda motions ate ~1h45 on 27 Nov) and the 14:00 default end, though the coalition extended unanimously last Friday. The bill already slipped once (6 Nov).",
-        "searches": 3,
-        "at": "2026-12-02T19:37:29+01:00",
+        "reason_blind": "Own: bill slipped 6 Nov and 27 Nov amid opposition obstruction over ČT/ČRo fees -> 0.35. Dossier: item 1 of Fri 4 Dec fixed block (vote 231, 129-0, ODS/STAN yes), 2 speakers, 8 amendments; 27 Nov first item passed 14:05 after 1h45 agenda motions. Added fact: ČTK says opposition can block going past 14:00 - cuts margin; ombudsman objections may fuel Pirate debate. Passage if voted ~0.98.",
+        "p_blind": 0.55,
+        "p_own": 0.35,
+        "searches": 7,
+        "at": "2026-12-02T21:21:01+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "reason": "Blind case unchanged (fixed first slot, 2 speakers, coalition majority); no market. Our earlier figures in this case ran 32 points too high on Chamber passage (the 6 Nov Friday failed at 76%), so I shade down.",
-        "p_blind": 0.68,
-        "p": 0.62,
-        "p_own": 0.6,
+        "reason": "Print 213 is item 1 of the fixed Fri 4 Dec third-reading block (vote 231, 129-0 incl. ODS/STAN), 2 speakers, 8 amendments; passes ~0.98 if voted. Against: slipped 6 and 27 Nov amid fee-bill obstruction; ČTK says opposition can block sitting past 14:00; agenda motions ate 1h45 on 27 Nov. No market. Earlier figures in this case ran 32 pts too high on no-outcomes (76% Friday call missed), so trim 0.55 to 0.50.",
+        "p": 0.5,
         "base_rate": {
-         "class": "cz-chamber fixed-slot bill items dealt with at meeting (9th term)",
-         "rate": 0.738,
-         "n": 355,
-         "source": "pipeline/reference-data/cz-chamber.json",
+         "class": "cz-chamber-fixed-slot",
+         "rate": 0.686,
+         "n": 2,
+         "source": "slip.mjs (slip 0.314)",
          "hint": {
-          "class": "first item of this term's Friday blocks finished same day",
+          "class": "first item of Friday 3rd-reading block done same day",
           "rate": 0.5,
           "n": 2
          }
-        }
+        },
+        "sources": [
+         "https://ekonomickydenik.cz/snemovna-nedokoncila-ani-na-treti-pokus-schvalovani-novely-lex-ukrajina/",
+         "https://www.ceskenoviny.cz/zpravy/snemovna-podporila-zprisneni-podminek-docasne-ochrany-ukrajincu-v-cesku/2843091",
+         "https://ct24.ceskatelevize.cz/clanek/domaci/poslanci-by-meli-schvalovat-zakon-jenz-ma-usnadnit-vymenu-statnich-uredniku-374900",
+         "https://ct24.ceskatelevize.cz/clanek/domaci/poslanci-by-meli-schvalovat-zprisneni-podminek-docasne-ochrany-ukrajincu-379335",
+         "https://ct24.ceskatelevize.cz/tema/docasna-ochrana-3040",
+         "https://ct24.ceskatelevize.cz/tema/poslanecka-snemovna-218",
+         "https://www.forum24.cz/zive-snemovnu-ceka-hlasovani-o-dani-pro-rafinerie-duchodech-i-prisnejsich-pravidlech-pro-ukrajince",
+         "https://ct24.ceskatelevize.cz/clanek/domaci/poslanci-maji-v-patek-schvalovat-zdaneni-rafinerii-a-zmeny-v-duchodech-379996",
+         "https://www.ceskenoviny.cz/zpravy/poslanci-by-meli-schvalovat-zprisneni-podminek-docasne-ochrany-ukrajincu/2898131"
+        ],
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-02T19:37:29+01:00",
+          "p": 0.62,
+          "reason": "Blind case unchanged (fixed first slot, 2 speakers, coalition majority); no market. Our earlier figures in this case ran 32 points too high on Chamber passage (the 6 Nov Friday failed at 76%), so I shade down."
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-02T19:05:36+01:00",
+        "at_blind": "2026-12-02T21:18:09+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "reason_blind": "Case for NO: the bill already slipped on 6 Nov, the opposition is in declared obstruction over the TV fee bill, Pirates/KDU/TOP 09 did not back the slot, agenda motions and recesses can eat the morning and Friday ends at 14:00. Against that: item 1 of a slot voted 129-0 with ODS and STAN, 2 speakers, and on 27 Nov the first item was finished by extending past 14:00; passage once voted is near certain.",
+        "reason_blind": "Case for NO: slip class 0.31 (per meeting, so a floor for one day); bill already slipped 6 Nov; Fridays end 14:00 and, per ČTK 27 Nov (added tonight, weighed heavily), the opposition can block an extension; 27 Nov item 1 needed 5 extra min; 8 amendments incl. two large Pirate ones, ombudsman letter 1 Dec; Pirates/KDU/TOP09 did not back the slot. For YES: item 1, 2 speakers, slot 129-0 with ODS+STAN; gov bills pass 23/23 once voted.",
+        "p_blind": 0.62,
         "searches": 0,
-        "at": "2026-12-02T19:38:13+01:00",
+        "at": "2026-12-02T21:21:13+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "reason": "No market or outside forecast. Our earlier figures in this case ran 32 points too high on Friday third readings (6 Nov), so I shade the blind figure down a little; the 129-0 slot vote and the 27 Nov precedent keep it above even.",
-        "p_blind": 0.7,
-        "p": 0.66,
-        "p_held": 0.67,
-        "p_if_held": 0.985,
+        "reason": "Item 1 of Friday's fixed block (slot voted 129-0 with ODS+STAN, 2 speakers); gov bills pass 23/23 once voted. Against: slip class 0.31 per meeting, bill slipped 6 Nov, Friday ends 14:00 and opposition can block an extension (ČTK 27 Nov), 8 amendments incl. two large Pirate ones. No market or odds. Earlier case figures ran 32 points too high, but five of six are one day (6 Nov), so only a 2-point cut from 0.62.",
+        "p": 0.6,
+        "p_held": 0.61,
+        "p_if_held": 0.99,
         "base_rate": {
-         "class": "9th-term bill items with fixed slot dealt with at the meeting",
+         "class": "cz-chamber-fixed-slot (bill items with fixed slot dealt with at the meeting, 9th term)",
          "rate": 0.738,
          "n": 355,
-         "source": "pipeline/reference-data/cz-chamber.json",
+         "source": "pipeline/reference-data/cz-chamber.json; slip.mjs rate 0.314",
          "hint": {
           "class": "first item of this term's Friday third-reading block finished same day",
           "rate": 0.5,
           "n": 2
          }
-        }
+        },
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-02T19:38:13+01:00",
+          "p": 0.66,
+          "reason": "No market or outside forecast. Our earlier figures in this case ran 32 points too high on Friday third readings (6 Nov), so I shade the blind figure down a little; the 129-0 slot vote and the 27 Nov precedent keep it above even."
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
+        "blind": "none (anchor works from the signals)",
         "searches": 0,
-        "at": "2026-12-02T19:05:10+01:00",
+        "at": "2026-12-02T21:18:10+01:00",
         "inputs": [
          "dossier",
          "signals",
          "reference-data"
         ],
-        "reason": "Start 0.74; down for same-day requirement, 14:00 Friday cut-off, opposition agenda motions and the 6 Nov slip of this very bill; partly offset by item-1 slot carried 129-0 with ODS/STAN, only 2 speakers and coalition able to vote to sit past 14:00. Our earlier figures in this case ran 32 points too high on yes, so I stay modest.",
+        "reason": "No market/bookmaker/model fits, so base rate: fixed-slot slip 0.314 -> held ~0.69, passage if voted ~0.99 (23/23 gov bills). Item 1 Fri, 2 speakers, slot carried 129-0 with ODS/STAN; 27 Nov item 1 passed 14:05. Down for: ongoing fee-bill obstruction, ~1h45 agenda motions, 8 amendments, ombudsman objections, ČTK 27 Nov: opposition could block going past 14:00 (added fact). Earlier case figures ran 32 pts too high on yes, so trim.",
         "p": 0.6,
         "anchor": {
          "kind": "base-rate",
-         "detail": "9th-term fixed-slot bill items dealt with at the meeting 262/355 = 0.74 (per meeting, not per day); slip class cz-chamber-fixed-slot 0.31"
+         "detail": "cz-chamber-fixed-slot slip rate 0.314 (slip.mjs, prior 0.33, own 0/2) x final passage 0.99 (cz-chamber.json final_votes_on_bills 23/23 this term) = ~0.68, adjusted to 0.60"
         },
         "base_rate": {
-         "class": "cz-chamber bill items with fixed slot dealt with at meeting (9th term)",
-         "rate": 0.738,
-         "n": 355,
-         "source": "pipeline/reference-data/cz-chamber.json",
+         "class": "cz-chamber-fixed-slot (held) x government bill final passage",
+         "rate": 0.68,
+         "n": "slip class own n=2 with prior; passage n=23 this term (232 in 9th term at 0.996)",
+         "source": "node scripts/refdata/slip.mjs cz-chamber-fixed-slot; pipeline/reference-data/cz-chamber.json",
          "hint": {
-          "class": "first item of this term's Friday blocks finished same day",
+          "class": "first item of this term's Friday third-reading blocks finished same day",
           "rate": 0.5,
           "n": 2
          }
         },
-        "blind": "none (anchor works from the signals)"
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-02T19:05:10+01:00",
+          "p": 0.6,
+          "reason": "Start 0.74; down for same-day requirement, 14:00 Friday cut-off, opposition agenda motions and the 6 Nov slip of this very bill; partly offset by item-1 slot carried 129-0 with ODS/STAN, only 2 speakers and coalition able to vote to sit past 14:00. Our earlier figures in this case ran 32 points too high on yes, so I stay modest."
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-02T19:05:07+01:00",
+        "at_blind": "2026-12-02T21:20:35+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "reason_blind": "Fixed-slot item 1 of Friday third-reading block; slip class cz-chamber-fixed-slot ~0.31; government majority, bill already sent to third reading.",
-        "searches": 1,
-        "at": "2026-12-02T19:38:56+01:00",
+        "reason_blind": "Coalition has majority; slip class cz-chamber-fixed-slot 0.31 (n=2 own). 27 Nov final round skipped print 213 (time ran out on Fridays, 14:00 limit); on 2 Dec pensions bill passed in third reading, Ukraine bill still next in queue, unclear if it is reached Wed/Thu (could pass before Fri) or Fri. Risk: obstruction, queue slip, vote on another day.",
+        "p_blind": 0.5,
+        "searches": 4,
+        "at": "2026-12-02T21:23:54+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "reason": "No markets; earlier Chamber figures ran too yes-leaning (outcome 32 pts more often no), so shaded down.",
-        "p_blind": 0.62,
-        "p": 0.58,
+        "reason": "Coalition majority and print 213 next in the final-reading queue (27 Nov skipped it; 2 Dec pensions bill passed), but Friday third-reading slots often run out (14:00 limit), obstruction possible, and it could be voted Wed/Thu instead. No markets or odds. Earlier cases of this story: our figures ran about 32 points too high (events mostly did not happen), so shaded down from 0.50.",
+        "p": 0.42,
         "base_rate": {
          "class": "cz-chamber-fixed-slot",
-         "rate": 0.31,
+         "rate": 0.69,
          "n": 2,
-         "source": "slip.mjs",
+         "source": "slip.mjs prior 0.33",
          "hint": null
-        }
+        },
+        "sources": [
+         "https://www.ceskenoviny.cz/zpravy/ke-zmenam-v-duchodech-a-v-docasne-ochrane-ukrajincu-se-dnes-poslanci-nedostali/2907650",
+         "https://www.ceskenoviny.cz/zpravy/pred-zaverecnym-hlasovanim-o-rozpoctu-projedna-snemovna-prispevek-duchodcum/2909226"
+        ],
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-02T19:38:56+01:00",
+          "p": 0.58,
+          "reason": "No markets; earlier Chamber figures ran too yes-leaning (outcome 32 pts more often no), so shaded down."
+         }
+        ]
        }
       ],
       "market": null,
@@ -1570,10 +1728,10 @@
       "signals": "data/dossiers/2026-12-05/cz-ukr-4.signals.md",
       "missing": [],
       "base_rate": {
-       "class": "9th term bill items with fixed slot dealt with at the meeting",
+       "class": "cz-chamber bill items with fixed slot dealt with at meeting (9th term)",
        "rate": 0.738,
        "n": 355,
-       "source": "pipeline/reference-data/cz-chamber.json",
+       "source": "pipeline/reference-data/cz-chamber.json agenda_items.bill_items_with_fixed_slot",
        "hint": {
         "class": "first item of this term's Friday third-reading block finished same day",
         "rate": 0.5,
@@ -1585,7 +1743,7 @@
        "why": "The bill holds the first fixed Friday slot; if the published schedule goes ahead, it passes.",
        "set_by": "desk, before the forecasters reported"
       },
-      "combined": 0.612,
+      "combined": 0.549,
       "combination": {
        "method": "calibrated",
        "weights": {
@@ -1601,14 +1759,13 @@
        },
        "version": "2026-12-02"
       },
-      "calibrated": 0.699,
+      "calibrated": 0.62,
       "decomposition": {
-       "p_held": 0.645,
+       "p_held": 0.62,
        "p_if_held": 1,
        "p_if_not_held": 0
       },
-      "adjustment": "The calibration (Platt map, pipeline/calibration.json 2026-12-02) lifts the ensemble from 0.612 to 0.699, above the forecasters' own chance that the vote is held on the day (p_held 0.645, geometric mean of base-rate and adversarial); the decomposition cannot reach the published figure with p_if_held ≤ 1. Published figure = the calibrated ensemble as the method requires; the timing part is the forecasters' own.",
-      "spread": 0.08,
+      "spread": 0.2,
       "shadow": {
        "external": [
         {
@@ -1652,6 +1809,54 @@
          "trace": "data/dossiers/2026-12-05/cz-ukr-4.research.json"
         }
        ]
+      },
+      "research": {
+       "at": "2026-12-02T21:27:08+01:00",
+       "question": "Can the opposition block extending the Friday 4 Dec third-reading block past 14:00 under the 2026 rules (Act 157/2026), has any leader announced Friday plans for print 213 since 27 Nov, and did the 2 Dec budget third reading finish on Wednesday?",
+       "finding": "(1) No text of the rules settled it. zakonyprolidi.cz, the epravo.cz text of Act 157/2026 and its PDF could not be read (a cookie wall, a login page and a PDF the reader refuses). ČTK and ČT24 summaries of the amendment (3 Jul, 19 Aug 2026) cover only Wednesday third readings until 19:00, final votes between 19:00 and 21:00 \"under certain conditions\" and speaking-time limits. They say nothing about the Friday 14:00 limit or a club veto. ČT24 (3 Jul) confirms the 14:00 limit on Fridays. The ČTK 27 Nov line about the opposition being able to block the extension remains the only page on point. (2) No statement found since 27 Nov by a coalition or opposition leader about Friday 4 Dec or print 213. (3) At 20:53 Prague the ČT24 page said deputies were voting on budget amendments. As of 21:26 Prague no ČTK or ČT24 report of a final budget vote, or of the extra-budgetary funds, was found. No new decisive fact: the spread stands and the evidence is mixed.",
+       "sources": [
+        "https://www.zakonyprolidi.cz/cs/1995-90",
+        "https://www.epravo.cz/top/zakony/sbirka-zakonu/sb/2026/157?zalozka=text",
+        "https://www.epravo.cz/_dataPublic/sbirky/2026/Sb_2026_157_PZZ.pdf",
+        "https://ct24.ceskatelevize.cz/clanek/domaci/poslanci-maji-zahajit-zaverecne-schvalovani-rozsahle-stavebni-novely-375212",
+        "https://www.ceskenoviny.cz/zpravy/2863750",
+        "https://www.ceskenoviny.cz/zpravy/2845839",
+        "https://www.ceskenoviny.cz/zpravy/2907650",
+        "https://ct24.ceskatelevize.cz/clanek/ekonomika/snemovna-schvaluje-statni-rozpocet-380140",
+        "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/rekordni-investice-dostupnejsi-zdravotnictvi-vyssi-65534",
+        "https://www.ceskenoviny.cz/"
+       ],
+       "decisive": false,
+       "spread_at_research": 0.2
+      },
+      "external_check": {
+       "at": "2026-12-02T21:28:47+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 17,
+       "leads_distinct": 17,
+       "already_in_dossier": 8,
+       "facts_confirmed": 6,
+       "added": [
+        "https://www.ceskenoviny.cz/zpravy/2907650",
+        "https://cosepece.cz/tisk/213/aktualizace",
+        "https://cosepece.cz/tisk/213",
+        "https://advokatnidenik.cz/2026/12/01/ombudsmanka-upozornila-na-chyby-v-bezpecnostni-novele/",
+        "https://ct24.ceskatelevize.cz/clanek/ekonomika/snemovna-schvaluje-statni-rozpocet-380140"
+       ],
+       "reforecast": true,
+       "before": 0.699,
+       "after": 0.62,
+       "published_before": 0.7,
+       "published_after": 0.62,
+       "material": [
+        "ČTK, 27 Nov 14:15: the coalition extended that Friday's third-reading time past 14:00 by agreement with the opposition, 'which could otherwise have blocked' it; the dossier had treated the extension as a simple-majority vote.",
+        "Hlídač zákonů tracker (Chamber open data): second reading held 22 Oct, eight amendments (print 213/2) distributed 23 Oct, two of them extensive Pirate amendments; the dossier had \"not found\"."
+       ],
+       "note": "Five forecasters rerun (blind without the signals file, then final; the outsider without the dossier). ČTK (27 Nov): the opposition could have blocked sitting past 14:00 on a Friday."
       }
      }
     },
@@ -1681,65 +1886,83 @@
      "signals": "data/dossiers/2026-12-05/cz-block-4.signals.md",
      "depends": {
       "on": "cz-ukr-4",
-      "p_if": 0.45,
-      "p_if_not": 0.06
+      "p_if": 0.457,
+      "p_if_not": 0.067
      },
-     "probability": 0.33,
+     "probability": 0.31,
      "forecast": {
       "agents": [
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-02T19:05:10+01:00",
+        "at_blind": "2026-12-02T21:18:13+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "reason_blind": "If print 213 passes, a second bill needs print 46 (167-0 slot, 1 speaker) before the 14:00 end or a vote to sit on; 27 Nov finished only item 1, so about even. If 213 does not pass, the morning was lost to obstruction and two passages are very unlikely.",
+        "reason_blind": "No class of >=10 days; hint: this term's Fridays 0/2 with >=2 passages (27 Nov 1, 6 Nov 0); slip 0.314. Fridays end 14:00, priority speeches ate 2.5h on 27 Nov. If 213 (item 1) passes, print 46 (167-0 slot, 1 speaker) needs time before 14:00; added ČTK fact (27 Nov) that opposition can block an extension past 14:00 lowers p_if. If 213 fails, it blocks the fixed queue: ~0.06.",
+        "p_if_blind": 0.42,
+        "p_if_not_blind": 0.06,
+        "p_blind": 0.283,
         "searches": 0,
-        "at": "2026-12-02T19:36:54+01:00",
+        "at": "2026-12-02T21:21:24+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "reason": "No market. Our earlier figures in this case overrated Friday output, so the chance of a second passage is cut slightly.",
-        "p_held": 0.62,
-        "p_if_blind": 0.5,
-        "p_if_not_blind": 0.06,
-        "p_if": 0.45,
+        "reason": "No class >=10; hint: this term's Fridays 0/2 with >=2 passages (27 Nov 1, 6 Nov 0); slip 0.314. Fridays end 14:00; priority speeches ate 2.5h on 27 Nov; ČTK: opposition can block extension. If 213 passes, print 46 (167-0, 1 speaker) needs time left: 0.40. If 213 fails it blocks the queue: 0.05. No markets; earlier figures in this case ran 32 points too high on Friday passage (76% any-bill missed), so trimmed slightly.",
+        "p_if": 0.4,
         "p_if_not": 0.05,
+        "p": 0.267,
+        "p_held": 0.75,
         "base_rate": {
-         "class": "this term's Friday third-reading days with >=2 passages",
-         "rate": 0,
-         "n": 2,
-         "source": "dossier cz-block-4 (27 Nov: 1, 6 Nov: 0)",
-         "hint": null
+         "class": "none >=10 (Czech Chamber third-reading days, not compiled)",
+         "rate": null,
+         "n": 0,
+         "source": "dossier base-rate block; pipeline/reference-classes.json; slip.mjs cz-chamber-fixed-slot 0.314",
+         "hint": {
+          "class": "this term's Friday third-reading days with >=2 final passages",
+          "rate": 0,
+          "n": 2
+         }
         },
-        "p": 0.33,
-        "p_blind": 0.368
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-02T19:36:54+01:00",
+          "p": 0.33,
+          "reason": "No market. Our earlier figures in this case overrated Friday output, so the chance of a second passage is cut slightly.",
+          "p_if": 0.45,
+          "p_if_not": 0.05
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-02T19:06:28+01:00",
+        "at_blind": "2026-12-02T21:19:12+01:00",
         "inputs_blind": [
          "own-research",
          "dossier"
         ],
-        "reason_blind": "Needs print 213 plus a second bill; print 46 is uncontroversial (167-0 slot, 1 speaker) but on 27 Nov only the first item passed and the Chamber extended only to finish it. If print 213 is not passed, the morning was almost surely consumed, so two passages are very unlikely.",
-        "searches": 0,
-        "at": "2026-12-02T19:37:29+01:00",
+        "reason_blind": "Fridays this term: 6 Nov 0 bills, 27 Nov 1 (priority speeches ate 2.5h, debate to 14:05). Print 213 is item 1, print 46 (167-0 slot, 1 speaker) item 2; if 213 passes, 46 likely next but must fit before 14:00. Weighed added ČTK 27 Nov fact: opposition can block running past 14:00, lowering p_if. If 213 fails, two other passages that day unlikely.",
+        "p_if_blind": 0.5,
+        "p_if_not_blind": 0.12,
+        "p_blind": 0.356,
+        "p_if_own": 0.55,
+        "p_if_not_own": 0.2,
+        "searches": 8,
+        "at": "2026-12-02T21:21:38+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "reason": "Same structure as blind; our earlier Chamber figures were too optimistic, so I trim p_if slightly.",
-        "p_if_blind": 0.42,
-        "p_if_not_blind": 0.05,
-        "p_if": 0.38,
-        "p_if_not": 0.05,
+        "reason": "Fridays this term: 6 Nov 0 bills, 27 Nov 1 (priority speeches ate 2.5h; vote at 14:05). Print 213 is item 1, consensual print 46 item 2; if 213 passes, 46 must still fit before 14:00 and ČTK says the opposition can block running later. If 213 fails, two other passages unlikely. No market; our earlier figures ran 32 points too high on yes, incl. 76% on a Friday bill that failed, so trimmed slightly.",
+        "p_if": 0.47,
+        "p_if_not": 0.1,
+        "p": 0.329,
         "base_rate": {
          "class": "bills passed on this term's Friday third-reading days >=2",
          "rate": 0,
@@ -1747,88 +1970,133 @@
          "source": "dossier",
          "hint": null
         },
-        "p": 0.281,
-        "p_blind": 0.309
+        "sources": [
+         "https://ct24.ceskatelevize.cz/clanek/domaci/poslanci-maji-v-patek-schvalovat-zdaneni-rafinerii-a-zmeny-v-duchodech-379996",
+         "https://www.ceskenoviny.cz/zpravy/ke-zmenam-v-duchodech-a-v-docasne-ochrane-ukrajincu-se-dnes-poslanci-nedostali/2907650",
+         "https://ceskenoviny.cz/zpravy/pred-zaverecnym-hlasovanim-o-rozpoctu-projedna-snemovna-prispevek-duchodcum/2909226",
+         "https://ct24.ceskatelevize.cz/clanek/domaci/poslanci-by-meli-schvalovat-zprisneni-podminek-docasne-ochrany-ukrajincu-379335",
+         "https://ct24.ceskatelevize.cz/clanek/domaci/poslanci-by-meli-schvalovat-zakon-jenz-ma-usnadnit-vymenu-statnich-uredniku-374900"
+        ],
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-02T19:37:29+01:00",
+          "p": 0.281,
+          "reason": "Same structure as blind; our earlier Chamber figures were too optimistic, so I trim p_if slightly.",
+          "p_if": 0.38,
+          "p_if_not": 0.05
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-02T19:05:36+01:00",
+        "at_blind": "2026-12-02T21:18:05+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "reason_blind": "If print 213 passes, print 46 (167-0 slot, 1 speaker) is next and quick, but on 27 Nov the first item ran to 14:05 and nothing followed; a second bill needs 213 done by about 13:00 or a vote to sit on. If 213 is not voted, the block is stuck behind it and two other bills are very unlikely.",
+        "reason_blind": "Fridays this term: 27 Nov 1 bill (2.5 h of priority speeches and agenda, first bill done 14:05), 6 Nov 0; n=2. Given print 213 passes, a second needs print 46 (167-0 slot, 1 speaker, few amendments) before 14:00 or an extension. Added ČTK fact of 27 Nov weighed heavily: the opposition can block going past 14:00, and ODS vows obstruction. 25 Nov Wednesday had 2 bills but sits to 19:00. If 213 fails, two others are near impossible.",
+        "p_if_blind": 0.4,
+        "p_if_not_blind": 0.03,
+        "p_blind": 0.259,
         "searches": 0,
-        "at": "2026-12-02T19:38:13+01:00",
+        "at": "2026-12-02T21:21:51+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "reason": "No market. Our earlier figures in this case overstated Friday output (76% for any bill on 6 Nov, none passed), so I trim the conditional slightly; a second bill still depends on print 213 ending well before 14:00.",
-        "p_if_blind": 0.52,
-        "p_if_not_blind": 0.05,
-        "p_if": 0.5,
-        "p_if_not": 0.05,
+        "reason": "Fridays this term: 27 Nov 1 bill (2.5 h of priority speeches and agenda, first bill done 14:05), 6 Nov 0 (n=2). Given print 213 passes, a second needs print 46 (167-0 slot, 1 speaker) before 14:00; ČTK 27 Nov: the opposition can block an extension, and ODS vows obstruction. No market or odds. Earlier figures in this case: outcomes ran 32 points more often no than stated (76% on a Friday bill failed), so a small cut from 0.40. If 213 fails, two others are near impossible.",
+        "p_if": 0.37,
+        "p_if_not": 0.03,
+        "p": 0.241,
         "base_rate": {
-         "class": "this term's Friday third-reading days with at least two bills passed",
-         "rate": 0,
-         "n": 2,
-         "source": "dossier (27 Nov: 1, 6 Nov: 0)",
-         "hint": null
+         "class": "this term's third-reading days with >=2 bills passed (25 Nov, 27 Nov; 6 Nov Friday 0)",
+         "rate": 0.33,
+         "n": 3,
+         "source": "dossier base-rate block + ČT24 25 Nov added fact",
+         "hint": {
+          "class": "Friday third-reading days with >=2 bills",
+          "rate": 0,
+          "n": 2
+         }
         },
-        "p": 0.365,
-        "p_blind": 0.379
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-02T19:38:13+01:00",
+          "p": 0.365,
+          "reason": "No market. Our earlier figures in this case overstated Friday output (76% for any bill on 6 Nov, none passed), so I trim the conditional slightly; a second bill still depends on print 213 ending well before 14:00.",
+          "p_if": 0.5,
+          "p_if_not": 0.05
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
+        "blind": "none (anchor works from the signals)",
         "searches": 0,
-        "at": "2026-12-02T19:05:10+01:00",
+        "at": "2026-12-02T21:18:11+01:00",
         "inputs": [
          "dossier",
-         "signals"
+         "signals",
+         "reference-data"
         ],
-        "reason": "If print 213 passes, item 2 (print 46, 167-0 slot, 1 speaker) is quick, but on 27 Nov the coalition extended only to finish item 1, so roughly even minus; if 213 fails the day was likely lost, so a second passage is rare. Our earlier figures here overstated Friday passages.",
-        "p_if": 0.42,
-        "p_if_not": 0.05,
+        "reason": "No market/bookmaker; anchor = base rate: Friday blocks this term gave 1 and 0 bills (0/2 with >=2), Wed 25 Nov gave 2. If print 213 passes, print 46 (167-0 slot, 1 speaker) is next, but 27 Nov opening ate 2.5h and ČTK says extending past 14:00 needs opposition consent, so ~coin flip. If 213 fails, the block likely stalled: ~6%. Earlier figures ran 32 pts too high on yes, so shade down.",
+        "p_if": 0.5,
+        "p_if_not": 0.06,
+        "p": 0.333,
         "anchor": {
          "kind": "base-rate",
-         "detail": "this term's Friday blocks: >=2 passages on 0 of 2 days"
+         "detail": "This term's Friday third-reading days: >=2 bills on 0 of 2 (27 Nov: 1, 6 Nov: 0); wider Wed/Fri days incl. 25 Nov (2 bills); conditioned on item order 213 then 46 and 14:00 cutoff"
         },
         "base_rate": {
-         "class": "Friday third-reading days this term with >=2 passages",
+         "class": "10th-term Friday third-reading days, >=2 bills passed",
          "rate": 0,
          "n": 2,
-         "source": "dossier",
+         "source": "dossier base-rate block; data/psp/votes/2026-11-27.json; cz-chamber-any-1 resolution",
          "hint": null
         },
-        "blind": "none (anchor works from the signals)",
-        "p": 0.309
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-02T19:05:10+01:00",
+          "p": 0.309,
+          "reason": "If print 213 passes, item 2 (print 46, 167-0 slot, 1 speaker) is quick, but on 27 Nov the coalition extended only to finish item 1, so roughly even minus; if 213 fails the day was likely lost, so a second passage is rare. Our earlier figures here overstated Friday passages.",
+          "p_if": 0.42,
+          "p_if_not": 0.05
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-02T19:05:07+01:00",
+        "at_blind": "2026-12-02T21:20:35+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "reason_blind": "Nine bills in the block; if item 1 passes the block is running, so a second is very likely; if not, block likely disrupted.",
-        "searches": 0,
-        "at": "2026-12-02T19:39:28+01:00",
+        "reason_blind": "Slip class cz-chamber-fixed-slot ~0.31 slip (n small, own 0/2). Friday block of 9 items listed in claim. If print 213 passes, the block clearly reached final votes and a second bill very likely too (0.85). If not, either the day slipped/obstruction (then few votes) or only 213 failed to be reached; ~0.33. psp.cz unreachable; no fresh news found.",
+        "p_if_blind": 0.85,
+        "p_if_not_blind": 0.33,
+        "p_blind": 0.652,
+        "searches": 4,
+        "at": "2026-12-02T21:25:41+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals",
          "union-of-facts"
         ],
-        "reason": "Fridays end 14:00, opposition obstruction, no Friday this term with two bills (0 of 2); even if print 213 passes a second bill needs time; if it fails, block likely stalled.",
-        "p_if_blind": 0.88,
-        "p_if_not_blind": 0.4,
-        "p_if": 0.5,
-        "p_if_not": 0.12,
+        "reason": "Fridays end at 14:00 and the opposition can block an extension (ČTK 27 Nov). Last two Fridays gave 1 bill (27 Nov; 213 not reached) and 0 (6 Nov). Preamble took 2.5h on 27 Nov. If 213 passes, print 46 (167-0 slot, 1 speaker) could follow, but time is tight. If 213 fails to pass, the day was probably consumed or obstructed, so two bills are unlikely.",
+        "p_if": 0.55,
+        "p_if_not": 0.14,
+        "p": 0.394,
+        "sources": [
+         "https://ct24.ceskatelevize.cz/clanek/domaci/snemovna-poslala-do-tretiho-cteni-zmeny-podpory-uprchliku-opozice-se-hodiny-snazila-zmenit-program-s-10537 (2023, old, context only)"
+        ],
         "rounds": [
          {
           "stage": "evening desk, before the union of facts",
@@ -1836,10 +2104,24 @@
           "p_if": 0.88,
           "p_if_not": 0.38,
           "reason": "No markets; same Chamber over-optimism lesson, slight cut to p_if_not."
+         },
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-02T19:39:28+01:00",
+          "p": 0.386,
+          "reason": "Fridays end 14:00, opposition obstruction, no Friday this term with two bills (0 of 2); even if print 213 passes a second bill needs time; if it fails, block likely stalled.",
+          "p_if": 0.5,
+          "p_if_not": 0.12
+         },
+         {
+          "stage": "evening check, final estimate before the union of facts",
+          "at": "2026-12-02T21:24:05+01:00",
+          "reason": "Fixed-slot slip class ~0.31. If print 213 passes, the Friday block was reached and a second final vote is likely. If not, the day probably slipped or was obstructed. No markets or odds. Earlier figures: Friday/obstruction claims on 6 Nov mostly did not happen (cz-chamber-any-1 at 76% resolved no; our figures ran 32 points too yes), so I trim both figures slightly.",
+          "p_if": 0.78,
+          "p_if_not": 0.25,
+          "p": 0.579
          }
-        ],
-        "p": 0.386,
-        "p_blind": 0.736
+        ]
        }
       ],
       "market": null,
@@ -1856,28 +2138,32 @@
       "signals": "data/dossiers/2026-12-05/cz-block-4.signals.md",
       "missing": [],
       "base_rate": {
-       "class": "this term's Friday third-reading days with >=2 passages",
-       "rate": 0,
-       "n": 2,
-       "source": "dossier cz-block-4 (27 Nov: 1, 6 Nov: 0)",
-       "hint": null
+       "class": "none >=10 (Czech Chamber third-reading days, not compiled)",
+       "rate": null,
+       "n": 0,
+       "source": "dossier base-rate block; pipeline/reference-classes.json; slip.mjs cz-chamber-fixed-slot 0.314",
+       "hint": {
+        "class": "this term's Friday third-reading days with >=2 final passages",
+        "rate": 0,
+        "n": 2
+       }
       },
       "baseline": {
        "status_quo": "unclear",
        "why": "The schedule lists nine bills, but no Friday this term has passed two.",
        "set_by": "desk, before the forecasters reported"
       },
-      "combined": 0.333,
+      "combined": 0.309,
       "decomposition": {
-       "p_held": 0.645,
-       "p_if_held": 0.512,
+       "p_held": 0.62,
+       "p_if_held": 0.5,
        "p_if_not_held": 0
       },
-      "adjustment": "Dependent claim (METHODOLOGY 20): published figure = cz-ukr-4 (0.7) × p_if (0.45) + (1 − 0.7) × p_if_not (0.06); p_if and p_if_not are the geometric means of the five forecasters' odds. Agent p = the main figure applied to each forecaster's p_if and p_if_not.",
-      "spread": 0.105,
+      "adjustment": "Dependent claim (METHODOLOGY 20): published figure = cz-ukr-4 (0.62) × p_if (0.457) + (1 − 0.62) × p_if_not (0.067); p_if and p_if_not are the geometric means of the five forecasters' odds. Agent p = the main figure applied to each forecaster's p_if and p_if_not. Rerun in the evening check of 2026-12-02 on the dossier with the facts confirmed from the vendors' leads.",
+      "spread": 0.153,
       "disagreement": {
        "cause": "inputs",
-       "note": "Round one: the outsider gave p_if 0.88 / p_if_not 0.40 against 0.38–0.50 / 0.05 for the others; it did not know the 14:00 Friday close, the obstruction of 27 Nov and that prints 47 and 285 moved to 9 Dec. It reran once with the union of facts and gave 0.50 / 0.12; its first figures are in its rounds."
+       "note": "Evening check: the outsider, working without the dossier, gave p_if 0.78 / p_if_not 0.25 against 0.37–0.50 / 0.03–0.10 for the others; it did not have the dated facts on the 14:00 Friday close, the 2.5 hours lost on 27 Nov and ČTK's report that the opposition can block an extension. It reran once with the union of facts (numbers removed) and gave 0.55 / 0.14; its first figures are in its rounds. (Evening desk, round one: the same cause, 0.88 / 0.40 then 0.50 / 0.12.)"
       },
       "shadow": {
        "external": [
@@ -1922,6 +2208,36 @@
          "trace": "data/dossiers/2026-12-05/cz-block-4.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-02T21:28:47+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 19,
+       "leads_distinct": 17,
+       "already_in_dossier": 7,
+       "facts_confirmed": 6,
+       "added": [
+        "https://ct24.ceskatelevize.cz/clanek/domaci/snemovna-schvalila-zdrazeni-odberu-podzemni-vody-a-vetsi-rovnost-ve-firmach-379938",
+        "https://ct24.ceskatelevize.cz/clanek/domaci/poslanci-maji-v-patek-schvalovat-zdaneni-rafinerii-a-zmeny-v-duchodech-379996",
+        "https://snemovna.hlidacstatu.cz/votes/89081?period=10",
+        "https://snemovna.hlidacstatu.cz/laws/46?period=10",
+        "https://benefitprohr.benefit-plus.cz/cz/magazin/novela-zakoniku-prace-mesic-pred-lednem",
+        "https://www.ceskenoviny.cz/zpravy/2907650"
+       ],
+       "reforecast": true,
+       "before": 0.333,
+       "after": 0.309,
+       "published_before": 0.33,
+       "published_after": 0.31,
+       "material": [
+        "ČT24, 25 Nov: the Chamber passed two bills in third reading on Wednesday 25 November (plant health; print 210); the dossier had no count for that day.",
+        "ČTK, 27 Nov 14:15 (confirmed on the page by the cz-ukr-4 agent and added here, same sitting day): the Friday extension past 14:00 was made by agreement with the opposition, 'which could otherwise have blocked' it."
+       ],
+       "note": "Five forecasters rerun (blind without the signals file, then final; the outsider without the dossier). follows cz-ukr-4 (the main claim) down; ČTK (27 Nov) on the opposition being able to block a Friday extension past 14:00. Dependent claim: before/after are the combined figure; p_if 0.45 → 0.457, p_if_not 0.06 → 0.067, main claim cz-ukr-4 0.7 → 0.62."
       }
      }
     }
@@ -2227,6 +2543,22 @@
          "trace": "data/dossiers/2026-12-05/ua-drones-4.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-02T21:28:47+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 24,
+       "leads_distinct": 14,
+       "already_in_dossier": 13,
+       "facts_confirmed": 0,
+       "added": [],
+       "reforecast": false,
+       "before": 0.514,
+       "note": "No fact was confirmed that the dossier did not already have: every nightly total the models named matches the dossier's series. The one new lead (a statement by Zelensky on 1 Dec that Russia was preparing more strikes) could not be confirmed on a page (president.gov.ua and pravda.com.ua refused the reader; two searches found no other outlet) and was dropped. The evening figure stands."
       }
      }
     }
@@ -2550,146 +2882,213 @@
      },
      "dossier": "data/dossiers/2026-12-05/br-stf-4.md",
      "signals": "data/dossiers/2026-12-05/br-stf-4.signals.md",
-     "probability": 0.84,
+     "probability": 0.71,
      "forecast": {
       "agents": [
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-02T19:05:10+01:00",
+        "at_blind": "2026-12-02T21:18:00+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "reason_blind": "Held: other-scheduled slip 0.085 plus rapporteur-posts-late risk -> ~0.90. Content: Moraes froze the law, is 8 January rapporteur, AGU argues unconstitutionality, and 'in part'/interpretação conforme counts, so a strike-down-in-part vote ~0.86 despite the PGR/Congress defence.",
+        "reason_blind": "No STF class (n>=10); capped 0.15-0.85. Held: slip other-scheduled 0.085 (12/140); Moraes denied PSOL-Rede in-person request 2 Dec (added fact) and wants position on record, pre-opening destaque low: p_held 0.91. Content: CNN 30 Nov/Vera Magalhaes 1 Dec say law upheld with at most 'small adjustments'/interpretacao conforme; any narrowing counts YES, but plain improcedencia plausible: p_if_held 0.64.",
+        "p_blind": 0.58,
         "searches": 0,
-        "at": "2026-12-02T19:36:54+01:00",
+        "at": "2026-12-02T21:22:03+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "reason": "Only tangential markets (Moraes removal 0.02, Bolsonaro release 0.17); no earlier figures in this case; blind estimate stands.",
-        "p_blind": 0.77,
-        "p": 0.77,
-        "p_held": 0.9,
-        "p_if_held": 0.86,
+        "reason": "No STF outcome class; slip other-scheduled 0.085 (12/140) and Moraes's 2 Dec refusal of in-person request give p_held 0.91. CNN 30 Nov and Vera Magalhaes 1 Dec: law likely upheld with at most small adjustments/interpretacao conforme, which counts YES, but plain improcedencia plausible: p_if_held 0.64. Signals: no market on the vote, only tangential Moraes/Bolsonaro markets; new case, nothing to take from earlier figures. Blind stands.",
+        "p": 0.58,
+        "p_held": 0.91,
+        "p_if_held": 0.64,
         "base_rate": {
-         "class": "other-scheduled slip",
-         "rate": 0.915,
+         "class": "other-scheduled (slip only); no outcome class",
+         "rate": 0.085,
          "n": 140,
-         "source": "scripts/refdata/slip.mjs",
+         "source": "node scripts/refdata/slip.mjs other-scheduled; dossier base-rate block (no STF class in pipeline/reference-classes.json)",
          "hint": {
-          "class": "rapporteur vote posted at virtual-session opening",
-          "rate": 0.9,
+          "class": "rapporteur vote posted at virtual-session opening (Zambelli 2025, Moraes 8 Jan batch Oct 2023)",
+          "rate": 0.875,
           "n": 2
          }
-        }
+        },
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-02T19:36:54+01:00",
+          "p": 0.77,
+          "reason": "Only tangential markets (Moraes removal 0.02, Bolsonaro release 0.17); no earlier figures in this case; blind estimate stands."
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-02T19:06:28+01:00",
+        "at_blind": "2026-12-02T21:18:45+01:00",
         "inputs_blind": [
          "own-research",
          "dossier"
         ],
-        "reason_blind": "Moraes put the case on the 4-15 Dec virtual session himself and froze the law in May; rapporteurs normally post at opening, and 'partly well-founded' or interpretação conforme is a broad YES. Risks: pre-opening withdrawal/destaque, late posting, or a deferential full upholding after the Motta/Alcolumbre meeting and PGR opinion.",
-        "searches": 1,
-        "at": "2026-12-02T19:37:29+01:00",
+        "reason_blind": "Session listed 4-15 Dec, opens 11:00; Moraes denied PSOL in-person request 2 Dec (added fact, raises P(vote posted) to ~0.91 vs slip 0.085). Content: CNN 30 Nov says STF leans to uphold with guidelines/interpretacao conforme (YES here); Vera Magalhaes 1 Dec: Moraes at most small adjustments, no clash with Congress (risk of plain improcedente + tese). P(narrowing|posted)~0.70.",
+        "p_blind": 0.64,
+        "p_own": 0.73,
+        "searches": 5,
+        "at": "2026-12-02T21:22:15+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "reason": "Markets only tangential (Moraes-out 2%, Bolsonaro release 17%); no earlier figures; blind stands.",
-        "p_blind": 0.82,
-        "p": 0.82,
-        "p_own": 0.82,
+        "reason": "Session 4-15 Dec opens 11:00; Moraes denied in-person request 2 Dec, so vote posted on 4 Dec ~0.91 (slip class 0.085). Content: CNN 30 Nov says STF leans to uphold with guidelines/interpretacao conforme (counts YES); Vera Magalhaes 1 Dec says Moraes at most small adjustments, risk of plain improcedente plus tese; P(narrowing|posted)~0.70. Signals: no matching market; new case, nothing to take from earlier figures. Blind stands.",
+        "p": 0.64,
         "base_rate": {
          "class": "other-scheduled slip",
          "rate": 0.085,
          "n": 140,
          "source": "scripts/refdata/slip.mjs",
          "hint": null
-        }
+        },
+        "sources": [
+         "https://acritica.net/justica/moraes-marca-para-4-de-dezembro-julgamento-de-lei-que-pode-beneficiar-bolsonaro/",
+         "https://noticias.stf.jus.br/postsnoticias/relator-suspende-aplicacao-da-lei-da-dosimetria-a-execucoes-penais-no-stf/",
+         "https://tmc.com.br/politica/stf-moraes-lei-dosimetria-julgamento-dezembro-bolsonaro/",
+         "https://www.infomoney.com.br/politica/moraes-marca-analise-da-lei-da-dosimetria-para-4-dezembro-apos-pressao-do-congresso/",
+         "https://www.cnnbrasil.com.br/blogs/luisa-martins/politica/stf-tende-a-validar-lei-da-dosimetria-mas-fixar-diretrizes-a-sua-aplicacao/",
+         "https://www.cnnbrasil.com.br/politica/lei-da-dosimetria-entra-na-reta-final-para-julgamento-no-stf/",
+         "https://apublica.org/2026/12/stf-julga-lei-da-dosimetria-em-meio-a-alertas-sobre-influencia-politica/",
+         "https://www.migalhas.com.br/quentes/469486/stf-retoma-analise-da-lei-da-dosimetria-apos-seis-meses-de-suspensao"
+        ],
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-02T19:37:29+01:00",
+          "p": 0.82,
+          "reason": "Markets only tangential (Moraes-out 2%, Bolsonaro release 17%); no earlier figures; blind stands."
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-02T19:05:36+01:00",
+        "at_blind": "2026-12-02T21:18:14+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "reason_blind": "Case for NO: Moraes released the case two days after the congressional leaders asked, which may signal an accommodation (law upheld), the PGR found no flagrant defect, and a withdrawal or late posting would also be NO. But he froze the law in May, he is the rapporteur of the coup cases, and YES is broad (any partial striking down or narrowing interpretation).",
+        "reason_blind": "Case for NO: slip class other-scheduled 0.085 (12/140); CNN 30 Nov expects a destaque; O Globo 1 Dec: Moraes at most small adjustments, will not clash with Congress; guidelines can come as 'improcedente' plus a thesis; PGR defends validity. For YES: Moraes refused on 2 Dec to leave the virtual session (weighed most, held 0.90); he froze the law in May; 'interpretação conforme' (CNN 30 Nov) usually reads 'parcialmente procedente' (0.59 if held). No class for the vote's direction.",
+        "p_blind": 0.53,
         "searches": 0,
-        "at": "2026-12-02T19:38:13+01:00",
+        "at": "2026-12-02T21:22:26+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "reason": "No market on the vote and no earlier figures in this case; tangential release/pardon markets at 0.17 do not bear on the rapporteur's vote, so the blind estimate stands.",
-        "p_blind": 0.7,
-        "p": 0.7,
+        "reason": "Held 0.90: slip class other-scheduled 0.085 (12/140), Moraes refused on 2 Dec to leave the virtual session, but CNN (30 Nov) expects a destaque. If held 0.59: he froze the law in May and 'interpretação conforme' usually reads 'parcialmente procedente', yet O Globo (1 Dec) says at most small adjustments, and guidelines can come as 'improcedente' plus a thesis. Signals: no matching market; new case, nothing to take from earlier figures; blind figure stands.",
+        "p": 0.53,
         "p_held": 0.9,
-        "p_if_held": 0.78,
+        "p_if_held": 0.59,
         "base_rate": {
-         "class": "rapporteur vote posted at opening of STF virtual session",
-         "rate": 0.9,
-         "n": 8,
-         "source": "dossier (Zambelli 2025; Moraes batch Oct 2023, 6 of 7)",
-         "hint": null
-        }
-       },
-       {
-        "role": "anchor",
-        "model": "claude-opus-5-5",
-        "searches": 0,
-        "at": "2026-12-02T19:05:10+01:00",
-        "inputs": [
-         "dossier",
-         "signals"
-        ],
-        "reason": "Moraes put the case on the agenda himself, froze the law in May and leads the 8 January cases, and 'in part' or any interpretação conforme counts; risks are a pre-opening withdrawal/destaque, a late post, or deference to Congress and the PGR. Tangential markets (Moraes out 0.02, Bolsonaro release 0.17) do not match. No earlier figures in this case.",
-        "p": 0.72,
-        "anchor": {
-         "kind": "base-rate",
-         "detail": "rapporteur vote posted at virtual-session opening ~0.9 (hint n=2, slip other-scheduled 0.085) x direction strike/narrow at least in part ~0.8"
-        },
-        "base_rate": {
-         "class": "other-scheduled slip",
-         "rate": 0.085,
+         "class": "other-scheduled (slip; no class for direction of vote)",
+         "rate": 0.915,
          "n": 140,
-         "source": "scripts/refdata/slip.mjs",
+         "source": "node scripts/refdata/slip.mjs other-scheduled, run 2026-12-02",
          "hint": {
-          "class": "rapporteur vote posted at opening",
+          "class": "rapporteur vote posted at opening of STF virtual session (dossier)",
           "rate": 0.9,
           "n": 2
          }
         },
-        "blind": "none (anchor works from the signals)"
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-02T19:38:13+01:00",
+          "p": 0.7,
+          "reason": "No market on the vote and no earlier figures in this case; tangential release/pardon markets at 0.17 do not bear on the rapporteur's vote, so the blind estimate stands."
+         }
+        ]
+       },
+       {
+        "role": "anchor",
+        "model": "claude-opus-5-5",
+        "blind": "none (anchor works from the signals)",
+        "searches": 0,
+        "at": "2026-12-02T21:18:06+01:00",
+        "inputs": [
+         "dossier",
+         "signals",
+         "reference-data"
+        ],
+        "reason": "No market/bookmaker on the vote; anchor = slip class other-scheduled 0.085 -> held ~0.92 (Moraes on 2 Dec refused PSOL bid to move it, pauta in DJE 24 Nov; destaque only after opening). Content: CNN 30 Nov says STF leans to uphold with guidelines/interpretacao conforme; Magalhaes 1 Dec: Moraes at most small adjustments. Conforme or partial counts YES, Moraes froze law -> ~0.68. 0.92*0.68~0.63. New case, no earlier figures to take.",
+        "p": 0.63,
+        "anchor": {
+         "kind": "base-rate",
+         "detail": "slip class other-scheduled rate 0.085 (12/140, prior 0.07) for the vote being posted; no market or model matches the vote content, which is a judgement from dated reports (CNN 30 Nov, O Globo 1-2 Dec)"
+        },
+        "base_rate": {
+         "class": "other-scheduled (slip)",
+         "rate": 0.085,
+         "n": 140,
+         "source": "node scripts/refdata/slip.mjs other-scheduled",
+         "hint": {
+          "class": "rapporteur vote posted at virtual-session opening (Zambelli 2025, Moraes 8 Jan batch 2023)",
+          "rate": 0.93,
+          "n": 2
+         }
+        },
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-02T19:05:10+01:00",
+          "p": 0.72,
+          "reason": "Moraes put the case on the agenda himself, froze the law in May and leads the 8 January cases, and 'in part' or any interpretação conforme counts; risks are a pre-opening withdrawal/destaque, a late post, or deference to Congress and the PGR. Tangential markets (Moraes out 0.02, Bolsonaro release 0.17) do not match. No earlier figures in this case."
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-02T19:05:07+01:00",
+        "at_blind": "2026-12-02T21:20:12+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "reason_blind": "Moraes already suspended application to penal executions, suggests at least partial unconstitutionality; risk of destaque/postponement or late vote posting.",
-        "searches": 1,
-        "at": "2026-12-02T19:38:56+01:00",
+        "reason_blind": "Session 4-15 Dec scheduled by Moraes himself on 19 Nov; slip class other-scheduled 0.085, plus destaque risk and vote possibly not posted on day one (~0.85 held). On 9-11 May he suspended the law citing unconstitutionalities in veto procedure and content, so partial/whole strike or interpretacao conforme likely (~0.85); upholding after Congress pressure is the risk.",
+        "p_blind": 0.72,
+        "searches": 2,
+        "at": "2026-12-02T21:24:12+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "reason": "No markets or earlier figures; keep blind.",
-        "p_blind": 0.7,
-        "p": 0.7
+        "reason": "Session 4-15 Dec set by Moraes himself; slip class other-scheduled 0.085 plus destaque and day-one posting risk (~0.85 held). In May he suspended the law citing unconstitutionalities in the veto procedure and content, so a partial strike or interpretacao conforme is likely (~0.85). Signals: no market or odds on the vote; new case, no earlier figures, so the blind figure stands.",
+        "p": 0.72,
+        "base_rate": {
+         "class": "other-scheduled",
+         "rate": 0.915,
+         "n": 140,
+         "source": "scripts/refdata/slip.mjs other-scheduled",
+         "hint": null
+        },
+        "sources": [
+         "https://www.correiobraziliense.com.br/politica/2026/11/7541564-moraes-libera-acoes-contra-lei-da-dosimetria-para-julgamento-em-4-de-dezembro.html",
+         "https://tmc.com.br/politica/stf-moraes-lei-dosimetria-julgamento-dezembro-bolsonaro/",
+         "https://www.cnnbrasil.com.br/politica/entenda-decisao-de-moraes-que-suspendeu-aplicacao-da-lei-da-dosimetria/"
+        ],
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-02T19:38:56+01:00",
+          "p": 0.7,
+          "reason": "No markets or earlier figures; keep blind."
+         }
+        ]
        }
       ],
       "market": null,
@@ -2706,13 +3105,13 @@
       "signals": "data/dossiers/2026-12-05/br-stf-4.signals.md",
       "missing": [],
       "base_rate": {
-       "class": "other-scheduled slip",
-       "rate": 0.915,
+       "class": "other-scheduled (slip only); no outcome class",
+       "rate": 0.085,
        "n": 140,
-       "source": "scripts/refdata/slip.mjs",
+       "source": "node scripts/refdata/slip.mjs other-scheduled; dossier base-rate block (no STF class in pipeline/reference-classes.json)",
        "hint": {
-        "class": "rapporteur vote posted at virtual-session opening",
-        "rate": 0.9,
+        "class": "rapporteur vote posted at virtual-session opening (Zambelli 2025, Moraes 8 Jan batch Oct 2023)",
+        "rate": 0.875,
         "n": 2
        }
       },
@@ -2721,7 +3120,7 @@
        "why": "The law is in force but suspended in the 8 January executions; nothing announced on the content of the rapporteur's vote.",
        "set_by": "desk, before the forecasters reported"
       },
-      "combined": 0.745,
+      "combined": 0.622,
       "combination": {
        "method": "calibrated",
        "weights": {
@@ -2737,13 +3136,13 @@
        },
        "version": "2026-12-02"
       },
-      "calibrated": 0.843,
+      "calibrated": 0.711,
       "decomposition": {
-       "p_held": 0.9,
-       "p_if_held": 0.933,
+       "p_held": 0.905,
+       "p_if_held": 0.785,
        "p_if_not_held": 0
       },
-      "spread": 0.12,
+      "spread": 0.19,
       "shadow": {
        "external": [
         {
@@ -2787,6 +3186,55 @@
          "trace": "data/dossiers/2026-12-05/br-stf-4.research.json"
         }
        ]
+      },
+      "research": {
+       "at": "2026-12-02T21:26:53+01:00",
+       "question": "Is there dated reporting on whether Moraes's 4 Dec vote will be 'improcedente' or 'parcialmente procedente/interpretação conforme', how STF words interpretação-conforme dispositives, what grounds his May suspension cited, and whether a pre-opening destaque is possible or announced?",
+       "finding": "(1) No report from 30 Nov-2 Dec on the content of Moraes's own vote beyond the dossier's CNN/Vera Magalhães items; O Globo 2 Dec (Moraes denied PSOL-Rede bid for in-person trial) says nothing on content. (2) STF Informativo 1089 (Apr 2023) shows both patterns: interpretação conforme worded as 'julgou parcialmente procedente ... para conferir-lhe interpretação conforme' (inconstitucionalidade parcial sem redução de texto), while an upheld law with guidelines in obiter dictum was 'julgou improcedentes'. Not Moraes-specific; no Moraes precedent found. (3) STF news 9 May: suspension rested only on segurança jurídica/pending ADIs, no formal or material ground (CNN's paraphrase is ambiguous). (4) STF explainer: destaque comes only 'Iniciada a sessão virtual'; parties' withdrawal requests must be made 48h before and accepted by the rapporteur (Moraes denied the PSOL-Rede one on 2 Dec). No destaque announced. No new decisive fact: the spread stands and the evidence is mixed.",
+       "sources": [
+        "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/alexandre-de-moraes-nega-pedido-para-julgamento-presencial-sobre-dosimetria.ghtml",
+        "https://www.cnnbrasil.com.br/politica/entenda-decisao-de-moraes-que-suspendeu-aplicacao-da-lei-da-dosimetria/",
+        "https://noticias.stf.jus.br/postsnoticias/relator-suspende-aplicacao-da-lei-da-dosimetria-a-execucoes-penais-no-stf/",
+        "https://boca.com.br/justica/stf-julgamento-lei-da-dosimetria-dezembro",
+        "https://noticias.stf.jus.br/postsnoticias/conheca-o-funcionamento-do-plenario-virtual-do-stf/",
+        "https://noticias.stf.jus.br/postsnoticias/stf-avanca-em-discussao-sobre-mudancas-na-lei-de-improbidade-administrativa/",
+        "https://www.stf.jus.br/arquivo/informativo/documento/informativo1089.htm",
+        "https://www.conjur.com.br/?p=903930 (404)",
+        "https://www.conjur.com.br/wp-content/uploads/2023/09/resolucao-642-stf.pdf (PDF, not read)"
+       ],
+       "decisive": false,
+       "spread_at_research": 0.19
+      },
+      "external_check": {
+       "at": "2026-12-02T21:28:47+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 17,
+       "leads_distinct": 10,
+       "already_in_dossier": 6,
+       "facts_confirmed": 5,
+       "added": [
+        "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/alexandre-de-moraes-nega-pedido-para-julgamento-presencial-sobre-dosimetria.ghtml",
+        "https://www.cnnbrasil.com.br/blogs/luisa-martins/politica/stf-tende-a-validar-lei-da-dosimetria-mas-fixar-diretrizes-a-sua-aplicacao/",
+        "https://oglobo.globo.com/blogs/vera-magalhaes/post/2026/12/stf-vai-validar-nova-dosimetria-para-atos-golpistas.ghtml",
+        "https://www.cnnbrasil.com.br/politica/aplicacao-da-lei-da-dosimetria-volta-a-pauta-do-stf-apos-seis-meses-parada/",
+        "https://oglobo.globo.com/politica/noticia/2026/12/02/stf-tera-julgamentos-sobre-anistia-a-partidos-emendas-estaduais-e-marco-civil-da-internet-na-reta-final-do-ano.ghtml"
+       ],
+       "reforecast": true,
+       "before": 0.843,
+       "after": 0.711,
+       "published_before": 0.84,
+       "published_after": 0.71,
+       "material": [
+        "CNN Brasil, 30 Nov: the court leans to upholding the law while setting guidelines; one justice named 'interpretação conforme' as a middle path; a destaque is expected.",
+        "O Globo (Vera Magalhães), 1 Dec: people close to Moraes say he may make 'at most small adjustments' and will not confront Congress.",
+        "O Globo (Malu Gaspar blog), 2 Dec 16:42 BRT: Moraes denied the PSOL-Rede request for an in-person judgment; the virtual session of 4–15 Dec stands.",
+        "CNN Brasil, 30 Nov: Moraes listed the case to put his position on record before the end of the year."
+       ],
+       "note": "Five forecasters rerun (blind without the signals file, then final; the outsider without the dossier). CNN Brasil (30 Nov) and O Globo (1 Dec): the court and Moraes lean to upholding the law with at most small adjustments; the dossier had 'no public signal' on the content of the vote."
       }
      }
     }
@@ -3295,7 +3743,7 @@
      "kind": "binary",
      "label": "Council records no unanimity on parenthood",
      "text": "At the Justice Council in Brussels on Friday 4 December 2026, EU justice ministers formally record that there is no unanimity on the regulation on the cross-border recognition of parenthood.",
-     "criterion": "YES if the Council of the EU (press release, \"main results\" page of the JHA Council of 3–4 Dec 2026, presidency statement or Council minutes/outcome document), or two independent major outlets, report that on 4 Dec 2026 (Europe/Brussels) the Council established/registered/noted the absence of unanimity on the proposed Council Regulation on parenthood (2022/0402 (CNS)), or that ministers failed to reach the required unanimity on it. NO if the Council instead reaches unanimous political agreement, if the item is withdrawn or postponed so that ministers do not deal with it on 4 Dec, or if ministers hold only a debate with no conclusion on unanimity. Pending (not NO) if the meeting took place and the outcome is not yet published by the evidence deadline.",
+     "criterion": "YES if the Council of the EU (press release, \"main results\" page of the JHA Council of 3–4 Dec 2026, presidency statement or Council minutes/outcome document), or two independent major outlets, report that on 4 Dec 2026 (Europe/Brussels) the Council established/registered/noted the absence of unanimity on the proposed Council Regulation on parenthood (2022/0402 (CNS)), or that ministers failed to reach the required unanimity on it. The Council's own account decides when there is one: it is YES only if that account (or, failing any Council account by the evidence deadline, the two outlets) states a conclusion on unanimity — that unanimity was absent, was not reached or could not be reached, or that the conditions for enhanced cooperation are met because unanimity cannot be attained. A Council account saying only that ministers held a policy debate, exchanged views, took note of the state of play or progress, or that work will continue, without such a conclusion, is NO, even if delegations' opposition is mentioned and even if outlets headline it as a failure to agree. NO if the Council instead reaches unanimous political agreement, if the item is withdrawn or postponed so that ministers do not deal with it on 4 Dec, or if ministers hold only a debate with no conclusion on unanimity. Pending (not NO) if the meeting took place and the outcome is not yet published by the evidence deadline.",
      "resolution_source": "https://www.consilium.europa.eu/en/meetings/jha/2026/12/03-04/",
      "schedule": "official",
      "slip_class": "eu-council-adoption",
@@ -3310,7 +3758,7 @@
      "cs": {
       "label": "Rodičovství bez jednomyslnosti",
       "text": "Ministři spravedlnosti EU v pátek 4. prosince 2026 v Bruselu formálně konstatují, že k nařízení o přeshraničním uznávání rodičovství není jednomyslnost.",
-      "criterion": "ANO, pokud Rada EU (tisková zpráva, přehled výsledků, prohlášení předsednictví, zápis) nebo dvě nezávislá velká média uvedou, že Rada 4. 12. 2026 konstatovala či zaznamenala absenci jednomyslnosti k navrhovanému nařízení o rodičovství (2022/0402 (CNS)) nebo že se jednomyslnosti nepodařilo dosáhnout. NE, pokud Rada dosáhne jednomyslné politické dohody, bod stáhne či odloží, nebo proběhne jen rozprava bez závěru."
+      "criterion": "ANO, pokud Rada EU (tisková zpráva, přehled výsledků, prohlášení předsednictví, zápis) nebo dvě nezávislá velká média uvedou, že Rada 4. 12. 2026 konstatovala či zaznamenala absenci jednomyslnosti k navrhovanému nařízení o rodičovství (2022/0402 (CNS)) nebo že se jednomyslnosti nepodařilo dosáhnout. Rozhoduje vlastní sdělení Rady, pokud existuje: ANO platí jen tehdy, když toto sdělení (nebo, nevydá-li Rada do termínu žádné, obě média) obsahuje závěr o jednomyslnosti – že chybí, nebyla nebo nemůže být dosažena, nebo že jsou splněny podmínky posílené spolupráce. Sdělení, že ministři vedli jen politickou rozpravu, vyměnili si názory, vzali na vědomí stav jednání nebo že práce pokračuje, bez takového závěru znamená NE, i když zmíní nesouhlas některých delegací a i když to média označí za neúspěch. NE, pokud Rada dosáhne jednomyslné politické dohody, bod stáhne či odloží, nebo proběhne jen rozprava bez závěru."
      },
      "dossier": "data/dossiers/2026-12-05/jha-parent-4.md",
      "signals": "data/dossiers/2026-12-05/jha-parent-4.signals.md",
@@ -3530,6 +3978,17 @@
         }
        ]
       }
+     },
+     "wording_check": {
+      "at": "2026-12-02T21:28:47+01:00",
+      "flagged_by": [
+       "openai",
+       "google",
+       "xai"
+      ],
+      "changed": true,
+      "was": "YES if the Council of the EU (press release, \"main results\" page of the JHA Council of 3–4 Dec 2026, presidency statement or Council minutes/outcome document), or two independent major outlets, report that on 4 Dec 2026 (Europe/Brussels) the Council established/registered/noted the absence of unanimity on the proposed Council Regulation on parenthood (2022/0402 (CNS)), or that ministers failed to reach the required unanimity on it. NO if the Council instead reaches unanimous political agreement, if the item is withdrawn or postponed so that ministers do not deal with it on 4 Dec, or if ministers hold only a debate with no conclusion on unanimity. Pending (not NO) if the meeting took place and the outcome is not yet published by the evidence deadline.",
+      "why": "All three models described the same real case: the Council's results page reports a debate in which several delegations still opposed the text and work continues, without saying that the absence of unanimity was established, while outlets report that ministers 'failed to agree'. The criterion had both 'failed to reach the required unanimity' (YES) and 'only a debate with no conclusion on unanimity' (NO) and did not say which governs. It now says the Council's own account decides and what wording counts as a conclusion on unanimity. The claim text ('formally record that there is no unanimity') already said this, so what is forecast is unchanged and the five forecasters' figures stand."
      }
     }
    ],
@@ -3866,153 +4325,212 @@
      },
      "dossier": "data/dossiers/2026-12-05/ca-lfs-4.md",
      "signals": "data/dossiers/2026-12-05/ca-lfs-4.signals.md",
-     "probability": 0.69,
+     "probability": 0.74,
      "forecast": {
       "agents": [
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-02T19:05:18+01:00",
+        "at_blind": "2026-12-02T21:18:02+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "reason_blind": "Class stats-release-beats-threshold 20/32=0.625; threshold 0 sits ~0.4-0.54 scale below the 18k consensus (+0.2 log-odds), offset by LFS missing forecast low 7 of last 12 and private-sector weakness (-0.2); net ~0.63.",
+        "reason_blind": "Wider class stats-release-beats-threshold 20/32=0.625. Threshold 0 sits ~0.5 SE below consensus +18k (Scotiabank 27 Nov), so up: Normal model 0.71 (SE 33.2k), 0.66 (pooled 44.3k). Down: LFS missed forecast 7/12, three straight declines, Oct public +50k may reverse; n=1 hint (Oct -18k surprise). Added 2 Dec facts: Nov PMI employment 50.7 and Sept vacancies +3.4% weighed as small plus. Slip 0.002.",
+        "p_blind": 0.65,
         "searches": 0,
-        "at": "2026-12-02T19:36:37+01:00",
+        "at": "2026-12-02T21:23:14+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "reason": "No employment market (rate markets centred 6.6-6.7% are consistent with a modest gain); class 0.625 kept, shaded slightly. Our earlier figures: the centre 16 overshot the -4.7 print, which fits the habit of misses on the low side.",
-        "p_blind": 0.63,
-        "p": 0.62,
+        "reason": "Class stats-release-beats-threshold 20/32=0.625; threshold 0 is ~0.5 SE below consensus +18k, Normal model 0.66-0.71; minus LFS 7/12 misses below forecast and 3 straight declines; Nov PMI jobs index and vacancies a small plus. Signals: only unemployment-rate markets (centre 6.6-6.7%, matching consensus), nothing on employment, so no move; earlier figures: one case, range held -4.7 inside, nothing to take. Slip 0.002.",
+        "p": 0.65,
         "p_held": 0.998,
-        "p_if_held": 0.62,
+        "p_if_held": 0.65,
         "base_rate": {
          "class": "stats-release-beats-threshold",
          "rate": 0.625,
          "n": 32,
-         "source": "pipeline/reference-classes.json",
+         "source": "pipeline/reference-classes.json own record 20 yes/12 no",
          "hint": {
-          "class": "Canadian LFS vs forecast above",
-          "rate": 0.42,
-          "n": 12
+          "class": "employment-month-on-month-change-seasonally-adjusted-first-r (ca-lfs-employment-1)",
+          "rate": 0,
+          "n": 1
          }
-        }
+        },
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-02T19:36:37+01:00",
+          "p": 0.62,
+          "reason": "No employment market (rate markets centred 6.6-6.7% are consistent with a modest gain); class 0.625 kept, shaded slightly. Our earlier figures: the centre 16 overshot the -4.7 print, which fits the habit of misses on the low side."
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-02T19:05:50+01:00",
+        "at_blind": "2026-12-02T21:18:24+01:00",
         "inputs_blind": [
          "own-research",
          "dossier"
         ],
-        "reason_blind": "Consensus +18k vs SE 33k gives ~0.68 on noise alone; shaved for three straight declines, falling private employment and 7 of 12 recent prints below forecast.",
-        "searches": 1,
-        "at": "2026-12-02T19:37:02+01:00",
+        "reason_blind": "Consensus ~+18k (Scotiabank 27 Nov; FF +20.3k; Continuum +15k) vs threshold 0; LFS SE 33k plus forecast error gives sd ~40k, P(>0) ~0.67. Three straight declines (Aug-Oct) and 7/12 misses below forecast cut it; mean reversion helps. Added facts weighed: Nov mfg PMI employment 50.7 (from 49.2), Sept vacancies up, Oct GDP +0.2% advance - small plus; Oct BoC hike small minus. Slip ~0.",
+        "p_blind": 0.66,
+        "p_own": 0.65,
+        "searches": 5,
+        "at": "2026-12-02T21:23:26+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "reason": "No employment market; rate markets centre 6.6-6.7%, consistent with a small gain. Our earlier October range held the -4.7 print, no reason to move.",
-        "p_blind": 0.6,
-        "p": 0.6,
-        "p_own": 0.57,
-        "base_rate": {
-         "class": "stats-release-beats-threshold",
-         "rate": 0.625,
-         "n": 32,
-         "source": "pipeline/reference-classes.json",
-         "hint": {
-          "class": "LFS above forecast, last 12",
-          "rate": 0.42,
-          "n": 12
-         }
-        }
-       },
-       {
-        "role": "adversarial",
-        "model": "claude-fable-5-2",
-        "at_blind": "2026-12-02T19:05:23+01:00",
-        "inputs_blind": [
-         "dossier"
-        ],
-        "reason_blind": "Normal model with consensus +18k and SE 33-44k gives 0.66-0.70; the case for NO is three straight declines, private-sector jobs falling, October's +50k public-sector gain likely to reverse and forecasts missed low in 7 of 12 months, so I shade down to 0.62. A late release leaves the claim pending, not NO.",
-        "searches": 0,
-        "at": "2026-12-02T19:37:52+01:00",
-        "inputs": [
-         "dossier",
-         "signals"
-        ],
-        "reason": "No market on the employment change; rate markets centred at 6.6-6.7% imply no strong rebound, consistent with shading the 0.66-0.70 model down to 0.62; our earlier figure in this case centred at +16k and the print was -4.7k, a reminder that the consensus has run high.",
-        "p_blind": 0.62,
-        "p": 0.62,
-        "p_held": 0.99,
-        "p_if_held": 0.62,
+        "reason": "Consensus ~+18k (range +15k to +20.3k) vs threshold 0; LFS SE 33k plus forecast error (sd ~40k) gives P(>0) ~0.67; three straight declines and 7/12 recent misses below forecast trim it; Nov mfg PMI jobs 50.7 and Oct GDP +0.2% mildly help. No employment market; rate markets centre 6.6-6.7%, neutral-to-slight positive. Earlier figures: one case, centre 16.4 vs -4.7 actual (overshot), so shade down a point.",
+        "p": 0.65,
         "base_rate": {
          "class": "stats-release-beats-threshold",
          "rate": 0.625,
          "n": 32,
          "source": "pipeline/reference-classes.json via dossier",
          "hint": {
-          "class": "LFS above calendar forecast, last 12",
-          "rate": 0.42,
+          "class": "ca LFS employment surprise",
+          "rate": null,
+          "n": 1
+         }
+        },
+        "sources": [
+         "https://investinglive.com/news/canada-employment-change-for-october-4-7k-vs-13-6k-estimate-unemployment-rate-6-7/",
+         "https://continuumeconomics.com/a/0ab8de1e/preview-due-december-4-canada-november-employment-avoiding-a-fourth-straight-decline",
+         "https://forexfundamentals.com/economic-calendar/ca-employment/2026-12-04"
+        ],
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-02T19:37:02+01:00",
+          "p": 0.6,
+          "reason": "No employment market; rate markets centre 6.6-6.7%, consistent with a small gain. Our earlier October range held the -4.7 print, no reason to move."
+         }
+        ]
+       },
+       {
+        "role": "adversarial",
+        "model": "claude-fable-5-2",
+        "at_blind": "2026-12-02T21:18:03+01:00",
+        "inputs_blind": [
+         "dossier",
+         "reference-data"
+        ],
+        "reason_blind": "Normal(consensus +18k, SE 33.2k) gives 0.71 above zero; pooled scale 44.3 gives 0.66. Case for NO: three straight declines (Aug -42k, Sep -68k, Oct -4.7k), forecasts too high each time and 7 of last 12 below; Oct private -53k masked by public +50k likely to reverse; BoC hike 28 Oct. Shading consensus to ~+10k on wide scale gives ~0.59. Evening facts (PMI jobs index 50.7 on 1 Dec, vacancies +3.4%, Oct GDP +0.2%) weighed mildly for YES.",
+        "p_blind": 0.63,
+        "searches": 0,
+        "at": "2026-12-02T21:23:38+01:00",
+        "inputs": [
+         "dossier",
+         "reference-data",
+         "signals"
+        ],
+        "reason": "Normal(consensus +18k, SE 33.2k) gives 0.71 above zero; shaded to ~+10k on the pooled 44.3k scale gives 0.59, since employment fell three months running (Aug -42k, Sep -68k, Oct -4.7k), forecasts were too high each time, and October's +50k public jobs may reverse. No market on the employment change; rate markets centre on 6.6-6.7% (October 6.7%), which adds nothing. Earlier figures: one range claim, landed inside but below centre; too few to move on.",
+        "p": 0.63,
+        "p_held": 0.99,
+        "p_if_held": 0.63,
+        "base_rate": {
+         "class": "stats-release-beats-threshold",
+         "rate": 0.625,
+         "n": 32,
+         "source": "pipeline/reference-classes.json via dossier",
+         "hint": {
+          "class": "LFS above calendar forecast, last 12 (ForexFundamentals)",
+          "rate": 0.417,
           "n": 12
          }
-        }
+        },
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-02T19:37:52+01:00",
+          "p": 0.62,
+          "reason": "No market on the employment change; rate markets centred at 6.6-6.7% imply no strong rebound, consistent with shading the 0.66-0.70 model down to 0.62; our earlier figure in this case centred at +16k and the print was -4.7k, a reminder that the consensus has run high."
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
+        "blind": "none (anchor works from the signals)",
         "searches": 0,
-        "at": "2026-12-02T19:06:00+01:00",
+        "at": "2026-12-02T21:18:08+01:00",
         "inputs": [
          "dossier",
          "signals",
          "reference-data"
         ],
-        "reason": "Anchor 0.66-0.71 from consensus +18k vs SE 33k; trimmed to 0.63 because LFS missed forecast 7 of 12 months, private employment is falling and October's +50k public-sector jump may reverse. Only rate markets exist (not matching). Our earlier October range was inside with the centre too high.",
-        "p": 0.63,
+        "reason": "Model: consensus +18.0k (Scotiabank, 27 Nov), threshold 0, StatCan SE 33.2k -> P(>0)=0.71; pooled scale 44.3k -> 0.66. Calls +15k to +20.3k. LFS missed forecast 7 of last 12 and three straight declines, public +50k in Oct may reverse: shade down. Evening adds (Nov PMI employment 50.7, Sep vacancies +3.4%, Oct GDP +0.2%) mildly positive, offsetting. Earlier figure: one case, centre 16.4 vs -4.7, inside range; little to take beyond slight downside lean. Slip 0.002.",
+        "p": 0.66,
         "anchor": {
          "kind": "model",
-         "detail": "models.mjs release 18 0 33.2 -> 0.706; with pooled scale 44.3 -> 0.658"
+         "detail": "models.mjs release 18 0 33.2 -> 0.706; release 18 0 44.3 (pooled) -> 0.658; quantile-derived (widen 1.6) -> 0.633; no market on employment change (Polymarket/Kalshi cover unemployment rate only)"
         },
         "base_rate": {
          "class": "stats-release-beats-threshold",
          "rate": 0.625,
          "n": 32,
-         "source": "pipeline/reference-classes.json",
+         "source": "pipeline/reference-classes.json via dossier",
          "hint": {
-          "class": "CA LFS vs forecast",
-          "rate": "5/12 above",
-          "n": 12
+          "class": "employment-month-on-month-change-seasonally-adjusted-first-r",
+          "rate": null,
+          "n": 1
          }
         },
-        "blind": "none (anchor works from the signals)"
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-02T19:06:00+01:00",
+          "p": 0.63,
+          "reason": "Anchor 0.66-0.71 from consensus +18k vs SE 33k; trimmed to 0.63 because LFS missed forecast 7 of 12 months, private employment is falling and October's +50k public-sector jump may reverse. Only rate markets exist (not matching). Our earlier October range was inside with the centre too high."
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-02T19:05:12+01:00",
+        "at_blind": "2026-12-02T21:20:14+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "reason_blind": "Trend-growth prior; noisy survey, rises more often than not but weak labour market.",
-        "searches": 1,
-        "at": "2026-12-02T19:38:43+01:00",
+        "reason_blind": "Oct 2026 LFS -4.7k (Aug/Sep also falls, -68k Sep); consensus for Nov about +15k (preview 12 Nov, Reuters Oct consensus +13.6k missed). LFS surprise sd ~30-35k gives P(>0) ~0.67; shaded down for weak private-sector trend and three straight misses. Slip class stats-release 0.2%.",
+        "p_blind": 0.63,
+        "searches": 3,
+        "at": "2026-12-02T21:24:30+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "reason": "No employment market; earlier range centre +16 but October measured -4.7; stay near coin with slight up lean.",
-        "p_blind": 0.55,
-        "p": 0.55
+        "reason": "Consensus about +15k (12 Nov preview), LFS surprise sd ~30-35k gives P(>0) ~0.67, shaded for three straight weak months. Rate markets (Kalshi above 6.6% 0.47, Polymarket median 6.6-6.7 vs 6.7 prior) imply a flat to slightly lower rate, mildly consistent with a small gain. Our one earlier figure (centre +16.4, measured -4.7) is a single miss; nothing to take. Slip risk 0.2%.",
+        "p": 0.64,
+        "base_rate": {
+         "class": "stats-release slip",
+         "rate": 0.002,
+         "n": 89,
+         "source": "slip.mjs stats-release",
+         "hint": null
+        },
+        "sources": [
+         "https://cfjctoday.com/2026/11/06/statistics-canada-to-release-october-labour-force-survey-numbers-today/",
+         "https://www.byteseu.com/2517218/",
+         "https://www.cbc.ca/news/business/canada-jobs-report-oct-2026-statscan-9.7411830"
+        ],
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-02T19:38:43+01:00",
+          "p": 0.55,
+          "reason": "No employment market; earlier range centre +16 but October measured -4.7; stay near coin with slight up lean."
+         }
+        ]
        }
       ],
       "market": null,
@@ -4032,11 +4550,11 @@
        "class": "stats-release-beats-threshold",
        "rate": 0.625,
        "n": 32,
-       "source": "pipeline/reference-classes.json",
+       "source": "pipeline/reference-classes.json own record 20 yes/12 no",
        "hint": {
-        "class": "Canadian LFS vs forecast above",
-        "rate": 0.42,
-        "n": 12
+        "class": "employment-month-on-month-change-seasonally-adjusted-first-r (ca-lfs-employment-1)",
+        "rate": 0,
+        "n": 1
        }
       },
       "baseline": {
@@ -4050,7 +4568,7 @@
        "scale": 33.2,
        "source": "consensus: Scotiabank Global Week Ahead table 27 Nov 2026 (+18k; Nasdaq +20.3k); scale: Statistics Canada published standard error of the monthly employment change (33.2k)"
       },
-      "combined": 0.604,
+      "combined": 0.646,
       "combination": {
        "method": "calibrated",
        "weights": {
@@ -4066,13 +4584,13 @@
        },
        "version": "2026-12-02"
       },
-      "calibrated": 0.69,
+      "calibrated": 0.739,
       "decomposition": {
-       "p_held": 0.996,
-       "p_if_held": 0.693,
+       "p_held": 0.994,
+       "p_if_held": 0.744,
        "p_if_not_held": 0
       },
-      "spread": 0.08,
+      "spread": 0.03,
       "shadow": {
        "external": [
         {
@@ -4116,6 +4634,35 @@
          "trace": "data/dossiers/2026-12-05/ca-lfs-4.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-02T21:28:47+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 20,
+       "leads_distinct": 11,
+       "already_in_dossier": 4,
+       "facts_confirmed": 6,
+       "added": [
+        "https://wtbx.com/2026/12/01/canadian-factory-pmi-shows-sector-moving-out-of-contraction-in-november/",
+        "https://www150.statcan.gc.ca/n1/daily-quotidien/261126/dq261126a-eng.htm",
+        "https://hiringlab.indeed.com/en-ca/2026/11/06/october-2026-labour-force-survey/",
+        "https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130b-eng.htm",
+        "https://www150.statcan.gc.ca/n1/daily-quotidien/261106/dq261106a-eng.htm",
+        "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/"
+       ],
+       "reforecast": true,
+       "before": 0.69,
+       "after": 0.739,
+       "published_before": 0.69,
+       "published_after": 0.74,
+       "material": [
+        "Reuters (read on WTBX), 1 Dec: the S&P Global Canada Manufacturing PMI employment index rose to 50.7 in November from 49.2 (headline 50.1, output 47.3), the only November-dated labour-demand reading; manufacturing only."
+       ],
+       "note": "Five forecasters rerun (blind without the signals file, then final; the outsider without the dossier). no real move: the November factory PMI employment index (50.7) was weighed and roughly offset by three straight declines."
       }
      }
     }
