@@ -243,7 +243,7 @@
      "kind": "binary",
      "label": "Barrow wins Gambian presidential election",
      "text": "Adama Barrow wins the Gambian presidential election held on Saturday 5 December 2026: the Independent Electoral Commission declares him elected president.",
-     "criterion": "YES if the Independent Electoral Commission (IEC) of The Gambia declares Adama Barrow (NPP) elected president, as the candidate with the most valid votes, in the presidential election held on 5 December 2026, as published by the IEC or reported by Reuters, AFP, AP, BBC, The Point, Foroyaa or The Standard. NO if the IEC declares any other candidate elected, or if polling does not take place on 5 December 2026 (vote postponed). If the vote is held on 5 December but the IEC has not yet declared a winner when the resolver reads, the claim is pending, not NO.",
+     "criterion": "YES if the Independent Electoral Commission (IEC) of The Gambia declares Adama Barrow (NPP) elected president, as the candidate with the most valid votes, in the presidential election held on 5 December 2026, as published by the IEC or reported by Reuters, AFP, AP, BBC, The Point, Foroyaa or The Standard. NO if the IEC declares any other candidate elected, or if polling does not take place on 5 December 2026 (vote postponed). The event window (5 December 2026, Banjul time) applies to the polling only: the IEC's declaration may come on any later day and still counts. If the vote is held on 5 December but the IEC has not yet declared a winner when the resolver reads, the claim is pending, not NO.",
      "resolution_source": "Independent Electoral Commission of The Gambia (iec.gm) declaration of the presidential result; reports by Reuters, AFP, AP, BBC, The Point (thepoint.gm), Foroyaa (foroyaa.net), The Standard (standard.gm)",
      "schedule": "official",
      "slip_class": "election-held",
@@ -258,7 +258,7 @@
      "cs": {
       "label": "Barrow vyhraje gambijské prezidentské volby",
       "text": "Adama Barrow vyhraje gambijské prezidentské volby konané v sobotu 5. prosince 2026: Nezávislá volební komise ho vyhlásí zvoleným prezidentem.",
-      "criterion": "ANO, pokud Nezávislá volební komise (IEC) Gambie vyhlásí Adamu Barrowa (NPP) jako kandidáta s nejvyšším počtem platných hlasů zvoleným prezidentem v prezidentských volbách konaných 5. prosince 2026, jak zveřejní IEC nebo informují Reuters, AFP, AP, BBC, The Point, Foroyaa či The Standard. NE, pokud IEC vyhlásí zvoleným jiného kandidáta, nebo pokud se hlasování 5. prosince 2026 neuskuteční (volby budou odloženy). Pokud se hlasuje 5. prosince, ale IEC v době kontroly ještě vítěze nevyhlásila, tvrzení zůstává otevřené, nikoli NE."
+      "criterion": "ANO, pokud Nezávislá volební komise (IEC) Gambie vyhlásí Adamu Barrowa (NPP) jako kandidáta s nejvyšším počtem platných hlasů zvoleným prezidentem v prezidentských volbách konaných 5. prosince 2026, jak zveřejní IEC nebo informují Reuters, AFP, AP, BBC, The Point, Foroyaa či The Standard. NE, pokud IEC vyhlásí zvoleným jiného kandidáta, nebo pokud se hlasování 5. prosince 2026 neuskuteční (volby budou odloženy). Časové okno události (5. prosince 2026 banjulského času) se vztahuje jen na hlasování: vyhlášení výsledku komisí IEC může přijít kterýkoli pozdější den a platí. Pokud se hlasuje 5. prosince, ale IEC v době kontroly ještě vítěze nevyhlásila, tvrzení zůstává otevřené, nikoli NE."
      },
      "dossier": "data/dossiers/2026-12-06/gm-barrow-6.md",
      "signals": "data/dossiers/2026-12-06/gm-barrow-6.signals.md",
@@ -488,6 +488,17 @@
      "election": {
       "kind": "winner",
       "level": "national"
+     },
+     "wording_check": {
+      "at": "2026-12-03T21:28:02+01:00",
+      "flagged_by": [
+       "openai",
+       "google",
+       "xai"
+      ],
+      "changed": true,
+      "was": "YES if the Independent Electoral Commission (IEC) of The Gambia declares Adama Barrow (NPP) elected president, as the candidate with the most valid votes, in the presidential election held on 5 December 2026, as published by the IEC or reported by Reuters, AFP, AP, BBC, The Point, Foroyaa or The Standard. NO if the IEC declares any other candidate elected, or if polling does not take place on 5 December 2026 (vote postponed). If the vote is held on 5 December but the IEC has not yet declared a winner when the resolver reads, the claim is pending, not NO.",
+      "why": "All three models described the same real case, and the likeliest one: polling on 5 December and the IEC's declaration on 6 December or later (in 2021 it came the day after the vote). The event window ends at 23:59 on 5 December, and the criterion did not say whether the declaration must fall inside it; one reading gave NO, the other pending and then YES. The criterion now says the window applies to the polling only and a later declaration counts. The claim text ('the election held on Saturday 5 December … the IEC declares him elected') and the pending rule already meant this, so what is forecast is unchanged and the five forecasters' figures stand."
      }
     }
    ],
@@ -568,130 +579,208 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-03T19:02:47+01:00",
+        "at_blind": "2026-12-03T21:17:31+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.77,
-        "reason_blind": "Start: Greens federal co-chair shares were at or above 75% in 12 of 13 cases since 2004 (0.92). Adjustments: -1.0 log-odds, because the threshold sits in a dense part of the distribution (4 of 13 cases landed between 75 and 78) and unopposed Lang got only 75.9. Brantner is a Realo with left-wing and Grüne Jugend critics. Against that, there is no written rival, the 10% hurdle makes a floor rival harder, and the party is polling well. That gives about 0.80 if the ballot is held; Saturday ballot slip risk is about 4%.",
+        "p_blind": 0.72,
+        "reason_blind": "Start from the dossier's wider class of Greens federal co-chair elections from 2004 on. Adding the two 2023 cases confirmed this evening (Lang 82.3% unopposed, Nouripour 79.1%) gives 14 of 15 at 75% or more, about 0.90 after shrinkage, but 5 of 15 landed between 75 and 79, so the threshold sits in a dense part of the distribution. I took off about one unit of log-odds because her own reference value is only 78.15% (2024), she is a Realo facing a left-leaning delegate body after the June 2026 Grüne Jugend row and her 28 Nov 2026 class-struggle swipe, the 2-3 Dec court injunction won by left-wing reform opponents sours the mood, and on 3 Dec she herself hinted at a modest result ('Ecken und Kanten ... wird man vielleicht auch sehen'). Partly offsetting: no rival filed and the new 10% hurdle makes a surprise floor candidate hard, polls are at 15-16% against 11.6% in 2025, and Lang 2023 got 82.3% as an unopposed incumbent. Schedule: generic other-scheduled slip is 0.083, but Phoenix lists the executive election for Saturday afternoon, which leaves many hours of slack before midnight even with the extra statute votes, so I use about 4% for not held or not completed on 5 Dec.",
         "searches": 0,
-        "at": "2026-12-03T19:06:59+01:00",
+        "base_rate": {
+         "class": "Greens federal co-chair elections with a published share, 2004-2024, plus Lang and Nouripour 2023 confirmed in the dossier's evening addendum (share >= 75%)",
+         "rate": 0.93,
+         "n": 15,
+         "source": "dossier de-greens-brantner-6.md, Base rate section (n=13, 12/13) plus the 'Added after the vendors' search' section (2 cases, both >= 75%); no fitting class in pipeline/reference-classes.json; slip from node scripts/refdata/slip.mjs other-scheduled = 0.083",
+         "hint": {
+          "class": "incumbent re-elections only (dossier 7/8, plus Lang and Nouripour 2023)",
+          "rate": 0.9,
+          "n": 10
+         }
+        },
+        "at": "2026-12-03T21:21:10+01:00",
         "inputs": [
          "dossier",
          "reference-data",
-         "signals",
-         "dossier: Added during round one",
-         "union-of-facts"
+         "signals"
         ],
-        "p": 0.7,
-        "reason": "Blind 0.77 (class 12/13 ≥75%, cut for a threshold in a dense part of the distribution). Lowered because the Landgericht Berlin injunction says the July statute was applied too early, which puts at risk the 10% support hurdle for floor chair candidacies and so makes a protest rival more likely, and because extra statute amendments raise the overrun and agenda-shift risk somewhat. No market exists; our earlier figures in this case: none.",
-        "p_held": 0.95,
-        "p_if_held": 0.74,
-        "base_rate": {
-         "class": "Greens federal co-chair share >= 75%, 2004-2024",
-         "rate": 0.92,
-         "n": 13,
-         "source": "dossier base-rate section (Wikipedia, t-online/dpa)",
-         "hint": {
-          "class": "incumbent co-chair re-elections >= 75%",
-          "rate": 0.875,
-          "n": 8
+        "p": 0.72,
+        "reason": "My blind figure was 0.72: the class gives 14 of 15 Greens chair votes at 75% or more, and I took off about one unit of log-odds for her 78.15% in 2024, friction with the party left and the court-ruling turmoil, and about 4% for slip. The signals file has no market, bookmaker odds or published model on this question, so nothing moves me. 'Our earlier figures in this case' is empty (no earlier claim of this case in our editions), so it gives no anchor either.",
+        "p_held": 0.96,
+        "p_if_held": 0.75,
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-03T19:06:59+01:00",
+          "p": 0.7,
+          "reason": "Blind 0.77 (class 12/13 ≥75%, cut for a threshold in a dense part of the distribution). Lowered because the Landgericht Berlin injunction says the July statute was applied too early, which puts at risk the 10% support hurdle for floor chair candidacies and so makes a protest rival more likely, and because extra statute amendments raise the overrun and agenda-shift risk somewhat. No market exists; our earlier figures in this case: none.",
+          "p_held": 0.95,
+          "p_if_held": 0.74
          }
-        }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-03T19:05:43+01:00",
+        "at_blind": "2026-12-03T21:24:00+01:00",
         "inputs_blind": [
          "own-research",
          "dossier"
         ],
-        "p_blind": 0.5,
-        "reason_blind": "Class rate of >=75% is high (12/13) but the threshold sits in the dense band and Lang 2022 unopposed got only 75.93; against her: the Berlin Landgericht ruled on 2 Dec that the member-ballot statute reform is invalid (taz, tagesschau), a defeat for the leadership that energises the left critics and may weaken the new 10% hurdle for floor challengers, and Brantner herself on 3 Dec pre-empted a weak result ('Ecken und Kanten ... wird man vielleicht auch sehen'); for her: no written rival, Greens polling 15-16%.",
-        "p_own": 0.45,
-        "searches": 2,
-        "at": "2026-12-03T19:07:49+01:00",
+        "p_blind": 0.67,
+        "reason_blind": "No rival for the female chair has appeared as of 3 Dec: the motions portal lists only Brantner, and a candidate from the floor needs 10% of delegates to back them. The Greens' long-run record favours clearing 75%: about 14 of 15 chair results since 2004 did, including Lang's 82.3% unopposed in 2023, and the party polls 14.5–16% against 11.6% in 2025. Three things pull the number down. The 2-3 Dec Landgericht injunction was a setback for the statute reform Brantner pushed and has angered the party's left. She attacked the left's 'Klassenkampf' rhetoric on 28 Nov. On 3 Dec she said her result might show her 'Ecken und Kanten'. Her 2024 share was 78.15% and Lang's unopposed 2022 share was 75.93%, so no votes and abstentions alone could plausibly push her near or under 75. The extra motions admitted on 3 Dec add a small schedule risk (about 2-3%), but Phoenix places the vote on Saturday afternoon, so a slip past midnight looks unlikely.",
+        "p_own": 0.6,
+        "searches": 4,
+        "sources": [
+         {
+          "url": "https://www.news.de/politik/860242141/gruene-treffen-sich-zu-bundesparteitag-berlin-news-der-dpa-aktuell-zu-partei-und-gruenen/1/",
+          "published": "2026-12-03T17:34:02+01:00",
+          "read_at": "2026-12-03T20:17:25Z",
+          "fact": "dpa: BDK Fri-Sun in Berlin with ~823 delegates; executive elections around Brantner and Banaszak on Saturday; Landgericht ruling forces at least 11 extra motions; Brantner says congress will run 'ganz normal'."
+         },
+         {
+          "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101560374/gruene-schlappe-vor-gericht-so-reagieren-brantner-und-banaszak.html",
+          "published": "2026-12-03T17:37:34+01:00",
+          "read_at": "2026-12-03T20:17:43Z",
+          "fact": "Court injunction was a 'Schlappe' for Brantner and Banaszak who drove the statute reform; executive admits further motions; possible extra votes and item-by-item statute votes could disrupt the schedule; party at large not in revolt against their plans."
+         },
+         {
+          "url": "https://www.epochtimes.de/politik/deutschland/gruenen-parteitag-suche-nach-oppositionskurs-und-profil-a5680063.html",
+          "published": "2026-12-03T08:42:43+01:00",
+          "read_at": "2026-12-03T20:17:50Z",
+          "fact": "AFP: Greens poll 14-16% vs 11.16% at 2025 election; executive re-election on the agenda, 'Kontinuität an der Spitze'."
+         },
+         {
+          "url": "https://www.ad-hoc-news.de/politik/franziska-brantner-und-felix-banaszak-wollen-die-gruenen-auch-in-der/70189415",
+          "published": "2026-09-27T13:00:00+02:00",
+          "read_at": "2026-12-03T20:17:32Z",
+          "fact": "Brantner and Banaszak announced on 27 Sep 2026 they will run again at the 4-6 Dec BDK in Berlin."
+         },
+         {
+          "url": "https://antraege.gruene.de/",
+          "published": "2026-09-25",
+          "read_at": "2026-12-03T20:17:49Z",
+          "fact": "52nd BDK 4-6 Dec 2026, Messe Berlin; second motion deadline 3 Dec 11:59 (no candidacy information found on front page)."
+         }
+        ],
+        "at": "2026-12-03T21:21:22+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "p": 0.5,
-        "reason": "No market or model exists, so the number stays at blind: the 12/13 class rate is offset by an unopposed-but-discontented scenario (Lang 2022: 75.93), the 2 Dec court ruling against the leadership's statute ballot, and Brantner's own cautious 3 Dec remark on her expected result (the quote is in the tagesschau article https://www.tagesschau.de/inland/gruene-satzung-gerichtsurteil-100.html, section 'Brantner: Natürlich habe ich Ecken und Kanten', as read 2026-12-03T18:03Z). No earlier figures of ours in this case."
+        "p": 0.67,
+        "reason": "My blind figure was 0.67. It rests on: no rival candidate so far, the Greens' base rate of mostly clearing 75%, and protest risk from the court setback and her clash with the party left, against her 78.15% in 2024. The signals file has no matching market, no bookmaker odds and no published model. 'Our earlier figures in this case' is empty because no earlier claim of this case ran, so there is nothing to anchor on and no reason to move.",
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-03T19:07:49+01:00",
+          "p": 0.5,
+          "reason": "No market or model exists, so the number stays at blind: the 12/13 class rate is offset by an unopposed-but-discontented scenario (Lang 2022: 75.93), the 2 Dec court ruling against the leadership's statute ballot, and Brantner's own cautious 3 Dec remark on her expected result (the quote is in the tagesschau article https://www.tagesschau.de/inland/gruene-satzung-gerichtsurteil-100.html, section 'Brantner: Natürlich habe ich Ecken und Kanten', as read 2026-12-03T18:03Z). No earlier figures of ours in this case."
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-03T19:02:31+01:00",
+        "at_blind": "2026-12-03T21:17:16+01:00",
         "inputs_blind": [
          "dossier"
         ],
-        "p_blind": 0.67,
-        "reason_blind": "Case against: 75% sits in the dense part of the distribution (4 of 13 chair results between 75 and 78.2, Lang unopposed 75.93), she is a Realo before a left-leaning hall after the June Grüne Jugend row, and a floor candidate or protest no/abstain votes could cost the 3 points of margin she had in 2024; for: no written rival, a higher hurdle for surprise bids, polls at 15-16% and a won member ballot; small risk the first ballot of TOP 7 slips off Saturday.",
+        "p_blind": 0.58,
+        "reason_blind": "Strongest NO case: the 75% line sits in the dense part of the distribution (Brantner 78.15% in 2024, unopposed Lang 75.93% in 2022, Peter 75.9% in 2013), and she goes in after the June 2026 Gruene Jugend 'Fuehrungsversagen' row, her 28 Nov 2026 swipe at the party left over 'Klassenkampf' rhetoric, and the 2-3 Dec Landgericht Berlin injunction that angers reform opponents and may weaken the new 10% hurdle for a floor challenger; her own 3 Dec remark ('Ecken und Kanten ... wird man vielleicht auch sehen') is expectation-lowering. Against that: no written rival, polls at 15-16% versus 11.6% in 2025, all 17 member-ballot points passed in July, and the closest analogue (Lang unopposed as incumbent, Nov 2023) got 82.3%, with 14 of 15 chair results since 2004 at 75% or more; I put the conditional at about 0.61, well below the raw base rate because of the thin margin and left-wing protest potential. Slip: class rate 0.083 is generous here since Phoenix (2 Dec) places the executive election on Saturday afternoon and hers is the first ballot, but t-online (3 Dec) reports extra admitted motions and possible item-by-item statute votes that could upset the plan and the agenda is only adopted Friday, so I keep about 5% for a move or overrun.",
         "searches": 0,
-        "at": "2026-12-03T19:07:24+01:00",
+        "at": "2026-12-03T21:21:35+01:00",
         "inputs": [
          "dossier",
-         "signals",
-         "dossier-added-round-one",
-         "union-of-facts"
+         "signals"
         ],
-        "p": 0.61,
-        "reason": "The Berlin court injunction means the member-ballot statute is not yet in force, which may reopen the lower hurdle for floor candidates (a rival took 14.44% in 2024), adds amendment motions that lengthen the congress and gives critics of the leadership a grievance, so I go below my blind 0.67; no market and no earlier figures of ours in this case.",
-        "p_held": 0.94,
-        "p_if_held": 0.65
+        "p": 0.58,
+        "reason": "Blind figure 0.58 kept: the signals file has no matching market, no bookmaker odds and no published model, so nothing gives a reason to move. From 'Our earlier figures in this case' I take nothing, as the case ledger printed no earlier figure for this case. The estimate still rests on a thin margin over the 75% line (78.15% in 2024, friction with the party left, court ruling) against no written rival, strong polls and Lang's 82.3% unopposed in 2023, with about 5% for the ballot not being completed on 5 December.",
+        "p_held": 0.95,
+        "p_if_held": 0.61,
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-03T19:07:24+01:00",
+          "p": 0.61,
+          "reason": "The Berlin court injunction means the member-ballot statute is not yet in force, which may reopen the lower hurdle for floor candidates (a rival took 14.44% in 2024), adds amendment motions that lengthen the congress and gives critics of the leadership a grievance, so I go below my blind 0.67; no market and no earlier figures of ours in this case.",
+          "p_held": 0.94,
+          "p_if_held": 0.65
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
-        "at": "2026-12-03T19:10:33+01:00",
+        "searches": 1,
+        "anchor": {
+         "kind": "record",
+         "detail": "Greens federal co-chair elections 2004–2024: dossier class 12/13 at or above 75% plus Lang/Nouripour 2023 (both at or above 75%) and 2015/2018 cases from memory (Peter 2015 and Baerbock 2018 below 75%), about 0.84; slip class other-scheduled 0.083, adjusted down to about 0.04 for an afternoon slot"
+        },
+        "blind": "none (the anchor works from the signals)",
+        "at": "2026-12-03T21:17:12+01:00",
         "inputs": [
          "signals",
          "dossier",
-         "reference-data",
-         "union-of-facts"
+         "reference-data"
         ],
-        "p": 0.68,
-        "reason": "Revised after the union of facts: the Landgericht Berlin injunction means the July statute, including the stricter hurdle for floor candidacies, was applied prematurely, so a rival for the female chair under the old, easier rules is more plausible (Bauer took 14.4% in 2024), and the dispute with the 'self-declared base' plus Brantner's own expectation-lowering ('Ecken und Kanten', ARD 3 Dec, per the coordinator citing tagesschau) point to protest votes; share model lowered to mean 79, sd 7.5 gives 0.70 (leadabove 79 7.5 75), times 0.97 that the ballot is completed Saturday; no earlier figures.",
-        "p_held": 0.97,
-        "p_if_held": 0.7,
-        "anchor": {
-         "kind": "model",
-         "detail": "models.mjs leadabove 79 7.5 75 = 0.703 (was 81/7 = 0.804); class Greens co-chairs >=75% 12/13 as cross-check"
-        },
+        "p": 0.69,
+        "reason": "There is no market, bookmaker price or model, so I anchor on the record of Greens federal co-chair elections. The dossier's base rate is 12/13 at or above 75%. Adding Lang 2023 (82.3) and Nouripour 2023 (79.1), plus the 2015/2018 cases the dossier leaves out (Peter 2015 about 68, Baerbock 2018 about 64.5, Özdemir 2015 about 77), gives roughly 0.84 overall and about 0.85 for incumbents, and about a quarter of results land in the 75–78 band. I adjust down to 0.72 conditional on the ballot being held. Reasons: her 2024 share was only 78.15%, she clashed with the party left (Grüne Jugend in June, the 'Klassenkampf' swipe on 28 Nov), the court dispute over the statute is agitating reform opponents, and on 3 Dec she said herself that her 'Ecken und Kanten' may show in the result. Against that, no rival has filed in writing, the 10% hurdle makes a floor candidate harder, and polls are good. I put the chance that the ballot is held and completed on 5 Dec at 0.96: the planned slot is Saturday afternoon (Phoenix), and the extra statute votes after the injunction are scheduled mainly for Friday and Sunday. 'Our earlier figures in this case' is empty, so I take nothing from it.",
+        "p_held": 0.96,
+        "p_if_held": 0.72,
         "rounds": [
          {
           "p": 0.78,
           "at": "2026-12-03T19:03:00+01:00",
           "reason": "before the union of facts"
+         },
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-03T19:10:33+01:00",
+          "p": 0.68,
+          "reason": "Revised after the union of facts: the Landgericht Berlin injunction means the July statute, including the stricter hurdle for floor candidacies, was applied prematurely, so a rival for the female chair under the old, easier rules is more plausible (Bauer took 14.4% in 2024), and the dispute with the 'self-declared base' plus Brantner's own expectation-lowering ('Ecken und Kanten', ARD 3 Dec, per the coordinator citing tagesschau) point to protest votes; share model lowered to mean 79, sd 7.5 gives 0.70 (leadabove 79 7.5 75), times 0.97 that the ballot is completed Saturday; no earlier figures.",
+          "p_held": 0.97,
+          "p_if_held": 0.7
          }
-        ],
-        "blind": "none (the anchor works from the signals)"
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-03T19:02:33+01:00",
+        "at_blind": "2026-12-03T21:18:43+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.45,
-        "reason_blind": "She got 78% in 2024 and Greens chairs usually land 75-90%, but the 75% line is close to her last result, and the ballot day (BDK runs 4-6 Dec) is not confirmed as Saturday.",
+        "p_blind": 0.64,
+        "reason_blind": "dpa and t-online (3 Dec 2026) confirm Brantner and Banaszak both stand for re-election on Saturday 5 Dec, in the Berlin conference running Fri-Sun with 823 delegates. On the same day a Berlin court (Landgericht) ruled the summer member-vote statute change invalid, so at least 11 extra motions must be heard and the agenda could be disrupted. That raises schedule-slip risk slightly above the other-scheduled base rate of 0.083, and may add protest votes. In 2024 she got 78.15% against a challenger, the claim notes 12 of 13 Greens chair results since 2004 cleared 75%, and no rival candidacy is known. The 75% threshold is still close to her range, because Realo chairs often land in the high 70s and the statute row could cost her some votes. I put the vote at about 0.68 given the ballot is held, times 0.94 for it being held on 5 Dec.",
         "searches": 2,
-        "at": "2026-12-03T19:08:09+01:00",
+        "sources": [
+         "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101560374/gruene-schlappe-vor-gericht-so-reagieren-brantner-und-banaszak.html",
+         "https://news.de/politik/860242141/gruene-treffen-sich-zu-bundesparteitag-berlin-news-der-dpa-aktuell-zu-partei-und-gruenen/1",
+         "https://www.stuttgarter-zeitung.de/politik/bundesdelegiertenkonferenz-der-gruenen-chaos-vor-dem-parteitag-was-vom-treffen-der-gruenen-zu-erwarten-ist-79812054.html"
+        ],
+        "at": "2026-12-03T21:21:45+01:00",
         "inputs": [
          "own-research",
          "reference-data",
-         "signals",
-         "union-of-facts"
+         "signals"
         ],
-        "p": 0.53,
-        "reason": "Shared tagesschau facts confirm the female-chair ballot is first on Saturday and she has no written rival; no market or earlier figures. Her 78% in 2024 sits just above the 75% line, and an unopposed incumbent can still draw many no votes amid the statute dispute.",
-        "p_held": 0.97,
-        "p_if_held": 0.55
+        "p": 0.64,
+        "reason": "Blind figure 0.64 kept: the signals file has no market, bookmaker or model on Brantner's vote share, and there are no earlier figures of ours in this case to anchor to or revise.",
+        "p_held": 0.94,
+        "p_if_held": 0.68,
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-03T19:08:09+01:00",
+          "p": 0.53,
+          "reason": "Shared tagesschau facts confirm the female-chair ballot is first on Saturday and she has no written rival; no market or earlier figures. Her 78% in 2024 sits just above the 75% line, and an unopposed incumbent can still draw many no votes amid the statute dispute.",
+          "p_held": 0.97,
+          "p_if_held": 0.55
+         }
+        ]
        }
       ],
       "market": null,
@@ -707,17 +796,21 @@
       },
       "dossier": "data/dossiers/2026-12-06/de-greens-brantner-6.md",
       "signals": "data/dossiers/2026-12-06/de-greens-brantner-6.signals.md",
-      "missing": [],
+      "missing": [
+       {
+        "step": "anchor's record class (evening check)",
+        "why": "The anchor forecaster counted three chair results from its own recollection (Peter 2015, Özdemir 2015, Baerbock 2018) that were not checked on a page in this run; the dossier's class (12 of 13, plus Lang and Nouripour 2023 confirmed this evening) is the checked one. For the morning run to confirm or discount."
+       }
+      ],
       "base_rate": {
-       "class": "Greens federal co-chair elections with a published share, 2004–2024: share ≥ 75%",
-       "rate": 0.92,
-       "n": 13,
-       "source": "Wikipedia (de) pages of Roth, Özdemir, Peter, Baerbock, Lang; t-online/dpa 16 Nov 2024 for Brantner and Banaszak; listed in dossier",
+       "class": "Greens federal co-chair elections with a published share, 2004-2024, plus Lang and Nouripour 2023 confirmed in the dossier's evening addendum (share >= 75%)",
+       "rate": 0.93,
+       "n": 15,
+       "source": "dossier de-greens-brantner-6.md, Base rate section (n=13, 12/13) plus the 'Added after the vendors' search' section (2 cases, both >= 75%); no fitting class in pipeline/reference-classes.json; slip from node scripts/refdata/slip.mjs other-scheduled = 0.083",
        "hint": {
-        "class": "Incumbent Greens co-chair re-elections, share ≥ 75%",
-        "rate": 0.875,
-        "n": 8,
-        "source": "same pages (Roth 2008/2010/2012, Özdemir 2010/2012/2013, Baerbock 2019, plus Roth 2004 return)"
+        "class": "incumbent re-elections only (dossier 7/8, plus Lang and Nouripour 2023)",
+        "rate": 0.9,
+        "n": 10
        }
       },
       "combination": {
@@ -735,21 +828,18 @@
        },
        "version": "2026-12-03"
       },
-      "combined": 0.607,
-      "calibrated": 0.693,
-      "spread": 0.2,
+      "combined": 0.662,
+      "calibrated": 0.757,
+      "spread": 0.14,
       "baseline": {
        "status_quo": "unclear",
        "why": "Her 2024 share (78.15%, with a rival) sits just above the 75% line; continuing as before does not settle it.",
        "set_by": "desk, before the forecasters reported"
       },
-      "disagreement": {
-       "cause": "inputs",
-       "note": "Before the union of facts the anchor (0.78) and the evidence forecaster (0.50) were 28 points apart: only the evidence forecaster had the Berlin court injunction and Brantner's remark on her expected result. The facts were added to the dossier and given to all; the anchor reran once (first figure in rounds). After it the spread is 20 points: genuine."
-      },
+      "disagreement": null,
       "decomposition": {
-       "p_held": 0.945,
-       "p_if_held": 0.73,
+       "p_held": 0.955,
+       "p_if_held": 0.796,
        "p_if_not_held": 0
       },
       "research": {
@@ -807,9 +897,41 @@
          "trace": "data/dossiers/2026-12-06/de-greens-brantner-6.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-03T21:28:02+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 17,
+       "leads_distinct": 16,
+       "already_in_dossier": 8,
+       "facts_confirmed": 6,
+       "added": [
+        "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101560374/gruene-schlappe-vor-gericht-so-reagieren-brantner-und-banaszak.html",
+        "https://www.presseportal.de/pm/6511/6402529",
+        "https://www.tagesspiegel.de/politik/gleiche-leute-die-uber-jahre-identitatskampfe-gefuhrt-haben-brantner-stellt-sich-gegen-klassenkampf-rhetorik-bei-den-grunen-16337956.html",
+        "https://www.t-online.de/nachrichten/deutschland/id_100288376/gruenen-fuehrungsduo-trotz-umfrageschwaeche-wiedergewaehlt.html",
+        "https://www.tagesschau.de/inland/innenpolitik/gruene-banaszak-brantner-bundesvorsitz-100.html",
+        "https://www.bild.de/politik/inland/gerichts-klatsche-fuer-gruene-jetzt-droht-parteitags-chaos-6b1052bfafcf6e398431d461"
+       ],
+       "reforecast": true,
+       "before": 0.693,
+       "after": 0.757,
+       "published_before": 0.69,
+       "published_after": 0.76,
+       "material": [
+        "t-online/dpa, 24 Nov 2023: Lang re-elected unopposed with 82.3% and Nouripour with 79.1%; both were missing from the dossier's base rate (13 cases).",
+        "Phoenix, 2 Dec: the executive election is a main item on Saturday afternoon (live 10:45–18:45); the dossier had no clock time.",
+        "t-online/dpa, 3 Dec 17:37: the executive admits more motions than the eleven the court ordered; item-by-item statute votes could upset the congress plan.",
+        "Tagesspiegel/AFP, 28 Nov: Brantner rejected 'class-struggle' rhetoric from the party's left."
+       ],
+       "note": "Five forecasters rerun (blind without the signals file, then final; the outsider without the dossier). No real move: two more re-elections above 75% (2023) and an afternoon slot on Saturday were weighed against her 28 Nov swipe at the party left and the extra statute votes."
       }
      },
-     "probability": 0.69
+     "probability": 0.76
     },
     {
      "id": "de-greens-giegold-6",
@@ -1118,126 +1240,215 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-03T19:02:47+01:00",
+        "at_blind": "2026-12-03T21:17:11+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.48,
-        "reason_blind": "No class of 10 or more cases exists (the senate-leader hint n=2 does not fit), so the start is a neutral 0.5 kept within 15-85. Müller is a clear favourite with broad institutional backing, so P(win) is about 0.82. But the party is deeply split between the Schulze and Müller camps, Schulze survived the group vote only narrowly, and Pusch runs as the grassroots candidate, which puts the share near the 60% line: P(>=60 | win) is about 0.6. That gives about 0.50 if held; the slip risk for a fixed congress agenda item is about 3%.",
+        "p_blind": 0.57,
+        "reason_blind": "No wider class (>=10) of contested state-party chair votes exists and the case record is empty, so I start from a neutral 0.5 capped at 15-85% and adjust on dated facts. Müller is the 'klarer Favorit' (Volksstimme 1 Dec) with four party bodies plus JU (unanimous, 1 abstention, 8 Nov) and CDA behind him, against Pusch, confirmed as the Schulze camp's candidate (OA 5 Nov) in a party where Schulze held the group chair only narrowly: I put P(win) ~0.85 and the favourite's share centred near 62%, so ~0.6 for >=60% if held. The in-party anchors cut both ways: even unopposed Schulze got only 76.9% (2021) and 74.2% (2023), and the secretary general 55.8-65%, which argues against a landslide; the Harz deadline fiasco (22 likely pro-Pusch delegates elected only on 3 Dec with a contestable invitation, Apollo/MZ 26 Nov) nudges Müller's share up slightly but adds a small credentials-fight risk. Slip class other-scheduled 0.083, trimmed to ~0.05 given the published agenda, candidate list and motions, gives p_held 0.95 x p_if_held 0.60.",
         "searches": 0,
-        "at": "2026-12-03T19:06:59+01:00",
-        "inputs": [
-         "dossier",
-         "reference-data",
-         "signals",
-         "dossier: Added during round one"
-        ],
-        "p": 0.48,
-        "reason": "Unchanged from blind: no class exists, Müller wins about 82% of the time but the split party puts his share near 60%, and the signals file has no market or model on the chair vote (the Polymarket premiership market is a different question). Our earlier figures in this case: none.",
-        "p_held": 0.97,
-        "p_if_held": 0.5,
         "base_rate": {
-         "class": "contested state-party chair election, favourite >= 60% (no compiled class)",
+         "class": "none (no wider class of >=10 contested state-party chair elections; neutral 0.5 start, capped 15-85%)",
          "rate": 0.5,
          "n": 0,
-         "source": "none in pipeline/reference-classes.json or reference-data; neutral prior per spec",
+         "source": "dossier 'Base rate' section; pipeline/reference-classes.json searched",
          "hint": {
           "class": "incumbent-senate-leader-two-thirds-in-contested-vote",
           "rate": 1,
           "n": 2
          }
-        }
+        },
+        "at": "2026-12-03T21:22:37+01:00",
+        "inputs": [
+         "dossier",
+         "reference-data",
+         "signals"
+        ],
+        "p": 0.57,
+        "reason": "I keep my blind 0.57 (p_held 0.95 x p_if_held 0.60): the signals contain no market, bookmaker line or model on the chair vote or Müller's share, and the only near market (Polymarket premiership, Müller 0.07) is about the 8 Dec Landtag vote, not the party chair. From 'Our earlier figures in this case' I take nothing, since there is no earlier claim of this case in our editions.",
+        "p_held": 0.95,
+        "p_if_held": 0.6,
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-03T19:06:59+01:00",
+          "p": 0.48,
+          "reason": "Unchanged from blind: no class exists, Müller wins about 82% of the time but the split party puts his share near 60%, and the signals file has no market or model on the chair vote (the Polymarket premiership market is a different question). Our earlier figures in this case: none.",
+          "p_held": 0.97,
+          "p_if_held": 0.5
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-03T19:05:43+01:00",
+        "at_blind": "2026-12-03T21:17:55+01:00",
         "inputs_blind": [
          "own-research",
          "dossier"
         ],
-        "p_blind": 0.57,
-        "reason_blind": "Müller is the 'clear favourite' with far broader nominators (3 Kreisvorstände, Gemeindeverband, JU, CDA vs Pusch's Harz KV, Halberstadt OV and MIT) but has critics (Merz rebuke in Sept, open attacks on Schulze) and Pusch is reported as the Schulze camp's pick in a deeply split party, so a low-to-mid-60s share is central and 60% is close to the median.",
-        "p_own": 0.55,
-        "searches": 1,
-        "at": "2026-12-03T19:07:49+01:00",
+        "p_blind": 0.6,
+        "reason_blind": "Volksstimme (1 Dec) calls Müller the 'klarer Favorit' and Pusch the 'Außenseiter'. Müller has much broader formal backing: three Kreisvorstände, the JU (unanimous with one abstention, 8 Nov) and the CDA. Ostdeutsche Allgemeine (5 Nov) confirms that Pusch is the Schulze camp's pick, and the party is split after the September defeat. MDR's 2023 figures (Schulze 74% and 77% unopposed; other board posts 55–60%) show a steady protest bloc of 25–40%, which keeps a share below 60% quite plausible. The Harz delegate mess (22 likely pro-Pusch delegates who could be missing or challenged after the 3 Dec Thale vote) nudges Müller's expected share up a little. My central estimate is about 62–64% with wide spread, less about 3% for slip or a no-vote, giving about 0.60.",
+        "p_own": 0.58,
+        "searches": 3,
+        "sources": [
+         {
+          "url": "https://www.volksstimme.de/newsletter/update-sachsen-anhalt/jung-ehrgeizig-grundverschieden-wer-fuehrt-die-cdu-aus-der-krise-4366244",
+          "published": "2026-12-01T20:52:00Z",
+          "read_at": "2026-12-03T20:17:21Z",
+          "fact": "Müller is the clear favourite but has critics in the party; Pusch is the outsider running as the candidate of the grassroots; the congress is in Zerbst on Saturday."
+         },
+         {
+          "url": "https://www.volksstimme.de/panorama/sepp-muller-prasentiert-team-fur-cdu-landesvorstand-4365264",
+          "published": "2026-11-30T10:36:00Z",
+          "read_at": "2026-12-03T20:17:21Z",
+          "fact": "Müller's slate includes Schulze-era board member Ruland; Schulze, Mehnert and Tullner are not standing again; the election is set for 5 Dec."
+         },
+         {
+          "url": "https://ostdeutscheallgemeine.com/article/cdu-sachsen-anhalt-artjom-pusch-sepp-mueller-landesvorsitz-10565820",
+          "published": "2026-11-05T09:01:30Z",
+          "read_at": "2026-12-03T20:17:28Z",
+          "fact": "Pusch is the Schulze camp's challenger to Müller; Pusch has failed to win Bundestag and Landtag seats."
+         },
+         {
+          "url": "https://www.berliner-zeitung.de/article/cdu-harz-kreisparteitag-einladungsfrist-delegierte-10617193",
+          "published": "2026-11-20T10:12:21Z",
+          "read_at": "2026-12-03T20:17:27Z",
+          "fact": "CDU Harz's 22 delegates for Zerbst are chosen only two days before the congress, after two failed attempts."
+         },
+         {
+          "url": "https://apollo-news.net/chaos-vor-cdu-parteitag-in-sachsen-anhalt-verband-verletzt-einladungsfrist-im-dritten-anlauf-erneut/",
+          "published": "2026-11-26T19:33:27Z",
+          "read_at": "2026-12-03T20:17:34Z",
+          "fact": "The third Harz invitation again broke the deadline; the Harz delegates may be absent from Zerbst (headline and lead read; body cut by consent wall)."
+         },
+         {
+          "url": "https://www.volksstimme.de/panorama/muller-attackiert-schulze-dreierkonstellation-war-fehler-4363462",
+          "published": "2026-11-26T18:46:00Z",
+          "read_at": "2026-12-03T20:17:29Z",
+          "fact": "Müller publicly attacks Schulze for holding three posts at once and splitting the group, a likely source of a protest vote."
+         }
+        ],
+        "at": "2026-12-03T21:22:53+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "p": 0.57,
-        "reason": "No market on the party chair vote (the Polymarket premiership market is unrelated), so it stays at blind: Müller is the clear favourite with broad formal backing, but a split party and a Schulze-camp rival put the 60% line near the median. No earlier figures of ours in this case."
+        "p": 0.6,
+        "reason": "My blind figure was 0.60: Müller is the clear favourite with broad formal backing, against a recurring 25–40% protest bloc in this party and a Harz delegate mess that slightly favours him. The signals have no market, bookmaker line or model on the chair vote or the vote share. The only related market (Polymarket's premiership market, Müller at 0.07 for premier) answers a different question, so it gives no reason to move. 'Our earlier figures in this case' shows no earlier claim, so there is no anchor to reconcile, and I keep 0.60.",
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-03T19:07:49+01:00",
+          "p": 0.57,
+          "reason": "No market on the party chair vote (the Polymarket premiership market is unrelated), so it stays at blind: Müller is the clear favourite with broad formal backing, but a split party and a Schulze-camp rival put the 60% line near the median. No earlier figures of ours in this case."
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-03T19:02:31+01:00",
+        "at_blind": "2026-12-03T21:17:11+01:00",
         "inputs_blind": [
          "dossier"
         ],
-        "p_blind": 0.64,
-        "reason_blind": "Case against: an open seat after a historic defeat in a split party, Müller has attacked the outgoing leader whose camp reportedly backs Pusch as the 'man of the base', and 60% of the two-candidate vote is a real bar (central expectation low-to-mid 60s, no comparable class); for: clear favourite with far broader formal backing and a full slate while Schulze's team stands down; quorum or disruption risk is small.",
+        "p_blind": 0.56,
+        "reason_blind": "Slip class other-scheduled gives 8.3% non-occurrence; the official page updated 2 Dec with candidate list and motions pulls that down, but the Harz delegate mess (22 delegates of the largest Kreisverband chosen only on 3 Dec in Thale, invitations postmarked 19 Nov, a day late, so open to challenge) adds a credentials-fight route to delay TOP 16, so p_held 0.94. On the share, Mueller is the 'klarer Favorit' (Volksstimme 1 Dec) with three Kreisvorstaende, JU and CDA, but the strongest NO case is strong: Pusch is confirmed as the Schulze camp's candidate (Ostdeutsche Allgemeine 5 Nov), Schulze held the group chair only narrowly, and even unopposed chairs got just 74.2% (2023) and 76.9% (2021) with board posts at 55-65%, so a 40%+ protest vote against a Berlin MP attacking the leadership is quite plausible. If the roughly 22 Harz votes (about a tenth of ~200 delegates) are missing or excluded, Mueller's share rises by several points, which keeps me just above even: p_if_held 0.60 (win about 0.90, at least 60% given a win about 0.66).",
         "searches": 0,
-        "at": "2026-12-03T19:07:24+01:00",
+        "at": "2026-12-03T21:23:11+01:00",
         "inputs": [
          "dossier",
-         "signals",
-         "dossier-added-round-one"
+         "signals"
         ],
-        "p": 0.64,
-        "reason": "Signals add nothing on the chair vote (only the unrelated premiership market), so I keep the blind figure: clear favourite with broad formal backing, but 60% of the two-candidate vote is a real bar in a split party after a historic defeat; no earlier figures of ours in this case.",
-        "p_held": 0.96,
-        "p_if_held": 0.67
+        "p": 0.56,
+        "reason": "Blind figure 0.56 kept: the signals file has no market, bookmaker line or model on the chair election or Mueller's share (only Polymarket premiership context, Mueller 0.07 for Ministerpraesident, which does not bear on this vote), so nothing gives a reason to move. From 'Our earlier figures in this case' I take nothing, since there is no earlier claim of this case in our editions. The estimate still rests on p_held 0.94 (slip rate 8.3% lowered by firm official scheduling, raised a little by the contestable 3 Dec Harz delegate election) and p_if_held 0.60 (clear favourite against a confirmed Schulze-camp challenger at a split post-defeat congress).",
+        "p_held": 0.94,
+        "p_if_held": 0.6,
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-03T19:07:24+01:00",
+          "p": 0.64,
+          "reason": "Signals add nothing on the chair vote (only the unrelated premiership market), so I keep the blind figure: clear favourite with broad formal backing, but 60% of the two-candidate vote is a real bar in a split party after a historic defeat; no earlier figures of ours in this case.",
+          "p_held": 0.96,
+          "p_if_held": 0.67
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
-        "at": "2026-12-03T19:10:33+01:00",
+        "searches": 1,
+        "anchor": {
+         "kind": "model",
+         "detail": "models.mjs leadabove 64 8 60 (interpolated between 63→0.646 and 65→0.734) ≈ 0.69; slip class other-scheduled 0.083 (12/143)"
+        },
+        "blind": "none (the anchor works from the signals)",
+        "at": "2026-12-03T21:17:27+01:00",
         "inputs": [
          "signals",
          "dossier",
          "reference-data"
         ],
-        "p": 0.67,
-        "reason": "Model on Müller's share of candidate votes: mean 65% (clear favourite with 4 nominating bodies plus JU and CDA vs Pusch's Harz/MIT backing, but a split party where Schulze held the group chair only narrowly), sd 10 pp gives P(>=60)=0.69, times ~0.97 that TOP 16 is held on 5 Dec; no market and no earlier figures.",
-        "p_held": 0.97,
+        "p": 0.66,
+        "reason": "No market, bookmaker line or model matches, so I anchor on models.mjs leadabove with Müller's share at about 64% (sd 8), which gives P(share ≥60%) ≈ 0.69. That mean reflects the 'klarer Favorit' verdict (Volksstimme, 1 Dec) and the broader formal backing: three Kreisvorstände, the JU (unanimous with one abstention, 8 Nov), the CDA, and Ruland on his slate. I nudged it up slightly because Pusch's 22-delegate Harz bloc may be missing or under challenge after the invitation defects (Berliner Zeitung 11 Nov, Apollo/Beloud 26 Nov). I held it back because Pusch is now confirmed as the Schulze camp's candidate (OA, 5 Nov), and even unopposed chairs drew only 74–77% in 2021/2023, so a protest vote near 40% is realistic. Our earlier figures: none exist for this case, so they contribute nothing. I multiply by p_held 0.955, a bit above the class's 1−0.083, because the congress is fully prepared, but a Harz credentials fight remains a small disruption risk.",
+        "p_held": 0.955,
         "p_if_held": 0.69,
-        "anchor": {
-         "kind": "model",
-         "detail": "models.mjs leadabove 65 10 60 = 0.6915; references Schulze 87.7% uncontested 2025, Karschunke 65% 2025"
-        },
         "rounds": [
          {
           "p": 0.67,
           "at": "2026-12-03T19:03:00+01:00",
           "reason": "before the union of facts"
+         },
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-03T19:10:33+01:00",
+          "p": 0.67,
+          "reason": "Model on Müller's share of candidate votes: mean 65% (clear favourite with 4 nominating bodies plus JU and CDA vs Pusch's Harz/MIT backing, but a split party where Schulze held the group chair only narrowly), sd 10 pp gives P(>=60)=0.69, times ~0.97 that TOP 16 is held on 5 Dec; no market and no earlier figures.",
+          "p_held": 0.97,
+          "p_if_held": 0.69
          }
-        ],
-        "blind": "none (the anchor works from the signals)"
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-03T19:02:33+01:00",
+        "at_blind": "2026-12-03T21:18:43+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.64,
-        "reason_blind": "Volksstimme (1 Dec) calls Müller the clear favourite over outsider Pusch, who runs as the base's candidate, but Müller has critics after the September election debacle, so 60% is not safe.",
-        "searches": 1,
-        "at": "2026-12-03T19:08:09+01:00",
+        "p_blind": 0.67,
+        "reason_blind": "Volksstimme (2 Dec 2026) calls Pusch the candidate with outsider chances and Müller the clear favourite; Pusch is the Schulze camp's pick after the CDU's 17.2% result on 6 Sep. NIUS (11 Nov) and Apollo (26 Nov) report procedural chaos: Harz KV's nomination congress failed on a missed deadline, so the Harz delegation (Pusch's base) may be affected and Pusch may need nomination from the floor, which favours Müller. The pre-vote record of a split party and open attacks by Müller on Schulze leaves a real protest-vote risk, so 60% is likelier than not but far from safe; slip class other-scheduled (8.3% rate) adds a small chance the vote is not held on 5 Dec.",
+        "searches": 2,
+        "sources": [
+         "https://www.volksstimme.de/sachsen-anhalt/mann-der-basis-fordert-bundestagsabgeordneten-heraus-4366764",
+         "https://www.berliner-zeitung.de/article/cdu-sachsen-anhalt-artjom-pusch-sepp-mueller-landesvorsitz-10565820",
+         "https://nius.de/politik/gegenkandidat-sepp-mueller-frist-kreisparteitag",
+         "https://apollo-news.net/chaos-vor-cdu-parteitag-in-sachsen-anhalt-verband-verletzt-einladungsfrist-im-dritten-anlauf-erneut/"
+        ],
+        "at": "2026-12-03T21:23:22+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "p": 0.64,
-        "reason": "No market or published figure; Volksstimme calls Müller the clear favourite over outsider Pusch but he has critics, so I keep 0.64; no earlier figures in this case.",
-        "p_held": 0.96,
-        "p_if_held": 0.67
+        "p": 0.67,
+        "reason": "Blind figure 0.67 kept. The signals hold no market, bookmaker or model on the chair vote or Müller's share (only an unrelated premiership market), and there are no earlier figures from our editions in this case, so nothing moves the number.",
+        "p_held": 0.93,
+        "p_if_held": 0.72,
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-03T19:08:09+01:00",
+          "p": 0.64,
+          "reason": "No market or published figure; Volksstimme calls Müller the clear favourite over outsider Pusch but he has critics, so I keep 0.64; no earlier figures in this case.",
+          "p_held": 0.96,
+          "p_if_held": 0.67
+         }
+        ]
        }
       ],
       "market": null,
@@ -1254,15 +1465,14 @@
       "signals": "data/dossiers/2026-12-06/de-cdu-lsa-6.signals.md",
       "missing": [],
       "base_rate": {
-       "class": "contested state-party chair election, favourite's share ≥ stated threshold",
-       "rate": null,
+       "class": "none (no wider class of >=10 contested state-party chair elections; neutral 0.5 start, capped 15-85%)",
+       "rate": 0.5,
        "n": 0,
-       "source": "No matching class in pipeline/reference-classes.json or pipeline/reference-data/. In-party reference points: Schulze 87.7% uncontested (2025), Karschunke 65% (2025), Volksstimme 2025-11-28.",
+       "source": "dossier 'Base rate' section; pipeline/reference-classes.json searched",
        "hint": {
         "class": "incumbent-senate-leader-two-thirds-in-contested-vote",
         "rate": 1,
-        "n": 2,
-        "note": "Poor fit: incumbents in the US Senate conference. Here the seat is open after a defeat."
+        "n": 2
        }
       },
       "combination": {
@@ -1280,9 +1490,9 @@
        },
        "version": "2026-12-03"
       },
-      "combined": 0.602,
-      "calibrated": 0.687,
-      "spread": 0.19,
+      "combined": 0.613,
+      "calibrated": 0.7,
+      "spread": 0.11,
       "baseline": {
        "status_quo": "unclear",
        "why": "Müller is the favourite, but his share against Pusch relative to 60% cannot be told from the status quo.",
@@ -1290,8 +1500,8 @@
       },
       "disagreement": null,
       "decomposition": {
-       "p_held": 0.965,
-       "p_if_held": 0.715,
+       "p_held": 0.945,
+       "p_if_held": 0.741,
        "p_if_not_held": 0
       },
       "research": {
@@ -1349,9 +1559,42 @@
          "trace": "data/dossiers/2026-12-06/de-cdu-lsa-6.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-03T21:28:02+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 19,
+       "leads_distinct": 18,
+       "already_in_dossier": 9,
+       "facts_confirmed": 9,
+       "added": [
+        "https://apollo-news.net/chaos-vor-cdu-parteitag-in-sachsen-anhalt-verband-verletzt-einladungsfrist-im-dritten-anlauf-erneut/",
+        "https://www.berliner-zeitung.de/article/panne-im-cdu-machtkampf-groesstem-kreisverband-droht-der-ausschluss-von-der-abstimmung-10588063",
+        "https://ostdeutscheallgemeine.com/article/cdu-harz-kreisparteitag-einladungsfrist-delegierte-10617193",
+        "https://www.beloud.com/news/149443205/Sachsen-Anhalt/Halberstadt/Neue-Panne-bei-der-Harz-CDU:-Einladung-teils-ohne-Porto-verschickt",
+        "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/cdu-parteitag-schulze-merz-migration-asylbewerber-102.html",
+        "https://ostdeutscheallgemeine.com/article/cdu-sachsen-anhalt-artjom-pusch-sepp-mueller-landesvorsitz-10565820",
+        "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/pusch-kandidatur-mueller-schulze,cdu-landesvorsitz-100.html",
+        "https://julsa.eu/junge-union-stellt-sich-einstimmig-hinter-sepp-mueller/"
+       ],
+       "reforecast": true,
+       "before": 0.687,
+       "after": 0.7,
+       "published_before": 0.69,
+       "published_after": 0.7,
+       "material": [
+        "Apollo News (citing Mitteldeutsche Zeitung), 26 Nov, and Beloud, 26 Nov: invitations to the CDU Harz district congress of 3 Dec were postmarked a day late; the 22 Harz delegates (Pusch's home district) may be missing or open to challenge in Zerbst.",
+        "Berliner Zeitung, 11 Nov, and Ostdeutsche Allgemeine, 20 Nov: two earlier Harz dates failed; the 22 delegates are chosen only two days before the congress.",
+        "MDR, 30 Sep 2023: Schulze re-elected unopposed with 74.24% (2021: 76.88%); general secretary 55.8%, a deputy 60.2%."
+       ],
+       "note": "Five forecasters rerun (blind without the signals file, then final; the outsider without the dossier). The Harz delegate problem (22 likely Pusch votes missing or contested) pushes Müller's share up, but MDR's 2023 figures show a standing protest bloc of 25–40% even against an unopposed chair, which the forecasters weighed more. Whether the Harz congress of 3 Dec took place was not reported by 20:14Z."
       }
      },
-     "probability": 0.69
+     "probability": 0.7
     }
    ],
    "rationale": "Final 0.48–0.67; no reference class fits. Müller is the clear favourite with broader formal backing, but the Schulze camp backs Pusch and 60% of two candidates is a real bar. Main risk: a split party three days before the AfD premier vote."
@@ -1418,126 +1661,200 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-03T19:02:47+01:00",
+        "at_blind": "2026-12-03T21:17:12+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.75,
-        "reason_blind": "Start: scheduled-appearance-takes-place at 0.92 (own record 15/16). Adjustments: -1.2 log-odds. He is 77 and returning from a 26-month exile, the 2024 warrant has not been shown to be lifted, he is due to travel 500 km two days after landing, and his own 'especial prudencia' message hedges on public appearances. The pilgrimage is still the stated reason for his return date, so the result is about 0.77 if the pilgrimage is held.",
+        "p_blind": 0.78,
+        "reason_blind": "Start from scheduled-appearance-takes-place (0.92, large n; own record 15/16) at about +2.4 log-odds; the pilgrimage itself is firm (Church-run, timetable set 1 Dec: 7:00 procession, noon Mass), so I put the event-moving risk below the generic other-scheduled slip rate of 0.083. I moved down about 1.2 log-odds because this is not a routine appearance. He is a 77-year-old returning exile whose 2024 arrest warrant is not shown to be annulled. His 3 Dec departure video stressed 'especial prudencia' and said he would appear with Machado only 'cuando las circunstancias lo requieran'. He must travel about 500 km to Guanare less than two days after a 21:10 Thursday landing that had not happened when the dossier was written. Cabello's 'Que venga' (2 Dec) and Jorge Rodríguez's 'puede venir cuando quiera' (26 Nov) lower the detention risk, and his stated reason for the return date (26 Nov, repeated 3 Dec) is this pilgrimage, which keeps the estimate well above even.",
         "searches": 0,
-        "at": "2026-12-03T19:06:59+01:00",
-        "inputs": [
-         "dossier",
-         "reference-data",
-         "signals",
-         "dossier: Added during round one",
-         "union-of-facts"
-        ],
-        "p": 0.7,
-        "reason": "Blind 0.75 (appearance class 0.92 cut for exile, warrant and his 'prudencia' hedge). Lowered further because of Cabello's on-air arrest threats (handcuffs) and because his landing on 3 Dec was still unconfirmed; no matching market exists. Our earlier figures in this case: none.",
-        "p_held": 0.97,
-        "p_if_held": 0.72,
         "base_rate": {
          "class": "scheduled-appearance-takes-place",
          "rate": 0.92,
-         "n": 16,
-         "source": "pipeline/reference-classes.json (own record 15/1; news-record estimate, large n)",
+         "n": "large (estimate); own record 15 yes / 1 no (n=16)",
+         "source": "pipeline/reference-classes.json",
          "hint": null
-        }
+        },
+        "at": "2026-12-03T21:20:27+01:00",
+        "inputs": [
+         "dossier",
+         "reference-data",
+         "signals"
+        ],
+        "p": 0.78,
+        "reason": "I keep my blind figure of 0.78. The signals give no market, bookmaker or model on this question: the only González market (Kalshi, visit before 1 Dec) closed before his trip and asks something else, and the Machado arrest and election markets are only background. Our earlier figures in this case are empty, since this is the first claim of the case, so they give nothing to anchor or check against.",
+        "p_held": 0.96,
+        "p_if_held": 0.81,
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-03T19:06:59+01:00",
+          "p": 0.7,
+          "reason": "Blind 0.75 (appearance class 0.92 cut for exile, warrant and his 'prudencia' hedge). Lowered further because of Cabello's on-air arrest threats (handcuffs) and because his landing on 3 Dec was still unconfirmed; no matching market exists. Our earlier figures in this case: none.",
+          "p_held": 0.97,
+          "p_if_held": 0.72
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-03T19:05:43+01:00",
+        "at_blind": "2026-12-03T21:17:53+01:00",
         "inputs_blind": [
          "own-research",
          "dossier"
         ],
-        "p_blind": 0.62,
-        "reason_blind": "He boarded in Madrid on 3 Dec with arrival due ~21:10-21:30 Caracas and said the pilgrimage is the reason for his return; Machado moves freely and Jorge Rodríguez said he can come, but Cabello threatened arrest (NTN24 2 Dec), the 2024 warrant is not shown lifted, he is 77, Guanare is 500 km away, and his departure video stressed 'especial prudencia' and joining Machado in the streets only 'cuando las circunstancias lo requieran', which leaves room for a low-profile first weekend.",
-        "p_own": 0.68,
-        "searches": 2,
-        "at": "2026-12-03T19:07:49+01:00",
+        "p_blind": 0.82,
+        "reason_blind": "González boarded Air Europa UX71 in Madrid on 3 Dec (CiberCuba, El Estímulo), due at Maiquetía about 21:10 Caracas time, and has tied his return explicitly to the 5 Dec Guanare pilgrimage (announced 26 Nov, repeated 3 Dec per EFE/El Diario); that is strong stated intent, so I start near the 0.92 class base rate and adjust down only for the risks of this case. Detention risk looks low: Cabello said 'que venga' on 2 Dec, Jorge Rodríguez said he can come freely, and Machado has moved freely since returning 25 Oct, though the 2024 warrant is not shown annulled. The main residual risks are his own 'especial prudencia' wording (he may keep a low profile two days after landing, 500 km from Caracas), age 77/fatigue, security advice, and the Church's request not to politicise the event; the event itself is fixed (7:00 procession, noon Mass per Últimas Noticias 1 Dec) and would be heavily covered, so a resolution on reporting is near-certain if he goes.",
+        "p_own": 0.8,
+        "searches": 3,
+        "sources": [
+         {
+          "url": "https://en.cibercuba.com/noticias/2026-12-03-u1-e74-s27061-nid347290-edmundo-gonzalez-vuela-regreso-venezuela-maduro-vamos",
+          "published": "2026-12-03T17:50:05+01:00",
+          "read_at": "2026-12-03T20:17:37Z",
+          "fact": "González boarded Air Europa UX71 from Madrid to Caracas around 16:40 Madrid time on 3 Dec with his wife; departure message stresses 'special caution'."
+         },
+         {
+          "url": "https://elestimulo.com/politica/2026-12-03/edmundo-gonzalez-regreso-venezuela/",
+          "published": "2026-12-03T13:41:41-04:00",
+          "read_at": "2026-12-03T20:17:27Z",
+          "fact": "González flying to Maiquetía arriving Thursday night; said he would reunite with Venezuelans on 5 Dec in Guanare; 'Esta etapa exige especial prudencia'."
+         },
+         {
+          "url": "https://www.semana.com/mundo/articulo/hermetismo-en-venezuela-por-la-llegada-de-edmundo-gonzalez-este-3-de-diciembre-diosdado-cabello-se-pronuncio/202630/",
+          "published": "2026-12-03T15:42:57Z",
+          "read_at": "2026-12-03T20:17:28Z",
+          "fact": "Arrest warrant still reported outstanding; Cabello said 'que venga'; Semana says it is confirmed he will be with Machado at the 5 Dec Guanare pilgrimage."
+         },
+         {
+          "url": "https://www.latintimes.com/edmundo-gonzalez-ends-26-month-exile-what-his-december-5-return-means-venezuela-601899",
+          "published": "2026-11-27T00:12:21-05:00",
+          "read_at": "2026-12-03T20:17:20Z",
+          "fact": "On 26 Nov González announced return to attend the 5 Dec Coromoto pilgrimage in Guanare, where Machado will also be present; Machado returned 25 Oct 2026."
+         }
+        ],
+        "at": "2026-12-03T21:20:37+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "p": 0.62,
-        "reason": "No matching market (Kalshi's 'visit before 1 Dec' expired; Polymarket's thin 0.09 for Machado being arrested before 2027 suggests the arrest risk is modest), so I stay at blind: he flew back for this pilgrimage, but whether he lands freely tonight is still unknown, and his 'especial prudencia' message and the 500 km trip leave real room for him to stay away. No earlier figures of ours in this case."
+        "p": 0.82,
+        "reason": "My blind figure was 0.82, and the signals give no reason to move it. No market, bookmaker or model matches the claim: the nearest Kalshi market expired on 1 Dec before his trip, and the Polymarket items are about other questions. There are no earlier figures in this case to anchor on or to stay consistent with, so I keep 0.82.",
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-03T19:07:49+01:00",
+          "p": 0.62,
+          "reason": "No matching market (Kalshi's 'visit before 1 Dec' expired; Polymarket's thin 0.09 for Machado being arrested before 2027 suggests the arrest risk is modest), so I stay at blind: he flew back for this pilgrimage, but whether he lands freely tonight is still unknown, and his 'especial prudencia' message and the 500 km trip leave real room for him to stay away. No earlier figures of ours in this case."
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-03T19:02:31+01:00",
+        "at_blind": "2026-12-03T21:17:11+01:00",
         "inputs_blind": [
          "dossier"
         ],
-        "p_blind": 0.74,
-        "reason_blind": "Case against: the arrest warrant is not shown to be lifted, he is 77 and lands only about 36 hours before, his departure message stressed 'special prudence' and appearing with Machado only 'when circumstances require', the bishop asked that the pilgrimage not be politicised and Guanare is 500 km from Caracas; for: the pilgrimage is his stated reason for the return date, he was at the airport boarding on 3 Dec, Rodríguez said he may come, and Machado moves freely.",
+        "p_blind": 0.72,
+        "reason_blind": "Case for NO: as of the dossier's last reading (16:13 Caracas, 3 Dec) he had not yet landed, the 2024 arrest warrant has no documented annulment, and his 3 Dec departure video stressed 'especial prudencia' and joining Machado in the streets only 'cuando las circunstancias lo requieran' - wording that leaves room for a 77-year-old to skip a mass event 500 km from Caracas barely 36 hours after arrival, especially with the bishop asking that the pilgrimage not be politicised; I put about 7% on not arriving/being held, 6-7% on detention or restricted movement, and about 15% on staying away or appearing on another day. Against that, Cabello's 'Que venga' (2 Dec) and Jorge Rodriguez's 'puede venir cuando quiera' (26 Nov) cut the detention risk, EFE on 3 Dec repeated that he will accompany Machado at the 5 Dec activity (his only stated reason for the return date), and Ultimas Noticias (1 Dec) gives a fixed programme (7:00 Parque La Aparicion, noon Mass), so the event itself slipping is well below the 0.083 class rate (about 3%). Heavy press presence makes the two-outlet criterion nearly automatic if he is there.",
         "searches": 0,
-        "at": "2026-12-03T19:07:24+01:00",
+        "at": "2026-12-03T21:20:52+01:00",
         "inputs": [
          "dossier",
-         "signals",
-         "dossier-added-round-one",
-         "union-of-facts"
+         "signals"
         ],
-        "p": 0.69,
-        "reason": "Cabello's televised arrest threat and the still unconfirmed landing raise the chance he is held or keeps a low profile instead of travelling 500 km to a mass event, so I go below my blind 0.74, while his stated purpose and Rodríguez's 'can come whenever he wants' keep YES likelier; no matching market and no earlier figures of ours in this case.",
+        "p": 0.72,
+        "reason": "Blind figure 0.72 kept: the signals file has no market, bookmaker or model matching the claim (nearest hits are an expired Kalshi contract on entering Venezuela before 1 Dec and thin Polymarket contracts on other questions, e.g. Machado arrested before 2027 at 0.0885, which is consistent with my modest detention risk but no reason to move). From 'Our earlier figures in this case' I take nothing, as there is no earlier claim or figure in this case to anchor on or update from. The remaining NO weight stays on non-arrival or being held (about 7%), detention or restricted movement (6-7%) and a prudent stay-away or other-day visit (about 15%).",
         "p_held": 0.97,
-        "p_if_held": 0.71
+        "p_if_held": 0.74,
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-03T19:07:24+01:00",
+          "p": 0.69,
+          "reason": "Cabello's televised arrest threat and the still unconfirmed landing raise the chance he is held or keeps a low profile instead of travelling 500 km to a mass event, so I go below my blind 0.74, while his stated purpose and Rodríguez's 'can come whenever he wants' keep YES likelier; no matching market and no earlier figures of ours in this case.",
+          "p_held": 0.97,
+          "p_if_held": 0.71
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
-        "at": "2026-12-03T19:10:33+01:00",
+        "searches": 0,
+        "anchor": {
+         "kind": "record",
+         "detail": "pipeline/reference-classes.json scheduled-appearance-takes-place base 0.92 (own 15 yes/1 no); slip class other-scheduled 0.083; no matching market (nearest Kalshi kxgonzalezvenezuela, expired 1 Dec)"
+        },
+        "blind": "none (the anchor works from the signals)",
+        "at": "2026-12-03T21:17:13+01:00",
         "inputs": [
          "signals",
          "dossier",
-         "reference-data",
-         "union-of-facts"
+         "reference-data"
         ],
-        "p": 0.6,
-        "reason": "Revised after the union of facts: Cabello's televised arrest threat (handcuffs, NTN24 2 Dec) and a landing still unconfirmed at 14:00 Caracas raise the risks of detention, being held at the airport or advised to keep a low profile, on top of the unlifted 2024 warrant and the 500 km trip; starting from the record class 0.92 (own 15/16) I take it down to 0.60; no earlier figures.",
-        "p_held": 0.97,
-        "p_if_held": 0.62,
-        "anchor": {
-         "kind": "record",
-         "detail": "pipeline/reference-classes.json scheduled-appearance-takes-place rate 0.92, own 15/16"
-        },
+        "p": 0.72,
+        "reason": "No market or bookmaker matches (Kalshi visit-by-1-Dec market expired), so I anchor on the record class scheduled-appearance-takes-place (0.92, own 15/1) and haircut it for a first appearance by a 77-year-old exile still formally under a 2024 warrant, whose flight had not yet landed at writing time and whose departure message stressed 'especial prudencia'. Event risk is small: the Diocese published a fixed 5 Dec timetable (Últimas Noticias, 1 Dec), so p_held ~0.96 versus the 0.083 other-scheduled slip prior. Detention risk is lowered by Cabello's 'Que venga' (EFE/Euronews, 2-3 Dec) and Jorge Rodríguez's 26 Nov 'puede venir cuando quiera'; he reiterated on 3 Dec he will accompany Machado on 5 Dec (El Diario/EFE), giving roughly 0.95 land x 0.95 not held x 0.85 chooses to go to Guanare x 0.98 two-outlet reporting ~0.75 if held. From 'Our earlier figures in this case' I take nothing: there are none.",
+        "p_held": 0.96,
+        "p_if_held": 0.75,
         "rounds": [
          {
           "p": 0.68,
           "at": "2026-12-03T19:03:00+01:00",
           "reason": "before the union of facts"
+         },
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-03T19:10:33+01:00",
+          "p": 0.6,
+          "reason": "Revised after the union of facts: Cabello's televised arrest threat (handcuffs, NTN24 2 Dec) and a landing still unconfirmed at 14:00 Caracas raise the risks of detention, being held at the airport or advised to keep a low profile, on top of the unlifted 2024 warrant and the 500 km trip; starting from the record class 0.92 (own 15/16) I take it down to 0.60; no earlier figures.",
+          "p_held": 0.97,
+          "p_if_held": 0.62
          }
-        ],
-        "blind": "none (the anchor works from the signals)"
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-03T19:02:33+01:00",
+        "at_blind": "2026-12-03T21:18:43+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.74,
-        "reason_blind": "González publicly announced (26 Nov) his return to accompany the Coromoto pilgrimage with Machado calling it for 5 Dec; risks are arrest or entry problems, not going to Guanare itself, and needing two independent reports.",
-        "searches": 1,
-        "at": "2026-12-03T19:08:09+01:00",
+        "p_blind": 0.86,
+        "reason_blind": "On 26 Nov 2026 González publicly said he would return to accompany the Peregrinación de la Esperanza, and La Patilla/EFE (3 Dec) and El Estímulo/Efecto Cocuyo/CiberCuba (3 Dec) report he left Madrid and was due to land in Caracas about 9pm on 3 Dec, in a Venezuela described as 'without Maduro', with Machado (back since 25 Oct) also expected at Guanare on 5 Dec. The pilgrimage is fixed for Saturday 5 Dec, so the main risks are arrest or a blocked arrival (low, given Machado returned unharmed), health or logistics for a 77-year-old, or a change of plan to skip the long road trip; the slip base rate for other-scheduled is about 0.08, and two independent outlets will certainly cover his presence if he is there. I could not confirm he had landed; no confirmation of the Guanare trip itself beyond his stated intention.",
+        "searches": 2,
+        "sources": [
+         "https://lapatilla.com/2026/12/03/edmundo-gonzalez-llega-a-caracas-este-3dic/",
+         "https://primicia.com.ve/politica/edmundo-gonzalez-asistira-a-la-peregrinacion-a-guanare/",
+         "https://elestimulo.com/politica/2026-12-03/edmundo-gonzalez-regreso-venezuela/",
+         "https://efectococuyo.com/politica/se-espera-que-edmundo-gonzalez-urrutia-llegue-a-venezuela-este-jueves-cerca-de-las-900-pm/",
+         "https://cibercuba.com/noticias/2026-12-03-u1-e74-s27061-nid347290-edmundo-gonzalez-vuela-regreso-venezuela-maduro-vamos"
+        ],
+        "at": "2026-12-03T21:21:04+01:00",
         "inputs": [
          "own-research",
          "reference-data",
-         "signals",
-         "union-of-facts"
+         "signals"
         ],
-        "p": 0.5,
-        "reason": "The Cabello arrest threat and his flight not having landed by 14:00 Caracas on 3 Dec lower my 0.74; no market on Guanare and no earlier figures, and he still needs to be in Guanare on 5 Dec with two independent reports.",
-        "p_held": 0.55,
-        "p_if_held": 0.9
+        "p": 0.86,
+        "reason": "Blind figure 0.86 kept. No market or model matches the claim, and there are no earlier figures from us in this case, so the signals give no reason to move.",
+        "p_held": 0.93,
+        "p_if_held": 0.92,
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-03T19:08:09+01:00",
+          "p": 0.5,
+          "reason": "The Cabello arrest threat and his flight not having landed by 14:00 Caracas on 3 Dec lower my 0.74; no market on Guanare and no earlier figures, and he still needs to be in Guanare on 5 Dec with two independent reports.",
+          "p_held": 0.55,
+          "p_if_held": 0.9
+         }
+        ]
        }
       ],
       "market": null,
@@ -1553,16 +1870,11 @@
       },
       "dossier": "data/dossiers/2026-12-06/ve-gonzalez-6.md",
       "signals": "data/dossiers/2026-12-06/ve-gonzalez-6.signals.md",
-      "missing": [
-       {
-        "step": "research (spread above 15 points)",
-        "why": "The fact that would settle the spread is whether González landed in Caracas on 3 Dec (21:10 local, 02:10 CET on 4 Dec) and was left free; it could not be known before this run ended. Left to the morning overnight check."
-       }
-      ],
+      "missing": [],
       "base_rate": {
        "class": "scheduled-appearance-takes-place",
        "rate": 0.92,
-       "n": "large (news-record estimate); own record 15/16",
+       "n": "large (estimate); own record 15 yes / 1 no (n=16)",
        "source": "pipeline/reference-classes.json",
        "hint": null
       },
@@ -1581,9 +1893,9 @@
        },
        "version": "2026-12-03"
       },
-      "combined": 0.624,
-      "calibrated": 0.714,
-      "spread": 0.2,
+      "combined": 0.785,
+      "calibrated": 0.879,
+      "spread": 0.14,
       "baseline": {
        "status_quo": "yes",
        "why": "He announced the return for this pilgrimage and boarded on 3 Dec; if the plan goes ahead, he is in Guanare.",
@@ -1591,8 +1903,8 @@
       },
       "disagreement": null,
       "decomposition": {
-       "p_held": 0.97,
-       "p_if_held": 0.732,
+       "p_held": 0.965,
+       "p_if_held": 0.912,
        "p_if_not_held": 0
       },
       "shadow": {
@@ -1638,9 +1950,38 @@
          "trace": "data/dossiers/2026-12-06/ve-gonzalez-6.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-03T21:28:02+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 17,
+       "leads_distinct": 13,
+       "already_in_dossier": 6,
+       "facts_confirmed": 5,
+       "added": [
+        "https://www.elnacional.com/2026/12/cabello-sobre-el-regreso-a-venezuela-de-edmundo-gonzalez-urrutia-que-venga/",
+        "https://www.euronews.com/2026/12/03/venezuelas-interior-minister-says-let-him-come-as-opposition-leader-gonzalez-prepares-to-r",
+        "https://ultimasnoticias.com.ve/portuguesa/guanare-se-prepara-para-recibir-la-peregrinacion-de-la-esperanza/",
+        "https://eldiario.com/2026/12/03/regreso-edmundo-gonzalez-urrutia/",
+        "https://www.diariolasamericas.com/america-latina/anuncian-regreso-edmundo-gonzalez-urrutia-venezuela-este-jueves-dos-anos-exilio-n5406187"
+       ],
+       "reforecast": true,
+       "before": 0.714,
+       "after": 0.879,
+       "published_before": 0.71,
+       "published_after": 0.88,
+       "material": [
+        "El Nacional (EFE), 3 Dec: Interior Minister Cabello said 'Que venga' of González's return on his VTV programme on 2 Dec; the dossier had only his earlier handcuff threats.",
+        "Últimas Noticias, 1 Dec: the bishop's programme for 5 Dec (7:00 Parque La Aparición, procession, Mass at noon); the dossier had 'no time programme found'."
+       ],
+       "note": "Five forecasters rerun (blind without the signals file, then final; the outsider without the dossier). Cabello's 'Que venga' (2 Dec) lowers the detention risk the evening figure leaned on; the pilgrimage has a fixed timetable. His landing in Caracas (due 21:10 local on 3 Dec) was still not reported when this run read; left to the morning's overnight check."
       }
      },
-     "probability": 0.71
+     "probability": 0.88
     }
    ],
    "rationale": "Final 0.50–0.70 from a class of scheduled appearances (0.92) cut for the unlifted 2024 warrant, Cabello's arrest threats and his own call for \"special prudence\". Main risk: detention on arrival or a decision to stay away from a mass event."
@@ -1914,6 +2255,25 @@
          "trace": "data/dossiers/2026-12-06/ua-drones-6.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-03T21:28:02+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 21,
+       "leads_distinct": 13,
+       "already_in_dossier": 11,
+       "facts_confirmed": 2,
+       "added": [
+        "https://antikor.ua/en/articles/878248-rossija_zapustila_po_ukraine_bolee_1_900_udarnyh_dronov_za_nedelju_sily_pvo_obezvredili_83",
+        "https://en.interfax.com.ua/news/general/1245630.html"
+       ],
+       "reforecast": false,
+       "before": 0.708,
+       "note": "Two leads were confirmed on a page (a General Staff weekly total for 22–28 Nov; Interfax-Ukraine on the night to 2 Dec) and added to the dossier; neither is material: every nightly total the models named matches the dossier's series. The evening figure stands."
       }
      },
      "probability": 0.71
@@ -2452,113 +2812,237 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-03T19:02:40+01:00",
+        "at_blind": "2026-12-03T21:17:31+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.72,
-        "reason_blind": "Slip class strike-or-protest puts the chance that the strike goes ahead at 0.964 (n=19). I moved it down about 1.5 logit to p_held 0.86, because the Fête is high-leverage and the 2018 Fête strike ended in a deal; the dated fact is France 3 on 3 Dec saying management may make contact again. If held, metro lines closed on both CGT Mode Lourd days this autumn (2/2), so p_if_held is 0.84 (Saturday cover by non-strikers is possible).",
+        "p_blind": 0.65,
+        "reason_blind": "Start from the wider strike-or-protest class (19 of 19 announced strikes went ahead in our own record, smoothed slip 0.036): about +3.3 log-odds. Minus 1 unit for the small Fête class (1 of 3 with metro disruption; deals in 2018 on the day and in 2025), and minus about 0.7 because the claim needs A, B or D actually disrupted on a Saturday festival day with a reinforced timetable, not just a strike. Minus about 1.4 for the dated 2025 precedent (Le Progrès, 3 Dec 2025: the same operator, RATP Dev, paid a 480 EUR bonus about 48 hours ahead, 3% struck and the metro was not disrupted), with a deal still possible on Fri 4 Dec. Plus about 0.4 for the dated signs against a deal: notices still maintained on 3 Dec (France 3), the CSE walkout on 1 Dec (Bosetti, 2 Dec), the TCL post of 3 Dec announcing a reduced offer for 5-8 Dec (lines not named), and both autumn metro strikes (5 and 20 Nov) closing lines with turnout rising. Net about +0.6, so 0.65.",
         "searches": 0,
-        "at": "2026-12-03T19:08:31+01:00",
-        "inputs": [
-         "dossier",
-         "reference-data",
-         "signals"
-        ],
-        "p": 0.72,
-        "reason": "The signals file adds nothing: no market, and no earlier figures in this case. The blind reasoning stands: p_held 0.86 (slip class 0.964, cut for the risk of a deal before the Fête) times p_if_held 0.84 (metro lines closed on both strike days this autumn).",
-        "p_held": 0.86,
-        "p_if_held": 0.84,
         "base_rate": {
          "class": "strike-or-protest (announced strike takes place on the day)",
          "rate": 0.964,
          "n": 19,
-         "source": "node scripts/refdata/slip.mjs strike-or-protest",
+         "source": "pipeline/reference-data/schedule-slip.json via node scripts/refdata/slip.mjs strike-or-protest (0/19 slipped, smoothed slip 0.036)",
          "hint": {
-          "class": "CGT TCL Mode Lourd strike days autumn 2026 that closed metro lines",
-          "rate": 1,
-          "n": 2
+          "class": "Lyon TCL strike threatened over Fête des Lumières, metro disrupted (2016, 2018, 2025)",
+          "rate": 0.33,
+          "n": 3
          }
-        }
+        },
+        "at": "2026-12-03T21:25:36+01:00",
+        "inputs": [
+         "dossier",
+         "reference-data",
+         "signals",
+         "overnight-facts"
+        ],
+        "p": 0.93,
+        "reason": "My earlier figure was 0.65, and most of the NO weight in it came from a 2025-style deal about 48 hours ahead. Le Progrès (3 Dec, evening) now reports the operator's own strike plan for Sat 5 Dec: metro B closed all day, A only from 14:30 and D only from 17:15, with no deal reported. That is exactly the disruption the criterion names, and it comes from a criterion outlet relaying TCL. The remaining NO path is a settlement on Fri 4 Dec that brings back full service on A, B and D from the start of Saturday. That is unlikely so late, because staffing for the day is already set and the 2018 deal still left the morning disrupted. There is also a small risk that a forecast is not read as a report of the day.",
+        "p_held": 0.94,
+        "p_if_held": 0.99,
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-03T19:08:31+01:00",
+          "p": 0.72,
+          "reason": "The signals file adds nothing: no market, and no earlier figures in this case. The blind reasoning stands: p_held 0.86 (slip class 0.964, cut for the risk of a deal before the Fête) times p_if_held 0.84 (metro lines closed on both strike days this autumn).",
+          "p_held": 0.86,
+          "p_if_held": 0.84
+         },
+         {
+          "stage": "evening check, first rerun on the vendors' confirmed facts, before the research on the spread found TCL's strike plan (Le Progrès, 3 Dec)",
+          "at": "2026-12-03T21:21:53+01:00",
+          "p": 0.65,
+          "reason": "Blind figure 0.65 (wider strike-or-protest class, lowered for the Fête deal precedents of 2018 and 2025 and for needing an actual A, B or D disruption, raised slightly for the 1 Dec CSE walkout and the TCL post of 3 Dec announcing a reduced offer). The signals hold no matching market, bookmaker or model, and 'Our earlier figures in this case' has no earlier claim, so nothing there anchors or moves the number; I keep 0.65.",
+          "p_held": 0.78,
+          "p_if_held": 0.84
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-03T19:04:34+01:00",
+        "at_blind": "2026-12-03T21:17:52+01:00",
         "inputs_blind": [
          "own-research",
          "dossier"
         ],
-        "p_blind": 0.74,
-        "reason_blind": "CGT TCL Mode Lourd's 5 Dec notice is maintained with talks 'au point mort' (France 3, 3 Dec) and both autumn metro strikes (5 and 20 Nov) closed metro lines; the main NO path is a last-minute Fête deal as in 2018.",
-        "p_own": 0.72,
-        "searches": 1,
-        "at": "2026-12-03T19:09:17+01:00",
+        "p_blind": 0.77,
+        "reason_blind": "CGT TCL Mode Lourd's 5 Dec metro notice was still maintained on 3 Dec with talks 'au point mort' (France 3 via Stéphane Larue, updated 3 Dec 07:23), and both earlier metro strike days this autumn (5 and 20 Nov) closed metros (20 Nov: B and D shut all day, A only 14:00-19:40), which put me near 0.80. The dossier adds TCL's own X post of 3 Dec announcing a reduced offer 5-8 Dec and a CSE walkout on 1 Dec (Bosetti), both against a deal, but also the closest precedent: in 2025 RATP Dev defused the same Fête strike with a ~480 EUR bonus about 48h before opening, leaving metros untouched. With one business day (Fri 4 Dec) left for a similar bonus deal or a low Saturday turnout, I settle slightly below my own figure.",
+        "p_own": 0.8,
+        "searches": 3,
+        "sources": [
+         {
+          "url": "https://stephanelarue.com/greve-tcl-a-lyon-preavis-maintenus-bus-du-5-au-8-decembre-metros-le-5/",
+          "published": "2026-11-27T07:54:37+01:00 (modified 2026-12-03T07:23:23+01:00)",
+          "read_at": "2026-12-03T20:17:29Z",
+          "fact": "As of 3 Dec notices maintained, no concrete progress; CGT Mode Lourd says dialogue at a standstill; on 20 Nov only metro A ran 14:00-19:40"
+         },
+         {
+          "url": "https://www.lyonmag.com/article/155075/fete-des-lumieres-a-lyon-la-cgt-appelle-a-la-greve-aux-tcl-le-5-decembre",
+          "published": "2026-11-21T12:32:00+01:00",
+          "read_at": "2026-12-03T20:17:20Z",
+          "fact": "CGT TCL Mode Lourd calls a strike on 5 Dec; 5 and 20 Nov strikes stopped the metros; strikers up 20% between them"
+         },
+         {
+          "url": "https://www.lyonmag.com/article/155125/fete-des-lumieres-a-lyon-les-syndicats-des-bus-tcl-appellent-a-quatre-jours-de-greve",
+          "published": "2026-11-25T10:24:00+01:00",
+          "read_at": "2026-12-03T20:17:21Z",
+          "fact": "Keolis bus unions call a 5-8 Dec strike; cites 5 and 20 Nov mobilisations that halted the metro"
+         },
+         {
+          "url": "https://www.lebonbon.fr/lyon/news/nouvelle-greve-generale-tcl-perturber-fete-lumieres-a-lyon/",
+          "published": "2026-11-23T19:00:00Z",
+          "read_at": "2026-12-03T20:17:35Z",
+          "fact": "CGT TCL Mode Lourd strike call for Sat 5 Dec, no traffic forecast yet"
+         }
+        ],
+        "at": "2026-12-03T21:25:50+01:00",
         "inputs": [
          "own-research",
          "dossier",
-         "signals"
+         "signals",
+         "overnight-facts"
         ],
-        "p": 0.74,
-        "reason": "The metro union's 5 Dec notice is maintained, talks are deadlocked (France 3, 3 Dec), and both autumn metro strikes closed lines; the main risk is a last-minute deal for the Fête des Lumières, as in 2018. There are no markets and no earlier figures of ours."
+        "p": 0.94,
+        "reason": "Le Progrès, one of the outlets named in the criterion, reported on the evening of 3 Dec TCL's own strike plan for Sat 5 Dec: metro B closed all day, A only from 14:30, D only from 17:15, with no deal or withdrawal reported. That meets the YES test on all three lines, so I move up from 0.77. The main remaining NO path is a settlement on Fri 4 Dec that lifts the notice and restores normal A, B and D service (the 2025 bonus-deal pattern), which is now less likely because the plan is out and the CSE walkout on 1 Dec points against a deal; I also keep a small allowance for how a forecast published before 5 Dec is read at resolution.",
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-03T19:09:17+01:00",
+          "p": 0.74,
+          "reason": "The metro union's 5 Dec notice is maintained, talks are deadlocked (France 3, 3 Dec), and both autumn metro strikes closed lines; the main risk is a last-minute deal for the Fête des Lumières, as in 2018. There are no markets and no earlier figures of ours."
+         },
+         {
+          "stage": "evening check, first rerun on the vendors' confirmed facts, before the research on the spread found TCL's strike plan (Le Progrès, 3 Dec)",
+          "at": "2026-12-03T21:22:06+01:00",
+          "p": 0.77,
+          "reason": "My blind figure was 0.77: the metro notice is maintained, the 5 and 20 Nov strikes closed metros, and TCL has announced a reduced offer, set against the 2025 last-minute bonus deal that left the metros untouched. The signals hold no matching market, bookmaker or model, so there is nothing to move me; 'Our earlier figures in this case' shows no earlier claim, so there is no prior house figure to stay consistent with. I keep 0.77."
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-03T19:02:44+01:00",
+        "at_blind": "2026-12-03T21:17:12+01:00",
         "inputs_blind": [
          "dossier"
         ],
-        "p_blind": 0.73,
-        "reason_blind": "Case for NO: the Fete gives RATP Dev/Sytral maximum incentive for a Friday bonus offer and the CGT called the Paris managers' visit encouraging (2018 ended in a deal), and a single-day Saturday notice could be covered by non-strikers; but talks were at a standstill on 3 Dec, both autumn strike days closed metro lines, and the criterion is met by any partial closure or reduced frequency.",
+        "p_blind": 0.84,
+        "reason_blind": "Strongest NO case: the closest precedent (same operator RATP Dev, Fete 2025) ended with a 480 EUR bonus about 48 hours before opening and no metro disruption, 2018 also ended in a deal, and TCL's 3 Dec X post of a reduced offer '5 to 8 December' matches the Keolis bus notice and names no metro line; the slip-class rate (0/19, 0.036 smoothed, prior 0.15) understates this because the claim needs a visible A/B/D disruption, not just a strike. Against that, both CGT Mode Lourd strike days this autumn (5 and 20 Nov) closed metro lines with striker numbers up 20%, the 27 Nov meeting unblocked nothing ('point mort', France 3 on 3 Dec), staff representatives walked out of the CSE on 1 Dec, and unlike 2025 no bonus deal had appeared by the evening of 3 Dec while the operator instead announced reduced service. I put about 0.13 on a late lift of the metro notice and a few points on a maintained strike that leaves A, B and D normal on a reinforced Saturday.",
         "searches": 0,
-        "at": "2026-12-03T19:08:54+01:00",
+        "at": "2026-12-03T21:26:03+01:00",
         "inputs": [
          "dossier",
-         "signals"
+         "signals",
+         "overnight-facts"
         ],
-        "p": 0.73,
-        "reason": "Signals add nothing (no market, no earlier claim in this case): notices were maintained and talks at a standstill on 3 Dec, both autumn metro strike days closed lines, and partial disruption suffices, against a real chance of a Friday offer lifting the single-day metro notice before the Fete.",
-        "p_held": 0.78,
-        "p_if_held": 0.93
+        "p": 0.95,
+        "reason": "Up from 0.84: Le Progres (3 Dec, 19:16 UTC) carries TCL's own strike plan for Sat 5 Dec with metro B not running, A only from about 14:30 and D only from about 17:15, and reports no deal or bonus; a criterion outlet now states a strike closure on all three counted lines, which removes the low-turnout path and the doubt over whether the reduced offer touched metros. The strongest remaining NO case is a settlement on Fri 4 Dec in which CGT Mode Lourd lifts the notice and TCL restores normal service on A, B and D for the whole day (2025 bonus pattern), but in 2025 the deal came before any such plan was published, the CSE walkout of 1 Dec points away from it, and a restart agreed late on Friday would still be likely to leave some part-day reduction as in 2018; I leave about 5% for that path.",
+        "p_held": 0.96,
+        "p_if_held": 0.99,
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-03T19:08:54+01:00",
+          "p": 0.73,
+          "reason": "Signals add nothing (no market, no earlier claim in this case): notices were maintained and talks at a standstill on 3 Dec, both autumn metro strike days closed lines, and partial disruption suffices, against a real chance of a Friday offer lifting the single-day metro notice before the Fete.",
+          "p_held": 0.78,
+          "p_if_held": 0.93
+         },
+         {
+          "stage": "evening check, first rerun on the vendors' confirmed facts, before the research on the spread found TCL's strike plan (Le Progrès, 3 Dec)",
+          "at": "2026-12-03T21:22:20+01:00",
+          "p": 0.84,
+          "reason": "Blind figure 0.84 kept: the signals file holds no matching market, no bookmaker or published model, so there is nothing to weigh against the dossier evidence (two metro strike days this autumn that closed lines, talks at a standstill, CSE walkout on 1 Dec, operator announcing reduced offer on 3 Dec, against the 2025 and 2018 last-minute deal precedents). From 'Our earlier figures in this case' I take nothing, since there is no earlier claim of this case in our editions.",
+          "p_held": 0.87,
+          "p_if_held": 0.96
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
-        "at": "2026-12-03T19:02:30+01:00",
+        "searches": 0,
+        "anchor": {
+         "kind": "record",
+         "detail": "strike-or-protest slip class 0/19, rate 0.036 (P held ≈0.96), trimmed for the chance of a Friday 4 Dec deal (2018/2025 Fête precedents); the operator's published 5 Dec plan (B closed, A from 14:30, D from 17:15) settles the metro-impact question if the strike holds"
+        },
+        "blind": "none (the anchor works from the signals)",
+        "at": "2026-12-03T21:26:18+01:00",
         "inputs": [
          "signals",
          "dossier",
-         "reference-data"
+         "reference-data",
+         "overnight-facts"
         ],
-        "p": 0.68,
-        "reason": "Strike held about 0.82 (the slip class says notices are rarely withdrawn, but the Fete gives management a strong reason to buy off the metro union at the last minute, as in 2018) times about 0.83 that A, B or D are visibly reduced given the last two metro strikes closed lines; talks were at a standstill on 3 Dec. There are no earlier figures in this case.",
-        "anchor": {
-         "kind": "record",
-         "detail": "strike-or-protest slip class 0/19 slipped (rate 0.036, prior 0.15); CGT TCL Mode Lourd strike days this autumn 2/2 closed metro lines (5 Nov, 20 Nov); Fete des Lumieres threats with metro outcome 1/2 (2016 short disruption, 2018 deal). No market."
-        },
-        "blind": "none (the anchor works from the signals)"
+        "p": 0.92,
+        "reason": "The anchor is unchanged: the strike-or-protest record (0/19 slipped, rate 0.036). Previously I cut it to about 0.78 for the risk of a last-minute deal, and to 0.86 for the risk of the metros running normally. Le Progrès reported on 3 Dec at 19:16Z that TCL's strike plan for Sat 5 Dec has metro B closed all day, A only from about 14:30 and D only from about 17:15, with no deal reported. That removes the turnout risk and moves the deal risk to Friday 4 Dec, when a deal would have to come within about a day and still undo staffing that is already planned (the 2018 Fête deal came on opening day itself). What remains is the chance of a Friday settlement that leads TCL to announce normal service on A, B and D for Saturday, so I put that at about 7–8% and raise the figure to 0.92.",
+        "p_held": 0.93,
+        "p_if_held": 0.99,
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-03T19:02:30+01:00",
+          "p": 0.68,
+          "reason": "Strike held about 0.82 (the slip class says notices are rarely withdrawn, but the Fete gives management a strong reason to buy off the metro union at the last minute, as in 2018) times about 0.83 that A, B or D are visibly reduced given the last two metro strikes closed lines; talks were at a standstill on 3 Dec. There are no earlier figures in this case."
+         },
+         {
+          "stage": "evening check, first rerun on the vendors' confirmed facts, before the research on the spread found TCL's strike plan (Le Progrès, 3 Dec)",
+          "at": "2026-12-03T21:18:13+01:00",
+          "p": 0.68,
+          "reason": "No matching market or bookmaker, so I anchor on the strike-or-protest record (0/19 slipped, rate 0.036) and then discount it heavily because two of the three Fête des Lumières precedents (2018, and 2025 with the same operator RATP Dev after a 480 EUR bonus on 3 Dec) ended in a last-minute deal or a token strike with no metro disruption. The evening facts of 3 Dec point the other way this year: the CSE walkout on Tue 1 Dec, notices still active on 3 Dec, and TCL's own X post on 3 Dec announcing a reduced service for 5–8 Dec. Given the 5 and 20 Nov metro strike days (B and D closed all day on 20 Nov), a strike that goes ahead very likely hits A, B or D at least in part, but Saturday turnout and redeployment for the festival could keep all three running normally. Our earlier figures: none exist for this case, so they contribute nothing.",
+          "p_held": 0.78,
+          "p_if_held": 0.86
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-03T19:05:00+01:00",
+        "at_blind": "2026-12-03T21:25:00+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.82,
-        "reason_blind": "CGT TCL Mode Lourd called a strike for 5 Dec (Lyon Mag, 21 Nov) after the 5 and 20 Nov strikes that stopped the metros, bus unions are striking 5-8 Dec, and I found no withdrawal as of 3 Dec; risks are a deal, a notice withdrawal or a metro service guaranteed despite the strike.",
-        "searches": 1,
-        "at": "2026-12-03T19:09:35+01:00",
+        "p_blind": 0.88,
+        "reason_blind": "France 3 ARA (3 Dec 06:00) reports the CGT TCL Mode Lourd metro/tram/funicular strike for 5 Dec maintained, talks 'au point mort'; a 3 Dec evening article says notices maintained and metros called to strike on the 5th, and earlier strike days (5 and 20 Nov) produced line-by-line metro reductions (e.g. only line A running 14h-19h40). Main risk is a last-minute withdrawal after a deal (slip reference ~0.04-0.15 for strike class, higher for one-day notices with talks starting) or a strike so thin that A/B/D run normally, plus the 2016-style tolerance for partial reductions counting.",
+        "searches": 2,
+        "sources": [
+         "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/rhone/lyon/ca-sent-pas-bon-la-fete-des-lumieres-menacee-par-une-greve-dans-les-tcl-3458291.html",
+         "https://www.lyoncapitale.fr/actualite/nouvelle-greve-tcl-a-lyon-la-cgt-appelle-les-salaries-a-se-mobiliser-pour-fete-des-lumieres",
+         "https://www.vivre-villes.fr/lyon/a-la-une-de-lyon/2026/11/29/greves-annoncees-nuages-noirs-sur-la-fete-des-lumieres-a-lyon-sans-metro-c-et-menacee-par-deux-greves/",
+         "https://stephanelarue.com/lyon-69-sans-metro-c-la-fete-des-lumieres-souvre-samedi-sur-une-greve-tcl/"
+        ],
+        "at": "2026-12-03T21:26:43+01:00",
         "inputs": [
          "own-research",
          "reference-data",
-         "signals"
+         "signals",
+         "union-of-facts"
         ],
-        "p": 0.82,
-        "reason": "No market or earlier figure of ours exists for this case, so I keep my blind view based on the CGT notice for 5 Dec and the metro stoppages on 5 and 20 Nov."
+        "p": 0.95,
+        "reason": "Blind 0.88 rose: TCL's own strike plan for Sat 5 Dec (metro B closed all day, A from ~14:30, D from ~17:15) is a published line-by-line forecast that already satisfies the criterion if it holds, and it is issued only once the operator expects the strike to go ahead. Remaining risk is a last-minute deal or bonus withdrawing the notice (as in 2025), now small with no deal reported and talks 'au point mort', plus a small resolution-wording risk.",
+        "p_held": 0.95,
+        "p_if_held": 0.99,
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-03T19:09:35+01:00",
+          "p": 0.82,
+          "reason": "No market or earlier figure of ours exists for this case, so I keep my blind view based on the CGT notice for 5 Dec and the metro stoppages on 5 and 20 Nov."
+         },
+         {
+          "stage": "evening check, first rerun on the vendors' confirmed facts, before the research on the spread found TCL's strike plan (Le Progrès, 3 Dec)",
+          "at": "2026-12-03T21:23:00+01:00",
+          "p": 0.88,
+          "reason": "Blind figure 0.88 kept: the signals file has no matching markets, bookmakers or models, and no earlier figures of ours in this case, so nothing gives a reason to move. The estimate rests on the maintained CGT TCL Mode Lourd notice for 5 Dec and the line-by-line metro reductions on the 5 and 20 Nov strike days; the main risk is a last-minute withdrawal.",
+          "p_held": 0.89,
+          "p_if_held": 0.97
+         }
+        ]
        }
       ],
       "market": null,
@@ -2575,16 +3059,14 @@
       "signals": "data/dossiers/2026-12-06/fr-lyon-6.signals.md",
       "missing": [],
       "base_rate": {
-       "class": "strike-or-protest (announced strike or protest takes place on the day; own record)",
+       "class": "strike-or-protest (announced strike takes place on the day)",
        "rate": 0.964,
        "n": 19,
-       "source": "pipeline/reference-data/schedule-slip.json via node scripts/refdata/slip.mjs strike-or-protest (slip 0.036 smoothed, own 0 slipped of 19)",
+       "source": "pipeline/reference-data/schedule-slip.json via node scripts/refdata/slip.mjs strike-or-protest (0/19 slipped, smoothed slip 0.036)",
        "hint": {
-        "class": "CGT TCL Mode Lourd metro strike days in autumn 2026 that closed metro lines",
-        "rate": 1,
-        "n": 2,
-        "source": "Lyon Mag 155075; stephanelarue.com 20 Nov article",
-        "note": "hint (n = 2); past Fête des Lumières TCL strike threats with known outcome: 2016 metro disrupted (until 08:00 only), 2018 deal and normal metro — 1 of 2"
+        "class": "Lyon TCL strike threatened over Fête des Lumières, metro disrupted (2016, 2018, 2025)",
+        "rate": 0.33,
+        "n": 3
        }
       },
       "combination": {
@@ -2602,9 +3084,9 @@
        },
        "version": "2026-12-03"
       },
-      "combined": 0.741,
-      "calibrated": 0.839,
-      "spread": 0.14,
+      "combined": 0.939,
+      "calibrated": 0.981,
+      "spread": 0.03,
       "baseline": {
        "status_quo": "yes",
        "why": "The CGT metro notice for 5 Dec stands and talks are deadlocked; if nothing changes, the strike disrupts the metro.",
@@ -2612,9 +3094,10 @@
       },
       "disagreement": null,
       "decomposition": {
-       "p_held": 0.824,
-       "p_if_held": 0.999,
-       "p_if_not_held": 0
+       "p_held": 0.99,
+       "p_if_held": 0.99,
+       "p_if_not_held": 0,
+       "note": "The forecasters' p_held times p_if_held is below the calibrated published figure, so p_held is scaled with it (p_if_held kept)."
       },
       "shadow": {
        "external": [
@@ -2659,9 +3142,51 @@
          "trace": "data/dossiers/2026-12-06/fr-lyon-6.research.json"
         }
        ]
+      },
+      "research": {
+       "at": "2026-12-03T21:25:30+01:00",
+       "question": "Since the evening of 3 Dec, has the CGT TCL Mode Lourd notice for Sat 5 Dec been settled or withdrawn, and does TCL's strike traffic plan say whether metros A, B or D are affected that day?",
+       "finding": "Le Progrès (published 2026-12-03T19:16Z, modified 20:19Z, read 20:24:51Z) reports TCL's strike traffic plan for Saturday 5 Dec, announced on Thursday evening: metro B does not run at all, metro A only from about 14:30, metro D only from about 17:15, funiculars only from 14:00, about 30 bus lines do not run. No deal, bonus or withdrawal is reported; the bus-side CGT says talks are 'au point mort'. It is an operator forecast two days ahead, not a record of 5 Dec, and a settlement on 4 Dec is still possible. 2 searches.",
+       "sources": [
+        "https://www.leprogres.fr/transport/2026/12/03/greve-tcl-pendant-la-fete-des-lumieres-2026-un-metro-a-l-arret-les-deux-autres-fortement-perturbes"
+       ],
+       "decisive": true
+      },
+      "external_check": {
+       "at": "2026-12-03T21:28:02+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 18,
+       "leads_distinct": 12,
+       "already_in_dossier": 6,
+       "facts_confirmed": 7,
+       "added": [
+        "https://x.com/TCL_reseau/status/2128561962132865112",
+        "https://x.com/BosettiLaurent/status/2128218958440309028",
+        "https://www.leprogres.fr/transport/2025/12/03/fete-des-lumieres-il-n-y-aura-pas-de-greve-des-tcl-grace-au-versement-d-une-prime-exceptionnelle",
+        "https://www.lyoncapitale.fr/actualite/metros-renforces-reseau-gratuit-le-8-decembre-tcl-devoile-son-dispositif-pour-la-fete-des-lumieres-a-lyon",
+        "https://uat-cdn-s-www.leprogres.fr/transport/2026/12/01/fete-des-lumieres-2026-tram-metro-comment-circuler-en-transports-en-commun-pendant-les-festivites",
+        "https://actu-locale.fr/Lyon/fete-des-lumieres-2026-2-000-personnes-deployees-pour-assurer-la-securite-a-lyon-mlyon",
+        "https://www.bfmtv.com/lyon/replay-emissions/bonjour-lyon/video-fete-des-lumieres-la-menace-d-une-greve-est-bien-reelle_VN-202612030267.html"
+       ],
+       "reforecast": true,
+       "before": 0.839,
+       "after": 0.981,
+       "published_before": 0.84,
+       "published_after": 0.98,
+       "material": [
+        "TCL on X, 3 Dec 18:48Z: a social movement from 5 to 8 December will reduce the offer (no lines named).",
+        "Laurent Bosetti (deputy mayor for mobility), 2 Dec: staff representatives walked out of the TCL works council on Tuesday 1 Dec.",
+        "Le Progrès, 3 Dec 2025: the 2025 Fête strike shrank after a 480 € bonus; the metro ran normally (the dossier had 'outcome not found').",
+        "Found by our research on the spread, not a vendors' lead — Le Progrès, 3 Dec 19:16Z: TCL's strike plan for Sat 5 Dec has metro B not running, A only from about 14:30, D only from about 17:15; no deal reported."
+       ],
+       "note": "Five forecasters rerun (blind without the signals file, then final; the outsider without the dossier). The first rerun on the vendors' confirmed facts spanned 23 points (0.65–0.88; the 2025 bonus deal against the CSE walkout), so one research agent looked for the settling fact and found TCL's strike plan in Le Progrès; the five reran with it (first-rerun figures kept in each agent's rounds)."
       }
      },
-     "probability": 0.84
+     "probability": 0.98
     }
    ],
    "rationale": "Final 0.68–0.82; announced strikes went ahead in 18 of 19 earlier cases (slip class), both autumn metro strike days closed lines. Main risk: a Friday offer before the Fête des Lumières, as in 2018."
@@ -2725,113 +3250,186 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-03T19:02:40+01:00",
+        "at_blind": "2026-12-03T21:17:29+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.78,
-        "reason_blind": "Slip class 0.964 (n=19). I moved it down about 1.9 logit to p_held 0.80: one unit towards the 2023 Virgin hint (settled by a deal), and more for the dated 2 Dec TWU in-principle deal, which shows Virgin closing within days at terms above its FAAA offer, and because the bans are cheap to call off. If the action is not stopped, the bans start at 06:00 on 5 Dec as announced (p_if_held 0.97).",
+        "p_blind": 0.89,
+        "reason_blind": "Start from our own strike-or-protest class (0 slipped of 19, smoothed slip 0.036, so ~0.96 goes ahead; logit ~3.3); no earlier claims in this case. Cut ~1.5 log-odds for deal risk: -1 for the n=1 hint (Dec 2023 Virgin cabin-crew threat ended in an in-principle deal) and a further -0.5 for the dated TWU in-principle deal of 2 Dec, showing Virgin can settle within days, with the reported FAAA offer (14-29%) below the TWU terms (18-42%). Partly offset (+~0.3): FAAA confirmed on 2-3 Dec (ABC, AeroCorner, TravelersToday) the bans still start 6 a.m. Sat 5 Dec; Virgin (7NEWS 2 Dec) says it respects the protected action and is talking via FWC, with no FWC stop application reported; and the TWU deal keeps domestic cabin cleaning with crew (PYOK 3 Dec), the FAAA's core grievance, so copying TWU terms is less likely to settle it in the ~25 h left. Net logit ~2.1 -> 0.89.",
         "searches": 0,
-        "at": "2026-12-03T19:08:31+01:00",
+        "base_rate": {
+         "class": "strike-or-protest",
+         "rate": 0.964,
+         "n": 19,
+         "source": "pipeline/reference-data/schedule-slip.json via node scripts/refdata/slip.mjs strike-or-protest (own 0/19 slipped, smoothed slip 0.036, prior 0.15)",
+         "hint": {
+          "class": "Virgin Australia cabin-crew protected-action threat (Dec 2023 round, settled by in-principle deal)",
+          "rate": 0,
+          "n": 1
+         }
+        },
+        "at": "2026-12-03T21:23:29+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.78,
-        "reason": "The signals file adds nothing: no market, and no earlier figures in this case. The blind reasoning stands: p_held 0.80 (slip class 0.964, cut for the TWU in-principle deal of 2 Dec and the 2023 settlement) times p_if_held 0.97.",
-        "p_held": 0.8,
-        "p_if_held": 0.97,
-        "base_rate": {
-         "class": "strike-or-protest (announced strike takes place on the day)",
-         "rate": 0.964,
-         "n": 19,
-         "source": "node scripts/refdata/slip.mjs strike-or-protest",
-         "hint": {
-          "class": "Virgin cabin-crew protected-action threat ending without a deal (Dec 2023)",
-          "rate": 0,
-          "n": 1
+        "p": 0.89,
+        "reason": "I keep my blind 0.89: the strike-or-protest class (0 of 19 slipped), less the deal risk shown by the 2023 hint and the 2 Dec TWU deal, partly offset by the FAAA confirming the 5 Dec bans and no FWC stop application. The signals give no reason to move: there are no matching markets, bookmakers or published models, and 'Our earlier figures in this case' is empty (no earlier claim), so I have no earlier number to anchor on.",
+        "p_held": 0.89,
+        "p_if_held": 1,
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-03T19:08:31+01:00",
+          "p": 0.78,
+          "reason": "The signals file adds nothing: no market, and no earlier figures in this case. The blind reasoning stands: p_held 0.80 (slip class 0.964, cut for the TWU in-principle deal of 2 Dec and the 2023 settlement) times p_if_held 0.97.",
+          "p_held": 0.8,
+          "p_if_held": 0.97
          }
-        }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-03T19:04:34+01:00",
+        "at_blind": "2026-12-03T21:17:12+01:00",
         "inputs_blind": [
          "own-research",
          "dossier"
         ],
-        "p_blind": 0.7,
-        "reason_blind": "ABC (2 Dec) confirms FAAA bans from Saturday after the TWU deal and no FWC application is reported; with about a day left the main NO path is Virgin extending TWU-level terms and the FAAA suspending the low-cost bans.",
-        "p_own": 0.7,
-        "searches": 3,
-        "at": "2026-12-03T19:09:17+01:00",
+        "p_blind": 0.86,
+        "reason_blind": "ABC (2 Dec) and Paddle Your Own Kanoo (3 Dec 11:34Z) both report the FAAA confirming bans on cleaning and retail sales from 6am Sat 5 Dec despite the TWU in-principle deal of 2 Dec. Searches up to 3 Dec 20:17Z (07:17 AEDT 4 Dec) found no FAAA suspension, deal or FWC application. Virgin's 7NEWS statement (2 Dec) accepts the action as protected and points only to FWC-assisted talks, so a stop order is unlikely. The main NO path is a last-minute deal within about 23 h of the start (Virgin settled with the TWU quickly, and the 2023 round ended in a deal), but cleaning, the core grievance, stays with crew on domestic flights under the TWU template, which makes a quick copy deal less likely. Strike-or-protest slip base rate is low (0/19).",
+        "p_own": 0.87,
+        "searches": 4,
+        "sources": [
+         {
+          "url": "https://www.abc.net.au/news/2026-12-02/virgin-flight-crew-reach-pay-deal-after-strike-threat/107452694",
+          "published": "2026-12-02T05:22:48Z",
+          "read_at": "2026-12-03T20:17:23Z",
+          "fact": "FAAA confirmed members will begin protected action (no cleaning between ports, no onboard retail) from Saturday; stoppages 7 Dec; FAAA remains committed to reaching an agreement."
+         },
+         {
+          "url": "https://aviationa2z.com/index.php/2026/12/03/virgin-australia-cabin-crew-win-42-pay-rise-as-strike-threat-looms/",
+          "published": "2026-12-03T00:04:00Z",
+          "read_at": "2026-12-03T20:17:24Z",
+          "fact": "FAAA protected action to begin 5 Dec; FAAA dispute unresolved after TWU deal."
+         },
+         {
+          "url": "https://www.paddleyourownkanoo.com/2026/12/03/virgin-australia-flight-attendants-will-refuse-to-sell-passengers-snacks-and-drinks-in-dispute-over-cabin-cleaning/",
+          "published": "2026-12-03T11:34:24Z",
+          "read_at": "2026-12-03T20:17:31Z",
+          "fact": "As of 3 Dec, FAAA still plans bans from Sat 5 Dec; TWU deal brings external cleaners only for international flights, so crew still clean between domestic flights."
+         }
+        ],
+        "at": "2026-12-03T21:23:41+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "p": 0.7,
-        "reason": "The FAAA bans are confirmed for Saturday after the TWU deal and no Fair Work Commission application has been reported; the main risk is Virgin matching the TWU terms on 4 Dec and the FAAA suspending the bans. There are no markets and no earlier figures of ours."
+        "p": 0.86,
+        "reason": "Blind figure 0.86: the FAAA had confirmed the bans for 6am Sat 5 Dec, and as of 4 Dec morning AEDT there was no deal, suspension or FWC application; the main NO path is a last-minute deal. The signals add nothing: there is no matching market, bookmaker or published model. 'Our earlier figures in this case' is empty (no earlier claim), so there is no prior figure to anchor on and I keep 0.86.",
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-03T19:09:17+01:00",
+          "p": 0.7,
+          "reason": "The FAAA bans are confirmed for Saturday after the TWU deal and no Fair Work Commission application has been reported; the main risk is Virgin matching the TWU terms on 4 Dec and the FAAA suspending the bans. There are no markets and no earlier figures of ours."
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-03T19:02:44+01:00",
+        "at_blind": "2026-12-03T21:17:12+01:00",
         "inputs_blind": [
          "dossier"
         ],
-        "p_blind": 0.77,
-        "reason_blind": "Case for NO: Virgin has just settled with the TWU on terms above its FAAA offer and can extend them within the one remaining business day, the 2023 round ended in a deal before action, and bans cost nothing to call off; but the FAAA reaffirmed the action after the TWU deal, cites unresolved fatigue issues, has rivalry reasons not to take the TWU text, and no FWC application is reported.",
+        "p_blind": 0.88,
+        "reason_blind": "Strongest NO case: Virgin closed an in-principle deal with the TWU on 2 Dec, says FWC-assisted talks with both unions continue, the 2023 round ended in a deal with both unions, and the bans are costless to suspend, so a 4 Dec handshake would cancel them; that keeps me well above the class slip rate (0/19, 0.036 smoothed, prior 0.15). Against it: ABC and 7NEWS (2 Dec) have the FAAA confirming the bans from 6am Saturday, no FAAA deal was reported as of 3 Dec with under a day (Sydney) left, the TWU template reportedly leaves domestic cabin cleaning with crew (the FAAA's core grievance) and its pay offer to the FAAA side (14-29%) sits below the TWU terms. Virgin publicly respects the action as protected and no FWC stop application is reported, and low-cost bans are normally left to start as leverage ahead of the 7 Dec stoppages, so I put about 12% on a pre-start suspension or order.",
         "searches": 0,
-        "at": "2026-12-03T19:08:54+01:00",
+        "at": "2026-12-03T21:23:53+01:00",
         "inputs": [
          "dossier",
          "signals"
         ],
-        "p": 0.77,
-        "reason": "Signals add nothing (no market, no earlier claim in this case): the FAAA reaffirmed the bans after the TWU deal and no FWC application is reported, but Virgin could extend the richer TWU terms within the one remaining business day and bans are costless to suspend, as the 2023 deal-before-action precedent suggests.",
-        "p_held": 0.79,
-        "p_if_held": 0.97
+        "p": 0.88,
+        "reason": "Blind figure 0.88 kept: the signals file holds no market, bookmaker or published model on the Virgin Australia cabin-crew action, so nothing in it gives a reason to move. From 'Our earlier figures in this case' I take only that there is no earlier claim of this case in our editions, so no prior figure of ours anchors or corrects the estimate. The remaining 12% is a last-day FAAA suspension after FWC-assisted talks or a Commission order before 6am on 5 Dec.",
+        "p_held": 0.88,
+        "p_if_held": 1,
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-03T19:08:54+01:00",
+          "p": 0.77,
+          "reason": "Signals add nothing (no market, no earlier claim in this case): the FAAA reaffirmed the bans after the TWU deal and no FWC application is reported, but Virgin could extend the richer TWU terms within the one remaining business day and bans are costless to suspend, as the 2023 deal-before-action precedent suggests.",
+          "p_held": 0.79,
+          "p_if_held": 0.97
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
-        "at": "2026-12-03T19:02:30+01:00",
+        "searches": 1,
+        "anchor": {
+         "kind": "record",
+         "detail": "slip.mjs strike-or-protest: prior 0.15, own 0/19, rate 0.036 [estimate]; reference class registered-transport-strike-goes-ahead 1 yes/0 no; no matching market (markets.mjs search 'Virgin Australia cabin crew', 2026-12-03T20:18Z)"
+        },
+        "blind": "none (the anchor works from the signals)",
+        "at": "2026-12-03T21:17:12+01:00",
         "inputs": [
          "signals",
          "dossier",
          "reference-data"
         ],
-        "p": 0.64,
-        "reason": "Starting from about 0.85-0.9 for announced action going ahead, cut to 0.64 because Virgin settled with the TWU on 2 Dec at terms above its FAAA offer and can match them within the ~25 h left, and cost-free work bans are easy to suspend (the 2023 precedent ended in a deal). No FWC application is reported. There are no earlier figures in this case.",
-        "anchor": {
-         "kind": "record",
-         "detail": "strike-or-protest slip class 0/19 slipped (0.036 smoothed, prior 0.15); registered-transport-strike-goes-ahead 1/0; n=1 hint: Dec 2023 Virgin cabin-crew threat ended in an in-principle deal. No market."
-        },
-        "blind": "none (the anchor works from the signals)"
+        "p": 0.78,
+        "reason": "No market or bookmaker matches, so I anchor on our strike-or-protest record (0/19 slipped, smoothed slip 0.036, prior 0.15), i.e. about 0.9 that an announced action goes ahead. I adjust down because Virgin closed an in-principle deal with the TWU on 2 Dec, FWC-assisted talks with the FAAA continue, and the 2023 round ended in a deal; low-cost work bans can be called off overnight, with about 23 hours (Sydney) left as of 3 Dec 21:17 CET. Adjustments the other way: as of 3 Dec no FAAA deal was reported (TravelersToday, 14:44 UTC); the TWU template leaves domestic cabin cleaning with crew, the FAAA's core grievance (PYOK, 3 Dec); and Virgin says it respects the protected action, with no FWC application to stop it. Our earlier figures give nothing to carry forward, since this case has no earlier claim.",
+        "p_held": 0.8,
+        "p_if_held": 0.97,
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-03T19:02:30+01:00",
+          "p": 0.64,
+          "reason": "Starting from about 0.85-0.9 for announced action going ahead, cut to 0.64 because Virgin settled with the TWU on 2 Dec at terms above its FAAA offer and can match them within the ~25 h left, and cost-free work bans are easy to suspend (the 2023 precedent ended in a deal). No FWC application is reported. There are no earlier figures in this case."
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-03T19:05:00+01:00",
+        "at_blind": "2026-12-03T21:18:43+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.87,
-        "reason_blind": "ABC (2 Dec) reports the FAAA confirmed protected bans on aircraft cleaning and onboard retail sales from Saturday 5 Dec while the TWU deal does not cover FAAA members, with the risks being a late FAAA deal or a Fair Work Commission order.",
-        "searches": 1,
-        "at": "2026-12-03T19:09:35+01:00",
+        "p_blind": 0.88,
+        "reason_blind": "On 3 Dec 2026 several outlets report FAAA protected action (no cabin cleaning, no onboard retail sales) starting Sat 5 Dec, with two one-hour stoppages on 7 Dec; the rival TWU in-principle deal (18-42% pay rise) does not cover FAAA members, so the dispute continues. I found no sign of a Virgin application to the Fair Work Commission or of FAAA talks, and the strike-or-protest slip class has a low empirical slip rate (0/19 own, 0.036 estimate, prior 0.15). Residual risk is a last-minute FAAA deal or FWC order within about 2 days, plus a small chance of thin reporting for low-visibility bans.",
+        "searches": 2,
+        "sources": [
+         "https://aviationa2z.com/index.php/2026/12/03/virgin-australia-cabin-crew-win-42-pay-rise-as-strike-threat-looms/",
+         "https://nonrevtravelnews.com/2026/12/03/virgin-australia-flight-attendants-begin-industrial-action-dec-5-with-two-one-hour-stoppages-dec-7/"
+        ],
+        "at": "2026-12-03T21:24:03+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "p": 0.87,
-        "reason": "No market or earlier figure of ours exists for this case, so I keep my blind view based on the ABC report that the FAAA confirmed bans from Saturday 5 Dec."
+        "p": 0.88,
+        "reason": "Blind figure kept at 0.88: signals contain no markets, odds or models, and no earlier figures exist in this case, so nothing moves it; the base rate and reports that bans start 5 Dec stand.",
+        "p_held": 0.91,
+        "p_if_held": 0.97,
+        "rounds": [
+         {
+          "stage": "evening desk, before the evening check added the facts confirmed from the vendors' leads",
+          "at": "2026-12-03T19:09:35+01:00",
+          "p": 0.87,
+          "reason": "No market or earlier figure of ours exists for this case, so I keep my blind view based on the ABC report that the FAAA confirmed bans from Saturday 5 Dec."
+         }
+        ]
        }
       ],
       "market": null,
@@ -2848,16 +3446,14 @@
       "signals": "data/dossiers/2026-12-06/au-virgin-6.signals.md",
       "missing": [],
       "base_rate": {
-       "class": "strike-or-protest (announced strike or protest takes place on the day; own record)",
+       "class": "strike-or-protest",
        "rate": 0.964,
        "n": 19,
-       "source": "pipeline/reference-data/schedule-slip.json via node scripts/refdata/slip.mjs strike-or-protest (slip 0.036 smoothed, own 0 slipped of 19)",
+       "source": "pipeline/reference-data/schedule-slip.json via node scripts/refdata/slip.mjs strike-or-protest (own 0/19 slipped, smoothed slip 0.036, prior 0.15)",
        "hint": {
-        "class": "Virgin Australia cabin-crew protected-action threats",
-        "rate": null,
-        "n": 1,
-        "source": "AAP 2023-12-04; AeroCorner 2026-12-03",
-        "note": "hint (n = 1): Dec 2023 threat ended in an in-principle deal with both unions; whether any action started before it was not verified"
+        "class": "Virgin Australia cabin-crew protected-action threat (Dec 2023 round, settled by in-principle deal)",
+        "rate": 0,
+        "n": 1
        }
       },
       "combination": {
@@ -2875,9 +3471,9 @@
        },
        "version": "2026-12-03"
       },
-      "combined": 0.761,
-      "calibrated": 0.858,
-      "spread": 0.23,
+      "combined": 0.862,
+      "calibrated": 0.938,
+      "spread": 0.11,
       "baseline": {
        "status_quo": "yes",
        "why": "The FAAA confirmed the bans start on Saturday; if nothing changes, they take effect.",
@@ -2885,10 +3481,10 @@
       },
       "disagreement": null,
       "decomposition": {
-       "p_held": 0.887,
-       "p_if_held": 0.97,
+       "p_held": 0.949,
+       "p_if_held": 0.99,
        "p_if_not_held": 0,
-       "note": "The forecasters' p_held (0.79–0.80) times p_if_held (0.97) gives 0.77 before calibration; the calibration raises the published figure to 0.86, so p_held is scaled with it (p_if_held kept at the forecasters' 0.97)."
+       "note": "The forecasters' p_held times p_if_held is below the calibrated published figure, so p_held is scaled with it (p_if_held kept)."
       },
       "research": {
        "at": "2026-12-03T19:15:00+01:00",
@@ -2944,9 +3540,39 @@
          "trace": "data/dossiers/2026-12-06/au-virgin-6.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-03T21:28:02+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 15,
+       "leads_distinct": 12,
+       "already_in_dossier": 7,
+       "facts_confirmed": 6,
+       "added": [
+        "https://7news.com.au/travel/air-aviation/virgin-australia-cabin-crew-to-walk-off-job-twice-in-nationwide-strike-c-23241848",
+        "https://www.paddleyourownkanoo.com/2026/12/03/virgin-australia-flight-attendants-will-refuse-to-sell-passengers-snacks-and-drinks-in-dispute-over-cabin-cleaning/",
+        "https://www.abc.net.au/news/2026-12-02/virgin-flight-crew-reach-pay-deal-after-strike-threat/107452694",
+        "https://www.travelerstoday.com/articles/61594/20261203/virgin-australia-cabin-crew-set-work-stoppages-december-7-even-another-union-wins-pay-rises.htm",
+        "https://onnotice.com.au/news/virgin-australia-cabin-crew-to-vote-on-industrial-action/",
+        "https://usu.org.au/virgin-australia-members-walk-off-the-job/"
+       ],
+       "reforecast": true,
+       "before": 0.858,
+       "after": 0.938,
+       "published_before": 0.86,
+       "published_after": 0.94,
+       "material": [
+        "7NEWS, 2 Dec: Virgin says it respects the right to take protected action and is working with the Fair Work Commission's assistance to progress talks with both unions; no sign of an application to stop the bans.",
+        "Paddle Your Own Kanoo, 3 Dec (one outlet): the TWU deal brings external cleaners only on international flights; crew still clean between domestic flights, the FAAA's main grievance."
+       ],
+       "note": "Five forecasters rerun (blind without the signals file, then final; the outsider without the dossier). The TWU template leaves domestic cabin cleaning with crew, so copying it is less likely to settle the FAAA dispute before Saturday; Virgin accepts the action as protected."
       }
      },
-     "probability": 0.86
+     "probability": 0.94
     }
    ],
    "rationale": "Final 0.64–0.87; the FAAA confirmed the bans after the TWU deal; main risk is Virgin extending the TWU terms on Friday and the bans, which cost the union little, being suspended."
