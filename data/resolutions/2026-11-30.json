@@ -246,6 +246,53 @@
         "disagree": [],
         "note": "Both models cite NASA's 10:47 EST liftoff on 29 Nov."
       }
+    },
+    {
+      "claim": "opec-q1-30",
+      "outcome": "no",
+      "evidence": "https://www.opec.org/pr-detail/2055623-29-november-2026.html",
+      "note": "The seven countries' opec.org statement of 29 Nov (read in raw HTML) reviews the market and says only that they will continue consultations through the JMMC, setting no required production for January 2027; the 42nd ONOMM statement of the same day (https://www.opec.org/pr-detail/2063628-29-november-2026.html) defers 'a decision on the required production levels for the subsequent period' to the 6 June 2027 meeting or earlier. No January 2027 production decision was announced by 23:59 Vienna time, which the criterion scores NO; Mugglehead (29 Nov) also reports the seven 'gave no production level for January'.",
+      "resolved_at": "2026-12-03T05:12:00+01:00",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both models read the same two 29 Nov releases as setting no January 2027 level."
+      }
+    },
+    {
+      "claim": "opec-2027-30",
+      "outcome": "no",
+      "evidence": "https://www.opec.org/pr-detail/2063628-29-november-2026.html",
+      "note": "The 42nd ONOMM statement (items 1-7, read in raw HTML) endorses the capacity assessment as the reference for 2027 baselines and defers the decision on required production levels to 6 June 2027, stating no level for any month after March 2027; the seven countries' statement (pr-detail/2055623) sets no level at all.",
+      "resolved_at": "2026-12-03T05:12:00+01:00",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both models find no level stated beyond March 2027."
+      }
+    },
+    {
+      "claim": "gulf-ukmto-30",
+      "outcome": "yes",
+      "evidence": "https://www.defconlevel.com/alert/2026-11-30-united-kingdom-maritime-trade-operations-ukmto-ukmto-warning-226-26",
+      "note": "ukmto.org refuses scripted reading (403); Defcon Level reproduces UKMTO Warning 226-26 (verified time-late, posted 30 Nov): a tanker struck on the port side by an unknown projectile on an outbound Strait of Hormuz transit 13 NM NE of Limah at 2100Z on 28 Nov = 01:00 GST Sun 29 Nov, and Warning 227-26 has a tug struck 10 NM NE of Dibba at 2300Z = 03:00 GST 29 Nov; Palaemon Maritime's weekly report (30 Nov) gives the same times and places. Resolved at the 72-hour limit from these reproductions of the warnings.",
+      "resolved_at": "2026-12-03T05:12:00+01:00",
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both models give 2100Z on 28 Nov for 226-26; nothing to re-check."
+      }
     }
   ],
   "meta": {
@@ -258,11 +305,7 @@
       "www.timesofisrael.com (403)",
       "www.ukmto.org (403 on warning PDFs)"
     ],
-    "pending": [
-      "opec-q1-30",
-      "opec-2027-30",
-      "gulf-ukmto-30"
-    ],
+    "pending": [],
     "pending_note": "OPEC: opec.org still refuses scripted reading (403) and items 1-6 of the 29 Nov releases did not render; AFP via Gulf News says only that the decision on baselines was put off, which does not settle the January 2027 levels. gulf-ukmto-30: UKMTO Warning 226-26 (time-late, published 30 Nov) could not be opened (403) and no outlet giving its UTC time was found. Retry next run; 72 hours run out at 05:00 on 3 Dec. 2 Dec: opec.org pages 628 and 2063628 still render only item 7 (next meeting 6 June 2027); UKMTO 226-26 still 403. Must be resolved at the 3 Dec run from best available evidence."
   }
 }

@@ -147,6 +147,22 @@
         "disagree": [],
         "note": "Both models find no formal notification by 23:59 on 1 Dec."
       }
+    },
+    {
+      "claim": "cn-caixin-1",
+      "outcome": "yes",
+      "evidence": "https://mlq.ai/news/chinas-ratingdog-factory-pmi-slips-to-516-as-firms-cut-jobs-again/",
+      "note": "The S&P Global release PDF could not be read (the server returned an HTML page); MLQ.ai (1 Dec) and IndexBox (https://www.indexbox.io/blog/chinas-manufacturing-pmi-slips-to-516-in-november-as-orders-and-exports-lose-momentum/, 1 Dec) both report that the RatingDog China General Manufacturing PMI, released on 1 Dec, fell to 51.6 in November from 52.0 in October - 51.9 or lower.",
+      "resolved_at": "2026-12-03T05:12:00+01:00",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both models give 51.6; their evidence links (Trading Economics, a search redirect) were not used."
+      }
     }
   ],
   "meta": {
@@ -161,9 +177,8 @@
       "www.timesofisrael.com (403)"
     ],
     "pending": [
-      "cn-caixin-1",
       "gulf-ukmto-1"
     ],
-    "pending_note": "cn-caixin-1: the S&P Global RatingDog release of 1 Dec is listed but its PDF could not be read and no outlet giving the November figure was found; retry next run (72 hours run out at 12:00 on 4 Dec). gulf-ukmto-1: no UKMTO/JMIC report of an incident on 1 Dec Gulf time has been found yet, but time-late reports have arrived two to three days after the event; retry next run."
+    "pending_note": "cn-caixin-1: the S&P Global RatingDog release of 1 Dec is listed but its PDF could not be read and no outlet giving the November figure was found; retry next run (72 hours run out at 12:00 on 4 Dec). gulf-ukmto-1: no UKMTO/JMIC report of an incident on 1 Dec Gulf time has been found yet, but time-late reports have arrived two to three days after the event; retry next run. 3 Dec: cn-caixin-1 resolved (RatingDog 51.6); gulf-ukmto-1 still has no UKMTO/JMIC report for 1 Dec Gulf time; 72 hours run out at 05:00 on 5 Dec."
   }
 }
