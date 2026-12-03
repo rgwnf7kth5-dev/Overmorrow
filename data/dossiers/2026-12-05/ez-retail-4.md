@@ -66,3 +66,7 @@ No earlier claim of this case in our editions.
 - investing.com, fxstreet.com (HTTP 403, scripted reading refused)
 - destatis.de press-release lists (empty / 404 for the reader)
 - financecalendar.com euro-area retail event page (404)
+
+## Added overnight (morning of 2026-12-03)
+
+- Destatis press release No. 415 of 30 November 2026 (https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_415_45212.html): German retail sales rose 0.5% in real (price-adjusted, calendar and seasonally adjusted) terms in October 2026 from September; September revised from −2.0% to −1.8%. Petrol-station sales rose 1.3% in real terms, with a fuel-tax cut in force from 1 October. (Germany was marked "not found" in this dossier at the evening freeze.) Checked by the morning overnight check at 05:03 CET on 3 Dec.
