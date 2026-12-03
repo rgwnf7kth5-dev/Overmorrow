@@ -1,0 +1,32 @@
+{
+ "claim": "Adama Barrow wins the Gambian presidential election held on Saturday 5 December 2026: the Independent Electoral Commission declares him elected president.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-03T19:16:39Z",
+   "ambiguous": true,
+   "scenario": "Polling takes place on 5 December, but the IEC declares Barrow elected on 6 December. One reader resolves YES because the criterion treats the claim as pending until the IEC declares a winner. Another resolves NO because the declaration fell outside the 5 December event window.",
+   "yes_requires": "Polling takes place on 5 December 2026, and The Gambia’s Independent Electoral Commission (IEC) declares Adama Barrow (NPP) elected president as the candidate with the most valid votes. The criterion does not clearly establish whether the declaration itself must also occur within the event window.",
+   "decided_by": "The IEC’s official declaration, as published by the IEC or reported by Reuters, AFP, AP, BBC, The Point, Foroyaa, or The Standard."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-03T19:16:45Z",
+   "ambiguous": true,
+   "scenario": "Voting takes place on 5 December 2026, and the IEC declares Adama Barrow the winner on 6 December 2026 (which is standard as counting takes time). One reader resolves as YES because the Criterion states the claim remains pending if the vote is held on 5 December and the winner has not yet been declared, while another reader resolves as NO because the Event window rule states 'The claim is NO if the event does not happen in this window' (which ends at 23:59 on 5 December) and the claim itself includes the IEC declaration as part of the event.",
+   "yes_requires": "Polling for the Gambian presidential election takes place on 5 December 2026 and the Independent Electoral Commission (IEC) declares Adama Barrow elected president with the most valid votes.",
+   "decided_by": "The Independent Electoral Commission (IEC) of The Gambia, as published by the IEC or reported by Reuters, AFP, AP, BBC, The Point, Foroyaa, or The Standard."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-03T19:17:02Z",
+   "ambiguous": true,
+   "scenario": "Polling occurs on 5 December 2026, but the IEC declares Barrow elected only after 23:59 Africa/Banjul that day. One reader applies the event-window rule and resolves NO because the declaration was outside the window; another follows the criterion, treats the lack of a same-day declaration as pending rather than NO, and later resolves YES.",
+   "yes_requires": "The IEC of The Gambia must declare Adama Barrow (NPP) elected president as the candidate with the most valid votes in the presidential election held on 5 December 2026, and that declaration must be published by the IEC or reported by Reuters, AFP, AP, BBC, The Point, Foroyaa, or The Standard.",
+   "decided_by": "The Independent Electoral Commission of The Gambia, as published by the IEC or reported by Reuters, AFP, AP, BBC, The Point, Foroyaa, or The Standard."
+  }
+ ]
+}

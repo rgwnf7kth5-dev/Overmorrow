@@ -1,0 +1,32 @@
+{
+ "claim": "According to the Ukrainian Air Force's first summary of the overnight attack, published on the morning of Saturday 5 December 2026 (Kyiv time), Russia launched at least 100 attack drones at Ukraine in the night of 4–5 December.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-03T19:17:08Z",
+   "ambiguous": true,
+   "scenario": "If no qualifying summary is published by noon Kyiv time, the criterion explicitly says Pending, but the final event-window rule could be read to require NO because the qualifying report did not appear within the window.",
+   "yes_requires": "The Ukrainian Air Force’s first overnight summary for 4–5 December 2026 must be published by noon Kyiv time on 5 December and report at least 100 UAVs launched by Russia. The UAV total includes decoys and any jet munitions counted as UAVs, but excludes separately listed missiles. A partial first summary counts; later corrections and separate daytime reports do not.",
+   "decided_by": "The UAV total in the first qualifying Ukrainian Air Force summary, as published on its official Telegram or Facebook page or quoted by Ukrinform, Ukrainska Pravda, Kyiv Independent, ArmyInform, or Int"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-03T19:17:13Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Ukrainian Air Force's first summary of the overnight attack of 4–5 December 2026, published on Saturday 5 December 2026 (by 12:00 Kyiv time), must report a total of 100 or more UAVs launched by Russia.",
+   "decided_by": "The official Ukrainian Air Force Telegram channel (t.me/kpszsu) or Facebook page, or reports repeating it from Ukrinform, Ukrainska Pravda, Kyiv Independent, ArmyInform, or Interfax-Ukraine."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-03T19:17:54Z",
+   "ambiguous": true,
+   "scenario": "The Air Force Telegram post, the first morning summary, reports 97 UAVs, while Kyiv Independent the same morning repeats an Air Force figure of 103 (a later partial, a misread, or decoys added to a separated strike-UAV count). One reader treats the primary first summary as controlling and resolves NO; another treats any listed source's repeated total of 100 or more as enough and resolves YES.",
+   "yes_requires": "The Ukrainian Air Force's first summary of the overnight attack, published on Saturday 5 December 2026 (Kyiv time) and covering the night of 4–5 December, must give a strike-UAV total of 100 or more, as that summary counts UAVs (missiles listed separately excluded), on t.me/kpszsu, the Air Force Facebook page, or as repeated by Ukrinform, Ukrainska Pravda, Kyiv Independent, ArmyInform, or Interfax",
+   "decided_by": "The Ukrainian Air Force's first overnight summary, as published on t.me/kpszsu or its Facebook page, or as repeated by the named Ukrainian outlets."
+  }
+ ]
+}

@@ -467,6 +467,21 @@
        "p": 0.8835,
        "source": "Simple mean of the only two final-month polls in the dossier, equal weights: CepRass (17 Oct-1 Nov, n=1,180) Barrow 37.9 - Darboe 24.2 = 13.7 pp; Gambia Participates (released 18 Nov, no methodology) 28 - 25 = 3 pp. Equal weights because CepRass has disclosed methodology but older fieldwork, GP is more recent but opaque. sd 7 pp, double the 3.5 national floor, because Gambian polling is thin (two NGO polls, partly undisclosed methods), the two polls disagree by 10.7 pp, fieldwork ended 4-5 weeks before the vote, and 12-19% were undecided; pooled rms lead error 2.73 pp (poll-error.json) comes from non-African elections with denser polling.",
        "note": "Published figure (calibrated ensemble) is within 12 points of the model."
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-03T19:09:19Z",
+         "p_blind": 0.76,
+         "p": 0.87,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
       }
      },
      "probability": 0.93,
@@ -748,6 +763,50 @@
         "https://www.berlin.de/gerichte/presse/pressemitteilungen-der-ordentlichen-gerichtsbarkeit/2026/pressemitteilung.1677709.php"
        ],
        "decisive": false
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-03T19:09:25Z",
+         "p_blind": 0.75,
+         "p": 0.72,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-03T19:11:37Z",
+         "p": 0.89,
+         "searches": 7,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-06/de-greens-brantner-6.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-03T19:12:00Z",
+         "p": 0.65,
+         "searches": 8,
+         "sources": 13,
+         "trace": "data/dossiers/2026-12-06/de-greens-brantner-6.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-03T19:11:53Z",
+         "p": 0.66,
+         "searches": 13,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-06/de-greens-brantner-6.research.json"
+        }
+       ]
       }
      },
      "probability": 0.69
@@ -965,6 +1024,21 @@
         "https://www.tagesschau.de/inland/gruene-satzung-gerichtsurteil-100.html"
        ],
        "decisive": false
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-03T19:09:22Z",
+         "p_blind": 0.91,
+         "p": 0.89,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
       }
      },
      "probability": 0.91,
@@ -1070,7 +1144,7 @@
          "source": "none in pipeline/reference-classes.json or reference-data; neutral prior per spec",
          "hint": {
           "class": "incumbent-senate-leader-two-thirds-in-contested-vote",
-          "rate": 1.0,
+          "rate": 1,
           "n": 2
          }
         }
@@ -1186,7 +1260,7 @@
        "source": "No matching class in pipeline/reference-classes.json or pipeline/reference-data/. In-party reference points: Schulze 87.7% uncontested (2025), Karschunke 65% (2025), Volksstimme 2025-11-28.",
        "hint": {
         "class": "incumbent-senate-leader-two-thirds-in-contested-vote",
-        "rate": 1.0,
+        "rate": 1,
         "n": 2,
         "note": "Poor fit: incumbents in the US Senate conference. Here the seat is open after a defeat."
        }
@@ -1231,6 +1305,50 @@
         "https://www.volksstimme.de/sachsen-anhalt"
        ],
        "decisive": false
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-03T19:09:19Z",
+         "p_blind": 0.65,
+         "p": 0.65,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-03T19:12:55Z",
+         "p": 0.65,
+         "searches": 7,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-06/de-cdu-lsa-6.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-03T19:14:05Z",
+         "p": 0.78,
+         "searches": 8,
+         "sources": 11,
+         "trace": "data/dossiers/2026-12-06/de-cdu-lsa-6.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-03T19:14:17Z",
+         "p": 0.63,
+         "searches": 14,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-06/de-cdu-lsa-6.research.json"
+        }
+       ]
       }
      },
      "probability": 0.69
@@ -1476,6 +1594,50 @@
        "p_held": 0.97,
        "p_if_held": 0.732,
        "p_if_not_held": 0
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-03T19:09:20Z",
+         "p_blind": 0.58,
+         "p": 0.65,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-03T19:12:11Z",
+         "p": 0.92,
+         "searches": 3,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-06/ve-gonzalez-6.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-03T19:12:33Z",
+         "p": 0.82,
+         "searches": 6,
+         "sources": 11,
+         "trace": "data/dossiers/2026-12-06/ve-gonzalez-6.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-03T19:12:55Z",
+         "p": 0.74,
+         "searches": 11,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-06/ve-gonzalez-6.research.json"
+        }
+       ]
       }
      },
      "probability": 0.71
@@ -1708,6 +1870,50 @@
         "https://unn.ua/en/amp/russia-may-launch-a-massive-missile-strike-on-ukraine-within-the-next-2-3-days-monitoring-channels"
        ],
        "decisive": false
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-03T19:09:18Z",
+         "p_blind": 0.63,
+         "p": 0.62,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-03T19:13:27Z",
+         "p": 0.68,
+         "searches": 4,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-06/ua-drones-6.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-03T19:14:30Z",
+         "p": 0.58,
+         "searches": 10,
+         "sources": 22,
+         "trace": "data/dossiers/2026-12-06/ua-drones-6.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-03T19:15:42Z",
+         "p": 0.61,
+         "searches": 14,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-06/ua-drones-6.research.json"
+        }
+       ]
       }
      },
      "probability": 0.71
@@ -1929,7 +2135,22 @@
        "why": "A qualifying incident was reported on 18 of the last 30 days; if the pattern continues, YES (but only 3 of the last 7).",
        "set_by": "desk, before the forecasters reported"
       },
-      "disagreement": null
+      "disagreement": null,
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-03T19:09:52Z",
+         "p_blind": 0.47,
+         "p": 0.55,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      },
      "probability": 0.62
     }
@@ -2042,7 +2263,7 @@
          "own-research",
          "dossier"
         ],
-        "q10_blind": 42.0,
+        "q10_blind": 42,
         "q50_blind": 43.12,
         "q90_blind": 44.25,
         "reason_blind": "Own reading of vestnik 134-138 showed a small uptrend (42.73 -> 43.17, +0.06 last step); the dossier adds that gasoil and Brent fell about 4% on 3 Dec and the Friday window swaps roughly cancel, so I centre slightly below 43.17 with the required 4.1-scale width (scale 0.5467).",
@@ -2120,7 +2341,7 @@
          "reference-data",
          "signals"
         ],
-        "q10": 42.0,
+        "q10": 42,
         "q50": 43.2,
         "q90": 44.3,
         "reason": "No forecasts or markets exist; the caps 43.00, 43.11, 43.17 are rising, and all four earlier ranges of ours contained the measured value, so I keep the centre 43.2 with width 2.3 (4.1 x the current scale 0.5467, n=8)."
@@ -2256,7 +2477,7 @@
          "source": "node scripts/refdata/slip.mjs strike-or-protest",
          "hint": {
           "class": "CGT TCL Mode Lourd strike days autumn 2026 that closed metro lines",
-          "rate": 1.0,
+          "rate": 1,
           "n": 2
          }
         }
@@ -2360,7 +2581,7 @@
        "source": "pipeline/reference-data/schedule-slip.json via node scripts/refdata/slip.mjs strike-or-protest (slip 0.036 smoothed, own 0 slipped of 19)",
        "hint": {
         "class": "CGT TCL Mode Lourd metro strike days in autumn 2026 that closed metro lines",
-        "rate": 1.0,
+        "rate": 1,
         "n": 2,
         "source": "Lyon Mag 155075; stephanelarue.com 20 Nov article",
         "note": "hint (n = 2); past Fête des Lumières TCL strike threats with known outcome: 2016 metro disrupted (until 08:00 only), 2018 deal and normal metro — 1 of 2"
@@ -2394,6 +2615,50 @@
        "p_held": 0.824,
        "p_if_held": 0.999,
        "p_if_not_held": 0
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-03T19:09:54Z",
+         "p_blind": 0.83,
+         "p": 0.85,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-03T19:14:54Z",
+         "p": 0.87,
+         "searches": 4,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-06/fr-lyon-6.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-03T19:15:22Z",
+         "p": 0.88,
+         "searches": 8,
+         "sources": 8,
+         "trace": "data/dossiers/2026-12-06/fr-lyon-6.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-03T19:16:35Z",
+         "p": 0.66,
+         "searches": 20,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-06/fr-lyon-6.research.json"
+        }
+       ]
       }
      },
      "probability": 0.84
@@ -2485,7 +2750,7 @@
          "source": "node scripts/refdata/slip.mjs strike-or-protest",
          "hint": {
           "class": "Virgin cabin-crew protected-action threat ending without a deal (Dec 2023)",
-          "rate": 0.0,
+          "rate": 0,
           "n": 1
          }
         }
@@ -2635,6 +2900,50 @@
         "https://travelweekly.com.au/virgin-settles-with-twu-avoids-cabin-crew-strike/"
        ],
        "decisive": false
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-03T19:09:56Z",
+         "p_blind": 0.83,
+         "p": 0.85,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-03T19:10:41Z",
+         "p": 0.86,
+         "searches": 7,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-06/au-virgin-6.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-03T19:10:53Z",
+         "p": 0.88,
+         "searches": 6,
+         "sources": 10,
+         "trace": "data/dossiers/2026-12-06/au-virgin-6.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-03T19:10:52Z",
+         "p": 0.78,
+         "searches": 13,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-06/au-virgin-6.research.json"
+        }
+       ]
       }
      },
      "probability": 0.86
@@ -3021,5 +3330,36 @@
    },
    "why": "No dated step on 5 Dec (see running list)."
   }
- ]
+ ],
+ "external_run": {
+  "at": "2026-12-03T19:18:59Z",
+  "providers": [
+   "openai gpt-6.2-sol",
+   "google gemini-4-argon",
+   "xai grok-4.7"
+  ],
+  "binary_claims": 9,
+  "forecasts": 9,
+  "contested": [
+   "au-virgin-6",
+   "de-greens-brantner-6",
+   "ve-gonzalez-6",
+   "de-cdu-lsa-6",
+   "ua-drones-6",
+   "fr-lyon-6"
+  ],
+  "research": 18,
+  "wording_flags": [
+   {
+    "claim": "gm-barrow-6",
+    "flagged_by": [
+     "openai",
+     "google",
+     "xai"
+    ],
+    "file": "data/dossiers/2026-12-06/gm-barrow-6.wording.json"
+   }
+  ],
+  "failed": []
+ }
 }

@@ -1,0 +1,32 @@
+{
+ "claim": "Sepp Müller is elected chair of the CDU in Saxony-Anhalt at the party's state congress in Zerbst on Saturday 5 December 2026 with at least 60% of the valid votes cast in the chair election (abstentions and invalid ballots not counted).",
+ "runs": [
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-03T19:16:52Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Sepp Müller is elected chair (Landesvorsitzender) of the CDU Sachsen-Anhalt at the 35th Landesparteitag on 5 December 2026 (by 23:59 Europe/Berlin) with at least 60.0% of the votes cast for candidates (excluding abstentions and invalid ballots) in the winning ballot.",
+   "decided_by": "Published vote counts (or reported percentage if counts are unavailable) from CDU Sachsen-Anhalt, MDR, Volksstimme/Mitteldeutsche Zeitung, or dpa."
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-03T19:16:53Z",
+   "ambiguous": true,
+   "scenario": "If no vote counts are published and two listed sources report different percentages on opposite sides of the cutoff—for example, 60.0% and 59.9%—the criterion does not say which source takes precedence.",
+   "yes_requires": "The 35th CDU Sachsen-Anhalt state congress in Zerbst must elect Sepp Müller as state chair on 5 December 2026 by 23:59 Europe/Berlin. In the ballot that elects him, he must receive at least 60.0% of the votes cast for candidates, excluding abstentions and invalid ballots. If the vote takes place in the window but the figures are published later, the claim stays pending until they are available.",
+   "decided_by": "The congress's chair election and the result published by CDU Sachsen-Anhalt, MDR, Volksstimme/Mitteldeutsche Zeitung, or dpa. Published vote counts take precedence over a reported percentage; if only"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-03T19:18:05Z",
+   "ambiguous": true,
+   "scenario": "Listed sources disagree across the cutoff—for example CDU Sachsen-Anhalt publishes counts that compute to 59.7% while MDR publishes different counts or a percentage of 60.2%—and the criterion sets no source precedence, no preliminary-versus-final rule, and no rule for rounding a computed share to one decimal.",
+   "yes_requires": "On 5 Dec 2026 by 23:59 Europe/Berlin, the 35th Landesparteitag of the CDU Sachsen-Anhalt elects Sepp Müller Landesvorsitzender, and in the ballot that elects him his share is at least 60.0%, where share = votes for Müller ÷ (votes for Müller + votes for Artjom Pusch + votes for any other candidate), abstentions and invalid ballots excluded.",
+   "decided_by": "Published figures from CDU Sachsen-Anhalt, MDR, Volksstimme/Mitteldeutsche Zeitung, or dpa: the share is computed from vote counts if any are published, otherwise the reported percentage is used."
+  }
+ ]
+}

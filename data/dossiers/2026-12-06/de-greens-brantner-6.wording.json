@@ -1,0 +1,32 @@
+{
+ "claim": "Franziska Brantner is re-elected co-leader of the German Greens on 5 December 2026 with at least 75% of the valid votes.",
+ "runs": [
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-03T19:16:41Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Franziska Brantner must be declared elected as Bundesvorsitzende at the 52nd federal delegates' conference of Bündnis 90/Die Grünen in a ballot held and completed on 5 December 2026 (Europe/Berlin time), receiving at least 75.00% of the valid votes cast (where valid votes equal yes votes for her plus votes for any other candidate plus no votes plus abstentions).",
+   "decided_by": "The announcement by the congress presidium (via the gruene.de live stream or website) or reporting by dpa, using raw vote counts to recompute the percentage if the announced base differs or if counts "
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-03T19:16:42Z",
+   "ambiguous": true,
+   "scenario": "If voting and counting finish before midnight with Brantner above 75.00%, but the presidium first declares her elected after midnight, one reader could treat that declaration as late reporting of a completed ballot and resolve YES once it is public. Another could read the deadline as applying to the declaration itself and resolve NO.",
+   "yes_requires": "At the 52nd federal delegates’ conference of Bündnis 90/Die Grünen in Berlin, Franziska Brantner must be declared elected Bundesvorsitzende in a ballot held and completed on 5 December 2026 by 23:59 Berlin time. Her yes votes must be at least 75.00% of the sum of her yes votes, votes for other candidates, no votes, and abstentions.",
+   "decided_by": "The congress presidium’s announcement on the official Greens livestream or website, or a dpa report. Announced vote counts control if they conflict with the reported percentage, and the share is recal"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-03T19:18:13Z",
+   "ambiguous": true,
+   "scenario": "The gruene.de live stream announces Brantner elected with counts that are at least 75.00% of valid votes, while the gruene.de website or dpa later gives different counts for the same 5 December ballot that recompute to 74.99% or less; the criterion lists those sources with equal authority and does not say whether the first declaration or the later counts control.",
+   "yes_requires": "At the 52nd Bündnis 90/Die Grünen federal delegates' conference in Berlin, Franziska Brantner is declared elected Bundesvorsitzende in the female co-chair ballot held and completed on 5 December 2026 by 23:59 Europe/Berlin, and her yes votes are at least 75.00% of valid votes in that ballot (yes for her + other candidates + no + abstentions), recomputed from announced counts if the announced share",
+   "decided_by": "The congress presidium announcement on the gruene.de live stream or website, or a dpa report of that ballot; if counts and a percentage conflict, the counts rule."
+  }
+ ]
+}
