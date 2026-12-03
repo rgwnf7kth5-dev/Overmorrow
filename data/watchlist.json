@@ -358,7 +358,13 @@
           "note_cs": "Týdenní přepočet. Druhé čtení skončilo 26. listopadu s téměř 150 pozměňovacími návrhy; třetí čtení je zařazeno od středy 2. prosince, další jednací dny jsou 3.–4. a 15.–18. prosince."
         }
       ],
-      "result": null
+      "result": {
+        "outcome": "yes",
+        "evidence": "https://ct24.ceskatelevize.cz/clanek/ekonomika/snemovna-schvaluje-statni-rozpocet-380140",
+        "note": "The Chamber passed the 2027 state budget bill (print 324) in third reading on 2 Dec 2026 at 22:15, 104 for and 88 against (meeting 37, vote no. 428).",
+        "note_cs": "Sněmovna 2. prosince 2026 ve 22:15 schválila ve třetím čtení státní rozpočet na rok 2027 (tisk 324), 104 poslanců bylo pro a 88 proti (37. schůze, hlasování č. 428).",
+        "resolved_at": "2026-12-03T19:16:59+01:00"
+      }
     },
     {
       "id": "cz-cnb-hike-5-nov",
@@ -2481,6 +2487,57 @@
           "market": null,
           "note": "Weekly re-forecast. No draft or coalition deal on a bank levy since 18 Nov; the refinery tax passed on 27 Nov without any extension to other sectors.",
           "note_cs": "Týdenní přepočet. Od 18. listopadu žádný návrh ani koaliční dohoda o odvodu bank; daň z rafinerií prošla 27. listopadu bez rozšíření na další odvětví."
+        },
+        {
+          "at": "2026-12-03T19:16:59+01:00",
+          "p": 0.19,
+          "combined": 0.186,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.13,
+              "reason": "Prior near zero (no bank-levy bill in 5 Babiš-cabinet years); Schillerová's 'sectoral tax ready before Christmas' lifts it in log-odds, but banks are not named, the coalition has not discussed it, a draft still needs eKLEP consultation and Legislative Council before a cabinet vote, and it could be routed as an MPs' amendment that would not count, so roughly 0.6 (banks) x 0.6 (cabinet bill) x 0.35 (approved by 31 Jan).",
+              "at": "2026-12-03T19:14:51+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.2,
+              "reason": "Schillerová only aims to present a sectoral-tax plan to the coalition before Christmas, with banks unnamed and Babiš talking to the banks (a voluntary deal would not count), so a cabinet-approved bank-specific bill by 31 Jan is possible but needs drafting plus the comment procedure in about eight working weeks around the holidays (Seznam Zprávy, 29 Nov).",
+              "at": "2026-12-03T19:15:10+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.12,
+              "reason": "Schillerová's promise of a sectoral-tax proposal before Christmas, with banks the most-named target, is the best case for yes, but the coalition has not discussed it, no sector is named, and a cabinet-approved bill specifically on banks within eight weeks (holidays, comment procedure, possible MPs' amendment route that would not count) remains unlikely.",
+              "at": "2026-12-03T19:14:32+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.2,
+              "reason": "There is no market, so this rests on a model: Schillerová wants a sectoral-tax proposal 'ready' before Christmas, and banks are the most likely target, but the coalition has not agreed on sectors, Babiš has distanced himself from a bank tax, and the fast route this coalition has used (the refinery tax) is an MPs' amendment, which would not count; formal cabinet approval of a government bill by 31 Jan therefore needs consultation and the Legislative Council to finish over the holidays.",
+              "at": "2026-12-03T19:15:43+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.33,
+              "reason": "Schillerová says a sectoral-tax proposal is due before Christmas under a deal with Babiš and SPD names banks, but sectors are unnamed and the coalition has not discussed it; cabinet approval of a bank-specific levy by 31 Jan is plausible but far from certain.",
+              "at": "2026-12-03T19:16:22+01:00",
+              "rounds": [
+                {
+                  "p": 0.1,
+                  "reason": "before the union of facts"
+                }
+              ]
+            }
+          ],
+          "market": null,
+          "note": "Finance Minister Schillerová said on 29 Nov (CNN Prima, Partie) that she aims to have a sectoral-tax proposal ready before Christmas under a preliminary deal with Babiš, raising 'lower tens of billions'; sectors not named and the coalition has not discussed it (Seznam Zprávy, 29 Nov).",
+          "note_cs": "Ministryně financí Schillerová 29. listopadu (CNN Prima, Partie) uvedla, že chce mít návrh sektorové daně hotový do Vánoc po předběžné dohodě s Babišem a že vynese „nižší desítky miliard“; odvětví nejmenovala a koalice o návrhu nejednala (Seznam Zprávy, 29. 11.)."
         }
       ],
       "result": null
@@ -5998,6 +6055,63 @@
           },
           "note": "Weekly re-forecast. October PCE (25 Nov): 3.8% year on year, core 3.3%, both +0.3% on the month; the October minutes point to a hike; November jobs and CPI are still to come before the 8–9 Dec meeting.",
           "note_cs": "Týdenní přepočet. Říjnový index PCE (25. listopadu): meziročně 3,8 %, jádrový 3,3 %, oba meziměsíčně +0,3 %; zápis z říjnového zasedání ukazuje na zvýšení; před zasedáním 8.–9. prosince ještě vyjdou listopadová data o zaměstnanosti a inflaci."
+        },
+        {
+          "at": "2026-12-03T19:16:59+01:00",
+          "p": 0.91,
+          "combined": 0.907,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.9,
+              "reason": "Moves priced as near-certain a few weeks ahead almost always happen (own record 'central-bank-moves-as-priced' 4/0; the Fed rarely defies >90% pricing), and the October dissents for a hike, the minutes and October PCE at 3.8% back it; the residual is a soft November jobs/CPI print before 8-9 Dec.",
+              "at": "2026-12-03T19:14:51+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.88,
+              "reason": "Futures priced a December hike at about 100% after the October jobs report, October PCE was hot (3.8%, core 3.3%) and the October minutes leaned towards a hike, so only a very weak November jobs report on 4 Dec could derail it (Motley Fool/Webull, 16 Nov; investingLive, 29 Oct).",
+              "at": "2026-12-03T19:15:10+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.88,
+              "reason": "The case against is a weak November jobs or CPI print before the 8-9 Dec meeting, but with PCE at 3.8%, hawkish October minutes and markets fully pricing a hike in mid-November, the Fed rarely defies such pricing.",
+              "at": "2026-12-03T19:14:32+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.97,
+              "reason": "Liquid Polymarket prices a 25 bp hike at 95% plus 3.5% for 50+ bp (about 98.7% for any hike, 1.25% for a hold) for the same 8–9 Dec meeting; capped at 0.97 and only trimmed for the November jobs/CPI data still due.",
+              "at": "2026-12-03T19:15:43+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.85,
+              "reason": "FedWatch priced a December hike at 100% in mid-November, October PCE was hot at 3.8% and the minutes point to a hike, with nothing since indicating a shift.",
+              "at": "2026-12-03T19:16:22+01:00",
+              "rounds": [
+                {
+                  "p": 0.3,
+                  "reason": "before the union of facts"
+                }
+              ]
+            }
+          ],
+          "market": {
+            "source": "polymarket",
+            "kind": "exchange",
+            "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+            "p": 0.987,
+            "read_at": "2026-12-03T19:14:00+01:00"
+          },
+          "note": "Weekly re-forecast. No new Fed communication in the pre-meeting quiet period; November payrolls due on Fri 4 Dec before the 8–9 Dec meeting; Polymarket prices a hike at about 0.99.",
+          "note_cs": "Týdenní přepočet. Fed před zasedáním mlčí; údaje o pracovních místech za listopad vyjdou v pátek 4. prosince, před zasedáním 8.–9. prosince; Polymarket oceňuje zvýšení sazeb asi na 0,99."
         }
       ],
       "result": null
@@ -10935,6 +11049,57 @@
           "market": null,
           "note": "Weekly re-forecast. At the Chamber hearing on 26 Nov the second reading was stated for January; Okamura says the fees should go by summer at the latest; the opposition promises obstruction, and a third reading by 31 Jan looks very unlikely.",
           "note_cs": "Týdenní přepočet. Na slyšení ve Sněmovně 26. listopadu zaznělo, že druhé čtení bude v lednu; Okamura říká, že poplatky by měly skončit nejpozději v létě; opozice slibuje obstrukce a třetí čtení do 31. ledna je velmi nepravděpodobné."
+        },
+        {
+          "at": "2026-12-03T19:16:59+01:00",
+          "p": 0.05,
+          "combined": 0.051,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.04,
+              "reason": "The bill is not on the agenda of meetings 37-39 and its second reading is only expected in January; with the 14-day gap before third reading, promised obstruction and a 60% slip rate for government-bill readings in our record, a third reading by 31 Jan needs everything to go right.",
+              "at": "2026-12-03T19:14:51+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.07,
+              "reason": "The government bill is not on the agenda of meetings 37–39, its second reading is only expected in January and the opposition promises obstruction, so passing the third reading by 31 Jan would need an unusually fast sequence (psp.cz).",
+              "at": "2026-12-03T19:15:10+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.03,
+              "reason": "The government bill is on none of the scheduled Chamber meetings, second reading is only pencilled for January and the opposition promises obstruction, so a third reading by 31 Jan would need an extraordinary fast-track nobody has signalled.",
+              "at": "2026-12-03T19:14:32+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.04,
+              "reason": "There is no market; the bill is not on the agenda of meetings 37–39, its second reading is only expected in January, and with the 14-day gap before a third reading and the opposition promising obstruction, a third-reading vote by 31 Jan is close to impossible.",
+              "at": "2026-12-03T19:15:43+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.1,
+              "reason": "The bill is on no agenda for meetings 37-39 and the second reading is only stated for January amid promised obstruction, so a third reading by 31 Jan is very unlikely.",
+              "at": "2026-12-03T19:16:22+01:00",
+              "rounds": [
+                {
+                  "p": 0.45,
+                  "reason": "before the union of facts"
+                }
+              ]
+            }
+          ],
+          "market": null,
+          "note": "Weekly re-forecast. The bill is on none of the agendas of meetings 37–39 (psp.cz snapshot of 3 Dec); its second reading is expected only in January and the opposition promises obstruction.",
+          "note_cs": "Týdenní přepočet. Návrh není na pořadu 37. až 39. schůze (stav psp.cz ze 3. 12.); druhé čtení se čeká až v lednu a opozice slibuje obstrukce."
         }
       ]
     },
@@ -17590,6 +17755,64 @@
           "note": "PP and Vox confirm contacts but have named no negotiating teams (RTVE, 2 Dec); the new Cortes open on 23 Dec, leaving about five weeks for an investiture vote, with the holidays in between.",
           "note_cs": "Lidová strana a Vox potvrzují kontakty, vyjednávací týmy ale nejmenovaly (RTVE, 2. 12.); nové Cortes se sejdou 23. prosince, na investituru tak zbývá asi pět týdnů včetně svátků.",
           "market_note": "The market prices the next prime minister with no deadline; our question asks for an investiture vote by 31 Jan 2027, so timing is the open part."
+        },
+        {
+          "at": "2026-12-03T19:16:59+01:00",
+          "p": 0.63,
+          "combined": 0.625,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.64,
+              "reason": "PP and Vox together hold a clear majority (about 184-186 of 350) and investitures with a ready majority usually come 1-5 weeks after the Cortes open (2011 one week, 2019 five weeks), and both now say January, but the window after 23 Dec is only about 5.5 weeks across the holidays and Vox's slow, costly regional deals with PP in 2023-2026 and its demand for a programme agreement first leave real risk of a slip into February.",
+              "at": "2026-12-03T19:14:51+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.6,
+              "reason": "PP (134) plus Vox (52) have a clear majority and agreed on 2 Dec to set up a negotiating team aiming for a January investiture, but the Cortes open only on 23 Dec, royal consultations come after Christmas, and Vox's terms on joining the cabinet could push the vote into February (que.es, 1 Dec; El País, 3 Dec).",
+              "at": "2026-12-03T19:15:10+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.58,
+              "reason": "Both leaders expect a January investiture and talks have started, but Vox insists on a programme deal first and has a record of dragging out negotiations, and with the Cortes opening only on 23 Dec, royal consultations and holidays, a slip into February is a real risk.",
+              "at": "2026-12-03T19:14:32+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.7,
+              "reason": "Kalshi has Feijóo as next PM at 98% with no deadline, but the timing is tight: the Cortes open 23 Dec, the holidays follow, and Vox wants a programme deal and cabinet seats first, so an investiture slipping into February is a real risk (regional PP–Vox deals have often dragged), even though both parties say they expect a January vote.",
+              "at": "2026-12-03T19:15:43+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.6,
+              "reason": "PP and Vox have started talks and expect an investiture in January, but Vox's cabinet conditions and the holiday window leave real risk of slipping past 31 Jan or failing.",
+              "at": "2026-12-03T19:16:22+01:00",
+              "rounds": [
+                {
+                  "p": 0.03,
+                  "reason": "before the union of facts"
+                }
+              ]
+            }
+          ],
+          "market": {
+            "source": "kalshi",
+            "kind": "exchange",
+            "url": "https://kalshi.com/markets/kxspanishpm",
+            "p": 0.98,
+            "read_at": "2026-12-03T19:14:00+01:00"
+          },
+          "note": "Feijóo and Abascal met on 2 Dec and in identical statements agreed to set up a small negotiating team and said they expect the investiture vote in January; Vox wants a programme first, PP wants Vox in the cabinet (El País, 3 Dec).",
+          "note_cs": "Feijóo a Abascal se 2. prosince sešli a ve shodných prohlášeních se dohodli na malém vyjednávacím týmu; investituru očekávají v lednu. Vox chce nejprve program, Lidová strana chce Vox ve vládě (El País, 3. 12.).",
+          "market_note": "Kalshi prices Feijóo as the next prime minister with no deadline; our question asks for an investiture vote won by 31 January, with the Cortes opening on 23 December and the holidays in between."
         }
       ]
     },
@@ -17965,6 +18188,64 @@
           "note": "The Student List filed Radomir Saičić's candidacy with more than 62,000 signatures on 1 Dec; the Socialists nominated Dačić and Vučić's SNS has not yet named its candidate; registration closes 6 Dec (B92). The forecasters disagree widely on the same facts; the evidence is mixed.",
           "note_cs": "Studentská kandidátka 1. prosince podala kandidaturu Radomira Saičiće s více než 62 000 podpisy; socialisté nominovali Dačiće a Vučićova SNS kandidáta zatím nevybrala; registrace končí 6. prosince (B92). Prognostici se na stejných faktech výrazně rozcházejí; podklady jsou smíšené.",
           "market_note": "The market prices the eventual winner with no deadline and does not settle on our date; the forecasters (0.30–0.87) disagree on how much the Student List's poll lead survives a two-round race against an SNS-backed candidate not yet named."
+        },
+        {
+          "at": "2026-12-03T19:16:59+01:00",
+          "p": 0.84,
+          "combined": 0.842,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.87,
+              "reason": "The final-poll leader wins about 83% of the time (poll-error.json, own record 14/20); Saičić leads the NSPM poll clearly and Vučić proposes that SNS boycott the 27 Dec vote, which removes the main rival; a runoff around 10 Jan still fits before 24 Jan, and the residual risk is a 13 Dec SNS reversal, a consolidated rival or delays in the RIK declaration.",
+              "at": "2026-12-03T19:14:51+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.9,
+              "reason": "Vučić proposes that SNS sit out the 27 Dec election and tell its voters to stay home, NSPM shows Saičić well ahead, and even a run-off around 10 Jan would fall before the 24 Jan deadline (N1, 3 Dec).",
+              "at": "2026-12-03T19:15:10+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.64,
+              "reason": "Saičić leads the polls and an SNS boycott would make a first-round win on 27 Dec likely with a runoff still inside the window, but Vučić could reverse by 13 Dec or back Dačić, and an SNS-influenced electoral commission, repeat votes or challenges could deny or delay a declared result past 24 Jan.",
+              "at": "2026-12-03T19:14:32+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.93,
+              "reason": "Polymarket has Saičić at 96.5% to win; with the SNS likely staying home on 27 Dec and NSPM showing a large lead, he could win in the first round or in a runoff around 10 Jan, both before 24 Jan, so the only small extra risk is timing or certification.",
+              "at": "2026-12-03T19:15:43+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.75,
+              "reason": "Student List candidate Saičić leads polls clearly, SNS plans to boycott the 27 Dec vote, and even a runoff would fall before 24 Jan; risks are turnout failure or other disruption.",
+              "at": "2026-12-03T19:16:22+01:00",
+              "rounds": [
+                {
+                  "p": 0.04,
+                  "reason": "before the union of facts"
+                }
+              ]
+            }
+          ],
+          "market": {
+            "source": "polymarket",
+            "kind": "exchange",
+            "url": "https://polymarket.com/event/next-serbia-presidential-election-winner-20260629192336823",
+            "p": 0.965,
+            "read_at": "2026-12-03T19:14:00+01:00"
+          },
+          "note": "On 3 Dec Vučić told the SNS Main Board it makes 'no sense' for SNS to run in the 27 Dec presidential election and will propose at the 13 Dec assembly that the party back no candidate; an NSPM poll reported by N1 puts the Student List's Saičić clearly ahead. Spread 64–93 points: same facts, genuine disagreement on whether SNS reverses course and on timing of a runoff.",
+          "note_cs": "Vučić 3. prosince na hlavním výboru SNS řekl, že nemá smysl, aby strana šla do prezidentských voleb 27. prosince, a na sněmu 13. prosince navrhne nepodpořit žádného kandidáta; průzkum NSPM podle N1 vidí kandidáta Studentské listiny Saičiće jasně vpředu. Rozptyl 64–93: stejná fakta, skutečný rozdíl v úsudku o obratu SNS a termínu druhého kola.",
+          "market_note": "The market asks who wins the next presidential election, with no 24 January deadline; our figure prices the risk of an SNS reversal and of a declared result after 24 January."
         }
       ]
     },
