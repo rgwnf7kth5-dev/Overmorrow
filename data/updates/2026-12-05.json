@@ -1,0 +1,180 @@
+{
+ "edition": "2026-12-05",
+ "frozen_at": "2026-12-03T12:26:00+01:00",
+ "revisions": [],
+ "checks": [
+  {
+   "claim": "osce-chair-4",
+   "at": "2026-12-03T12:25:00+01:00",
+   "agents": [
+    {
+     "role": "base-rate",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-03T12:22:40+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.39,
+     "reason_blind": "Wider class: MCs 2014-2025 adopting a chair decision 0.67 (n=12), moved the full 1 logit toward the contested-chair class (1/3) to about 0.43; Turkey blocking Cyprus and a six-way field make a package harder, the 1 January deadline and Austria offering to step in keep a stopgap plausible. Cassis's day-one 'no consensus yet' comes before half the window is used: likelihood ratio 0.85, giving 0.39.",
+     "at": "2026-12-03T12:22:45+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.39,
+     "reason": "No case record or earlier figures of ours and no market, so the signals add nothing; slightly under the morning 44% on the weak day-one fact and the Turkey/Cyprus block.",
+     "p_held": 0.99,
+     "p_if_held": 0.39,
+     "base_rate": {
+      "class": "OSCE Ministerial Councils 2014-2025 adopting any chairmanship decision",
+      "rate": 0.67,
+      "n": 12,
+      "hint": {
+       "class": "MCs with a contested chair pending (2022, 2023, 2025)",
+       "rate": 0.33,
+       "n": 3
+      }
+     }
+    },
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-03T12:23:10+01:00",
+     "inputs_blind": [
+      "own-research",
+      "overnight-facts"
+     ],
+     "p_blind": 0.4,
+     "searches": 5,
+     "reason_blind": "No deal at midday on day one (Cassis: no consensus so far); deadline pressure, four willing candidates and a broad majority for the three-year package push up; Cyprus and Georgia have not withdrawn, Turkey blocks Cyprus, the EU opposes Georgia, the earlier trio collapsed on 19 Nov when Kazakhstan withdrew, and formal adoption could slip to a Permanent Council. Day-one silence at LR 0.9.",
+     "at": "2026-12-03T12:23:20+01:00",
+     "inputs": [
+      "own-research",
+      "overnight-facts",
+      "dossier",
+      "signals"
+     ],
+     "p": 0.42,
+     "reason": "Dossier base rate (8 of 12; 0 of 2 with a contested chair, 1 of 1 with next year's chair open) supports the blind figure; no case record, no market. New facts add little; under UPDATE 2a.1 the no-consensus statement is not material this early.",
+     "sources": [
+      "https://www.bluewin.ch/en/news/efforts-to-identify-a-candidate-for-the-2027-osce-chairmanship-still-stalled-due-to-a-lack-of-consensus-li.3697108",
+      "https://particle.news/story/osce-ministers-meet-in-lugano-as-deep-eastwest-divisions-threaten-consensus",
+      "https://wisevoter.com/world/2026/12/03/osce-states-struggle-2027-chairmanship-deal",
+      "https://nexa.news/osce-ministerial-conference-in-lugano-focuses-on-future-leadership-and-regional-security",
+      "https://www.derstandard.at/story/3000000350095/chaotischer-showdown-t"
+     ]
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-03T12:22:50+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.36,
+     "reason_blind": "For YES: hard 1 January deadline, 2023 Skopje precedent, low-objection fallbacks (Austria, Norway), decisions come in the day-two closing plenary. For NO: open for over a year, six candidates multiply vetoes, Cyprus and Georgia reaffirmed, both contested-chair MCs (2022, 2025) adopted nothing, the 2023 deal was known days before, and a later Permanent Council adoption resolves NO. Day-one silence at LR about 0.9.",
+     "at": "2026-12-03T12:22:55+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.36,
+     "reason": "Signals add nothing (no market, no earlier figures). About 0.45 for political consensus in Lugano times about 0.8 that it is adopted as an MC decision by the closing plenary.",
+     "p_held": 0.99,
+     "p_if_held": 0.36
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-03T12:23:30+01:00",
+     "inputs": [
+      "signals",
+      "dossier",
+      "overnight-facts"
+     ],
+     "p": 0.43,
+     "reason": "No market (markets.mjs search found none); anchored on the dossier base rate behind the morning 44%. Cassis's statement and the Turkish block on Cyprus were largely priced in; Austria as a stopgap and the agreed budget are slight positives. Net minus one point.",
+     "market_note": null
+    },
+    {
+     "role": "outsider",
+     "model": "claude-sonnet-5-5",
+     "at_blind": "2026-12-03T12:22:48+01:00",
+     "inputs_blind": [
+      "own-research",
+      "reference-data"
+     ],
+     "p_blind": 0.35,
+     "searches": 3,
+     "reason_blind": "No agreement on the 2027 chair after the 19 Nov special session; the Swiss three-year package has a broad majority but not consensus; Cyprus/Turkey, Armenia/Azerbaijan and Russia's veto make consensus hard; 2022 ended with no decision, 2023 settled at the last minute.",
+     "at": "2026-12-03T12:22:52+01:00",
+     "inputs": [
+      "own-research",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.35,
+     "reason": "Signals hold no market and no earlier figures; blind estimate stands.",
+     "sources": [
+      "https://www.bluewin.ch/en/news/switzerland-proposes-a-three-year-package-for-future-osce-chairs-li.3679999",
+      "https://www.admin.ch/en/newnsb/r115SfZQ06Kt"
+     ]
+    }
+   ],
+   "combined": 0.3895,
+   "calibrated": 0.4046,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "base-rate": 1,
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1,
+     "outsider": 1
+    },
+    "platt": {
+     "a": 0.2242,
+     "b": 1.3587
+    },
+    "version": "2026-12-03"
+   },
+   "published": 0.44,
+   "morning": 0.44,
+   "decomposition": {
+    "morning": {
+     "p_held": 0.99,
+     "p_if_held": 0.444
+    },
+    "afternoon": {
+     "p_held": 0.99,
+     "p_if_held": 0.409
+    },
+    "moved": "p_if_held"
+   },
+   "market": null,
+   "note": "Below the display threshold (morning 0.444 calibrated, afternoon 0.4046). New facts: Cassis's statement at the opening that there is no consensus yet among six candidates, the reported Turkish block on Cyprus and Austria's readiness to step in. About 7 of 43 hours of the window had passed, so under UPDATE 2a.1 the absence of a deal is weak evidence (forecasters used likelihood ratios 0.85-0.9). No market. No revision, so no red team."
+  }
+ ],
+ "factcheck": {
+  "flags": 1,
+  "checked": 1,
+  "wrong": 1,
+  "right": 0,
+  "open": 0
+ },
+ "meta": {
+  "unreachable": [
+   "archysport.com (HTTP 403)"
+  ],
+  "not_revised": "osce-chair-4: recomputed (calibrated 0.4046), below the display threshold. in-rbi: Bloomberg survey 31 of 40 for 25 bp and 9 for 50, Informist 14 of 16 for 25 (BusinessToday, 3 Dec 11:53 IST) match the morning dossier; not material. cz-chamber: Thursday extraordinary sitting on 16 EU-law bills, nothing on Friday's slot or print 213. br-stf, gulf-shipping, us-jobs, ca-jobs, ez-retail, cz-cpi, cz-wages, eu-justice: nothing new found since the freeze.",
+  "factcheck_notes": "us-jobs: the Fed statement of 28 October said inflation 'remains elevated', not that it continued to rise: wrong, correction in data/corrections/2026-12-05.json. Not a premise of the payrolls forecast."
+ }
+}
