@@ -371,5 +371,25 @@
   "nonevent": {
     "_note": "Publisher's decision, 16 November 2026: the allowance of three 'did not happen' stories was used as a daily quota (3 in most editions from No. 22), filled with 'X did not restate Y' reports. From edition `from` a story may report a non-event only if it names in `awaited` what had been announced or scheduled for that day and where (source); at most negative_stories_max (1) per edition. A claim that someone merely repeats a known position may not lead a story. A running story with nothing reportable that day goes to the diary, not into a story.",
     "from": 28
+  },
+  "geography": {
+    "_note": "Publisher's decision, 4 December 2026: the paper had too many minor world stories (an election in Gambia, routine data from Canada or Turkey, repeated UKMTO incidents in the Gulf). From edition `from` the paper leads with Europe: the Czech Republic and the EU first, other European countries next; the rest of the world only for first-rank news (world_bar). Stories about incidents involving merchant ships in the Gulf, the Strait of Hormuz or the Red Sea are not written at all (like the nightly air attacks in Ukraine, decision of 25 November 2026).",
+    "from": 46,
+    "world_max": 4,
+    "home_share_min": 0.65,
+    "eu_institutions_max": 5,
+    "world_bar": "A world story runs only if it is first-rank news: it leads or sits in the top three of at least two of Reuters World, AP, BBC and FT on the evening of E, or it decides something that directly affects Europe (a US Fed or White House decision, US–China trade, a war or ceasefire, a major global company). Elections and party contests outside Europe only in G20 countries or when they change a war. Routine data releases outside the US, China and the euro area do not qualify.",
+    "excluded_subjects": [
+      {
+        "id": "gulf-shipping",
+        "why": "Publisher's decision, 4 December 2026: no stories about attacks on or incidents with ships in the Gulf, the Strait of Hormuz or the Red Sea (UKMTO reports).",
+        "pattern": "UKMTO|(Gulf|Hormuz|Red Sea|Oman|záliv|Hormuzsk|Rud[éého]+ moř|Ománsk).{0,80}(ship|vessel|tanker|merchant|lo[ďdě]|plavid|tankér|námořn)|(ship|vessel|tanker|merchant|lo[ďdě]|plavid|tankér|námořn).{0,80}(Gulf|Hormuz|Red Sea|Oman|záliv|Hormuzsk|Rud[éého]+ moř|Ománsk)"
+      },
+      {
+        "id": "nightly-attacks",
+        "why": "Publisher's decision, 25 November 2026: no stories on the nightly Russian drone and missile attacks on Ukraine.",
+        "pattern": "(drone|missile|dron|raket).{0,60}(overnight|nightly|night|noc|v noci)|(overnight|nightly|v noci).{0,60}(drone|missile|dron|raket)"
+      }
+    ]
   }
 }

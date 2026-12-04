@@ -567,6 +567,18 @@ for (const ed of editions) {
     for (const st of ed.stories || []) if (!['cz', 'europe', 'world'].includes(st.scope)) err(`${w} story ${st.id}`, 'scope must be cz, europe or world');
     const cz = (ed.stories || []).filter((st) => st.scope === 'cz');
     if (cz.length < cfg.cz_stories_min && !(ver >= 3 && nonEmpty(ed.meta?.cz_shortfall))) err(w, `${cz.length} Czech stories; the Czech edition needs at least ${cfg.cz_stories_min}`);
+    const GEO = cfg.geography || {};
+    if (ed.number >= (GEO.from ?? Infinity)) {
+      const all = ed.stories || [];
+      const world = all.filter((st) => st.scope === 'world').length;
+      if (world > (GEO.world_max ?? 4)) err(w, `${world} world stories; at most ${GEO.world_max} (publisher's decision, 4 December 2026: Europe first, the rest of the world only for first-rank news)`);
+      const home = all.length - world;
+      if (all.length && home / all.length < (GEO.home_share_min ?? 0.65)) err(w, `${home} of ${all.length} stories are Czech or European; at least ${Math.round((GEO.home_share_min ?? 0.65) * 100)}% must be`);
+      for (const st of all) {
+        const text = [st.kicker, st.headline, st.cs?.headline, ...(st.claims || []).map((c) => c.text)].filter(Boolean).join(' | ');
+        for (const x of GEO.excluded_subjects || []) if (new RegExp(x.pattern, 'i').test(text)) err(`${w} story ${st.id}`, `excluded subject ${x.id} in its headline or a claim: drop the story, or the claim if the story stands without it. ${x.why}`);
+      }
+    }
     if (!(ed.meta?.candidates >= cfg.candidate_pool_min)) err(w, `meta.candidates must record a pool of at least ${cfg.candidate_pool_min}`);
     const lay = ed.cs?.layout;
     if (!lay) err(w, 'cs.layout missing: the Czech edition has its own front page and sections (Domov first)');
