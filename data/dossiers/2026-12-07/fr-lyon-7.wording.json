@@ -1,0 +1,32 @@
+{
+ "claim": "On Sunday 6 December 2026, the second day of the Fête des Lumières, the Keolis bus strike leaves at least 10 TCL bus lines not running at all.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-04T19:24:37Z",
+   "ambiguous": true,
+   "scenario": "A named outlet lists 10 all-day cancellations, but a later TCL update for the same Sunday lists only eight and says the other two lines will run. One reader could resolve YES because a qualifying outlet reported 10; another could resolve NO because the updated official notice lists fewer than 10. The criterion does not say how to handle conflicting or superseded reports.",
+   "yes_requires": "TCL traffic information or a report from one of the named outlets must state that the strike causes at least 10 distinct TCL bus, Chronobus, trolleybus or trambus lines that normally run on Sundays to have no service at all on 6 December 2026, from 00:00:00 to 23:59:59 Europe/Paris. Pleine Lune night lines and metro C relay buses do not count, nor do lines with reduced frequency, partial hours or ",
+   "decided_by": "TCL traffic information for Sunday 6 December 2026 or reporting by Le Progrès, Lyon Mag, Lyon Capitale, France 3 Auvergne-Rhône-Alpes or actu.fr Lyon. A missing report leaves the claim pending, not NO"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-04T19:24:46Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "At least 10 distinct TCL bus, Chronobus, trolleybus, or trambus lines (excluding Pleine Lune night lines, metro C relay buses, and lines that normally do not operate on Sundays) must be reported as not running at all for the entire service day of Sunday, 6 December 2026 (00:00:00–23:59:59 Europe/Paris) due to the strike.",
+   "decided_by": "TCL traffic information or a report from Le Progrès, Lyon Mag, Lyon Capitale, France 3 Auvergne-Rhône-Alpes, or actu.fr Lyon."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-04T19:25:30Z",
+   "ambiguous": true,
+   "scenario": "TCL lists 8 lines as not running all day because of the strike and others as reduced or shortened, while Le Progrès reports 12 lines as non desservies due to the grève without saying this covers the entire 00:00–23:59 day. One reader treats any named report’s count of 12 as YES; the other applies the NO clause to TCL’s all-day list of 8 and refuses to count lines not explicitly cancelled for the whole service day.",
+   "yes_requires": "TCL traffic information for Sun 6 Dec 2026, or a report by Le Progrès, Lyon Mag, Lyon Capitale, France 3 Auvergne-Rhône-Alpes, or actu.fr Lyon, must state that because of the strike at least 10 distinct countable TCL bus, Chronobus, trolleybus, or trambus lines do not run at all from 00:00:00 to 23:59:59 Europe/Paris on 6 Dec 2026. Reduced frequency, partial hours, shortened routes, Pleine Lune li",
+   "decided_by": "Statements in TCL traffic information or in a report by one of the named outlets; no single source or adjudicator is designated if those statements conflict."
+  }
+ ]
+}

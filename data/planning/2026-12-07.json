@@ -372,9 +372,9 @@
                   "detail": "two-party PROTI lead +5 pp averaged over Ninamedia (16-18 Nov) and Mediana (16-19 Nov); leadabove 5 8 0 = 0.734; x0.95 for quorum risk"
                 },
                 "poll_model": {
-                  "lead": 5.0,
-                  "sd": 8.0,
-                  "threshold": 0.0,
+                  "lead": 5,
+                  "sd": 8,
+                  "threshold": 0,
                   "p": 0.734,
                   "source": "Ninamedia/Dnevnik 16-18 Nov (ZA 36.8, PROTI 48.3) and Mediana/POP TV 16-19 Nov (ZA 39, PROTI 36.8-38.6), two-party shares; sd widened above 3.5 for poll disagreement and past PROTI understatement"
                 },
@@ -470,11 +470,55 @@
               "note": "referendum: the act falls only with a majority against and at least a fifth of registered voters against"
             },
             "poll_model": {
-              "lead": 5.0,
-              "sd": 8.0,
-              "threshold": 0.0,
+              "lead": 5,
+              "sd": 8,
+              "threshold": 0,
               "p": 0.734,
               "source": "Ninamedia/Dnevnik 16-18 Nov (ZA 36.8, PROTI 48.3) and Mediana/POP TV 16-19 Nov (ZA 39, PROTI 36.8-38.6), two-party shares; sd widened above 3.5 for poll disagreement and past PROTI understatement"
+            },
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-04T19:09:53Z",
+                  "p_blind": 0.62,
+                  "p": 0.71,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ],
+              "research": [
+                {
+                  "provider": "openai",
+                  "model": "gpt-6.2-sol",
+                  "at": "2026-12-04T19:19:17Z",
+                  "p": 0.87,
+                  "searches": 7,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-07/si-ziurs-7.research.json"
+                },
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-04T19:20:14Z",
+                  "p": 0.58,
+                  "searches": 10,
+                  "sources": 19,
+                  "trace": "data/dossiers/2026-12-07/si-ziurs-7.research.json"
+                },
+                {
+                  "provider": "xai",
+                  "model": "grok-4.7",
+                  "at": "2026-12-04T19:21:16Z",
+                  "p": 0.46,
+                  "searches": 14,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-07/si-ziurs-7.research.json"
+                }
+              ]
             }
           },
           "p": 0.75
@@ -637,7 +681,7 @@
                 "poll_model": {
                   "lead": 41.3,
                   "sd": 4.5,
-                  "threshold": 39.0,
+                  "threshold": 39,
                   "p": 0.695,
                   "source": "CTP vote share (undecided distributed): Demo Ajans 28 Oct-2 Nov 37.14, Gezici 12-17 Nov 38.8, METRON (CTP) 31 Oct-19 Nov 43.9, adjusted up ~2 pp for 2022/2025 poll misses; threshold from own uniform-swing D'Hondt sweep (CTP 38% -> 25 seats, 37% -> 21 with UBP 37-38; small parties near 5%) and the dossier's 24-25 seats at 37-39%, set at 39 for district unevenness. This is vote share vs seat threshold, not the CTP-UBP lead."
                 },
@@ -667,7 +711,7 @@
                 "p_if_held": 0.55,
                 "poll_model": {
                   "kind": "vote share",
-                  "mean": 40.0,
+                  "mean": 40,
                   "sd": 4.5,
                   "threshold": 38.5
                 },
@@ -745,7 +789,7 @@
             "poll_model": {
               "lead": 41.3,
               "sd": 4.5,
-              "threshold": 39.0,
+              "threshold": 39,
               "p": 0.695,
               "source": "CTP vote share (undecided distributed): Demo Ajans 28 Oct-2 Nov 37.14, Gezici 12-17 Nov 38.8, METRON (CTP) 31 Oct-19 Nov 43.9, adjusted up ~2 pp for 2022/2025 poll misses; threshold from own uniform-swing D'Hondt sweep (CTP 38% -> 25 seats, 37% -> 21 with UBP 37-38; small parties near 5%) and the dossier's 24-25 seats at 37-39%, set at 39 for district unevenness. This is vote share vs seat threshold, not the CTP-UBP lead."
             },
@@ -763,7 +807,51 @@
                 "https://www.kibrispostasi.com/c140-DAILY_NEWS/n621854-ysk-explains-how-parliamentary-seats-are-allocated-in-four-steps"
               ]
             },
-            "rounds_note": "Round one forecast cy-ctp-majority-7 (26+) as the main claim (team 0.27–0.45); round two cy-ctp-first-7 (most seats, team 0.79–0.87, calibrated 0.91); the main claim was then set at 24 seats so that the edition keeps at most two main claims at 90% or more (EDITOR step 2)."
+            "rounds_note": "Round one forecast cy-ctp-majority-7 (26+) as the main claim (team 0.27–0.45); round two cy-ctp-first-7 (most seats, team 0.79–0.87, calibrated 0.91); the main claim was then set at 24 seats so that the edition keeps at most two main claims at 90% or more (EDITOR step 2).",
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-04T19:09:52Z",
+                  "p_blind": 0.68,
+                  "p": 0.65,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ],
+              "research": [
+                {
+                  "provider": "openai",
+                  "model": "gpt-6.2-sol",
+                  "at": "2026-12-04T19:16:04Z",
+                  "p": 0.28,
+                  "searches": 6,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-07/cy-ctp-24-7.research.json"
+                },
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-04T19:16:58Z",
+                  "p": 0.58,
+                  "searches": 6,
+                  "sources": 14,
+                  "trace": "data/dossiers/2026-12-07/cy-ctp-24-7.research.json"
+                },
+                {
+                  "provider": "xai",
+                  "model": "grok-4.7",
+                  "at": "2026-12-04T19:18:36Z",
+                  "p": 0.4,
+                  "searches": 13,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-07/cy-ctp-24-7.research.json"
+                }
+              ]
+            }
           },
           "p": 0.7
         },
@@ -960,6 +1048,21 @@
               "threshold": 0.7,
               "p": 0.809,
               "source": "Demo Ajans 28 Oct-2 Nov (37.14/32.79), Gezici 12-17 Nov (38.8/36.4), METRON (CTP) 31 Oct-19 Nov (43.9/~30.9); independents weighted higher, nudged up for 2022 and 2025 CTP underestimation; sd above 3.5 for small-sample TRNC polling and past misses"
+            },
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-04T19:09:45Z",
+                  "p_blind": 0.85,
+                  "p": 0.86,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ]
             }
           },
           "p": 0.86
@@ -1000,10 +1103,10 @@
                 ],
                 "reason_blind": "Among TRNC cases where the largest party reached 24+, 26+ followed in 2/6; CTP expected around 40% (poll average plus historic CTP underrating) sits near the 25-26 seat line, so slightly under even; implied unconditional ~0.30 vs wider class 0.20.",
                 "p_if_blind": 0.45,
-                "p_if_not_blind": 0.0,
+                "p_if_not_blind": 0,
                 "at": "2026-12-04T19:53:03+01:00",
                 "p_if": 0.45,
-                "p_if_not": 0.0,
+                "p_if_not": 0,
                 "reason": "Among TRNC cases where the largest party reached 24+, 26+ followed in 2/6; CTP's expected ~40% sits near the 25-26 seat line. Signals have no majority or seat market; unchanged, implied unconditional ~0.30.",
                 "inputs": [
                   "dossier",
@@ -1060,7 +1163,7 @@
                 "blind": "none (the anchor works from the signals)",
                 "at": "2026-12-04T19:51:23+01:00",
                 "p_if": 0.56,
-                "p_if_not": 0.0,
+                "p_if_not": 0,
                 "reason": "Same share model: P(26+) = leadabove 41.3 4.5 42.5 = 0.395; divided by P(24+) 0.71 gives 0.56. Only two single-party majorities in ten elections and CTP's best is 24 seats keep it near even rather than higher.",
                 "inputs": [
                   "signals",
@@ -1143,6 +1246,21 @@
             "election": {
               "kind": "other",
               "level": "national"
+            },
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-04T19:09:49Z",
+                  "p_blind": 0.45,
+                  "p": 0.55,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ]
             }
           },
           "p": 0.31
@@ -1235,7 +1353,7 @@
                   "source": "pipeline/reference-data/schedule-slip.json via slip.mjs summit-or-visit (0/49 slipped)",
                   "hint": {
                     "class": "headline foreign Atreju guests appearing as announced 2023-2024",
-                    "rate": 1.0,
+                    "rate": 1,
                     "n": 5
                   }
                 },
@@ -1353,7 +1471,7 @@
               "source": "pipeline/reference-data/schedule-slip.json via slip.mjs summit-or-visit (0/49 slipped)",
               "hint": {
                 "class": "headline foreign Atreju guests appearing as announced 2023-2024",
-                "rate": 1.0,
+                "rate": 1,
                 "n": 5
               }
             },
@@ -1374,6 +1492,21 @@
               "p_held": 0.961,
               "p_if_held": 0.957,
               "p_if_not_held": 0
+            },
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-04T19:09:48Z",
+                  "p_blind": 0.89,
+                  "p": 0.9,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ]
             }
           },
           "p": 0.92
@@ -1467,7 +1600,7 @@
                   "source": "dossier Base rate (Wikipedia election articles)",
                   "hint": {
                     "class": "Serbian presidential elections 2008-2022",
-                    "rate": 1.0,
+                    "rate": 1,
                     "n": 4
                   }
                 },
@@ -1631,7 +1764,7 @@
               "source": "dossier Base rate (Wikipedia election articles)",
               "hint": {
                 "class": "Serbian presidential elections 2008-2022",
-                "rate": 1.0,
+                "rate": 1,
                 "n": 4
               }
             },
@@ -1668,6 +1801,50 @@
                 "https://www.rik.parlament.gov.rs/",
                 "https://www.masina.rs/ko-se-kandiduje-za-predsednika-srbije/",
                 "https://nova.rs/vesti/politika/i-ivica-dacic-krenuo-u-prikupljanje-potpisa-za-predsednicku-kandidaturu/"
+              ]
+            },
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-04T19:09:52Z",
+                  "p_blind": 0.72,
+                  "p": 0.72,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ],
+              "research": [
+                {
+                  "provider": "openai",
+                  "model": "gpt-6.2-sol",
+                  "at": "2026-12-04T19:11:46Z",
+                  "p": 0.68,
+                  "searches": 5,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-07/rs-candidates-7.research.json"
+                },
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-04T19:13:29Z",
+                  "p": 0.75,
+                  "searches": 21,
+                  "sources": 18,
+                  "trace": "data/dossiers/2026-12-07/rs-candidates-7.research.json"
+                },
+                {
+                  "provider": "xai",
+                  "model": "grok-4.7",
+                  "at": "2026-12-04T19:13:42Z",
+                  "p": 0.4,
+                  "searches": 16,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-07/rs-candidates-7.research.json"
+                }
               ]
             }
           },
@@ -1771,7 +1948,7 @@
                   "source": "dossier Base rate",
                   "hint": {
                     "class": "Herzog extension requests",
-                    "rate": 1.0,
+                    "rate": 1,
                     "n": 1
                   }
                 },
@@ -1861,7 +2038,7 @@
                   "kind": "base-rate",
                   "detail": "n=13 ext 7/13 = 0.54; Herzog decided the day after the request in 2022"
                 },
-                "p_held": 1.0,
+                "p_held": 1,
                 "p_if_held": 0.55,
                 "rounds": [
                   {
@@ -1935,7 +2112,7 @@
               "source": "dossier Base rate",
               "hint": {
                 "class": "Herzog extension requests",
-                "rate": 1.0,
+                "rate": 1,
                 "n": 1
               }
             },
@@ -1973,6 +2150,50 @@
             "disagreement": {
               "cause": "genuine",
               "note": "Round one spread up to 0.34 on gov, partly inputs (the outsider lacked the dossier); after the union of facts round two still spans 0.20–0.40 on gov and 0.42–0.59 on ext: whether Eisenkot notifies a minority government by Sunday or takes more time is genuinely open."
+            },
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-04T19:10:27Z",
+                  "p_blind": 0.44,
+                  "p": 0.48,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ],
+              "research": [
+                {
+                  "provider": "openai",
+                  "model": "gpt-6.2-sol",
+                  "at": "2026-12-04T19:14:40Z",
+                  "p": 0.6,
+                  "searches": 7,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-07/il-eisenkot-ext-7.research.json"
+                },
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-04T19:15:48Z",
+                  "p": 0.25,
+                  "searches": 4,
+                  "sources": 10,
+                  "trace": "data/dossiers/2026-12-07/il-eisenkot-ext-7.research.json"
+                },
+                {
+                  "provider": "xai",
+                  "model": "grok-4.7",
+                  "at": "2026-12-04T19:17:00Z",
+                  "p": 0.35,
+                  "searches": 14,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-07/il-eisenkot-ext-7.research.json"
+                }
+              ]
             }
           },
           "p": 0.59
@@ -2118,7 +2339,7 @@
                   "kind": "base-rate",
                   "detail": "Basic Law designates 2003-2022 n=13: gov 0.23, ext 0.54, other 0.23; every request granted (7/7)"
                 },
-                "p_held": 1.0,
+                "p_held": 1,
                 "p_if_held": 0.32,
                 "rounds": [
                   {
@@ -2226,6 +2447,50 @@
             "disagreement": {
               "cause": "genuine",
               "note": "Round one spread up to 0.34 on gov, partly inputs (the outsider lacked the dossier); after the union of facts round two still spans 0.20–0.40 on gov and 0.42–0.59 on ext: whether Eisenkot notifies a minority government by Sunday or takes more time is genuinely open."
+            },
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-04T19:10:34Z",
+                  "p_blind": 0.43,
+                  "p": 0.42,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ],
+              "research": [
+                {
+                  "provider": "openai",
+                  "model": "gpt-6.2-sol",
+                  "at": "2026-12-04T19:12:49Z",
+                  "p": 0.37,
+                  "searches": 5,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-07/il-eisenkot-gov-7.research.json"
+                },
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-04T19:14:20Z",
+                  "p": 0.54,
+                  "searches": 6,
+                  "sources": 6,
+                  "trace": "data/dossiers/2026-12-07/il-eisenkot-gov-7.research.json"
+                },
+                {
+                  "provider": "xai",
+                  "model": "grok-4.7",
+                  "at": "2026-12-04T19:15:15Z",
+                  "p": 0.36,
+                  "searches": 14,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-07/il-eisenkot-gov-7.research.json"
+                }
+              ]
             }
           },
           "p": 0.29
@@ -2371,7 +2636,7 @@
                   "kind": "base-rate",
                   "detail": "n=13 other 3/13 = 0.23, lowered"
                 },
-                "p_held": 1.0,
+                "p_held": 1,
                 "p_if_held": 0.13,
                 "rounds": [
                   {
@@ -2479,6 +2744,21 @@
             "disagreement": {
               "cause": "genuine",
               "note": "Round one spread up to 0.34 on gov, partly inputs (the outsider lacked the dossier); after the union of facts round two still spans 0.20–0.40 on gov and 0.42–0.59 on ext: whether Eisenkot notifies a minority government by Sunday or takes more time is genuinely open."
+            },
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-04T19:10:37Z",
+                  "p_blind": 0.09,
+                  "p": 0.1,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ]
             }
           },
           "p": 0.13
@@ -2572,7 +2852,7 @@
                   "source": "pipeline/reference-data/schedule-slip.json via slip.mjs other-scheduled (12/146 slipped)",
                   "hint": {
                     "class": "US market-wide cutovers with SEC-fixed date confirmed in final week",
-                    "rate": 1.0,
+                    "rate": 1,
                     "n": 5
                   }
                 },
@@ -2656,7 +2936,7 @@
                   "signals"
                 ],
                 "p_held": 0.96,
-                "p_if_held": 1.0
+                "p_if_held": 1
               }
             ],
             "combined": 0.93,
@@ -2690,7 +2970,7 @@
               "source": "pipeline/reference-data/schedule-slip.json via slip.mjs other-scheduled (12/146 slipped)",
               "hint": {
                 "class": "US market-wide cutovers with SEC-fixed date confirmed in final week",
-                "rate": 1.0,
+                "rate": 1,
                 "n": 5
               }
             },
@@ -2714,6 +2994,21 @@
               "p_held": 0.935,
               "p_if_held": 1,
               "p_if_not_held": 0
+            },
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-04T19:10:56Z",
+                  "p_blind": 0.96,
+                  "p": 0.96,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ]
             }
           },
           "p": 0.98
@@ -2993,6 +3288,50 @@
               "p_held": 0.983,
               "p_if_held": 0.712,
               "p_if_not_held": 0
+            },
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-04T19:10:33Z",
+                  "p_blind": 0.62,
+                  "p": 0.62,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ],
+              "research": [
+                {
+                  "provider": "openai",
+                  "model": "gpt-6.2-sol",
+                  "at": "2026-12-04T19:17:49Z",
+                  "p": 0.77,
+                  "searches": 4,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-07/cz-anezka-7.research.json"
+                },
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-04T19:18:20Z",
+                  "p": 0.68,
+                  "searches": 12,
+                  "sources": 17,
+                  "trace": "data/dossiers/2026-12-07/cz-anezka-7.research.json"
+                },
+                {
+                  "provider": "xai",
+                  "model": "grok-4.7",
+                  "at": "2026-12-04T19:19:25Z",
+                  "p": 0.67,
+                  "searches": 17,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-07/cz-anezka-7.research.json"
+                }
+              ]
             }
           },
           "p": 0.7
@@ -3086,7 +3425,7 @@
                   "source": "node scripts/refdata/slip.mjs strike-or-protest",
                   "hint": {
                     "class": "Keolis Lyon bus strike days autumn 2026 with 10+ lines stopped all day",
-                    "rate": 1.0,
+                    "rate": 1,
                     "n": 2
                   }
                 },
@@ -3250,7 +3589,7 @@
               "source": "node scripts/refdata/slip.mjs strike-or-protest",
               "hint": {
                 "class": "Keolis Lyon bus strike days autumn 2026 with 10+ lines stopped all day",
-                "rate": 1.0,
+                "rate": 1,
                 "n": 2
               }
             },
@@ -3285,6 +3624,21 @@
               "sources": [
                 "https://www.lyonmag.com/",
                 "https://www.lyoncapitale.fr/actualite/greve-tcl-a-lyon-de-fortes-perturbations-attendues-ce-week-end-pour-la-fete-des-lumieres"
+              ]
+            },
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-04T19:10:31Z",
+                  "p_blind": 0.72,
+                  "p": 0.68,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
               ]
             }
           },
@@ -3665,5 +4019,36 @@
       },
       "why": "scout: minor or outside the world bar (grouped)"
     }
-  ]
+  ],
+  "external_run": {
+    "at": "2026-12-04T19:26:50Z",
+    "providers": [
+      "openai gpt-6.2-sol",
+      "google gemini-4-argon",
+      "xai grok-4.7"
+    ],
+    "binary_claims": 12,
+    "forecasts": 12,
+    "contested": [
+      "rs-candidates-7",
+      "il-eisenkot-gov-7",
+      "il-eisenkot-ext-7",
+      "cy-ctp-24-7",
+      "cz-anezka-7",
+      "si-ziurs-7"
+    ],
+    "research": 18,
+    "wording_flags": [
+      {
+        "claim": "it-lepen-meloni-7",
+        "flagged_by": [
+          "openai",
+          "google",
+          "xai"
+        ],
+        "file": "data/dossiers/2026-12-07/it-lepen-meloni-7.wording.json"
+      }
+    ],
+    "failed": []
+  }
 }

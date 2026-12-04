@@ -1,0 +1,32 @@
+{
+ "claim": "The Republican Turkish Party (CTP) wins the most seats in the Northern Cyprus (TRNC) Assembly of the Republic early general election held on Sunday 6 December 2026.",
+ "runs": [
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-04T19:21:31Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Voting in the Northern Cyprus early general election takes place on 6 December 2026, and the Supreme Election Council (YSK) seat allocation gives the Republican Turkish Party (CTP) strictly more seats than any other single party.",
+   "decided_by": "The Supreme Election Council (YSK, ysk.gov.ct.tr) unofficial seat distribution (overridden by official results if different), or if the YSK site publishes no seat table, reporting of YSK figures by BR"
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-04T19:21:31Z",
+   "ambiguous": true,
+   "scenario": "If voting takes place within the window but the first YSK seat table appears just after midnight and gives CTP an outright seat lead, one reader could treat the cutoff as applying only to voting and resolve YES once the table appears. Another could read the final window clause as requiring the winning allocation to be published by 23:59:59 local time and resolve NO.",
+   "yes_requires": "Voting in the early general election must take place on 6 December 2026, and the seat allocation must give CTP strictly more Assembly seats than every other party. A tie for first is NO.",
+   "decided_by": "The YSK’s unofficial election-night seat allocation governs initially. If the YSK publishes no seat table, BRTK, Kıbrıs Postası, Yenidüzen or Cyprus Mail may supply the YSK’s figures. Any differing of"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-04T19:24:30Z",
+   "ambiguous": true,
+   "scenario": "Most districts vote on 6 Dec 2026 but one district is postponed, and YSK publishes a seat table for the districts that voted in which CTP leads every other party while the unfilled seats could still change the lead. One reader treats that allocation as YES, another treats incomplete voting as voting not taking place and resolves NO, and a third leaves the claim pending under the missing-results rule.",
+   "yes_requires": "Voting in the TRNC Assembly early general election takes place on 6 December 2026, and the YSK seat allocation for that election gives CTP strictly more seats than any other party (a tie for most seats is not YES).",
+   "decided_by": "The Supreme Election Council (YSK, ysk.gov.ct.tr): its election-night unofficial seat distribution, or if that site publishes no seat table, BRTK, Kıbrıs Postası, Yenidüzen, or Cyprus Mail reporting Y"
+  }
+ ]
+}

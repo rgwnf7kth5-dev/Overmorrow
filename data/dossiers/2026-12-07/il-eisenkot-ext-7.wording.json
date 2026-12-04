@@ -1,0 +1,32 @@
+{
+ "claim": "By 23:59 Israel time on Sunday 6 December 2026, President Herzog grants Gadi Eisenkot an extension of his mandate to form a government, as announced by the President's Residence.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-04T19:22:45Z",
+   "ambiguous": true,
+   "scenario": "The Residence confirms both acts but gives the same minute for each without stating their order. One reader might leave the claim pending because the order is unknown; another might resolve it NO because the grant was not shown to come first. The criterion does not specify how to handle indistinguishable timestamps.",
+   "yes_requires": "Herzog grants Eisenkot's request for an extension of up to 14 days, and the grant is confirmed by a President's Residence announcement or by two eligible outlets reporting that announcement. The grant must occur from 00:00 on 5 December through 23:59:59 on 6 December 2026, Israel time, before any qualifying formal notification in that window that Eisenkot has formed a government. A later notificat",
+   "decided_by": "The President's Residence or two of the listed outlets establish the grant. The President's Residence, the Knesset, or two of the listed outlets establish any competing formal notification. The report"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-04T19:22:54Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Between 00:00 on 5 December 2026 and 23:59:59 on 6 December 2026 (Israel time), President Herzog must grant Gadi Eisenkot an extension of his mandate to form a government (for any length up to 14 days), as announced by the President's Residence, and this announcement must occur before any qualifying formal notification by Eisenkot that he has formed a government.",
+   "decided_by": "An official announcement by the President's Residence (and/or the Knesset for the competing act), or reports of such an announcement by at least two of the following outlets: The Jerusalem Post (inclu"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-04T19:25:01Z",
+   "ambiguous": true,
+   "scenario": "The Residence first announces after midnight on Monday 7 Dec that Herzog granted a 10-day extension on Sunday evening, with no act (A). One reader treats the stated Sunday grant time as (B) inside the window and resolves YES; the other treats (B) as the announcement itself, which fell outside the window, and resolves NO.",
+   "yes_requires": "Inside 2026-12-05 00:00:00 to 2026-12-06 23:59:59 Asia/Jerusalem, act (B) occurs and is earlier than any act (A): the President's Residence announces, or at least two named outlets report that it announced, that Herzog granted Eisenkot's request for more time of any length up to 14 days.",
+   "decided_by": "The President's Residence announcement, or at least two of JPost (including Maariv copy), Times of Israel, Ynet, Haaretz, Israel Hayom, Kan, i24, AFP, Reuters, and AP reporting that announcement, usin"
+  }
+ ]
+}
