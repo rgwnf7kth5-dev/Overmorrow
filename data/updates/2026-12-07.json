@@ -1,0 +1,213 @@
+{
+ "edition": "2026-12-07",
+ "frozen_at": "2026-12-05T12:45:00+01:00",
+ "revisions": [
+  {
+   "claim": "rs-candidates-7",
+   "probability": 0.89,
+   "kind": "forecast",
+   "reason": "Bogoljub Karić's movement said on Saturday that it had collected 10,000 signatures and would file his candidacy before the Sunday-midnight deadline, adding a likely third proposal alongside Saičić and Dačić, whose SPS files on Saturday (forecasters 0.78, 0.73, 0.80, 0.79, 0.86).",
+   "reason_cs": "Hnutí Bogoljuba Kariće v sobotu oznámilo, že shromáždilo 10 000 podpisů a jeho kandidaturu podá před nedělní půlnoční lhůtou; přibývá tak pravděpodobný třetí návrh vedle Saičiće a Dačiće, za něhož SPS podává kandidaturu v sobotu (odhady prognostiků 0,78, 0,73, 0,80, 0,79, 0,86).",
+   "sources": [
+    {
+     "title": "N1: Bogoljub Karić collected 10,000 signatures, documents being checked (5 Dec 11:29)",
+     "url": "https://n1info.rs/vesti/bogoljub-karic-prikupio-10000-potpisa-za-predsednicku-kandidaturu-u-toku-provera-dokumentacije/"
+    },
+    {
+     "title": "Una.rs: Deadline for presidential candidacies; RIK has proclaimed only one candidate so far (5 Dec 11:43)",
+     "url": "https://una.rs/vesti/izbori-u-srbiji/istice-rok-za-predsednicke-kandidature-rik-do-sada-proglasio-samo-jednog-kandidata-konacna-lista-bice-poznata-do-11-decembra"
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "claim": "rs-candidates-7",
+   "at": "2026-12-05T12:40:00+01:00",
+   "agents": [
+    {
+     "role": "base-rate",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-05T12:22:47+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.77,
+     "reason_blind": "History: 11 of 12 Serbian presidential first rounds had at least four candidates, but SNS boycotts and the window is 7 days. Saičić filed; Dačić files Sat 13:00 (~0.97); Karić says he has 10k signatures and will file (~0.87). A fourth must come from Nestorović (8k Thu), Mihajlović, Pavlović and the rest (~0.8).",
+     "at": "2026-12-05T12:22:52+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.78,
+     "reason": "No market asks about filings. Thin Polymarket second-place prices suggest several candidates beyond Dačić, slightly supporting a fourth filer. Blind figure nudged up one point.",
+     "p_held": 0.99,
+     "p_if_held": 0.79,
+     "base_rate": {
+      "class": "Serbian presidential first rounds 1990–2022 with ≥4 candidates proclaimed",
+      "rate": 0.92,
+      "n": 12
+     }
+    },
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-05T12:23:20+01:00",
+     "inputs_blind": [
+      "own-research",
+      "overnight-facts"
+     ],
+     "p_blind": 0.73,
+     "searches": 3,
+     "reason_blind": "Only Saičić filed (B92 5 Dec 11:36). SPS files Dačić Sat 13:00 (~0.95). Karić says 10,000 signatures and plans to file by Sun midnight (N1 5 Dec 11:29), ~0.8. A fourth filer depends mostly on Nestorović (8k Thu, expected 10k by Sat); Mihajlović, Pavlović, Popadić, Komazec weaker; SNS boycott and correlated odds.",
+     "at": "2026-12-05T12:23:32+01:00",
+     "inputs": [
+      "own-research",
+      "overnight-facts",
+      "dossier",
+      "signals"
+     ],
+     "p": 0.73,
+     "reason": "Dossier agrees: Saičić the only filing as of Fri evening. Karić's 10k claim is the first positive news since then. Base rates since 1990 favour ≥4, but the SNS boycott and 7-day window weaken that. No market.",
+     "sources": [
+      "https://www.b92.net/info/politika/290857/u-nedelju-u-ponoc-istice-rok-za-podnosenje-kandidatura-za-predsednicke-izbore/vest",
+      "https://n1info.rs/vesti/bogoljub-karic-prikupio-10000-potpisa-za-predsednicku-kandidaturu-u-toku-provera-dokumentacije/",
+      "https://www.euronews.rs/srbija/politika/254302/nestorovic-za-euronews-srbija-o-predsednickoj-kandidaturi/vest"
+     ]
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-05T12:22:52+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.8,
+     "reason_blind": "NO case: only Saičić filed 36h before the deadline; Karić already slipped from Friday and is still checking; Nestorović (8,000), Antonijević (6,500), Mihajlović lack machinery; SNS backs no one. YES case: Dačić files today 13:00, Karić claims 10,000 and cleared the bar in September, so one more of five-plus collectors suffices; 2022 saw four last-day filings; unvalidated filings count.",
+     "at": "2026-12-05T12:23:05+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.8,
+     "reason": "Signals add nothing. Saičić plus Dačić near-certain, Karić about 85%, then at least one of Nestorović/Mihajlović/Antonijević/Pavlović about 85-90%, with correlated failure risk.",
+     "p_held": 0.99,
+     "p_if_held": 0.81
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-05T12:22:58+01:00",
+     "inputs": [
+      "signals",
+      "dossier",
+      "overnight-facts"
+     ],
+     "p": 0.79,
+     "reason": "Need 3 more besides Saičić. Exact Poisson-binomial P(>=3): Dačić 0.97, Karić 0.80 (N1 11:29: 10,000 collected, will file by Sun midnight; missed his Friday pledge), Nestorović 0.50, Mihajlović 0.35, Antonijević 0.25, Pavlović 0.20, Komazec 0.15, Popadić 0.10, Vulin 0.10. Up from 0.62 because Karić rose from 0.55.",
+     "market_note": "No market asks about filings. Polymarket's winner and 2nd-place markets settle on votes on 27 Dec, not on proposals submitted by 6 Dec; thin and incoherent. Not used."
+    },
+    {
+     "role": "outsider",
+     "model": "claude-sonnet-5-5",
+     "at_blind": "2026-12-05T12:23:05+01:00",
+     "inputs_blind": [
+      "own-research",
+      "overnight-facts"
+     ],
+     "p_blind": 0.5,
+     "searches": 3,
+     "reason_blind": "Only Saičić has filed. Karić (10,000 signatures, expects to file by Sunday midnight) and Nestorović likely 2nd and 3rd; a 4th uncertain with SNS boycotting; found no confirmed filing plan for Dačić.",
+     "at": "2026-12-05T12:30:00+01:00",
+     "inputs": [
+      "own-research",
+      "overnight-facts",
+      "reference-data",
+      "research"
+     ],
+     "p": 0.86,
+     "reason": "After the research step (SPS files Dačić today at 13:00, Tanjug/Una/Bez Cenzure): Saičić filed, Dačić today, Karić has 10,000 and expects to file, Nestorović confirmed on 27 Nov. Three of these four plus possible small filers suffice; main risk is two slipping.",
+     "sources": [
+      "https://n1info.rs/vesti/bogoljub-karic-prikupio-10000-potpisa-za-predsednicku-kandidaturu-u-toku-provera-dokumentacije/",
+      "https://bezcenzure.rs/vesti/dacic-danas-predaje-potpise-za-predsednicku-kandidaturu"
+     ]
+    }
+   ],
+   "combined": 0.7953,
+   "calibrated": 0.8862,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "base-rate": 1,
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1,
+     "outsider": 1
+    },
+    "platt": {
+     "a": 0.2187,
+     "b": 1.3512
+    },
+    "version": "2026-12-05"
+   },
+   "published": 0.89,
+   "morning": 0.79,
+   "market": null,
+   "research": {
+    "at": "2026-12-05T12:29:00+01:00",
+    "question": "Spread 0.50–0.80 (round one): does SPS file Dačić's candidacy before the deadline?",
+    "finding": "Tanjug (11:24), Una.rs (11:43) and Bez Cenzure (10:17) all report that SPS files Dačić's candidacy with signatures at RIK on Sat 5 Dec at 13:00. Given to the outsider, who had missed it (0.50 → 0.86); the other four already had it.",
+    "sources": [
+     "https://bezcenzure.rs/vesti/dacic-danas-predaje-potpise-za-predsednicku-kandidaturu",
+     "https://una.rs/vesti/izbori-u-srbiji/istice-rok-za-predsednicke-kandidature-rik-do-sada-proglasio-samo-jednog-kandidata-konacna-lista-bice-poznata-do-11-decembra"
+    ]
+   },
+   "disagreement": {
+    "cause": "missing-fact",
+    "note": "Round-one spread 0.30 came from the outsider missing the SPS announcement of Dačić's filing; after the research step the spread is 0.13 (0.73–0.86). No forecaster relied on a market."
+   },
+   "red_team": {
+    "case_for_morning": "The new fact moves only Karić, who was never the main constraint: four needs a fourth filer from Nestorović, Mihajlović, Pavlović, Komazec or Popadić, and nothing new has come on them (Nestorović last at about 8,000 on Thursday; SNS backs no one). Karić's statement concerns raw, unchecked signatures from a man who missed his own Friday pledge. On the morning model's own numbers the figure rises to about 0.82, not 0.89; 0.886 implies about a 95% chance of a fourth filer once Karić files. Minor: SRS said on 5 Dec it will boycott; snow across Serbia on 5 Dec could slow collection.",
+    "case_for_further": "A filing counts when handed in, even if rejected, so a party that says it has 10,000 signatures and names the deadline is close to a sure filer (Karić had 10,603 valid in September). Dačić files today with the SPS apparatus. Filings bunch at the deadline (four on the last day in 2022), Nestorović has 63 offices, candidates get a share of state campaign funds, and a marginal hopeful loses nothing by filing. On this view the figure is 0.90–0.92.",
+    "stronger": "The case for the morning figure is somewhat stronger on the size of the revision, not its direction; it suggested about 0.85. Its argument rests on facts the forecasters had weighed (the fourth-filer constraint); the SRS boycott and the weather are not decision-relevant, so the claim did not go back to step 2.1, and the published figure follows the gated calibration (Platt, live since it beat the plain ensemble out of sample) like every morning figure.",
+    "factor": "p_if_held: the Karić statement is about how many proposals are filed; the statutory deadline (p_held) is unchanged."
+   },
+   "decomposition": {
+    "morning": {
+     "p_held": 0.97,
+     "p_if_held": 0.814
+    },
+    "afternoon": {
+     "p_held": 0.97,
+     "p_if_held": 0.918
+    },
+    "note": "The new fact moves p_if_held only; p_held (deadline holds, filings window runs) stays at the morning 0.97."
+   }
+  }
+ ],
+ "added": [],
+ "factcheck": {
+  "flags": 5,
+  "checked": 5,
+  "wrong": 1,
+  "right": 4,
+  "open": 0
+ },
+ "meta": {
+  "unreachable": [
+   "timesofisrael.com (HTTP 403)",
+   "israel.com (HTTP 429)",
+   "pisrs.si (page needs JavaScript, no text)"
+  ],
+  "not_revised": "il-eisenkot-ext-7 / il-eisenkot-gov-7: nothing published after the 05:14 freeze (Shabbat); the latest reports (Ynet 4 Dec 11:54 UTC: weighing a request for up to 14 days; WaPo 4 Dec: rebuffs Netanyahu unity offer) were in the morning dossier, and less than half of the window from the freeze has passed, so silence is not a new fact (UPDATE 2a.1). fr-lyon-7: Lyon Mag (updated 5 Dec 10:45) says the TCL plans for Sunday to Tuesday are still unknown. si-ziurs-7, cy-ctp-*: campaign silence, no new poll or postponement. it-lepen-meloni-7, us-overnight-7, cz-anezka-7: nothing new since the freeze. No newly announced event for 6 Dec merited an added story.",
+  "factcheck_notes": "cy-north-election: 'UBP ... governed with the DP and YDP' - YDP formally left the coalition on 4 Sep 2026 (Cyprus Mail): wrong, corrected. rs-presidential-candidacies: 'RIK has 48 hours ... to proclaim or reject' - Una.rs/Tanjug 5 Dec state the same; an order to correct the filing is a further option, not a contradiction: right. si-referendum: 'a majority of those voting oppose it' - the preceding sentence of the report says a majority of valid votes; shorthand: right. 'Six union confederations ... filed ... more than 47,000 signatures' - Svet24 (18 May): leaders of several confederations handed in 47,223 signatures together: right. 'constitutional bar on adopting similar laws for at least a year' - reported as what Gladek said: right. The correction is not a premise of a forecast."
+ }
+}
