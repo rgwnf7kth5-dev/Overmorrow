@@ -1,0 +1,32 @@
+{
+ "claim": "The European Parliament's Economic and Monetary Affairs Committee (ECON) votes on Monday 7 December 2026 to recommend Pablo Hernández de Cos as President of the European Central Bank, with at least two thirds of the votes cast (in favour, against and abstentions together) in favour.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-05T19:20:49Z",
+   "ambiguous": true,
+   "scenario": "If ECON votes at 14:20 Brussels time on 7 December and the tally meets the threshold, one reader could resolve YES because the criterion requires a vote that Monday by 23:59, while another would resolve NO because the explicit event window starts at 14:30.",
+   "yes_requires": "ECON must vote to recommend Pablo Hernández de Cos as ECB President in procedure 2026/0809(NLE) on 7 December 2026 within the stated Brussels-time window. A qualifying tally must show at least twice as many votes in favour as votes against and abstentions combined. If the vote is held but no qualifying tally is published, the claim stays pending.",
+   "decided_by": "The ECON vote and its tally, as published in a European Parliament press-room release, the ECON vote result or the committee report, or as reported from one of those sources by Reuters, Bloomberg or P"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-05T19:20:52Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The European Parliament's ECON committee must hold its vote on procedure 2026/0809(NLE) (appointing Pablo Hernández de Cos as ECB President) on 7 December 2026 by 23:59 Brussels time, and the published vote tally must show votes in favour are at least twice the sum of votes against and abstentions.",
+   "decided_by": "European Parliament official publications (press release at europarl.europa.eu, ECON vote result, or committee report), or reports of that tally by Reuters, Bloomberg, or Politico."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-05T19:23:28Z",
+   "ambiguous": true,
+   "scenario": "The committee finishes the appointment vote at 11:00 Brussels time on 7 December 2026 and the official tally meets the two-thirds test. One reader applies the criterion’s “by 23:59 on 7 December” and resolves YES; another applies the event window, which starts at 14:30 and says the claim is NO if the event falls outside it, and resolves NO.",
+   "yes_requires": "ECON holds its vote on the appointment of Pablo Hernández de Cos as ECB President under procedure 2026/0809(NLE) on Monday 7 December 2026, and an allowed tally shows votes in favour at least twice votes against plus abstentions. The criterion’s deadline is 23:59 Brussels time; the event window also requires the vote between 14:30 and 23:59:59 Brussels time.",
+   "decided_by": "The numerical tally in a European Parliament press release (europarl.europa.eu press room), the ECON vote result, or the committee report, or that tally as reported by Reuters, Bloomberg, or Politico."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "claim": "The Constitutional Court of Saxony-Anhalt announces its decision on the Green parliamentary group's application for an interim order over the ballot paper for the election of the Minister-President by 23:59 on Monday 7 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-05T19:20:52Z",
+   "ambiguous": true,
+   "scenario": "If the window closes with no qualifying report and no confirmation that the court did not announce a ruling, one reader could leave the claim pending under the explicit no-report rule, while another could resolve it NO under the instruction that no public decision in the window means NO. The wording does not specify what evidence distinguishes confirmed non-publication from mere silence.",
+   "yes_requires": "Between 06:00 on 6 December and 23:59:59 on 7 December 2026, Europe/Berlin time, the court must publicly announce that it has ruled on the Green parliamentary group's interim-order application concerning the ballot paper for the 8 December Minister-President election, or dpa or MDR must report that ruling while quoting the court. A grant, partial grant, rejection, or dismissal as inadmissible qual",
+   "decided_by": "A press release from the Constitutional Court of Saxony-Anhalt, a statement from its spokesperson, or a dpa or MDR report quoting the court."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-05T19:20:58Z",
+   "ambiguous": true,
+   "scenario": "Silence on the application by 23:59 on 7 December: one sentence in the criterion says 'NO if no decision on the application is made public in that window' (and the event window states 'The claim is NO if the event does not happen in this window'), while the final sentence of the criterion contradicts this by saying 'No report either way leaves the claim pending, not NO.' Also, if the decision is announced between publishing on 5 December and 06:00 on 6 December, the claim text ('by 23:59 on Monday 7 December') implies YES while the criterion window (starting 06:00 on 6 December) implies NO.",
+   "yes_requires": "Between 06:00 on 6 December 2026 and 23:59 on 7 December 2026 (Europe/Berlin), the Constitutional Court of Saxony-Anhalt (via press release or spokesperson) or dpa/MDR quoting the court reports that the court has made a decision (granted, granted in part, rejected, or dismissed as inadmissible) on the Green parliamentary group's application for an interim order regarding the 8 December Minister-Pr",
+   "decided_by": "Official statements/press releases from the Constitutional Court of Saxony-Anhalt, or reports by dpa or MDR quoting the court."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-05T19:22:36Z",
+   "ambiguous": true,
+   "scenario": "On Monday 7 December the court publishes its ruling on that application on its own website, but issues no press release, makes no spokesperson statement, and neither dpa nor MDR reports it before the deadline. One reader treats website publication as the court making the decision public and resolves YES; the other treats the listed channels as exhaustive and resolves NO.",
+   "yes_requires": "Between 06:00 on 6 December 2026 and 23:59 on 7 December 2026 (Europe/Berlin), the Constitutional Court of Saxony-Anhalt itself, by press release or spokesperson, or dpa or MDR quoting the court, reports that the court has decided the Greens' application for an interim order on the ballot paper for the 8 December Minister-President election, whether granted, granted in part, rejected, or dismissed",
+   "decided_by": "The Constitutional Court of Saxony-Anhalt (press release or spokesperson) or dpa/MDR quoting the court."
+  }
+ ]
+}

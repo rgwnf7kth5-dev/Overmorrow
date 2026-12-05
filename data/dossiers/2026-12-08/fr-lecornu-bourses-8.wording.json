@@ -1,0 +1,32 @@
+{
+ "claim": "At his press conference on Monday 7 December 2026, French Prime Minister Sébastien Lecornu announces a widening of eligibility for Crous need-based student grants and states how many additional students will receive a grant.",
+ "runs": [
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-05T19:22:53Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "On Monday 7 December 2026 (Paris time), at a press conference held by French Prime Minister Sébastien Lecornu, he, a minister speaking beside him, or the accompanying press kit must announce both (1) a widening of eligibility criteria for Crous need-based student grants (bourses sur critères sociaux) beyond the 26 October inflation indexation, and (2) the number of additional grant-holders (or the",
+   "decided_by": "Official transcripts or press kits on info.gouv.fr, or reports by AFP, franceinfo, Le Figaro, or Le Monde."
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-05T19:22:53Z",
+   "ambiguous": true,
+   "scenario": "The Monday press conference announces the wider eligibility, but the number appears only in the official press kit for that conference, first published just after midnight on Tuesday. One reader could count the kit because it was issued for the Monday conference; another could exclude it because the number was released outside the event window.",
+   "yes_requires": "Sébastien Lecornu holds a press conference on 7 December 2026, Paris time. Lecornu, a minister speaking beside him, or the press kit for the conference announces a change that widens eligibility for Crous need-based student grants beyond the inflation indexation announced on 26 October and gives either the number of additional grant recipients or the new total number of recipients.",
+   "decided_by": "An info.gouv.fr transcript or press kit, or reporting by AFP, franceinfo, Le Figaro or Le Monde. Missing reports leave the claim pending rather than resolving it NO."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-05T19:24:27Z",
+   "ambiguous": true,
+   "scenario": "Listed outlets report that Lecornu raised income ceilings and spoke of 'environ 100 000' more beneficiaries, but differ on whether that was only the 26 October indexation. One reader treats any listed report of higher ceilings plus an approximate headcount as YES; another treats pure indexation as excluded and an approximate figure as not 'a number,' so resolves NO or pending.",
+   "yes_requires": "On Monday 7 December 2026 (00:00–23:59 Paris time), at a press conference held by Sébastien Lecornu, he, a minister speaking beside him, or the press kit issued for it must announce that more students will be eligible for Crous need-based grants (bourses sur critères sociaux) by higher income ceilings, a new grant tier, or another criteria change going beyond the inflation indexation announced on ",
+   "decided_by": "Those listed reports under the written criterion; if they are missing, the claim stays pending rather than resolving NO. It is NO if no such press conference is held in the window, no qualifying widen"
+  }
+ ]
+}

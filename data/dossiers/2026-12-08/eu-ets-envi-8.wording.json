@@ -1,0 +1,32 @@
+{
+ "claim": "The European Parliament's Committee on the Environment, Climate and Food Safety (ENVI) adopts its report on the revision of the EU Emissions Trading System and market stability reserve (2026/0212(COD), rapporteur Peter Liese) in the final vote at its meeting on Monday 7 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-05T19:20:46Z",
+   "ambiguous": true,
+   "scenario": "If ENVI adopts the report in a final vote at 18:30 Brussels time on 7 December and publishes the result, one reader could resolve YES because the criterion says the vote must happen by 23:59 that day. Another could resolve NO because the event window starts at 19:00 and explicitly excludes events outside it.",
+   "yes_requires": "Between 19:00 and 23:59:59 Brussels time on 7 December 2026, ENVI must hold the final vote on the draft report as amended for file 2026/0212(COD), with more votes in favour than against. Votes on individual amendments, on entering interinstitutional negotiations, or on file 2026/0210(COD) do not count.",
+   "decided_by": "A European Parliament press release or ENVI’s published vote results; if neither reports the outcome, a report from Agence Europe, Euractiv, Politico, Carbon Pulse or ČTK. Without a qualifying publish"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-05T19:20:49Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The European Parliament's ENVI committee must hold the final vote on and adopt the draft report on file 2026/0212(COD) (as amended) with more votes in favour than against by 23:59 Brussels time on Monday, 7 December 2026.",
+   "decided_by": "European Parliament press releases or ENVI's published vote results, or failing those, reporting by Agence Europe, Euractiv, Politico, Carbon Pulse, or ČTK."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-05T19:21:13Z",
+   "ambiguous": true,
+   "scenario": "If ENVI adopts the report in its final vote earlier on 7 December 2026, before 19:00 Brussels time, and that result is published, the criterion’s “by 23:59” rule supports YES while the event window says NO because the vote did not occur between 19:00 and 23:59:59. Readers could likewise split if no result is published by the deadline: the criterion leaves the claim pending, whereas the window instruction treats a non-occurrence as NO.",
+   "yes_requires": "By 23:59 Brussels time on 7 December 2026, ENVI holds the final vote on the draft report on file 2026/0212(COD), as amended, and adopts it with more votes in favour than against, as stated by a European Parliament press release or ENVI’s published vote results, or, if neither exists, by Agence Europe, Euractiv, Politico, Carbon Pulse or ČTK. Votes only on amendments, on opening interinstitutional ",
+   "decided_by": "A European Parliament press release or ENVI’s published vote results, or failing those Agence Europe, Euractiv, Politico, Carbon Pulse or ČTK."
+  }
+ ]
+}

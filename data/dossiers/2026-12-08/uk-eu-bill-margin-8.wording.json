@@ -1,0 +1,32 @@
+{
+ "claim": "The House of Commons gives the European Partnership Bill a second reading on Monday 7 December 2026 in a division with a majority of at least 250.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-05T19:22:25Z",
+   "ambiguous": true,
+   "scenario": "If the Commons sits early and holds a qualifying division before 14:30 that Monday, one reader could resolve YES because the criterion only specifies an end-of-day deadline, while another could resolve NO because the event window explicitly excludes earlier votes. A division that starts before midnight but finishes after midnight could also split readers because the wording does not specify which point determines when a division is held.",
+   "yes_requires": "The Commons must hold a division on the motion “That the Bill be now read a Second time” for the European Partnership Bill within the stated window, 14:30–23:59:59 London time on 7 December 2026. Ayes must exceed Noes by at least 250, excluding tellers. A division only on a reasoned amendment does not qualify.",
+   "decided_by": "The House of Commons division result announced by the Chair and recorded in Hansard or on votes.parliament.uk. If a qualifying division has been held but its tally has not yet been published, the clai"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-05T19:22:33Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The UK House of Commons holds a division by 23:59 London time on 7 December 2026 on the question 'That the Bill be now read a Second time' for the European Partnership Bill, and the number of Ayes minus Noes (excluding tellers) is 250 or greater.",
+   "decided_by": "The division tally as announced by the Chair of the House of Commons and recorded in Hansard or on votes.parliament.uk."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-05T19:24:01Z",
+   "ambiguous": true,
+   "scenario": "Hansard records the Chair's announcement as a majority of 250 while votes.parliament.uk records 249 for the same division; the criterion allows either source and does not say which prevails if they disagree.",
+   "yes_requires": "A House of Commons division on the question \"That the Bill be now read a Second time\" for the European Partnership Bill, held by 23:59 London time on 7 December 2026 and inside the 14:30–23:59 London window, in which Ayes minus Noes as announced by the Chair and recorded in Hansard or on votes.parliament.uk (tellers excluded) is 250 or more.",
+   "decided_by": "The Chair's announced division totals as recorded in Hansard or on votes.parliament.uk."
+  }
+ ]
+}

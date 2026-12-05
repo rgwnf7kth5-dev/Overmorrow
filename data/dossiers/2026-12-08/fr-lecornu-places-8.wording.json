@@ -1,0 +1,32 @@
+{
+ "claim": "At his press conference on Monday 7 December 2026, French Prime Minister Sébastien Lecornu announces a stated number of additional places in higher education on top of the 20,000 already promised this autumn.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-05T19:22:37Z",
+   "ambiguous": true,
+   "scenario": "Lecornu holds the conference on 7 December but gives no number. The official press kit, first released on 8 December, gives a qualifying figure. One reader counts it because it was issued for the conference; another excludes it because the figure was not made public within the event window.",
+   "yes_requires": "Lecornu must hold a press conference on 7 December 2026, Paris time. At the conference, he or a minister speaking beside him must state a number of new higher-education places beyond the 20,000 already promised, or a new total above 20,000. A number in the press kit issued for the conference can also qualify.",
+   "decided_by": "An official transcript or press kit on info.gouv.fr, or reporting by AFP, franceinfo, Le Figaro or Le Monde. If the conference does not take place within the window or takes place without a qualifying"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-05T19:22:46Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "At a press conference held by French Prime Minister Sébastien Lecornu on 7 December 2026 (Paris time), Lecornu, a minister speaking beside him, or the accompanying press kit must state a specific number of new higher-education places (BTS, IUT/BUT, licence, or other post-bac courses) in addition to the previously announced 20,000, or a new total exceeding 20,000.",
+   "decided_by": "info.gouv.fr (transcript or press kit), AFP, franceinfo, Le Figaro, or Le Monde"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-05T19:23:29Z",
+   "ambiguous": true,
+   "scenario": "The info.gouv.fr transcript only restates 20,000, while one listed outlet reports that a minister at the same event promised “several thousand” or “over 25,000” further places that may include non-post-bac training. One reader treats any single listed report of a figure above 20,000 as YES; another treats the official transcript as controlling and a vague or mixed total as not a stated number of additional higher-education places, so NO or still pending.",
+   "yes_requires": "On Monday 7 December 2026 (00:00–23:59 Europe/Paris), at a press conference held by Lecornu, he, a minister speaking beside him, or the press kit issued for it states a number of new post-bac higher-education places (BTS, IUT/BUT, licence or other) that is additional to the 20,000 announced on 26 October and 10 November 2026, or a new total of that commitment above 20,000, and that statement is re",
+   "decided_by": "The named reporting sources—info.gouv.fr (transcript or press kit), AFP, franceinfo, Le Figaro or Le Monde—with no other adjudicator and no stated rule if they disagree."
+  }
+ ]
+}

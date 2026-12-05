@@ -1,0 +1,32 @@
+{
+ "claim": "The maximum retail price of diesel that the Czech Finance Ministry sets on Monday 7 December 2026 for Tuesday 8 December is lower than CZK 43.20 per litre, the cap valid from 5 to 7 December.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-05T19:23:32Z",
+   "ambiguous": true,
+   "scenario": "If the Ministry publishes a cap of CZK 43.19 and then issues a same-day correction to CZK 43.20 for 8 December, one reader could use the first qualifying notice and resolve YES, while another could use the corrected cap and resolve NO. The criterion does not specify how to handle revisions.",
+   "yes_requires": "On 7 December 2026 within the specified Europe/Prague event window, the Czech Finance Ministry must issue a notice setting the maximum retail price of B7 diesel for 8 December 2026 at CZK 43.19 per litre or less, including VAT.",
+   "decided_by": "The price declared by the Czech Finance Ministry in its Cenový věstník, as given on mf.gov.cz, or as reported by ČTK. An issued but unreadable notice leaves the claim pending."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-05T19:23:39Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Czech Finance Ministry must issue a notice on Monday, 7 December 2026 (by 23:59 Europe/Prague time) setting the maximum retail price for diesel (B7) including VAT for Tuesday, 8 December 2026, at CZK 43.19 per litre or lower.",
+   "decided_by": "The Czech Finance Ministry's Cenový věstník, its website (mf.gov.cz), or reporting by the Czech News Agency (ČTK)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-05T19:24:24Z",
+   "ambiguous": true,
+   "scenario": "The bulletin is issued on 7 Dec but not readable until 8 Dec, while ČTK reports 43.10 (or only 'motorová nafta', not labeled B7 or incl. VAT). One reader treats ČTK as an allowed source and resolves YES; another requires a readable official B7 incl.-VAT notice by 23:59 and resolves NO, or leaves the claim pending.",
+   "yes_requires": "A diesel (B7) maximum price of 43.19 CZK per litre or lower, including VAT, declared for 8 Dec 2026 in the Finance Ministry Cenový věstník issued on Mon 7 Dec 2026, or the same figure as given on mf.gov.cz or reported by ČTK, with that notice issued by 23:59 Europe/Prague on 7 Dec.",
+   "decided_by": "The Czech Finance Ministry's Cenový věstník, or alternatively the figure on mf.gov.cz or a ČTK report."
+  }
+ ]
+}

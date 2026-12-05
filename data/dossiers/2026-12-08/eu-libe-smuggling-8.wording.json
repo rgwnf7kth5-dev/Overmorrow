@@ -1,0 +1,32 @@
+{
+ "claim": "The European Parliament's Civil Liberties Committee (LIBE) adopts its report on the directive against migrant smuggling (facilitation of unauthorised entry, transit and stay, 2023/0439(COD)) at its meeting on Monday 7 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-05T19:23:10Z",
+   "ambiguous": true,
+   "scenario": "The meeting ends without a final vote, and none of the listed sources publishes an outcome. One reader resolves NO because no vote took place within the window; another leaves the claim pending because the criterion says that no published outcome means pending, never NO.",
+   "yes_requires": "At its Monday 7 December 2026 meeting in Brussels, LIBE holds the final vote on Birgit Sippel’s draft report on 2023/0439(COD) between 15:30:00 and 23:59:59 Brussels time and adopts the report as amended. The voting majority, the text adopted, and the separate vote on opening interinstitutional negotiations do not affect resolution.",
+   "decided_by": "The European Parliament’s press service (a release on europarl.europa.eu/news or a post from @EP_Justice) or LIBE’s published vote results. If none has appeared, an outcome report from Agence Europe, "
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-05T19:23:16Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The European Parliament's Civil Liberties Committee (LIBE) must hold the final vote on and adopt the draft report on procedure 2023/0439(COD) during its meeting in Brussels on 7 December 2026 by 23:59 Brussels time.",
+   "decided_by": "The European Parliament's press service (europarl.europa.eu/news or @EP_Justice) or the committee's published vote results; if unavailable, a report by Agence Europe, Euractiv, EUobserver, InfoMigrant"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-05T19:23:58Z",
+   "ambiguous": true,
+   "scenario": "The final vote is held and the report is adopted at the LIBE meeting in Brussels on 7 December 2026, but before 15:30 Brussels time. The criterion treats adoption at that day’s meeting by 23:59 as YES, while the event-window rule treats anything outside 15:30–23:59 as NO, so the two readers resolve opposite ways.",
+   "yes_requires": "At its Brussels meeting on Monday 7 December 2026, LIBE holds the final vote on Birgit Sippel’s draft report on 2023/0439(COD) and adopts the report as amended, with that outcome stated by an EP press release, @EP_Justice, or the committee’s published vote results—or, if none of those has appeared, by one of the named secondary outlets—by 23:59 Brussels time.",
+   "decided_by": "The European Parliament press service (europarl.europa.eu/news or @EP_Justice) or LIBE’s published vote results; if none of those has appeared, a report by Agence Europe, Euractiv, EUobserver, InfoMig"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "claim": "The European Parliament's Environment Committee (ENVI) adopts its report on the revision of the EU Emissions Trading System (2026/0212(COD), rapporteur Peter Liese) on Monday 7 December 2026 with at least 50 votes in favour in the final vote.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-05T19:20:46Z",
+   "ambiguous": true,
+   "scenario": "If ENVI adopts the report at 18:55 with 51 votes in favour, one reader could resolve YES under the criterion's 'by 23:59' wording, while another would resolve NO because the explicit window starts at 19:00. Separately, if no official tally is available and two listed fallback outlets report 49 and 50 votes respectively, the criterion does not say which outlet takes precedence.",
+   "yes_requires": "ENVI must adopt its report on file 2026/0212(COD) in the final vote between 19:00:00 and 23:59:59 Brussels time on 7 December 2026, inclusive, with a qualifying source reporting at least 50 votes in favour.",
+   "decided_by": "The European Parliament's press release or ENVI's published vote results establish the tally, with ENVI's published roll-call result taking precedence if they disagree. If no official tally is availab"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-05T19:20:54Z",
+   "ambiguous": true,
+   "scenario": "The event window states the event must happen between 19:00:00 and 23:59:59 on 7 December 2026 (and is NO otherwise), whereas the criterion only specifies 'by 23:59 Brussels time on Monday 7 December 2026'. If ENVI holds the final vote during normal daytime hours (before 19:00 Brussels time) on 7 December 2026 and adopts the report with 50+ votes, one reader will resolve it YES based on the criterion, while another will resolve it NO because the vote took place outside the specified 19:00–23:59 event window.",
+   "yes_requires": "The European Parliament's Environment Committee (ENVI) must hold a final vote on Monday 7 December 2026 (within the event window) and adopt the report on file 2026/0212(COD) with 50 or more votes in favour.",
+   "decided_by": "ENVI's published roll-call vote results or a European Parliament press release (with the published roll-call result taking precedence if they differ), or failing those, reporting from Agence Europe, E"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-05T19:21:20Z",
+   "ambiguous": true,
+   "scenario": "If ENVI adopts the report on 7 December 2026 before 19:00 Brussels time with 50 or more votes in favour, the criterion counts YES while the event window says NO because the vote fell outside 19:00–23:59. If no primary tally is published and those secondary outlets give different in-favour counts, nothing ranks them, so readers can resolve opposite ways.",
+   "yes_requires": "By 23:59 Brussels time on 7 December 2026, ENVI adopts the report on file 2026/0212(COD) in the final vote with at least 50 votes in favour, as stated by a European Parliament press release or ENVI’s published vote results.",
+   "decided_by": "The European Parliament’s press release or ENVI’s published vote results, with ENVI’s published roll-call prevailing if they differ; if neither exists, Agence Europe, Euractiv, Politico, Carbon Pulse,"
+  }
+ ]
+}

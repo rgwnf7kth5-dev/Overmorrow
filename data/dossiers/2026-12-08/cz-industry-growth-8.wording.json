@@ -1,0 +1,32 @@
+{
+ "claim": "Czech industrial production grew year on year in October 2026, according to the working-day-adjusted first figure that ČSÚ publishes on Monday 7 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-05T19:21:06Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "ČSÚ publishes “Průmysl – říjen 2026” on 7 December 2026 within the stated Prague-time window, and the working-day-adjusted year-on-year change in industrial production for October 2026 reported in the opening sentence of the original release is strictly above 0.0%.",
+   "decided_by": "The Czech Statistical Office (ČSÚ), through the publication timing and opening sentence of its original release. The unadjusted figure and later revisions do not count."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-05T19:21:12Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Czech Statistical Office (ČSÚ) must publish the release 'Průmysl – říjen 2026' on 7 December 2026 by 23:59 Prague time, and the working-day-adjusted year-on-year change of industrial production for October 2026 reported in its opening sentence must be greater than 0.0%.",
+   "decided_by": "The opening sentence of the Czech Statistical Office (ČSÚ) release 'Průmysl – říjen 2026'."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-05T19:22:19Z",
+   "ambiguous": true,
+   "scenario": "The October industry release appears on 7 December under a near-identical but not exact title, or its opening sentence gives a year-on-year percentage without labeling it working-day-adjusted while a later sentence gives an explicitly working-day-adjusted figure of the opposite sign. One reader treats the headline as the required figure and resolves YES; the other treats the named source or labeled figure as absent or uses the later figure and resolves NO.",
+   "yes_requires": "The working-day-adjusted year-on-year change in industrial production for October 2026, as stated in the opening sentence of ČSÚ's release titled \"Průmysl – říjen 2026\" and published by 23:59 Prague time on 7 December 2026, is greater than 0.0%.",
+   "decided_by": "The Czech Statistical Office (ČSÚ), through the opening sentence of that named release."
+  }
+ ]
+}
