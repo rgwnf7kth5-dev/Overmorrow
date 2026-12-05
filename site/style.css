@@ -344,3 +344,9 @@ details:not([open]) > :not(summary){display:none!important}
 .ask-forget button{font-family:var(--sans);font-size:12px;color:var(--ink-3);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
 .ask-mine h2{font-size:19px;margin:20px 0 8px}
 @media (max-width:640px){.ask-row{flex-direction:column}.ask-row button{padding:11px 18px}}
+
+/* No oversized photographs: below the lead, pictures are cropped to a landscape frame so a tall portrait never
+   pushes text out of its column or leaves a blank stretch beside it. */
+.story .photo img{aspect-ratio:3/2;object-fit:cover}
+.story.lead .photo img,.story.dlead .photo img,.frontcol .story.second .photo img{aspect-ratio:16/8}
+.cols>p:first-child{margin-top:0}

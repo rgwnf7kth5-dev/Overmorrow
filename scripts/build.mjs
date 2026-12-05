@@ -507,6 +507,90 @@ function photosFor(id, lang) {
   return out;
 }
 
+// Blank areas are not allowed on the page (publisher's rule, repeated in Nov and Dec 2026). The build estimates heights
+// from text length; this script then measures the real page and fixes what the estimate missed:
+// 1. front page: while the rail beside the lead ends far above or below it, move a story from a section (a section left empty
+//    loses its heading) into the shorter column, whichever move leaves the two ends closest, and shift the width split
+//    between the two columns until they end level;
+// 2. sections: if any flowing column is left with a blank stretch, move the photo (above the headline or after the
+//    text) and, only if that is not enough, use fewer columns.
+const NO_GAPS_JS = `(function () {
+  var TOL = 110;
+  function bottom(el) { var m = 0; el.querySelectorAll('*').forEach(function (e) { var r = e.getClientRects(); for (var i = 0; i < r.length; i++) if (r[i].height > 0) m = Math.max(m, r[i].bottom); }); return m; }
+  function blank(f) {
+    var n = parseInt(getComputedStyle(f).columnCount, 10) || 1; if (n < 2) return 0;
+    var fr = f.getBoundingClientRect(), cw = fr.width / n, b = []; for (var i = 0; i < n; i++) b.push(0);
+    f.querySelectorAll('p,h3,h4,figure,.lk,summary,.kicker,li,table').forEach(function (e) { var rs = e.getClientRects(); for (var j = 0; j < rs.length; j++) { var r = rs[j]; if (r.height <= 0) continue; var c = Math.min(n - 1, Math.max(0, Math.floor((r.left + r.width / 2 - fr.left) / cw))); b[c] = Math.max(b[c], r.bottom); } });
+    var B = Math.max.apply(null, b); return Math.max.apply(null, b.map(function (x) { return B - x; }));
+  }
+  // A photo can sit under the headline (as built), above it, or at the end of the text.
+  function photos(f, mode) {
+    f.querySelectorAll(':scope>.story>.photo').forEach(function (ph) {
+      var a = ph.parentNode; if (!ph._home) ph._home = ph.nextSibling;
+      if (mode === 'top') a.insertBefore(ph, a.firstChild);
+      else if (mode === 'end') a.insertBefore(ph, a.querySelector(':scope>.basisbox'));
+      else a.insertBefore(ph, ph._home);
+    });
+  }
+  function fixFlows() {
+    document.querySelectorAll('.flow,.cols').forEach(function (f) {
+      f.style.columnCount = ''; photos(f, 'mid'); var n = parseInt(getComputedStyle(f).columnCount, 10) || 1, best = null;
+      var modes = f.querySelector(':scope>.story>.photo') ? ['mid', 'top', 'end'] : ['mid'];
+      outer: for (var k = n; k >= 1; k--) for (var m = 0; m < modes.length; m++) {
+        f.style.columnCount = k; photos(f, modes[m]); var g = blank(f);
+        if (!best || g < best.g - 20) best = { k: k, m: modes[m], g: g };
+        if (g <= TOL) { best = { k: k, m: modes[m], g: g }; break outer; }
+      }
+      f.style.columnCount = best.k === n ? '' : best.k; photos(f, best.m);
+    });
+  }
+  function toFront(a) {
+    a.classList.add('second');
+    if (!a.querySelector(':scope>.cols')) { var c = document.createElement('div'); c.className = 'cols'; var first = a.querySelector(':scope>p,:scope>figure.alt'); if (first) { a.insertBefore(c, first); a.querySelectorAll(':scope>p,:scope>figure.alt').forEach(function (p) { c.appendChild(p); }); } }
+  }
+  function fromFront(a) {
+    a.classList.remove('second'); var c = a.querySelector(':scope>.cols'); if (!c) return;
+    while (c.firstChild) a.insertBefore(c.firstChild, c); c.remove();
+  }
+  function balanceFront() {
+    var fc = document.querySelector('.frontcol'), rail = document.querySelector('.rail');
+    if (!fc || !rail || rail.getBoundingClientRect().left < fc.getBoundingClientRect().right) return;
+    for (var moves = 0; moves < 6; moves++) {
+      var diff = bottom(fc) - bottom(rail); if (Math.abs(diff) <= TOL) return;
+      var target = diff > 0 ? rail : fc, best = null;
+      document.querySelectorAll('.flow').forEach(function (f) {
+        var arts = f.querySelectorAll(':scope>.story');
+        arts.forEach(function (a) {
+          var next = a.nextSibling; if (target === fc) toFront(a); target.appendChild(a);
+          var d = Math.abs(bottom(fc) - bottom(rail));
+          if (target === fc) fromFront(a); f.insertBefore(a, next);
+          if (!best || d < best.d) best = { a: a, d: d };
+        });
+      });
+      if (!best || best.d >= Math.abs(diff)) return;
+      var from = best.a.parentNode; if (target === fc) toFront(best.a); target.appendChild(best.a);
+      if (!from.querySelector(':scope>.story')) { from.hidden = true; var h = from.previousElementSibling; if (h && h.classList.contains('section')) h.hidden = true; }
+    }
+  }
+  // Shift the split between the lead column and the rail (default 8:4 of 12) until both end level.
+  function balanceWidth() {
+    var g = document.querySelector('main.grid'), fc = document.querySelector('.frontcol'), rail = document.querySelector('.rail');
+    if (!g || !fc || !rail) return;
+    g.style.gridTemplateColumns = fc.style.gridColumn = rail.style.gridColumn = '';
+    if (rail.getBoundingClientRect().left < fc.getBoundingClientRect().right) return;
+    var best = null;
+    for (var a = 0.50; a <= 0.761; a += 0.02) {
+      g.style.gridTemplateColumns = 'minmax(0,' + a.toFixed(2) + 'fr) minmax(0,' + (1 - a).toFixed(2) + 'fr)'; fc.style.gridColumn = '1'; rail.style.gridColumn = '2';
+      var score = Math.abs(bottom(fc) - bottom(rail)) + 600 * Math.abs(a - 2 / 3);
+      if (!best || score < best.score) best = { a: a, score: score };
+    }
+    g.style.gridTemplateColumns = 'minmax(0,' + best.a.toFixed(2) + 'fr) minmax(0,' + (1 - best.a).toFixed(2) + 'fr)';
+  }
+  function run() { fixFlows(); balanceWidth(); balanceFront(); balanceWidth(); fixFlows(); }
+  (document.fonts ? document.fonts.ready : Promise.resolve()).then(function () { if (document.readyState === 'complete') run(); else window.addEventListener('load', run); });
+  var t; window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(function () { fixFlows(); balanceWidth(); }, 150); });
+})();`;
+
 const spanClass = { half: 's6', third: 's4', quarter: 's3' };
 
 function editionMain(original, L, isLatest = false) {
@@ -641,7 +725,8 @@ ${scorebar}
   ${sections}
   ${isLatest ? watchStrip(L) : ''}
   ${diary}
-</main>`;
+</main>
+<script>${NO_GAPS_JS}</script>`;
 }
 
 
