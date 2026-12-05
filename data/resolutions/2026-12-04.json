@@ -164,6 +164,38 @@
     "disagree": [],
     "note": "Both models give 30.08% from the TÜİK bulletin, matching the reported figure."
    }
+  },
+  {
+   "claim": "tsla-3",
+   "outcome": "no",
+   "evidence": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm",
+   "note": "Tesla's 8-K Item 5.07 (filed 4 Dec 02:36Z) reports that Denholm was re-elected at the 3 Dec meeting with 2,194,458,453 votes for, 709,659,884 against and 4,717,071 abstaining, which is 75.44% support, so the 70% threshold was not breached.",
+   "resolved_at": "2026-12-05T05:03:00+01:00",
+   "held": true,
+   "second_opinion": {
+    "agree": [
+     "openai",
+     "google"
+    ],
+    "disagree": [],
+    "note": "Both models cite the same 8-K and the same 75.44% figure."
+   }
+  },
+  {
+   "claim": "cz-chamber38-3",
+   "outcome": "yes",
+   "evidence": "https://www.psp.cz/eknih/2025ps/stenprot/038schuz/s038026.htm#h5",
+   "note": "The PSP desk snapshot (data/psp/latest.json, verified 03:00 5 Dec; psp.cz is unreachable from here) records the stenographic record at the 38th sitting: the chair closed the second reading of print 114 right after vote No. 5 (G=89475, the repeated vote on the 7-day deadline, 75-15) at 13:12 on 3 Dec, inside the window.",
+   "resolved_at": "2026-12-05T05:03:00+01:00",
+   "held": true,
+   "second_opinion": {
+    "agree": [
+     "openai",
+     "google"
+    ],
+    "disagree": [],
+    "note": "Both models agree; OpenAI cites the print history (both debates completed on 3 Dec, 114/4 circulated at 15:28), which matches the snapshot."
+   }
   }
  ],
  "meta": {
@@ -179,6 +211,6 @@
   "pending": [
    "gulf-ukmto-3"
   ],
-  "pending_note": "gulf-ukmto-3 (2026-12-04): UKMTO's X feed (read 04:00Z 4 Dec) shows nothing after Warning 229-26 (2 Dec) except JMIC Advisory Update 119 of 3 Dec; ukmto.org refuses scripted reading and no qualifying 3 Dec incident was found, but late reports count, so the claim stays pending (72-hour limit 7 Dec 05:00)."
+  "pending_note": "gulf-ukmto-3 (2026-12-04): rechecked 5 Dec ~05:05; UKMTO's X feed has Warning 229-26 (2 Dec) and 230-26 (4 Dec) but none for 3 Dec; IRGC mine claims not reported by UKMTO; ukmto.org refuses scripted reading. Late reports count, so pending until the 72-hour limit, 7 Dec 05:00."
  }
 }
