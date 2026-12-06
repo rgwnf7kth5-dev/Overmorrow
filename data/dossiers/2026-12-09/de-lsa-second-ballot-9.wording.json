@@ -1,0 +1,32 @@
+{
+ "claim": "The Landtag of Saxony-Anhalt holds a second ballot on the Minister-President on Tuesday 8 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-06T19:17:58Z",
+   "ambiguous": true,
+   "scenario": "If the first vote is invalidated and the presiding officer announces the result of a rerun formally designated as the first ballot, one reader could count it because members voted a second time, while another could resolve NO because no formal zweiter Wahlgang took place.",
+   "yes_requires": "Between 09:30 and 23:59 Europe/Berlin time on 8 December 2026, the Landtag in Magdeburg must hold a second vote in the Minister-President election, and the presiding officer must announce that vote's result by 23:59.",
+   "decided_by": "The Landtag's record of the sitting or reporting by MDR or dpa. If none of those sources can be read, the claim stays pending."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-06T19:17:59Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Between 09:30 and 23:59 (Europe/Berlin) on 8 December 2026, the members of the Landtag of Saxony-Anhalt in Magdeburg must vote a second time (zweiter Wahlgang) in the election of the Minister-President, and the presiding officer must announce the result of that second ballot by 23:59.",
+   "decided_by": "The official record of the Landtag of Saxony-Anhalt, MDR, or dpa."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-06T19:19:08Z",
+   "ambiguous": true,
+   "scenario": "Members vote again the same day and the presiding officer announces that result before 23:59, but the Landtag record, MDR, and dpa all call it a repetition of an invalid first ballot, not the formal zweiter Wahlgang. One reader treats any second vote plus an announced result as YES; the other requires a ballot designated zweiter Wahlgang and resolves NO.",
+   "yes_requires": "Between 09:30 and 23:59 Europe/Berlin on 8 December 2026, the Landtag in Magdeburg holds a second ballot (zweiter Wahlgang) for Minister-President: members vote a second time and the presiding officer announces that ballot’s result by 23:59.",
+   "decided_by": "The Landtag’s record, or MDR, or dpa; if none of these can be read, the claim stays pending rather than resolving NO."
+  }
+ ]
+}

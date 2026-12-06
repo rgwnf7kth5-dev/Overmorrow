@@ -688,7 +688,22 @@
               "note": "No market on the 8 Dec vote itself. Partial matches without a date condition (next Minister-President, any ballot, any day): Polymarket Siegmund 0.83 (vol ~$427k, liq ~$8k), Kalshi 0.87, Manifold 'from AfD' 0.70; Polymarket 'AfD part of a state government in 2026' 0.795. They are upper bounds for this claim, not matches."
             },
             "dossier": "data/dossiers/2026-12-09/de-lsa-siegmund-9.md",
-            "signals": "data/dossiers/2026-12-09/de-lsa-siegmund-9.signals.md"
+            "signals": "data/dossiers/2026-12-09/de-lsa-siegmund-9.signals.md",
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-06T19:08:57Z",
+                  "p_blind": 0.16,
+                  "p": 0.38,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -978,7 +993,51 @@
               "note": "Nothing matched. Indirect only: Polymarket prices CDU-linked names as next Minister-President (Müller 0.044, Weidinger 0.0335, Schulze 0.003, Zieschang 0.001); Riedel and Stehli are not listed."
             },
             "dossier": "data/dossiers/2026-12-09/de-lsa-cdu-candidate-9.md",
-            "signals": "data/dossiers/2026-12-09/de-lsa-cdu-candidate-9.signals.md"
+            "signals": "data/dossiers/2026-12-09/de-lsa-cdu-candidate-9.signals.md",
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-06T19:09:03Z",
+                  "p_blind": 0.55,
+                  "p": 0.42,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ],
+              "research": [
+                {
+                  "provider": "openai",
+                  "model": "gpt-6.2-sol",
+                  "at": "2026-12-06T19:15:38Z",
+                  "p": 0.61,
+                  "searches": 5,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-09/de-lsa-cdu-candidate-9.research.json"
+                },
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-06T19:16:44Z",
+                  "p": 0.8,
+                  "searches": 8,
+                  "sources": 14,
+                  "trace": "data/dossiers/2026-12-09/de-lsa-cdu-candidate-9.research.json"
+                },
+                {
+                  "provider": "xai",
+                  "model": "grok-4.7",
+                  "at": "2026-12-06T19:17:09Z",
+                  "p": 0.41,
+                  "searches": 16,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-09/de-lsa-cdu-candidate-9.research.json"
+                }
+              ]
+            }
           }
         },
         {
@@ -1169,7 +1228,51 @@
               "note": "Nothing matched: no market on the number or day of ballots."
             },
             "dossier": "data/dossiers/2026-12-09/de-lsa-second-ballot-9.md",
-            "signals": "data/dossiers/2026-12-09/de-lsa-second-ballot-9.signals.md"
+            "signals": "data/dossiers/2026-12-09/de-lsa-second-ballot-9.signals.md",
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-06T19:08:59Z",
+                  "p_blind": 0.38,
+                  "p": 0.35,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ],
+              "research": [
+                {
+                  "provider": "openai",
+                  "model": "gpt-6.2-sol",
+                  "at": "2026-12-06T19:11:11Z",
+                  "p": 0.76,
+                  "searches": 6,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-09/de-lsa-second-ballot-9.research.json"
+                },
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-06T19:11:40Z",
+                  "p": 0.72,
+                  "searches": 6,
+                  "sources": 18,
+                  "trace": "data/dossiers/2026-12-09/de-lsa-second-ballot-9.research.json"
+                },
+                {
+                  "provider": "xai",
+                  "model": "grok-4.7",
+                  "at": "2026-12-06T19:13:30Z",
+                  "p": 0.28,
+                  "searches": 14,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-09/de-lsa-second-ballot-9.research.json"
+                }
+              ]
+            }
           }
         }
       ]
@@ -1499,7 +1602,22 @@
               "note": "No market on a 49.3 on the PLFSS on 8 Dec. Related but different questions only (state budget enacted by 31 Dec; 49.3 on the state budget before 1 Jan; Lecornu stays PM) - listed in the signals file."
             },
             "dossier": "data/dossiers/2026-12-09/fr-plfss-493-9.md",
-            "signals": "data/dossiers/2026-12-09/fr-plfss-493-9.signals.md"
+            "signals": "data/dossiers/2026-12-09/fr-plfss-493-9.signals.md",
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-06T19:08:59Z",
+                  "p_blind": 0.65,
+                  "p": 0.68,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -1686,7 +1804,22 @@
               "note": "No market on a censure motion being tabled on 8 Dec; related different questions listed in the signals file."
             },
             "dossier": "data/dossiers/2026-12-09/fr-plfss-censure-motion-9.md",
-            "signals": "data/dossiers/2026-12-09/fr-plfss-censure-motion-9.signals.md"
+            "signals": "data/dossiers/2026-12-09/fr-plfss-censure-motion-9.signals.md",
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-06T19:08:58Z",
+                  "p_blind": 0.45,
+                  "p": 0.33,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -1955,7 +2088,51 @@
               "note": "No market on the release or content of the stopgap text. Related but different: 'Government shutdown by December 12?' Yes 0.235 (vol about 302k USD), 'by December 31?' Yes 0.265; a thin Iran war-powers market. Details in the signals files."
             },
             "dossier": "data/dossiers/2026-12-09/us-cr-text-published-9.md",
-            "signals": "data/dossiers/2026-12-09/us-cr-text-published-9.signals.md"
+            "signals": "data/dossiers/2026-12-09/us-cr-text-published-9.signals.md",
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-06T19:08:59Z",
+                  "p_blind": 0.62,
+                  "p": 0.58,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ],
+              "research": [
+                {
+                  "provider": "openai",
+                  "model": "gpt-6.2-sol",
+                  "at": "2026-12-06T19:16:41Z",
+                  "p": 0.76,
+                  "searches": 7,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-09/us-cr-text-published-9.research.json"
+                },
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-06T19:17:39Z",
+                  "p": 0.68,
+                  "searches": 8,
+                  "sources": 7,
+                  "trace": "data/dossiers/2026-12-09/us-cr-text-published-9.research.json"
+                },
+                {
+                  "provider": "xai",
+                  "model": "grok-4.7",
+                  "at": "2026-12-06T19:17:47Z",
+                  "p": 0.64,
+                  "searches": 11,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-09/us-cr-text-published-9.research.json"
+                }
+              ]
+            }
           }
         },
         {
@@ -2157,7 +2334,22 @@
               "note": "No market on the release or content of the stopgap text. Related but different: 'Government shutdown by December 12?' Yes 0.235 (vol about 302k USD), 'by December 31?' Yes 0.265; a thin Iran war-powers market. Details in the signals files."
             },
             "dossier": "data/dossiers/2026-12-09/us-cr-text-iran-limit-9.md",
-            "signals": "data/dossiers/2026-12-09/us-cr-text-iran-limit-9.signals.md"
+            "signals": "data/dossiers/2026-12-09/us-cr-text-iran-limit-9.signals.md",
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-06T19:09:40Z",
+                  "p_blind": 0.22,
+                  "p": 0.22,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -2462,7 +2654,22 @@
               "note": "Nothing matched."
             },
             "dossier": "data/dossiers/2026-12-09/cz-unemp-51-9.md",
-            "signals": "data/dossiers/2026-12-09/cz-unemp-51-9.signals.md"
+            "signals": "data/dossiers/2026-12-09/cz-unemp-51-9.signals.md",
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-06T19:09:38Z",
+                  "p_blind": 0.35,
+                  "p": 0.35,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -2722,7 +2929,22 @@
               "note": "nothing matched"
             },
             "dossier": "data/dossiers/2026-12-09/eu-epsco-meddev-9.md",
-            "signals": "data/dossiers/2026-12-09/eu-epsco-meddev-9.signals.md"
+            "signals": "data/dossiers/2026-12-09/eu-epsco-meddev-9.signals.md",
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-06T19:09:26Z",
+                  "p_blind": 0.96,
+                  "p": 0.95,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -3064,7 +3286,51 @@
               "note": "nothing matched; only unrelated questions"
             },
             "dossier": "data/dossiers/2026-12-09/de-tk-dividend-9.md",
-            "signals": "data/dossiers/2026-12-09/de-tk-dividend-9.signals.md"
+            "signals": "data/dossiers/2026-12-09/de-tk-dividend-9.signals.md",
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-06T19:09:30Z",
+                  "p_blind": 0.78,
+                  "p": 0.78,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ],
+              "research": [
+                {
+                  "provider": "openai",
+                  "model": "gpt-6.2-sol",
+                  "at": "2026-12-06T19:11:48Z",
+                  "p": 0.86,
+                  "searches": 6,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-09/de-tk-dividend-9.research.json"
+                },
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-06T19:12:42Z",
+                  "p": 0.78,
+                  "searches": 8,
+                  "sources": 13,
+                  "trace": "data/dossiers/2026-12-09/de-tk-dividend-9.research.json"
+                },
+                {
+                  "provider": "xai",
+                  "model": "grok-4.7",
+                  "at": "2026-12-06T19:13:25Z",
+                  "p": 0.68,
+                  "searches": 13,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-09/de-tk-dividend-9.research.json"
+                }
+              ]
+            }
           }
         },
         {
@@ -3285,7 +3551,22 @@
               "note": "nothing matched; only unrelated questions"
             },
             "dossier": "data/dossiers/2026-12-09/de-tk-ebit-9.md",
-            "signals": "data/dossiers/2026-12-09/de-tk-ebit-9.signals.md"
+            "signals": "data/dossiers/2026-12-09/de-tk-ebit-9.signals.md",
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-06T19:09:31Z",
+                  "p_blind": 0.82,
+                  "p": 0.81,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -3630,7 +3911,22 @@
               "note": "nothing matched; only unrelated questions returned"
             },
             "dossier": "data/dossiers/2026-12-09/sk-nrsr-transaction-tax-9.md",
-            "signals": "data/dossiers/2026-12-09/sk-nrsr-transaction-tax-9.signals.md"
+            "signals": "data/dossiers/2026-12-09/sk-nrsr-transaction-tax-9.signals.md",
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-06T19:09:42Z",
+                  "p_blind": 0.78,
+                  "p": 0.76,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -3913,7 +4209,51 @@
               "note": "nothing matched; only unrelated questions returned"
             },
             "dossier": "data/dossiers/2026-12-09/sk-nrsr-constitution-9.md",
-            "signals": "data/dossiers/2026-12-09/sk-nrsr-constitution-9.signals.md"
+            "signals": "data/dossiers/2026-12-09/sk-nrsr-constitution-9.signals.md",
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-06T19:10:11Z",
+                  "p_blind": 0.77,
+                  "p": 0.77,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ],
+              "research": [
+                {
+                  "provider": "openai",
+                  "model": "gpt-6.2-sol",
+                  "at": "2026-12-06T19:13:22Z",
+                  "p": 0.9,
+                  "searches": 6,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-09/sk-nrsr-constitution-9.research.json"
+                },
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-06T19:14:26Z",
+                  "p": 0.87,
+                  "searches": 9,
+                  "sources": 9,
+                  "trace": "data/dossiers/2026-12-09/sk-nrsr-constitution-9.research.json"
+                },
+                {
+                  "provider": "xai",
+                  "model": "grok-4.7",
+                  "at": "2026-12-06T19:15:42Z",
+                  "p": 0.36,
+                  "searches": 18,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-09/sk-nrsr-constitution-9.research.json"
+                }
+              ]
+            }
           }
         }
       ]
@@ -4223,7 +4563,22 @@
               "note": "Only unrelated results. No market."
             },
             "dossier": "data/dossiers/2026-12-09/cz-retail-4pct-9.md",
-            "signals": "data/dossiers/2026-12-09/cz-retail-4pct-9.signals.md"
+            "signals": "data/dossiers/2026-12-09/cz-retail-4pct-9.signals.md",
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-06T19:10:01Z",
+                  "p_blind": 0.53,
+                  "p": 0.53,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -4580,7 +4935,51 @@
               "note": "No matching market; all results unrelated."
             },
             "dossier": "data/dossiers/2026-12-09/cz-babis-hcmc-deals-9.md",
-            "signals": "data/dossiers/2026-12-09/cz-babis-hcmc-deals-9.signals.md"
+            "signals": "data/dossiers/2026-12-09/cz-babis-hcmc-deals-9.signals.md",
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-06T19:10:23Z",
+                  "p_blind": 0.62,
+                  "p": 0.58,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ],
+              "research": [
+                {
+                  "provider": "openai",
+                  "model": "gpt-6.2-sol",
+                  "at": "2026-12-06T19:14:00Z",
+                  "p": 0.78,
+                  "searches": 5,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-09/cz-babis-hcmc-deals-9.research.json"
+                },
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-06T19:15:04Z",
+                  "p": 0.84,
+                  "searches": 14,
+                  "sources": 11,
+                  "trace": "data/dossiers/2026-12-09/cz-babis-hcmc-deals-9.research.json"
+                },
+                {
+                  "provider": "xai",
+                  "model": "grok-4.7",
+                  "at": "2026-12-06T19:16:00Z",
+                  "p": 0.58,
+                  "searches": 14,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-09/cz-babis-hcmc-deals-9.research.json"
+                }
+              ]
+            }
           }
         },
         {
@@ -4797,7 +5196,22 @@
               "note": "No matching market; all results unrelated."
             },
             "dossier": "data/dossiers/2026-12-09/cz-babis-vietnam-total-9.md",
-            "signals": "data/dossiers/2026-12-09/cz-babis-vietnam-total-9.signals.md"
+            "signals": "data/dossiers/2026-12-09/cz-babis-vietnam-total-9.signals.md",
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-06T19:10:11Z",
+                  "p_blind": 0.62,
+                  "p": 0.56,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -5113,7 +5527,22 @@
               "note": "no matching market"
             },
             "dossier": "data/dossiers/2026-12-09/de-industry-up-9.md",
-            "signals": "data/dossiers/2026-12-09/de-industry-up-9.signals.md"
+            "signals": "data/dossiers/2026-12-09/de-industry-up-9.signals.md",
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-06T19:10:12Z",
+                  "p_blind": 0.44,
+                  "p": 0.45,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -5370,7 +5799,22 @@
               "note": "nothing matched; only unrelated sports questions returned"
             },
             "dossier": "data/dossiers/2026-12-09/cz-us-krumlov-9.md",
-            "signals": "data/dossiers/2026-12-09/cz-us-krumlov-9.signals.md"
+            "signals": "data/dossiers/2026-12-09/cz-us-krumlov-9.signals.md",
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-06T19:10:20Z",
+                  "p_blind": 0.88,
+                  "p": 0.91,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -5644,7 +6088,22 @@
               "note": "nothing matched (export-control, tariff-rate and e-sports questions only)"
             },
             "dossier": "data/dossiers/2026-12-09/cn-exports-nov-9.md",
-            "signals": "data/dossiers/2026-12-09/cn-exports-nov-9.signals.md"
+            "signals": "data/dossiers/2026-12-09/cn-exports-nov-9.signals.md",
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-argon",
+                  "at": "2026-12-06T19:10:38Z",
+                  "p_blind": 0.78,
+                  "p": 0.76,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ]
+            }
           }
         }
       ]
@@ -6344,5 +6803,54 @@
       "why": "Agendas not readable; nothing reported. The immunity committee would matter only if a request to lift an MP's immunity is on its agenda - not established, and claims about named people's criminal matters are excluded anyway.",
       "source": "https://www.psp.cz/sqw/hp.sqw?k=202&r=2026&c=50"
     }
-  ]
+  ],
+  "external_run": {
+    "at": "2026-12-06T19:24:10Z",
+    "providers": [
+      "openai gpt-6.2-sol",
+      "google gemini-4-argon",
+      "xai grok-4.7"
+    ],
+    "binary_claims": 19,
+    "forecasts": 19,
+    "contested": [
+      "de-lsa-second-ballot-9",
+      "de-tk-dividend-9",
+      "sk-nrsr-constitution-9",
+      "cz-babis-hcmc-deals-9",
+      "de-lsa-cdu-candidate-9",
+      "us-cr-text-published-9"
+    ],
+    "research": 18,
+    "wording_flags": [
+      {
+        "claim": "cz-unemp-51-9",
+        "flagged_by": [
+          "openai",
+          "google",
+          "xai"
+        ],
+        "file": "data/dossiers/2026-12-09/cz-unemp-51-9.wording.json"
+      },
+      {
+        "claim": "sk-nrsr-transaction-tax-9",
+        "flagged_by": [
+          "openai",
+          "google",
+          "xai"
+        ],
+        "file": "data/dossiers/2026-12-09/sk-nrsr-transaction-tax-9.wording.json"
+      },
+      {
+        "claim": "sk-nrsr-constitution-9",
+        "flagged_by": [
+          "openai",
+          "google",
+          "xai"
+        ],
+        "file": "data/dossiers/2026-12-09/sk-nrsr-constitution-9.wording.json"
+      }
+    ],
+    "failed": []
+  }
 }

@@ -1,0 +1,32 @@
+{
+ "claim": "On Tuesday 8 December 2026 the National Council of the Slovak Republic votes on at least one of the two constitutional amendments that would let voters end the parliament's term early (the government's bill on a popular vote to recall the National Council and the Hlas-SD deputies' bill on a referendum) as a whole, and neither obtains the 90 votes needed.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-06T19:20:12Z",
+   "ambiguous": true,
+   "scenario": "If one bill gets 90 votes at 10:45 and the other falls short at noon, a reader applying the calendar-day approval rule would resolve NO, while a reader counting only votes within the event window would resolve YES.",
+   "yes_requires": "At least one of the two specified constitutional bills must be voted on as a whole on 8 December 2026 between 11:00 and 23:59 Bratislava time, and neither bill may receive 90 or more votes in favor.",
+   "decided_by": "The National Council’s official vote record or TASR reporting. Missing evidence leaves the claim pending."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-06T19:20:20Z",
+   "ambiguous": true,
+   "scenario": "In the Slovak National Council, bills go through three readings, and a vote on the bill 'as a whole' (o návrhu zákona ako o celku) is held at the end of the third reading, where a constitutional bill requires 90 votes to pass. However, a first-reading vote to advance a bill to the second reading is also a vote on the whole draft and only requires a simple majority (up to 76 votes). If one of the bills is only in its first reading on 8 December and passes to the second reading with, for example, 78 votes, careful readers could disagree on whether a first-reading vote counts as a vote on the bil",
+   "yes_requires": "On 8 December 2026 (Bratislava time), the National Council of the Slovak Republic must hold a vote on at least one of the two specified constitutional amendment bills as a whole, and neither of the two bills may receive 90 or more votes.",
+   "decided_by": "The National Council vote record or the News Agency of the Slovak Republic (TASR)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-06T19:21:39Z",
+   "ambiguous": true,
+   "scenario": "The National Council vote record shows 89 votes in favour on an as-a-whole vote on one of the two bills, while TASR reports 90 for that same vote; the criterion accepts either source and does not say which controls if they disagree, so one reader resolves YES and the other NO.",
+   "yes_requires": "Between 11:00 and 23:59 Europe/Bratislava on 8 December 2026, the National Council holds a vote on at least one of the two specified constitutional bills as a whole—the government bill on a popular vote to recall the National Council, or the Hlas-SD deputies’ bill on a referendum—and neither bill receives 90 or more votes.",
+   "decided_by": "The National Council vote record or TASR"
+  }
+ ]
+}

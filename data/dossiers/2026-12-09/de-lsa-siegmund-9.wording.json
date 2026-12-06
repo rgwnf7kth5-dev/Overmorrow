@@ -1,0 +1,32 @@
+{
+ "claim": "The Landtag of Saxony-Anhalt elects Ulrich Siegmund (AfD) Minister-President on Tuesday 8 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-06T19:17:53Z",
+   "ambiguous": true,
+   "scenario": "If voting opens just before 09:30 but closes after 09:30 and the presiding officer then declares Siegmund elected, one reader could count the ballot because it concluded within the window, while another could exclude it because it began outside the window.",
+   "yes_requires": "In the Landtag in Magdeburg on 8 December 2026, the presiding officer must declare Ulrich Siegmund elected Minister-President in a ballot held from 09:30 to 23:59 Europe/Berlin time. He needs at least 42 votes in either of the first two ballots, or a majority of the votes cast as announced by the presiding officer in a third ballot held that day. Acceptance and the oath are not required.",
+   "decided_by": "The presiding officer's declaration determines the result, as documented by the Landtag's sitting record or reported by MDR or dpa. If none of those sources can be read, the claim stays pending."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-06T19:17:56Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Ulrich Siegmund must be declared elected Minister-President by the presiding officer in a ballot held in the Landtag in Magdeburg between 09:30 and 23:59 (Europe/Berlin) on Tuesday, 8 December 2026, receiving at least 42 votes in a first or second ballot, or a majority of the votes cast as announced by the presiding officer in a third ballot.",
+   "decided_by": "The declaration of the presiding officer of the Landtag of Saxony-Anhalt, as verified through the Landtag's official record of the sitting, MDR, or dpa."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-06T19:19:50Z",
+   "ambiguous": true,
+   "scenario": "Afterwards the Landtag record says Siegmund was not declared elected, while a still-readable MDR or dpa report says the presiding officer declared him elected; the criterion names those sources with 'or' and no priority, so one careful reader resolves YES and the other NO.",
+   "yes_requires": "In a ballot held in the Landtag in Magdeburg between 09:30 and 23:59 Europe/Berlin on 8 December 2026, the presiding officer declares Ulrich Siegmund elected Minister-President by 23:59. A first or second ballot must reach at least 42 votes; on a third ballot the same day, the majority of votes cast as announced by the presiding officer is enough. Acceptance and the oath are not required.",
+   "decided_by": "The presiding officer's declaration, taken from the Landtag record of the sitting or from MDR or dpa (if none can be read, the claim stays pending rather than NO)."
+  }
+ ]
+}

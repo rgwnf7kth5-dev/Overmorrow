@@ -1,0 +1,32 @@
+{
+ "claim": "China's exports in November 2026, in US dollar terms, grew by at least 27% from a year earlier, according to the customs data released on 8 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-06T19:21:43Z",
+   "ambiguous": true,
+   "scenario": "If customs publishes 26.96% and Reuters reports it rounded to 27.0%, one reader could resolve NO using the more precise official figure, while another could resolve YES using the figure from an allowed news source. The criterion does not say which figure takes precedence.",
+   "yes_requires": "China’s General Administration of Customs must first release its November 2026 trade data within the specified Beijing-time window on 8 December 2026, and the published year-on-year growth rate for exports in US dollar terms must be at least 27.0%.",
+   "decided_by": "The customs release determines whether the data were published on time. The growth figure may come from customs itself or from Xinhua, Reuters, AP, or AFP reporting on that release."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-06T19:21:43Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "China's General Administration of Customs must publish its first release of November 2026 trade data on 8 December 2026 (by 23:59 Beijing time) showing a year-on-year export growth in US dollar terms of 27.0% or more.",
+   "decided_by": "China's General Administration of Customs (or reports of its data by Xinhua, Reuters, AP, or AFP)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-06T19:22:46Z",
+   "ambiguous": true,
+   "scenario": "Customs' release states USD export growth of 26.8%, while Reuters or Xinhua, citing the same release, reports 27.0% or 27.1% because of rounding, a same-day correction, or a mix-up with the yuan series. The criterion accepts customs and those wires but sets no priority if they disagree, so one reader resolves NO from the customs text and another YES from a wire report.",
+   "yes_requires": "China's General Administration of Customs must publish by 23:59 Beijing time on 8 December 2026 its first release of November 2026 trade data, and the year-on-year US-dollar export growth in that release, as stated by customs or reported from it by Xinhua, Reuters, AP, or AFP, must be 27.0% or higher.",
+   "decided_by": "China's General Administration of Customs via its published figure, or Xinhua, Reuters, AP, or AFP reporting that customs figure."
+  }
+ ]
+}

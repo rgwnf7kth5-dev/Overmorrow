@@ -1,0 +1,32 @@
+{
+ "claim": "The Constitutional Court's ruling in case III. ÚS 3388/24, announced on 8 December 2026, upholds the constitutional complaint of the Roman Catholic parish – prelature Český Krumlov at least in part (it finds a violation of the complainant's rights and annuls at least one contested decision).",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-06T19:21:30Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Constitutional Court announces its ruling (nález) in case III. ÚS 3388/24 on 8 December 2026 between 14:00 and 23:59 Europe/Prague time, and the ruling annuls at least one of the listed contested decisions. If the ruling is announced in that window but its operative part has not been published, the claim remains pending.",
+   "decided_by": "The Czech Constitutional Court’s announcement and operative ruling, as documented by its press release or weekly summary of rulings, NALUS, or ČTK."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-06T19:21:39Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Constitutional Court of the Czech Republic must announce its ruling (nález) in case III. ÚS 3388/24 on 8 December 2026, and the ruling must grant the constitutional complaint at least in part by annulling at least one of the specified contested decisions (Supreme Court 28 Cdo 2043/2024-520, High Court in Prague 4 Co 32/2023-488, Regional Court in České Budějovice 11 C 106/2016, 11 C 107/2016, ",
+   "decided_by": "The Constitutional Court of the Czech Republic, as reported in its press release, weekly summary of rulings, the NALUS database, or by the Czech News Agency (ČTK)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-06T19:24:10Z",
+   "ambiguous": true,
+   "scenario": "Inside the window, NALUS and the press release show the nález annuls only one paragraph of Regional Court decision 11 C 109/2016-449 and otherwise dismisses the complaint. One reader treats that as a partial grant that annuls a listed decision and resolves YES; the other treats annulment of at least one listed decision as requiring a listed decision to be quashed in full and resolves NO.",
+   "yes_requires": "A nález in III. ÚS 3388/24 must be announced on 8 December 2026 and, under the event-window rule, between 14:00 and 23:59 Europe/Prague, and must grant the complaint at least in part by annulling at least one of the listed decisions (Supreme Court 28 Cdo 2043/2024-520, High Court in Prague 4 Co 32/2023-488, or Regional Court in České Budějovice 11 C 106/2016, 11 C 107/2016, or 11 C 109/2016-449), ",
+   "decided_by": "The Czech Constitutional Court's nález in III. ÚS 3388/24, as reported by its press release, weekly summary of rulings, NALUS, or ČTK."
+  }
+ ]
+}

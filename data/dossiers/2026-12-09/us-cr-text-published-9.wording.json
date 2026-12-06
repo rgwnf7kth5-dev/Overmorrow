@@ -1,0 +1,32 @@
+{
+ "claim": "Text of a stopgap funding measure that would extend US federal appropriations beyond 11 December 2026 is made public by the Republican congressional leadership or by the House or Senate Appropriations Committee by 23:59 Eastern time on Tuesday 8 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-06T19:18:15Z",
+   "ambiguous": true,
+   "scenario": "If the only qualifying text is posted at 20:00 UTC on December 6 and that is before the forecast freeze, one reader would resolve YES under the explicit early-release clause, while another would resolve NO under the event-window rule. Separately, if available reports give conflicting posting times on opposite sides of the deadline, one reader could keep the claim pending under the timing-evidence rule while another could resolve NO because no in-window release was established.",
+   "yes_requires": "Qualifying legislative text that would extend U.S. federal appropriations beyond December 11, 2026 must be made public by 11:59 p.m. Eastern on December 8 through a listed website, a qualifying Senate amendment filing, or a release by Thune’s or Johnson’s office. A summary, outline, announced deal without text, leaked draft, or minority-only release does not count. The criterion also counts qualif",
+   "decided_by": "The resolver checks appropriations.senate.gov, appropriations.house.gov, rules.house.gov, docs.house.gov, Senate amendment filings by or for Thune or Collins, and releases by Thune’s or Johnson’s offi"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-06T19:18:20Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Legislative text extending US federal appropriations beyond 11 December 2026 must be posted on appropriations.senate.gov, appropriations.house.gov, rules.house.gov, or docs.house.gov, filed as a Senate amendment by or for Majority Leader Thune or Chair Collins, or released by the office of Thune or Speaker Johnson, between 18:05 UTC on 6 December 2026 and 23:59 Eastern time on 8 December 2026.",
+   "decided_by": "Official congressional websites (appropriations.senate.gov, appropriations.house.gov, rules.house.gov, docs.house.gov) or reports from Roll Call, CNN, NBC News, CBS News, Reuters, or AP."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-06T19:19:40Z",
+   "ambiguous": true,
+   "scenario": "Qualifying text is posted on docs.house.gov at 22:00 UTC on 6 December 2026, after 18:05 UTC but before the event window opens at 2026-12-07T05:30:00+01:00. One reader resolves YES under the criterion’s statement that such text counts; another resolves NO because it is outside the window and the window rule says the claim is NO if the event does not occur in the window. They also cannot tell whether that posting was before the undefined forecast freeze. If the deadline instead passes with the outlets silent or contradicting each other on timing, one reader resolves NO and another leaves the cl",
+   "yes_requires": "By 23:59 Eastern time on 8 December 2026, legislative text—a bill, or an amendment or substitute to H.R.2913 or another vehicle—that would extend US federal appropriations beyond 11 December 2026 must have been posted on appropriations.senate.gov, appropriations.house.gov, rules.house.gov, or docs.house.gov, filed in the Senate as an amendment by or for Majority Leader Thune or Appropriations Chai",
+   "decided_by": "The four named congressional websites and reports by Roll Call, CNN, NBC News, CBS News, Reuters, or AP; no other adjudicator is named."
+  }
+ ]
+}

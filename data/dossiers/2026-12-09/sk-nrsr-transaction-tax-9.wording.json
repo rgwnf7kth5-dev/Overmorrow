@@ -1,0 +1,32 @@
+{
+ "claim": "On Tuesday 8 December 2026 the National Council of the Slovak Republic approves, in the final vote, the SNS deputies' amendment to the Income Tax Act in a wording that abolishes the financial transaction tax from 1 January 2028.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-06T19:19:58Z",
+   "ambiguous": true,
+   "scenario": "If the Council passes the qualifying text at 10:55 Bratislava time on 8 December, one reader could resolve YES under the criterion covering that calendar date, while another could resolve NO because the event window starts at 11:00.",
+   "yes_requires": "The National Council must pass the SNS deputies’ Income Tax Act amendment as a whole in a final vote within the stated Bratislava-time window on 8 December 2026. The text passed must abolish the financial transaction tax effective 1 January 2028.",
+   "decided_by": "The National Council’s final vote and the text it approves, as evidenced by the Council’s vote record or TASR reporting. Missing evidence leaves the claim pending."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-06T19:20:04Z",
+   "ambiguous": true,
+   "scenario": "The bill passes with a partial repeal or narrowing of the financial transaction tax from 1 January 2028 (for example, abolishing it only for sole proprietors and small businesses while keeping it for large corporations), leading to disagreement over whether this constitutes 'the abolition of the financial transaction tax'.",
+   "yes_requires": "The National Council of the Slovak Republic must pass the SNS deputies' amendment to the Income Tax Act as a whole on 8 December 2026 (Bratislava time), and the approved text must abolish the financial transaction tax effective 1 January 2028.",
+   "decided_by": "The National Council of the Slovak Republic vote record or the News Agency of the Slovak Republic (TASR)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-06T19:22:46Z",
+   "ambiguous": true,
+   "scenario": "The vote record shows that on 8 December 2026 at 10:30 Europe/Bratislava the National Council passed the bill as a whole in a text abolishing the financial transaction tax from 1 January 2028. One reader resolves YES under the criterion's full-day rule; another resolves NO because the passage is outside the 11:00–23:59 window.",
+   "yes_requires": "The National Council passes the bill as a whole and the approved text contains abolition of the financial transaction tax from 1 January 2028, shown by the National Council vote record or TASR; the criterion places this on 8 December 2026 (Bratislava time), while the window also requires the passage to occur from 11:00 to 23:59 Europe/Bratislava.",
+   "decided_by": "National Council vote record or TASR"
+  }
+ ]
+}

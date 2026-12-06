@@ -1,0 +1,32 @@
+{
+ "claim": "In the first ballot on a Minister-President held in the Landtag of Saxony-Anhalt on Tuesday 8 December 2026, a candidate nominated by the CDU parliamentary group (alone or jointly with other groups) stands.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-06T19:17:52Z",
+   "ambiguous": true,
+   "scenario": "If voting opens at 09:29 and closes at 09:35 with a CDU-nominated candidate on the ballot, one reader could count the ballot as held within the window because voting took place after 09:30, while another could exclude it because the ballot opened before 09:30. The criterion does not specify which point in the ballot determines its time.",
+   "yes_requires": "The Saxony-Anhalt Landtag holds a first ballot for Minister-President on 8 December 2026 between 09:30 and 23:59 Europe/Berlin time, and at least one candidate actually put to the vote was nominated by the CDU parliamentary group, either alone or as a named co-proposer.",
+   "decided_by": "The Landtag’s printed nomination paper or official sitting record establishes who proposed the candidate. If those sources cannot be read, MDR or dpa can establish that the CDU parliamentary group was"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-06T19:17:53Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Landtag of Saxony-Anhalt must hold a first ballot for Minister-President between 09:30 and 23:59 (Europe/Berlin) on 8 December 2026, and at least one candidate voted on in that ballot must have been officially nominated by the CDU parliamentary group (alone or as a named co-proposer) without being withdrawn prior to the vote.",
+   "decided_by": "The Landtag's printed nomination paper (Wahlvorschlag/Drucksache) or the Landtag's official record of the sitting, or if those are unavailable, reporting by MDR or dpa."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-06T19:19:00Z",
+   "ambiguous": true,
+   "scenario": "The ballot is opened at 09:00 and the result is announced at 09:50. One reader dates it by the opening, outside the window, and resolves NO; the other dates it by the conclusion, inside the window, and resolves YES.",
+   "yes_requires": "On 8 December 2026 (Europe/Berlin), between 09:30 and 23:59, the Landtag of Saxony-Anhalt holds a first Minister-President ballot in which at least one candidate put to the vote was nominated by the CDU parliamentary group, alone or as a named co-proposer with other groups.",
+   "decided_by": "The Landtag printed nomination paper (Wahlvorschlag/Drucksache) or the record of the sitting; if those cannot be read, MDR or dpa naming the CDU group as nominator. If none of these can be read, the c"
+  }
+ ]
+}

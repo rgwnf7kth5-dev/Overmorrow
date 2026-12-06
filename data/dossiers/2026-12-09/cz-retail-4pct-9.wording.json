@@ -1,0 +1,32 @@
+{
+ "claim": "Czech retail sales excluding motor vehicles grew by 4.0% or more year on year in October 2026, according to ČSÚ's first estimate.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-06T19:20:26Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "ČSÚ must publish “Maloobchod – říjen 2026” within the specified 8 December 2026 Prague-time window, and the first sentence must report a real, working-day-adjusted year-on-year increase of at least 4.0% in October 2026 retail sales excluding motor vehicles.",
+   "decided_by": "The publication timing and wording of ČSÚ’s original release. Later revisions do not count. If the release cannot be read, resolution remains pending; confirmed nonpublication within the window is NO."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-06T19:20:30Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The first sentence of the Czech Statistical Office (ČSÚ) release 'Maloobchod – říjen 2026', published on 8 Dec 2026 by 23:59 Prague time, must report a real, working-day-adjusted year-on-year growth of 4.0% or higher for retail sales excluding motor vehicles in October 2026.",
+   "decided_by": "The first sentence of ČSÚ's release 'Maloobchod – říjen 2026'."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-06T19:21:56Z",
+   "ambiguous": true,
+   "scenario": "The release appears on time, but the first sentence gives a month-on-month rate or a real year-on-year rate labeled only as calendar-adjusted, or for retail including motor vehicles, while the working-day-adjusted excluding-motor-vehicles rate is only in a later sentence. One reader counts the headline figure as YES; the other finds neither a qualifying first-sentence rate of 4.0% or higher nor a stated rate of 3.9% or lower, so not a clear NO.",
+   "yes_requires": "ČSÚ publishes the release “Maloobchod – říjen 2026” by 23:59 Prague time on 8 Dec 2026, and the first sentence of that release states that the real, working-day-adjusted year-on-year change in retail sales excluding motor vehicles for October 2026 is 4.0% or higher. Later revisions do not count.",
+   "decided_by": "The wording of the first sentence of that named ČSÚ release, not a later revision or any other source."
+  }
+ ]
+}

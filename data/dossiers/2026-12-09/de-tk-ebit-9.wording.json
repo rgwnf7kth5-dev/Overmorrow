@@ -1,0 +1,32 @@
+{
+ "claim": "Thyssenkrupp reports group adjusted EBIT of at least EUR 700 million for fiscal year 2025/26 in the annual results it publishes on Tuesday 8 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-06T19:19:49Z",
+   "ambiguous": true,
+   "scenario": "If the press release and annual report are published simultaneously and the release gives a rounded headline of EUR 0.7 billion while the report gives EUR 699 million, one reader could count the headline as meeting the threshold while another could use the more precise figure. The criterion does not specify which presentation takes precedence.",
+   "yes_requires": "Within the stated Europe/Berlin window on 8 December 2026, thyssenkrupp AG must publish its annual-results press release or annual report stating a first-reported fiscal 2025/26 group adjusted EBIT of at least EUR 700 million.",
+   "decided_by": "Thyssenkrupp AG’s official annual-results press release or annual report, using the group headline figure as first published. A confirmed postponement is NO; missing evidence leaves the claim pending."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-06T19:19:53Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Thyssenkrupp AG must publish a press release or annual report on 8 December 2026 (Europe/Berlin time) that states a group headline adjusted EBIT of at least EUR 700 million for fiscal year 2025/26.",
+   "decided_by": "The official annual results press release or annual report published by thyssenkrupp AG on 8 December 2026."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-06T19:20:25Z",
+   "ambiguous": true,
+   "scenario": "The release leads with adjusted EBIT from continuing operations of EUR 750 million and also states group adjusted EBIT, including discontinued operations, of EUR 680 million. One reader treats the prominent headline as the group headline figure (YES); the other uses the figure explicitly labeled group adjusted EBIT (NO).",
+   "yes_requires": "thyssenkrupp AG publishes a press release or annual report on 8 December 2026 (Europe/Berlin) whose first-reported group headline figure states group adjusted EBIT for fiscal 2025/26 of EUR 700 million or more.",
+   "decided_by": "The press release or annual report published by thyssenkrupp AG that day, not media recaps or later restatements."
+  }
+ ]
+}

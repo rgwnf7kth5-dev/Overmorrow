@@ -1,0 +1,32 @@
+{
+ "claim": "German industrial production rose in October from September (a month-on-month change above 0.0%)",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-06T19:20:49Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Within the stated Europe/Berlin window on 8 December 2026, Destatis must first publish 'Produktion im Oktober 2026' with a headline reporting a change strictly above 0.0% from September to October 2026 in real, seasonally and calendar-adjusted production in industry (Produzierendes Gewerbe).",
+   "decided_by": "The headline of the original Destatis release, not a later revision or the figure excluding energy and construction."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-06T19:20:55Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Destatis press release 'Produktion im Oktober 2026', published on 8 Dec 2026 (Europe/Berlin), must report a headline month-on-month change of real, seasonally and calendar-adjusted production in industry (Produzierendes Gewerbe) for October 2026 that is strictly greater than 0.0%.",
+   "decided_by": "Destatis (Federal Statistical Office of Germany) via its 'Produktion im Oktober 2026' press release."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-06T19:22:35Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The headline of the Destatis press release titled ‘Produktion im Oktober 2026’, published on 8 Dec 2026 (Europe/Berlin), must state a first-release month-on-month change above 0.0% for real, seasonally and calendar-adjusted production in industry (Produzierendes Gewerbe) for October 2026.",
+   "decided_by": "The headline of that Destatis (Statistisches Bundesamt) press release, not later revisions or the figure excluding energy and construction."
+  }
+ ]
+}
