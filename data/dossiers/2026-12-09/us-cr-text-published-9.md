@@ -80,3 +80,10 @@ Earlier claims of this running story in our editions, oldest first (1; 1 still p
 - https://www.washingtonexaminer.com/tag/government-shutdown/ ; https://www.nbcnews.com/politics/congress ; https://www.cbsnews.com/politics/ ; https://www.cnn.com/politics ; https://www.foxnews.com/politics (link lists, nothing newer on the text)
 - data/dossiers/2026-12-08/us-senate-cr-cloture-8.md (facts reused with their sources)
 - Unreachable: thehill.com (403), punchbowl.news (403), newsy-today.com (403), kalkine.com (403), docs.house.gov (empty page), en.wikipedia.org pages for individual CR laws (404).
+
+
+## Added after the vendors' search (evening of 2026-12-06)
+
+Facts named by other vendors' models in their own search (15 listed) and confirmed by our own agent on the page it read. Facts already in this dossier, facts that could not be confirmed on a read page, undated pages, forecasts, prices and opinions were left out.
+
+- Leaders working out the stopgap beyond 11 Dec are still weighing a defense munitions supplemental: the Pentagon comptroller asked for $45 billion, and House Democratic chief deputy whip Panetta said Democrats would likely back a $65-100 billion supplemental along with limits on offensive action against Iran. — https://www.briefs.co/news/pentagon-says-u-s-needs-45-billion-more-to-rebuild-munitions/ (published 2026-12-06T11:28:07-05:00, read 2026-12-06T20:12:59Z) "Representative Jimmy Panetta said Democrats plan to push for provisions that would restrict US offensive actions targeting Iran and to support a supplemental in the $65 billion to $100 billion range."

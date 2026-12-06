@@ -731,39 +731,74 @@
           },
           "dossier": "data/dossiers/2026-12-09/de-lsa-cdu-candidate-9.md",
           "signals": "data/dossiers/2026-12-09/de-lsa-cdu-candidate-9.signals.md",
-          "probability": 0.42,
+          "probability": 0.62,
           "forecast": {
             "agents": [
               {
                 "role": "base-rate",
                 "model": "claude-opus-5-5",
-                "at_blind": "2026-12-06T19:14:00+01:00",
+                "at_blind": "2026-12-06T21:19:01+01:00",
                 "inputs_blind": [
                   "dossier",
+                  "union-of-facts",
                   "reference-data"
                 ],
-                "p_blind": 0.41,
+                "p_blind": 0.59,
                 "p_held_blind": 0.92,
-                "p_if_held_blind": 0.45,
-                "reason_blind": "No reference class exists (dossier and pipeline/reference-classes.json), so I start from 50% and stay inside 15-85%. For a nomination (+0.3 log-odds): the new state board formally opened the way on 5 Dec, names (Riedel, Zieschang, Stehli) are circulating, and an own candidate gives CDU MPs a place for their secret vote, cutting defection risk to Siegmund. Against (-0.5): the group declared itself in opposition (14 of 15 for walking out in October), the party is split (Müller 53%), the earlier cross-party search failed for lack of a willing person, the group decides only minutes before 09:30 and a late filing or a nomination kept for a second ballot counts NO. Net p_if_held 0.45; p_held 0.92 from the other-scheduled slip rate 0.081 plus the court risk.",
+                "p_if_held_blind": 0.64,
+                "reason_blind": "No applicable class of >=10 cases exists, so I start from 0.5 and apply the case-only hint (0/2 earlier attempts produced a CDU-backed candidate; -0.5 log-odds, within the 1-unit cap). Dated facts push up: the CDU state board formally authorised a group nomination on 5 Dec, MDR (6 Dec) reports three names in circulation, Spiegel's 6 Dec 15:39 headline says the CDU 'bleibt im Saal und kandidiert', stern (6 Dec) says work on a candidate is under way, dpa via NZZ (6 Dec 19:14) says the group is to be told the candidate's name on Sunday evening, and Greens/SPD/Left have signalled they would back or step aside for a CDU candidate who could reach 39 votes (about +1.2 log-odds). Against: the group (led by Schulze, whose camp lost the chair vote 53/47) has not commented and decides only on Tuesday morning just before the 09:30 filing cut-off, it voted 14/15 in October to walk out, the earlier search failed for lack of a willing person, and a joint filing without the CDU as named proposer or a nomination held back for ballot 2 gives NO (about -0.3). That gives p_if_held about 0.64. p_held 0.92 from the other-scheduled slip rate 0.081 (12/147), with the Greens' alternative suspension request at the court on Mon 7 Dec as a small extra risk offset by the court's low likelihood of halting a scheduled election.",
                 "base_rate": {
-                  "class": "none found (opposition group fields own head-of-government candidate on the morning of the vote)",
+                  "class": "no reference class with >=10 cases applies (dossier; reference-classes.json checked); uninformative prior 0.5, adjusted by the case-only hint of 0/2 earlier CDU-to-Left candidate attempts",
                   "rate": 0.5,
-                  "n": 0,
-                  "source": "dossier de-lsa-cdu-candidate-9 Base rate; slip: node scripts/refdata/slip.mjs other-scheduled 0.081",
-                  "hint": "n=2 this-case hint: two earlier attempts at a CDU-backed extra candidate produced none"
+                  "n": 0
                 },
-                "at": "2026-12-06T19:28:22+01:00",
+                "sources": [
+                  "https://www.tagesschau.de/inland/sachsen-anhalt-cdu-100.html",
+                  "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/wahl-bewerber-afd-siegmund,cdu-ministerpraesident-kandidat-100.html",
+                  "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ueberraschende-wendung-cdu-bleibt-im-saal-und-kandidiert-a-ed6e983c-176d-44e1-90ef-1e4be7348ca0",
+                  "https://www.nzz.ch/deutschland/dobrindt-staatliche-akteure-hinter-angriffen-auf-supermaerkte-moeglich-ld.10075395",
+                  "https://x.com/JuliusBetschka/status/2129555933995151480",
+                  "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/faq-siegmund-afd-cdu-bsw-linke-spd-landtag-ablauf-2026-protest,wahl-ministerpraesident-118.html",
+                  "https://www.volksstimme.de/panorama/rechtsstreit-um-wahl-grune-wollen-mit-nein-stimmen-durfen-4368117",
+                  "https://www.landtag.sachsen-anhalt.de/artikel/wahl-des-ministerpraesidenten-am-8-dezember-2026-1",
+                  "https://polymarket.com/event/next-ministerprasident-of-sachsen-anhalt-20260806155819619",
+                  "https://kalshi.com/markets/kxsaxanhmp",
+                  "https://www.tagesschau.de/wahl-ministerpraesident-sachsen-anhalt-102.html",
+                  "https://www.mdr.de/nachrichten/sachsen-anhalt",
+                  "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-faq-100.html"
+                ],
+                "at": "2026-12-06T21:29:36+01:00",
                 "inputs": [
                   "union-of-facts",
                   "signals",
                   "reference-data"
                 ],
-                "p": 0.41,
+                "p": 0.52,
                 "p_held": 0.92,
-                "p_if_held": 0.45,
-                "reason": "Kept. The union adds the Greens' readiness to back a respectable CDU candidate (slightly for) and Heuer's plan to take part in the vote. Against that, by the evening of 6 Dec still no name had been confirmed, no group statement made and no joint-candidate withdrawal reported (slightly against). The two roughly cancel, and the decision still falls on the morning of the vote.",
+                "p_if_held": 0.56,
+                "reason": "Same frame as before: no class of >=10 cases, start 0.5, case hint 0/2 (-0.5 log-odds), the 5 Dec board authorisation plus the 6 Dec Spiegel headline, stern and dpa reports that work on a candidate is under way (+1.2), and p_held 0.92 from the other-scheduled slip rate 0.081 (12/147), with Monday's court ruling on the suspension request as a small extra risk. The union adds facts pointing to NO, and I lower p_if_held from 0.62 to 0.56 for three of them. First, the election rules (tagesschau 6 Dec) need 42 of 83 votes in ballots 1 and 2, while a CDU-SPD-Green-Left candidate would have only 39, so a CDU candidate can realistically win only in a simple-majority third ballot, which gives the group a tactical reason to hold its nomination back from ballot 1. Second, the ZDF FAQ (dated 7 Dec 06:49) still lists only three first-ballot candidates and repeats the CDU resolution to stay away from ballot 1, and the MDR front page says 'CDU will bis kurz vor der Sitzung warten'. Third, the research step at 21:26-21:28 found no report that a name was given to the group on Sunday evening despite the dpa note, and the Landtag page still shows only Drs. 9/131 and 9/133. The signals change nothing further: the markets price who wins rather than who is nominated, and our earlier figures support a low suspension risk.",
                 "rounds": [
+                  {
+                    "p": 0.57,
+                    "at": "2026-12-06T21:21:15+01:00",
+                    "inputs": [
+                      "dossier",
+                      "union-of-facts",
+                      "signals",
+                      "reference-data"
+                    ],
+                    "reason": "evening check: rerun after the vendors' confirmed facts (before the union of facts); No applicable class of >=10 cases exists, so I start from 0.5 and apply the case-only hint (0/2 earlier attempts produced a CDU-backed candidate; -0.5 log-odds). Dated facts push up: the CDU board authorised a group nomination on 5 Dec, MDR (6 Dec) reports three names, Spiegel's 6 Dec headline says the CDU 'bleibt im Saal und kandidiert', stern says work on a candidate is under way, and dpa via NZ"
+                  },
+                  {
+                    "p": 0.41,
+                    "at": "2026-12-06T19:28:22+01:00",
+                    "inputs": [
+                      "union-of-facts",
+                      "signals",
+                      "reference-data"
+                    ],
+                    "reason": "evening desk figure before the vendors' facts were added"
+                  },
                   {
                     "p": 0.41,
                     "at": "2026-12-06T19:16:21+01:00",
@@ -774,35 +809,76 @@
                     ],
                     "reason": "round one (after the signals file); rerun once on the union of facts, see forecast.disagreement / forecast.research"
                   }
-                ],
-                "reason_round_one": "No change. No market asks about a CDU nomination. The low prices for CDU names becoming Minister-President (Müller 0.044, Zieschang 0.001; Riedel and Stehli not listed) measure the chance of winning, not of being nominated, so they do not move me. Our earlier figures in this case are pending and do not bear on this question."
+                ]
               },
               {
                 "role": "evidence",
                 "model": "claude-opus-5-5",
-                "at_blind": "2026-12-06T19:14:53+01:00",
+                "at_blind": "2026-12-06T21:19:22+01:00",
                 "inputs_blind": [
                   "own-research",
                   "reference-data"
                 ],
-                "p_blind": 0.33,
-                "reason_blind": "As of 6 Dec the declared first-ballot field is Siegmund, von Angern (Linke) and Grimm-Benne (SPD/Greens); no CDU nomination. On 5/6 Dec the new CDU state board (Sepp Mueller) resolved that the Landtag group MAY table a 'widely electable' nominee (names floated: Riedel, Zieschang, Stehli), and nominations are accepted until shortly before the sitting; Grimm-Benne and von Angern have said they would step back for a broader candidate. But the group (chair Schulze, at odds with Mueller) has not commented, decides only Tuesday morning, its standing line was to walk out of ballots 1-2, and a CDU name would likely enter only after a failed first ballot rather than in it. A real but minority chance; slip risk ~8% also counts as NO.",
+                "p_blind": 0.06,
+                "p_held_blind": 0.92,
+                "p_if_held_blind": 0.065,
+                "reason_blind": "Reporting through 6 Dec shows three announced candidacies for the 8 Dec ballot: Siegmund (AfD), Eva von Angern (Linke) and Petra Grimm-Benne, presented by SPD and Greens on 4 Dec; CDU leader Sven Schulze told dpa on 3 Dec 'Wir sind an diesem Vorschlag nicht beteiligt gewesen', and several CDU MPs (Tessmann, Tullner, Thomas, Borchert) called Grimm-Benne unelectable, so a CDU co-nomination is improbable. No report names any CDU candidate; the CDU's open question (decision due the morning of 8 Dec, per dpa 3/6 Dec) is only whether to stay in the chamber in the first two ballots, and its October decision was to walk out; merely voting for another group's candidate counts NO. Residual YES paths: CDU joins a late joint nomination or fields Schulze itself (small, given 15 seats and no signal). Session held: slip class other-scheduled rate 0.081 (n=147); ballot on the agenda, AfD keen to proceed, a pre-ballot withdrawal/procedural halt is a modest added risk, so p_held ~0.92, p_if_held ~0.065.",
                 "sources": [
+                  "https://www.infranken.de/deutschland/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-art-6415755,PRINT",
+                  "https://www.infranken.de/deutschland/weitere-kandidatur-fuer-wahl-in-sachsen-anhalt-art-6415938,PRINT",
+                  "https://www.volksstimme.de/panorama/magdeburg-cdu-politiker-kritisieren-kandidatur-von-spd-frau-4367636",
+                  "https://www.zdfheute.de/politik/deutschland/cdu-sachsen-anhalt-grimm-benne-afd-gegenkandidatin-100.html",
+                  "https://www.volksstimme.de/panorama/schulze-bereitet-amtsubergabe-in-sachsen-anhalt-vor-4366960",
+                  "https://www.volksstimme.de/panorama/bsw-fraktion-bei-ministerprasidentenwahl-vollstandig-4364837",
+                  "https://www.infranken.de/deutschland/keine-mehrheit-fuer-afd-mann-siegmund-in-sicht-oder-doch-art-6412715,PRINT",
+                  "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-regierungsbildung-afd-siegmund-cdu-100.html",
+                  "https://www.berliner-zeitung.de/article/10491504",
+                  "https://www.tagesschau.de/inland/sachsen-anhalt-cdu-100.html",
                   "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/wahl-bewerber-afd-siegmund,cdu-ministerpraesident-kandidat-100.html",
-                  "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-100.html",
-                  "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/faq-siegmund-afd-cdu-bsw-linke-spd-landtag-ablauf-2026-protest,wahl-ministerpraesident-118.html"
+                  "https://www.nzz.ch/deutschland/dobrindt-staatliche-akteure-hinter-angriffen-auf-supermaerkte-moeglich-ld.10075395",
+                  "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ueberraschende-wendung-cdu-bleibt-im-saal-und-kandidiert-a-ed6e983c-176d-44e1-90ef-1e4be7348ca0",
+                  "https://x.com/JuliusBetschka/status/2129555933995151480",
+                  "https://www.tagesspiegel.de/politik/dpa-cdu-landesvorstand-will-offenbar-einen-eigenen-kandidaten-16374354.html",
+                  "https://www.volksstimme.de/panorama/rechtsstreit-um-wahl-grune-wollen-mit-nein-stimmen-durfen-4368117",
+                  "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-faq-100.html",
+                  "https://www.landtag.sachsen-anhalt.de/artikel/wahl-des-ministerpraesidenten-am-8-dezember-2026-1"
                 ],
-                "at": "2026-12-06T19:28:44+01:00",
+                "at": "2026-12-06T21:29:55+01:00",
                 "inputs": [
                   "union-of-facts",
                   "signals",
                   "reference-data",
                   "own-research"
                 ],
-                "p": 0.27,
-                "reason": "Essentially unchanged (0.28 to 0.27). The union adds nothing decisive. As of the evening of 6 Dec no nominee is named and neither Schulze nor the group leadership has said anything, and the board resolution only 'updates' the September decision as an option. Banaszak's offer that the Greens would back a respectable CDU candidate keeps the door open. Still, a group that walked out 14 to 15 in October and has no willing candidate is more likely to hold back, or to keep any name for a later ballot.",
-                "searches_group": 8,
+                "p": 0.45,
+                "p_held": 0.91,
+                "p_if_held": 0.5,
+                "reason": "The union adds little beyond my final: its main facts are the CDU board's 5 Dec authorisation, stern's report that work is under way, Spiegel's headline 'CDU bleibt im Saal und kandidiert', and dpa at 19:14 saying the group would be told the name on Sunday evening, with Greens willing to back a CDU nominee. What changed slightly toward NO: the research step (20:26-20:28Z) found no report that a name was given to the group or announced that evening, the Landtag page still lists only Drs. 9/131 (AfD) and 9/133 (Left), ZDF's FAQ dated 7 Dec still lists three candidates and repeats the CDU's resolution to stay away from ballot 1, and Schulze declined to state results after the 1 Dec group meeting. The group, led by Schulze whose camp backed Müller's rival, decides only just before 09:30; a late, unnamed-co-proposer or later-ballot-only nomination counts NO, and the earlier cross-party search failed for lack of a willing person. No reference class with a rate exists, so p_if_held is about 0.50 from the dated facts. Held: slip class other-scheduled 0.081 (n=147) plus the Greens' fallback request to suspend the vote, decided Mon 7 Dec, gives p_held about 0.91. The signals file has no market on the question, and our earlier figures in this case concern other claims.",
+                "searches_group": 12,
                 "rounds": [
+                  {
+                    "p": 0.48,
+                    "at": "2026-12-06T21:21:48+01:00",
+                    "inputs": [
+                      "own-research",
+                      "dossier",
+                      "union-of-facts",
+                      "signals",
+                      "reference-data"
+                    ],
+                    "reason": "evening check: rerun after the vendors' confirmed facts (before the union of facts); My blind 0.06 missed the decisive news of 6 Dec: the new CDU state board (Müller) formally opened the way for the Landtag group to nominate its own candidate (tagesschau, MDR, ZDF 6 Dec), stern reported from the group that work on a candidate is under way and MPs will stay in and vote, Spiegel headlined 'CDU bleibt im Saal und kandidiert' (15:39), and dpa (via NZZ 19:14) said the group is to be to"
+                  },
+                  {
+                    "p": 0.27,
+                    "at": "2026-12-06T19:28:44+01:00",
+                    "inputs": [
+                      "union-of-facts",
+                      "signals",
+                      "reference-data",
+                      "own-research"
+                    ],
+                    "reason": "evening desk figure before the vendors' facts were added"
+                  },
                   {
                     "p": 0.28,
                     "at": "2026-12-06T19:17:36+01:00",
@@ -814,40 +890,66 @@
                     ],
                     "reason": "round one (after the signals file); rerun once on the union of facts, see forecast.disagreement / forecast.research"
                   }
-                ],
-                "reason_round_one": "Slightly down from 0.33. The dossier confirms the party board only authorised a nomination and the group has said nothing. The group's chair, Schulze, sits in a party split after Mueller won the chair with only 53%. The earlier cross-party search ended with no willing candidate, the CDU calls itself in opposition, and a decision taken minutes before 09:30 could easily be held for a second ballot rather than the first. Against that: names are circulating, the Greens are openly receptive, and Krull and Borchert hint at surprises. No market covers this question; our earlier figures concern other questions."
+                ]
               },
               {
                 "role": "adversarial",
                 "model": "claude-fable-5-2",
-                "at_blind": "2026-12-06T19:13:36+01:00",
+                "at_blind": "2026-12-06T21:19:03+01:00",
                 "inputs_blind": [
                   "dossier",
+                  "union-of-facts",
                   "reference-data"
                 ],
-                "p_blind": 0.49,
-                "p_held_blind": 0.93,
-                "p_if_held_blind": 0.53,
-                "reason_blind": "No reference class; the hint (two failed attempts to field a further candidate) is n = 2 and differs because the party board has now formally authorised a nomination and three names circulate. Case for NO: the board pointedly left 'whether and with whom' to a group that has not commented, is led by the acting Minister-President, resolved 14 of 15 in October to walk out, sits in a party split 53/47, and decides only minutes before the filing deadline; a CDU candidate can reach at most 39 with SPD, Greens and Left and would owe an election to Left votes, which the federal party dislikes; a nomination held back for the second ballot, or filed late, is NO. Case for YES: a state board does not publish such a resolution on the weekend before the vote without a plan, the new chair attends the group meeting, the Greens invite it, and willing acting ministers exist. I land slightly above even conditional on a first ballot, times 0.93 for the ballot being held.",
-                "base_rate": {
-                  "class": "none found (dossier); own judgement",
-                  "rate": null,
-                  "n": 0,
-                  "source": "dossier Base rate",
-                  "hint": "0 of 2 earlier attempts in this Landtag produced a CDU-backed candidate"
-                },
-                "sources": [],
-                "at": "2026-12-06T19:29:18+01:00",
+                "p_blind": 0.7,
+                "p_held_blind": 0.91,
+                "p_if_held_blind": 0.77,
+                "reason_blind": "No reference class with a rate exists for an opposition group filing its own head-of-government candidate on the morning of the vote (dossier: none found; n=2 hint in this Landtag, both earlier attempts at an extra candidate failed), so the estimate rests on dated facts. Postponement: slip class other-scheduled 0.081 (12/147), kept at about 0.09 because the state constitutional court decides on Mon 7 Dec on the Greens' alternative request to suspend the election; interim halts of a parliamentary election are rare. Case for NO: the group itself has said nothing and decides only minutes before 09:30 on 8 Dec (MDR 6 Dec), it voted 14 of 15 in October to leave the chamber, group leader Schulze's camp backed Mueller's defeated rival (53.1% on 5 Dec), the earlier cross-party search failed because nobody was willing to stand (4 Dec), no name is fixed, and a joint candidate filed by others without the CDU group as named proposer, a late filing or a nomination held back for a later ballot all count as NO. Case for YES: the state board opened the way on 5 Dec, dpa on 6 Dec says the group is to be told the candidate that evening, a stern reporter says the group is working on it and MPs stay in, Spiegel's 6 Dec headline says the CDU stays in the chamber and stands, and Greens, SPD candidate and Left candidate have signalled they would make way. I put a CDU-group nomination in a held first ballot at about 0.77, giving 0.70 overall.",
+                "sources": [
+                  "https://www.tagesschau.de/inland/sachsen-anhalt-cdu-100.html",
+                  "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/wahl-bewerber-afd-siegmund,cdu-ministerpraesident-kandidat-100.html",
+                  "https://www.nzz.ch/deutschland/dobrindt-staatliche-akteure-hinter-angriffen-auf-supermaerkte-moeglich-ld.10075395",
+                  "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ueberraschende-wendung-cdu-bleibt-im-saal-und-kandidiert-a-ed6e983c-176d-44e1-90ef-1e4be7348ca0",
+                  "https://x.com/JuliusBetschka/status/2129555933995151480",
+                  "https://www.volksstimme.de/panorama/rechtsstreit-um-wahl-grune-wollen-mit-nein-stimmen-durfen-4368117",
+                  "https://www.zdfheute.de/politik/deutschland/cdu-sachsen-anhalt-grimm-benne-afd-gegenkandidatin-100.html",
+                  "https://www.landtag.sachsen-anhalt.de/artikel/wahl-des-ministerpraesidenten-am-8-dezember-2026-1",
+                  "https://polymarket.com/event/next-ministerprasident-of-sachsen-anhalt-20260806155819619",
+                  "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-faq-100.html",
+                  "https://www.berliner-zeitung.de/article/cdu-in-sachsen-anhalt-laesst-kurs-fuer-wahl-am-8-dezember-offen-10655069"
+                ],
+                "at": "2026-12-06T21:30:26+01:00",
                 "inputs": [
                   "union-of-facts",
                   "signals",
                   "reference-data"
                 ],
-                "p": 0.49,
-                "p_held": 0.93,
-                "p_if_held": 0.53,
-                "reason": "Unchanged. The union of facts adds no decision: on the evening of 6 Dec the group has still not commented, no name is confirmed, no statement by group leader Schulze exists either way, and the group decides on the morning of the vote. The Greens' readiness to back a respectable CDU candidate was already in my figure; the board's wording that it merely updates the September decision because the election modalities changed reads as an option opened, not a nomination agreed. The case for NO (a silent, divided group that resolved 14 of 15 to walk out, a filing deadline minutes after its meeting, a nomination possibly held for a later ballot) and the case for YES (a board does not publish this two days before the vote without a plan) stand where they stood.",
+                "p": 0.7,
+                "p_held": 0.91,
+                "p_if_held": 0.77,
+                "reason": "What changed: nothing that moves the figure. The union adds no new dated finding: up to about 21:28 on 6 Dec no outlet reports that the CDU group was told, named or filed a candidate, and the Landtag page still shows only Drs. 9/131 (AfD) and 9/133 (Left). The additions for NO (Schulze declining to state results on 1 Dec, Tessmann and Thomas rejecting Grimm-Benne on 3-4 Dec, the ZDF FAQ still listing three candidates and the old walk-out resolution, BSW abstaining) describe the position before the board resolution of 5 Dec and were already priced in; a quiet evening is what a decision set for Tuesday morning would look like either way. No reference class with a rate exists (n=2 hint only), so the estimate rests on dated facts: the board opened the way on 5 Dec, dpa at 19:14 on 6 Dec says the group is to be told the candidate that evening, stern and Spiegel report on 6 Dec that the group is working on it and stays in the chamber, and Greens, SPD and Left candidates would make way; against that the group is silent, split (53.1% for Mueller, Schulze's camp on the other side), has no fixed name, and a filing that is late, held for a later ballot or made without the CDU group as named proposer counts as NO. Postponement stays near the slip rate 0.081 (12/147), at 0.09 because the court decides on 7 Dec on the alternative request to suspend the election. From the signals I take nothing: no market on a nomination, and our earlier case figures concern other questions.",
                 "rounds": [
+                  {
+                    "p": 0.7,
+                    "at": "2026-12-06T21:22:12+01:00",
+                    "inputs": [
+                      "dossier",
+                      "union-of-facts",
+                      "signals",
+                      "reference-data"
+                    ],
+                    "reason": "evening check: rerun after the vendors' confirmed facts (before the union of facts); No reference class with a rate exists for an opposition group filing its own head-of-government candidate on the morning of the vote (n=2 hint in this Landtag, both earlier attempts at an extra candidate failed), so the estimate rests on dated facts. Postponement: slip class other-scheduled 0.081 (12/147), kept at about 0.09 because the state constitutional court decides on Mon 7 Dec on the Greens"
+                  },
+                  {
+                    "p": 0.49,
+                    "at": "2026-12-06T19:29:18+01:00",
+                    "inputs": [
+                      "union-of-facts",
+                      "signals",
+                      "reference-data"
+                    ],
+                    "reason": "evening desk figure before the vendors' facts were added"
+                  },
                   {
                     "p": 0.49,
                     "at": "2026-12-06T19:19:58+01:00",
@@ -858,26 +960,56 @@
                     ],
                     "reason": "round one (after the signals file); rerun once on the union of facts, see forecast.disagreement / forecast.research"
                   }
-                ],
-                "reason_round_one": "Unchanged. No market asks this question; the only indirect signal, CDU-linked names priced at 0.1 to 4.4% as next Minister-President, is about who wins, not who is nominated, and a CDU candidate could not win on the arithmetic anyway, so it tells nothing about a nomination. Our earlier figures in this case concern the party chair and the court and I take nothing from them here."
+                ]
               },
               {
                 "role": "anchor",
                 "model": "claude-opus-5-5",
-                "at": "2026-12-06T19:29:34+01:00",
+                "anchor": "No market or bookmaker prices a CDU nomination. Indirect anchor: Polymarket 'Next Ministerpräsident of Sachsen-Anhalt' (read 2026-12-06T17:59Z, thin) prices CDU-linked names at ~0.08 combined; dividing by an assumed ~0.3 chance that a CDU nominee who stands wins (CDU+SPD+Greens+Left = 39 = AfD, BSW abstaining) implies about 0.25-0.35 for a nomination. Slip rate other-scheduled 0.081 (slip.mjs).",
+                "sources": [
+                  "https://polymarket.com/event/next-ministerprasident-of-sachsen-anhalt-20260806155819619",
+                  "https://www.tagesschau.de/inland/sachsen-anhalt-cdu-100.html",
+                  "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/wahl-bewerber-afd-siegmund,cdu-ministerpraesident-kandidat-100.html",
+                  "https://www.mdr.de/nachrichten/sachsen-anhalt/index.html",
+                  "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ueberraschende-wendung-cdu-bleibt-im-saal-und-kandidiert-a-ed6e983c-176d-44e1-90ef-1e4be7348ca0",
+                  "https://www.nzz.ch/deutschland/dobrindt-staatliche-akteure-hinter-angriffen-auf-supermaerkte-moeglich-ld.10075395",
+                  "https://x.com/JuliusBetschka/status/2129555933995151480",
+                  "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-faq-100.html",
+                  "https://www.landtag.sachsen-anhalt.de/artikel/wahl-des-ministerpraesidenten-am-8-dezember-2026-1"
+                ],
+                "at": "2026-12-06T21:30:46+01:00",
                 "inputs": [
                   "union-of-facts",
                   "signals",
                   "reference-data"
                 ],
-                "p": 0.43,
-                "anchor": {
-                  "kind": "base-rate",
-                  "value": 0.5,
-                  "source": "No market (signals), no reference class (dossier, pipeline/reference-*); uninformative 0.5 start; case hint 0/2 earlier attempts at a CDU-backed candidate."
-                },
-                "reason": "Nothing new that moves me. The research step confirms that as of the evening of 6 Dec no name and no group decision has been reported, and that the group decides on the morning of the vote. Banaszak's readiness to back a CDU candidate and the two other candidates' readiness to step aside were already in my reasoning. The ZDF 'erwägt' and the board letter repeat what I knew. Kept at 0.43.",
+                "p": 0.46,
+                "p_held": 0.92,
+                "p_if_held": 0.5,
+                "reason": "Same weak market anchor as before, about 0.25-0.35; the upward adjustment still rests on the board resolution (5/6 Dec), Spiegel's 15:39 headline 'CDU bleibt im Saal und kandidiert', stern's report that work on a candidate is under way, dpa's 19:14 report that the group would be told a name on Sunday evening, and the Greens' offer to back a CDU nominee. What changed in the union round is small and leans slightly toward NO, so p_if_held goes from 0.54 to 0.50. The research step at 20:26-20:28Z found no report that a name was given to the group, and the Landtag page still showed only Drs. 9/131 and 9/133. The ZDF FAQ (dated 7 Dec 06:49) lists three candidates 'Stand jetzt' and repeats the group's resolution to stay away from the first ballot. Schulze declined on 1 Dec to say anything about his course. The rules (42 votes needed in ballots 1-2, ballot 2 within seven days) make it plausible that the CDU holds a nominee back from the first ballot. p_held stays 0.92: the slip rate is 0.081 and the court decides Monday on the Greens' alternative request to suspend the vote. Our earlier figures in this case concern other questions and give nothing direct.",
+                "searches_group": 2,
                 "rounds": [
+                  {
+                    "p": 0.5,
+                    "at": "2026-12-06T21:20:09+01:00",
+                    "inputs": [
+                      "dossier",
+                      "union-of-facts",
+                      "signals",
+                      "reference-data"
+                    ],
+                    "reason": "evening check: rerun after the vendors' confirmed facts (before the union of facts); Quantitative anchor is weak: no direct market exists, and the thin Polymarket next-MP prices for CDU-linked names (~8% combined) imply only about 0.25-0.35 for a CDU nomination, but those prices also cover the case that the nominee loses and were partly set before the news broke. I adjust upward for dated facts after the board resolution of 5 Dec (published 6 Dec): Spiegel headline 6 Dec 15:39 'CD"
+                  },
+                  {
+                    "p": 0.43,
+                    "at": "2026-12-06T19:29:34+01:00",
+                    "inputs": [
+                      "union-of-facts",
+                      "signals",
+                      "reference-data"
+                    ],
+                    "reason": "evening desk figure before the vendors' facts were added"
+                  },
                   {
                     "p": 0.43,
                     "at": "2026-12-06T19:13:22+01:00",
@@ -888,32 +1020,58 @@
                     ],
                     "reason": "round one (after the signals file); rerun once on the union of facts, see forecast.disagreement / forecast.research"
                   }
-                ],
-                "reason_round_one": "Started at 0.5 for lack of any class. Up: the state board formally opened the route on 5 Dec, names (Riedel, Zieschang, Stehli) circulate, Müller attends the group meeting to 'find a solution', Krull and Borchert signal a rethink, SPD/Greens would step aside. Down: the group has not commented, it resolved 14/15 to walk out, Müller still says the CDU is in opposition, the earlier search found nobody willing, the decision comes minutes before the 09:30 filing deadline, a nomination may be kept for a second ballot, and ~5% the first ballot is not held. Net slightly below even: 0.43. No earlier figure of ours on this question."
+                ]
               },
               {
                 "role": "outsider",
                 "model": "claude-sonnet-5-5",
-                "at_blind": "2026-12-06T19:13:12+01:00",
+                "at_blind": "2026-12-06T21:18:50+01:00",
                 "inputs_blind": [
                   "own-research",
                   "reference-data"
                 ],
                 "p_blind": 0.04,
-                "reason_blind": "Candidates reported so far: Siegmund (AfD), von Angern (Linke), Grimm-Benne (SPD/Greens); CDU group decided to stay out of ballot 1 and many CDU members call Grimm-Benne 'not electable'. A CDU nomination or co-nomination would reverse that line; small chance of a late CDU/joint candidate, and a postponement also gives NO.",
+                "p_held_blind": 0.93,
+                "p_if_held_blind": 0.04,
+                "reason_blind": "Slip class other-scheduled rate 0.08, so first ballot very likely held on 8 Dec (p_held about 0.93). ZDFheute (dated 7 Dec 06:49, seen 6 Dec) lists candidates in the first ballot as Siegmund (AfD), von Angern (Linke) and Grimm-Benne (nominated by SPD and Greens); CDU group had decided to stay out of the first ballot, only 14 of 15 to leave the hall, and CDU members call Grimm-Benne not electable. No report of a CDU group nomination; a late CDU co-nomination or own candidate is a small residual risk given pressure inside the CDU against leaving the hall. Hence p_if_held about 0.04.",
                 "sources": [
-                  "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-faq-100.html"
+                  "https://www.stuttgarter-zeitung.de/politik/sachsen-anhalt-keine-mehrheit-fuer-afd-mann-siegmund-in-sicht-oder-doch-79743664.html",
+                  "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-faq-100.html",
+                  "https://www.tagesschau.de/inland/sachsen-anhalt-cdu-100.html",
+                  "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/wahl-bewerber-afd-siegmund,cdu-ministerpraesident-kandidat-100.html"
                 ],
-                "at": "2026-12-06T19:30:23+01:00",
+                "at": "2026-12-06T21:31:03+01:00",
                 "inputs": [
                   "union-of-facts",
                   "own-research",
                   "signals"
                 ],
-                "p": 0.42,
-                "reason": "New: the CDU state board (5 Dec) formally opened the way for the group to nominate its own candidate, dpa reports it wants one, names are circulating (Riedel, Zieschang, Stehli), the Greens say they would back a CDU candidate and Grimm-Benne and von Angern would step back. Against: the group has not decided and will do so only on Tuesday morning, it calls itself in opposition, earlier searches failed for lack of a willing person, and a first ballot must also take place. Raised from 0.04 because the blind premise (CDU boycott, no CDU candidate) is overtaken.",
-                "searches_group": 4,
+                "p": 0.61,
+                "p_held": 0.94,
+                "p_if_held": 0.65,
+                "reason": "Big update from my earlier 0.04: the union shows the CDU state board resolved on 5 Dec (public 6 Dec) that the group may put forward its own candidate, Spiegel headlined on 6 Dec that the CDU stays in the hall and fields a candidate, a stern reporter cites group sources that work on a candidate is under way, dpa 19:14 says the group is to be told the name on Sunday evening, three names are in discussion, and Greens say they would back a CDU candidate. Against: the group itself has not decided, no name or Landtag nomination paper yet, nominations can be filed on the day, the group meets just before the sitting, the board leaves the choice to the group, and the party is split (Mueller 53%, October 14-of-15 walk-out decision, ZDF still lists three non-CDU candidates). A candidate backed jointly with Greens or others still counts if the CDU group is a named co-proposer; the risk is that the group backs Grimm-Benne or a non-group nominee instead. Held rate about 0.94 (slip class 0.08, court decision due 7 Dec).",
+                "searches_group": 6,
                 "rounds": [
+                  {
+                    "p": 0.04,
+                    "at": "2026-12-06T21:22:27+01:00",
+                    "inputs": [
+                      "own-research",
+                      "reference-data",
+                      "signals"
+                    ],
+                    "reason": "evening check: rerun after the vendors' confirmed facts (before the union of facts); Slip class other-scheduled rate 0.08, so first ballot very likely held 8 Dec. ZDFheute (7 Dec) lists first-ballot candidates Siegmund (AfD), von Angern (Linke), Grimm-Benne (SPD and Greens); the CDU group planned to stay out of the first ballot and no CDU nomination is reported. Signals: no market on CDU nomination; Polymarket/Kalshi prices of CDU names becoming Minister-President (3-4%) are thin "
+                  },
+                  {
+                    "p": 0.42,
+                    "at": "2026-12-06T19:30:23+01:00",
+                    "inputs": [
+                      "union-of-facts",
+                      "own-research",
+                      "signals"
+                    ],
+                    "reason": "evening desk figure before the vendors' facts were added"
+                  },
                   {
                     "p": 0.04,
                     "at": "2026-12-06T19:22:54+01:00",
@@ -924,14 +1082,13 @@
                     ],
                     "reason": "round one (after the signals file); rerun once on the union of facts, see forecast.disagreement / forecast.research"
                   }
-                ],
-                "reason_round_one": "No market or report on a CDU nomination; CDU-linked names priced at a few percent only as eventual winners. Unchanged. Earlier figure of 70% on a different CDU question is not about nomination."
+                ]
               }
             ],
             "missing": [],
             "disagreement": {
               "cause": "inputs",
-              "note": "Round one spanned 45 points (0.41, 0.28, 0.49, 0.43, 0.04): the outsider, who works without the dossier, had read the CDU group's October decision to walk out as still in force and did not have the state board's resolution of 6 Dec. All five were given the union of facts without numbers (data/dossiers/2026-12-09/de-lsa-cdu-candidate-9.union.md) and forecast once more; the spread after it is 22 points."
+              "note": "Evening check rerun spanned 66 points: the outsider, who works without the dossier, had not found the reports of 6 Dec (CDU board resolution, Spiegel and stern on a CDU candidate, dpa on the group being told a name). All five got the union of facts without numbers (data/dossiers/2026-12-09/de-lsa-cdu-candidate-9.union.md, section of the evening check) and forecast once more; the spread after it is 25 points. Earlier: Round one spanned 45 points (0.41, 0.28, 0.49, 0.43, 0.04): the outsider, who works without the dossier, had read the CDU group's October decision to walk out as still in force and did not have the state board's resolution of 6 Dec. All five were given the union of facts without numbers (data/dossiers/2026-12-09/de-lsa-cdu-candidate-9.union.md) and forecast once more; the spread after it is 22 points."
             },
             "base_rate": {
               "class": "none found (a group that declared itself in opposition files its own candidate for head of government on the morning of the vote after its party board opened the option two days earlier)",
@@ -944,7 +1101,7 @@
                 "n": 2
               }
             },
-            "combined": 0.4012,
+            "combined": 0.5505,
             "combination": {
               "method": "calibrated",
               "weights": {
@@ -960,23 +1117,42 @@
               },
               "version": "2026-12-06"
             },
-            "calibrated": 0.4187,
-            "spread": 0.22,
+            "calibrated": 0.6188,
+            "spread": 0.25,
             "research": {
-              "at": "2026-12-06T18:26:00Z",
-              "question": "Is there any report from Sunday 6 Dec afternoon/evening that the CDU group will nominate, has a name, that SPD/Greens/Left will withdraw for a joint candidate, that the group leadership opposes a candidacy, or that procedure makes a nomination impossible?",
-              "finding": "No such report found. MDR's page updated 18:17 local on 6 Dec still says the group has not commented, will decide only on the morning of the election, and that it is unclear how it will act; names in play remain Riedel, Zieschang, Stehli. New: MP Guido Heuer has said he will take part in the vote; Green chair Banaszak told Tagesspiegel the Greens are ready to back a CDU candidate instead of Grimm-Benne. No statement by Schulze/the group leadership and no procedural bar found.",
+              "at": "2026-12-06T21:28:17+01:00",
+              "question": "Has the CDU Landtag group (or the party on its behalf) named or filed its own candidate for the 8 Dec first ballot, as of Sunday evening 6 Dec (dpa said the group would be told the name that evening)?",
+              "finding": "No. As of 21:27 Paris time on 6 Dec, no outlet read (MDR updated 18:17, tagesschau updated 20:23, dpa via NZZ 19:14, ZDF, Volksstimme, Landtag page) reports a named CDU candidate or a CDU group decision. dpa says no candidate is fixed yet and the group is to be informed on Sunday evening. MDR says the group has not commented and will decide on the morning of 8 Dec. The Landtag lists only the AfD (9/131) and Left (9/133) nomination papers.",
               "sources": [
                 "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/wahl-bewerber-afd-siegmund,cdu-ministerpraesident-kandidat-100.html",
-                "https://www.tagesspiegel.de/politik/dpa-cdu-landesvorstand-will-offenbar-einen-eigenen-kandidaten-16374354.html",
+                "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl",
+                "https://www.mdr.de/nachrichten/sachsen-anhalt",
+                "https://www.tagesschau.de/inland/sachsen-anhalt-cdu-100.html",
+                "https://www.nzz.ch/deutschland/dobrindt-staatliche-akteure-hinter-angriffen-auf-supermaerkte-moeglich-ld.10075395",
+                "https://www.landtag.sachsen-anhalt.de/artikel/wahl-des-ministerpraesidenten-am-8-dezember-2026-1",
                 "https://www.zdfheute.de/politik/deutschland/cdu-sachsen-anhalt-kandidat-wahl-ministerpraesident-100.html",
-                "https://www.pfalz-express.de/cdu-erwaegt-eigenen-ministerpraesidenten-kandidaten-in-sachsen-anhalt/"
+                "https://www.volksstimme.de/sachsen-anhalt/landespolitik/ministerpraesidentenwahl-liveticker-afd-siegmund-4366520"
               ],
-              "decisive": false
+              "decisive": false,
+              "step": "evening check of 6 Dec, after the vendors' facts",
+              "earlier": [
+                {
+                  "at": "2026-12-06T18:26:00Z",
+                  "question": "Is there any report from Sunday 6 Dec afternoon/evening that the CDU group will nominate, has a name, that SPD/Greens/Left will withdraw for a joint candidate, that the group leadership opposes a candidacy, or that procedure makes a nomination impossible?",
+                  "finding": "No such report found. MDR's page updated 18:17 local on 6 Dec still says the group has not commented, will decide only on the morning of the election, and that it is unclear how it will act; names in play remain Riedel, Zieschang, Stehli. New: MP Guido Heuer has said he will take part in the vote; Green chair Banaszak told Tagesspiegel the Greens are ready to back a CDU candidate instead of Grimm-Benne. No statement by Schulze/the group leadership and no procedural bar found.",
+                  "sources": [
+                    "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/wahl-bewerber-afd-siegmund,cdu-ministerpraesident-kandidat-100.html",
+                    "https://www.tagesspiegel.de/politik/dpa-cdu-landesvorstand-will-offenbar-einen-eigenen-kandidaten-16374354.html",
+                    "https://www.zdfheute.de/politik/deutschland/cdu-sachsen-anhalt-kandidat-wahl-ministerpraesident-100.html",
+                    "https://www.pfalz-express.de/cdu-erwaegt-eigenen-ministerpraesidenten-kandidaten-in-sachsen-anhalt/"
+                  ],
+                  "decisive": false
+                }
+              ]
             },
             "decomposition": {
-              "p_held": 0.9252,
-              "p_if_held": 0.4526,
+              "p_held": 0.915,
+              "p_if_held": 0.6776,
               "p_if_not_held": 0
             },
             "baseline": {
@@ -1037,6 +1213,35 @@
                   "trace": "data/dossiers/2026-12-09/de-lsa-cdu-candidate-9.research.json"
                 }
               ]
+            },
+            "external_check": {
+              "at": "2026-12-06T21:33:52+01:00",
+              "providers": [
+                "google",
+                "openai",
+                "xai"
+              ],
+              "facts_listed": 16,
+              "facts_confirmed": 6,
+              "added": [
+                "https://www.juedische-allgemeine.de/politik/sachsen-anhalts-gruene-klagen-gegen-wahlzettel/",
+                "https://www.deutschlandfunk.de/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-100.html",
+                "https://www.nzz.ch/deutschland/dobrindt-staatliche-akteure-hinter-angriffen-auf-supermaerkte-moeglich-ld.10075395",
+                "https://x.com/JuliusBetschka/status/2129555933995151480",
+                "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ueberraschende-wendung-cdu-bleibt-im-saal-und-kandidiert-a-ed6e983c-176d-44e1-90ef-1e4be7348ca0",
+                "https://ostdeutscheallgemeine.com/article/cdu-sachsen-anhalt-sepp-mueller-sven-schulze-landesvorsitz-10670000"
+              ],
+              "reforecast": true,
+              "before": 0.4012,
+              "after": 0.5505,
+              "material": [
+                "According to dpa, the CDU Landtag group is to be informed on Sunday evening (6 Dec) about the female or male candidate; no CDU candidate had yet been fixed.",
+                "A stern reporter posted at 12:37 on 6 Dec that, according to stern information from the group, work on a candidate is under way, meaning CDU MPs would stay in the chamber and vote.",
+                "Der Spiegel reported on 6 Dec (headline) that the CDU stays in the chamber and will field a candidate ('CDU will mit eigenem Kandidaten gegen die AfD antreten')."
+              ],
+              "also_added_from_sibling": [
+                "https://www.volksstimme.de/panorama/rechtsstreit-um-wahl-grune-wollen-mit-nein-stimmen-durfen-4368117"
+              ]
             }
           }
         },
@@ -1066,137 +1271,243 @@
           "signals": "data/dossiers/2026-12-09/de-lsa-second-ballot-9.signals.md",
           "depends": {
             "on": "de-lsa-siegmund-9",
-            "p_if": 0.4136,
-            "p_if_not": 0.5125
+            "p_if": 0.559,
+            "p_if_not": 0.5949
           },
-          "probability": 0.49,
+          "probability": 0.59,
           "forecast": {
             "agents": [
               {
                 "role": "base-rate",
                 "model": "claude-opus-5-5",
-                "at_blind": "2026-12-06T19:14:00+01:00",
-                "inputs_blind": [
-                  "dossier",
-                  "reference-data"
-                ],
-                "p_if_blind": 0.63,
-                "p_if_not_blind": 0.55,
-                "reason_blind": "Class: German head-of-government elections since 1990 with a failed first ballot, second ballot the same day 11 of 11 (n=11); I shrink to about 0.92 and then move down about 1.5 log-odds to 0.70 for dated facts specific to this case: the AfD holds the presidency and asked for the early date, tagesschau's 'Probelauf' reading with 15 Dec as fallback, Siegmund's earlier talk of standing only once, a failed second ballot starts the dissolution clock, and a withdrawn nomination pauses the procedure; the agenda built for a full day and Volksstimme's 'wahrscheinlich am 8. Dezember' keep it above even. Combining with my Siegmund numbers (held 0.91, first-ballot win 0.10, win in a second ballot 0.27): if Siegmund is elected, about 63% of that mass comes via a same-day second ballot; if he is not elected, the 0.09 no-sitting share and the 30% adjournment share leave 0.55.",
-                "base_rate": {
-                  "class": "German head-of-government elections since 1990 with a failed first ballot: second ballot the same day",
-                  "rate": 1,
-                  "n": 11,
-                  "source": "dossier de-lsa-second-ballot-9 Base rate",
-                  "hint": null
-                },
-                "at": "2026-12-06T19:16:21+01:00",
-                "inputs": [
-                  "dossier",
-                  "reference-data",
-                  "signals"
-                ],
-                "p_if": 0.63,
-                "p_if_not": 0.55,
-                "reason": "Essentially unchanged. Recomputed with the Siegmund figure of 0.30 if held, the split stays about 0.63 if he is elected and 0.55 if not. The signals carry nothing on which ballot or which day; Volksstimme's 'wahrscheinlich am 8. Dezember' and the tagesschau reading of a move to 15 Dec were already in the dossier. Our earlier figures in this case are pending and do not bear on this question.",
-                "p": 0.5716,
-                "p_blind": 0.57
-              },
-              {
-                "role": "evidence",
-                "model": "claude-opus-5-5",
-                "at_blind": "2026-12-06T19:14:53+01:00",
-                "inputs_blind": [
-                  "own-research"
-                ],
-                "p_if_blind": 0.55,
-                "p_if_not_blind": 0.5,
-                "reason_blind": "If Siegmund is elected on the day, the most plausible routes are covert CDU votes in ballot 2 (speculated in the press) or a first-ballot win if the CDU stays in the hall; I split that roughly 55/45 towards a second ballot having been held. If he is not elected, a second ballot that day requires a failed first ballot followed by a same-day rerun: the constitution allows it within 7 days, the AfD presidency and Siegmund want speed and he no longer rules out further ballots, but the infranken/dpa scenario has the sitting interrupted for group consultations and parties opposed to Siegmund may prefer delay; the not-elected branch also contains postponement (~8%) and court-ordered delay.",
-                "sources": [
-                  "https://www.infranken.de/deutschland/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-art-6415755,PRINT",
-                  "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/faq-siegmund-afd-cdu-bsw-linke-spd-landtag-ablauf-2026-protest,wahl-ministerpraesident-118.html"
-                ],
-                "at": "2026-12-06T19:17:36+01:00",
-                "inputs": [
-                  "own-research",
-                  "dossier",
-                  "signals"
-                ],
-                "p_if": 0.6,
-                "p_if_not": 0.64,
-                "reason": "Both up. The dossier's class is 11 of 11 German premier elections with a failed first ballot holding the second the same day. Volksstimme expects a second ballot 'wahrscheinlich am 8. Dezember', the agenda is built for a full election day, and the Haseloff 2021 precedent in this Landtag had a one-hour break before the second ballot. I discount for features this case lacks: the failing candidate is short on paper, a failed second ballot starts the dissolution clock, 15 Dec is a ready fallback date, and the no-ballot-at-all branch (slip about 8% plus the court) sits inside 'not elected'. If Siegmund is elected, the covert-votes-in-ballot-2 rumour and the agenda make ballot 2 or later slightly likelier than a first-ballot win. Markets have nothing on which ballot or which day.",
-                "searches_group": 8,
-                "p": 0.6284,
-                "p_blind": 0.51
-              },
-              {
-                "role": "adversarial",
-                "model": "claude-fable-5-2",
-                "at_blind": "2026-12-06T19:13:36+01:00",
+                "at_blind": "2026-12-06T21:18:57+01:00",
                 "inputs_blind": [
                   "dossier",
                   "reference-data"
                 ],
                 "p_if_blind": 0.45,
-                "p_if_not_blind": 0.47,
-                "reason_blind": "If Siegmund is elected on 8 Dec it is either in the first ballot (no second, NO) or in the second (YES); a third the same day is practically excluded. The AfD hopes for the first, but dpa's rumour places hidden votes in the second and defectors gain cover from a failed first round, so I put the second-ballot share of his same-day wins at 0.45. If he is not elected that day: about 8% of that branch is no ballot at all; otherwise the first ballot failed and the class says 11 of 11 same-day repeats, but here the failing side is three short on paper, holds the presidency, has 15 Dec as a ready fallback ('Probelauf' reading), a failed second ballot starts the dissolution clock that CDU, SPD, Greens and BSW (44 seats, able to set the agenda by vote) want to avoid, and nominations may be withdrawn or reshuffled; the AfD and Left by contrast would welcome speed. I put the same-day repeat at about 0.55 after a failed first ballot, slightly less once the cases where the second ballot elects Siegmund are removed.",
-                "at": "2026-12-06T19:19:58+01:00",
+                "p_if_not_blind": 0.63,
+                "reason_blind": "Class: German MP/chancellor elections with a failed first ballot, 11/11 held the second ballot the same day (Laplace ~0.92, log-odds ~2.5); union file is null. I adjust down about 1.5 log-odds to ~0.72 on dated facts: tagesschau 6 Dec reports the 'Probelauf' reading (further ballots could go to 15 Dec), the AfD holds the presidency and sets timing with the Council of Elders, the dpa/Landtag spokesman (20 Nov) says withdrawal of the nomination can pause the procedure, and a failed second ballot starts the dissolution clock; Volksstimme (4 Dec) and MDR/dpa still expect a same-day second ballot, as in 2016/2021. Slip class other-scheduled 0.081 plus the Greens' court motion (decision 7 Dec) give ~5% that no first ballot is held. First ballot is very likely to fail without Siegmund (AfD 39 of 42, BSW 5 abstains, so a non-AfD candidate cannot reach 42 either). p_if: if Siegmund is elected on the day, the dpa rumour that hidden votes would come in the second ballot and the 4-5 unexplained votes in October split roughly evenly between a first-ballot win (NO) and a second/third-ballot win (YES), so 0.45. p_if_not: 0.95 x ~0.99 x ~0.72, less the share of second-ballot worlds in which he wins, gives ~0.63.",
+                "base_rate": {
+                  "class": "German head-of-government elections since 1990 with a failed first ballot: second ballot held the same day",
+                  "rate": 1,
+                  "n": 11
+                },
+                "sources": [
+                  "https://www.landtag.sachsen-anhalt.de/artikel/wahl-des-ministerpraesidenten-am-8-dezember-2026-1",
+                  "https://gesetze.co/ST/Verf_ST/Artikel_65",
+                  "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-faq-100.html",
+                  "https://www.infranken.de/deutschland/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-art-6415755",
+                  "https://www.infranken.de/deutschland/keine-mehrheit-fuer-afd-mann-siegmund-in-sicht-oder-doch-art-6412715",
+                  "https://www.tagesschau.de/wahl-ministerpraesident-sachsen-anhalt-102.html",
+                  "https://www.volksstimme.de/sachsen-anhalt/landespolitik/ministerpraesidentenwahl-liveticker-afd-siegmund-4366520",
+                  "https://www.volksstimme.de/panorama/rechtsstreit-um-wahl-grune-wollen-mit-nein-stimmen-durfen-4368117",
+                  "https://orf.at/stories/3228773/",
+                  "https://polymarket.com/event/next-ministerprasident-of-sachsen-anhalt-20260806155819619",
+                  "https://kalshi.com/markets/kxsaxanhmp"
+                ],
+                "at": "2026-12-06T21:22:37+01:00",
                 "inputs": [
                   "dossier",
                   "reference-data",
                   "signals"
                 ],
                 "p_if": 0.45,
-                "p_if_not": 0.47,
-                "reason": "Unchanged. The signals file finds no market on the number of ballots or the day, and the related prices carry no information on which ballot; the qualitative readings (Volksstimme 'wahrscheinlich' same day, tagesschau's move to 15 Dec) were already in the dossier. Our earlier figures in this case are on other questions and I take nothing from them.",
-                "p": 0.4655,
-                "p_blind": 0.4665
+                "p_if_not": 0.62,
+                "p": 0.5806,
+                "p_blind": 0.5883,
+                "reason": "Class: German MP/chancellor elections with a failed first ballot, 11/11 held the second ballot the same day (Laplace ~0.92, log-odds ~2.5); union file is null. I adjust down about 1.5 log-odds to ~0.72 on dated facts: tagesschau 6 Dec reports the 'Probelauf' reading (further ballots could go to 15 Dec), the AfD holds the presidency and sets timing with the Council of Elders, the dpa/Landtag spokesman (20 Nov) says withdrawal of the nomination can pause the procedure, and a failed second ballot starts the dissolution clock; Volksstimme (4 Dec) and MDR/dpa still expect a same-day second ballot, as in 2016/2021. Slip class other-scheduled 0.081 plus the Greens' court motion (decision 7 Dec) give ~5% that no first ballot is held. First ballot is very likely to fail without Siegmund (AfD 39 of 42, BSW 5 abstains, so a non-AfD candidate cannot reach 42 either). p_if: if Siegmund is elected on the day, the dpa rumour that hidden votes would come in the second ballot and the 4-5 unexplained votes in October split roughly evenly between a first-ballot win (NO) and a second/third-ballot win (YES), so 0.45. p_if_not: 0.95 x ~0.99 x ~0.72, less the share of second-ballot worlds in which he wins, gives ~0.63. Signals: no market prices which ballot or day; Polymarket 0.83 / Kalshi 0.87 for Siegmund as next MP (no date) hint that markets expect him to win eventually, possibly later via a plurality third ballot, which slightly supports the AfD pacing the procedure, so p_if_not trimmed to 0.62; from our earlier figures (court rules by Monday 92%, refuses to halt 77%) I take that a court-ordered suspension stays a small risk, consistent with my ~5% no-first-ballot allowance.",
+                "rounds": [
+                  {
+                    "p": 0.5716,
+                    "at": "2026-12-06T19:16:21+01:00",
+                    "inputs": [
+                      "dossier",
+                      "reference-data",
+                      "signals"
+                    ],
+                    "reason": "evening desk figure before the vendors' facts were added"
+                  }
+                ]
               },
               {
-                "role": "anchor",
+                "role": "evidence",
                 "model": "claude-opus-5-5",
-                "at": "2026-12-06T19:13:22+01:00",
+                "at_blind": "2026-12-06T21:19:35+01:00",
+                "inputs_blind": [
+                  "own-research",
+                  "reference-data"
+                ],
+                "p_if_blind": 0.55,
+                "p_if_not_blind": 0.47,
+                "reason_blind": "Arithmetic (dpa via Volksstimme/Juedische Allgemeine, 3-4 Dec 2026): AfD 39 of 83, CDU 15, SPD/Gruene/Linke 8 each, BSW 5 abstaining; 42 needed in ballots 1 and 2; CDU decides only on the morning of 8 Dec whether to stay away from ballots 1-2, Heuer says he will stay; Rausch got 48 votes (about 4 CDU defectors) in the secret vote on 6 Oct 2026. If Siegmund is elected on 8 Dec, YES needs that it happens in ballot 2 or a same-day ballot 3 rather than ballot 1; with CDU possibly absent from ballot 1 and covert votes rumoured for ballot 2 specifically (Juedische Allgemeine 3 Dec), I put ballot 1 at about 45% of election paths, so p_if 0.55. If he is not elected, a failed first ballot is the likely path, and the question is timing: the constitution allows the second ballot up to 15 Dec, the sitting is to be interrupted for faction consultations, Siegmund said he would 're-evaluate' after a failure (6 Nov), but the 2016 and 2021 Haseloff second ballots were held the same day and ZDF (7 Dec FAQ) says all ballots could run in one sitting; I take about 52% for a same-day second ballot announced, times 0.92 for the 'other-scheduled' slip rate (0.081, n=147), giving p_if_not 0.47. No AI-model figures used.",
+                "sources": [
+                  "https://www.stuttgarter-zeitung.de/politik/sachsen-anhalt-das-sind-die-optionen-der-afd-bei-der-ministerpraesidentenwahl-79799823.html",
+                  "https://www.juedische-allgemeine.de/politik/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab/",
+                  "https://www.volksstimme.de/panorama/bsw-fraktion-bei-ministerprasidentenwahl-vollstandig-4364837",
+                  "https://www.volksstimme.de/panorama/siegmund-schliesst-mehrere-wahlgange-nicht-mehr-aus-4351864",
+                  "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-100.html",
+                  "https://www.berliner-zeitung.de/article/10464317",
+                  "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-regierungsbildung-afd-siegmund-cdu-100.html",
+                  "https://www.volksstimme.de/panorama/grune-will-ansage-von-merz-zu-sachsen-anhalt-4368370",
+                  "https://www.zdfheute.de/politik/deutschland/cdu-sachsen-anhalt-grimm-benne-afd-gegenkandidatin-100.html",
+                  "https://www.tagesschau.de/wahl-ministerpraesident-sachsen-anhalt-102.html",
+                  "https://www.volksstimme.de/sachsen-anhalt/landespolitik/ministerpraesidentenwahl-liveticker-afd-siegmund-4366520",
+                  "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ueberraschende-wendung-cdu-bleibt-im-saal-und-kandidiert-a-ed6e983c-176d-44e1-90ef-1e4be7348ca0",
+                  "https://www.volksstimme.de/panorama/rechtsstreit-um-wahl-grune-wollen-mit-nein-stimmen-durfen-4368117",
+                  "https://orf.at/stories/3228773/"
+                ],
+                "at": "2026-12-06T21:23:07+01:00",
+                "inputs": [
+                  "own-research",
+                  "dossier",
+                  "union-of-facts",
+                  "signals",
+                  "reference-data"
+                ],
+                "p_if": 0.5,
+                "p_if_not": 0.52,
+                "p": 0.5154,
+                "p_blind": 0.4886,
+                "reason": "Arithmetic: AfD 39 of 83, 42 needed in ballots 1-2, BSW 5 abstaining (dpa 3 Dec), and in October's secret vote Rausch got 4 unexplained votes. New this evening (dossier): Spiegel 6 Dec 15:39 and stern say the CDU stays in the chamber with its own candidate, and dpa says the group will hear the name on Sunday evening; that makes covert CDU votes possible already in ballot 1. So if Siegmund is elected on 8 Dec, I put about half of those paths in ballot 1 (NO). A same-day third ballot is unlikely because the dissolution vote and a hearing of the returning officer must come first. Hence p_if 0.50, down from 0.55. If he is not elected: the dossier's class of German head-of-government elections where the first ballot failed shows a same-day second ballot in 11 of 11 cases (2016 and 2021 Haseloff in this Landtag included), and Volksstimme writes 'wahrscheinlich am 8. Dezember'. Against that, AfD holds the presidency, tagesschau (6 Dec) reports the reading that further ballots could move to 15 Dec, and a failed second ballot starts the dissolution clock. I take about 0.68 for a same-day second ballot given a failed first. I multiply by about 0.85 for a court suspension on Mon 7 Dec (the Greens' alternative request; our morning figure gave 77% that the court refuses both requests), the other-scheduled slip rate of 0.081 (n=147) and a small chance of another candidate winning ballot 1: p_if_not 0.52, up from 0.47. From 'Our earlier figures' I take only that the court-suspension risk is real but minority; no market or model prices which ballot it will be, and Polymarket 0.83 for Siegmund is not used as a figure here. Correction: my blind file's 'at' stamp (21:25) was estimated; the blind was actually written at about 21:20 +01:00.",
+                "searches_group": 8,
+                "rounds": [
+                  {
+                    "p": 0.6284,
+                    "at": "2026-12-06T19:17:36+01:00",
+                    "inputs": [
+                      "own-research",
+                      "dossier",
+                      "signals"
+                    ],
+                    "reason": "evening desk figure before the vendors' facts were added"
+                  }
+                ]
+              },
+              {
+                "role": "adversarial",
+                "model": "claude-fable-5-2",
+                "at_blind": "2026-12-06T21:19:03+01:00",
+                "inputs_blind": [
+                  "dossier",
+                  "reference-data"
+                ],
+                "p_if_blind": 0.5,
+                "p_if_not_blind": 0.65,
+                "reason_blind": "Class: German head-of-government elections since 1990 with a failed first ballot, second ballot the same day in 11 of 11 (n=11), but that rate is conditional on a failed first ballot and on candidates who wanted an immediate repeat. Case against YES: here the AfD holds the presidency and asked for the early date, tagesschau (6 Dec) reports the 'Probelauf' reading with further ballots moved to the regular sitting of 15 Dec, a failed second ballot starts the 14-day dissolution clock (a reason for every group to wait), a nomination can be withdrawn to pause the procedure (Landtag spokesman, dpa 20 Nov), the court decides on 7 Dec on suspending the election, and the sitting itself slips at 0.081 (other-scheduled, 12/147). If Siegmund is NOT elected on 8 Dec: about 0.07 no first ballot or another person elected at once, otherwise a failed first ballot, after which I put a same-day second ballot at about 0.70 (pulled down about 2 log-odds units from the 11/11 class for the dated differences, held up by Volksstimme 4 Dec 'wahrscheinlich am 8. Dezember' and the 2016/2021 precedents in this Landtag) -> 0.65. If Siegmund IS elected on 8 Dec, a second ballot exists only if he won in the second or third ballot: the October secret ballots gave AfD candidates 4-5 unexplained votes at the first opportunity (points to the first ballot), while dpa (3 Dec) reports the rumour that hidden votes come in the second ballot to avoid the dissolution vote -> roughly even, 0.50.",
+                "sources": [
+                  "https://www.tagesschau.de/wahl-ministerpraesident-sachsen-anhalt-102.html",
+                  "https://www.volksstimme.de/sachsen-anhalt/landespolitik/ministerpraesidentenwahl-liveticker-afd-siegmund-4366520",
+                  "https://www.infranken.de/deutschland/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-art-6415755",
+                  "https://www.infranken.de/deutschland/keine-mehrheit-fuer-afd-mann-siegmund-in-sicht-oder-doch-art-6412715",
+                  "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-faq-100.html",
+                  "https://www.volksstimme.de/panorama/rechtsstreit-um-wahl-grune-wollen-mit-nein-stimmen-durfen-4368117",
+                  "https://orf.at/stories/3228773/",
+                  "https://polymarket.com/event/next-ministerprasident-of-sachsen-anhalt-20260806155819619",
+                  "https://kalshi.com/markets/kxsaxanhmp"
+                ],
+                "at": "2026-12-06T21:23:27+01:00",
                 "inputs": [
                   "dossier",
                   "reference-data",
                   "signals"
                 ],
-                "p_if": 0.38,
-                "p_if_not": 0.5,
-                "anchor": {
-                  "kind": "base-rate",
-                  "value": 1,
-                  "source": "Dossier class: 11 of 11 failed first ballots since 1990 followed by a second ballot the same day (conditional on a failed first ballot); combined with the de-lsa-siegmund-9 decomposition."
-                },
-                "reason": "Same decomposition as the Siegmund claim. If Siegmund is elected on 8 Dec (~0.27): ~0.17 via ballot 1 (no second ballot) and ~0.10 via ballot 2, so p_if ~0.38. If not: second ballot held and he fails ~0.95 x 0.81 x 0.62 x 0.78 = ~0.37 of the ~0.73 mass, so p_if_not ~0.50. I moved the same-day probability well down from the 11/11 class to ~0.62 because here the failing candidate's party holds the presidency, a 15 Dec fallback sitting exists, and a failed second ballot starts the dissolution clock that both AfD and its opponents may want time to think about (tagesschau 'Probelauf'), against Volksstimme's 'wahrscheinlich am 8. Dezember' and the 2016/2021 precedents. Unconditional ~0.47.",
-                "p": 0.4676
+                "p_if": 0.5,
+                "p_if_not": 0.63,
+                "p": 0.5999,
+                "p_blind": 0.6152,
+                "reason": "Class: German head-of-government elections since 1990 with a failed first ballot, second ballot the same day in 11 of 11 (n=11), but that rate is conditional on a failed first ballot and on candidates who wanted an immediate repeat. Case against YES: here the AfD holds the presidency and asked for the early date, tagesschau (6 Dec) reports the 'Probelauf' reading with further ballots moved to the regular sitting of 15 Dec, a failed second ballot starts the 14-day dissolution clock (a reason for every group to wait), a nomination can be withdrawn to pause the procedure (Landtag spokesman, dpa 20 Nov), the court decides on 7 Dec on suspending the election, and the sitting itself slips at 0.081 (other-scheduled, 12/147). If Siegmund is NOT elected on 8 Dec: about 0.07 no first ballot or another person elected at once, otherwise a failed first ballot, after which I put a same-day second ballot at about 0.70 (pulled down about 2 log-odds units from the 11/11 class for the dated differences, held up by Volksstimme 4 Dec 'wahrscheinlich am 8. Dezember' and the 2016/2021 precedents in this Landtag) -> 0.65. If Siegmund IS elected on 8 Dec, a second ballot exists only if he won in the second or third ballot: the October secret ballots gave AfD candidates 4-5 unexplained votes at the first opportunity (points to the first ballot), while dpa (3 Dec) reports the rumour that hidden votes come in the second ballot to avoid the dissolution vote -> roughly even, 0.50. Signals: no market asks about the number of ballots or the day; the related markets (Polymarket 0.83, Kalshi 0.87 on Siegmund becoming the next Minister-President, read 6 Dec) say nothing on which ballot, but in the branch where he is not elected on 8 Dec they fit the reading that the AfD plays for time towards 15 Dec, so I take p_if_not down slightly to 0.63 and leave p_if at 0.50; from our earlier figures in this case I take only that the court was put at 77% to refuse an order, which matches the small no-ballot share already in my figure.",
+                "rounds": [
+                  {
+                    "p": 0.4655,
+                    "at": "2026-12-06T19:19:58+01:00",
+                    "inputs": [
+                      "dossier",
+                      "reference-data",
+                      "signals"
+                    ],
+                    "reason": "evening desk figure before the vendors' facts were added"
+                  }
+                ]
+              },
+              {
+                "role": "anchor",
+                "model": "claude-opus-5-5",
+                "anchor": "No market, bookmaker price or model covers the number or day of ballots (markets.mjs searches 'Siegmund' and 'Sachsen-Anhalt second ballot' on 2026-12-06T20:19Z returned only Polymarket 'next Minister-President' Siegmund 0.84, with no information on day or ballot). Quantitative anchor used: the dossier's reference class, same-day second ballot after a failed first ballot 11/11 (Laplace 12/13 = 0.92), plus the slip rate for other-scheduled sittings 0.081; adjustments below.",
+                "sources": [
+                  "https://polymarket.com/event/next-ministerprasident-of-sachsen-anhalt-20260806155819619",
+                  "https://www.volksstimme.de/sachsen-anhalt/landespolitik/ministerpraesidentenwahl-liveticker-afd-siegmund-4366520",
+                  "https://www.tagesschau.de/wahl-ministerpraesident-sachsen-anhalt-102.html",
+                  "https://www.infranken.de/deutschland/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-art-6415755",
+                  "https://www.volksstimme.de/panorama/rechtsstreit-um-wahl-grune-wollen-mit-nein-stimmen-durfen-4368117",
+                  "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ueberraschende-wendung-cdu-bleibt-im-saal-und-kandidiert-a-ed6e983c-176d-44e1-90ef-1e4be7348ca0",
+                  "https://orf.at/stories/3228773/"
+                ],
+                "at": "2026-12-06T21:19:51+01:00",
+                "inputs": [
+                  "dossier",
+                  "union-of-facts",
+                  "signals",
+                  "reference-data"
+                ],
+                "p_if": 0.5,
+                "p_if_not": 0.55,
+                "p": 0.5384,
+                "reason": "Anchor: same-day second ballot after a failed first ballot in 11 of 11 German cases since 1990 (Laplace 0.92), slip rate 0.081 for the sitting itself; union file null. p_if (Siegmund elected on 8 Dec): YES only if he wins in the second or third ballot, not the first; dpa (3 Dec) reports the rumour that hidden votes would come in a second ballot, but in October AfD candidates already drew 4-5 unexplained votes in first secret ballots and the CDU now stays in the chamber (Spiegel, 6 Dec), so I split roughly evenly, 0.50. p_if_not: the first ballot must happen (Greens' interim application to the constitutional court is decided Mon 7 Dec, and a suspension weighs more in the not-elected world, ~0.88), nobody else reaches 42 in the first ballot (~0.97), and the second ballot must follow the same day; I cut the 0.92 anchor to ~0.65 because, unlike the precedents, the failing candidate's party holds the presidency, tagesschau (6 Dec) reports the 'Probelauf' reading with further ballots moved to 15 Dec, a failed second ballot starts the dissolution clock, and the CDU decides its course only just before the sitting, while Volksstimme (4 Dec) still says a second ballot would 'wahrscheinlich' be on 8 Dec and the 2016/2021 precedents in this Landtag were same-day; 0.88 x 0.97 x 0.65 = 0.55. Our earlier figures in this case concern other questions (CDU chair, court ruling) and give no guidance on the number of ballots.",
+                "rounds": [
+                  {
+                    "p": 0.4676,
+                    "at": "2026-12-06T19:13:22+01:00",
+                    "inputs": [
+                      "dossier",
+                      "reference-data",
+                      "signals"
+                    ],
+                    "reason": "evening desk figure before the vendors' facts were added"
+                  }
+                ]
               },
               {
                 "role": "outsider",
                 "model": "claude-sonnet-5-5",
-                "at_blind": "2026-12-06T19:13:12+01:00",
+                "at_blind": "2026-12-06T21:19:03+01:00",
                 "inputs_blind": [
                   "own-research",
                   "reference-data"
                 ],
-                "p_if_blind": 0.12,
-                "p_if_not_blind": 0.25,
-                "reason_blind": "If Siegmund is elected on the day, a second ballot is only needed if he failed in ballot 1 and won in 2 or 3, which he said he would not contest. If he is not elected, the constitution requires ballot 2 within 7 days (by 15 Dec); it could be held in the same sitting but the Altestenrat or a non-AfD majority may well prefer a later date to rebuild counter-majorities.",
+                "p_if_blind": 0.8,
+                "p_if_not_blind": 0.62,
+                "reason_blind": "Slip class other-scheduled rate 0.081 (12/147): the sitting itself is firmly set for 8 Dec (ZDFheute 7 Dec, infranken updated 6 Dec); Greens' court challenge on Nein votes was to be decided by Monday. Arithmetic: AfD 39, CDU+SPD+Greens+Linke 39, BSW 5 abstaining; 42 needed in ballots 1 and 2, so a first-ballot win is unlikely and a failed first ballot makes a second ballot near-certain; the constitution allows it within 7 days and infranken says it could be held the same day (sitting interrupted), but it could also be set for a later day (up to 15 Dec). If Siegmund is elected on 8 Dec (p_if): he wins in ballot 2 or 3 in most paths (hidden CDU votes in ballot 2 are speculated), so a second ballot is held ~0.8, with the remainder a first-ballot win. If not elected (p_if_not): YES needs a failed ballot 1 and a same-day failed ballot 2 (then a dissolution vote); risk is that the second ballot is deferred to a later day or the sitting is broken off, so ~0.6.",
                 "sources": [
-                  "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-faq-100.html"
+                  "https://www.infranken.de/deutschland/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-art-6415755",
+                  "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-100.html",
+                  "https://www.stuttgarter-zeitung.de/politik/sachsen-anhalt-das-sind-die-optionen-der-afd-bei-der-ministerpraesidentenwahl-79799823.html",
+                  "https://www.volksstimme.de/panorama/grune-ziehen-wegen-regierungschef-wahlverfahren-vor-gericht-4367248"
                 ],
-                "at": "2026-12-06T19:22:54+01:00",
+                "at": "2026-12-06T21:23:37+01:00",
                 "inputs": [
                   "own-research",
                   "reference-data",
                   "signals"
                 ],
-                "p_if": 0.12,
-                "p_if_not": 0.4,
-                "reason": "Volksstimme says a second ballot would probably be held the same day if needed, while tagesschau reports it could be moved to 15 Dec; raised p_if_not from 0.25 to 0.40. p_if unchanged.",
-                "searches_group": 4,
-                "p": 0.33,
-                "p_blind": 0.2149
+                "p_if": 0.8,
+                "p_if_not": 0.65,
+                "p": 0.6848,
+                "p_blind": 0.6617,
+                "reason": "Slip class other-scheduled 0.081; sitting firmly set for 8 Dec. Arithmetic AfD 39 vs 39 plus BSW 5 abstaining, 42 needed in ballots 1 and 2, so a failed first ballot and a second one are near-certain; infranken says the second can follow the same day, and signals add Volksstimme calling same-day second ballot 'wahrscheinlich' while tagesschau reports a possible shift to 15 Dec. If Siegmund is elected on 8 Dec (p_if) he most likely wins in ballot 2 or 3, leaving only a first-ballot win as NO (~0.8). If not elected (p_if_not), YES needs a same-day second ballot rather than deferral, nudged up to 0.65 on Volksstimme. The earlier figures (CDU chair, court claims) are unrelated questions and add nothing; the long-run markets (Polymarket 0.83, Kalshi 0.87 for Siegmund eventually) say nothing about the day or ballot.",
+                "searches_group": 6,
+                "rounds": [
+                  {
+                    "p": 0.33,
+                    "at": "2026-12-06T19:22:54+01:00",
+                    "inputs": [
+                      "own-research",
+                      "reference-data",
+                      "signals"
+                    ],
+                    "reason": "evening desk figure before the vendors' facts were added"
+                  }
+                ]
               }
             ],
             "missing": [],
@@ -1208,10 +1519,12 @@
               "source": "data/dossiers/2026-12-09/de-lsa-second-ballot-9.md, section Base rate (Seite 1992, Höppner 1994, Milbradt 2004, Simonis 2005, Ramelow 2014, Haseloff 2016, Thuringia Feb 2020, Haseloff 2021, Kretschmer 2024, Woidke 2024, Merz 2025). Differs: here the candidate is three votes short on paper, his party holds the presidency and asked for the early date, a failed second ballot starts the dissolution clock, and a regular sitting on 15 Dec exists as fallback; the claim is also NO if the first ballot elects someone",
               "hint": null
             },
-            "combined": 0.4896,
+            "combined": 0.5866,
             "combination": {
               "method": "depends",
-              "note": "main figure (0.2319) × p_if + (1 − main) × p_if_not; p_if and p_if_not are the geometric means of the five forecasters' odds; each agent's p is the same formula with that agent's own figures"
+              "note": "main figure (0.2319) × p_if + (1 − main) × p_if_not; p_if and p_if_not are the geometric means of the five forecasters' odds; each agent's p is the same formula with that agent's own figures",
+              "p_if": 0.559,
+              "p_if_not": 0.5949
             },
             "calibrated": null,
             "baseline": {
@@ -1271,6 +1584,49 @@
                   "sources": 25,
                   "trace": "data/dossiers/2026-12-09/de-lsa-second-ballot-9.research.json"
                 }
+              ]
+            },
+            "spread": 0.17,
+            "research": {
+              "at": "2026-12-06T21:27:43+01:00",
+              "question": "If the first ballot on 8 Dec fails, has the Landtag President (Rausch, AfD) with the Council of Elders, or the Landtag, fixed that the second ballot follows the same day, or is it set for 15 Dec (or later in the seven-day period)? Secondary: has anything been published tonight on the CDU group's candidate/attendance plan?",
+              "finding": "Not settled as of Sunday evening 6 Dec. No page read (Landtag, MDR, Volksstimme, tagesschau, dpa via infranken/Berliner Zeitung) reports a decision by the President or Council of Elders on the timing of a second ballot. The Landtag's official agenda for the 8 Dec sitting (read 20:27 UTC) lists only TOP 1 election, TOP 2 oath followed by a two-hour break, TOP 3-4 cabinet presentation and oath; it contains no item or note on further ballots, and still names only the AfD (Drs. 9/131) and Left (Drs. 9/133) nominations. MDR (modified 6 Dec 15:37) still says only that a second ballot 'kann noch am selben Tag durchgeführt werden' and that with several ballots the decision 'kann sich ... über den 8. Dezember hinaus verzögern'; Volksstimme's 'wahrscheinlich am 8. Dezember' (4 Dec) and tagesschau's 'Probelauf'/15 Dec reading (6 Dec 16:44) are unchanged. No new report tonight on the CDU candidate beyond what the dossier already holds. The timing will apparently be decided on the day.",
+              "sources": [
+                "https://www.landtag.sachsen-anhalt.de/artikel/wahl-des-ministerpraesidenten-am-8-dezember-2026-1",
+                "https://www.landtag.sachsen-anhalt.de/4-sitzungsperiode-1",
+                "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/faq-siegmund-afd-cdu-bsw-linke-spd-landtag-ablauf-2026-protest,wahl-ministerpraesident-118.html",
+                "https://www.volksstimme.de/sachsen-anhalt/landespolitik/ministerpraesidentenwahl-liveticker-afd-siegmund-4366520",
+                "https://www.tagesschau.de/wahl-ministerpraesident-sachsen-anhalt-102.html",
+                "https://www.berliner-zeitung.de/article/cdu-in-sachsen-anhalt-laesst-kurs-fuer-wahl-am-8-dezember-offen-10655069",
+                "https://www.infranken.de/deutschland/ministerpraesidentenwahl-was-bedeutet-die-neue-kandidatur-art-6416132"
+              ],
+              "decisive": false,
+              "step": "evening check of 6 Dec, after the vendors' facts"
+            },
+            "external_check": {
+              "at": "2026-12-06T21:33:52+01:00",
+              "providers": [
+                "google",
+                "openai",
+                "xai"
+              ],
+              "facts_listed": 17,
+              "facts_confirmed": 3,
+              "added": [
+                "https://www.volksstimme.de/panorama/rechtsstreit-um-wahl-grune-wollen-mit-nein-stimmen-durfen-4368117",
+                "https://www.tagesschau.de/wahl-ministerpraesident-sachsen-anhalt-102.html",
+                "https://de.wikipedia.org/wiki/Regierungskrise_in_Thüringen_2020"
+              ],
+              "reforecast": true,
+              "before": 0.4896,
+              "after": 0.5866,
+              "material": [
+                "The Greens asked the state constitutional court (Landesverfassungsgericht) for an interim order requiring a 'No' option on the ballot, alternatively to suspend the election until the main proceedings are decided; the court received it Friday 4 Dec and plans to decide on Monday 7 Dec."
+              ],
+              "also_added_from_sibling": [
+                "https://www.nzz.ch/deutschland/dobrindt-staatliche-akteure-hinter-angriffen-auf-supermaerkte-moeglich-ld.10075395",
+                "https://x.com/JuliusBetschka/status/2129555933995151480",
+                "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ueberraschende-wendung-cdu-bleibt-im-saal-und-kandidiert-a-ed6e983c-176d-44e1-90ef-1e4be7348ca0"
               ]
             }
           }
@@ -2132,6 +2488,22 @@
                   "trace": "data/dossiers/2026-12-09/us-cr-text-published-9.research.json"
                 }
               ]
+            },
+            "external_check": {
+              "at": "2026-12-06T21:33:52+01:00",
+              "providers": [
+                "google",
+                "openai",
+                "xai"
+              ],
+              "facts_listed": 15,
+              "facts_confirmed": 1,
+              "added": [
+                "https://www.briefs.co/news/pentagon-says-u-s-needs-45-billion-more-to-rebuild-munitions/"
+              ],
+              "reforecast": false,
+              "before": 0.6739,
+              "note": "confirmed facts added to the dossier; none material, the evening figure stands"
             }
           }
         },
@@ -2605,7 +2977,7 @@
           "kind": "binary",
           "label": "Czech unemployment share at 5.1% or higher",
           "text": "The share of unemployed persons in the Czech Republic for November 2026, published by the Labour Office of the Czech Republic on 8 December 2026, is 5.1% or higher.",
-          "criterion": "YES if the national share of unemployed persons for the end of November 2026 in the first release of the Labour Office of the Czech Republic published on Tuesday 8 December 2026 (Prague time) is 5.1% or higher; NO if it is 5.0% or lower. Later revisions do not count. The claim has no value if no November figure is published on 8 December 2026; a late or missing source means pending, not NO.",
+          "criterion": "YES if the national share of unemployed persons for the end of November 2026 in the first release of the Labour Office of the Czech Republic published on Tuesday 8 December 2026 (Prague time) is 5.1% or higher; NO if it is 5.0% or lower. The figure is read as published, to one decimal place; if more decimals are shown, it is rounded to one decimal first. Later revisions do not count. If the Labour Office publishes no November figure on 8 December 2026, the claim is void (neither YES nor NO), not NO; if the figure was published that day but no source can yet be read, the claim stays pending.",
           "derived": {
             "from": "cz-unemp-nov-9",
             "event": ">",
@@ -2625,7 +2997,7 @@
           "cs": {
             "label": "Podíl nezaměstnaných 5,1 % nebo vyšší",
             "text": "Podíl nezaměstnaných osob v Česku za listopad 2026, který Úřad práce ČR zveřejní 8. prosince 2026, činí 5,1 % nebo více.",
-            "criterion": "ANO, pokud celostátní podíl nezaměstnaných osob ke konci listopadu 2026 podle prvního zveřejnění Úřadu práce ČR v úterý 8. prosince 2026 (pražského času) činí 5,1 % nebo více; NE, pokud činí 5,0 % nebo méně. Pozdější revize se nepočítají. Pokud listopadový údaj 8. prosince 2026 zveřejněn není, tvrzení nemá hodnotu; opožděný či chybějící zdroj znamená čekání, nikoli NE."
+            "criterion": "ANO, pokud celostátní podíl nezaměstnaných osob ke konci listopadu 2026 podle prvního zveřejnění Úřadu práce ČR v úterý 8. prosince 2026 (pražského času) činí 5,1 % nebo více; NE, pokud činí 5,0 % nebo méně. Údaj se čte tak, jak je zveřejněn, na jedno desetinné místo; je-li uvedeno více desetinných míst, nejprve se zaokrouhlí na jedno. Pozdější revize se nepočítají. Pokud Úřad práce 8. prosince 2026 listopadový údaj nezveřejní, tvrzení propadá (není ANO ani NE), nikoli NE; byl-li údaj ten den zveřejněn, ale zdroj zatím nelze přečíst, čeká se."
           },
           "dossier": "data/dossiers/2026-12-09/cz-unemp-51-9.md",
           "signals": "data/dossiers/2026-12-09/cz-unemp-51-9.signals.md",
@@ -2670,6 +3042,17 @@
                 }
               ]
             }
+          },
+          "wording_check": {
+            "at": "2026-12-06T21:34:30+01:00",
+            "flagged_by": [
+              "openai",
+              "google",
+              "xai"
+            ],
+            "changed": true,
+            "was": "YES if the national share of unemployed persons for the end of November 2026 in the first release of the Labour Office of the Czech Republic published on Tuesday 8 December 2026 (Prague time) is 5.1% or higher; NO if it is 5.0% or lower. Later revisions do not count. The claim has no value if no November figure is published on 8 December 2026; a late or missing source means pending, not NO.",
+            "why": "All three models saw two gaps: a release delayed past 8 Dec could be read as NO under the event window or as no value under the criterion, and a figure shown with two decimals between 5.0 and 5.1 met neither clause. Both could happen; the criterion now says a missing release voids the claim and that the published figure is rounded to one decimal. What is forecast is unchanged."
           }
         }
       ]
@@ -3028,39 +3411,75 @@
           },
           "dossier": "data/dossiers/2026-12-09/de-tk-dividend-9.md",
           "signals": "data/dossiers/2026-12-09/de-tk-dividend-9.signals.md",
-          "probability": 0.82,
+          "probability": 0.65,
           "forecast": {
             "agents": [
               {
                 "role": "base-rate",
                 "model": "claude-opus-5-5",
-                "at_blind": "2026-12-06T19:12:36+01:00",
+                "at_blind": "2026-12-06T21:18:53+01:00",
                 "inputs_blind": [
                   "dossier",
+                  "union-of-facts",
                   "reference-data"
                 ],
-                "p_blind": 0.717,
-                "p_held_blind": 0.996,
+                "p_blind": 0.72,
+                "p_held_blind": 0.995,
                 "p_if_held_blind": 0.72,
-                "reason_blind": "No wider class of >= 10 exists for 'company holds its dividend in a loss year', so per the brief I stay inside 15-85% on the class alone. The hint is 2/2 at EUR 0.15, including 2023/24, a year with a net loss above EUR 1bn, which shows the payout is not tied to group net income; that supports the upper part of the band. I take off for the expected EUR 400-700m net loss, the strongly negative FCF (9M ~ -1.9bn), the tk accelis spin-off in kind (a reason to reset the payout), and the HGB distributable profit of the AG; the net financial assets of EUR 2.6bn argue for holding. A silent release leaves the claim pending, not NO, so the risk is a cut, not silence. Slip 0.004.",
+                "reason_blind": "No reference class of >=10 cases exists for 'company holds its dividend in a loss year', so I start from tk's own record (2/2 years at EUR 0.15, incl. the 2023/24 loss year of more than EUR 1bn; Laplace 3/4 = 0.75), which sits close to a generic large-cap dividend-continuation prior of roughly 0.8. Adjustments in log-odds: -0.3 for an expected FY25/26 group net loss of EUR 400-700m with FCF of EUR -600m to -300m, unanimous employee-side opposition on the Supervisory Board last year (passed only on Russwurm's casting vote, AGM 30 Jan 2026), and the 28 Oct 2026 in-kind tk accelis distribution that could be argued to replace cash; +0.2 for net financial assets of EUR 2.6bn and liquidity EUR 5.3bn at 30 Jun 2026, a token payout of only about EUR 93m, and management's demonstrated wish to keep 0.15 as a floor through loss years. Net about -0.1 gives p_if_held about 0.72. Postponement from slip class company-event (0/44, rate 0.004) with the 8 Dec 07:00 date confirmed by IR and dpa-AFX calendars gives p_held 0.995; a silent release would be pending, not NO.",
                 "base_rate": {
-                  "class": "none of >= 10 found; hint only",
-                  "rate": 1,
-                  "n": 2,
-                  "source": "dossier (dividends for 2023/24 and 2024/25)",
-                  "hint": "2/2 held at EUR 0.15"
+                  "class": "thyssenkrupp results-day dividend proposal in a group net-loss year (own record: 2016/17 kept, 2018/19 cut, 2022/23 and 2023/24 kept at EUR 0.15; no >=10-case class in reference data)",
+                  "rate": 0.67,
+                  "n": 4
                 },
-                "at": "2026-12-06T19:30:36+01:00",
+                "sources": [
+                  "https://www.thyssenkrupp.com/en/investor-relations/calendar",
+                  "https://www.ariva.de/news/wochenvorschau-termine-bis-9-dezember-2026-12220528",
+                  "https://www.boerse-online.de/dpa-afx/roundup-thyssenkrupp-erwartet-wegen-stahl-sanierung-rote-zahlen-489071.html",
+                  "https://www.thyssenkrupp.com/en/investor-relations/corporate-strategy/forecast",
+                  "https://quartr.com/events/thyssenkrupp-ag-tka-q3-2026_3gxvzfxC",
+                  "https://www.thyssenkrupp.com/en/press-detail/thyssenkrupp-in-the-3rd-quarter-of-20252026:-sales-and-adjusted-ebit-increased-key-steps-of-the-strategic-realignment-implemented-95042",
+                  "https://www.stock-world.de/thyssenkrupp-aktie-dividende-bestaetigt/",
+                  "https://www.kritischeaktionaere.de/en/thyssenkrupp-en/dividends-and-bonuses-despite-crisis-and-layoffs-our-countermotions/",
+                  "https://aktiencheck.de/artikel/thyssenkrupp-aktienanalyse-stahl-rueckenwind-jahreszahlen-am-8-dezember-wie-viel",
+                  "https://news.europawire.eu/thyssenkrupp-ceo-dr-heinrich-hiesinger-we-exceeded-our-growth-and-earnings-targets-12345687/eu-press-release/2017/11/27/12/49/52/58707/",
+                  "https://www.cio.de/article/3693600/neue-thyssenkrupp-chefin-treibt-umbau-voran.html",
+                  "https://www.boersen-zeitung.de/unternehmen-branchen/erneut-milliardenverlust-bei-thyssenkrupp-4",
+                  "https://www.boersen-zeitung.de/unternehmen-branchen/thyssenkrupp-aktionaere-zerstritten-ueber-dividende-hauptversammlung",
+                  "https://live.deutsche-boerse.com/nachrichten/EQS-AFR-ThyssenKrupp-AG-Vorabbekanntmachung-ueber-die-Veroeffentlichung-von-Finanzberichten-gemaess--114-115-117-WpHG-c8ad7746-44fa-42e4-82c3-b095cc6f4968"
+                ],
+                "at": "2026-12-06T21:31:20+01:00",
                 "inputs": [
                   "union-of-facts",
                   "signals",
                   "reference-data"
                 ],
-                "p": 0.727,
-                "p_held": 0.996,
-                "p_if_held": 0.73,
-                "reason": "Almost nothing changed. The union file repeats my dossier and contains no 'Added by the research step' section. The only new items come from another forecaster's research and were not re-verified by the desk: an equity ratio of 37% and expected proceeds from selling the TK Elevator stake to Kone. Both point the same way as the EUR 2.6bn net financial assets and slightly ease the cash argument for a cut. Because they are unverified, I move up by only ~0.05 log-odds (p_if_held from 0.72 to 0.73). There is still no class of 10 or more, so I stay well inside the 15-85% band. The 2/2 hint at EUR 0.15, including a loss year above EUR 1bn, still faces the EUR 400-700m expected loss, negative free cash flow and the reset risk after the tk accelis spin-off. Slip rate is 0.004.",
+                "p": 0.58,
+                "p_held": 0.995,
+                "p_if_held": 0.58,
+                "reason": "What changed: the union widens tk's own record to loss years 2016/17 (kept EUR 0.15 despite FCF before M&A of EUR -798m), 2018/19 (cancelled, net loss EUR 304m) and 2022/23-2023/24 (kept at 0.15), so the class is about 3 of 4 loss years held (Laplace 4/6, about 0.67); there is still no >=10-case class, so I start there. Adjustments in log-odds: -0.5 for the new dated fact that at the AGM on 30 Jan 2026 Russwurm justified the last payout explicitly by the positive cash flow of the year just ended, while 2025/26 FCF before M&A is guided at EUR -600 to -300m (9M about EUR -1.9bn); also the employee side opposed unanimously and the proposal passed only on his casting vote, Deka said no dividend while FCF is weak, and the tk accelis in-kind distribution of 28 Oct 2026 gives cover for skipping cash. +0.2 for Lopez's stated target of 'reliable dividend payments' (19 Nov 2024), net financial assets of EUR 2.6bn and liquidity of EUR 5.3bn at 30 Jun 2026, a token cost of about EUR 93m, and guidance narrowed upward on 13 Aug 2026. Net about -0.3 gives p_if_held about 0.58, down from 0.72. p_held 0.995 (company-event slip 0/44, rate 0.004; the date is confirmed by the IR calendar, dpa-AFX and the EQS-AFR of 29 Oct 2026). Signals add nothing: no market or consensus, and no earlier figures of ours in this case.",
                 "rounds": [
+                  {
+                    "p": 0.72,
+                    "at": "2026-12-06T21:24:54+01:00",
+                    "inputs": [
+                      "dossier",
+                      "union-of-facts",
+                      "signals",
+                      "reference-data"
+                    ],
+                    "reason": "evening check: rerun after the vendors' confirmed facts (before the union of facts); No reference class of >=10 cases exists for 'company holds its dividend in a loss year', so I start from tk's own record (2/2 years at EUR 0.15, incl. the 2023/24 loss year of more than EUR 1bn; Laplace 3/4 = 0.75), which sits close to a generic large-cap dividend-continuation prior of roughly 0.8. Adjustments in log-odds: -0.3 for an expected FY25/26 group net loss of EUR 400-700m with FCF of EUR"
+                  },
+                  {
+                    "p": 0.727,
+                    "at": "2026-12-06T19:30:36+01:00",
+                    "inputs": [
+                      "union-of-facts",
+                      "signals",
+                      "reference-data"
+                    ],
+                    "reason": "evening desk figure before the vendors' facts were added"
+                  },
                   {
                     "p": 0.717,
                     "at": "2026-12-06T19:16:30+01:00",
@@ -3071,38 +3490,68 @@
                     ],
                     "reason": "round one (after the signals file); rerun once on the union of facts, see forecast.disagreement / forecast.research"
                   }
-                ],
-                "reason_round_one": "Unchanged from blind. The signals have no market and no dividend consensus, so the estimate still rests on the 2/2 hint, kept inside the 15-85% band because there is no class of 10 or more. Our earlier figures: none in this case."
+                ]
               },
               {
                 "role": "evidence",
                 "model": "claude-opus-5-5",
-                "at_blind": "2026-12-06T19:14:14+01:00",
+                "at_blind": "2026-12-06T21:20:06+01:00",
                 "inputs_blind": [
                   "own-research",
                   "reference-data"
                 ],
-                "p_blind": 0.74,
-                "p_held_blind": 0.995,
-                "p_if_held_blind": 0.74,
-                "reason_blind": "Thyssenkrupp has proposed EUR 0.15 for recent years, including FY2023/24 despite a large net loss (from memory, not re-verified this session), so a net loss guided at EUR -700 to -400m for FY25/26 is not by itself a reason to cut. Supporting a hold: improved adjusted EBIT, equity ratio 37%, net financial assets EUR 2.6bn, liquidity EUR 5.3bn and expected proceeds from the TK Elevator stake sale to Kone. Against: free cash flow before M&A guided negative (EUR -600 to -300m) and heavy restructuring, which could justify a cut or suspension. A silent release makes the claim pending rather than NO, so the conditional is only over stated proposals. Slip 0.004.",
-                "base_rate": null,
+                "p_blind": 0.36,
+                "reason_blind": "Class: company annual-results dividend proposals; the date itself is firm (aktiencheck 3 Dec 2026: report on 8 Dec, call 12:30, quiet period; company-event slip rate 0.004, 0/44), so the question is the size of the dividend. thyssenkrupp paid EUR 0.15 for FY22/23, FY23/24 and FY24/25 despite large net losses in two of them, but skipped dividends in years with negative free cash flow before M&A; at the AGM on 30 Jan 2026 chairman Russwurm justified the 0.15 explicitly by the positive cash flow, while Deka and the works council opposed any payout (Boersen-Zeitung 30 Jan 2026). For FY25/26 the Q3 release (13 Aug 2026) kept FCF before M&A guidance at EUR -600 to -300 m and net income at EUR -700 to -400 m, i.e. both tests the company used are negative, alongside a deep Steel Europe job-cut programme. Against that: net financial assets EUR 2.6 bn, EBIT guidance raised, a pending TK Elevator sale to Kone and a dividend costing only ~EUR 93 m, so keeping 0.15 is plausible; a cut to zero or below 0.15 looks slightly more likely than not. No report from today found.",
                 "sources": [
-                  "https://www.thyssenkrupp.com/en/press-detail/thyssenkrupp-in-the-3rd-quarter-of-20252026:-sales-and-adjusted-ebit-increased-key-steps-of-the-strategic-realignment-implemented-95042"
+                  "https://aktiencheck.de/artikel/thyssenkrupp-aktie-jahresbilanz-8-dezember-stahl",
+                  "https://www.boersen-zeitung.de/unternehmen-branchen/thyssenkrupp-aktionaere-zerstritten-ueber-dividende-hauptversammlung",
+                  "https://www.boerse-express.com/news/articles/thyssenkrupp-aktie-dividende-steigt-862748",
+                  "https://www.boersen-zeitung.de/unternehmen-branchen/thyssenkrupp-entsetzt-mit-duesterer-prognose",
+                  "https://ucpcdn.thyssenkrupp.com/_binary/UCP5thyssenkruppAG/7ccb3c8d-629d-449a-9c92-15467687a0b1/260813_thyssenkrupp-press-release-figures-Q3-fiscal-year-2025_2026.pdf",
+                  "https://gmk.center/en/news/thyssenkrupp-raises-its-profit-forecast-for-the-2025-2026-financial-year/amp/",
+                  "https://www.steelorbis.com/steel-news/latest-news/thyssenkrupp-posts-34-million-net-profit-in-q3-fy-2025-26-amid-challenging-market-conditions-1470632.htm",
+                  "https://www.kritischeaktionaere.de/en/thyssenkrupp-en/dividends-and-bonuses-despite-crisis-and-layoffs-our-countermotions/",
+                  "https://quartr.com/events/thyssenkrupp-ag-tka-q3-2026_3gxvzfxC",
+                  "https://www.thyssenkrupp.com/en/investor-relations/calendar",
+                  "https://news.europawire.eu/thyssenkrupp-ceo-dr-heinrich-hiesinger-we-exceeded-our-growth-and-earnings-targets-12345687/eu-press-release/2017/11/27/12/49/52/58707/",
+                  "https://www.cio.de/article/3693600/neue-thyssenkrupp-chefin-treibt-umbau-voran.html",
+                  "https://www.boersen-zeitung.de/unternehmen-branchen/erneut-milliardenverlust-bei-thyssenkrupp-4",
+                  "https://live.deutsche-boerse.com/nachrichten/EQS-AFR-ThyssenKrupp-AG-Vorabbekanntmachung-ueber-die-Veroeffentlichung-von-Finanzberichten-gemaess--114-115-117-WpHG-c8ad7746-44fa-42e4-82c3-b095cc6f4968"
                 ],
-                "at": "2026-12-06T19:30:46+01:00",
+                "at": "2026-12-06T21:31:41+01:00",
                 "inputs": [
                   "union-of-facts",
                   "signals",
                   "reference-data",
                   "own-research"
                 ],
-                "p": 0.75,
-                "p_held": 0.995,
-                "p_if_held": 0.75,
-                "reason": "Nothing new, so the figure stays at 0.75. The union file is the dossier I already read plus two facts from my own research (balance-sheet strength with proceeds expected from the TK Elevator sale, and last year's same-day dividend statement). It has no 'Added by the research step' section and no new dated fact on the dividend. The 2-of-2 hold record, including a loss year, and a solid balance sheet support EUR 0.15. Against it are the guided net loss, strongly negative free cash flow, the post-spin-off change in distribution practice and the holding's HGB distributable profit. A silent release would be pending, not NO. Slip 0.004.",
-                "searches_group": 8,
+                "p": 0.4,
+                "reason": "Changed from 0.32: the union shows that my blind rule ('dividend only with positive FCF before M&A') is not strict. In 2016/17 the boards kept EUR 0.15 despite a net loss of EUR -591m and FCF before M&A of EUR -798m, citing expected improvement (company release, 27 Nov 2017), and Lopez named 'reliable dividend payments' as a medium-term target on 19 Nov 2024; 2018/19 is the counter-case, when the dividend was cancelled in a loss year (cio.de, 21 Nov 2019). The case against holding EUR 0.15 still stands: FY25/26 guidance for net income (EUR -700 to -400m) and FCF before M&A (EUR -600 to -300m, 9M about -1.9bn) is negative; Russwurm justified the last payout by positive cash flow (30 Jan 2026); the employee side unanimously opposed it, so it passed only on the chair's casting vote; shareholders also received tk accelis shares in kind on 28 Oct 2026; and the 2016/17 precedent came under different management with a positive outlook. For holding: net financial assets EUR 2.6bn, an EBIT forecast raised in August and a cost of only about EUR 93m. The date is firm (IR calendar, EQS-AFR of 29 Oct 2026; company-event slip 0.004), and the proposal has always been stated on results day. Signals: no market or consensus, and no earlier figures of ours.",
+                "searches_group": 12,
                 "rounds": [
+                  {
+                    "p": 0.32,
+                    "at": "2026-12-06T21:25:11+01:00",
+                    "inputs": [
+                      "own-research",
+                      "dossier",
+                      "union-of-facts",
+                      "signals",
+                      "reference-data"
+                    ],
+                    "reason": "evening check: rerun after the vendors' confirmed facts (before the union of facts); The date is firm (IR calendar 8 Dec, dpa-AFX 07:00; company-event slip 0.004, 0/44), so the question is the size of the dividend; the dossier gives only a 2-of-2 hint for EUR 0.15 and no class of ten or more, so I rely on dated facts. thyssenkrupp kept 0.15 in loss years only while FCF before M&A was positive, and Russwurm justified last year's 0.15 by that cash flow at the 30 Jan 2026 AGM; for FY"
+                  },
+                  {
+                    "p": 0.75,
+                    "at": "2026-12-06T19:30:46+01:00",
+                    "inputs": [
+                      "union-of-facts",
+                      "signals",
+                      "reference-data",
+                      "own-research"
+                    ],
+                    "reason": "evening desk figure before the vendors' facts were added"
+                  },
                   {
                     "p": 0.75,
                     "at": "2026-12-06T19:18:27+01:00",
@@ -3114,40 +3563,69 @@
                     ],
                     "reason": "round one (after the signals file); rerun once on the union of facts, see forecast.disagreement / forecast.research"
                   }
-                ],
-                "reason_round_one": "Barely changed from 0.74. The dossier confirms what I had from memory: EUR 0.15 for both 2023/24 (net loss over EUR 1bn) and 2024/25, and the dividend was stated on results day last year. That supports a hold despite this year's guided net loss and negative FCF. The shareholders' in-kind receipt of tk accelis shares and press framing the dividend as 'open' are mild risks of a cut. A silent release only leaves the claim pending, which keeps p_if_held about the probability of a stated 0.15 or more. No market, consensus or earlier figures."
+                ]
               },
               {
                 "role": "adversarial",
                 "model": "claude-fable-5-2",
-                "at_blind": "2026-12-06T19:13:30+01:00",
+                "at_blind": "2026-12-06T21:18:59+01:00",
                 "inputs_blind": [
                   "dossier",
+                  "union-of-facts",
                   "reference-data"
                 ],
-                "p_blind": 0.85,
-                "p_held_blind": 0.995,
-                "p_if_held_blind": 0.855,
-                "reason_blind": "Case for NO: expected group net loss of EUR 400-700m, 9M free cash flow about -1.9bn, a steel restructuring with job cuts, shareholders already received 49% of tk accelis in kind in October, and the dividend depends on the holding's HGB distributable profit; press calls the payout an open point and no analyst consensus was found. Against that: EUR 0.15 was proposed in 2 of 2 sourced years including a year with a loss above EUR 1bn, net financial assets are EUR 2.6bn, equity 10.9bn, and the main shareholder (the foundation) relies on the payout; a cut after holding it through a bigger loss would be a break in practice with no signal for it. No wider class of ten exists, so I stay at or below 0.85 on the pattern plus the balance-sheet facts. Silence in the documents means pending, not NO, which removes one failure path. Slip 0.004.",
-                "base_rate": {
-                  "class": "thyssenkrupp proposes EUR 0.15 (incl. loss year)",
-                  "rate": 1,
-                  "n": 2,
-                  "source": "dossier",
-                  "hint": "n=2 only; no wider class found"
-                },
-                "sources": [],
-                "at": "2026-12-06T19:31:08+01:00",
+                "p_blind": 0.83,
+                "p_held_blind": 0.99,
+                "p_if_held_blind": 0.84,
+                "reason_blind": "Class: a company repeating its token dividend on results day; no reference class of >=10 cases exists, the only sourced record is thyssenkrupp itself, 2 of 2 at EUR 0.15 (2023/24, a year with a net loss above EUR 1bn, and 2024/25), so the starting point is a generic high continuation rate rather than a measured one. Strongest case for NO: guided group net loss of EUR 400-700m and free cash flow before M&A of EUR -300m to -600m (9M about EUR -1.9bn), the dividend depends on the distributable profit of thyssenkrupp AG, not the group; the employee side of the supervisory board unanimously opposed the last payout, which passed only by the chairman's casting vote (page of 15 Jan 2026), with Deka also against at the AGM of 30 Jan 2026; shareholders already received 49% of tk accelis in kind on 28 Oct 2026, which gives the board a ready argument to skip cash; press of 3 Dec 2026 calls the payment an open point. Against that: the payout costs only about EUR 93m against net financial assets of EUR 2.6bn and liquidity of EUR 5.3bn at 30 Jun 2026, the same board held EUR 0.15 through a larger loss, and the loss was guided all year and is mostly restructuring provisions, so I shade down by roughly one log-odds unit from a ~0.93 continuation prior to 0.84 given held. Postponement: company-event slip rate 0.004 (0/44), date confirmed in the IR calendar and dpa-AFX calendar (07:00, 8 Dec), plus a small allowance, p_held 0.99; silence on the dividend would leave the claim pending, not NO.",
+                "sources": [
+                  "https://www.thyssenkrupp.com/en/investor-relations/calendar",
+                  "https://www.ariva.de/news/wochenvorschau-termine-bis-9-dezember-2026-12220528",
+                  "https://www.boerse-online.de/dpa-afx/roundup-thyssenkrupp-erwartet-wegen-stahl-sanierung-rote-zahlen-489071.html",
+                  "https://www.thyssenkrupp.com/en/investor-relations/corporate-strategy/forecast",
+                  "https://quartr.com/events/thyssenkrupp-ag-tka-q3-2026_3gxvzfxC",
+                  "https://www.kritischeaktionaere.de/en/thyssenkrupp-en/dividends-and-bonuses-despite-crisis-and-layoffs-our-countermotions/",
+                  "https://www.stock-world.de/thyssenkrupp-aktie-dividende-bestaetigt/",
+                  "https://aktiencheck.de/artikel/thyssenkrupp-aktie-jahresbilanz-8-dezember-stahl",
+                  "https://news.europawire.eu/thyssenkrupp-ceo-dr-heinrich-hiesinger-we-exceeded-our-growth-and-earnings-targets-12345687/eu-press-release/2017/11/27/12/49/52/58707/",
+                  "https://www.cio.de/article/3693600/neue-thyssenkrupp-chefin-treibt-umbau-voran.html",
+                  "https://www.boersen-zeitung.de/unternehmen-branchen/erneut-milliardenverlust-bei-thyssenkrupp-4",
+                  "https://www.boersen-zeitung.de/unternehmen-branchen/thyssenkrupp-aktionaere-zerstritten-ueber-dividende-hauptversammlung",
+                  "https://www.thyssenkrupp.com/en/press-detail/thyssenkrupp-in-the-3rd-quarter-of-20252026:-sales-and-adjusted-ebit-increased-key-steps-of-the-strategic-realignment-implemented-95042",
+                  "https://live.deutsche-boerse.com/nachrichten/EQS-AFR-ThyssenKrupp-AG-Vorabbekanntmachung-ueber-die-Veroeffentlichung-von-Finanzberichten-gemaess--114-115-117-WpHG-c8ad7746-44fa-42e4-82c3-b095cc6f4968"
+                ],
+                "at": "2026-12-06T21:32:07+01:00",
                 "inputs": [
                   "union-of-facts",
                   "signals",
                   "reference-data"
                 ],
-                "p": 0.855,
-                "p_held": 0.995,
-                "p_if_held": 0.86,
-                "reason": "Almost nothing new: the union repeats the dossier I already had (EUR 0.15 held through a loss year above EUR 1bn, expected net loss of 400-700m, 9M free cash flow about -1.9bn, net financial assets 2.6bn, accelis shares distributed in kind, press calls the payout open). The two added items are an equity ratio of 37% with expected proceeds from the TK Elevator stake sale to Kone (not verified by the desk) and confirmation that last year's dividend was stated in the results-day release; the first slightly weakens the cash-need argument for a cut, the second lowers the chance of a silent release, which would be pending rather than NO anyway. I move p_if_held by half a point to 0.86 and no further, because the case still rests on n = 2 with no wider class and the HGB distributable-profit question at the holding remains unanswered.",
+                "p": 0.79,
+                "p_held": 0.99,
+                "p_if_held": 0.8,
+                "reason": "Class: thyssenkrupp's own dividend decisions in loss years on dated pages, still far below 10 cases: kept at EUR 0.15 in 2016/17 (net loss EUR 591m, FCF before M&A EUR -798m, release of 27 Nov 2017) and 2023/24 (net loss EUR 1.4bn, FCF before M&A EUR +110m, 19 Nov 2024), cancelled in 2018/19 (net loss EUR 304m, 21 Nov 2019), i.e. 2 of 3, plus 2024/25 kept in a profit year. What changed versus my final figure: the union adds one fact that cuts against YES more than I had allowed, namely that at the AGM of 30 Jan 2026 chairman Russwurm justified the payout by the positive cash flow of the year just ended, while 2025/26 is guided to FCF before M&A of EUR -600m to -300m (9M about EUR -1.9bn) and Deka tied its no vote to weak free cash flow; with the employee side unanimously against and the casting vote needed last time, that argument is now missing, and 2018/19 shows the company does cancel. It also adds facts for YES: the 2016/17 precedent of holding EUR 0.15 with clearly negative FCF, Lopez's stated target of reliable dividend payments (19 Nov 2024), the board proposing 2024/25 while already guiding the 2025/26 loss, guidance narrowed upward on 13 Aug 2026, and the small size of the payout (about EUR 93m, about 6% of planned capex) against net financial assets of EUR 2.6bn. Net I move p_if_held from 0.84 to 0.80, under half a log-odds unit down. Timing is firmer still (EQS-AFR pre-announcement of 29 Oct 2026 fixes 8 Dec; slip rate 0.004, 0/44), p_held 0.99; the signals file has no market, consensus or earlier figure of ours, so nothing taken from it.",
                 "rounds": [
+                  {
+                    "p": 0.83,
+                    "at": "2026-12-06T21:25:26+01:00",
+                    "inputs": [
+                      "dossier",
+                      "union-of-facts",
+                      "signals",
+                      "reference-data"
+                    ],
+                    "reason": "evening check: rerun after the vendors' confirmed facts (before the union of facts); Class: a company repeating its token dividend on results day; no reference class of >=10 cases exists, the only sourced record is thyssenkrupp itself, 2 of 2 at EUR 0.15 (2023/24, a year with a net loss above EUR 1bn, and 2024/25), so the starting point is a generic high continuation rate rather than a measured one. Strongest case for NO: guided group net loss of EUR 400-700m and free cash flow be"
+                  },
+                  {
+                    "p": 0.855,
+                    "at": "2026-12-06T19:31:08+01:00",
+                    "inputs": [
+                      "union-of-facts",
+                      "signals",
+                      "reference-data"
+                    ],
+                    "reason": "evening desk figure before the vendors' facts were added"
+                  },
                   {
                     "p": 0.85,
                     "at": "2026-12-06T19:20:32+01:00",
@@ -3158,28 +3636,62 @@
                     ],
                     "reason": "round one (after the signals file); rerun once on the union of facts, see forecast.disagreement / forecast.research"
                   }
-                ],
-                "reason_round_one": "Unchanged: the signals file holds no market, no analyst dividend consensus and no earlier figures of ours, so there is nothing to move on. The estimate rests on EUR 0.15 having been held through a loss year above EUR 1bn and on net financial assets of EUR 2.6bn, against the expected net loss, negative free cash flow and the in-kind accelis distribution; with only n = 2 and no wider class I stay at 0.85."
+                ]
               },
               {
                 "role": "anchor",
                 "model": "claude-opus-5-5",
-                "at": "2026-12-06T19:31:16+01:00",
+                "anchor": "No liquid market, bookmaker odds or published DPS consensus (signals file; markets.mjs search 'thyssenkrupp dividend' 2026-12-06T20:19Z). Anchor = thyssenkrupp's own dividend record in loss years from the union: 2016/17 kept EUR 0.15 (negative FCF), 2018/19 cancelled, 2023/24 kept (positive FCF) — 2 of 3, roughly 0.60-0.65 with smoothing, adjusted with stated reasons; schedule from slip.mjs company-event 0.004.",
+                "sources": [
+                  "https://www.thyssenkrupp.com/en/investor-relations/calendar",
+                  "https://www.ariva.de/news/wochenvorschau-termine-bis-9-dezember-2026-12220528",
+                  "https://www.boerse-online.de/dpa-afx/roundup-thyssenkrupp-erwartet-wegen-stahl-sanierung-rote-zahlen-489071.html",
+                  "https://www.stock-world.de/thyssenkrupp-aktie-dividende-bestaetigt/",
+                  "https://www.kritischeaktionaere.de/en/thyssenkrupp-en/dividends-and-bonuses-despite-crisis-and-layoffs-our-countermotions/",
+                  "https://www.thyssenkrupp.com/en/press-detail/thyssenkrupp-in-the-3rd-quarter-of-20252026:-sales-and-adjusted-ebit-increased-key-steps-of-the-strategic-realignment-implemented-95042",
+                  "https://quartr.com/events/thyssenkrupp-ag-tka-q3-2026_3gxvzfxC",
+                  "https://aktiencheck.de/artikel/thyssenkrupp-aktie-jahresbilanz-8-dezember-stahl",
+                  "https://aktiencheck.de/artikel/thyssenkrupp-aktie-mdax-verlierer-des-tages-2026-12-02",
+                  "https://www.boerse-express.com/news/articles/thyssenkrupp-aktie-es-geht-los-968495",
+                  "https://news.europawire.eu/thyssenkrupp-ceo-dr-heinrich-hiesinger-we-exceeded-our-growth-and-earnings-targets-12345687/eu-press-release/2017/11/27/12/49/52/58707/",
+                  "https://www.cio.de/article/3693600/neue-thyssenkrupp-chefin-treibt-umbau-voran.html",
+                  "https://www.boersen-zeitung.de/unternehmen-branchen/erneut-milliardenverlust-bei-thyssenkrupp-4",
+                  "https://www.boersen-zeitung.de/unternehmen-branchen/thyssenkrupp-aktionaere-zerstritten-ueber-dividende-hauptversammlung",
+                  "https://live.deutsche-boerse.com/nachrichten/EQS-AFR-ThyssenKrupp-AG-Vorabbekanntmachung-ueber-die-Veroeffentlichung-von-Finanzberichten-gemaess--114-115-117-WpHG-c8ad7746-44fa-42e4-82c3-b095cc6f4968"
+                ],
+                "at": "2026-12-06T21:32:33+01:00",
                 "inputs": [
                   "union-of-facts",
                   "signals",
                   "reference-data"
                 ],
-                "p": 0.66,
+                "p": 0.55,
                 "p_held": 0.996,
-                "p_if_held": 0.645,
-                "anchor": {
-                  "kind": "base-rate",
-                  "value": 0.75,
-                  "source": "own hint: EUR 0.15 proposed in 2 of 2 sourced years incl. loss year 2023/24 (Laplace (2+1)/(2+2) = 0.75); no market, no bookmaker, no analyst dividend consensus"
-                },
-                "reason": "The anchor is unchanged: the base rate of EUR 0.15 kept in 2 of 2 years, including a loss year, smoothed to 0.75, then moved down about 0.5 log-odds for the 2025/26 net loss of EUR 400-700m, nine-month FCF of about EUR -1.9bn and the tk accelis distribution in kind. The union file adds no dated fact on the dividend itself and has no research-step section. The only new items come from a forecaster's own research and were not re-verified: a 37% equity ratio and expected proceeds from selling the TK Elevator stake to Kone. These slightly strengthen the case that the company can afford to hold 0.15, so I move from 0.64 to 0.66 and no further, because they are unverified and a cut would be driven by cash needs and the distributable profit of the holding company. Slip 0.004 is already included. There are still no earlier figures of ours in this case.",
+                "p_if_held": 0.55,
+                "reason": "What changed: the union gives a wider record of loss years. The EUR 0.15 was kept in 2016/17 (net loss EUR -591m, FCF before M&A EUR -798m) and in 2023/24 (net loss EUR 1.4bn, FCF before M&A EUR +110m), but cancelled in 2018/19 (net loss EUR 304m). That is 2 of 3, which replaces my earlier 2-of-2 starting point of about 0.80 with roughly 0.62. The decisive new fact points down: at the AGM on 30 Jan 2026 chairman Russwurm justified the 2024/25 dividend explicitly by the positive cash flow of the year just ended (Börsen-Zeitung, 2026-01-30). This year FCF before M&A is guided at EUR -600m to -300m (confirmed 13 Aug 2026). The employee side unanimously opposed last year's payout, Deka voted against it while free cash flow stays weak, and the in-kind tk accelis distribution of 28 Oct 2026 offers an alternative way to reward shareholders. Against that, CEO Lopez named 'reliable dividend payments' as a target on 19 Nov 2024, the 2016/17 board held the dividend despite negative FCF, the board proposed the 2024/25 dividend while already guiding a 2025/26 loss, and net financial assets of EUR 2.6bn make a roughly EUR 93m payout affordable (the chairman put it at about 6% of capex). Net effect: about -0.3 log-odds from the anchor, to 0.55 given the event is held. The schedule is firm: the IR calendar, the dpa-AFX 07:00 listing and the statutory EQS-AFR notice of 29 Oct 2026 all give 8 Dec. With a slip rate of 0.004, p_held is 0.996, and a release silent on the dividend would stay pending. The signals' earlier figures in this case: none, so nothing taken.",
+                "searches_group": 2,
                 "rounds": [
+                  {
+                    "p": 0.68,
+                    "at": "2026-12-06T21:20:01+01:00",
+                    "inputs": [
+                      "dossier",
+                      "union-of-facts",
+                      "signals",
+                      "reference-data"
+                    ],
+                    "reason": "evening check: rerun after the vendors' confirmed facts (before the union of facts); No quantitative market or consensus exists, so I anchor on thyssenkrupp's own practice: EUR 0.15 was proposed on results day for 2023/24 (net loss over EUR 1bn) and 2024/25, and approved at the 30 Jan 2026 AGM, which puts a hold-or-better near 0.80 as a starting point. I adjust down by about 0.6 log-odds because 2025/26 combines an expected net loss of EUR 400-700m with FCF before M&A of EUR -600m"
+                  },
+                  {
+                    "p": 0.66,
+                    "at": "2026-12-06T19:31:16+01:00",
+                    "inputs": [
+                      "union-of-facts",
+                      "signals",
+                      "reference-data"
+                    ],
+                    "reason": "evening desk figure before the vendors' facts were added"
+                  },
                   {
                     "p": 0.64,
                     "at": "2026-12-06T19:13:00+01:00",
@@ -3190,34 +3702,57 @@
                     ],
                     "reason": "round one (after the signals file); rerun once on the union of facts, see forecast.disagreement / forecast.research"
                   }
-                ],
-                "reason_round_one": "No market or consensus exists, so the anchor is the tiny base rate (0.15 held 2/2, including a year with a net loss above EUR 1bn), smoothed to 0.75. I move down by about 0.5 log-odds: 2025/26 brings another expected net loss of EUR 400-700m on top of 9M free cash flow of about EUR -1.9bn and steel restructuring cash needs, shareholders already received tk accelis shares in kind in October, and the pre-release press treats the dividend as open. Holding factors: net financial assets of EUR 2.6bn and the company's record of keeping 0.15 through a larger loss. A silent release would leave the claim pending, not NO, so it does not lower p. Slip 0.004. No earlier figures in this case."
+                ]
               },
               {
                 "role": "outsider",
                 "model": "claude-sonnet-5-5",
-                "at_blind": "2026-12-06T19:12:48+01:00",
+                "at_blind": "2026-12-06T21:18:59+01:00",
                 "inputs_blind": [
                   "own-research",
                   "reference-data"
                 ],
-                "p_blind": 0.3,
-                "reason_blind": "Net income guided at EUR -700 to -400m and free cash flow before M&A at -600 to -300m, restructuring ongoing, new credit line needed; a net loss year makes a dividend of at least 0.15 doubtful, though I recall 0.15 was proposed for the prior year and holding it would be possible (parent-company profit differs, spin-offs/HKM gains). I found no explicit dividend guidance. Postponement risk negligible (about 0.004); also risk the documents are silent (pending).",
+                "p_blind": 0.47,
+                "p_held_blind": 0.97,
+                "p_if_held_blind": 0.48,
+                "reason_blind": "Company-event slip rate is 0.004 (0/44), and aktiencheck (3 Dec 2026) confirms the annual report on 8 Dec 2026, so p_held is about 0.97. FY24/25 dividend was 0.15 EUR (up from 0.11), approved at the 30 Jan 2026 AGM despite shareholder and works-council criticism (Deka, steel workers). For FY25/26 the company guides to a net loss of 400-800m EUR on steel restructuring provisions, with weak free cash flow, which pushes toward a cut or zero. Against that, the board raised the dividend in Jan 2026 while already guiding a loss, and the AG-level HGB result and the TKMS spin-off may allow a hold at 0.15. I found no analyst consensus or leak, so I put it near even, slightly under for cut risk and for the small chance the day's documents are silent.",
                 "sources": [
-                  "https://www.thyssenkrupp.com/en/press-detail/thyssenkrupp-in-the-3rd-quarter-of-20252026:-sales-and-adjusted-ebit-increased-key-steps-of-the-strategic-realignment-implemented-95042"
+                  "https://aktiencheck.de/artikel/thyssenkrupp-aktie-jahresbilanz-8-dezember-stahl",
+                  "https://www.boerse-express.com/news/articles/thyssenkrupp-aktie-dividende-steigt-862748",
+                  "https://www.boersen-zeitung.de/unternehmen-branchen/thyssenkrupp-aktionaere-zerstritten-ueber-dividende-hauptversammlung"
                 ],
-                "at": "2026-12-06T19:31:46+01:00",
+                "at": "2026-12-06T21:32:48+01:00",
                 "inputs": [
                   "union-of-facts",
                   "own-research",
                   "signals"
                 ],
-                "p": 0.6,
-                "p_held": 0.996,
-                "p_if_held": 0.3,
-                "reason": "Raised from 0.30. The union shows 0.15 was proposed for 2023/24 despite a net loss over EUR 1bn and again for 2024/25, so a loss year has not stopped it; equity EUR 10.9bn, net financial assets EUR 2.6bn and liquidity EUR 5.3bn make it affordable, and last year it was stated in the results-day release. Against that: guided loss of 400-700m, FCF about -1.9bn over nine months, the in-kind accelis distribution on 28 Oct could be seen as the shareholder return, and the press calls it open; the pay-out rests on parent-company HGB profit. Slip rate 0.004 negligible.",
-                "searches_group": 4,
+                "p": 0.51,
+                "p_held": 0.98,
+                "p_if_held": 0.52,
+                "reason": "Union adds precedent: EUR 0.15 kept in 2016/17 (net loss 591m, FCF -798m), 2023/24 (loss 1.4bn) and 2024/25, with CEO Lopez naming reliable dividends a target, and the 8 Dec date is fixed by the EQS pre-announcement; this moves me up a little from 0.48. Against that, FCF before M&A is guided at -600 to -300m (last year's justification was positive cash flow), employee-side supervisory board members opposed the 2024/25 payout and it passed on a casting vote, 2018/19 saw a cut in a loss year, and no management word on the dividend since August. Roughly even, slightly toward YES.",
+                "searches_group": 9,
                 "rounds": [
+                  {
+                    "p": 0.47,
+                    "at": "2026-12-06T21:25:35+01:00",
+                    "inputs": [
+                      "own-research",
+                      "reference-data",
+                      "signals"
+                    ],
+                    "reason": "evening check: rerun after the vendors' confirmed facts (before the union of facts); Company-event slip rate is 0.004 (0/44), and aktiencheck (3 Dec 2026) confirms the annual report on 8 Dec 2026, so p_held is about 0.97. FY24/25 dividend was 0.15 EUR (up from 0.11), approved at the 30 Jan 2026 AGM despite shareholder and works-council criticism (Deka, steel workers). For FY25/26 the company guides to a net loss of 400-800m EUR on steel restructuring provisions, with weak free cas"
+                  },
+                  {
+                    "p": 0.6,
+                    "at": "2026-12-06T19:31:46+01:00",
+                    "inputs": [
+                      "union-of-facts",
+                      "own-research",
+                      "signals"
+                    ],
+                    "reason": "evening desk figure before the vendors' facts were added"
+                  },
                   {
                     "p": 0.3,
                     "at": "2026-12-06T19:21:51+01:00",
@@ -3228,8 +3763,7 @@
                     ],
                     "reason": "round one (after the signals file); rerun once on the union of facts, see forecast.disagreement / forecast.research"
                   }
-                ],
-                "reason_round_one": "Signals hold no dividend consensus or market, so nothing changes from blind; net loss guidance keeps it below even. Earlier figures: none."
+                ]
               }
             ],
             "missing": [
@@ -3239,8 +3773,8 @@
               }
             ],
             "disagreement": {
-              "cause": "inputs",
-              "note": "Round one spanned 55 points (0.717, 0.75, 0.85, 0.64, 0.3): the outsider did not have the fact that EUR 0.15 was paid for the loss year 2023/24 and again for 2024/25. All five were given the union of facts without numbers (data/dossiers/2026-12-09/de-tk-dividend-9.union.md) and forecast once more; the spread after it is 26 points."
+              "cause": "genuine",
+              "note": "Evening check rerun spanned 51 points; first treated as inputs (forecasters differed on whether thyssenkrupp ever kept the dividend with negative free cash flow) and rerun once on the union of facts (data/dossiers/2026-12-09/de-tk-dividend-9.union.md), which settled that question (2016/17 kept with negative FCF; 2018/19 cancelled; last year's payout justified by positive cash flow). The spread after it is 39 points on the same facts: genuine disagreement, the evidence is mixed."
             },
             "base_rate": {
               "class": "thyssenkrupp dividend proposal held at EUR 0.15",
@@ -3249,7 +3783,7 @@
               "source": "no class of ten or more cases found",
               "hint": "2 of 2 (n = 2): EUR 0.15 proposed for 2023/24 (loss year) and 2024/25, dpa-AFX 9 Dec 2025"
             },
-            "combined": 0.7279,
+            "combined": 0.5736,
             "combination": {
               "method": "calibrated",
               "weights": {
@@ -3265,11 +3799,11 @@
               },
               "version": "2026-12-06"
             },
-            "calibrated": 0.8231,
-            "spread": 0.26,
+            "calibrated": 0.6482,
+            "spread": 0.39,
             "decomposition": {
-              "p_held": 0.99,
-              "p_if_held": 0.8314,
+              "p_held": 0.9925,
+              "p_if_held": 0.6549,
               "p_if_not_held": 0
             },
             "baseline": {
@@ -3329,6 +3863,46 @@
                   "sources": 25,
                   "trace": "data/dossiers/2026-12-09/de-tk-dividend-9.research.json"
                 }
+              ]
+            },
+            "research": {
+              "at": "2026-12-06T21:27:47+01:00",
+              "question": "Has thyssenkrupp ever proposed its EUR 0.15 dividend in a year with negative free cash flow before M&A (i.e. is the floor tied to positive FCF or not), and has management said anything about the 2025/26 dividend since August 2026?",
+              "finding": "Yes, once: for 2016/17 (net loss EUR -591m, FCF before M&A EUR -798m) the boards proposed an unchanged EUR 0.15, citing expected improvement; but under the current management the loss-year holds (2023/24: loss EUR 1.4bn, FCF before M&A +110m) came with positive FCF, Russwurm justified the 2024/25 payout explicitly by positive cash flow at the 30 Jan 2026 AGM, and 2018/19 (loss EUR 304m) saw the dividend cancelled. No management statement on the 2025/26 dividend since the 13 Aug 2026 Q3 release was found; the 29 Oct 2026 EQS pre-announcement confirms publication on 8 Dec 2026. Thyssenkrupp's own pages for 2017/18 and 2022/23 returned 404, so those two years are unconfirmed.",
+              "sources": [
+                "https://news.europawire.eu/thyssenkrupp-ceo-dr-heinrich-hiesinger-we-exceeded-our-growth-and-earnings-targets-12345687/eu-press-release/2017/11/27/12/49/52/58707/",
+                "https://www.cio.de/article/3693600/neue-thyssenkrupp-chefin-treibt-umbau-voran.html",
+                "https://www.boersen-zeitung.de/unternehmen-branchen/erneut-milliardenverlust-bei-thyssenkrupp-4",
+                "https://www.boerse-online.de/dpa-afx/roundup-3-thyssenkrupp-schreibt-milliardenverlust-weiteres-uebergangsjahr-410857.html",
+                "https://www.boersen-zeitung.de/unternehmen-branchen/thyssenkrupp-aktionaere-zerstritten-ueber-dividende-hauptversammlung",
+                "https://www.boersen-zeitung.de/unternehmen-branchen/thyssenkrupp-entsetzt-mit-duesterer-prognose",
+                "https://www.thyssenkrupp.com/en/press-detail/thyssenkrupp-in-the-3rd-quarter-of-20252026:-sales-and-adjusted-ebit-increased-key-steps-of-the-strategic-realignment-implemented-95042",
+                "https://live.deutsche-boerse.com/nachrichten/EQS-AFR-ThyssenKrupp-AG-Vorabbekanntmachung-ueber-die-Veroeffentlichung-von-Finanzberichten-gemaess--114-115-117-WpHG-c8ad7746-44fa-42e4-82c3-b095cc6f4968"
+              ],
+              "decisive": false,
+              "step": "evening check of 6 Dec, after the vendors' facts"
+            },
+            "external_check": {
+              "at": "2026-12-06T21:33:52+01:00",
+              "providers": [
+                "google",
+                "openai",
+                "xai"
+              ],
+              "facts_listed": 14,
+              "facts_confirmed": 4,
+              "added": [
+                "https://www.thyssenkrupp.com/en/press-detail/thyssenkrupp-in-the-3rd-quarter-of-20252026:-sales-and-adjusted-ebit-increased-key-steps-of-the-strategic-realignment-implemented-95042",
+                "https://www.stock-world.de/thyssenkrupp-aktie-dividende-bestaetigt/",
+                "https://www.kritischeaktionaere.de/en/thyssenkrupp-en/dividends-and-bonuses-despite-crisis-and-layoffs-our-countermotions/",
+                "https://www.infranken.de/deutschland/start-einer-produktionsanlage-fuer-gruenstahl-verzoegert-sich-art-6409339,PRINT"
+              ],
+              "reforecast": true,
+              "before": 0.7279,
+              "after": 0.5736,
+              "material": [
+                "At the AGM on 30 Jan 2026 shareholders approved the EUR 0.15 dividend for FY 2024/25 (about EUR 93m in total) despite protests by several hundred workers and opposition from Deka and the Association of Ethical Shareholders, whose countermotion put the payout at EUR 93,379,761.15.",
+                "The employee representatives on thyssenkrupp's Supervisory Board unanimously opposed the FY 2024/25 dividend proposal, which passed only because chairman Siegfried Russwurm used his casting (double) vote."
               ]
             }
           }
@@ -3634,7 +4208,7 @@
           "kind": "binary",
           "label": "Slovak parliament votes to abolish the transaction tax from 2028",
           "text": "On Tuesday 8 December 2026 the National Council of the Slovak Republic approves, in the final vote, the SNS deputies' amendment to the Income Tax Act in a wording that abolishes the financial transaction tax from 1 January 2028.",
-          "criterion": "YES if on 8 December 2026 (Bratislava time) the National Council passes the bill as a whole and the approved text contains the abolition of the financial transaction tax from 1 January 2028, as shown by the National Council vote record or TASR. NO if the bill is voted down, is passed without the abolition from 1 January 2028, or the vote on the bill as a whole is not held on 8 December (postponement = NO). Missing evidence = pending, not NO.",
+          "criterion": "YES if on 8 December 2026 (Bratislava time) the National Council passes the bill as a whole and the approved text contains the abolition of the financial transaction tax from 1 January 2028, as shown by the National Council vote record (TASR only if the record cannot be read). Abolition means the approved text ends the tax for all payers from 1 January 2028; a text that only narrows it, exempts some payers or abolishes it from a different date counts as passed without the abolition (NO). Any time on 8 December 2026 counts (00:00–23:59 Bratislava time), whatever the scheduled start of the vote block. NO if the bill is voted down, is passed without the abolition from 1 January 2028, or the vote on the bill as a whole is not held on 8 December (postponement = NO). Missing evidence = pending, not NO.",
           "main": true,
           "resolution_source": "https://www.nrsr.sk/web/default.aspx?sid=schodze/hlasovanie/schodze",
           "schedule": "reported",
@@ -3642,7 +4216,7 @@
           "publishes": "National Council vote record (nrsr.sk, 66th session) within minutes of the vote; TASR/teraz.sk report on the afternoon or evening of 8 Dec",
           "tz": "Europe/Bratislava",
           "event_window": {
-            "start": "2026-12-08T11:00:00+01:00",
+            "start": "2026-12-08T00:00:00+01:00",
             "end": "2026-12-08T23:59:00+01:00"
           },
           "evidence_at": "2026-12-08T19:00:00+01:00",
@@ -3650,7 +4224,7 @@
           "cs": {
             "label": "Slovenský parlament schválí zrušení transakční daně od roku 2028",
             "text": "Národní rada Slovenské republiky v úterý 8. prosince 2026 v závěrečném hlasování schválí novelu zákona o dani z příjmů z dílny poslanců SNS ve znění, které od 1. ledna 2028 ruší daň z finančních transakcí.",
-            "criterion": "ANO, pokud Národní rada 8. prosince 2026 (bratislavského času) schválí zákon jako celek a schválené znění obsahuje zrušení daně z finančních transakcí od 1. ledna 2028, jak ukáže záznam hlasování Národní rady nebo zpráva TASR. NE, pokud zákon neprojde, projde bez zrušení daně od 1. ledna 2028, nebo se o zákonu jako celku 8. prosince nehlasuje (odklad = NE). Chybějící doklad = čeká se, nikoli NE."
+            "criterion": "ANO, pokud Národní rada 8. prosince 2026 (bratislavského času) schválí zákon jako celek a schválené znění obsahuje zrušení daně z finančních transakcí od 1. ledna 2028, jak ukáže záznam hlasování Národní rady (zpráva TASR jen tehdy, nelze-li záznam přečíst). Zrušením se rozumí, že schválené znění ukončuje daň pro všechny plátce od 1. ledna 2028; znění, které daň jen zužuje, některé plátce osvobozuje nebo ji ruší k jinému datu, se počítá jako schválení bez zrušení (NE). Počítá se kterákoli doba 8. prosince 2026 (00:00–23:59 bratislavského času), bez ohledu na plánovaný začátek hlasovacího bloku. NE, pokud zákon neprojde, projde bez zrušení daně od 1. ledna 2028, nebo se o zákonu jako celku 8. prosince nehlasuje (odklad = NE). Chybějící doklad = čeká se, nikoli NE."
           },
           "dossier": "data/dossiers/2026-12-09/sk-nrsr-transaction-tax-9.md",
           "signals": "data/dossiers/2026-12-09/sk-nrsr-transaction-tax-9.signals.md",
@@ -3927,6 +4501,17 @@
                 }
               ]
             }
+          },
+          "wording_check": {
+            "at": "2026-12-06T21:34:30+01:00",
+            "flagged_by": [
+              "openai",
+              "google",
+              "xai"
+            ],
+            "changed": true,
+            "was": "YES if on 8 December 2026 (Bratislava time) the National Council passes the bill as a whole and the approved text contains the abolition of the financial transaction tax from 1 January 2028, as shown by the National Council vote record or TASR. NO if the bill is voted down, is passed without the abolition from 1 January 2028, or the vote on the bill as a whole is not held on 8 December (postponement = NO). Missing evidence = pending, not NO.",
+            "why": "Two scenarios are real: the vote block was announced for 11:00 while the criterion covers the whole day, so a vote before 11:00 could be read either way; and the SNS bill could be amended in the second reading into a partial repeal, which the criterion did not say how to judge. Both are now settled (whole day counts, event window aligned; partial repeal or another date = NO; the vote record governs over TASR) without changing what the claim is about."
           }
         },
         {
@@ -3934,7 +4519,7 @@
           "kind": "binary",
           "label": "Constitutional amendment on recalling parliament falls short of 90 votes",
           "text": "On Tuesday 8 December 2026 the National Council of the Slovak Republic votes on at least one of the two constitutional amendments that would let voters end the parliament's term early (the government's bill on a popular vote to recall the National Council and the Hlas-SD deputies' bill on a referendum) as a whole, and neither obtains the 90 votes needed.",
-          "criterion": "YES if on 8 December 2026 (Bratislava time) the National Council holds a vote on at least one of these two constitutional bills as a whole and no such bill receives at least 90 votes, as shown by the National Council vote record or TASR. NO if either bill is approved with at least 90 votes, or if no vote on either bill as a whole is held on 8 December (postponement or withdrawal = NO). Missing evidence = pending, not NO.",
+          "criterion": "YES if on 8 December 2026 (Bratislava time) the National Council holds a vote on at least one of these two constitutional bills as a whole and no such bill receives at least 90 votes, as shown by the National Council vote record (TASR only if the record cannot be read). A vote 'as a whole' is the final vote on the bill in the third reading (hlasovanie o návrhu zákona ako o celku); votes on amendments or on moving the bill to the third reading do not count, so a bill stopped before that final vote has had no vote as a whole. Any time on 8 December 2026 counts (00:00–23:59 Bratislava time), whatever the scheduled start of the vote block. NO if either bill is approved with at least 90 votes, or if no vote on either bill as a whole is held on 8 December (postponement or withdrawal = NO). Missing evidence = pending, not NO.",
           "independent": "A different bill decided by a different majority (90 of 150 instead of a majority of those present); the only shared factor is whether the Tuesday vote block runs to the end.",
           "resolution_source": "https://www.nrsr.sk/web/default.aspx?sid=schodze/hlasovanie/schodze",
           "schedule": "reported",
@@ -3942,7 +4527,7 @@
           "publishes": "National Council vote record (nrsr.sk, 66th session) within minutes of the vote; TASR/teraz.sk report on 8 Dec",
           "tz": "Europe/Bratislava",
           "event_window": {
-            "start": "2026-12-08T11:00:00+01:00",
+            "start": "2026-12-08T00:00:00+01:00",
             "end": "2026-12-08T23:59:00+01:00"
           },
           "evidence_at": "2026-12-08T19:00:00+01:00",
@@ -3950,43 +4535,62 @@
           "cs": {
             "label": "Ústavní novela o odvolání parlamentu nezíská 90 hlasů",
             "text": "Národní rada Slovenské republiky v úterý 8. prosince 2026 hlasuje jako o celku alespoň o jedné ze dvou novel ústavy, které by voličům umožnily předčasně ukončit volební období parlamentu (vládní návrh o lidovém hlasování o odvolání Národní rady a návrh poslanců Hlasu-SD o referendu), a žádná nezíská potřebných 90 hlasů.",
-            "criterion": "ANO, pokud Národní rada 8. prosince 2026 (bratislavského času) hlasuje alespoň o jedné z těchto dvou ústavních novel jako o celku a žádná nedostane aspoň 90 hlasů, jak ukáže záznam hlasování Národní rady nebo zpráva TASR. NE, pokud některá z novel získá aspoň 90 hlasů, nebo pokud se 8. prosince o žádné z nich jako o celku nehlasuje (odklad či stažení = NE). Chybějící doklad = čeká se, nikoli NE."
+            "criterion": "ANO, pokud Národní rada 8. prosince 2026 (bratislavského času) hlasuje alespoň o jedné z těchto dvou ústavních novel jako o celku a žádná nedostane aspoň 90 hlasů, jak ukáže záznam hlasování Národní rady (zpráva TASR jen tehdy, nelze-li záznam přečíst). Hlasováním „jako o celku“ se rozumí závěrečné hlasování o návrhu ve třetím čtení (hlasovanie o návrhu zákona ako o celku); hlasování o pozměňovacích návrzích nebo o postoupení do třetího čtení se nepočítá, takže návrh zastavený před tímto závěrečným hlasováním o celku hlasován nebyl. Počítá se kterákoli doba 8. prosince 2026 (00:00–23:59 bratislavského času), bez ohledu na plánovaný začátek hlasovacího bloku. NE, pokud některá z novel získá aspoň 90 hlasů, nebo pokud se 8. prosince o žádné z nich jako o celku nehlasuje (odklad či stažení = NE). Chybějící doklad = čeká se, nikoli NE."
           },
           "dossier": "data/dossiers/2026-12-09/sk-nrsr-constitution-9.md",
           "signals": "data/dossiers/2026-12-09/sk-nrsr-constitution-9.signals.md",
-          "probability": 0.6,
+          "probability": 0.73,
           "forecast": {
             "agents": [
               {
                 "role": "base-rate",
                 "model": "claude-opus-5-5",
-                "at_blind": "2026-12-06T19:14:00+01:00",
+                "at_blind": "2026-12-06T21:19:00+01:00",
                 "inputs_blind": [
                   "dossier",
+                  "union-of-facts",
                   "reference-data"
                 ],
-                "p_blind": 0.65,
-                "p_held_blind": 0.68,
-                "p_if_held_blind": 0.96,
-                "reason_blind": "No class for the outcome; hint n=1 (June 2026 Hlas bill failed without opposition support). If a vote on the whole is held, failing to reach 90 is near certain: the coalition plus Ferenčák and the Taraba trio make at most 79, KDH and PS have said no, no December opposition deal is reported (p_if_held 0.96). The held part carries the risk: other-scheduled slip 0.081 is too low here because Slovak coalitions have repeatedly moved constitutional votes rather than lose them (2025), proposers can ask to postpone, the bill could be stopped before third reading, and the last two vote days ended with items left; against that, two bills give two chances and the coalition may welcome a recorded opposition 'no' on letting voters end the term. p_held 0.68, so p 0.65.",
+                "p_blind": 0.59,
+                "p_held_blind": 0.62,
+                "p_if_held_blind": 0.95,
+                "reason_blind": "No counted class exists for the 90-vote outcome, so I split the claim: p_held starts from cz-chamber-government-bill-progress (7/10, logit +0.85), cross-checked with the other-scheduled slip rate 0.081 (12/147), which is too benign for a constitutional vote at the end of a 34-item block. Adjustments: -0.4 log-odds because the 1 and 2 Dec vote blocks ended with items left over (only two items decided on 2 Dec before an early 18:15 end), 2025 constitutional votes were moved when 90 were missing, the speaker moved a whole week's votes on 3 Nov, and a failed second-reading vote (simple majority, coalition only ~75-79) would also stop the vote on the whole; +0.1 because either of two bills suffices and Hlas did hold a losing vote on 17 Jun 2026 (78 of 143), so the coalition does not always avoid defeat. That gives p_held about 0.62. Given a vote, failure is near certain: PS, SaS and KDH declared against on 12 May and PS again on 26 Aug, no opposition deputy voted for the government bill at first reading on 18 Nov (79-45-22), and the Hlas bill got 78 of 136 on 18 Sep; the coalition plus Taraba's group reaches at most about 79, so p_if_held 0.95. p = 0.62 x 0.95 = 0.59.",
                 "base_rate": {
-                  "class": "none found for the outcome; wider class cz-chamber-government-bill-progress covers only the 'vote held' half",
+                  "class": "cz-chamber-government-bill-progress (scheduled parliamentary step happens on expected day; nearest counted class)",
                   "rate": 0.7,
-                  "n": 10,
-                  "source": "pipeline/reference-classes.json; slip other-scheduled 0.081",
-                  "hint": "n=1: June 2026 Hlas referendum amendment failed"
+                  "n": 10
                 },
-                "at": "2026-12-06T19:28:22+01:00",
+                "sources": [
+                  "https://www.aktuality.sk/clanok/smmQ89t/poslanci-sa-vratia-do-parlamentu-rozhodovat-budu-aj-o-zruseni-transakcnej-dane/",
+                  "https://politicheck.sk/clanky/tyzden-v-parlamente-47-2026",
+                  "https://politicheck.sk/clanky/tyzden-v-parlamente-45-2026",
+                  "https://spravy.stvr.sk/2026/05/opozicia-nepodpori-zmenu-ustavy-ktora-hovori-o-odvolavani-parlamentu-ludovym-hlasovanim",
+                  "https://www.teraz.sk/publicistika/uhrik-ak-by-bola-republika-v-nr-sr-zv/993301-clanok.html",
+                  "https://hnonline.sk/slovensko/96286975-volebne-obdobie-samospravam-sa-nepredlzi-zmena-z-dielne-hlasu-nepresla",
+                  "https://spravy.stvr.sk/spravy-po-minute/poslanci-nr-sr-ukoncili-dnesne-rokovanie-pocas-hlasovacieho-bloku/"
+                ],
+                "at": "2026-12-06T21:23:50+01:00",
                 "inputs": [
+                  "dossier",
                   "union-of-facts",
                   "signals",
                   "reference-data"
                 ],
-                "p": 0.66,
-                "p_held": 0.68,
-                "p_if_held": 0.97,
-                "reason": "Small rise in p_if_held (0.96 to 0.97): PS, KDH and SaS all stated a clear no in May, and Hlas itself admitted in June that it has only 76 votes. p_held is unchanged at 0.68. Both bills are listed in the vote block with no postponement mentioned, but there is still no coalition statement ruling out a postponement. A failed simple-majority vote on moving to third reading (coalition about 75-76 against a full opposition) would also mean no vote on the whole. Both keep the held risk where it was.",
+                "p": 0.57,
+                "p_held": 0.6,
+                "p_if_held": 0.95,
+                "reason": "No counted class exists for the 90-vote outcome, so I split the claim: p_held starts from cz-chamber-government-bill-progress (7/10, logit +0.85), cross-checked with the other-scheduled slip rate 0.081 (12/147), which is too benign for a constitutional vote in a 34-item block. Adjustments: -0.4 log-odds because the 1 and 2 Dec vote blocks left items over (only two decided on 2 Dec before an early 18:15 end), 2025 constitutional votes were moved when 90 were missing, the speaker moved a whole week's votes on 3 Nov, and a failed simple-majority second-reading vote would also stop the vote on the whole; +0.1 because either bill suffices and Hlas did hold a losing vote on 17 Jun 2026 (78 of 143). Given a vote, failure is near certain: PS, SaS and KDH declared against on 12 May (PS again 26 Aug), no opposition deputy voted for the government bill at first reading on 18 Nov (79-45-22), and the Hlas bill got 78 of 136 on 18 Sep, so p_if_held 0.95. The signals add no market or bookmaker price, and our earlier figures in this story (one claim, 70% on a Blanar motion that did not happen) are only n=1 but warn against assuming a political step happens on schedule, so I trim p_held from 0.62 to 0.60; p = 0.60 x 0.95 = 0.57.",
                 "rounds": [
+                  {
+                    "p": 0.66,
+                    "at": "2026-12-06T19:28:22+01:00",
+                    "inputs": [
+                      "union-of-facts",
+                      "signals",
+                      "reference-data"
+                    ],
+                    "reason": "evening desk figure before the vendors' facts were added"
+                  },
                   {
                     "p": 0.65,
                     "at": "2026-12-06T19:16:21+01:00",
@@ -3997,34 +4601,59 @@
                     ],
                     "reason": "round one (after the signals file); rerun once on the union of facts, see forecast.disagreement / forecast.research"
                   }
-                ],
-                "reason_round_one": "No change. No market or bookmaker covers this vote. Our one earlier figure in this case (70%, wrong side, n = 1) is a reminder that Slovak procedure can surprise, and that is already reflected in the reduced p_held."
+                ]
               },
               {
                 "role": "evidence",
                 "model": "claude-opus-5-5",
-                "at_blind": "2026-12-06T19:14:53+01:00",
+                "at_blind": "2026-12-06T21:20:23+01:00",
                 "inputs_blind": [
                   "own-research",
                   "reference-data"
                 ],
-                "p_blind": 0.37,
-                "reason_blind": "TA3/tnlive (6 Dec) list the referendum-to-shorten-the-term amendments among the 34 items for the 8 Dec voting block. The coalition has roughly 76-79 seats and needs about 90 for a constitutional law, so it depends on opposition votes that look unlikely months before an election, making failure likely IF a final vote is held (~0.65). But Slovak coalitions often pull or postpone constitutional bills they cannot pass rather than lose them, and a second-reading vote can be followed by a later third reading; I put a final vote on 8 Dec at about 0.57.",
+                "p_blind": 0.57,
+                "p_held_blind": 0.8,
+                "p_if_held_blind": 0.71,
+                "reason_blind": "TASR/Aktuality preview of 6 Dec 2026 says the 66th extraordinary session resumes Tue 8 Dec at 11:00 with only votes left (34 items, all already debated), explicitly including the justice ministry's constitutional amendment on recalling parliament by popular vote and Hlas-SD's constitutional bill on shortening the term by referendum; the government bill passed first reading on 18 Nov 2026. Postponement base: slip class other-scheduled 12/147 = 0.081, raised to ~20% because the coalition has previously pulled constitutional votes it lacked 90 votes for (June 2025 vote moved to September) and long voting lists can slip. Given a vote, I put ~70% on no bill reaching 90: the coalition holds well short of 90, SaS publicly criticised the bill (26 Aug 2026), Hlas's own earlier attempt was rejected in June 2026, and opposition parties are in pre-election mode, though the rules only apply after this term and the government bill bundles sweeteners (sign language recognition, Judicial Council rule) that could attract some opposition votes. I found no reporting of a vote count or of opposition clubs' final positions.",
                 "sources": [
-                  "https://tnlive.sk/aktualne/10596-poslanci-sa-v-utorok-vratia-do-parlamentu-hlasovat-maju-o-34-navrhoch-zakonov",
-                  "https://veci-verejne.sk/poslanci-sa-vracaju-k-200-navrhom-na-stole-su-covidove-amnestie-volby-zo-zahranicia-aj-koniec-transakcnej-dane/"
+                  "https://www.aktuality.sk/clanok/smmQ89t/poslanci-sa-vratia-do-parlamentu-rozhodovat-budu-aj-o-zruseni-transakcnej-dane/",
+                  "https://www.teraz.sk/slovensko/poslanci-sa-v-utorok-vratia-do-lavic/1013187-clanok.html",
+                  "https://standard.sk/1377992/poslanci-budu-rozhodovat-aj-o-moznosti-ukoncit-volebne-obdobie-ludovym-hlasovanim",
+                  "https://standard.sk/1370013/poslanci-posunuli-navrh-na-odvolanie-parlamentu-ludovym-hlasovanim",
+                  "https://www.teraz.sk/import/sas-kritizuje-navrh-novely-ustavy/987646-clanok.html",
+                  "https://www.teraz.sk/slovensko/navrh-k-referendu-o-predcasnych-volb/981947-clanok.html",
+                  "https://www.noviny.sk/slovensko/1250687-ludia-by-mohli-rozhodnut-o-predcasnom-konci-parlamentu-vlada-schvalila-velku-zmenu",
+                  "https://politicheck.sk/clanky/tyzden-v-parlamente-47-2026",
+                  "https://politicheck.sk/clanky/tyzden-v-parlamente-45-2026",
+                  "https://spravy.stvr.sk/2026/05/opozicia-nepodpori-zmenu-ustavy-ktora-hovori-o-odvolavani-parlamentu-ludovym-hlasovanim",
+                  "https://www.teraz.sk/publicistika/uhrik-ak-by-bola-republika-v-nr-sr-zv/993301-clanok.html",
+                  "https://spravy.stvr.sk/spravy-po-minute/poslanci-nr-sr-ukoncili-dnesne-rokovanie-pocas-hlasovacieho-bloku/"
                 ],
-                "at": "2026-12-06T19:28:44+01:00",
+                "at": "2026-12-06T21:24:12+01:00",
                 "inputs": [
+                  "own-research",
+                  "dossier",
                   "union-of-facts",
                   "signals",
-                  "reference-data",
-                  "own-research"
+                  "reference-data"
                 ],
-                "p": 0.42,
-                "reason": "Up from 0.33. The union confirms that PS, SaS and KDH firmly rejected both bills in May and June and that nothing has changed since, so failure if voted is about 0.97. Hlas has framed the bill as a test the opposition must answer, and both bills are in the debated vote block with no postponement signalled. That makes a deliberate on-record vote somewhat likelier than I had assumed. The coalition can pass the second-reading step with its roughly 76 votes. I now put a final vote on 8 Dec at about 0.43, still held down by the 2025 habit of moving constitutional votes that lack 90, by the risk the block runs over, and by the proposer's right to ask for a deferral.",
+                "p": 0.66,
+                "p_held": 0.71,
+                "p_if_held": 0.93,
+                "reason": "Both constitutional bills are on the TASR list for the 11:00 vote block on Tue 8 Dec, with debate closed (Aktuality/TASR, 6 Dec). Whether they pass is close to settled. The government bill went through first reading on 18 Nov by 79 votes to 45 with 22 abstentions and no opposition votes in favour. The Hlas bill got 78 in September. PS, SaS and KDH have all said they are against, so 90 votes would need at least 11 opposition deputies, and I put a pass at about 5-7%. Most of the risk is whether a vote on either bill as a whole actually happens on Tuesday. Against it: Slovak coalitions have pushed back constitutional votes they were set to lose (2025), the 2 Dec block got through only 2 items before closing early, a 3 Nov procedural motion moved a week's votes, 34 items are on the list, and each bill must clear the second-reading vote first. In favour: the coalition has a motive to hold the vote and blame the opposition, and no postponement has been announced. So I put the hold rate well above the 8.1% slip-class rate, at about 29%. Our earlier figures (one resolved claim in this case, 70% on the wrong side) are too few to change the estimate, beyond being a reason not to overweight the published schedule.",
                 "searches_group": 8,
                 "rounds": [
+                  {
+                    "p": 0.42,
+                    "at": "2026-12-06T19:28:44+01:00",
+                    "inputs": [
+                      "union-of-facts",
+                      "signals",
+                      "reference-data",
+                      "own-research"
+                    ],
+                    "reason": "evening desk figure before the vendors' facts were added"
+                  },
                   {
                     "p": 0.33,
                     "at": "2026-12-06T19:17:36+01:00",
@@ -4036,40 +4665,53 @@
                     ],
                     "reason": "round one (after the signals file); rerun once on the union of facts, see forecast.disagreement / forecast.research"
                   }
-                ],
-                "reason_round_one": "Slightly down from 0.37. The dossier makes failure to reach 90 near-certain if a final vote happens: 75 to 79 coalition votes, and KDH and PS are on record against. That makes whether a final vote is held at all the crux. The dossier documents that Slovak coalitions moved constitutional votes rather than lose them in 2025 and that recent vote blocks ran over. A bill also needs a simple-majority second-reading vote before any third-reading vote on the whole, and a minority coalition may not get that. I put a final vote on 8 Dec at about 0.35 and failure, if voted, at about 0.95. No market; our single earlier Slovak figure was wrong, which argues for modesty."
+                ]
               },
               {
                 "role": "adversarial",
                 "model": "claude-fable-5-2",
-                "at_blind": "2026-12-06T19:13:36+01:00",
+                "at_blind": "2026-12-06T21:19:10+01:00",
                 "inputs_blind": [
                   "dossier",
+                  "union-of-facts",
                   "reference-data"
                 ],
-                "p_blind": 0.41,
-                "p_held_blind": 0.43,
+                "p_blind": 0.72,
+                "p_held_blind": 0.75,
                 "p_if_held_blind": 0.96,
-                "reason_blind": "The 90-vote half is close to certain to fail (75 sure coalition votes, 79 at most with the unaffiliated four, PS and KDH on record against, June attempt failed), so nearly all the uncertainty is whether a vote on a bill AS A WHOLE is held on Tuesday. Case for NO: the block must reach the bills (about 0.8, as for the tax bill); Slovak coalitions have repeatedly moved constitutional votes rather than lose them and a proposer can ask to move it (I put 0.3 on that for both bills together); and each bill must first clear the second-reading vote to reach the third reading, where a 75-seat coalition can itself fail against a present opposition, which would end the bill without a vote on the whole (about 0.25). Case for YES: there are two bills, so two chances, and the coalition's aim may be to put the opposition's refusal on the record before the election, as in June. Product about 0.43 for a vote on the whole, times 0.96 for none reaching 90.",
-                "base_rate": {
-                  "class": "none counted for the outcome; cz-chamber-government-bill-progress for the step being taken on the day",
-                  "rate": 0.7,
-                  "n": 10,
-                  "source": "pipeline/reference-classes.json via dossier",
-                  "hint": "June 2026 Hlas referendum amendment failed without opposition support (n = 1)"
-                },
-                "sources": [],
-                "at": "2026-12-06T19:29:18+01:00",
+                "reason_blind": "Class: a scheduled parliamentary vote (slip class other-scheduled, rate 0.081, own 12/147), with no counted class for the 90-vote outcome (hint n=1: the Hlas referendum amendment was put to the vote on 17 Jun 2026 and failed 78 of 143). Strongest case for NO is non-holding, not passage: the coalition has moved votes by procedural motion without giving a reason (3 Nov, 76 votes), Slovak coalitions put off the 2025 constitutional vote more than once when 90 were missing, the vote blocks of 1 and 2 Dec both left items over (2 Dec: only two items decided before the 18:15 end), 34 items wait on 8 Dec, the quorum is thin (76 with Ferencak on 2 Dec when Taraba's three did not register), and a failed step to the third reading or a proposer's request would also give NO; I therefore raise the slip from 0.08 to about 0.25 (roughly +1.3 log-odds). Against that, the TASR preview of 6 Dec names both bills for the 11:00 block with debate closed, no postponement statement was found, the claim needs only one of the two bills to reach the vote on the whole, and Hlas chose in June to let its bill fail and blame the opposition. Passage is close to excluded: first readings got 79 (18 Nov, no opposition vote for) and 78 (18 Sep), PS, KDH and SaS refused on 12 May and 26 Aug, so 11 more votes are missing; I leave 0.04 for a late deal or a surprise. p = 0.75 x 0.96 = 0.72.",
+                "sources": [
+                  "https://www.aktuality.sk/clanok/smmQ89t/poslanci-sa-vratia-do-parlamentu-rozhodovat-budu-aj-o-zruseni-transakcnej-dane/",
+                  "https://politicheck.sk/clanky/tyzden-v-parlamente-47-2026",
+                  "https://politicheck.sk/clanky/tyzden-v-parlamente-45-2026",
+                  "https://hnonline.sk/slovensko/96286975-volebne-obdobie-samospravam-sa-nepredlzi-zmena-z-dielne-hlasu-nepresla",
+                  "https://www.teraz.sk/publicistika/uhrik-ak-by-bola-republika-v-nr-sr-zv/993301-clanok.html",
+                  "https://spravy.stvr.sk/spravy-po-minute/poslanci-nr-sr-ukoncili-dnesne-rokovanie-pocas-hlasovacieho-bloku/",
+                  "https://spravy.stvr.sk/2026/05/opozicia-nepodpori-zmenu-ustavy-ktora-hovori-o-odvolavani-parlamentu-ludovym-hlasovanim",
+                  "https://www.teraz.sk/najnovsie/ps-nepodpori-navrhy-na-zmenu-ustavy-z/987689-clanok.html"
+                ],
+                "at": "2026-12-06T21:24:39+01:00",
                 "inputs": [
+                  "dossier",
                   "union-of-facts",
                   "signals",
                   "reference-data"
                 ],
-                "p": 0.47,
-                "p_held": 0.49,
-                "p_if_held": 0.97,
-                "reason": "Raised from 0.41. New to me: both bills are named in the Tuesday vote block with no postponement or withdrawal reported two days before, the government bill cleared its first reading on 18 Nov by simple majority (so the coalition can carry the procedural votes that lead to the vote on the whole), and no coalition statement was found that the bills would be pulled if 90 votes are missing; PS, KDH and SaS all refused in May, which puts the 90-vote failure at 0.97. I still keep the vote on a bill as a whole at only 0.49: the item order is unknown, proposers in this parliament have moved constitutional votes rather than lose them, and a bill stopped in the second-reading vote by a present opposition against 75 or 76 coalition votes never reaches the vote on the whole.",
+                "p": 0.71,
+                "p_held": 0.74,
+                "p_if_held": 0.96,
+                "reason": "Class: a scheduled parliamentary vote (slip class other-scheduled, rate 0.081, own 12/147), with no counted class for the 90-vote outcome (hint n=1: the Hlas referendum amendment was put to the vote on 17 Jun 2026 and failed 78 of 143). Strongest case for NO is non-holding, not passage: the coalition moved votes by procedural motion without a stated reason (3 Nov, 76 votes), the 2025 constitutional vote was put off more than once when 90 were missing, the vote blocks of 1 and 2 Dec both left items over (2 Dec: only two items decided before the 18:15 end), 34 items wait on 8 Dec, the quorum is thin (76 with Ferencak on 2 Dec when Taraba's three did not register), and a failed step to the third reading or a proposer's request also gives NO; I raise the slip from 0.08 to about 0.26. Against that, the TASR preview of 6 Dec names both bills for the 11:00 block with debate closed, no postponement statement was found, one of the two bills reaching the vote on the whole is enough, and Hlas chose in June to let its bill fail and blame the opposition. Passage is close to excluded: first readings got 79 (18 Nov, no opposition vote for) and 78 (18 Sep), PS, KDH and SaS refused on 12 May and 26 Aug, so 11 votes are missing; 0.04 left for a late deal. The signals file has no market or bookmaker anchor; from our earlier figure in this case (70% on a scheduled step on 7 Nov that did not happen, n=1) I take only a one-point shade toward non-holding. p = 0.74 x 0.96 = 0.71.",
                 "rounds": [
+                  {
+                    "p": 0.47,
+                    "at": "2026-12-06T19:29:18+01:00",
+                    "inputs": [
+                      "union-of-facts",
+                      "signals",
+                      "reference-data"
+                    ],
+                    "reason": "evening desk figure before the vendors' facts were added"
+                  },
                   {
                     "p": 0.41,
                     "at": "2026-12-06T19:19:58+01:00",
@@ -4080,26 +4722,43 @@
                     ],
                     "reason": "round one (after the signals file); rerun once on the union of facts, see forecast.disagreement / forecast.research"
                   }
-                ],
-                "reason_round_one": "Unchanged. No market or other probability exists; our single earlier miss in this case (an announced step that did not take place) points the same way as my blind estimate, that the vote on a bill as a whole may not be held on Tuesday, and I had already priced that at 0.57."
+                ]
               },
               {
                 "role": "anchor",
                 "model": "claude-opus-5-5",
-                "at": "2026-12-06T19:29:34+01:00",
+                "anchor": "No liquid market or bookmaker line (markets.mjs searches 'Slovakia constitution vote' and 'Slovakia parliament' returned only unrelated questions, as in the signals file). Used models.mjs leadabove 79 4 89.5 = 0.0043 for P(a bill reaches 90 votes), i.e. pass-side near zero, plus slip class other-scheduled rate 0.081 (12/147) as the starting point for the no-vote side.",
+                "sources": [
+                  "https://www.aktuality.sk/clanok/smmQ89t/poslanci-sa-vratia-do-parlamentu-rozhodovat-budu-aj-o-zruseni-transakcnej-dane/",
+                  "https://politicheck.sk/clanky/tyzden-v-parlamente-47-2026",
+                  "https://hnonline.sk/slovensko/96286975-volebne-obdobie-samospravam-sa-nepredlzi-zmena-z-dielne-hlasu-nepresla",
+                  "https://spravy.stvr.sk/2026/05/opozicia-nepodpori-zmenu-ustavy-ktora-hovori-o-odvolavani-parlamentu-ludovym-hlasovanim",
+                  "https://spravy.stvr.sk/spravy-po-minute/poslanci-nr-sr-ukoncili-dnesne-rokovanie-pocas-hlasovacieho-bloku/",
+                  "https://sita.sk/hlasovanie-volba-postou-zo-zahranicia-a-zmena-poctu-kruzkov-rokovanie-parlamentu-nazivo-video-foto/"
+                ],
+                "at": "2026-12-06T21:19:50+01:00",
                 "inputs": [
+                  "dossier",
                   "union-of-facts",
                   "signals",
                   "reference-data"
                 ],
-                "p": 0.56,
-                "anchor": {
-                  "kind": "base-rate",
-                  "value": 0.7,
-                  "source": "Wider class cz-chamber-government-bill-progress 7/10 = 0.70 for the 'vote is held on the day' half; the 90-vote half is near certain to fail (coalition 75-79, PS and KDH opposed; June 2026 hint 1/1 failed)."
-                },
-                "reason": "Up slightly from 0.52. The 90-vote half is now firmer: PS ('no constitutional change with this coalition'), SaS and KDH are on record against, and Hlas itself counts 76 votes. So P(no bill reaches 90 | voted) is about 0.98. Both bills are named in the vote block, with no sign of postponement. The main risk is unchanged: the proposers may defer a vote they know they will lose (2025 precedent), or a bill may stall at the simple-majority step before the third reading. That puts P(at least one vote on the whole on Tuesday) at about 0.57.",
+                "p": 0.68,
+                "p_held": 0.7,
+                "p_if_held": 0.97,
+                "reason": "Quantitative anchor: coalition max is about 79 deputies (75 sure since 3 Nov, 76 with Ferencak on 2 Dec, 79 with Taraba's group on 24 Nov), first reading of print 1460 on 18 Nov drew 79 for with no opposition deputy, and PS/KDH/SaS stated in May, June and August 2026 they would not back either bill; a vote-count model (mean 79, sd 4, threshold 90) gives under 1% for passage, so p_if_held ~0.97 (small residual for a surprise deal or mis-recorded count). The decisive term is whether a vote on the whole happens on Tue 8 Dec: I raise the 0.081 slip rate to about 0.30 because (a) Slovak coalitions moved a 2025 constitutional vote when 90 were missing, (b) the 2 Dec block decided only two items and the coalition ends sittings early by vote, with 34 items queued, and (c) the bill must first survive a simple-majority second-reading vote with a 75-79 coalition. Against that, Hlas put its June 2026 amendment to a final vote and lost it 78/143, showing willingness to force a losing vote to blame the opposition, and TASR's 6 Dec preview names both bills for the 11:00 block with no postponement mentioned. From our earlier figures (one claim in this story, 70% on the wrong side) I take only a mild caution against overconfidence on Slovak coalition scheduling, already reflected in p_held 0.70. No web search found news after 6 Dec changing this.",
+                "searches_group": 1,
                 "rounds": [
+                  {
+                    "p": 0.56,
+                    "at": "2026-12-06T19:29:34+01:00",
+                    "inputs": [
+                      "union-of-facts",
+                      "signals",
+                      "reference-data"
+                    ],
+                    "reason": "evening desk figure before the vendors' facts were added"
+                  },
                   {
                     "p": 0.52,
                     "at": "2026-12-06T19:13:22+01:00",
@@ -4110,30 +4769,47 @@
                     ],
                     "reason": "round one (after the signals file); rerun once on the union of facts, see forecast.disagreement / forecast.research"
                   }
-                ],
-                "reason_round_one": "P(no bill reaches 90 | vote on the whole held) ~0.96. The binding question is whether either bill gets a vote on the whole on Tuesday: start at 0.70 and cut to ~0.55 because Slovak coalitions have repeatedly postponed constitutional votes they would lose (2025), a proposer can ask to move the vote, and a bill could also fall at the simple-majority step to the third reading with a 75-75 split, which is NO. Two bills give two chances, and Hlas did let its June bill be voted and fail for political effect. 0.55 x 0.96 = 0.52. Our only earlier figure in this case was wrong (n=1), no adjustment."
+                ]
               },
               {
                 "role": "outsider",
                 "model": "claude-sonnet-5-5",
-                "at_blind": "2026-12-06T19:13:12+01:00",
+                "at_blind": "2026-12-06T21:18:59+01:00",
                 "inputs_blind": [
                   "own-research",
                   "reference-data"
                 ],
-                "p_blind": 0.3,
-                "reason_blind": "No current reporting found. Constitutional changes need 90 of 150 and the coalition is short of that on its own; an earlier constitutional vote was said to be 'tight'. YES needs a final vote to be held on 8 Dec (agenda and timing uncertain, roughly 45%) and a failure (about 65-70% if held). Withdrawal or postponement gives NO.",
-                "sources": [],
-                "at": "2026-12-06T19:30:23+01:00",
+                "p_blind": 0.6,
+                "p_held_blind": 0.65,
+                "p_if_held_blind": 0.93,
+                "reason_blind": "Slip class other-scheduled: 12/147 own slips, prior 0.07, but this is a multi-day session vote on contested constitutional bills where agenda order and coalition tactics can push the vote back, so I allow a much higher chance the vote is not held on 8 Dec (p_held 0.65, no dated confirmation of the 8 Dec schedule found in my 3 searches). Coalition (about 76 seats) needs 14 opposition votes for 90; teraz.sk 17 Jun 2026 reports the opposition did not back Hlas's referendum idea, and noviny.sk reports PS will not support the coalition's constitutional proposals; government approved its recall bill on 26 Aug 2026. If held, failure to reach 90 is very likely (0.93).",
+                "sources": [
+                  "https://www.noviny.sk/slovensko/1250687-ludia-by-mohli-rozhodnut-o-predcasnom-konci-parlamentu-vlada-schvalila-velku-zmenu",
+                  "https://www.teraz.sk/slovensko/hlas-opatovne-predlozi-navrh-k-refer/971087-clanok.html",
+                  "https://www.noviny.sk/1250914-nrsr-ps-nepodpori-navrhy-na-zmenu-ustavy-z-dielne-koalicie"
+                ],
+                "at": "2026-12-06T21:24:48+01:00",
                 "inputs": [
-                  "union-of-facts",
                   "own-research",
+                  "reference-data",
                   "signals"
                 ],
-                "p": 0.55,
-                "reason": "New: both constitutional bills are named in the Tuesday vote block, and PS, KDH and SaS have said they will not support them, so 90 votes is very unlikely (about 0.93 fail if a vote is held). The main uncertainty is whether the vote on the whole is held (about 0.6): the block may not reach it or the coalition may postpone, as has happened before on constitutional votes. Raised from 0.30.",
-                "searches_group": 4,
+                "p": 0.6,
+                "p_held": 0.65,
+                "p_if_held": 0.93,
+                "reason": "Signals add nothing quantitative (no market or bookmaker found); the one earlier figure (sk-blanar-1, 70%, wrong) is a single case and I take only a mild caution from it. Unchanged: other-scheduled slip rate 12/147 (0.08) but raised for a contested multi-day session vote with no confirmed 8 Dec timing (p_held 0.65); coalition about 76 seats needs 14 opposition votes for 90 while the opposition (PS, per noviny.sk) will not back the coalition's constitutional bills, so failure is very likely if a vote is held (0.93).",
+                "searches_group": 6,
                 "rounds": [
+                  {
+                    "p": 0.55,
+                    "at": "2026-12-06T19:30:23+01:00",
+                    "inputs": [
+                      "union-of-facts",
+                      "own-research",
+                      "signals"
+                    ],
+                    "reason": "evening desk figure before the vendors' facts were added"
+                  },
                   {
                     "p": 0.3,
                     "at": "2026-12-06T19:22:54+01:00",
@@ -4144,8 +4820,7 @@
                     ],
                     "reason": "round one (after the signals file); rerun once on the union of facts, see forecast.disagreement / forecast.research"
                   }
-                ],
-                "reason_round_one": "No market or report on the vote; unchanged."
+                ]
               }
             ],
             "missing": [],
@@ -4160,7 +4835,7 @@
               "source": "pipeline/reference-classes.json, own record 7 yes / 3 no; covers only whether a scheduled parliamentary step happens on the day, not the 90-vote outcome",
               "hint": "June 2026 Hlas referendum amendment was not backed by the opposition and did not pass (n = 1)"
             },
-            "combined": 0.5331,
+            "combined": 0.6456,
             "combination": {
               "method": "calibrated",
               "weights": {
@@ -4176,8 +4851,8 @@
               },
               "version": "2026-12-06"
             },
-            "calibrated": 0.5963,
-            "spread": 0.24,
+            "calibrated": 0.7349,
+            "spread": 0.14,
             "research": {
               "at": "2026-12-06T18:30:00Z",
               "question": "Will at least one of the two constitutional bills be put to a vote as a whole on Tuesday, and can it reach 90?",
@@ -4191,7 +4866,7 @@
               "decisive": false
             },
             "decomposition": {
-              "p_held": 0.5883,
+              "p_held": 0.6663,
               "p_if_held": 0.99,
               "p_if_not_held": 0
             },
@@ -4253,7 +4928,44 @@
                   "trace": "data/dossiers/2026-12-09/sk-nrsr-constitution-9.research.json"
                 }
               ]
+            },
+            "external_check": {
+              "at": "2026-12-06T21:33:52+01:00",
+              "providers": [
+                "google",
+                "openai",
+                "xai"
+              ],
+              "facts_listed": 18,
+              "facts_confirmed": 7,
+              "added": [
+                "https://politicheck.sk/clanky/tyzden-v-parlamente-47-2026",
+                "https://politicheck.sk/clanky/tyzden-v-parlamente-45-2026",
+                "https://www.teraz.sk/najnovsie/ps-nepodpori-navrhy-na-zmenu-ustavy-z/987689-clanok.html",
+                "https://hnonline.sk/slovensko/96286975-volebne-obdobie-samospravam-sa-nepredlzi-zmena-z-dielne-hlasu-nepresla",
+                "https://www.teraz.sk/publicistika/uhrik-ak-by-bola-republika-v-nr-sr-zv/993301-clanok.html",
+                "https://spravy.stvr.sk/spravy-po-minute/poslanci-nr-sr-ukoncili-dnesne-rokovanie-pocas-hlasovacieho-bloku/",
+                "https://sita.sk/hlasovanie-volba-postou-zo-zahranicia-a-zmena-poctu-kruzkov-rokovanie-parlamentu-nazivo-video-foto/"
+              ],
+              "reforecast": true,
+              "before": 0.5331,
+              "after": 0.6456,
+              "material": [
+                "On 3 Nov a procedural motion of Speaker Raši, passed with exactly 76 votes, moved all further votes of that week to Tue 10 Nov, with no reason given in the chamber.",
+                "In the 2 Dec vote block MPs decided only two items before ending the sitting early at 18:15 (a time the coalition had voted earlier), leaving the remaining votes to Tue 8 Dec."
+              ]
             }
+          },
+          "wording_check": {
+            "at": "2026-12-06T21:34:30+01:00",
+            "flagged_by": [
+              "openai",
+              "google",
+              "xai"
+            ],
+            "changed": true,
+            "was": "YES if on 8 December 2026 (Bratislava time) the National Council holds a vote on at least one of these two constitutional bills as a whole and no such bill receives at least 90 votes, as shown by the National Council vote record or TASR. NO if either bill is approved with at least 90 votes, or if no vote on either bill as a whole is held on 8 December (postponement or withdrawal = NO). Missing evidence = pending, not NO.",
+            "why": "Real scenarios: a vote before the announced 11:00 start (criterion covers the day, the window did not); which votes count as 'as a whole' (both bills are past first reading, but the second-reading votes on amendments and on moving to the third reading need only a simple majority); and the record and TASR giving different counts. The criterion now names the final third-reading vote, the whole day and the vote record as the deciding source; what is forecast is unchanged."
           }
         }
       ]
@@ -4979,6 +5691,24 @@
                   "trace": "data/dossiers/2026-12-09/cz-babis-hcmc-deals-9.research.json"
                 }
               ]
+            },
+            "external_check": {
+              "at": "2026-12-06T21:33:52+01:00",
+              "providers": [
+                "google",
+                "openai",
+                "xai"
+              ],
+              "facts_listed": 15,
+              "facts_confirmed": 3,
+              "added": [
+                "https://en.vietnamplus.vn/vietjet-signs-cooperation-agreement-with-czech-f-air-post251984.vnp",
+                "https://vlada.gov.cz/cz/premier-andrej-babis-jednal-v-alzirsku-o-dodavkach-plynu-a-dalsim-rozvoji-ekonomicke-spoluprace-229592/",
+                "https://vlada.gov.cz/cz/media-centrum/ocekavane-udalosti/5--9--prosince-2026-premier-babis-bude-ve-vietnamu-jednat-o-posileni-obchodu-a-investic-230443/"
+              ],
+              "reforecast": false,
+              "before": 0.6712,
+              "note": "confirmed facts added to the dossier; none material, the evening figure stands"
             }
           }
         },

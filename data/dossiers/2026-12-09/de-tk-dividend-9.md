@@ -46,3 +46,15 @@ No earlier claim of this case in our editions.
 - https://aktiencheck.de/artikel/thyssenkrupp-aktienanalyse-stahl-rueckenwind-jahreszahlen-am-8-dezember-wie-viel
 - https://aktiencheck.de/artikel/thyssenkrupp-aktie-jahresbilanz-8-dezember-stahl
 - Unreachable: thyssenkrupp.com dividend page (404).
+
+
+## Added after the vendors' search (evening of 2026-12-06)
+
+Facts named by other vendors' models in their own search (14 listed) and confirmed by our own agent on the page it read. Facts already in this dossier, facts that could not be confirmed on a read page, undated pages, forecasts, prices and opinions were left out.
+
+- On 13 Aug 2026 thyssenkrupp narrowed its FY 2025/26 adjusted EBIT forecast upward to EUR 600-900m (from 500-900m); Q3 adjusted EBIT rose to EUR 183m from EUR 155m. — https://www.thyssenkrupp.com/en/press-detail/thyssenkrupp-in-the-3rd-quarter-of-20252026:-sales-and-adjusted-ebit-increased-key-steps-of-the-strategic-realignment-implemented-95042 (published 2026-08-13T05:00, read 2026-12-06T20:13:22Z) "now expects a figure between €600 million and €900 million (previously: between €500 million and €900 million) for the group"
+- At the AGM on 30 Jan 2026 shareholders approved the EUR 0.15 dividend for FY 2024/25 (about EUR 93m in total) despite protests by several hundred workers and opposition from Deka and the Association of Ethical Shareholders, whose countermotion put the payout at EUR 93,379,761.15. — https://www.stock-world.de/thyssenkrupp-aktie-dividende-bestaetigt/ (published 2026-02-01T11:06:17Z, read 2026-12-06T20:14:08Z) "Auf der 27. ordentlichen Hauptversammlung am 30. Januar in Bochum haben die Aktionäre alle Tagesordnungspunkte verabschiedet. Kernpunkt: Die Dividende für das Geschäftsjahr 2024/2025 wird bei 0,15 Euro je Aktie liegen."
+- The employee representatives on thyssenkrupp's Supervisory Board unanimously opposed the FY 2024/25 dividend proposal, which passed only because chairman Siegfried Russwurm used his casting (double) vote. — https://www.kritischeaktionaere.de/en/thyssenkrupp-en/dividends-and-bonuses-despite-crisis-and-layoffs-our-countermotions/ (published 2026-01-15T17:03:25+00:00, read 2026-12-06T20:13:52Z) "Supervisory‑board chairman Siegfried Russwurm again exercised his double‑voting right to override the employee representatives. The employee side had unanimously opposed this year's dividend payout"
+- Start of the Duisburg direct-reduction plant is delayed to 2029 from 2027, per an EU Commission document reported in early November 2026. — https://www.infranken.de/deutschland/start-einer-produktionsanlage-fuer-gruenstahl-verzoegert-sich-art-6409339,PRINT (published 2026-11-06T16:52:59+01:00, read 2026-12-06T20:14:10Z) "«Die Inbetriebnahme der Direktreduktionsanlage ist für 2029 geplant statt wie ursprünglich geplant 2027»"
+
+Not added because the page shows no publication date: https://reports.thyssenkrupp.com/en/combined-management-report/annual-financial-statements-of-thyssenkrupp-ag; https://www.thyssenkrupp.com/en/investor-relations/stock/dividend; https://www.thyssenkrupp.com/en/investor-relations/reporting-and-publications.
