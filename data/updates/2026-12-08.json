@@ -1,0 +1,344 @@
+{
+ "edition": "2026-12-08",
+ "frozen_at": "2026-12-06T12:29:00+01:00",
+ "revisions": [],
+ "checks": [
+  {
+   "claim": "uk-eu-bill-200-8",
+   "at": "2026-12-06T12:28:00+01:00",
+   "agents": [
+    {
+     "role": "base-rate",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-06T12:25:55+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.82,
+     "reason_blind": "Of the 7 second readings with Lib Dems abstaining and Conservatives voting No, 6 cleared 200; all 3 with Lib Dems Aye cleared 250. No Lib Dem/SNP/Green/Plaid reasoned amendment makes Lib Dem opposition unlikely (~5%). Badenoch's frontbench amendment points to a whipped Conservative No (about 100-110, ~10 more than the morning's 90) and almost removes the 'agreed on the voices' path; Labour turnout in 2026 is low. p_held 0.95, p_if_held 0.86.",
+     "at": "2026-12-06T12:25:57+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.82,
+     "reason": "Unchanged from blind: the signals file has no market or published model; our case record (n=2) is too thin to recalibrate on.",
+     "p_held": 0.95,
+     "p_if_held": 0.86,
+     "base_rate": {
+      "class": "Government-bill second-reading divisions this Parliament (Jul 2024 - Dec 2026), majority >=200",
+      "rate": 0.5,
+      "n": 24
+     }
+    },
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-06T12:26:23+01:00",
+     "inputs_blind": [
+      "own-research",
+      "overnight-facts"
+     ],
+     "p_blind": 0.85,
+     "reason_blind": "Hansard Society (6 Dec): reasoned amendments from Reform, the Conservatives and TUV, none from Lib Dems, SNP, Greens or Plaid, so the pro-EU smaller parties look likely to vote Aye; rough count gives a majority near 300; risks are Labour turnout and a second reading agreed on the voices.",
+     "at": "2026-12-06T12:26:33+01:00",
+     "inputs": [
+      "own-research",
+      "overnight-facts",
+      "dossier",
+      "signals"
+     ],
+     "p": 0.82,
+     "reason": "Badenoch's reasoned amendment plus her 28 Nov pledge make a division on the main question likely (~92%) and point to 100-115 Conservative Noes; with Labour turnout of 241-307 in 2026 the margin clears 200 comfortably only with Lib Dems Aye (~80%); if they abstain, ~207.",
+     "searches": 4
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-06T12:26:01+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.8,
+     "reason_blind": "Postponement ~3% (business confirmed twice); with three reasoned amendments the main question should be divided too (~95%), so p_held 0.92. The NO path is a Lib Dem abstention over Henry VIII powers against a whipped No of ~125, leaving ~205; Lib Dems Aye (~80%) with Labour 290-320 gives ~250-285.",
+     "at": "2026-12-06T12:26:03+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.8,
+     "reason": "No market or outside forecast in the signals; below the morning figure because the reasoned amendments point to a full whipped No turnout (~20 more Noes) and a small chance only the amendment is divided, while Lib Dem behaviour is unresolved.",
+     "p_held": 0.92,
+     "p_if_held": 0.87
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-06T12:27:00+01:00",
+     "inputs": [
+      "signals",
+      "reference-data",
+      "dossier",
+      "overnight-facts"
+     ],
+     "p": 0.79,
+     "reason": "No market (markets.mjs searches 11:26Z found nothing). Monte Carlo vote model, 400k draws, shared attendance shock: Labour Ayes mean 305 sd 22; Conservative Noes mean 100 sd 8; Lib Dems 72% Aye / 23% abstain / 5% No; SNP 65/25/10. P(>=200)=0.855; x P(held Monday) 0.94 (slip 0.081, shaded for confirmed business) x P(division on main question) 0.98 = 0.79. Conservative turnout already set above recent 75-91, not raised further for the amendment."
+    },
+    {
+     "role": "outsider",
+     "model": "claude-sonnet-5-5",
+     "at_blind": "2026-12-06T12:26:05+01:00",
+     "inputs_blind": [
+      "own-research",
+      "reference-data"
+     ],
+     "p_blind": 0.92,
+     "reason_blind": "Reasoned amendments from Reform, the Conservatives and a third party make a division near-certain; Labour plus Lib Dems and small pro-EU parties against ~130-150 gives a majority well above 200 on a whipped vote; risks are postponement (~7%) and low Labour turnout.",
+     "at": "2026-12-06T12:26:08+01:00",
+     "inputs": [
+      "own-research",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.88,
+     "reason": "Signals: business firm, slip ~8%, no market. Downside is a Lib Dem abstention (~200-210), Labour attendance as low as 241-265, or only the amendment divided; a whipped flagship vote should draw higher Labour turnout.",
+     "searches": 4
+    }
+   ],
+   "combined": 0.8245,
+   "calibrated": 0.9085,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "base-rate": 1,
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1,
+     "outsider": 1
+    },
+    "platt": {
+     "a": 0.2115,
+     "b": 1.347
+    },
+    "version": "2026-12-06"
+   },
+   "published": 0.86,
+   "morning": 0.86,
+   "market": null,
+   "disagreement": {
+    "cause": "none",
+    "note": "Spread 0.09 (0.79-0.88) for >=200 and 0.13 (0.451-0.581) for >=250, below the research threshold. No market exists; no forecaster relied on one. The forecasters were shown the morning published (calibrated) figure 0.86 and described their own raw numbers as lower than it, while the raw ensemble (geo 0.8245) is above the morning raw one (0.763); the Platt map therefore lifts it to 0.9085 against the direction the forecasters state. Recorded as a check only."
+   },
+   "red_team": {
+    "at": "2026-12-06T12:27:50+01:00",
+    "model": "claude-opus-5-5",
+    "risk": "Lib Dem abstention plus Monday Labour attendance: Labour at its median 289 with Lib Dems abstaining gives ~310 Ayes to 115-120 Noes, a majority of ~190-195; Labour at 241 (3 Dec) fails even with a Lib Dem split.",
+    "case_for_morning": "The only new fact (a Conservative frontbench reasoned amendment) adds Noes and so cuts the margin; the agents' own decomposition gives 0.95x0.86=0.817 and 0.92x0.87=0.80 against the morning 0.911x0.945=0.861. The upward move to 0.9085 comes from the calibration map, not from the forecasters' judgement, and is below the threshold unless rounded up.",
+    "case_for_more": "None of the 88 MPs of the parties that welcomed the deal tabled a reasoned amendment, supporting the morning premise that they vote Aye; raw agent numbers are above the morning raw ones; p_held rose as a division on the main question became near-certain.",
+    "verdict": "Case for the morning figure stronger; if anything the move should be down. Keep 0.86, no revision. No new decisive fact."
+   },
+   "decomposition": {
+    "morning": {
+     "p_held": 0.911,
+     "p_if_held": 0.945
+    },
+    "afternoon": {
+     "p_held": 0.935,
+     "p_if_held": 0.865
+    },
+    "note": "Geometric means of the base-rate and adversarial forecasters. The new fact moves both factors: p_held up (with the Opposition moving to reject the Bill, a division on the main question rather than only on the amendment is near-certain) and p_if_held down (whipped Conservative turnout adds Noes). Their product 0.809 is below the morning figure; the calibrated ensemble 0.9085 is above it. Neither reaches the threshold."
+   },
+   "new_fact": {
+    "title": "Hansard Society, Parliament Matters Bulletin 7-11 December 2026 (6 Dec): reasoned amendments tabled by Reform UK, the Conservatives (Badenoch) and TUV",
+    "url": "https://www.hansardsociety.org.uk/news/parliament-matters-bulletin-7-december-2026"
+   },
+   "below_threshold": "0.9085 vs 0.86: 4.85 points and 0.48 in log-odds, below both 5 points and 0.5; red team: case for the morning figure stronger."
+  },
+  {
+   "claim": "uk-eu-bill-margin-8",
+   "at": "2026-12-06T12:28:00+01:00",
+   "agents": [
+    {
+     "role": "base-rate",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-06T12:25:55+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_if_blind": 0.55,
+     "p_blind": 0.451,
+     "reason_blind": "Morning central arithmetic (majority ~264 with Lib Dems Aye and ~90 Conservative Noes) drops to ~245-255 with 10-15 more Conservative/Reform Noes behind a frontbench reasoned amendment; 250 is near the median given >=200.",
+     "at": "2026-12-06T12:25:57+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p_if": 0.55,
+     "p_if_not": 0,
+     "p": 0.451,
+     "reason": "Unchanged from blind: no price or model for the margin in the signals. p = p_if x own P(>=200) 0.82."
+    },
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-06T12:26:23+01:00",
+     "inputs_blind": [
+      "own-research",
+      "overnight-facts"
+     ],
+     "p_if_blind": 0.72,
+     "p_blind": 0.612,
+     "reason_blind": "With Lib Dems and SNP Aye and a Conservative whip against, central majority 280-310; below 250 if Lib Dems or SNP abstain or Labour turnout dips.",
+     "at": "2026-12-06T12:26:33+01:00",
+     "inputs": [
+      "own-research",
+      "overnight-facts",
+      "dossier",
+      "signals"
+     ],
+     "p_if": 0.63,
+     "p_if_not": 0,
+     "p": 0.517,
+     "reason": "Dossier arithmetic (Labour ~289, Lib Dems Aye) gives ~264 (287 high variant); a whipped Conservative turnout adds 15-25 Noes, pulling it toward 250. p = p_if x own P(>=200) 0.82."
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-06T12:26:01+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_if_blind": 0.57,
+     "p_blind": 0.456,
+     "reason_blind": "Given >=200, ~89% weight on Lib Dems Aye, centred ~262 with spread ~25, about 0.65 for >=250; Labour at its Monday median 289 against a full Conservative No lands almost exactly on 250; SNP abstention or a few Labour Noes tip it under.",
+     "at": "2026-12-06T12:26:03+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p_if": 0.57,
+     "p_if_not": 0,
+     "p": 0.456,
+     "reason": "Conservative No of 105-112 plus Reform 8 and DUP 4 means Labour needs ~300+ Ayes with Lib Dem support to clear 250, reached on one of the last three Monday second readings. p = p_if x own P(>=200) 0.8."
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-06T12:27:00+01:00",
+     "inputs": [
+      "signals",
+      "reference-data",
+      "dossier",
+      "overnight-facts"
+     ],
+     "p_if": 0.61,
+     "p_if_not": 0,
+     "p": 0.482,
+     "reason": "Same simulation: P(>=250)=0.524, P(>=200)=0.855, so 0.61. Swing factors: Lib Dems Aye (abstention gives ~205-215) and Labour turnout (289 leaves it near 250). p = p_if x own P(>=200) 0.79."
+    },
+    {
+     "role": "outsider",
+     "model": "claude-sonnet-5-5",
+     "at_blind": "2026-12-06T12:26:05+01:00",
+     "inputs_blind": [
+      "own-research",
+      "reference-data"
+     ],
+     "p_if_blind": 0.72,
+     "p_blind": 0.662,
+     "reason_blind": "With Lib Dems and most of Labour Aye, expected majority ~270-300; 200-250 plausible with moderate Labour turnout or SNP/Labour defections.",
+     "at": "2026-12-06T12:26:08+01:00",
+     "inputs": [
+      "own-research",
+      "reference-data",
+      "signals"
+     ],
+     "p_if": 0.66,
+     "p_if_not": 0,
+     "p": 0.581,
+     "reason": "Labour turnout of 241 (3 Dec) and 265 (13 Jul) plus full Conservative and Reform turnout (15-25 more Noes); still more likely than not given >=200, with a real tail below. p = p_if x own P(>=200) 0.88."
+    }
+   ],
+   "combined": 0.4975,
+   "calibrated": 0.5493,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "base-rate": 1,
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1,
+     "outsider": 1
+    },
+    "platt": {
+     "a": 0.2115,
+     "b": 1.347
+    },
+    "version": "2026-12-06"
+   },
+   "published": 0.54,
+   "morning": 0.54,
+   "market": null,
+   "disagreement": {
+    "cause": "none",
+    "note": "Spread 0.13 (0.451-0.581), below the research threshold; no market. Agents gave p_if = P(>=250 | >=200) (0.55, 0.63, 0.57, 0.61, 0.66); each agent's p is its p_if times its own P(>=200)."
+   },
+   "red_team": {
+    "at": "2026-12-06T12:27:50+01:00",
+    "model": "claude-opus-5-5",
+    "risk": "Whipped Conservative turnout pushes Noes from ~103 to 115-125; with Labour ~289 the central majority falls from ~264 to ~240-250, right under the line; Lib Dem abstention or SNP No takes it lower.",
+    "case_for_morning": "0.549 against 0.54 is under one point; the forecasters' p_if (0.55-0.66) times a defensible P(>=200) of 0.82-0.86 gives 0.50-0.52.",
+    "case_for_more": "Downward: the extra Conservative Noes hit a threshold whose central margin was only ~14 votes; base rate 9/24. Upward: a three-line whip on the flagship bill could lift Labour above 320.",
+    "verdict": "Hold 0.54; the downward case is stronger than the upward one but does not reach the threshold. No new decisive fact."
+   },
+   "decomposition": {
+    "morning": {
+     "p_held": 0.911,
+     "p_if_held": 0.593
+    },
+    "afternoon": {
+     "p_held": 0.935,
+     "p_if_held": 0.588
+    },
+    "note": "p_held from the main claim uk-eu-bill-200-8 (same event)."
+   },
+   "new_fact": {
+    "title": "Hansard Society, Parliament Matters Bulletin 7-11 December 2026 (6 Dec)",
+    "url": "https://www.hansardsociety.org.uk/news/parliament-matters-bulletin-7-december-2026"
+   },
+   "below_threshold": "0.549 vs 0.54: under 1 point."
+  }
+ ],
+ "added": [],
+ "factcheck": {
+  "flags": 9,
+  "checked": 9,
+  "wrong": 1,
+  "right": 7,
+  "open": 1
+ },
+ "meta": {
+  "unreachable": [
+   "irozhlas.cz (HTTP 403)"
+  ],
+  "not_revised": "be-budget-conclave-8: Rousseau's HLN interview ('zal maandag wel aansluiten bij het conclaaf') on the VRT liveblog was already in the morning dossier; no new fact. de-lsa-court-8 / de-lsa-court-reject-8: court still due to decide on Monday (Volksstimme 4 Dec), nothing published since the freeze, under half the window used (UPDATE 2a.1). cz-babis-hanoi-*: Babiš arrived Sunday (ČTK 6 Dec 09:31), main programme Monday; 'at least 12 contracts' was in the morning dossier. fr-lecornu-*, us-senate-cr-cloture-8 (17:30 vote as announced, Senate Press Gallery), eu-ets-envi-*, eu-ecb-decos-8, eu-libe-smuggling-8, cz-industry/trade/diesel: no new reporting. No stories added: no event newly announced for 7 December that would have scored in the morning selection.",
+  "factcheck_note": "Flag 7 (eu-ets-envi, '95% of free allowances even without proof of investment') wrong: correction in data/corrections/2026-12-08.json; not a premise of either ETS claim. Flag 9 (cz-industry-oct, October 2025 revised figure) open: ČSÚ revised series not readable; the original release confirms 1.1% / -0.1%.",
+  "facts": "work/2026-12-08/afternoon.md"
+ }
+}
