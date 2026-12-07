@@ -1,0 +1,760 @@
+{
+ "edition": "2026-12-09",
+ "frozen_at": "2026-12-07T12:33:00+01:00",
+ "revisions": [
+  {
+   "claim": "cz-babis-vietnam-total-9",
+   "probability": 0.07,
+   "kind": "forecast",
+   "reason": "On Monday in Hanoi Babiš said that a total of six contracts and memoranda between Czech and Vietnamese firms will be signed during the trip, half the at least 12 that Havlíček had announced; with the strategic-partnership action plan and a few government papers the stated total is unlikely to reach 12 (forecasters 0.08, 0.10, 0.08, 0.12, 0.22).",
+   "reason_cs": "Babiš v pondělí v Hanoji řekl, že během cesty bude podepsáno celkem šest smluv a memorand mezi českými a vietnamskými firmami, tedy polovina z nejméně dvanácti, které ohlásil Havlíček; ani s akčním plánem strategického partnerství a několika vládními dokumenty celkový počet dvanácti nejspíš nedosáhne (odhady prognostiků 0,08, 0,10, 0,08, 0,12, 0,22).",
+   "sources": [
+    {
+     "title": "Deník N: Premiér Babiš podepsal se svým vietnamským protějškem Huongem plán strategického partnerství (7 Dec 06:12 CET)",
+     "url": "https://denikn.cz/minuta/2281296"
+    },
+    {
+     "title": "Novinky.cz: Česko a Vietnam mají akční plán partnerství, oznámil Babiš (7 Dec 06:20 CET)",
+     "url": "https://www.novinky.cz/clanek/domaci-cesko-a-vietnam-maji-akcni-plan-40612336"
+    },
+    {
+     "title": "Newstream: Babiš dohodl tříleté partnerství s Vietnamem (7 Dec 07:30)",
+     "url": "https://www.newstream.cz/politika/babis-dohodl-trilete-partnerstvi-s-vietnamem-ve-hre-jsou-obchod-investice-i-obrana"
+    }
+   ]
+  },
+  {
+   "claim": "cz-babis-hcmc-deals-9",
+   "probability": 0.55,
+   "kind": "forecast",
+   "reason": "Babiš said on Monday that only six contracts and memoranda between firms will be signed over the whole trip, and the main business forum with both prime ministers took place in Hanoi on Monday, which leaves fewer documents for Tuesday in Ho Chi Minh City; a university or city memorandum would still count (forecasters 0.42, 0.50, 0.36, 0.55, 0.68).",
+   "reason_cs": "Babiš v pondělí uvedl, že za celou cestu bude podepsáno jen šest smluv a memorand mezi firmami, a hlavní podnikatelské fórum za účasti obou premiérů se konalo v pondělí v Hanoji; na úterý v Ho Či Minově Městě tak zbývá méně dokumentů, počítalo by se ale i memorandum univerzity nebo města (odhady prognostiků 0,42, 0,50, 0,36, 0,55, 0,68).",
+   "sources": [
+    {
+     "title": "Deník N: Premiér Babiš podepsal se svým vietnamským protějškem Huongem plán strategického partnerství (7 Dec 06:12 CET)",
+     "url": "https://denikn.cz/minuta/2281296"
+    },
+    {
+     "title": "Novinky.cz: Česko a Vietnam mají akční plán partnerství, oznámil Babiš (7 Dec 06:20 CET)",
+     "url": "https://www.novinky.cz/clanek/domaci-cesko-a-vietnam-maji-akcni-plan-40612336"
+    },
+    {
+     "title": "Newstream: Babiš dohodl tříleté partnerství s Vietnamem (7 Dec 07:30)",
+     "url": "https://www.newstream.cz/politika/babis-dohodl-trilete-partnerstvi-s-vietnamem-ve-hre-jsou-obchod-investice-i-obrana"
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "claim": "cz-babis-vietnam-total-9",
+   "at": "2026-12-07T12:31:00+01:00",
+   "agents": [
+    {
+     "role": "base-rate",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-07T12:25:57+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.08,
+     "reason_blind": "Reference class 1 of 3 2026 visits with a reported count reached 12 (Fico Hanoi 13, Babiš Sofia 7, Algiers 4). Babiš's own Monday figure of 'a total of six' company contracts and memoranda, plus the action plan and a few government papers, leaves the total well short of 12; down about 1.8 log-odds. Outcome fact, not timing.",
+     "at": "2026-12-07T12:26:00+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.08,
+     "reason": "Signals have no market; unchanged. YES now needs about five or more government documents nobody has reported.",
+     "p_held": 0.99,
+     "p_if_held": 0.08,
+     "searches": 0,
+     "base_rate": {
+      "class": "Head-of-government visits in 2026 with a reported count of signed documents: at least 12 signed",
+      "rate": 0.33,
+      "n": 3
+     }
+    },
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-07T12:26:00+01:00",
+     "inputs_blind": [
+      "own-research",
+      "overnight-facts",
+      "dossier"
+     ],
+     "p_blind": 0.1,
+     "reason_blind": "Babiš himself put the trip total at six contracts and memoranda between firms, half of Havlíček's 'at least 12'; with the action plan and a few intergovernmental papers the stated total probably stays under 12. No count of Monday's signings found.",
+     "at": "2026-12-07T12:26:10+01:00",
+     "inputs": [
+      "own-research",
+      "overnight-facts",
+      "dossier",
+      "signals"
+     ],
+     "p": 0.1,
+     "reason": "No market; Babiš's statement supersedes the pre-trip figure. Outcome, not timing. Small chance of a mixed total reaching 12.",
+     "p_held": 0.95,
+     "p_if_held": 0.1,
+     "searches": 5
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-07T12:26:37+01:00",
+     "inputs_blind": [
+      "dossier",
+      "overnight-facts",
+      "own-research",
+      "reference-data"
+     ],
+     "p_blind": 0.08,
+     "reason_blind": "Case for YES: Havlíček could give a wide count (company papers + action plan + ministry/university/city papers). But the head of delegation now says six company documents in total and the Vietnamese government portal reports only the action plan on Monday; a realistic count is 7-10.",
+     "at": "2026-12-07T12:26:41+01:00",
+     "inputs": [
+      "dossier",
+      "overnight-facts",
+      "own-research",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.08,
+     "reason": "No market; unchanged. Outcome fact. Residual: the total may come only on 9 Dec or not at all, leaving the even lower named-document count.",
+     "p_held": 0.75,
+     "p_if_held": 0.08,
+     "searches": 2
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-07T12:27:00+01:00",
+     "inputs": [
+      "signals",
+      "dossier",
+      "overnight-facts",
+      "reference-data"
+     ],
+     "p": 0.12,
+     "reason": "No market. Count model: six company documents plus the action plan plus 1-4 government papers gives a central total of 8-10, sd 2.5, P(>=12) about 0.15, lowered to 0.12 for documents slipping to 9 Dec and a headline total echoing 'six'.",
+     "p_held": 0.97,
+     "p_if_held": 0.12,
+     "searches": 0
+    },
+    {
+     "role": "outsider",
+     "model": "claude-sonnet-5-5",
+     "at_blind": "2026-12-07T12:25:18+01:00",
+     "inputs_blind": [
+      "overnight-facts",
+      "own-research"
+     ],
+     "p_blind": 0.25,
+     "reason_blind": "Babiš now says 6 company contracts for the trip (vs Havlíček's 12), plus the action plan and possible government/university papers; reaching a stated total of 12 or more is possible but needs a generous count.",
+     "at": "2026-12-07T12:26:00+01:00",
+     "inputs": [
+      "overnight-facts",
+      "own-research",
+      "signals"
+     ],
+     "p": 0.22,
+     "reason": "Signals add nothing (no markets); the Babiš 'six' figure moves the outcome (p_if_held) down, not the timing, and a Czech-side total of 12 or more must also be stated explicitly.",
+     "p_held": 0.9,
+     "p_if_held": 0.25,
+     "searches": 2
+    }
+   ],
+   "combined": 0.1122,
+   "calibrated": 0.0722,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "base-rate": 1,
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1,
+     "outsider": 1
+    },
+    "platt": {
+     "a": 0.1925,
+     "b": 1.3277
+    },
+    "version": "2026-12-07"
+   },
+   "published": 0.07,
+   "morning": 0.62,
+   "market": null,
+   "disagreement": {
+    "cause": "none",
+    "spread": 0.14,
+    "note": "Spread 0.08-0.22: the outsider (no dossier) leaves more room for a mixed government-and-company total reaching 12. No market exists; no forecaster relied on one."
+   },
+   "red_team": {
+    "at": "2026-12-07T12:30:30+01:00",
+    "model": "claude-opus-5-5",
+    "risk": "The Czech side gives one closing total counting everything signed (action plan, ministry, university and hospital memoranda) and reaches 12; or it gives no total and the fallback count of named documents applies.",
+    "case_for_morning": "The claim counts all written documents, while Babiš's 'six' covers firm-to-firm documents only and two outlets quote 'at least six'; government, university and hospital papers come on top, and Havlíček's 12 may already have mixed categories.",
+    "case_for_more": "Like for like, Havlíček's 'at least 12 commercial contracts' and Babiš's 'six contracts between firms' measure the same thing; the later figure from the PM on site halves it, and reaching 12 needs about five non-firm documents nobody has named. Comparable trips (Algiers: 4) had low counts. No count of Monday's signings found.",
+    "verdict": "Revise; the case for revising is clearly stronger. Material new fact from a primary source in three outlets, outcome factor. Anything between 0.07 and 0.12 is defensible; desk publishes the calibrated ensemble 0.07."
+   },
+   "decomposition": {
+    "morning": {
+     "p_held": 0.99,
+     "p_if_held": 0.6263
+    },
+    "afternoon": {
+     "p_held": 0.9452,
+     "p_if_held": 0.08
+    },
+    "note": "The new fact moves the outcome (p_if_held), not timing."
+   },
+   "new_fact": "Babiš in Hanoi on Monday 7 Dec (Deník N 06:12 CET; Novinky 06:20 CET; Newstream 07:30 CET): \"a total of six contracts and memoranda\" between firms will be signed during the trip, against Havlíček's pre-trip \"at least 12\"."
+  },
+  {
+   "claim": "cz-babis-hcmc-deals-9",
+   "at": "2026-12-07T12:31:00+01:00",
+   "agents": [
+    {
+     "role": "base-rate",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-07T12:25:57+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.42,
+     "reason_blind": "Hints conflict: 5 of 6 business forums at top-level visits had a signing, 0 of 1 at a second-city forum (HCMC Nov 2025); blended about 0.5. The trip pool shrank to six company documents and Monday's Hanoi forum is the natural place for them; future tense and possible university or city memoranda keep it open. Down about 0.3 log-odds; outcome, not timing.",
+     "at": "2026-12-07T12:26:00+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.42,
+     "reason": "No market; unchanged. Silence on Monday's count is not evidence.",
+     "p_held": 0.99,
+     "p_if_held": 0.42,
+     "searches": 0,
+     "base_rate": {
+      "class": "Business forums during top-level Czech or Central European visits with at least one document reported signed at the forum (second-city subclass 0/1)",
+      "rate": 0.5,
+      "n": 7
+     }
+    },
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-07T12:26:00+01:00",
+     "inputs_blind": [
+      "own-research",
+      "overnight-facts",
+      "dossier"
+     ],
+     "p_blind": 0.5,
+     "reason_blind": "Future tense on Monday leaves room for some of the six company documents in Ho Chi Minh City or at the university; against: only six deals, the Hanoi forum with both prime ministers is the natural venue, the Nov 2025 HCMC forum produced nothing, nothing names a Tuesday document.",
+     "at": "2026-12-07T12:26:10+01:00",
+     "inputs": [
+      "own-research",
+      "overnight-facts",
+      "dossier",
+      "signals"
+     ],
+     "p": 0.5,
+     "reason": "No market; outcome only: smaller pool of deals partly offset by the future tense.",
+     "p_held": 0.97,
+     "p_if_held": 0.52,
+     "searches": 5
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-07T12:26:37+01:00",
+     "inputs_blind": [
+      "dossier",
+      "overnight-facts",
+      "own-research",
+      "reference-data"
+     ],
+     "p_blind": 0.36,
+     "reason_blind": "Against: with six company documents for the whole trip the natural stage is Monday's Hanoi forum, and the only same-city precedent (Vystrčil, Nov 2025) had no signing. For: future tense, the city asked for documents, a university memorandum would count, one document from any named source is enough.",
+     "at": "2026-12-07T12:26:41+01:00",
+     "inputs": [
+      "dossier",
+      "overnight-facts",
+      "own-research",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.36,
+     "reason": "No market; unchanged. Counting trap: a trip total or a re-exchange of a Hanoi document does not count.",
+     "p_held": 0.97,
+     "p_if_held": 0.37,
+     "searches": 2
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-07T12:27:00+01:00",
+     "inputs": [
+      "signals",
+      "dossier",
+      "union-of-facts",
+      "overnight-facts"
+     ],
+     "p": 0.55,
+     "reason": "No market. Six documents with a 0.3 chance each of an HCMC signing gives 0.88 if independent, discounted heavily for bundled ceremonies and the Monday forum with both prime ministers; university route and 'during my trip' wording in favour; reporting requirement discounts further.",
+     "p_held": 0.97,
+     "p_if_held": 0.57,
+     "searches": 0
+    },
+    {
+     "role": "outsider",
+     "model": "claude-sonnet-5-5",
+     "at_blind": "2026-12-07T12:25:18+01:00",
+     "inputs_blind": [
+      "overnight-facts",
+      "own-research"
+     ],
+     "p_blind": 0.68,
+     "reason_blind": "A business forum plus a People's Committee meeting and a university visit in Ho Chi Minh City on Tuesday usually come with at least one MoU or contract, and Babiš's six company deals are likely spread over the days; the open point is whether a source places a signing on Tuesday.",
+     "at": "2026-12-07T12:26:00+01:00",
+     "inputs": [
+      "overnight-facts",
+      "own-research",
+      "signals"
+     ],
+     "p": 0.68,
+     "reason": "No signals; the 'six deals' fact reduces the count a little but leaves at least one Tuesday signing likely; it moves outcome, not timing.",
+     "p_held": 0.95,
+     "p_if_held": 0.72,
+     "searches": 2
+    }
+   ],
+   "combined": 0.5028,
+   "calibrated": 0.5517,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "base-rate": 1,
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1,
+     "outsider": 1
+    },
+    "platt": {
+     "a": 0.1925,
+     "b": 1.3277
+    },
+    "version": "2026-12-07"
+   },
+   "published": 0.55,
+   "morning": 0.76,
+   "market": null,
+   "disagreement": {
+    "cause": "genuine",
+    "spread": 0.32,
+    "note": "Spread 0.36-0.68 exceeds the 0.15 research threshold. The disputed fact is how the six firm documents split between Monday in Hanoi and Tuesday in Ho Chi Minh City; no source says, and the research by the evidence forecaster and the red team (searches for Monday's signings) found nothing. Spread kept: genuine disagreement on the same facts. No market."
+   },
+   "red_team": {
+    "at": "2026-12-07T12:30:30+01:00",
+    "model": "claude-opus-5-5",
+    "risk": "Tuesday signings reported only as a trip total or by outlets outside the named list; or most of the six firm documents signed at Monday's Hanoi forum.",
+    "case_for_morning": "'Six' counts firm documents only, so a university or city document is untouched; the Chamber's envoy spoke of signings at the business forums, plural; one document on Tuesday is enough and P(at least one) is insensitive to the count while the expected Tuesday number stays above one.",
+    "case_for_more": "Halving the expected commercial documents lowers the chance that any fall on Tuesday; the Hanoi forum is the bigger one, opened by both prime ministers; no source names a document for Ho Chi Minh City and the programme lists no signing ceremony there.",
+    "verdict": "Revise, but the red team would put it at about 0.63-0.68 rather than 0.55, finding that the forecasters also re-weighed the reporting risk known in the morning. The forecasters did weigh the university and city routes (adversarial, evidence, anchor), so the case for the morning figure does not rest on unweighed facts and the claim was not sent back; the desk publishes the ensemble 0.55, a move of 21 points, and records this view."
+   },
+   "decomposition": {
+    "morning": {
+     "p_held": 0.9877,
+     "p_if_held": 0.7695
+    },
+    "afternoon": {
+     "p_held": 0.9826,
+     "p_if_held": 0.3947
+    },
+    "note": "The new fact moves the outcome (p_if_held); the Tuesday programme stands."
+   },
+   "new_fact": "Babiš's Monday statement that six firm-to-firm contracts and memoranda will be signed over the whole trip (half the pre-trip figure), with the Hanoi business forum held on Monday."
+  },
+  {
+   "claim": "de-lsa-siegmund-9",
+   "at": "2026-12-07T12:31:00+01:00",
+   "agents": [
+    {
+     "role": "base-rate",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-07T12:25:57+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.12,
+     "reason_blind": "German state-premier candidates without a paper majority elected that day: 1 of 4, 0 of 4 in a first ballot. Three votes short, every group says no, BSW abstains, CDU fields Zieschang; AfD drew 3-5 secret extra votes in this Landtag in October. The court ruling affects only a third ballot, which cannot realistically come on 8 Dec; outcome slightly down, timing unchanged.",
+     "at": "2026-12-07T12:26:00+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.12,
+     "reason": "Polymarket 0.83 / Kalshi 0.87 ask about the next Minister-President on any day; upper bound only, a market move alone is not a fact. Keep 0.12.",
+     "p_held": 0.95,
+     "p_if_held": 0.13,
+     "searches": 0,
+     "base_rate": {
+      "class": "German state-premier candidates entering the secret ballot without a paper majority who are elected with the absolute majority that day",
+      "rate": 0.25,
+      "n": 4
+     }
+    },
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-07T12:26:00+01:00",
+     "inputs_blind": [
+      "own-research",
+      "overnight-facts",
+      "dossier"
+     ],
+     "p_blind": 0.22,
+     "reason_blind": "Needs 3 secret votes from outside the AfD in ballot 1 or 2; October gave AfD candidates 4-5 unexplained votes and the CDU is split; against: CDU fields Zieschang, BSW abstains, federal CDU threatens expulsion. The court ruling closes the easy third-ballot route later; for 8 Dec it matters only via ballots 1 and 2.",
+     "at": "2026-12-07T12:26:10+01:00",
+     "inputs": [
+      "own-research",
+      "overnight-facts",
+      "dossier",
+      "signals"
+     ],
+     "p": 0.25,
+     "reason": "Signals moved me up slightly: undated markets (0.83-0.87) are an upper bound but suggest traders expect hidden votes. First ballot on 8 Dec near-certain.",
+     "p_held": 0.97,
+     "p_if_held": 0.26,
+     "searches": 5
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-07T12:26:37+01:00",
+     "inputs_blind": [
+      "dossier",
+      "overnight-facts",
+      "own-research"
+     ],
+     "p_blind": 0.14,
+     "reason_blind": "For YES: 4-5 unexplained secret votes in October, only 3 needed, rumours of hidden votes in a second ballot. Against: far higher stakes, CDU has Zieschang to vote for, expulsion threats, BSW abstains; a same-day third ballot needs a failed second ballot plus a failed dissolution vote.",
+     "at": "2026-12-07T12:26:41+01:00",
+     "inputs": [
+      "dossier",
+      "overnight-facts",
+      "own-research",
+      "signals"
+     ],
+     "p": 0.14,
+     "reason": "Undated markets read before the ruling rested largely on a third ballot with the CDU abstaining; upper bound only. Court ruling barely moves it.",
+     "p_held": 0.97,
+     "p_if_held": 0.145,
+     "searches": 2
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-07T12:27:00+01:00",
+     "inputs": [
+      "signals",
+      "dossier",
+      "overnight-facts"
+     ],
+     "p": 0.28,
+     "reason": "Polymarket 0.85 (read 11:26Z), Kalshi 0.87: no date condition, pay out through later ballots or new elections, so an upper bound. Poisson defection model (6% per CDU/BSW member) gives ballot 1 about 0.15, ballot 2 adds 0.11, same-day third ballot 0.015 (now needs a 'No' option); total 0.27, nudged to 0.28.",
+     "p_held": 0.97,
+     "p_if_held": 0.29,
+     "searches": 1
+    },
+    {
+     "role": "outsider",
+     "model": "claude-sonnet-5-5",
+     "at_blind": "2026-12-07T12:25:18+01:00",
+     "inputs_blind": [
+      "overnight-facts",
+      "own-research"
+     ],
+     "p_blind": 0.06,
+     "reason_blind": "Ballots 1 and 2 need 42 of 83 votes and dpa sees no majority for Siegmund if the factions do as they say; the third ballot with a 'No' option is unlikely to be held the same day because Art. 65 sends a failed second ballot to a dissolution vote first.",
+     "at": "2026-12-07T12:26:00+01:00",
+     "inputs": [
+      "overnight-facts",
+      "own-research",
+      "signals"
+     ],
+     "p": 0.09,
+     "reason": "Markets (about 0.83-0.87) price his eventual election, not the 8 Dec date, so they are an upper bound only; small allowance for defectors. The court ruling affects the third ballot only.",
+     "p_held": 0.95,
+     "p_if_held": 0.09,
+     "searches": 2
+    }
+   ],
+   "combined": 0.1634,
+   "calibrated": 0.1218,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "base-rate": 1,
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1,
+     "outsider": 1
+    },
+    "platt": {
+     "a": 0.1925,
+     "b": 1.3277
+    },
+    "version": "2026-12-07"
+   },
+   "published": 0.24,
+   "morning": 0.24,
+   "market": {
+    "p": 0.85,
+    "read_at": "2026-12-07T11:26:00Z",
+    "url": "https://polymarket.com",
+    "note": "Polymarket \"next Minister-President of Saxony-Anhalt: Siegmund\"; no date condition, pays out on any later ballot; upper bound only. Kalshi 0.87."
+   },
+   "disagreement": {
+    "cause": "genuine",
+    "spread": 0.19,
+    "note": "Spread 0.09-0.28 (above 0.15): different weight on secret CDU/BSW defectors; the evidence and anchor forecasters lean on October's unexplained secret votes and the undated markets, the others on Zieschang's candidacy. Every forecaster treats the market as an upper bound; they are not one opinion. Not revised: the combined 0.122 is 12 points below the morning figure, but the red team found the drop comes from re-weighing facts known at the freeze (Zieschang nomination, the anchor's re-modelled first-ballot chance), not from the court ruling, which leaves ballots 1 and 2 untouched and removes the suspension risk (p_held up). UPDATE 2a.3/2a.4: a timing fact moves only p_held, and here it moves it up. Recorded as a check; the morning figure may have been too high, a matter for calibration review."
+   },
+   "red_team": {
+    "at": "2026-12-07T12:30:30+01:00",
+    "model": "claude-opus-5-5",
+    "risk": "The CDU stays in the chamber with Zieschang and three or more of 44 non-AfD members vote for Siegmund in a secret ballot, as 4-5 did for AfD candidates in October.",
+    "case_for_morning": "The only material new fact is the court ruling: ballots 1 and 2 unaffected, the election not suspended, and a same-day third ballot (about 0.015 in the anchor model) needs a 'No' option. It raises p_held (0.937 to about 0.97) and barely touches p_if_held. Everything else behind the drop (Zieschang nomination, three missing votes, CDU deciding on Tuesday morning, Heuer staying, BSW abstaining) was in the morning dossier; the anchor cut its first-ballot win chance from 0.35 to 0.15 on its own re-modelling.",
+    "case_for_more": "On the merits, a CDU candidate gives CDU members a positive vote in ballot 1 and shrinks the pool of stray votes; dpa sees no majority; 0.12 or lower is plausible. But none of this is new.",
+    "verdict": "Keep 0.24 and record the check. The case for the morning figure is clearly stronger: the drop is re-weighing of facts known at the freeze, not the court ruling."
+   },
+   "decomposition": {
+    "morning": {
+     "p_held": 0.9366,
+     "p_if_held": 0.2562
+    },
+    "afternoon": {
+     "p_held": 0.9612,
+     "p_if_held": 0.1373
+    },
+    "note": "The court ruling is a timing fact for ballots 1-2 (no suspension: p_held 0.937 -> about 0.97) and touches the outcome only through a same-day third ballot, worth about 0.015 in the anchor model. The lower p_if_held of the forecasters reflects re-weighing of morning facts, so no revision."
+   },
+   "new_fact": "State constitutional court (7 Dec, ZDF 10:55 CET): a third ballot with several nominations only with a \"No\" option; ballots 1 and 2 unaffected; election not suspended.",
+   "below_threshold": true
+  },
+  {
+   "claim": "de-lsa-second-ballot-9",
+   "at": "2026-12-07T12:31:00+01:00",
+   "agents": [
+    {
+     "role": "base-rate",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-07T12:25:57+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.67,
+     "reason_blind": "After a failed first ballot a same-day second ballot followed in 11 of 11 German cases since 1990 (~0.92 smoothed), cut to ~0.70 for the AfD presidency, the 15 Dec fallback sitting, withdrawable nominations and the dissolution clock. Direct p = 0.12*0.45 + 0.88*0.70.",
+     "at": "2026-12-07T12:26:00+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.67,
+     "reason": "No market on the number of ballots; unchanged.",
+     "p_held": 0.88,
+     "p_if_held": 0.76,
+     "p_if": 0.45,
+     "p_if_not": 0.7,
+     "searches": 0,
+     "base_rate": {
+      "class": "German head-of-government elections since 1990 with a failed first ballot: second ballot held the same day",
+      "rate": 0.92,
+      "n": 11
+     }
+    },
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-07T12:26:00+01:00",
+     "inputs_blind": [
+      "own-research",
+      "overnight-facts",
+      "dossier"
+     ],
+     "p_blind": 0.58,
+     "reason_blind": "If Siegmund is elected, hidden votes are as likely in ballot 2 as in ballot 1 (p_if 0.45); if not, the first ballot almost surely fails and a same-day second is the norm, but the AfD presidency could delay to 15 Dec and nominations could be withdrawn (p_if_not 0.62).",
+     "at": "2026-12-07T12:26:10+01:00",
+     "inputs": [
+      "own-research",
+      "overnight-facts",
+      "dossier",
+      "signals"
+     ],
+     "p": 0.58,
+     "reason": "No market; direct p = 0.25*0.45 + 0.75*0.62. Court ruling leaves ballots 1 and 2 untouched.",
+     "p_held": 0.62,
+     "p_if_held": 0.97,
+     "p_if": 0.45,
+     "p_if_not": 0.62,
+     "searches": 5,
+     "note": "Read the Babiš dossiers before its own searches for those two claims (order not strictly kept); signals read only after all blind estimates."
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-07T12:26:37+01:00",
+     "inputs_blind": [
+      "dossier",
+      "overnight-facts",
+      "own-research",
+      "reference-data"
+     ],
+     "p_blind": 0.64,
+     "reason_blind": "Against: AfD presidency sets the time, 'trial run' reading and 15 Dec fallback, fear of the dissolution clock, withdrawable nominations, first-ballot election (~7%). For: 11 of 11 precedents, Volksstimme 'probably on 8 December'.",
+     "at": "2026-12-07T12:26:41+01:00",
+     "inputs": [
+      "dossier",
+      "overnight-facts",
+      "own-research",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.64,
+     "reason": "No market; court ruling leaves ballots 1 and 2 untouched.",
+     "p_held": 0.97,
+     "p_if_held": 0.66,
+     "p_if": 0.5,
+     "p_if_not": 0.66,
+     "searches": 2
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-07T12:27:00+01:00",
+     "inputs": [
+      "signals",
+      "dossier",
+      "overnight-facts"
+     ],
+     "p": 0.56,
+     "reason": "No market. First ballot held 0.97, fails 0.82, same-day second ballot 0.7: 0.56. p_if 0.47, p_if_not 0.61; mixture 0.57 consistent.",
+     "p_held": 0.57,
+     "p_if_held": 0.99,
+     "p_if": 0.47,
+     "p_if_not": 0.61,
+     "searches": 0
+    },
+    {
+     "role": "outsider",
+     "model": "claude-sonnet-5-5",
+     "at_blind": "2026-12-07T12:25:18+01:00",
+     "inputs_blind": [
+      "overnight-facts",
+      "own-research"
+     ],
+     "p_blind": 0.85,
+     "reason_blind": "The first ballot very likely fails and the second normally follows the same day; the risks are an adjournment to a later day or a first-ballot election.",
+     "at": "2026-12-07T12:26:00+01:00",
+     "inputs": [
+      "overnight-facts",
+      "own-research",
+      "signals"
+     ],
+     "p": 0.82,
+     "reason": "Volksstimme says a second ballot on 8 Dec is likely, but tagesschau mentions a reading that further ballots move to 15 Dec; the court ruling leaves ballots 1 and 2 untouched.",
+     "p_held": 0.95,
+     "p_if_held": 0.86,
+     "p_if": 0.55,
+     "p_if_not": 0.84,
+     "searches": 2
+    }
+   ],
+   "combined": 0.6621,
+   "calibrated": 0.7476,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "base-rate": 1,
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1,
+     "outsider": 1
+    },
+    "platt": {
+     "a": 0.1925,
+     "b": 1.3277
+    },
+    "version": "2026-12-07"
+   },
+   "published": 0.56,
+   "morning": 0.56,
+   "market": null,
+   "disagreement": {
+    "cause": "genuine",
+    "spread": 0.26,
+    "note": "Direct estimates 0.56-0.82. Dependent claim: with the five forecasters p_if 0.484, p_if_not 0.6945; mixture with the main claim kept at 0.24 is 0.644, with 0.122 it would be 0.6688. The new fact (no suspension) moves only p_held, by about 2-3 points; the rest is re-weighing of morning facts (red team). Main claim not revised, so this claim is kept at 0.56 for consistency."
+   },
+   "red_team": {
+    "at": "2026-12-07T12:30:30+01:00",
+    "model": "claude-opus-5-5",
+    "risk": "Siegmund wins ballot 1, or after a failed ballot 1 the sitting is interrupted and the second ballot moves to a later day while groups settle on a joint candidate.",
+    "case_for_morning": "Even with Siegmund kept at 0.24 the mixture rises to 0.644, mostly because forecasters raised P(second ballot | not elected) from 0.59 to about 0.66, which is re-thinking. The ruling removes the suspension risk, worth roughly 2-3 points (0.56 to about 0.58), below the threshold.",
+    "case_for_more": "The ruling settles the rules for ballots 1 and 2 and gives parties a reason to finish within them on the same day; the suspension risk may have been larger in some forecasters' heads. Still hard to get past 5 points from the new fact alone.",
+    "verdict": "Keep 0.56 and record the check; keep it consistent with the main claim, which is not revised."
+   },
+   "decomposition": {
+    "morning": {
+     "p_if": 0.458,
+     "p_if_not": 0.5926
+    },
+    "afternoon": {
+     "p_if": 0.484,
+     "p_if_not": 0.6945
+    },
+    "note": "Geometric means of odds of the five forecasters."
+   },
+   "new_fact": "Court ruling of 7 Dec: ballots 1 and 2 go ahead unaffected; third ballot only with a \"No\" option.",
+   "below_threshold": true,
+   "depends": {
+    "on": "de-lsa-siegmund-9",
+    "p_if": 0.484,
+    "p_if_not": 0.6945
+   }
+  }
+ ],
+ "added": [],
+ "factcheck": {
+  "flags": 4,
+  "checked": 4,
+  "wrong": 1,
+  "right": 2,
+  "open": 1
+ },
+ "meta": {
+  "unreachable": [
+   "irozhlas.cz (HTTP 403)",
+   "tn.nova.cz (HTTP 403)",
+   "data.consilium.europa.eu PDF (not readable by read.mjs)"
+  ],
+  "not_revised": "de-lsa-siegmund-9 and de-lsa-second-ballot-9: recomputed after the constitutional court ruling (third ballot only with a \"No\" option, ballots 1-2 unaffected); combined 0.122 and mixture 0.644, but the red team found the move comes from re-weighing morning facts, not the ruling, so the morning figures stand (checks recorded). de-lsa-cdu-candidate-9: Zieschang nomination already in the morning dossier; CDU deciding on Tuesday morning whether to take part was also known. fr-plfss-*: CNEWS 7 Dec 09:44 adds no new fact (Lefèvre spoke on Sunday, before the freeze; Lecornu meets the PS on Monday afternoon). us-cr-*: no text published as of 12:30 CET, under half the window used (UPDATE 2a.1). sk-*, eu-epsco-*, de-tk-*, cz-us-krumlov-9, data releases: no new reporting found. No stories added: no event newly announced for 8 December that would have scored in the morning selection.",
+  "factcheck_note": "Flag on de-saxony-anhalt (BSW called \"Alliance Sahra Wagenknecht\") wrong: the party has been called Bündnis Soziale Gerechtigkeit und Wirtschaftliche Vernunft since 1 October 2026; correction in data/corrections/2026-12-09.json, not a premise of any claim. EPSCO certificate terms and the Ho Chi Minh City request in October: right in substance (nuance only). The \"12 commercial contracts\" flag (cz-babis-hcmc): open, the flag's source (TN Nova) refused reading and ČTK of 5-6 Dec supports \"contracts\"; not a correction.",
+  "process_note": "Forecasters gave blind and final estimates in one agent run each, recording the blind figure before opening the signals file (the anchor works from the signals and has no blind step). The evidence forecaster read the Babiš dossiers before its own searches.",
+  "facts": "work/2026-12-09/afternoon.md"
+ }
+}
