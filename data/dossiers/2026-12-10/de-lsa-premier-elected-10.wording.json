@@ -1,0 +1,32 @@
+{
+ "claim": "By 23:59 on Wednesday 9 December 2026 the Landtag of Saxony-Anhalt has elected a Minister-President.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-07T19:22:46Z",
+   "ambiguous": true,
+   "scenario": "In a third ballot, the presiding officer declares a candidate elected with 40 votes, while another candidate receives 39 votes and four members cast ballots marked abstention. A reader who excludes abstentions from 'votes cast' resolves YES (40 of 79); a reader who includes them resolves NO (40 of 83).",
+   "yes_requires": "In a ballot held in the Landtag in Magdeburg from 09:30 on 8 December through 23:59 on 9 December 2026 (Europe/Berlin), the presiding officer must declare a candidate elected by the deadline. The candidate must receive at least 42 votes in the first or second ballot, or a majority of the votes cast in the third ballot. Acceptance and the oath are not required.",
+   "decided_by": "The presiding officer's declaration and the ballot tally, as documented in the Landtag's sitting record or reported by MDR or dpa. If none of those sources can be read, the claim stays pending."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-07T19:22:54Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The presiding officer of the Landtag of Saxony-Anhalt in Magdeburg must declare a candidate elected as Minister-President between 09:30 on 8 December 2026 and 23:59 on 9 December 2026 (Europe/Berlin), based on the candidate receiving at least 42 votes in the first or second ballot, or a majority of votes cast in a third ballot.",
+   "decided_by": "The declaration of the presiding officer of the Landtag, as verified by the Landtag's official record of the sitting, MDR, or dpa."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-07T19:25:32Z",
+   "ambiguous": true,
+   "scenario": "MDR or dpa reports that the presiding officer declared a candidate elected with 45 votes before 23:59, while the Landtag record of the same sitting shows only the count was announced by then and the formal declaration came after 23:59, or that the sitting was adjourned with no declaration. The criterion authorizes any of the three sources and sets no priority, so one careful reader resolves YES from the press report and another resolves NO from the Landtag record.",
+   "yes_requires": "In a ballot held in the Landtag in Magdeburg between 09:30 on 8 December 2026 and 23:59 on 9 December 2026 (Europe/Berlin), the presiding officer declares a candidate elected Minister-President with at least 42 votes in the first or second ballot, or with a majority of the votes cast in a third ballot. The winner's identity, acceptance, and oath do not matter.",
+   "decided_by": "The Landtag's record of the sitting, or MDR, or dpa. If none of those can be read, the claim stays pending rather than resolving NO."
+  }
+ ]
+}

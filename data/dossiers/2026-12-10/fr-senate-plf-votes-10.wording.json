@@ -1,0 +1,32 @@
+{
+ "claim": "The French Senate adopts the 2027 finance bill on 9 Dec 2026 with at least 187 votes in favour.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-07T19:24:55Z",
+   "ambiguous": true,
+   "scenario": "If the Senate adopts the whole bill with 187 votes at 16:00 Paris time on 9 December, a reader applying the criterion’s same-day deadline would resolve YES, while a reader enforcing the event window’s 16:30 start would resolve NO.",
+   "yes_requires": "The French Senate must hold a public ballot on the whole 2027 finance bill on 9 December 2026 between 16:30 and 23:59 Europe/Paris, adopt the bill, and record at least 187 votes in favour (« pour »).",
+   "decided_by": "The official result recorded on the Senate’s 2026–2027 public ballot list or reported by Public Sénat. If the result cannot be read by the resolution time, the claim stays pending, not NO."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-07T19:25:02Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The French Senate holds a public ballot on the whole 2027 finance bill (PLF 2027) on 9 December 2026 before 23:59 Europe/Paris, adopts the bill, and the official vote count shows at least 187 votes in favour ('pour').",
+   "decided_by": "The official result published on the senat.fr scrutin page (session 2026-2027 list) or Public Sénat."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-07T19:25:52Z",
+   "ambiguous": true,
+   "scenario": "The Senate holds the ballot and adopts PLF 2027 with 187 or more pour on 9 Dec 2026 but before 16:30 Europe/Paris. The criterion treats any ballot that day by 23:59 as YES, while the event window says NO if it falls outside 16:30–23:59, so careful readers can resolve opposite ways. They can also split if senat.fr and Public Sénat publish different pour totals the same evening, because neither source is ranked.",
+   "yes_requires": "A public ballot on the whole 2027 finance bill (PLF 2027) is held in the Senate on Wednesday 9 Dec 2026 by 23:59 Europe/Paris, the bill is adopted, and the official result shows at least 187 votes in favour (pour).",
+   "decided_by": "The senat.fr scrutin page for the 2026-2027 session, or Public Sénat, published the same evening."
+  }
+ ]
+}

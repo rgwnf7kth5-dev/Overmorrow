@@ -1,0 +1,32 @@
+{
+ "claim": "The Czech Supreme Administrative Court annuls on 9 December 2026 at least part of the contested measures on acceleration area AOV 83 Chorušice (the delimitation of AOV 83 in Amendment No. 2 of the Spatial Development Plan or the territorial measure for the area).",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-07T19:26:55Z",
+   "ambiguous": true,
+   "scenario": "If neither source reports anything by the resolution time, one reader could leave the claim pending under the explicit no-report rule, while another could treat the lack of an announcement by the end of the window as grounds for NO. The wording does not say what evidence distinguishes no announcement from an announcement that has not yet been reported.",
+   "yes_requires": "Between 13:00 and 23:59 Europe/Prague time on 9 December 2026, the Czech Supreme Administrative Court announces a judgment in case 22 Ao 1/2026 that annuls, in whole or in part, either the delimitation of AOV 83 in Amendment No. 2 of the Spatial Development Plan or the territorial measure for acceleration area AOV 83 Chorušice. The court or ČTK must report the outcome.",
+   "decided_by": "The Czech Supreme Administrative Court's judgment and its announcement time, as reported by the court on nssoud.cz or by ČTK."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-07T19:27:02Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Czech Supreme Administrative Court must announce a judgment in case 22 Ao 1/2026 on December 9, 2026 (by 23:59 Europe/Prague) that annuls, in whole or in part, either the delimitation of AOV 83 in Amendment No. 2 of the Spatial Development Plan or the territorial measure for acceleration area AOV 83 Chorušice.",
+   "decided_by": "The Czech Supreme Administrative Court, as reported by the court's official website (nssoud.cz) or the Czech News Agency (ČTK)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-07T19:27:48Z",
+   "ambiguous": true,
+   "scenario": "The court announces the judgment on 9 Dec 2026 before 13:00 Europe/Prague, or it annuls Amendment No. 2 generally or only provisions other than the AOV 83 delimitation and territorial measure without dismissing the whole petition, and nssoud.cz and ČTK do not state the same scope. One reader applies the by-23:59 criterion and treats effective removal of the delimitation as YES; another treats a pre-13:00 announcement as outside the window (NO) and a non-specific or other partial annulment as neither the required annulment nor a whole-petition dismissal.",
+   "yes_requires": "On 9 December 2026, the Supreme Administrative Court announces a judgment in case 22 Ao 1/2026 that annuls, in whole or in part, the delimitation of AOV 83 in Amendment No. 2 of the Spatial Development Plan or the territorial measure for acceleration area AOV 83 Chorušice, as reported by nssoud.cz or ČTK. The criterion counts any such announcement by 23:59 Europe/Prague; the event window separatel",
+   "decided_by": "Reports of the announced judgment by the Supreme Administrative Court on nssoud.cz or by ČTK."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "claim": "Nvidia files its Form 10-Q for the quarter ended 25 October 2026 with the SEC by the extended deadline of 9 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-07T19:26:04Z",
+   "ambiguous": true,
+   "scenario": "If EDGAR shows a qualifying 10-Q filed at 4:00 p.m. ET on December 7, one reader would resolve YES because the filing date is December 9 or earlier. Another would resolve NO because the filing occurred before the event window opens at 11:30 p.m. ET on December 7.",
+   "yes_requires": "SEC EDGAR must list a Form 10-Q for NVIDIA CORP (CIK 1045810) for the period ended October 25, 2026, with an official filing date of December 9, 2026 or earlier. The event-window rule also requires the filing to occur within the stated window.",
+   "decided_by": "The SEC EDGAR filing index for NVIDIA CORP, using the official filing date. If EDGAR cannot be read, the criterion says the claim stays pending."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-07T19:26:12Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "SEC EDGAR's filing index for NVIDIA CORP (CIK 1045810) must display a Form 10-Q for the period ended 25 October 2026 with an official EDGAR filing date on or before 9 December 2026 (requiring submission to begin by 17:30 ET on 9 December 2026).",
+   "decided_by": "The SEC EDGAR filing index for CIK 1045810."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-07T19:26:44Z",
+   "ambiguous": true,
+   "scenario": "The 10-Q is on that index with a filing date before the window opens, such as 4 or 7 December 2026. One reader applies the criterion and resolves YES because the filing date is on or before 9 December; another applies the event-window rule and resolves NO because the filing did not occur between 2026-12-08T05:30:00+01:00 and 2026-12-09T23:59:00-05:00.",
+   "yes_requires": "SEC EDGAR's filing index for NVIDIA CORP (CIK 1045810) shows a Form 10-Q for the period ended 25 October 2026 with an EDGAR filing date of 9 December 2026 or earlier; a submission begun after 17:30 ET on 9 December, which receives filing date 10 December, does not count.",
+   "decided_by": "SEC EDGAR's filing index for NVIDIA CORP (CIK 1045810)"
+  }
+ ]
+}

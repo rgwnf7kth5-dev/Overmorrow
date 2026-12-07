@@ -1,0 +1,32 @@
+{
+ "claim": "In a third-reading vote held on Wednesday 9 December 2026, the Senate's constitutional amendment extending the Supreme Audit Office's powers to Czech Television and Czech Radio (print 47) receives at least 120 votes in the Chamber of Deputies and is passed.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-07T19:21:43Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Between 09:00 and 23:59 Prague time on 9 December 2026, the Chamber of Deputies must hold the final third-reading vote on Senate constitutional amendment print 47 and pass it with at least 120 votes in favour, regardless of any changes to its wording.",
+   "decided_by": "The Chamber of Deputies’ official vote record or reporting by ČTK. If neither source can be read, the claim remains pending."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-07T19:21:48Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Between 09:00 and 23:59 Europe/Prague on 9 December 2026, the Czech Chamber of Deputies must hold the final third-reading vote on Chamber print 47 (the Senate's constitutional amendment regarding the Supreme Audit Office) and pass it with at least 120 deputies voting in favour.",
+   "decided_by": "The official Chamber of Deputies vote record (psp.cz) or reporting by the Czech News Agency (ČTK)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-07T19:24:11Z",
+   "ambiguous": true,
+   "scenario": "The psp.cz record shows the final vote on print 47 with fewer than 120 votes in favour or not passed, while ČTK reports that at least 120 deputies voted in favour and the Chamber passed it. One reader treats the official record as decisive and resolves NO; another treats the criterion's 'or' as making a ČTK report sufficient and resolves YES.",
+   "yes_requires": "Between 09:00 and 23:59 Europe/Prague on 9 December 2026, the Chamber of Deputies holds the final vote on the Senate's draft constitutional act (sněmovní tisk 47) and at least 120 deputies vote in favour, so that the Chamber passes it in any wording.",
+   "decided_by": "The Chamber of Deputies vote record on psp.cz (hlasovani.sqw?o=10 or sitting page schuze/10/39), or a ČTK report."
+  }
+ ]
+}

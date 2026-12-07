@@ -1,0 +1,32 @@
+{
+ "claim": "The Chamber of Deputies passes the supplementary pension savings amendment (print 285) in its third reading on Wednesday 9 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-07T19:21:29Z",
+   "ambiguous": true,
+   "scenario": "If a vote approving the bill within the window is later annulled after a voting objection and the replacement vote takes place outside the window, one reader could count the approval recorded at the time while another could require a valid approval that was not annulled. The criterion does not specify how to treat an annulled vote.",
+   "yes_requires": "The Chamber of Deputies must approve government bill print 285 as a whole in a third-reading vote, in any amended wording, within the stated 09:00–23:59 Europe/Prague window on 9 December 2026. Approval of an amendment or a procedural motion does not count.",
+   "decided_by": "The Chamber of Deputies decides by vote. Its official voting record or a ČTK report establishes the result. If neither source can be read, the claim stays pending."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-07T19:21:37Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Czech Chamber of Deputies must adopt the final vote of approval in the third reading on the government bill amending the Supplementary Pension Savings Act (sněmovní tisk 285), in any amended wording, between 09:00 and 23:59 (Europe/Prague) on Wednesday, 9 December 2026.",
+   "decided_by": "The Chamber of Deputies' official vote record (psp.cz) or reporting by the Czech News Agency (ČTK)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-07T19:23:57Z",
+   "ambiguous": true,
+   "scenario": "The Chamber adopts the final approval vote on print 285 inside the window, then the same day upholds an objection, annuls that vote, and postpones or rejects the repeat vote. Both sources show the adoption and the later annulment. One reader counts the in-window adoption as YES; the other treats the annulled vote as not a valid adoption, or as an interrupted or postponed reading, and resolves NO.",
+   "yes_requires": "Between 09:00 and 23:59 Europe/Prague on 9 December 2026, the Chamber of Deputies adopts the final vote of approval on the government bill amending the Supplementary Pension Savings Act (print 285), in any amended wording.",
+   "decided_by": "The Chamber of Deputies vote record on psp.cz (hlasovani.sqw?o=10 or sitting page schuze/10/39), or a ČTK report; if neither can be read, the claim stays pending."
+  }
+ ]
+}

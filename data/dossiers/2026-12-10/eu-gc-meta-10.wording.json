@@ -1,0 +1,32 @@
+{
+ "claim": "The General Court of the EU, in a judgment delivered on Wednesday 9 December 2026, dismisses in full the action of Meta Platforms Ireland against the European Data Protection Board over the Board's urgent binding decision on behavioural advertising.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-07T19:26:15Z",
+   "ambiguous": true,
+   "scenario": "If the Court dismisses the action in full before 09:30 Luxembourg time on 9 December, one reader could resolve YES because the criterion says any judgment delivered that day by 23:59 qualifies, while another could resolve NO because the explicit event window starts at 09:30.",
+   "yes_requires": "The General Court must deliver a judgment between 09:30 and 23:59 Luxembourg time on 9 December 2026 whose operative part dismisses Meta Platforms Ireland’s entire action against the EDPB over its urgent binding decision on behavioural advertising. Dismissal as inadmissible counts.",
+   "decided_by": "The operative part of the judgment, verified through the same-morning CURIA judgment text or press release, with MLex, Reuters or dpa as fallback. If the judgment was delivered but the source is late "
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-07T19:26:21Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The operative part of a General Court of the EU judgment delivered on 9 December 2026 (between 09:30 and 23:59 Luxembourg time) must dismiss Meta Platforms Ireland's action against the European Data Protection Board concerning its urgent binding decision on behavioural advertising in its entirety (including dismissal as inadmissible).",
+   "decided_by": "The operative part of the General Court judgment as reported by curia.europa.eu (press release or judgment text), with MLex, Reuters, or dpa as fallback sources."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-07T19:30:02Z",
+   "ambiguous": true,
+   "scenario": "The judgment is delivered at 15:00 Luxembourg time on 9 December 2026 and curia publishes the operative part that afternoon, dismissing the action in full. One reader resolves YES because delivery is on 9 December, inside the 09:30–23:59 window, and the operative part is a full dismissal. Another treats only a source published the same morning as decisive, so the afternoon text is late and the claim stays pending, not YES.",
+   "yes_requires": "A General Court judgment delivered on 9 December 2026 by 23:59 Luxembourg time whose operative part dismisses in its entirety Meta Platforms Ireland's action against the EDPB over the Board's urgent binding decision on behavioural advertising; dismissal as inadmissible counts.",
+   "decided_by": "The operative part in the curia.europa.eu press release or judgment text published the same morning, with MLex, Reuters, or dpa as fallback. If the judgment is delivered but the source is late or unre"
+  }
+ ]
+}

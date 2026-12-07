@@ -1,0 +1,32 @@
+{
+ "claim": "TUI Group reports on Wednesday 9 December 2026 an underlying EBIT for fiscal 2026 (year to 30 September 2026) of at least EUR 1,250 million at constant currency, the basis of its guidance of EUR 1.2–1.3 billion.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-07T19:27:31Z",
+   "ambiguous": true,
+   "scenario": "If TUI publishes a qualifying figure on its website within the window but dpa-AFX does not cover the release, one reader could resolve YES from the official release alone while another could treat dpa-AFX coverage as an additional requirement.",
+   "yes_requires": "TUI must publish its fiscal 2026 results on 9 December 2026 by 23:59 Europe/Berlin. The results must show group underlying EBIT at constant currency of at least EUR 1,250 million as rounded by TUI (EUR 1.25 billion if published only in billions to two decimal places). If TUI reports a single underlying EBIT figure and no constant-currency figure, the single figure counts.",
+   "decided_by": "TUI Group’s official fiscal 2026 results press release or annual report on tuigroup.com. The criterion also names dpa-AFX but does not specify whether its coverage is required."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-07T19:27:37Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "TUI Group must publish its fiscal 2026 press release or annual report on Wednesday 9 December 2026 by 23:59 Europe/Berlin reporting a group underlying EBIT at constant currency (or a single underlying EBIT figure if no constant-currency figure is given) of EUR 1,250 million or more (or EUR 1.25 billion or more if only given in billions with two decimals).",
+   "decided_by": "TUI Group's fiscal 2026 press release or annual report published on tuigroup.com or reported by dpa-AFX."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-07T19:30:48Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "TUI's fiscal-2026 press release or annual report is published by 23:59 Europe/Berlin on 9 December 2026 and states group underlying EBIT at constant currency of at least EUR 1,250 million as TUI publishes it (EUR million, or at least 1.25 if given only in billions to two decimals). If it gives only one underlying EBIT figure and no constant-currency figure, that figure is at least EUR 1,250 millio",
+   "decided_by": "TUI's fiscal-2026 press release or annual report on tuigroup.com, as reported by dpa-AFX"
+  }
+ ]
+}

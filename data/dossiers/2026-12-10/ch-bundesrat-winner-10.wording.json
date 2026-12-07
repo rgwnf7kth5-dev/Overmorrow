@@ -1,0 +1,32 @@
+{
+ "claim": "The United Federal Assembly elects Marco Chiesa (SVP, Ticino) to the Swiss Federal Council as successor of Guy Parmelin on Wednesday 9 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-07T19:24:01Z",
+   "ambiguous": true,
+   "scenario": "If parlament.ch confirms that Chiesa was declared elected within the window but SRF’s live report is unreadable, one reader could resolve YES on the official record alone, while another could leave the claim pending. The wording does not say whether both sources must be available.",
+   "yes_requires": "The president of the United Federal Assembly must declare Marco Chiesa elected to Guy Parmelin’s Federal Council seat between 08:00 and 23:59 Europe/Zurich on 9 December 2026. Chiesa need not accept or be sworn in during that window.",
+   "decided_by": "The president’s declaration is the deciding event. The named verification sources are parlament.ch and SRF’s live report."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-07T19:24:05Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The president of the United Federal Assembly must declare Marco Chiesa elected to the Swiss Federal Council as the successor to Guy Parmelin between 08:00 and 23:59 Europe/Zurich on 9 December 2026.",
+   "decided_by": "The official declaration by the president of the United Federal Assembly, as reported by parlament.ch and SRF's live report."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-07T19:24:51Z",
+   "ambiguous": true,
+   "scenario": "parlament.ch records an afternoon declaration that Chiesa was elected, while SRF's morning live report does not (or names someone else). One reader treats parlament.ch as enough for YES; another requires both named sources to agree, or treats the morning SRF report as controlling, and resolves NO or pending.",
+   "yes_requires": "By 23:59 Europe/Zurich on 9 December 2026, the president of the United Federal Assembly declares Marco Chiesa elected to the Federal Council; acceptance or swearing-in is not required.",
+   "decided_by": "That declaration, as reported by parlament.ch and SRF's live report from the morning of 9 December 2026."
+  }
+ ]
+}

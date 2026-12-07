@@ -1,0 +1,32 @@
+{
+ "claim": "The Summary of Economic Projections published by the Federal Reserve on 9 December 2026 shows a median projection for the federal funds rate at the end of 2027 of 4.4% or higher.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-07T19:21:05Z",
+   "ambiguous": true,
+   "scenario": "If the FOMC statement appears at 14:00 ET but the Fed issues the projections separately at 16:00 ET with a 4.4% median, one reader could resolve YES because the projections were issued within the window as part of the same meeting’s releases. Another could resolve NO because the projections were not released 'with' the statement.",
+   "yes_requires": "The December 9, 2026 FOMC Summary of Economic Projections must be released within the 14:00–23:59 ET event window, and Table 1 must show a printed median of 4.4% or higher in the Federal funds rate row for 2027.",
+   "decided_by": "The Federal Reserve’s official release timing and the printed 2027 median in Table 1 of the Summary of Economic Projections."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-07T19:21:06Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Table 1 of the Federal Reserve's Summary of Economic Projections released on 9 December 2026 must list a median of 4.4 percent or higher in the 'Federal funds rate' row and '2027' column.",
+   "decided_by": "The Summary of Economic Projections (Table 1) published by the Federal Reserve on federalreserve.gov."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-07T19:21:38Z",
+   "ambiguous": true,
+   "scenario": "The SEP page is unreadable or appears only after 23:59 ET on 9 Dec 2026, then later shows a 2027 federal-funds median of 4.4 or higher. One reader resolves NO because the criterion and event window say non-publication inside the window is NO; another leaves it pending because the criterion says a late or unreadable federalreserve.gov page is pending, not NO.",
+   "yes_requires": "Table 1 of the Summary of Economic Projections released with the FOMC statement on 9 December 2026 must print a median of 4.4 percent or higher in the row \"Federal funds rate\" and the 2027 column.",
+   "decided_by": "The printed median in that cell of the Federal Reserve's SEP Table 1 on federalreserve.gov."
+  }
+ ]
+}

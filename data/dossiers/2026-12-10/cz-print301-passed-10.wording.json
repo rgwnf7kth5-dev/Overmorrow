@@ -1,0 +1,32 @@
+{
+ "claim": "The Chamber of Deputies passes the platform work act (print 301) in its third reading on Wednesday 9 December 2026.",
+ "runs": [
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-07T19:21:21Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Czech Chamber of Deputies must adopt the final vote of approval in the third reading on the platform work bill (sněmovní tisk 301), in any amended wording, between 09:00 and 23:59 (Europe/Prague) on Wednesday, 9 December 2026.",
+   "decided_by": "The Chamber of Deputies' official vote record on psp.cz or reporting by the Czech News Agency (ČTK)."
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-07T19:21:21Z",
+   "ambiguous": true,
+   "scenario": "If the Chamber’s vote record is inaccessible and ČTK is accessible but has no report on print 301, one reader could resolve NO because one source is readable and neither confirms approval. Another could keep the claim pending because ČTK’s silence does not establish that no approval vote occurred.",
+   "yes_requires": "The Czech Chamber of Deputies must approve government bill print 301 in its final third-reading vote, with or without amendments, during the specified window on 9 December 2026 (Europe/Prague).",
+   "decided_by": "The Chamber’s official vote record or a ČTK report. If neither source can be read, the claim stays pending."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-07T19:22:35Z",
+   "ambiguous": true,
+   "scenario": "ČTK reports that the Chamber passed print 301, while the psp.cz record shows the third reading was interrupted or postponed and that no final approval vote on the bill was adopted. One reader treats the ČTK report as sufficient for YES under the stated 'or'; another treats the official record and the explicit NO for an interrupted or postponed reading as controlling.",
+   "yes_requires": "Between 09:00 and 23:59 Europe/Prague on 9 December 2026, the Chamber of Deputies adopts the final vote approving the government's platform-work bill (sněmovní tisk 301), in any amended wording.",
+   "decided_by": "The Chamber's vote record on psp.cz (term 10, including the cited sitting page) or a ČTK report; if neither source can be read, the claim stays pending rather than resolving NO."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "claim": "At the decision announced on 9 December 2026, the FOMC raises the target range for the federal funds rate by exactly 25 basis points, to 4.00–4.25%.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-07T19:21:12Z",
+   "ambiguous": true,
+   "scenario": "If the Fed officially announces the specified hike before the deadline but the statement page first becomes available after midnight, one reader could leave the claim pending under the late-page exception, while another could resolve it NO because the required statement was released outside the event window.",
+   "yes_requires": "The FOMC must release a statement between 14:00 and 23:59 ET on December 9, 2026, announcing that it raised the federal funds target range by exactly 25 basis points to 4.00–4.25%.",
+   "decided_by": "The FOMC's official post-meeting statement on federalreserve.gov and the timing of the announcement."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-07T19:21:13Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The FOMC statement released on December 9, 2026 (between 14:00 ET and 23:59 ET) must state that the Committee decided to raise the target range for the federal funds rate by 1/4 percentage point (25 basis points) to 4 to 4-1/4 percent (4.00–4.25%).",
+   "decided_by": "The Federal Open Market Committee (FOMC) via its official statement on federalreserve.gov"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-07T19:23:33Z",
+   "ambiguous": true,
+   "scenario": "The statement with that exact sentence is posted at 13:58 ET on 9 Dec 2026, a few minutes before the window opens. One reader applies the criterion and resolves YES (released on 9 Dec, required sentence present, decision announced before 23:59 ET); the other applies the event-window rule and resolves NO because the release is outside 14:00–23:59 ET.",
+   "yes_requires": "The FOMC statement released on 9 December 2026 must say that the Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent.",
+   "decided_by": "The text of the official FOMC statement on federalreserve.gov."
+  }
+ ]
+}

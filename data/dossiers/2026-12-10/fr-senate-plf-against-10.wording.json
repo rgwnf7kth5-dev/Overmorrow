@@ -1,0 +1,32 @@
+{
+ "claim": "At least 109 senators vote against the whole 2027 finance bill in the French Senate's ballot on 9 Dec 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-07T19:25:08Z",
+   "ambiguous": true,
+   "scenario": "If the qualifying ballot is moved earlier on 9 December and records at least 109 votes against before 16:30 Paris time, one reader could resolve YES because the criterion says the ballot must be held that day by 23:59, while another could resolve NO because it falls outside the explicit event window.",
+   "yes_requires": "The French Senate must hold a public ballot on the whole 2027 finance bill (PLF 2027) on 9 December 2026, within the stated 16:30–23:59 Europe/Paris window, and the official tally must show at least 109 votes against (« contre »).",
+   "decided_by": "The French Senate’s official public-ballot result, as recorded on the senat.fr scrutin page for the 2026–2027 session or reported by Public Sénat. If the ballot was held but the result cannot be read "
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-07T19:25:17Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The French Senate must hold the public ballot on the whole 2027 finance bill (PLF 2027) on 9 Dec 2026 within the specified event window (by 23:59 Europe/Paris), and the official result must show at least 109 votes against ('contre').",
+   "decided_by": "The official result published on the senat.fr scrutin page (session 2026-2027 list) or by Public Sénat."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-07T19:26:18Z",
+   "ambiguous": true,
+   "scenario": "The ensemble vote is held at 15:00 Europe/Paris on 9 Dec 2026 and senat.fr shows 109 contre. One reader follows the criterion (any ballot that day by 23:59) and resolves YES; the other follows the event-window rule that the claim is NO if the event is outside 16:30–23:59 and resolves NO.",
+   "yes_requires": "A public ballot on the whole 2027 finance bill (PLF 2027) is held in the French Senate on Wednesday 9 December 2026 by 23:59 Europe/Paris, and the official result shows at least 109 votes against (contre).",
+   "decided_by": "The senat.fr scrutin page for session 2026-2027, or Public Sénat, published the same evening; if that result cannot be read by resolution time the claim stays pending, not NO."
+  }
+ ]
+}

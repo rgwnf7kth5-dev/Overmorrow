@@ -1,0 +1,32 @@
+{
+ "claim": "The General Court of the EU, in a judgment delivered on Wednesday 9 December 2026, dismisses in full the action of Nuctech against the European Commission (T-284/24) over the inspections carried out under the Foreign Subsidies Regulation.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-07T19:26:29Z",
+   "ambiguous": true,
+   "scenario": "If a judgment delivered in the window declares that there is no longer any need to adjudicate because the Commission withdrew the challenged decision, it neither dismisses the action nor annuls the decision. One reader could resolve NO because the required dismissal did not happen; another could treat the outcome as unclassified because none of the expressly listed NO conditions occurred.",
+   "yes_requires": "The General Court must deliver its judgment in T-284/24 between 09:30 and 23:59 Luxembourg time on 9 December 2026, and the operative part must dismiss Nuctech’s action in its entirety. Dismissal as inadmissible counts.",
+   "decided_by": "The operative part of the General Court’s judgment, verified through the same-morning Curia press release or judgment text, with MLex, Reuters or dpa as fallback. If delivery is confirmed but the qual"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-07T19:26:35Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The operative part of the General Court of the EU's judgment in case T-284/24, delivered on 9 December 2026 by 23:59 Luxembourg time, must dismiss Nuctech's action in its entirety (including dismissal as inadmissible).",
+   "decided_by": "The curia.europa.eu press release or judgment text, with MLex, Reuters, or dpa as fallback."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-07T19:29:18Z",
+   "ambiguous": true,
+   "scenario": "The Court pronounces a full dismissal at 09:30, but the only readable curia judgment text appears at 15:00 and the wire services are silent. One reader treats that text, being inside the 23:59 window, as decisive and resolves YES; another treats 'published the same morning' as a hard source condition and, under the late-source rule, leaves the claim pending rather than YES or NO.",
+   "yes_requires": "The operative part of the General Court judgment in T-284/24, delivered on 9 December 2026 by 23:59 Luxembourg time and inside the stated window, dismisses Nuctech's action in its entirety; dismissal as inadmissible counts.",
+   "decided_by": "The curia.europa.eu press release or judgment text published the same morning, with MLex, Reuters, or dpa as fallback."
+  }
+ ]
+}
