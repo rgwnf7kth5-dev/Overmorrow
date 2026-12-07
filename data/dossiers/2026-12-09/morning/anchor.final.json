@@ -1,0 +1,39 @@
+{
+ "role": "anchor",
+ "model": "claude-opus-5-5",
+ "at": "2026-12-07T05:16:00+01:00",
+ "inputs": ["dossier", "signals", "overnight-facts", "reference-data", "own-research"],
+ "claims": {
+  "de-lsa-siegmund-9": {
+   "p": 0.48,
+   "p_held": 0.93,
+   "p_if_held": 0.52,
+   "market": {"source": "polymarket", "url": "https://polymarket.com/event/next-ministerprasident-of-sachsen-anhalt-20260806155819619", "p": 0.875, "read_at": "2026-12-07T04:14:04Z"},
+   "market_other": [{"source": "kalshi", "url": "https://kalshi.com/markets/kxsaxanhmp", "p": 0.87, "read_at": "2026-12-07T04:14:13Z"}, {"source": "manifold", "url": "https://manifold.markets/ezra290/will-the-next-ministerpresident-of", "p": 0.70, "read_at": "2026-12-07T04:14:13Z", "note": "any AfD person, play money"}],
+   "reason": "Anchor = Polymarket 'next MP' 0.875 (up from 0.83 after the Zieschang reports), which is an upper bound with no date condition. Seat arithmetic: AfD 39, needs 3 of 44 others in a secret ballot; October precedents in this Landtag gave AfD candidates +4 and +5 unexplained votes, and a CDU candidate on the ballot keeps all CDU MPs in the room (no visible walk-out), so hidden votes are plausible; against that, MP stakes and expulsion threats are higher than for the presidency. Decomposition: held 0.93 (court/slip) x [win ballot 1 0.35 + fail 0.65 x same-day 2nd ballot 0.6 x win 0.30] = 0.43; nudged up to 0.48 to give weight to the market's strong eventual-win price, much of which must sit on 8 Dec. Case record: earlier figures are on other questions (CDU chair, court) and all pending, nothing to calibrate on."
+  },
+  "de-lsa-cdu-candidate-9": {
+   "p": 0.80,
+   "p_held": 0.93,
+   "p_if_held": 0.86,
+   "market_search": {"checked": ["polymarket", "kalshi", "manifold", "metaculus"], "note": "No nomination market. Indirect: Polymarket 'Tamara Zieschang next MP' jumped from 0.001 (6 Dec) to 0.078 (read 2026-12-07T04:14Z, volume ~$2.6k, thin), consistent with traders believing she will stand."},
+   "reason": "MDR (6 Dec 22:14) and ARD (7 Dec 04:09) report Zieschang will stand after the state board opened the way; no paper filed yet but nominations allowed until the sitting starts; the group decides Tuesday morning and could still back a joint candidate (counts) or revert to walk-out (14 of 15 voted for that in October). Held 0.93 x 0.86. Case record: de-cdu-lsa-6 (70%, pending) concerns the party chair, not the nomination."
+  },
+  "de-lsa-second-ballot-9": {
+   "p": 0.38,
+   "p_if": 0.28,
+   "p_if_not": 0.48,
+   "p_held": 0.93,
+   "p_if_held": 0.41,
+   "market_search": {"checked": ["polymarket", "kalshi", "manifold", "metaculus"], "note": "No market on the number or day of ballots; the 'next MP' markets carry no ballot information."},
+   "reason": "Model: base rate of a same-day second ballot after a failed first is 11/11, discounted to 0.6 because the AfD holds the presidency and asked for the early date ('Probelauf' reading), Siegmund was non-committal on standing again, a failed second ballot starts the dissolution clock, and 15 Dec is a ready fallback. p_if: share of Siegmund's 8 Dec wins that come in ballot 2 (0.11 of 0.46 by the decomposition, raised slightly for the dpa rumour of hidden votes in a second ballot). p_if_not: 0.93 x 0.65 x 0.6 minus Siegmund-win branch, over P(not elected) ~0.5, includes no-sitting cases. Mixture 0.48x0.28+0.52x0.48 = 0.38. Case record: no earlier claim on the number of ballots."
+  },
+  "cz-retail-oct-9": {
+   "q10": 2.25,
+   "q50": 4.3,
+   "q90": 6.35,
+   "market_search": {"checked": ["polymarket", "kalshi", "manifold", "metaculus"], "note": "Evening searches (Czech retail sales / maloobchod) returned only unrelated markets; no market."},
+   "reason": "Release-surprise model: node scripts/refdata/models.mjs quantiles 4.3 1.0 1.6 -> 2.25/4.3/6.35 (q90-q10 = 4.1 scales). Analysts' figure = Raiffeisenbank 4.5 (single bank, no poll found); centre set 0.2 below it (within 0.5 scale) because own base-effect arithmetic gives 3.8-4.0 and the September poll overshot by 0.6. Case record: Sept range 3.46-5.76 centre 4.61, outcome 4.1 inside but below centre, supporting a slight downward lean versus the analysts' figure."
+  }
+ }
+}

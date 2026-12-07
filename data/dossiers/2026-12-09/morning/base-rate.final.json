@@ -1,0 +1,16 @@
+{"role":"base-rate","model":"claude-opus-5-5","at":"2026-12-07T05:21:00+01:00",
+ "inputs_blind":["dossier","reference-data","overnight-facts"],
+ "inputs":["dossier","signals","reference-data","overnight-facts"],
+ "claims":{
+  "de-lsa-siegmund-9":{"p":0.16,"p_blind":0.15,"p_held":0.92,"p_if_held":0.17,
+   "base_rate":{"class":"German head-of-government elections since 1990 with failed first ballot: absolute majority later same day","rate":0.67,"n":12,"hint":{"class":"state-premier candidates without paper majority: absolute majority that day","rate":0.25,"n":4}},
+   "reason":"Wider class 8/12 (logit +0.69), -1 unit for the hint (0/4 first ballot, 1/4 that day) -> 0.42; dated facts (all other groups announced no, BSW abstention reaffirmed 7 Dec, CDU board and federal expulsion threat 6 Dec, CDU fields Zieschang) take ~-1.3 more; October secret ballots (+4/+5 unexplained AfD votes) and the dpa second-ballot rumour hold it near 0.17 if held; slip other-scheduled 0.078 plus pending court -> p_held 0.92. Signals: Polymarket 0.83 / Kalshi 0.87 'next MP' has no date condition (mostly a later simple-majority third ballot), so only a +0.01 nudge. Case record: three related claims all pending, nothing resolved to calibrate on."},
+  "de-lsa-cdu-candidate-9":{"p":0.73,"p_blind":0.73,"p_held":0.92,"p_if_held":0.79,
+   "base_rate":{"class":"none found; cap 15-85 on class alone","rate":null,"n":0,"hint":{"class":"earlier attempts in this Landtag to field a CDU-backed candidate","rate":0.0,"n":2}},
+   "reason":"No class; the n=2 hint (two failed searches) is outweighed by dated reports from MDR and ARD (6-7 Dec) that Zieschang will stand after the board's authorisation; residual risk the group decides otherwise on the morning, holds her for a second ballot, or she is filed by others only; times p_held 0.92. Signals: no market. Case record: no earlier claim on a CDU nomination; all related claims pending, so nothing taken."},
+  "de-lsa-second-ballot-9":{"p":0.63,"p_blind":0.63,"p_held":0.92,"p_if_held":0.68,"p_if":0.51,"p_if_not":0.65,
+   "base_rate":{"class":"failed first ballot -> second ballot same day, German heads of government since 1990","rate":1.0,"n":11},
+   "reason":"11/11 (Laplace 0.92), -1 log-odds for this case (AfD presidency asked for early date, 'Probelauf' reading, 15 Dec fallback, timing needs Council of Elders) -> 0.78 conditional; times P(first ballot fails | held) ~0.88 and p_held 0.92. p_if 0.51 = share of Siegmund wins that come in a same-day second ballot; p_if_not 0.65. Signals: no matching market. Case record: no earlier claim on ballot count; nothing resolved."},
+  "cz-retail-oct-9":{"q10":2.1,"q50":4.2,"q90":6.2,"blind":{"q10":2.1,"q50":4.2,"q90":6.2},
+   "reason":"Analysts' figure Raiffeisenbank +4.5 (single bank, no poll); models.mjs quantiles 4.5 1.0 1.6 -> 2.45/4.5/6.55, centre moved down 0.3 scale to 4.2 for own base-effect arithmetic (~3.9-4.1) and the September -0.6 miss vs consensus; width 4.1 scales. Case record: in September our centre 4.61 overshot the measured 4.1 (inside range), which supports staying below the bank figure."}
+ }}

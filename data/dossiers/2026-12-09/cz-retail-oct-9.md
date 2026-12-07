@@ -101,3 +101,8 @@ Earlier claims of this running story in our editions, oldest first (1; 0 still p
 - https://www.patria.cz/ (no preview found)
 - Bank comments hosted on a financial portal: addresses in the signals file.
 - Refused or unreachable: investing.com (403), myfxbook.com (403), fxstreet.com (403), csob.cz (500), mql5.com (404).
+
+## Overnight check (morning of 7 Dec 2026, about 05:10 CET)
+
+- Release still scheduled for Tue 8 Dec 09:00 (ČSÚ; Raiffeisenbank calendar "Datum zveřejnění: 8. prosinec").
+- Numeric forecast not in the evening dossier: Raiffeisenbank "Měsíční odhady prosinec 2026" (2 Dec 13:31, https://www.fxstreet.cz/zpravodajstvi-211461.html): October retail sales +2.8% y/y including cars, +4.5% y/y excluding cars (September: 2.3% incl. cars, 4.1% ex cars). Reasoning given: solid labour market, nominal wages +6%, rising real purchasing power and consumer confidence. One bank's forecast, not a poll; no Reuters/Bloomberg poll or ČTK preview found. It replaces the carry-forward placeholder (4.0) as the analysts' figure.
