@@ -1707,168 +1707,227 @@
      "signals": "data/dossiers/2026-12-10/cz-print301-passed-10.signals.md",
      "depends": {
       "on": "cz-print300-passed-10",
-      "p_if": 0.7724,
-      "p_if_not": 0.0595
+      "p_if": 0.8327,
+      "p_if_not": 0.086
      },
-     "probability": 0.54,
+     "probability": 0.59,
      "forecast": {
       "agents": [
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-07T19:15:27+01:00",
+        "at_blind": "2026-12-07T21:17:52+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_if_blind": 0.72,
-        "p_if_not_blind": 0.04,
-        "reason_blind": "Same slip class (0.40 held, n=10), but the item is second on an extraordinary sitting whose order cannot be changed, so it follows print 300. If print 300 passes, the sitting has got through the agenda vote and the hardest bill; the platform act has a handful of opposition amendments, committee support and transposition pressure, and on recent days the second-listed bill was voted on 2 of 3 days, so I put p_if at 0.72 (risk: time runs out before 17:00/19:00 or a veto on extension). If print 300 does not pass, the most likely cause is that the sitting stalled or ran out of time, which leaves almost no room for item 2; a rejected or postponed print 300 with 301 still voted is rare, so p_if_not 0.04.",
+        "p_if_blind": 0.84,
+        "p_if_not_blind": 0.06,
+        "p_blind": 0.5904,
+        "reason_blind": "Wider class: government third readings listed on an approved agenda and dealt with at that meeting 20/89 (0.225) this term, 220/610 previous; slip class cz-chamber-gov-bill-reading holds 4/10 (0.40). Neither fits a conditional on print 300 passing the same day: once the tied first item is through, the remaining obstacle is time for a short item (3 speakers, about eight opposition amendments, committees for the government text). Hint (n=5 autumn days): items listed directly after a finished first bill got their vote on 2 of 3 occasions (2 Dec, 4 Dec yes; 27 Nov no, but that was a Friday 14:00 limit); the Wednesday limit is now 19:00 (Act 157/2026 in force 15 Sep), and the coalition has 108 seats with 14/14 contested final votes adopted and 25/26 (effectively 26/26) government bills passing once voted. Downward: 300 could finish late (near the 17:00 resumption of the 38th sitting or 19:00), May precedent of obstruction. p_if_not low: no reordering by motion at an extraordinary sitting (§54(7)), so failure of 300 nearly always means time ran out; small residue for 300 being interrupted/withdrawn and the Chamber moving on.",
         "base_rate": {
-         "class": "cz-chamber-gov-bill-reading: expected government-bill reading takes place on the day",
-         "rate": 0.4,
-         "n": 10,
-         "source": "node scripts/refdata/slip.mjs cz-chamber-gov-bill-reading (slip 0.600); pipeline/reference-data/cz-chamber.json (pass given vote 25/26)",
-         "hint": "second-or-later listed bills on recent third-reading days: voted on 2 Dec (2nd) and 4 Dec (2nd, 3rd), not on 27 Nov"
+         "class": "cz government bill third reading listed and dealt with at the meeting (current term)",
+         "rate": 0.225,
+         "n": 89,
+         "hint": {
+          "class": "autumn third-reading days: item listed after a passed first bill reached that day",
+          "rate": 0.67,
+          "n": 3
+         }
         },
-        "at": "2026-12-07T19:19:37+01:00",
+        "sources": [
+         "data/dossiers/2026-12-10/cz-print301-passed-10.md",
+         "pipeline/reference-data/cz-chamber.json",
+         "node scripts/refdata/slip.mjs cz-chamber-gov-bill-reading"
+        ],
+        "at": "2026-12-07T21:19:28+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p_if": 0.72,
-        "p_if_not": 0.04,
-        "reason": "Unchanged from blind: no market or model exists. If print 300 passes, the sitting is past the agenda vote and the hardest bill and the platform act has few amendments and transposition pressure (p_if 0.72); if it fails, item 2 of a fixed extraordinary agenda is almost never reached (p_if_not 0.04). From our earlier figures (one stall call, wrong) I take only a mild caution against over-predicting obstruction; too small to move the number.",
-        "p": 0.448,
-        "p_blind": 0.448
+        "p_if": 0.85,
+        "p_if_not": 0.06,
+        "p": 0.5972,
+        "reason": "Wider class: government third readings listed on an approved agenda and dealt with at that meeting 20/89 (0.225) this term, 220/610 previous; slip class cz-chamber-gov-bill-reading holds 4/10 (0.40). Neither fits a conditional on print 300 passing the same day: once the tied first item is through, the remaining obstacle is time for a short item (3 speakers, about eight opposition amendments, committees for the government text). Hint (n=5 autumn days): items listed directly after a finished first bill got their vote on 2 of 3 occasions (2 Dec, 4 Dec yes; 27 Nov no, but that was a Friday 14:00 limit); the Wednesday limit is now 19:00 (Act 157/2026 in force 15 Sep), and the coalition has 108 seats with 14/14 contested final votes adopted and 25/26 (effectively 26/26) government bills passing once voted. Downward: 300 could finish late (near the 17:00 resumption of the 38th sitting or 19:00), May precedent of obstruction. p_if_not low: no reordering by motion at an extraordinary sitting (§54(7)), so failure of 300 nearly always means time ran out; small residue for 300 being interrupted/withdrawn and the Chamber moving on. Signals: no market or bookmaker price; our earlier figures in this case (one claim, 75% that the benefits bill would stall at first reading, wrong) show we once underrated the coalition pushing this package through, but n=1 justifies only a token nudge up.",
+        "rounds": [
+         {
+          "p": 0.448,
+          "p_if": 0.72,
+          "p_if_not": 0.04,
+          "at": "2026-12-07T19:19:37+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-07T19:17:50+01:00",
+        "at_blind": "2026-12-07T21:18:10+01:00",
         "inputs_blind": [
-         "own-research",
-         "reference-data"
+         "own-research"
         ],
-        "p_if_blind": 0.93,
+        "p_if_blind": 0.92,
         "p_if_not_blind": 0.35,
-        "reason_blind": "Print 301 (platform work) is the companion of print 300 on the same extraordinary sitting and is less contested: both relevant committees recommended the government version, and the minister wants it passed in time for Senate and president before year-end. If 300 passes, the sitting is working and 301 almost surely follows (risk: it is placed after a long NKÚ debate). If 300 fails to reach a vote, it is most likely because the sitting stalled, which usually stops 301 too, unless 301 was taken first.",
-        "base_rate": {
-         "class": "cz-chamber-gov-bill-reading (slip)",
-         "rate": 0.4,
-         "n": 10,
-         "source": "node scripts/refdata/slip.mjs cz-chamber-gov-bill-reading",
-         "hint": "same sitting as print 300"
-        },
+        "p_blind": 0.7376,
+        "reason_blind": "Class: scheduled third readings of government bills with a stable coalition majority on a short, dedicated extraordinary sitting pass on the day roughly 85-90% of the time. Okamura convened the 39th sitting on 2 Dec at the coalition's request with four third readings, print 301 second (ČTK 2 Dec). The economic committee recommended the bill unchanged on 26 Nov; Juchelka asked for a fast vote because of the transposition deadline, and the controversial dependent-work definition sits in print 300, not 301 (ČTK 26 Nov). The second reading of print 300 took only 3.5 hours, and the coalition's amendment answered SPD's objection to the benefit cut (Seznam 27 Nov), so I see little sign of an all-day obstruction. If print 300 passes, the day is clearly moving. If it does not, that most likely means time was lost or the item was interrupted, which usually pushes later items too; rejection of 300 alone would leave 301 open, hence 0.35.",
         "sources": [
-         "https://m.echo24.cz/a/HGXAP/zpravy-domaci-snemovna-druhe-cteni-platformova-prace-juchelka",
-         "https://www.cmkos.cz/25483/rozhodne-se-o-svarcsystemu-3-cteni-ceka-poslaneckou-snemovnu-uz-9-prosince/",
-         "https://www.ceskenoviny.cz/zpravy/ke-schvalovani-snizeni-podpor-v-nezamestnanosti-se-poslanci-sejdou-pristi-stredu/2909935"
+         "https://www.ceskenoviny.cz/zpravy/2909935",
+         "https://www.ceskenoviny.cz/zpravy/zakon-o-platformove-praci-se-ve-snemovne-priblizil-ke-schvaleni/2905716",
+         "https://www.seznamzpravy.cz/clanek/321648",
+         "https://www.echo24.cz/a/HwU5c/zpravy-domov-snemovna-podporila-snizeni-podpor-v-nezamestnanosti",
+         "https://www.ceskenoviny.cz/zpravy/2907416",
+         "https://www.podnikatel.cz/zakony/zakon-o-jednacim-radu-poslanecke-snemovny/uplne/"
         ],
-        "at": "2026-12-07T19:22:54+01:00",
+        "at": "2026-12-07T21:20:20+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals",
          "reference-data"
         ],
-        "p_if": 0.8,
-        "p_if_not": 0.05,
-        "reason": "Changed from 0.93 / 0.35 blind. The dossier shows print 301 is second on the agenda, and an extraordinary sitting's order cannot be changed by motion, so if 300 is not passed the day has almost surely stalled before 301 (p_if_not cut to 0.05). If 300 passes, 301 is less contested (committees backed the government text) and on 2 and 4 Dec the second-listed bill was also passed; the risk is the 19:00 limit (or 14:00 under the older wording) and the 17:00 resumption of the 38th sitting after a long vote on 300's forty amendments. Our earlier figures: one wrong-side claim in this running case, no change from it.",
-        "searches_group": 5,
-        "p": 0.515,
-        "p_blind": 0.7792
+        "p_if": 0.88,
+        "p_if_not": 0.08,
+        "p": 0.624,
+        "reason": "Class: once a government bill gets a final vote it passes 25 of 26 times this term. The real risk is timing: 6 of 10 readings in the desk's slip class did not happen on the planned day, and the first-listed bill got its final vote on 4 of 5 third-reading days this autumn. Things that help: the limit for Wednesday third readings is now 19:00 (Act 157/2026); recent days ran smoothly (2 Dec final vote at 12:18; 4 Dec three bills done by 14:12); print 301 is short and backed unchanged by the economic committee; and the government is under transposition pressure. If print 300 passes, 301 is next and only about 3-5 hours remain to be used before 19:00, so I lower p_if only slightly from my blind 0.92 for the 17:00 resumption of the 38th sitting and possible opposition recesses (Benda: the Chamber 'will not work normally'). I cut p_if_not sharply from 0.35 to 0.08: the dossier shows the order of an extraordinary sitting cannot be changed by motion (§ 54(7)), so if 300 stalls, 301 is almost certainly not reached; YES would need 300 rejected or its item interrupted. Our earlier figures in this case (one claim, 75%, wrong side) are a single case and do not move me beyond a small step towards caution. No market exists.",
+        "searches": 6,
+        "rounds": [
+         {
+          "p": 0.515,
+          "p_if": 0.8,
+          "p_if_not": 0.05,
+          "at": "2026-12-07T19:22:54+01:00",
+          "inputs": [
+           "own-research",
+           "dossier",
+           "signals",
+           "reference-data"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-07T19:16:12+01:00",
+        "at_blind": "2026-12-07T21:17:56+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_if_blind": 0.75,
-        "p_if_not_blind": 0.02,
-        "reason_blind": "If print 300 passes, the sitting has an approved agenda and has got through the heaviest item, and print 301 follows directly, is tied to it in substance, has under ten opposition amendments and the economic committee's backing; on autumn third-reading days the second-listed bill was voted on 2 of 3 days when the first one was (hint, n=3). I start from that hint and the wider held rate of 0.40 and move up for the conditioning, to about three in four. The adverse case is time: if print 300 finishes late in the afternoon the coalition may stop at 17:00 for the 38th sitting, or the 19:00 limit bites, and the opposition can repeat its speeches on the second item. If print 300 does not pass, the usual reason is that the sitting stalled before or on it, so print 301 is not reached; only an interruption of print 300 with the next item taken up would give a YES, which I put at 2%.",
-        "base_rate": {
-         "class": "cz-chamber-gov-bill-reading: reading takes place on the expected day",
-         "rate": 0.4,
-         "n": 10,
-         "source": "node scripts/refdata/slip.mjs cz-chamber-gov-bill-reading",
-         "hint": "second-listed bill voted on 2 of 3 autumn days when the first was"
-        },
-        "at": "2026-12-07T19:26:57+01:00",
+        "p_if_blind": 0.74,
+        "p_if_not_blind": 0.03,
+        "p_blind": 0.5128,
+        "reason_blind": "Case against: slip class cz-chamber-gov-bill-reading 0.60 (6/10); both coalition-called extraordinary Wednesdays with third readings in May failed (n=2, old 14:00 limit); second-listed bills on this autumn's third-reading days were reached on 2 of 3 days; STAN and Piráti oppose the bill on substance and have about ten amendments plus priority-right speeches to spend. But the condition (print 300 with ~40 amendments already passed that day) removes most of that: it means the agenda was approved and obstruction was not total, the limit is now 19:00 (act 157/2026, in force 15 Sep), debate in third reading is narrow and cappable, and 301 is the tied companion with few amendments (25 Nov: ~30 votes in 23 minutes). Remaining risk is 300 finishing late in the afternoon, a move to the 38th sitting at 17:00, or opposition talk to 19:00 with a two-club veto on extension; once voted, passage is 14/14 on contested finals. If 300 does not pass, the fixed order (§ 54(7)) leaves only the case where 300 is rejected or returned to second reading early and 301 still goes ahead.",
+        "sources": [],
+        "at": "2026-12-07T21:20:50+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p_if": 0.75,
-        "p_if_not": 0.02,
-        "reason": "Unchanged from the blind figures: no market or outside pricing exists for this claim. If print 300 passes, the agenda is approved and the heaviest item is done, and print 301 follows directly with few amendments and committee backing; the remaining risk is the clock (17:00 resumption of the 38th sitting, 19:00 limit) and repeated opposition speeches. If print 300 does not pass, the sitting has stalled on or before it and this item is not reached. From our earlier figures: the one earlier claim in the case overstated a stall (75%, wrong), a single case that gives no reason to lower the conditional.",
-        "p": 0.458,
-        "p_blind": 0.458
+        "p_if": 0.74,
+        "p_if_not": 0.03,
+        "p": 0.5128,
+        "reason": "Case against: slip class cz-chamber-gov-bill-reading 0.60 (6/10); both coalition-called extraordinary Wednesdays with third readings in May failed (n=2, old 14:00 limit); second-listed bills on this autumn's third-reading days were reached on 2 of 3 days; STAN and Piráti oppose the bill on substance and have about ten amendments plus priority-right speeches to spend. But the condition (print 300 with ~40 amendments already passed that day) removes most of that: it means the agenda was approved and obstruction was not total, the limit is now 19:00 (act 157/2026, in force 15 Sep), debate in third reading is narrow and cappable, and 301 is the tied companion with few amendments (25 Nov: ~30 votes in 23 minutes). Remaining risk is 300 finishing late in the afternoon, a move to the 38th sitting at 17:00, or opposition talk to 19:00 with a two-club veto on extension; once voted, passage is 14/14 on contested finals. If 300 does not pass, the fixed order (§ 54(7)) leaves only the case where 300 is rejected or returned to second reading early and 301 still goes ahead. Signals: no market or bookmaker price; our earlier figures in this case are one miss (75% that the benefits bill would stall in first reading, 22 Oct, it did not), which I take only as a caution against overrating obstruction of this package, not enough (n=1) to move the figure.",
+        "rounds": [
+         {
+          "p": 0.458,
+          "p_if": 0.75,
+          "p_if_not": 0.02,
+          "at": "2026-12-07T19:26:57+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
-        "at": "2026-12-07T19:16:03+01:00",
+        "anchor": "No market (signals: 4 searches, only unrelated EURO 2028 contracts; no bookmaker). Anchor = timing model from roll-call data: once a final vote is held government bills pass 25/26 this term (0.962) and contested coalition votes 14/14; second-listed bills reached on the day 2 of 3 autumn days with a 14:00 limit (2 Dec yes, 4 Dec yes, 27 Nov no) -> ~0.85 conditional on the first item finishing.",
+        "sources": [
+         "data/dossiers/2026-12-10/cz-print301-passed-10.md",
+         "data/dossiers/2026-12-10/cz-print301-passed-10.signals.md",
+         "pipeline/reference-data/cz-chamber.json",
+         "https://www.ceskenoviny.cz/zpravy/zakon-o-platformove-praci-se-ve-snemovne-priblizil-ke-schvaleni/2905716"
+        ],
+        "at": "2026-12-07T21:18:15+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p_if": 0.72,
+        "p_if": 0.85,
         "p_if_not": 0.05,
-        "reason": "Anchor is the same slip model (0.40 held x 0.96 passed = 0.38 unconditional). If print 300 passes, the day has run well enough that the tied platform-work bill, with fewer and less contested amendments and committee backing, is likely reached before 17:00/19:00; I put that at 0.72, the main risk being that print 300's forty amendments eat the hours. If print 300 does not pass, the usual cause is that the day was blocked, and print 301 sits behind it, so 0.05 (only if 300 is interrupted, e.g. a repeat of second reading, and the Chamber moves on). From our earlier figure in this case (stall call wrong) I take not to over-weight obstruction once the coalition commits a day.",
-        "anchor": {
-         "kind": "model",
-         "value": 0.38,
-         "source": "slip.mjs cz-chamber-gov-bill-reading 0.60 slip x 0.96 pass-if-voted"
-        },
-        "base_rate": {
-         "class": "cz-chamber-gov-bill-reading (slip)",
-         "rate": 0.4,
-         "n": 10,
-         "source": "node scripts/refdata/slip.mjs cz-chamber-gov-bill-reading",
-         "hint": "second-listed bills: voted 2 Dec and 4 Dec, not 27 Nov"
-        },
-        "p": 0.4386
+        "p": 0.594,
+        "reason": "Conditional on print 300 passing on 9 Dec the agenda has been approved and the main obstacle is gone; print 301 is a short tied item (about ten opposition amendments, economic committee backed the government text), so with the Wednesday limit now 19:00 (Act 157/2026, in force 15 Sep) and the 38th sitting only resuming at 17:00 under coalition control, it should be voted within an hour of print 300; residual risk is a late finish of print 300 plus recesses/obstruction, or the coalition choosing to switch to the 38th at 17:00. If print 300 does not pass that day the fixed order of an extraordinary sitting (§ 54(7)) means 301 is almost never reached; small residual for print 300 being rejected/sent back while the sitting continues. Our earlier figure in this case (75%, wrong side, n=1) is too thin to move the number beyond keeping me off the extremes.",
+        "searches": 1,
+        "rounds": [
+         {
+          "p": 0.4386,
+          "p_if": 0.72,
+          "p_if_not": 0.05,
+          "at": "2026-12-07T19:16:03+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-07T19:16:01+01:00",
+        "at_blind": "2026-12-07T21:17:52+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_if_blind": 0.85,
-        "p_if_not_blind": 0.3,
-        "reason_blind": "Same extraordinary sitting; if print 300 passes the day's programme is moving, so 301 is very likely to be reached and passed (also lower controversy). If 300 fails or stalls because of obstruction or a coalition revolt, 301 might still be voted first or after, but the sitting is clearly in trouble, so about 30%.",
-        "base_rate": {
-         "class": "cz-chamber-gov-bill-reading",
-         "rate": 0.4,
-         "n": 10,
-         "source": "slip.mjs",
-         "hint": "conditional on the dedicated sitting"
-        },
+        "p_if_blind": 0.8,
+        "p_if_not_blind": 0.45,
+        "p_blind": 0.688,
+        "reason_blind": "Class cz-chamber-gov-bill-reading slips 60% (n=10), but this is a coalition-called extraordinary sitting (Okamura, 2 Dec) with a short agenda: prints 300, 301, 285 plus an NKU constitutional bill; ANO/SPD/Motorists hold a majority and the minister asked for speed so the Senate and president can act before year-end. Print 301 has a recommended-unchanged committee line and milder opposition than print 300, but the opposition can filibuster print 300 and eat the day. If 300 passes, 301 follows quickly; if 300 fails (time or coalition split) 301 is less likely to be reached, though a deliberately sequenced agenda can still reach it.",
         "sources": [
-         "https://www.ceskenoviny.cz/zpravy/2909935"
+         "https://www.ceskenoviny.cz/zpravy/ke-schvalovani-snizeni-podpor-v-nezamestnanosti-se-poslanci-sejdou-pristi-stredu/2909935",
+         "https://www.ceskenoviny.cz/zpravy/zakon-o-platformove-praci-snizi-ochranu-na-pracovnim-trhu-varuje-opozice/2905716",
+         "https://www.cmkos.cz/25483/rozhodne-se-o-svarcsystemu-3-cteni-ceka-poslaneckou-snemovnu-uz-9-prosince/"
         ],
-        "at": "2026-12-07T19:29:34+01:00",
+        "at": "2026-12-07T21:21:29+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "p_if": 0.85,
-        "p_if_not": 0.3,
-        "reason": "No change from blind: signals found no market, bookmaker or model for the Czech items. Our earlier figure in this story (cz-benefits-stalled at 75%, wrong side, n=1) is too small to move me but is a mild reminder not to be overconfident about delay or passage; Same extraordinary sitting; if print 300 passes the day's programme is moving, so 301 is very likely to be reached and passed (also lower controversy). If 300 fails or stalls because of obstruction or a coalition revolt, 301 might still be voted first or after, but the sitting is clearly in trouble, so about 30%.",
-        "searches_group": 4,
-        "p": 0.641,
-        "p_blind": 0.641
+        "p_if": 0.82,
+        "p_if_not": 0.45,
+        "p": 0.7016,
+        "reason": "Class cz-chamber-gov-bill-reading slips 60% (n=10), but this is a coalition-called extraordinary sitting (Okamura, 2 Dec) with a short agenda: prints 300, 301, 285 plus an NKU constitutional bill; ANO/SPD/Motorists hold a majority and the minister asked for speed so the Senate and president can act before year-end. Print 301 has a recommended-unchanged committee line and milder opposition than print 300, but the opposition can filibuster print 300 and eat the day. If 300 passes, 301 follows quickly; if 300 fails (time or coalition split) 301 is less likely to be reached, though a deliberately sequenced agenda can still reach it. Signals: no market or bookmaker. Our earlier figures in this case: 75% that the benefits bill stalled came out wrong (0 of 1), a small push toward the coalition getting its bills through.",
+        "searches": 4,
+        "rounds": [
+         {
+          "p": 0.641,
+          "p_if": 0.85,
+          "p_if_not": 0.3,
+          "at": "2026-12-07T19:29:34+01:00",
+          "inputs": [
+           "own-research",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         }
+        ]
        }
       ],
       "missing": [],
@@ -1884,15 +1943,15 @@
         "n": 4
        }
       },
-      "combined": 0.5443,
+      "combined": 0.5938,
       "combination": {
        "method": "depends",
        "note": "main figure (0.68) × p_if + (1 − main) × p_if_not; p_if and p_if_not are the geometric means of the five forecasters' odds; each agent's p is the same formula with that agent's own figures",
-       "p_if": 0.7724,
-       "p_if_not": 0.0595
+       "p_if": 0.8327,
+       "p_if_not": 0.086
       },
       "calibrated": null,
-      "spread": 0.202,
+      "spread": 0.1888,
       "research": {
        "at": "2026-12-07T19:35:31+01:00",
        "question": "Can print 301 be voted if print 300 is not passed (is the order fixed with 301 directly behind 300), and if print 300 passes, how much of the day is left for the second item?",
@@ -1971,6 +2030,51 @@
          "trace": "data/dossiers/2026-12-10/cz-print301-passed-10.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-07T21:26:20+01:00",
+       "providers": [
+        "openai",
+        "xai",
+        "google"
+       ],
+       "facts_listed": 16,
+       "facts_confirmed": 3,
+       "added": [
+        "https://www.teamed.global/eu-platform-work/czechia",
+        "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-snemovna-zrejme-zmirni-navrhovane-snizeni-podpor-v-nezamestnanosti-321648",
+        "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-snemovna-zrejme-zmirni-navrhovane-snizeni-podpor-v-nezamestnanosti-321648"
+       ],
+       "reforecast": true,
+       "before": 0.5443,
+       "after": 0.5938,
+       "material": [
+        "Both coalition and opposition deputies tabled amendments to strike the disputed new definition of dependent work from print 300, which precedes print 301 on Wednesday."
+       ],
+       "already_in_dossier": 14,
+       "dropped": [
+        {
+         "fact": "37th sitting agenda lists print 301 third reading as item 147",
+         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPwATsUbDgnV24TYgzrb2NOJ2-0jxxyBVl3aFhFtY3IVswW624O3wTsvImDGKGF_Fhk9TmfyCEGYlWO3gUGq8qvavSmEyxGzmEbl4LtYCu_LKDLpy9qHIEO0HS15adrq2aj04V3Wqrlw==",
+         "why": "Redirect unreachable (connection reset), psp.cz unreachable; the dossier's snapshot gives items 155/156 instead; not confirmed and immaterial anyway"
+        },
+        {
+         "fact": "Resolution No. 365 of 27 Nov concluded second reading of print 300 (resolution number)",
+         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUTruPHz2R7HQxgTOLb5cDLIrt9uvIZRlIehaVs_xrEhhIHwUL7-_yar18t9ztJbKLJwWbUquL6l-kenqn2UdxKsM8HAiu-W0C7Pz4tR-u_EIWuot5vw==",
+         "why": "Redirect leads to fulltext.psp.cz/usneseni which returned an empty page; resolution numbers unconfirmed (the 27 Nov end of the second reading is confirmed via Seznam Zprávy, above)"
+        },
+        {
+         "fact": "(openai reasoning) Refinery-tax bill passed 27 Nov despite 11 proposed agenda changes",
+         "url": "https://ct24.ceskatelevize.cz/tema/poslanecka-snemovna-218",
+         "why": "Topic page shows only the headline; the count of 11 agenda changes not on the page read; the passage itself is already in the dossier (print 311)"
+        },
+        {
+         "fact": "(google reasoning) Third readings restricted to 09:00-14:00 on Wednesdays",
+         "url": "",
+         "why": "Model statement without a source; the dossier already covers both wordings of § 95a"
+        }
+       ],
+       "checked_by": "claude-opus-5-5"
       }
      }
     },
@@ -2000,8 +2104,8 @@
      "signals": "data/dossiers/2026-12-10/cz-print285-passed-10.signals.md",
      "depends": {
       "on": "cz-print300-passed-10",
-      "p_if": 0.6174,
-      "p_if_not": 0.034
+      "p_if": 0.5964,
+      "p_if_not": 0.0643
      },
      "probability": 0.43,
      "forecast": {
@@ -2009,34 +2113,71 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-07T19:15:27+01:00",
+        "at_blind": "2026-12-07T21:17:52+01:00",
         "inputs_blind": [
          "dossier",
+         "union-of-facts",
          "reference-data"
         ],
-        "p_if_blind": 0.45,
-        "p_if_not_blind": 0.02,
-        "reason_blind": "Same slip class (0.40 held, n=10), and the item is third of four behind prints 300 and 301; it was already listed last on 4 Dec and not reached. If print 300 passes, the sitting is moving, but two final-vote sequences must still finish before the 17:00 resumption of the 38th sitting or the 19:00 limit, and the second reading of this print took four days of general debate; recent days voted the 3rd-listed bill once (4 Dec) out of three, so p_if 0.45. If print 300 fails, item 3 is very unlikely to be reached because the order of an extraordinary sitting cannot be changed: p_if_not 0.02. Once voted, passage is near certain (25 of 26).",
+        "p_if_blind": 0.5,
+        "p_if_not_blind": 0.05,
+        "p_blind": 0.356,
+        "reason_blind": "Wider class 20/89 (0.225) for government third readings listed and dealt with at a meeting; slip class cz-chamber-gov-bill-reading holds 4/10. Third of four items with 46 amendments (largest block of the day) behind print 300 (~40 amendments) and 301; it already failed to be reached on 27 Nov (12th item) and 4 Dec (9th item). Hint (n=5 autumn days): items fourth or later were never reached, items 2-3 reached on 4 Dec only. Conditional on 300 passing, a rough timeline (agenda 10:00-11:30, 300 done ~13:00-14:30, 301 ~45 min, 285 voting 1.5-2 h) lands around 16:00-18:00: within the new 19:00 Wednesday limit but straddling the 17:00 resumption of the 38th sitting, which the coalition chair could defer; coalition has the votes (108 seats, 14/14 contested finals) and treats the bill as a 1 Jan 2027 priority. Roughly even. p_if_not near zero for the same §54(7) reasons as print 301, with a small residue for 300 being set aside.",
         "base_rate": {
-         "class": "cz-chamber-gov-bill-reading: expected government-bill reading takes place on the day",
-         "rate": 0.4,
-         "n": 10,
-         "source": "node scripts/refdata/slip.mjs cz-chamber-gov-bill-reading (slip 0.600); pipeline/reference-data/cz-chamber.json",
-         "hint": "earlier listed date for this print (4 Dec, 9th item) not reached, n=1; 3rd-listed bill voted on 1 of 3 recent days with three or more items"
+         "class": "cz government bill third reading listed and dealt with at the meeting (current term)",
+         "rate": 0.225,
+         "n": 89,
+         "hint": {
+          "class": "autumn third-reading days: bills listed third or later reached that day",
+          "rate": 0.14,
+          "n": 7
+         }
         },
-        "at": "2026-12-07T19:39:43+01:00",
+        "sources": [
+         "data/dossiers/2026-12-10/cz-print285-passed-10.md",
+         "data/dossiers/2026-12-10/cz-print285-passed-10.union.md",
+         "pipeline/reference-data/cz-chamber.json",
+         "node scripts/refdata/slip.mjs cz-chamber-gov-bill-reading",
+         "data/dossiers/2026-12-10/cz-print285-passed-10.union.md (updated)"
+        ],
+        "at": "2026-12-07T21:23:02+01:00",
         "inputs": [
          "dossier",
+         "union-of-facts",
          "reference-data",
-         "signals",
-         "union-of-facts"
+         "signals"
         ],
         "p_if": 0.52,
-        "p_if_not": 0.02,
-        "reason": "Final was p_if 0.45, p_if_not 0.02. Two facts moved p_if up a little: the 19:00 Wednesday limit is confirmed in force since 15 Sep (act 157/2026 Sb., ČTK 27 Aug), which removes the old 14:00 risk that drove the May precedent; and the dispute is expected on print 47 and the unions' campaign targets prints 300 and 301, not 285, whose slot vote on 1 Dec was 138-0. Recent timings (about thirty amendment votes in 23 minutes; bills passed within roughly 20-40 minutes once reached) suggest that if print 300 passes by early afternoon, 301 and 285 can follow before 17:00. Holding it back: the 38th sitting is set to resume at 17:00, the 19:00 limit has never been tested, the opposition can still spend time on recesses, and 285 was not reached on 4 Dec. p_if_not unchanged: the order of an extraordinary sitting cannot be changed, so a stalled print 300 almost always blocks item 3.",
-        "p": 0.32,
-        "p_blind": 0.278,
+        "p_if_not": 0.05,
+        "p": 0.3696,
+        "reason": "Wider class 20/89 (0.225) for government third readings listed and dealt with at a meeting; slip class cz-chamber-gov-bill-reading holds 4/10. Third of four items with 46 amendments (largest block of the day) behind print 300 (~40 amendments) and 301; it already failed to be reached on 27 Nov (12th item) and 4 Dec (9th item). Hint (n=5 autumn days): items fourth or later were never reached, items 2-3 reached on 4 Dec only. Conditional on 300 passing, a rough timeline (agenda 10:00-11:30, 300 done ~13:00-14:30, 301 ~45 min, 285 voting 1.5-2 h) lands around 16:00-18:00: within the new 19:00 Wednesday limit but straddling the 17:00 resumption of the 38th sitting, which the coalition chair could defer; coalition has the votes (108 seats, 14/14 contested finals) and treats the bill as a 1 Jan 2027 priority. Roughly even. p_if_not near zero for the same §54(7) reasons as print 301, with a small residue for 300 being set aside. Signals: no market or bookmaker price; our earlier figures in this case (one claim, 75% that the benefits bill would stall at first reading, wrong) show we once underrated the coalition pushing this package through, but n=1 justifies only a token nudge up. Round 2 (union of facts): nothing new to me — I had already read the union file and the appended facts in step 1 (19:00 Wednesday limit under Act 157/2026, Okamura expecting the dispute on item 4 rather than 285, 46 amendments, not reached on 27 Nov and 4 Dec, 1 Jan 2027 priority); figures unchanged.",
         "rounds": [
+         {
+          "p": 0.3696,
+          "p_if": 0.52,
+          "p_if_not": 0.05,
+          "at": "2026-12-07T21:19:28+01:00",
+          "inputs": [
+           "dossier",
+           "union-of-facts",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening check: rerun after the vendors' confirmed facts (before the union of facts); Wider class 20/89 (0.225) for government third readings listed and dealt with at a meeting; slip class cz-chamber-gov-bill-reading holds 4/10. Third of four items with 46 amendments (largest block of the day) behind print 300 (~40 amendments) and 301; it already failed to be reached on 27 Nov (12th item) and 4 Dec (9th item). Hint (n=5 autumn days): items fourth or later were never reached, items "
+         },
+         {
+          "p": 0.32,
+          "p_if": 0.52,
+          "p_if_not": 0.02,
+          "at": "2026-12-07T19:39:43+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals",
+           "union-of-facts"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         },
          {
           "p": 0.278,
           "p_if": 0.45,
@@ -2054,40 +2195,62 @@
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-07T19:17:50+01:00",
+        "at_blind": "2026-12-07T21:18:10+01:00",
         "inputs_blind": [
-         "own-research",
-         "reference-data"
+         "own-research"
         ],
-        "p_if_blind": 0.85,
+        "p_if_blind": 0.88,
         "p_if_not_blind": 0.3,
-        "reason_blind": "Print 285 (supplementary pension savings) is on the same one-day extraordinary sitting and named second by ČTK; it is not a major opposition target. Conditional on 300 passing the sitting is functioning, but 285 may sit later in the order or after the contentious NKÚ item, so some risk of running out of day. If 300 does not pass, the day most likely stalled, and 285 passes only if taken earlier.",
-        "base_rate": {
-         "class": "cz-chamber-gov-bill-reading (slip)",
-         "rate": 0.4,
-         "n": 10,
-         "source": "node scripts/refdata/slip.mjs cz-chamber-gov-bill-reading",
-         "hint": "same sitting as print 300"
-        },
+        "p_blind": 0.6944,
+        "reason_blind": "Same class as print 301 (about 85-90% for a scheduled coalition third reading on a dedicated sitting). Print 285 (supplementary pension savings: more support for young savers, lower fees, transformed funds wound down over ten years) is third on the agenda, after 300 and 301 (ČTK 2 Dec), so it carries a little more risk of running out of time or of an interruption than 301. I found no reports of opposition obstruction on it. Conditioning on print 300 works as for 301: if 300 passes, the agenda is flowing; if not, delay probably also hits the later items.",
         "sources": [
-         "https://www.ceskenoviny.cz/zpravy/ke-schvalovani-snizeni-podpor-v-nezamestnanosti-se-poslanci-sejdou-pristi-stredu/2909935",
-         "https://denikn.cz/minuta/2277189"
+         "https://www.ceskenoviny.cz/zpravy/2909935",
+         "https://www.seznamzpravy.cz/clanek/321648",
+         "https://poslusnehlasim.cz/zakony/penzijko-reforma/",
+         "https://www.ceskenoviny.cz/zpravy/2866731"
         ],
-        "at": "2026-12-07T19:40:13+01:00",
+        "at": "2026-12-07T21:23:11+01:00",
         "inputs": [
          "own-research",
          "dossier",
+         "union-of-facts",
          "signals",
-         "reference-data",
-         "union-of-facts"
+         "reference-data"
         ],
-        "p_if": 0.7,
-        "p_if_not": 0.03,
-        "reason": "p_if up from 0.62; p_if_not about unchanged (0.05 to 0.03). Facts that moved me: amending act 157/2026 confirms Wednesday third readings now run to 19:00 (not 14:00), and recent roll calls show bills with about thirty amendments voted in 20-25 minutes, so once print 300 has passed there is usually time for 301 and 285 before 17:00, and more before 19:00. The Speaker expects the dispute on print 47, not 285, and 285's slot vote on 1 Dec was 138-0. Remaining risk if 300 passes: a long, obstructed 300 debate that ends late, the coalition switching to the 38th sitting at 17:00, and the opposition veto on going past 19:00. If 300 is not passed, the fixed order means 285 is almost surely not reached.",
-        "searches_group": 5,
-        "p": 0.4454,
-        "p_blind": 0.707,
+        "p_if": 0.66,
+        "p_if_not": 0.06,
+        "p": 0.468,
+        "reason": "Unchanged from my final round: the union file's closing section repeats facts I had already used. These are: not reached on 27 Nov or 4 Dec; 46 amendments to vote in third reading; a government priority for 1 Jan 2027; the dependent-work clause dropped from print 300; the Wednesday limit at 19:00 with a conditional extension to 21:00. Passage is near-certain once a final vote is held (25/26 this term); the question is whether this third item is reached. Even if print 300 passes, print 301 and then print 285's 46 amendments have to fit before the 17:00 resumption of the 38th sitting and the 19:00 cap (the extension can be vetoed by two clubs), so the timing is feasible but tight. The agenda order of an extraordinary sitting cannot be changed (§ 54(7)), so if print 300 does not pass, 285 is very unlikely to be reached. Our earlier figures in this case (one claim, 75%, wrong side) suggest only modest caution.",
+        "searches": 6,
         "rounds": [
+         {
+          "p": 0.468,
+          "p_if": 0.66,
+          "p_if_not": 0.06,
+          "at": "2026-12-07T21:20:20+01:00",
+          "inputs": [
+           "own-research",
+           "dossier",
+           "union-of-facts",
+           "signals",
+           "reference-data"
+          ],
+          "reason": "evening check: rerun after the vendors' confirmed facts (before the union of facts); Same class as print 301: passage is near-certain once a final vote is held (25/26 this term); the question is whether the item is reached. Print 285 is third, after print 300 (about 40 amendments) and print 301, and has 46 amendments of its own to vote. It was not reached on 27 Nov (12th item) or 4 Dec (9th item). Rough timeline if print 300 passes: agenda approved around 10:00-11:30, print 300 do"
+         },
+         {
+          "p": 0.4454,
+          "p_if": 0.7,
+          "p_if_not": 0.03,
+          "at": "2026-12-07T19:40:13+01:00",
+          "inputs": [
+           "own-research",
+           "dossier",
+           "signals",
+           "reference-data",
+           "union-of-facts"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         },
          {
           "p": 0.3958,
           "p_if": 0.62,
@@ -2106,34 +2269,57 @@
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-07T19:16:12+01:00",
+        "at_blind": "2026-12-07T21:17:56+01:00",
         "inputs_blind": [
          "dossier",
+         "union-of-facts",
          "reference-data"
         ],
-        "p_if_blind": 0.47,
+        "p_if_blind": 0.38,
         "p_if_not_blind": 0.02,
-        "reason_blind": "Third item of four: it needs both earlier bills finished with time to spare. From the wide held rate of 0.40 (n=10) I move up for the condition that print 300 has passed, but less than for print 301: on 4 Dec this print was the last listed item and was not reached, its second-reading general debate ran over four days, and on autumn third-reading days the third-listed bill was voted once (4 Dec) in three (hint). The opposition did not vote against its slot on 1 Dec (138-0), so the substance is less disputed than print 300, and a final vote once held passes almost surely. The adverse case is the clock: the 17:00 resumption of the 38th sitting and the 19:00 limit, with a two-club veto on any extension. If print 300 does not pass, this item is almost certainly not reached (2%).",
-        "base_rate": {
-         "class": "cz-chamber-gov-bill-reading: reading takes place on the expected day",
-         "rate": 0.4,
-         "n": 10,
-         "source": "node scripts/refdata/slip.mjs cz-chamber-gov-bill-reading",
-         "hint": "listed for 4 Dec as ninth item and not reached (n=1)"
-        },
-        "at": "2026-12-07T19:40:42+01:00",
+        "p_blind": 0.2648,
+        "reason_blind": "Case against: slip class 0.60 (6/10) and this print's own record is 0 of 2 (fixed for 27 Nov and 4 Dec, not reached either time); it is third, behind 300 (~40 amendments) and 301, carries 46 amendments with a promised minister's position on each group, and its second-reading general debate ran four days. Plausible clock: agenda approved about 10:45-11:15 (13 Nov, 3 Dec), 300 done 13:30-15:00, 301 by 15:00-16:30, which leaves 285 colliding with the 17:00 resumption of the 38th sitting and the 19:00 limit, beyond which two of five opposition clubs can block. For: the coalition called the sitting for exactly these bills, wants effect on 1 Jan 2027, controls which sitting runs after 17:00, the opposition did not oppose the slot (138-0) and the Speaker expects the fight on item 4. Given 300 passes I put 301 passing at about 0.74 and 285 following it the same day at about one in two. If 300 does not pass, 285 is practically out of reach.",
+        "sources": [
+         "data/dossiers/2026-12-10/cz-print285-passed-10.union.md"
+        ],
+        "at": "2026-12-07T21:23:26+01:00",
         "inputs": [
          "dossier",
+         "union-of-facts",
          "reference-data",
-         "signals",
-         "union-of-facts"
+         "signals"
         ],
-        "p_if": 0.55,
+        "p_if": 0.38,
         "p_if_not": 0.02,
-        "reason": "Final step p_if 0.47, now 0.55; p_if_not unchanged at 0.02. Three facts moved me up: the 19:00 Wednesday limit is confirmed in force since 15 Sep (act 157/2026), which I had treated as uncertain; roll-call times show the voting itself is short once debate ends (about thirty votes in 23 minutes on 25 Nov, about 20 minutes each on 2 and 4 Dec), so two further bills fit into an afternoon; and the Speaker expects the dispute on the fourth item, the unions campaign against prints 300 and 301 only, and the opposition did not oppose this print's slot (138-0). What keeps it near even: the 19:00 limit has never yet been used on a Wednesday, the coalition itself set the 38th sitting to resume at 17:00 and nothing says it will run past that, an extension after 19:00 can be blocked by two clubs, the print's second-reading debate ran four days, and on 27 Nov and 4 Dec the later listed bills were not reached. If print 300 does not pass, the sitting has stalled before this item and the order cannot be changed by motion.",
-        "p": 0.338,
-        "p_blind": 0.29,
+        "p": 0.2648,
+        "reason": "Nothing changed: every fact in the updated union (not reached on 27 Nov and 4 Dec, 46 amendments with the minister's promised position on each group, 1 Jan 2027 target, the government's retreat on dependent work in print 300, the 19:00 Wednesday limit in force since 15 Sep) was already in the dossier I used for the blind and final figures. Slip class cz-chamber-gov-bill-reading 0.60 (6/10); the print's own record is 0 of 2 listed days. Given 300 passes, the agenda was approved (about 10:45-11:15 on 13 Nov and 3 Dec) and obstruction was limited, so 301 follows at about 0.74; 285 then starts around 15:00-16:30 with 46 amendments and a debate that ran four days in second reading, against the 17:00 resumption of the 38th sitting and a 19:00 limit that two of five opposition clubs can hold. For: the sitting was called for these bills, the coalition decides which sitting runs after 17:00, the opposition did not oppose the slot (138-0) and the retreat on print 300 should shorten the first item. That leaves about one in two for 285 after 301, hence 0.38; if 300 does not pass the fixed order (§ 54(7)) puts 285 practically out of reach.",
         "rounds": [
+         {
+          "p": 0.2648,
+          "p_if": 0.38,
+          "p_if_not": 0.02,
+          "at": "2026-12-07T21:20:50+01:00",
+          "inputs": [
+           "dossier",
+           "union-of-facts",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening check: rerun after the vendors' confirmed facts (before the union of facts); Case against: slip class 0.60 (6/10) and this print's own record is 0 of 2 (fixed for 27 Nov and 4 Dec, not reached either time); it is third, behind 300 (~40 amendments) and 301, carries 46 amendments with a promised minister's position on each group, and its second-reading general debate ran four days. Plausible clock: agenda approved about 10:45-11:15 (13 Nov, 3 Dec), 300 done 13:30-15:00, 301 "
+         },
+         {
+          "p": 0.338,
+          "p_if": 0.55,
+          "p_if_not": 0.02,
+          "at": "2026-12-07T19:40:42+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals",
+           "union-of-facts"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         },
          {
           "p": 0.29,
           "p_if": 0.47,
@@ -2151,30 +2337,52 @@
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
-        "at": "2026-12-07T19:41:04+01:00",
+        "anchor": "No market or bookmaker. Anchor = timing model from autumn roll-call times (agenda approved ~10:45-11:15; ~40-amendment bills voted in 20-60 min), ~0.70 for the third item being reached and passed by the 19:00 limit given print 300 passes.",
+        "sources": [
+         "data/dossiers/2026-12-10/cz-print285-passed-10.md",
+         "data/dossiers/2026-12-10/cz-print285-passed-10.union.md",
+         "data/dossiers/2026-12-10/cz-print285-passed-10.signals.md",
+         "pipeline/reference-data/cz-chamber.json"
+        ],
+        "at": "2026-12-07T21:23:41+01:00",
         "inputs": [
          "dossier",
+         "union-of-facts",
          "reference-data",
-         "signals",
-         "union-of-facts"
+         "signals"
         ],
-        "p_if": 0.5,
-        "p_if_not": 0.03,
-        "reason": "Anchor unchanged: slip model for cz-chamber-gov-bill-reading (0.60 slip x 0.96 pass-if-voted). The fact that moved me is the confirmation that act 157/2026 put the Wednesday limit for third readings at 19:00 from 15 Sep, so the day is not cut at 14:00 as on 6 May; recent roll calls show a bill with about thirty amendments voted in roughly 25 minutes and extraordinary-sitting agendas approved by 10:45-11:12, so if print 300 passes, prints 301 and 285 can plausibly be reached in the afternoon. Holding it near even: the 38th sitting resumes at 17:00 by the Chamber's own vote, the 19:00 limit is untested, print 285 had a four-day general debate and was not reached on 4 Dec, and a new coalition-opposition dispute (Lidice director) broke on 7 Dec. If print 300 does not pass the day is effectively lost, so p_if_not stays 0.03. p_if raised from 0.45 to 0.50.",
-        "anchor": {
-         "kind": "model",
-         "value": 0.38,
-         "source": "slip.mjs cz-chamber-gov-bill-reading 0.60 slip x 0.96 pass-if-voted"
-        },
-        "base_rate": {
-         "class": "cz-chamber-gov-bill-reading (slip)",
-         "rate": 0.4,
-         "n": 10,
-         "source": "node scripts/refdata/slip.mjs cz-chamber-gov-bill-reading",
-         "hint": "bills listed fourth or later on 4 Dec not reached; 27 Nov second-and-later not reached"
-        },
-        "p": 0.3026,
+        "p_if": 0.68,
+        "p_if_not": 0.04,
+        "p": 0.4752,
+        "reason": "Unchanged: the union adds nothing I had not already used. I had read the dossier's evening section: 46 amendments, slot fixed and not reached on 27 Nov, priority for 1 Jan 2027, the dependent-work clause withdrawn from print 300, and the 19:00 Wednesday limit. The new 'dispute outside the agenda' (Lidice dismissal) is not linked to Wednesday. If print 300 passes, the agenda has been approved and the contested item is gone. Print 301 is short, and print 285 has no strong opposition (slots 138-0 and 143-18), so with the 19:00 limit it should be reached by mid-afternoon. The risks are the 46-amendment vote, recesses and priority-right speeches, and the coalition switching to the 38th sitting at 17:00. Both times it was listed late on a 14:00-limit day it was not reached. If print 300 fails that day, the fixed order (§ 54(7)) makes reaching 285 very unlikely. Our one earlier figure (75%, wrong) keeps me shading the timing model slightly down.",
+        "searches": 1,
         "rounds": [
+         {
+          "p": 0.4752,
+          "p_if": 0.68,
+          "p_if_not": 0.04,
+          "at": "2026-12-07T21:18:15+01:00",
+          "inputs": [
+           "dossier",
+           "union-of-facts",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening check: rerun after the vendors' confirmed facts (before the union of facts); Given print 300 passes, two items remain before print 285: the short print 301 and then 285 itself with 46 amendments that Schillerová promised to group, so voting may take 45-90 minutes; the 19:00 Wednesday limit (untested so far) leaves room, but the coalition's own 17:00 resumption of the 38th sitting and possible opposition recesses/priority speeches cut into it, and the bill was not reached o"
+         },
+         {
+          "p": 0.3026,
+          "p_if": 0.5,
+          "p_if_not": 0.03,
+          "at": "2026-12-07T19:41:04+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals",
+           "union-of-facts"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         },
          {
           "p": 0.2736,
           "p_if": 0.45,
@@ -2192,38 +2400,56 @@
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-07T19:16:01+01:00",
+        "at_blind": "2026-12-07T21:17:52+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_if_blind": 0.85,
+        "p_if_blind": 0.68,
         "p_if_not_blind": 0.3,
-        "reason_blind": "Same logic as print 301: pension savings amendment on the same coalition-called sitting, less contested than the Labour Code. Conditional on 300 passing, the day's agenda is done in order with high probability; conditional on 300 failing, partial progress is possible if 285 comes first.",
-        "base_rate": {
-         "class": "cz-chamber-gov-bill-reading",
-         "rate": 0.4,
-         "n": 10,
-         "source": "slip.mjs",
-         "hint": "conditional on the dedicated sitting"
-        },
+        "p_blind": 0.5584,
+        "reason_blind": "Same sitting; print 285 comes third after 300 and 301, so it is the most exposed to running out of time or to a filibuster (class slip 60%, n=10). If 300 passes, the day is moving and 285 is likely reached; if 300 does not pass, time was likely consumed or the coalition is split, so 285 is unlikely. Coalition majority makes the bill itself safe if the vote is taken; main risk is timing.",
         "sources": [
-         "https://www.ceskenoviny.cz/zpravy/2909935"
+         "https://www.ceskenoviny.cz/zpravy/ke-schvalovani-snizeni-podpor-v-nezamestnanosti-se-poslanci-sejdou-pristi-stredu/2909935",
+         "https://www.ceskenoviny.cz/zpravy/2866731"
         ],
-        "at": "2026-12-07T19:41:25+01:00",
+        "at": "2026-12-07T21:23:51+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals",
          "union-of-facts"
         ],
-        "p_if": 0.78,
-        "p_if_not": 0.12,
-        "reason": "Moved from 0.85 / 0.30 to 0.78 / 0.12. The fixed order of an extraordinary sitting (300, 301, 285, 47; no change possible under section 54(7)) means 285 is reached only after 300 and 301 are finished, so a failure of 300 caused by delay almost always means 285 is not reached either; only an outright rejection of 300 would let the sitting move on. Agenda approval at recent extraordinary sittings ended at 10:45 to 11:12, the Wednesday limit is now 19:00, and 300's second reading ran 3.5 hours, so if 300 passes by early afternoon 285 should be reached before 19:00, but opposition can veto votes after 19:00 and could drag the debates out.",
-        "searches_group": 4,
-        "p": 0.5292,
-        "p_blind": 0.641,
+        "p_if": 0.72,
+        "p_if_not": 0.35,
+        "p": 0.6016,
+        "reason": "Union facts: the Wednesday third-reading window now runs to 19:00 (act 157/2026), not 14:00, agenda approval at coalition-called sittings took about 2 hours, so roughly 8 hours remain for three registered speakers per item, and the order cannot be changed by motion (para 54(7)). The risks are an opposition filibuster on prints 300 and 301 (print 300's second reading ran past midnight), the 46 amendments to print 285 to be grouped by the minister, and 285 having already been listed on 27 Nov and 4 Dec without being reached; against that, it is a government priority for 1 Jan 2027, the coalition has a majority, and passing 300 means the day is moving. Slightly higher than blind because of the 19:00 limit; if 300 does not pass, either time ran out (285 unreached) or it was voted down quickly (285 still reached), so p_if_not stays low-middling. Earlier figures in this case: the one miss at 75% for a stall, a mild lean to the coalition delivering.",
         "rounds": [
+         {
+          "p": 0.572,
+          "p_if": 0.7,
+          "p_if_not": 0.3,
+          "at": "2026-12-07T21:21:29+01:00",
+          "inputs": [
+           "own-research",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening check: rerun after the vendors' confirmed facts (before the union of facts); Same sitting; print 285 comes third after 300 and 301, so it is the most exposed to running out of time or to a filibuster (class slip 60%, n=10). If 300 passes, the day is moving and 285 is likely reached; if 300 does not pass, time was likely consumed or the coalition is split, so 285 is unlikely. Coalition majority makes the bill itself safe if the vote is taken; main risk is timing. Signals: n"
+         },
+         {
+          "p": 0.5292,
+          "p_if": 0.78,
+          "p_if_not": 0.12,
+          "at": "2026-12-07T19:41:25+01:00",
+          "inputs": [
+           "own-research",
+           "reference-data",
+           "signals",
+           "union-of-facts"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         },
          {
           "p": 0.641,
           "p_if": 0.85,
@@ -2241,8 +2467,8 @@
       ],
       "missing": [],
       "disagreement": {
-       "cause": "inputs",
-       "note": "Round one spanned 37 points on the implied figure (chance if print 300 passes: 0.45, 0.62, 0.47, 0.45, 0.85): The outsider, working without the dossier, did not know that print 285 is third in an order that cannot be changed and assumed the agenda would run through, or that 285 might come first; the four with the dossier agree on the facts and differ only moderately on how the clock will run, which is a genuine remainder. All five were given the union of facts without figures (data/dossiers/2026-12-10/cz-print285-passed-10.union.md) and forecast once more; the spread after it is 23 points."
+       "cause": "genuine",
+       "note": "Evening check (7 Dec, after the vendors' confirmed facts): the five implied figures spanned 31 points; the outsider, without the dossier, put the chance if print 300 fails at 0.30 against 0.02-0.06 for the others. All five were given the updated union of facts (data/dossiers/2026-12-10/cz-print285-passed-10.union.md, now ending with tonight's confirmed facts) and forecast once more; the four with the dossier had already used every fact in it and kept their figures, the outsider kept its reading. Same facts, different judgement on whether print 285 can be voted if print 300 is not and on how the clock runs: the spread (34 points) is kept and the evidence is mixed. Evening desk: Round one spanned 37 points on the implied figure (chance if print 300 passes: 0.45, 0.62, 0.47, 0.45, 0.85): The outsider, working without the dossier, did not know that print 285 is third in an order that cannot be changed and assumed the agenda would run through, or that 285 might come first; the four with the dossier agree on the facts and differ only moderately on how the clock will run, which is a genuine remainder. All five were given the union of facts without figures (data/dossiers/2026-12-10/cz-print285-passed-10.union.md) and forecast once more; the spread after it is 23 points."
       },
       "base_rate": {
        "class": "Government-bill reading in the Chamber expected on a given day takes place that day (desk record, slip class cz-chamber-gov-bill-reading)",
@@ -2255,15 +2481,15 @@
         "n": 9
        }
       },
-      "combined": 0.4307,
+      "combined": 0.4261,
       "combination": {
        "method": "depends",
        "note": "main figure (0.68) × p_if + (1 − main) × p_if_not; p_if and p_if_not are the geometric means of the five forecasters' odds; each agent's p is the same formula with that agent's own figures",
-       "p_if": 0.6174,
-       "p_if_not": 0.034
+       "p_if": 0.5964,
+       "p_if_not": 0.0643
       },
       "calibrated": null,
-      "spread": 0.227,
+      "spread": 0.3368,
       "research": {
        "at": "2026-12-07T19:35:31+01:00",
        "question": "Where does print 285 stand in the fixed order of the 39th sitting, and is there time for a third final-vote sequence before the sitting stops (17:00 resumption of the 38th sitting, 19:00 limit)?",
@@ -2342,6 +2568,51 @@
          "trace": "data/dossiers/2026-12-10/cz-print285-passed-10.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-07T21:26:20+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 15,
+       "facts_confirmed": 5,
+       "added": [
+        "https://poslusnehlasim.cz/zakony/penzijko-reforma/",
+        "https://poslusnehlasim.cz/zakony/penzijko-reforma/",
+        "https://cnn.iprima.cz/prehledne-lepsi-penzijko-miri-hlavne-na-mlade-prevod-do-noveho-fondu-nemusi-byt-vyhra-527637",
+        "https://www.cmkos.cz/25483/rozhodne-se-o-svarcsystemu-3-cteni-ceka-poslaneckou-snemovnu-uz-9-prosince/",
+        "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-snemovna-schvalila-upravu-pravidel-sveho-jednani-309990"
+       ],
+       "reforecast": true,
+       "before": 0.4307,
+       "after": 0.4261,
+       "material": [
+        "Print 285 had already been fixed (vote no. 51 on 24 Nov, 143-18) as the 12th item for Friday 27 Nov in third reading and was not reached; the Chamber only passed print 311 and interrupted at 14:06.",
+        "Print 285 faces 46 amending proposals in third reading (committees adopted no change), including a coalition proposal raising the mortgage-interest tax deduction for under-36s, and Finance Minister Schillerová promised on 6 Nov to group them and state her position on each before the final vote.",
+        "The pension reform is a government priority meant to take effect on 1 January 2027.",
+        "The government retreated from the contested redefinition of dependent work: Labour Minister Aleš Juchelka filed an amendment dropping it from the Labour Code bill (print 300), the first item ahead of print 285."
+       ],
+       "already_in_dossier": 13,
+       "dropped": [
+        {
+         "fact": "Budget Committee recommended only two of 46 amendments (print 285/5, 11-12 Nov)",
+         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgjw72xhxUPOyDBYmQimgaOMcAvpU6wUZe_I0D6Pj-HstWoiD3cTQDJfG6S6uZJPxUfgE845PhlmCxG72QlvQ35LnWLzkbOP6vSeW2StG0OaZxOVWA3DZTvJSw6ahDU3koRZKZ5evDC_QHvRuV8yEn0EeKmcM-LkLFK2soOZQHya06qWZkZLLYoRKVZmDvgKbnyqKut-BJW3RmgYQNDbl8WPssB-qICDRVn9AMnTFvf1Y=",
+         "why": "Redirect and the poradenstvifinance.cz source both unreachable (connection reset); one search found no other page; the 'two recommended' part unconfirmed (46-amendment count kept via the tracker)."
+        },
+        {
+         "fact": "CNN Prima: bill expected to pass third reading at end of November",
+         "url": "https://cnn.iprima.cz/prehledne-lepsi-penzijko-miri-hlavne-na-mlade-prevod-do-noveho-fondu-nemusi-byt-vyhra-527637",
+         "why": "Prediction, and superseded."
+        },
+        {
+         "fact": "No motion to reject print 285 was filed (xai reasoning)",
+         "url": "",
+         "why": "Undated statement in model reasoning; not separately confirmed (tracker only says no rejection was proposed at first reading)."
+        }
+       ],
+       "checked_by": "claude-opus-5-5"
       }
      }
     },
@@ -2694,183 +2965,228 @@
      },
      "dossier": "data/dossiers/2026-12-10/de-lsa-second-ballot-10.md",
      "signals": "data/dossiers/2026-12-10/de-lsa-second-ballot-10.signals.md",
-     "probability": 0.68,
+     "probability": 0.57,
      "forecast": {
       "agents": [
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-07T19:15:40+01:00",
+        "at_blind": "2026-12-07T21:17:46+01:00",
         "inputs_blind": [
          "dossier",
+         "union-of-facts",
          "reference-data"
         ],
-        "p_blind": 0.5,
-        "p_held_blind": 0.93,
-        "p_if_held_blind": 0.54,
-        "reason_blind": "Start: German head-of-government elections since 1990 with a failed first ballot held a second ballot the same day in 12 of 12 cases (n=12, Laplace ~0.93); the sitting itself carries the other-scheduled slip rate 0.078 (p_held 0.93). Two conditions must both hold: the first ballot must fail (Siegmund needs 3 votes beyond the AfD's 39; the October secret ballots gave AfD candidates 4-5 unexplained extra votes and the BSW broke its announcement then, so I put a first-ballot election at ~0.28, i.e. first ballot fails ~0.72), and the repeat must come by Wednesday. For the repeat I cut the 12/12 rate by about 1.5 log-odds to ~0.75: unlike the class, nobody has a majority on paper, the AfD's opponents have not agreed one candidate, a failed second ballot starts the dissolution clock, the 15 December sitting is a named fallback and Wednesday is scheduled nowhere; against that, the AfD holds the presidency and wants an immediate repeat and Volksstimme expects it on 8 December. Main risk: hidden votes elect Siegmund in ballot one, or the repeat is adjourned to 15 December.",
+        "p_blind": 0.55,
+        "p_held_blind": 0.94,
+        "p_if_held_blind": 0.585,
+        "reason_blind": "Class (dossier): German head-of-government elections since 1990 with a failed first ballot, second ballot within two days 12/12 (Laplace ~0.93); no wider class in pipeline/reference-data; slip class other-scheduled 0.078 for the Tuesday sitting, trimmed to p_held 0.94 because the court left ballots one and two untouched and the AfD-held presidency wants the vote. The claim also needs the first ballot to fail: by Monday's announcements nobody has 42 (Siegmund 39, Zieschang 31-39, BSW 5 abstaining), but this Landtag gave AfD candidates 4-5 unexplained secret votes in October and the BSW broke an announcement then, so I put a first-ballot election at ~0.25 (P fail ~0.73). Conditional on a failed first ballot I take the 12/12 class down about one log-odd to ~0.80: no Wednesday sitting is convened, the opponents have a reason to delay (a failed second ballot starts the dissolution clock AfD+Left could carry), the Left still has to confer, and tagesschau/MDR float 15 Dec; against that, the AfD (Kirchner: 'spaetestens im zweiten Wahlgang') and Volksstimme/MZ expect the second ballot on Tuesday, as in 2016 and 2021 here. 0.94 x 0.73 x 0.80 = 0.55. Case record: same question for Tuesday alone (de-lsa-second-ballot-9) still pending, no resolved evidence.",
         "base_rate": {
-         "class": "German head-of-government elections since 1990 with a failed first ballot: second ballot held within two days",
+         "class": "German head-of-government elections since 1990 with failed first ballot: second ballot held within two days",
          "rate": 1,
          "n": 12,
-         "source": "dossier de-lsa-second-ballot-10.md Base rate (cases from data/dossiers/2026-12-09/de-lsa-second-ballot-9.md); slip: node scripts/refdata/slip.mjs other-scheduled = 0.078",
-         "hint": "Conditional on a failed first ballot; claim also needs the first ballot to fail. Case record: earlier claims of this story pending, one resolved NO (de-cdu-lsa-6)."
+         "note": "no reference-data class; first-ballot failure and slip applied separately"
         },
-        "at": "2026-12-07T19:20:13+01:00",
+        "sources": [
+         "data/dossiers/2026-12-10/de-lsa-second-ballot-10.md",
+         "data/dossiers/2026-12-10/de-lsa-second-ballot-10.union.md",
+         "node scripts/refdata/slip.mjs other-scheduled",
+         "data/dossiers/2026-12-10/de-lsa-second-ballot-10.signals.md"
+        ],
+        "at": "2026-12-07T21:19:44+01:00",
         "inputs": [
          "dossier",
+         "union-of-facts",
          "reference-data",
          "signals"
         ],
-        "p": 0.51,
-        "p_held": 0.93,
-        "p_if_held": 0.55,
-        "reason": "Blind 0.50 (p_held 0.93, p_if_held 0.54), now 0.51. Class unchanged: failed first ballots in German head-of-government elections were followed by a same-day second ballot 12 of 12 (n=12), slip other-scheduled 0.078. No market asks about the number or day of ballots; the Polymarket/Kalshi 'next Minister-President' prices (Siegmund 0.835/0.90) have no date and include later sittings and new elections, so they say little about a first-ballot success, and I do not move the first-ballot risk (~0.28). The Volksstimme expectation of a second ballot 'wahrscheinlich am 8. Dezember' is already in the dossier; I nudge the conditional repeat-by-Wednesday from 0.75 to 0.76 only. From our earlier figures I take that we put a Tuesday-only second ballot at 56% the day before; with one resolved claim (0 of 1 right) that record is too thin to move me. Main risk remains hidden votes in ballot one or adjournment to 15 December.",
-        "anchor": {
-         "kind": "market",
-         "value": 0.835,
-         "source": "Polymarket next Minister-President of Sachsen-Anhalt, Siegmund Yes (PARTIAL: no date, not about ballots; not used as an anchor for this claim)"
-        }
+        "p": 0.53,
+        "p_held": 0.94,
+        "p_if_held": 0.565,
+        "reason": "Class (dossier): German head-of-government elections since 1990 with a failed first ballot, second ballot within two days 12/12 (Laplace ~0.93); no wider class in pipeline/reference-data; slip class other-scheduled 0.078 for the Tuesday sitting, trimmed to p_held 0.94 because the court left ballots one and two untouched and the AfD-held presidency wants the vote. The claim also needs the first ballot to fail: by Monday's announcements nobody has 42 (Siegmund 39, Zieschang 31-39, BSW 5 abstaining), but this Landtag gave AfD candidates 4-5 unexplained secret votes in October and the BSW broke an announcement then, so I put a first-ballot election at ~0.25 (P fail ~0.73). Conditional on a failed first ballot I take the 12/12 class down about one log-odd to ~0.80: no Wednesday sitting is convened, the opponents have a reason to delay (a failed second ballot starts the dissolution clock AfD+Left could carry), the Left still has to confer, and tagesschau/MDR float 15 Dec; against that, the AfD (Kirchner: 'spaetestens im zweiten Wahlgang') and Volksstimme/MZ expect the second ballot on Tuesday, as in 2016 and 2021 here. 0.94 x 0.73 x 0.80 = 0.55. Case record: same question for Tuesday alone (de-lsa-second-ballot-9) still pending, no resolved evidence. FINAL: no market asks about ballots or days; the undated Polymarket (Siegmund 0.835) and Kalshi (0.90) prices partly reflect new-election routes but also suggest traders expect hidden votes, so I raise a first-ballot election from 0.25 to 0.30, which lowers this claim: 0.94 x 0.70 x 0.80 = 0.53. Our earlier figures in this case: one resolved claim (70%, wrong) is too small a record to move me; the pending Tuesday-only figure of 56% is consistent with this.",
+        "rounds": [
+         {
+          "p": 0.51,
+          "at": "2026-12-07T19:20:13+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-07T19:18:16+01:00",
+        "at_blind": "2026-12-07T21:18:59+01:00",
         "inputs_blind": [
          "own-research",
-         "reference-data"
+         "dossier",
+         "union-of-facts"
         ],
-        "p_blind": 0.56,
-        "p_held_blind": 0.95,
-        "p_if_held_blind": 0.59,
-        "reason_blind": "Class: other-scheduled events slip 7.8% (12/154, own record), so the first ballot on Tue 8 Dec (special sitting, 09:30) is very likely held. Arithmetic (dpa via Volksstimme/infranken): AfD 39 of 83, needs 42; CDU 15, SPD/Greens/Left 8 each, BSW 5 abstaining; CDU now runs Zieschang (SPD backs her), Left runs von Angern, which makes CDU defection visible, so I put Siegmund's first-ballot win near 20% (about -1.4 log-odds). If the first ballot fails, the constitution requires a second within 7 days (by 15 Dec); infranken/dpa says it could follow the same day, and Haseloff needed same-day second ballots in 2016 and 2021, but the presiding officer and Aeltestenrat could also push it to the 15-17 Dec plenary; I give same-day-or-Wednesday about 75%. Main risk: a pause for consultations that sets the second ballot for 15 Dec, or a first-ballot win.",
-        "base_rate": {
-         "class": "other-scheduled slip",
-         "rate": 0.078,
-         "n": 154,
-         "source": "node scripts/refdata/slip.mjs other-scheduled",
-         "hint": "Saxony-Anhalt MP elections 2016 and 2021 both went to a same-day second ballot (infranken/dpa, n=2)"
-        },
+        "p_blind": 0.47,
+        "reason_blind": "Chain: sitting and first ballot go ahead (~0.95; court left ballots one and two untouched, AfD holds the presidency and called the sitting) x first ballot elects nobody (~0.65) x second ballot held Tue/Wed (~0.78). Arithmetic as of Mon evening: Siegmund 39, Zieschang 31 (CDU+SPD+Greens), von Angern 8, BSW 5 abstaining, so nobody at 42 by the announcements; but in October this Landtag gave Rausch 48 (AfD+BSW+4) and Tillschneider 44 despite BSW saying no, so three hidden votes for Siegmund in ballot one are a real (~35%) chance. Same-day repeats are the norm (12 of 12 failed first ballots since 1990, Haseloff 2016/2021 in this Landtag; Volksstimme: second ballot 'wahrscheinlich am 8. Dezember'), and the AfD president wants a quick repeat (Kirchner: 'spätestens im zweiten Wahlgang'); discounted because the sitting is convened for one day only, the anti-AfD side may want a pause (Left to confer on the second ballot) and to delay the clock for the dissolution vote AfD+Left could carry, and tagesschau/MDR name 15 Dec as a fallback.",
         "sources": [
-         "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-100.html",
-         "https://www.infranken.de/deutschland/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-art-6415755,PRINT",
-         "https://www.volksstimme.de/panorama/schulze-bereitet-amtsubergabe-in-sachsen-anhalt-vor-4366960",
-         "https://www.volksstimme.de/panorama/afd-erwagt-fruhere-ministerprasidentenwahl-in-sachsen-anhalt-4359032",
-         "https://www.volksstimme.de/sachsen-anhalt/landespolitik/livestream-wahl-ministerpraesident-afd-landtag-4357224",
+         "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-faq-100.html",
+         "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-ergebnis-zieschang,liveticker-ministerpraesident-wahl-106.html",
+         "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/faq-siegmund-afd-cdu-bsw-linke-spd-landtag-ablauf-2026-protest,wahl-ministerpraesident-118.html",
+         "https://www.infranken.de/deutschland/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-art-6415755",
+         "https://www.landtag.sachsen-anhalt.de/artikel/wahl-des-ministerpraesidenten-am-8-dezember-2026-1",
+         "https://www.landtag.sachsen-anhalt.de/4-sitzungsperiode-1",
          "https://www.stuttgarter-zeitung.de/politik/sachsen-anhalt-das-sind-die-optionen-der-afd-bei-der-ministerpraesidentenwahl-79799823.html",
+         "https://www.zdfheute.de/politik/deutschland/cdu-sachsen-anhalt-wahl-ministerpraesident-afd-siegmund-100.html",
          "https://www.volksstimme.de/panorama/siegmund-schliesst-mehrere-wahlgange-nicht-mehr-aus-4351864",
-         "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-regierungsbildung-afd-siegmund-cdu-100.html",
-         "https://www.berliner-zeitung.de/article/10442948",
-         "https://www.stuttgarter-zeitung.de/politik/regierungsbildung-in-sachsen-anhalt-wann-wird-der-ministerpraesident-gewaehlt-79537532.html"
+         "https://polymarket.com/event/next-ministerprasident-of-sachsen-anhalt-20260806155819619",
+         "https://kalshi.com/markets/kxsaxanhmp"
         ],
-        "at": "2026-12-07T19:23:50+01:00",
+        "at": "2026-12-07T21:20:36+01:00",
         "inputs": [
          "own-research",
          "dossier",
+         "union-of-facts",
          "signals",
          "reference-data"
         ],
-        "p": 0.59,
-        "p_held": 0.95,
-        "p_if_held": 0.62,
-        "reason": "Up from 0.56 blind. The dossier's class gives 12 of 12 German head-of-government elections since 1990 with a failed first ballot holding the second ballot the same day; Volksstimme/MZ write that a needed second ballot will 'wahrscheinlich am 8. Dezember' take place, and the AfD (which holds the presidency) wants it at once, so I raise a second ballot by Wednesday, if the first fails, from about 75% to 82%. Against that, the case is unusual: no candidate has 42 votes on paper, the Left will 'confer' before a second ballot, tagesschau names 15 Dec as a possible fallback, and Rausch's October secret-ballot majority (four unexplained extra votes) makes a first-ballot win for Siegmund a little more likely (about 24%, our earlier same-story figure for Tuesday). P = 0.95 x 0.76 x 0.82, about 0.59. No market matches the number or timing of ballots. Our earlier figures in this case: one resolved claim (wrong side at 70%) and a 56% figure for a same-day second ballot, which I read as consistent with this estimate and not as a reason to move.",
-        "searches_group": 8
+        "p": 0.48,
+        "reason": "Chain: sitting and first ballot go ahead (~0.95; court left ballots one and two untouched, AfD holds the presidency and called the sitting) x first ballot elects nobody (~0.65) x second ballot held Tue/Wed (~0.78). Arithmetic as of Mon evening: Siegmund 39, Zieschang 31 (CDU+SPD+Greens), von Angern 8, BSW 5 abstaining, so nobody at 42 by the announcements; but in October this Landtag gave Rausch 48 (AfD+BSW+4) and Tillschneider 44 despite BSW saying no, so three hidden votes for Siegmund in ballot one are a real (~35%) chance. Same-day repeats are the norm (12 of 12 failed first ballots since 1990, Haseloff 2016/2021 in this Landtag; Volksstimme: second ballot 'wahrscheinlich am 8. Dezember'), and the AfD president wants a quick repeat (Kirchner: 'spätestens im zweiten Wahlgang'); discounted because the sitting is convened for one day only, the anti-AfD side may want a pause (Left to confer on the second ballot) and to delay the clock for the dissolution vote AfD+Left could carry, and tagesschau/MDR name 15 Dec as a fallback. Signals: no market prices the number or day of ballots; Polymarket 0.835 / Kalshi 0.90 for Siegmund as eventual premier (undated) fits a path through later ballots as much as hidden votes on Tuesday, so it barely moves me. Our earlier figures in this case: one resolved claim (0 of 1 at 70%), n too small to correct by, and our 56% for a same-day second ballot is consistent with this figure, so I keep it close.",
+        "searches": 8,
+        "rounds": [
+         {
+          "p": 0.59,
+          "at": "2026-12-07T19:23:50+01:00",
+          "inputs": [
+           "own-research",
+           "dossier",
+           "signals",
+           "reference-data"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-07T19:16:14+01:00",
+        "at_blind": "2026-12-07T21:17:54+01:00",
         "inputs_blind": [
          "dossier",
+         "union-of-facts",
          "reference-data"
         ],
-        "p_blind": 0.56,
-        "p_held_blind": 0.94,
-        "p_if_held_blind": 0.6,
-        "reason_blind": "Start: German head-of-government elections whose first ballot failed had a second ballot within two days in 12 of 12 (n=12), conditional on a failed first ballot; the sitting itself slips at 0.078 (other-scheduled, own 12/154), which I cut slightly because the court left ballots one and two untouched. Two ways to NO are larger here than in the class: Siegmund reaching 42 in the first ballot through hidden votes (this Landtag gave AfD candidates 4 and 5 unexplained secret votes in October), which I put near 15%, and a deferral of the second ballot to 15 December, which I put near 30% given a failed first ballot (about -2 log-odds against the 12/12 class). The deferral case is strong: no camp has 42, a failed second ballot starts the clock on a dissolution vote that AfD and Left can carry, the anti-AfD groups plus BSW and Left have the votes to adjourn, and Wednesday has no sitting convened. Against it, the AfD holds the presidency and expects a win 'at the latest in the second ballot', and the regional press expects a same-day second ballot. Main risk: an adjournment motion after the first ballot.",
-        "base_rate": {
-         "class": "German head-of-government elections since 1990 with a failed first ballot: second ballot within two days",
-         "rate": 1,
-         "n": 12,
-         "source": "/home/claude/overmorrow/data/dossiers/2026-12-10/de-lsa-second-ballot-10.md",
-         "hint": "conditional on a failed first ballot; slip other-scheduled 0.078"
-        },
-        "at": "2026-12-07T19:27:50+01:00",
+        "p_blind": 0.51,
+        "p_held_blind": 0.96,
+        "p_if_held_blind": 0.53,
+        "reason_blind": "Case for NO: slip class other-scheduled 0.078 (own 12/154) for the sitting, cut to about 0.04 because the court left ballots one and two untouched on 6 Dec and the AfD presidency called the sitting itself; then two real exits. (1) Siegmund reaches 42 in the first ballot through three hidden votes: in October Rausch got four votes beyond AfD+BSW in a secret ballot, so I put this at about 0.17, plus 0.01 for anyone else. (2) After a failed first ballot the second is put off to 15 Dec: the 12/12 same-day class (n=12) mostly had candidates with a paper majority who wanted an instant repeat; here nobody has 42, the Left only 'will confer' on the second ballot, a failed second ballot starts the dissolution clock that AfD+Left (47) can carry, the AfD President co-decides the time, 9 Dec is convened nowhere and tagesschau/MDR describe the 'trial run' reading. Against that, Volksstimme (7 Dec) says a second ballot is 'probably' on 8 Dec and Kirchner says 'at the latest in the second ballot', so I keep 0.65 for a second ballot in the window given a failed first. 0.96 x 0.82 x 0.65 = 0.51.",
+        "sources": [
+         "data/dossiers/2026-12-10/de-lsa-second-ballot-10.md",
+         "data/dossiers/2026-12-10/de-lsa-second-ballot-10.union.md",
+         "data/dossiers/2026-12-10/de-lsa-second-ballot-10.signals.md",
+         "node scripts/refdata/slip.mjs"
+        ],
+        "at": "2026-12-07T21:21:18+01:00",
         "inputs": [
          "dossier",
+         "union-of-facts",
          "reference-data",
          "signals"
         ],
-        "p": 0.55,
-        "p_held": 0.94,
-        "p_if_held": 0.585,
-        "reason": "Changed by one point against the blind 0.56. No market asks about the number or day of ballots; the related questions (Siegmund as next Minister-President at 0.835 and 0.90, no date) also pay out after a later ballot or a new Landtag election, so they match the claim only loosely. I take from them a slightly higher chance of hidden votes for Siegmund already in the first ballot (15% to 18%, about +0.2 log-odds on that branch), which lowers this claim, and leave the chance of a second ballot in the window given a failed first ballot at about 70%. Start remains the 12 of 12 class (n=12) conditional on a failed first ballot and a slip of 0.078 cut to 6%. From our earlier figures I take that 56% for a second ballot on Tuesday alone is consistent with this number, since the extra day adds little while no sitting is convened for Wednesday; the one resolved claim of the case was a miss at 70%, a reason not to go higher. Main risk: adjournment after the first ballot."
+        "p": 0.51,
+        "p_held": 0.96,
+        "p_if_held": 0.53,
+        "reason": "Case for NO: slip class other-scheduled 0.078 (own 12/154) for the sitting, cut to about 0.04 because the court left ballots one and two untouched on 6 Dec and the AfD presidency called the sitting itself; then two exits. (1) Siegmund reaches 42 in the first ballot through three hidden votes (October: Rausch +4 beyond AfD+BSW in a secret ballot): about 0.18. (2) After a failed first ballot the second is put off to 15 Dec: the 12/12 same-day class (n=12) mostly had candidates with a paper majority; here nobody has 42, the Left only 'will confer', a failed second ballot starts the dissolution clock that AfD+Left (47) can carry, 9 Dec is convened nowhere and tagesschau/MDR describe a 'trial run'; against that Volksstimme (7 Dec) says 'probably on 8 Dec' and Kirchner 'at the latest in the second ballot', so 0.65 given a failed first. No market asks about the number or day of ballots; Siegmund at 0.835-0.90 with no date says only that traders expect him eventually, which does not separate hidden votes on Tuesday from a later route. From our earlier figures I take that 56% for a same-day second ballot (still pending, and the case's one resolved claim was a miss at 70%) is no reason to go above my blind figure, which the extra day barely raises since nothing is convened for Wednesday. Unchanged from blind.",
+        "rounds": [
+         {
+          "p": 0.55,
+          "at": "2026-12-07T19:27:50+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
-        "at": "2026-12-07T19:15:45+01:00",
+        "anchor": "No market matches (signals file: Polymarket/Kalshi only price WHO is the next MP, no date). Anchor is a vote-count model: binomial models.mjs atleast 20 0.08 3 = 0.21 chance that >=3 of 20 CDU+BSW members vote secretly for Siegmund in ballot 1, raised to 0.30 for the correlated BSW bloc (Oct: Tillschneider 44 = AfD 39 + all 5 BSW despite announcement); times held 0.95 (slip 0.078) and same-day/next-day second ballot 0.75 if ballot 1 fails => 0.95 x 0.68 x 0.75 = 0.49",
+        "sources": [
+         "https://polymarket.com/event/next-ministerprasident-of-sachsen-anhalt-20260806155819619",
+         "https://www.volksstimme.de/sachsen-anhalt/landespolitik/ministerpraesident-wahl-liveticker-afd-siegmund-angern-grimm-benne-zieschang-4366520",
+         "https://www.tagesschau.de/wahl-ministerpraesident-sachsen-anhalt-102.html",
+         "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/faq-siegmund-afd-cdu-bsw-linke-spd-landtag-ablauf-2026-protest,wahl-ministerpraesident-118.html",
+         "https://www.bild.de/politik/ministerpraesidenten-wahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-cdu-kandidatin-6b16edeab7d040826c923cb7"
+        ],
+        "at": "2026-12-07T21:18:35+01:00",
         "inputs": [
          "dossier",
+         "union-of-facts",
          "reference-data",
          "signals"
         ],
-        "p": 0.55,
-        "p_held": 0.92,
-        "p_if_held": 0.6,
-        "reason": "No market asks about the number or day of ballots, so the anchor is a model: held (1 - 0.078 slip) x first ballot fails (about 0.78, since by the announcements nobody has 42 and Siegmund needs three hidden votes) x a second ballot within two days given a failed first (12 of 12 in the dossier's class) = 0.72. I move down about 0.7 log-odds because nobody here has a negotiated majority, the opponents have not agreed one candidate (von Angern stands in ballot one), the AfD holds the presidency that sets the timing, a failed second ballot starts the dissolution clock, and 15 December is a named fallback; Volksstimme and Kirchner's 'spätestens im zweiten Wahlgang' still point to an immediate repeat, and Wednesday widens the window. From our earlier figures (56% for a Tuesday-only second ballot, and a 70% miss on this story) I take that we were near this level and should not be overconfident. Main risk: hidden votes elect Siegmund in the first ballot, or the President and Council of Elders put the second ballot off to 15 December.",
-        "anchor": {
-         "kind": "model",
-         "value": 0.72,
-         "source": "slip.mjs other-scheduled 0.078 x P(first ballot fails) 0.78 x dossier base rate 12/12"
-        },
-        "base_rate": {
-         "class": "German head-of-government elections since 1990 with a failed first ballot: second ballot within two days",
-         "rate": 1,
-         "n": 12,
-         "source": "dossier de-lsa-second-ballot-10.md Base rate",
-         "hint": "conditional on a failed first ballot; this case lacks a majority candidate"
-        }
+        "p": 0.49,
+        "reason": "Wider class 12/12 second ballots held the same day when the first failed, but here no bloc has 42, the opponents are still not on one candidate (von Angern stands in ballot 1, Left 'will confer'), the presidency is AfD's, the sitting is convened for Tuesday only and 15 Dec exists as fallback (tagesschau/MDR 'Probelauf' reading), so I take 0.75 for a second ballot by Wed given a failed first. The main other NO route is Siegmund elected in ballot 1 via >=3 hidden votes: the binomial gives 0.21 at 8% per member, I raise it to 0.30 because the BSW voted as a bloc for an AfD candidate in October despite saying otherwise. Monday's facts (SPD/Greens behind Zieschang, CDU filing her nomination, all 15 CDU said to back her) make ballot 1 a clear three-way contest, which mostly ends without 42. Our earlier figures in this case: one resolved claim, wrong side at 70%, and 56% for the Tuesday-only version; I take only a caution against confidence, so I stay near the middle. Markets: Polymarket Siegmund eventual 0.865 (read 20:18Z) is consistent with hidden votes being likely but says nothing on timing; one search tonight found nothing new.",
+        "searches": 1,
+        "rounds": [
+         {
+          "p": 0.55,
+          "at": "2026-12-07T19:15:45+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-07T19:16:16+01:00",
+        "at_blind": "2026-12-07T21:17:39+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.8,
-        "reason_blind": "Class other-scheduled (slip about 7.8%, n=154 own). The sitting is set for Tue 8 Dec at 09:30 (Volksstimme, 3 Dec). AfD has 39 of 83 seats and needs 42 in the first two ballots; BSW (5) says it will abstain, Linke, SPD and Greens will not back Siegmund, and Linke (von Angern) and CDU (Zieschang) have their own candidates, so the first ballot most likely fails (about 88%). A second ballot then follows in the same sitting with high probability (about 92%). Main risks: Siegmund gets 3 secret-ballot votes from CDU or BSW defectors in round one (about 10%), or the sitting is adjourned or postponed. The 8 Dec date is inside the window.",
-        "base_rate": {
-         "class": "other-scheduled",
-         "rate": 0.078,
-         "n": 154,
-         "source": "scripts/refdata/slip.mjs",
-         "hint": "slip only"
-        },
+        "p_blind": 0.5,
+        "p_held_blind": 0.95,
+        "p_if_held_blind": 0.53,
+        "reason_blind": "Landtag convened for Tue 8 Dec 09:30 with the election as item 1 (landtag.sachsen-anhalt.de). Seats AfD 39, CDU 15, SPD 8, Greens 8, Linke 8, BSW 5; 42 needed in ballots 1 and 2. Reports expect 39:39 with BSW abstaining, so ballot 1 probably fails (about 88%). The constitution allows ballot 2 within 7 days, same day possible but not fixed, so I put a same-day or Wednesday second ballot at about 60% after a failed first. Class other-scheduled slip rate 12/154 (0.078) used for the sitting not being held.",
         "sources": [
-         "https://www.volksstimme.de/panorama/schulze-bereitet-amtsubergabe-in-sachsen-anhalt-vor-4366960",
-         "https://www.volksstimme.de/sachsen-anhalt/landespolitik/ministerpraesident-wahl-livestream-reaktionen-afd-4357224",
-         "https://www.zdfheute.de/politik/deutschland/cdu-sachsen-anhalt-wahl-ministerpraesident-afd-siegmund-100.html",
-         "https://www.volksstimme.de/panorama/mp-wahl-cdu-will-im-dritten-wahlgang-im-plenarsaal-sein-4338611"
+         "https://www.landtag.sachsen-anhalt.de/artikel/wahl-des-ministerpraesidenten-am-8-dezember-2026",
+         "https://systemische-politikberatung.de/ministerpraesidentenwahl-sachsen-anhalt/",
+         "https://www.freitag.de/autoren/sebastian-baehr/wahl-in-sachsen-anhalt-kann-tamara-zieschang-afd-mann-ulrich-siegmund-stoppen"
         ],
-        "at": "2026-12-07T19:30:03+01:00",
+        "at": "2026-12-07T21:21:37+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "p": 0.8,
-        "reason": "Unchanged at 0.80: the signals show no market on ballots, Volksstimme expects a second ballot probably on 8 Dec (inside the window) and Lewandowsky assumes Siegmund is not elected in round one; a Siegmund win in round one (the 0.835 market is undated and mostly about a later ballot) remains the main NO route. Our earlier figures here: a 56% on a 9 Dec second-ballot claim is a different day and one lost call, so I take only a caution against overconfidence.",
-        "searches_group": 4
+        "p": 0.57,
+        "p_held": 0.95,
+        "p_if_held": 0.65,
+        "reason": "Landtag convened for Tue 8 Dec 09:30 with the election as item 1 (landtag.sachsen-anhalt.de). Seats AfD 39, CDU 15, SPD 8, Greens 8, Linke 8, BSW 5; 42 needed in ballots 1 and 2. Reports expect 39:39 with BSW abstaining, so ballot 1 probably fails (about 88%). The constitution allows ballot 2 within 7 days, same day possible but not fixed, so I put a same-day or Wednesday second ballot at about 60% after a failed first. Class other-scheduled slip rate 12/154 (0.078) used for the sitting not being held. Signals: Volksstimme expects a second ballot 'probably on 8 December' and Lewandowsky assumes no first-ballot win, so I raise the same-day share to about 65%; the markets (Siegmund 0.835 as next MP) have no date and add nothing. Our earlier figures in this case: 56% on second-ballot-9 and 24% on siegmund-9, close to my view.",
+        "searches": 8,
+        "rounds": [
+         {
+          "p": 0.8,
+          "at": "2026-12-07T19:30:03+01:00",
+          "inputs": [
+           "own-research",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         }
+        ]
        }
       ],
       "missing": [],
-      "disagreement": {
-       "cause": "genuine",
-       "note": "The five final estimates span 29 points (0.51, 0.59, 0.55, 0.55, 0.8). The four forecasters with the dossier cite the same facts and differ in how far to discount the same-day precedent class for the 15 December fallback, the dissolution clock and the Left's wish to confer, and in how likely hidden votes elect Siegmund at once. The outsider did not weigh the deferral reading at all, a smaller inputs gap. Not rerun: the spread is kept and the evidence is mixed."
-      },
+      "disagreement": null,
       "base_rate": {
        "class": "German head-of-government elections since 1990 in which the first ballot elected nobody: a second ballot was held within two days (conditional on a failed first ballot)",
        "rate": 1,
@@ -2878,7 +3194,7 @@
        "source": "data/dossiers/2026-12-10/de-lsa-second-ballot-10.md, section Base rate (12 of 12, all the same day; yesterday's dossier de-lsa-second-ballot-9 plus Thuringia 4 Mar 2020). Differs: here no candidate has 42 votes by the announcements, the AfD's opponents have not agreed on one candidate, the AfD holds the presidency, a failed second ballot starts the clock for a vote on new elections that AfD and Left could carry, and 15 Dec exists as a fallback; the claim is also NO if the first ballot elects somebody",
        "hint": null
       },
-      "combined": 0.6079,
+      "combined": 0.5161,
       "combination": {
        "method": "calibrated",
        "weights": {
@@ -2894,11 +3210,11 @@
        },
        "version": "2026-12-07"
       },
-      "calibrated": 0.6845,
-      "spread": 0.29,
+      "calibrated": 0.5691,
+      "spread": 0.09,
       "decomposition": {
-       "p_held": 0.9359,
-       "p_if_held": 0.7266,
+       "p_held": 0.951,
+       "p_if_held": 0.5994,
        "p_if_not_held": 0
       },
       "research": {
@@ -2981,6 +3297,40 @@
          "trace": "data/dossiers/2026-12-10/de-lsa-second-ballot-10.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-07T21:26:20+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 19,
+       "facts_confirmed": 2,
+       "added": [
+        "https://www.bild.de/politik/ministerpraesidenten-wahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-cdu-kandidatin-6b16edeab7d040826c923cb7",
+        "https://www.heidelberg24.de/politik-und-wirtschaft/bangen-um-schulze-wahl-in-sachsen-anhalt-nicht-die-zeit-fuer-spielchen-zr-94142950.html"
+       ],
+       "reforecast": true,
+       "before": 0.6079,
+       "after": 0.5161,
+       "material": [
+        "CDU group leader Sven Schulze told BILD on Monday evening he would officially file Zieschang's nomination with the Landtag that evening, and the CDU group's business manager said Zieschang is electable for all 15 CDU members."
+       ],
+       "already_in_dossier": 12,
+       "dropped": [
+        {
+         "fact": "All participants expect a second ballot on Tuesday afternoon after an interruption, and Landtag President Rausch favors holding the dissolution vote on 8 December too (google)",
+         "url": "https://www.tagesspiegel.de/politik/uberlaufer-wahlgange-neuwahlen-alle-szenarien-zur-entscheidung-in-sachsen-anhalt-16370365.html (via vertexaisearch redirect)",
+         "why": "Redirect resolves to a paywalled Tagesspiegel Plus article (published 2026-12-07T18:23Z); the visible text does not contain the claim, and two searches found no other page stating it. The nearest confirmed statement (Radio SAW, 2026-12-07: 'ein zweiter Wahlgang, wahrscheinlich noch am Dienstag') is already in the dossier in substance (Volksstimme/MZ)."
+        },
+        {
+         "fact": "AfD forced the sitting forward from 15 Dec on the claim that a majority is already assembled (xai reasoning)",
+         "url": "none cited",
+         "why": "No page cited for the motive; the early sitting itself and the AfD's claimed votes are already in the dossier."
+        }
+       ],
+       "checked_by": "claude-opus-5-5"
       }
      }
     },
@@ -3010,48 +3360,79 @@
      "signals": "data/dossiers/2026-12-10/de-lsa-premier-elected-10.signals.md",
      "depends": {
       "on": "de-lsa-second-ballot-10",
-      "p_if": 0.341,
-      "p_if_not": 0.4445
+      "p_if": 0.3184,
+      "p_if_not": 0.4545
      },
-     "probability": 0.37,
+     "probability": 0.38,
      "forecast": {
       "agents": [
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-07T19:15:40+01:00",
+        "at_blind": "2026-12-07T21:17:46+01:00",
         "inputs_blind": [
          "dossier",
+         "union-of-facts",
          "reference-data"
         ],
-        "p_if_blind": 0.32,
+        "p_if_blind": 0.4,
         "p_if_not_blind": 0.52,
-        "reason_blind": "Wider class: German head-of-government elections since 1990 whose first ballot failed elected someone within two days in 12 of 13 (0.92); the hint class of no-majority-on-paper premier elections is 7 of 7 (n<10, hint only). Both are far above what the arithmetic here allows: by the announcements no candidate reaches 42 (AfD 39 vs 31+8, BSW 5 abstaining), and a relative-majority third ballot needs a failed second ballot plus a rejected dissolution vote (AfD+Left have 47) and with a 'No' option would tie 39-39, so I move down by about 2.5 log-odds. If a second ballot is held (so the first failed), YES needs Siegmund to find 3 hidden votes in ballot two (~0.27, raised slightly by the rumour of hidden votes to avoid the dissolution vote) or a completed third ballot by Wednesday (~0.05): p_if ~0.32. If no second ballot is held by Wednesday, the main YES path left is a first-ballot election (0.93 x 0.28 ~0.26 out of ~0.50 total NO-main mass), giving p_if_not ~0.52. Main risk: the size of the October 'extra votes' pattern, which could make the first-ballot route much likelier.",
+        "p_blind": 0.4516,
+        "reason_blind": "Wider class (dossier): German head-of-government elections since 1990 whose first ballot failed, someone elected within two days 12/13 = 0.92; hint class (no paper majority, n=7) 7/7. Both classes rest on cases where a relative-majority ballot was reachable the same day or a majority existed on paper; here dated facts justify going well below: blocs 39 v 39 with the BSW (5) announcing abstention in every ballot, a third ballot only after a rejected dissolution vote that AfD (39) + Left (8, resolved to vote for it) could carry or put off up to 14 days, and the court's 'No' option turning 39 v 39 into no election. p_if (a second ballot held, so the first failed): ~0.30 that hidden votes take Siegmund (or someone) to 42 in ballot two (October record of +4/+5 secret votes, dpa rumour of hidden votes to avoid dissolution), plus ~0.15 of the rest for a dissolution vote rejected and a decisive third ballot by Wednesday -> ~0.40. p_if_not: no second ballot by Wednesday is either a first-ballot election (~0.94 x 0.25 = 0.235) or postponement/no first ballot (~0.215, all NO) -> ~0.52. Implied unconditional ~0.46. Case record: de-lsa-siegmund-9 and de-lsa-second-ballot-9 still pending; no resolved evidence.",
         "base_rate": {
          "class": "German head-of-government elections since 1990 with failed first ballot: someone elected within two days",
          "rate": 0.92,
          "n": 13,
-         "source": "dossier de-lsa-premier-elected-10.md Base rate (wider class); slip other-scheduled 0.078",
-         "hint": "7 of 7 no-majority-on-paper premier elections elected someone the same day (n=7); this Landtag's October secret ballots gave AfD candidates +4/+5 unexplained votes. Case record: no earlier claim on election within two days."
+         "hint": {
+          "class": "German state-premier elections since 1990 without a paper majority: elected on the day",
+          "rate": 1,
+          "n": 7
+         }
         },
-        "at": "2026-12-07T19:41:30+01:00",
+        "sources": [
+         "data/dossiers/2026-12-10/de-lsa-premier-elected-10.md",
+         "data/dossiers/2026-12-10/de-lsa-premier-elected-10.union.md",
+         "node scripts/refdata/slip.mjs other-scheduled",
+         "data/dossiers/2026-12-10/de-lsa-premier-elected-10.signals.md"
+        ],
+        "at": "2026-12-07T21:24:01+01:00",
         "inputs": [
          "dossier",
+         "union-of-facts",
          "reference-data",
-         "signals",
-         "union-of-facts"
+         "signals"
         ],
-        "p_if": 0.37,
-        "p_if_not": 0.52,
-        "reason": "Final was p_if 0.34, p_if_not 0.52; now p_if 0.37, p_if_not 0.52. Base class unchanged: 12 of 13 German head-of-government elections with a failed first ballot elected someone within two days (0.92), cut sharply because by the announcements nobody reaches 42 in ballots one or two (39 vs 31/39, BSW 5 abstaining). Two union facts move the third-ballot route up a little: ZDF and MDR say all ballots and the dissolution vote can run in one sitting, and the Volksstimme reports that many AfD members privately doubt they would repeat their result in a new election, which makes it less likely the AfD joins the Left (8) to end the term and more likely a third ballot follows the same day. A 39-39 tie in that ballot is fragile: a single absence or defection, or a CDU walk-out (the group still decides on Tuesday whether to leave the chamber), would elect someone by majority of votes cast. So, given a second ballot held, I put ~0.27 on a second-ballot majority (dpa's reported talk of hidden votes, Höhne on defectors) plus ~0.10 on a completed third ballot by Wednesday. p_if_not is still driven by a first-ballot election (~0.93 x 0.28 out of ~0.49 NO-main mass), and no union fact changes that, so it stays 0.52.",
-        "anchor": {
-         "kind": "market",
-         "value": 0.835,
-         "source": "Polymarket next Minister-President of Sachsen-Anhalt, Siegmund Yes (PARTIAL: no date condition)"
-        },
-        "p": 0.4435,
-        "p_blind": 0.42,
+        "p_if": 0.45,
+        "p_if_not": 0.6,
+        "p": 0.5145,
+        "reason": "Wider class (dossier): German head-of-government elections since 1990 whose first ballot failed, someone elected within two days 12/13 = 0.92; hint class (no paper majority, n=7) 7/7. Both classes rest on cases where a relative-majority ballot was reachable the same day or a majority existed on paper; here dated facts justify going well below: blocs 39 v 39 with the BSW (5) announcing abstention in every ballot, a third ballot only after a rejected dissolution vote that AfD (39) + Left (8, resolved to vote for it) could carry or put off up to 14 days, and the court's 'No' option turning 39 v 39 into no election. p_if (a second ballot held, so the first failed): ~0.30 that hidden votes take Siegmund (or someone) to 42 in ballot two (October record of +4/+5 secret votes, dpa rumour of hidden votes to avoid dissolution), plus ~0.15 of the rest for a dissolution vote rejected and a decisive third ballot by Wednesday -> ~0.40. p_if_not: no second ballot by Wednesday is either a first-ballot election (~0.94 x 0.25 = 0.235) or postponement/no first ballot (~0.215, all NO) -> ~0.52. Implied unconditional ~0.46. Case record: de-lsa-siegmund-9 and de-lsa-second-ballot-9 still pending; no resolved evidence. FINAL: the undated Siegmund prices (Polymarket 0.835, Kalshi 0.90) suggest traders expect hidden votes, so I raise a 42-vote second ballot (given a failed first) from ~0.30 to ~0.35 -> p_if 0.45, and a first-ballot election to 0.30 -> p_if_not = 0.28/0.47 = 0.60; I do not go further because those markets also pay out on a later sitting or a new Landtag. Our earlier figures in this case: n=1 resolved (70%, wrong) is too thin to adjust on; the pending 24% for Siegmund on Tuesday sits a little below my implied first-ballot-plus-second-ballot figure. ROUND 2 (union): nothing changed. I had already read every fact in the union file, including its third-ballot section and the BILD report (CDU files Zieschang, all 15 CDU members can vote for her), when I fixed my blind and final figures. That report does not change the arithmetic: 39 against 31 or 39, BSW abstaining, and the dissolution vote before any third ballot. So p_if stays 0.45 and p_if_not stays 0.60.",
         "rounds": [
+         {
+          "p": 0.5145,
+          "p_if": 0.45,
+          "p_if_not": 0.6,
+          "at": "2026-12-07T21:19:44+01:00",
+          "inputs": [
+           "dossier",
+           "union-of-facts",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening check: rerun after the vendors' confirmed facts (before the union of facts); Wider class (dossier): German head-of-government elections since 1990 whose first ballot failed, someone elected within two days 12/13 = 0.92; hint class (no paper majority, n=7) 7/7. Both classes rest on cases where a relative-majority ballot was reachable the same day or a majority existed on paper; here dated facts justify going well below: blocs 39 v 39 with the BSW (5) announcing abstention i"
+         },
+         {
+          "p": 0.4435,
+          "p_if": 0.37,
+          "p_if_not": 0.52,
+          "at": "2026-12-07T19:41:30+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals",
+           "union-of-facts"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         },
          {
           "p": 0.4282,
           "p_if": 0.34,
@@ -3069,40 +3450,69 @@
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-07T19:18:16+01:00",
+        "at_blind": "2026-12-07T21:18:59+01:00",
         "inputs_blind": [
          "own-research",
-         "reference-data"
+         "dossier",
+         "union-of-facts"
         ],
         "p_if_blind": 0.4,
-        "p_if_not_blind": 0.43,
-        "reason_blind": "If a second ballot is held by Wednesday, YES needs either 42 votes in it (hidden votes for Siegmund to avoid a dissolution vote are openly speculated about, roughly 30%) or a third ballot the same window; a third ballot first requires a failed dissolution vote, and Left (8) plus AfD (39) together could dissolve the Landtag, while the 14-day period lets it be delayed, so I add only about 10 points. If no second ballot is held by Wednesday, the main way to YES is a first-ballot win for Siegmund (about 19% of all cases against a 44% chance of the main claim being NO), otherwise postponement means NO. Main risk: the BSW or CDU members break ranks earlier than announced.",
-        "base_rate": {
-         "class": "other-scheduled slip",
-         "rate": 0.078,
-         "n": 154,
-         "source": "node scripts/refdata/slip.mjs other-scheduled",
-         "hint": "seat arithmetic from dpa: AfD 39, others 39, BSW 5 abstaining"
-        },
+        "p_if_not_blind": 0.63,
+        "p_blind": 0.4989,
+        "reason_blind": "If a second ballot is held by Wed night, election needs 42 there (hidden votes for Siegmund to avoid the dissolution vote, rumoured per dpa; October record of 4-5 unexplained AfD-side votes) ~0.33, or the full sequence (dissolution rejected despite AfD 39 + Left 8 = 47 able to carry it, then a third ballot with a 'No' option that is not a 39:39 tie) on the same days, which is unlikely (~0.08 of the rest) -> ~0.40. If no second ballot is held by then, the main way that happens is Siegmund reaching 42 in ballot one (~0.33 of all worlds) versus postponement to 15 Dec / withdrawn nominations / no sitting (~0.19), so p_if_not ~0.63. The Volksstimme note that a third ballot would likely be adjourned to 15 Dec and BSW's repeated pledge to abstain in every ballot keep p_if below one half.",
         "sources": [
-         "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-100.html",
-         "https://www.infranken.de/deutschland/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-art-6415755,PRINT"
+         "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-faq-100.html",
+         "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-ergebnis-zieschang,liveticker-ministerpraesident-wahl-106.html",
+         "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/faq-siegmund-afd-cdu-bsw-linke-spd-landtag-ablauf-2026-protest,wahl-ministerpraesident-118.html",
+         "https://www.infranken.de/deutschland/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-art-6415755",
+         "https://www.landtag.sachsen-anhalt.de/4-sitzungsperiode-1",
+         "https://www.stuttgarter-zeitung.de/politik/sachsen-anhalt-das-sind-die-optionen-der-afd-bei-der-ministerpraesidentenwahl-79799823.html",
+         "https://www.zdfheute.de/politik/deutschland/cdu-sachsen-anhalt-wahl-ministerpraesident-afd-siegmund-100.html",
+         "https://polymarket.com/event/next-ministerprasident-of-sachsen-anhalt-20260806155819619",
+         "https://kalshi.com/markets/kxsaxanhmp"
         ],
-        "at": "2026-12-07T19:41:58+01:00",
+        "at": "2026-12-07T21:24:12+01:00",
         "inputs": [
          "own-research",
          "dossier",
+         "union-of-facts",
          "signals",
-         "reference-data",
-         "union-of-facts"
+         "reference-data"
         ],
-        "p_if": 0.36,
-        "p_if_not": 0.5,
-        "reason": "Almost no change; p_if goes from 0.38 to 0.36 and p_if_not stays at 0.50. The union of facts adds no announced vote that reaches 42: Siegmund 39 against Zieschang 31-39, the BSW abstaining in every ballot, and an MDR reporter expecting the Left to find it hard to back Zieschang. If a second ballot is held, YES therefore rests mainly on hidden votes for Siegmund, which are plausible given Rausch's four unexplained votes and the dpa report of talk about hidden second-ballot votes to avoid a vote on new elections; I keep that at about 30%. One fact lowers the third-ballot route slightly: Volksstimme/MZ name an adjournment to 15 Dec specifically for a third ballot. A third ballot also needs a prior rejected dissolution vote, and by the announcements it would end 39:39 with the court-ordered 'No' option. If no second ballot is held by Wednesday, the main YES path is a first-ballot election, unchanged from my final step. Nothing in the union-of-facts file names Wednesday 9 Dec at all.",
-        "searches_group": 8,
-        "p": 0.4174,
-        "p_blind": 0.4132,
+        "p_if": 0.4,
+        "p_if_not": 0.64,
+        "p": 0.5032,
+        "reason": "Unchanged after the union of facts: I had already read every fact in it, including the closing one (Schulze filing Zieschang's nomination on Monday evening; all 15 CDU members said to be able to vote for her). If a second ballot is held by Wed night (p_if 0.40): election needs 42 there, so about 0.33 on hidden votes for Siegmund (October record: Rausch 48 = AfD+BSW+4, Tillschneider 44 despite BSW's no; dpa rumour of hidden votes to avoid the dissolution vote; Höhne expects defectors possible), plus a small share (~0.08 of the rest) for the full same-day sequence of a rejected dissolution and then a third ballot that is not a tie. The 39:39 third-ballot tie with a 'No' option, AfD+Left's 47 votes for dissolution and adjournment to 15 Dec keep that share small. If there is no second ballot by then (p_if_not 0.64), the main route is Siegmund at 42 in ballot one (~0.33 of all worlds) against postponement, withdrawn nominations or no sitting (~0.19). A CDU candidate makes CDU defections visible in the count, which is why ballot one is not higher. Undated Siegmund markets (0.835-0.90) barely bear on timing. Our earlier figures in this case have only one resolved claim, too few to correct by.",
+        "searches": 8,
         "rounds": [
+         {
+          "p": 0.5032,
+          "p_if": 0.4,
+          "p_if_not": 0.64,
+          "at": "2026-12-07T21:20:36+01:00",
+          "inputs": [
+           "own-research",
+           "dossier",
+           "union-of-facts",
+           "signals",
+           "reference-data"
+          ],
+          "reason": "evening check: rerun after the vendors' confirmed facts (before the union of facts); If a second ballot is held by Wed night, election needs 42 there (hidden votes for Siegmund to avoid the dissolution vote, rumoured per dpa; October record of 4-5 unexplained AfD-side votes) ~0.33, or the full sequence (dissolution rejected despite AfD 39 + Left 8 = 47 able to carry it, then a third ballot with a 'No' option that is not a 39:39 tie) on the same days, which is unlikely (~0.08 of th"
+         },
+         {
+          "p": 0.4174,
+          "p_if": 0.36,
+          "p_if_not": 0.5,
+          "at": "2026-12-07T19:41:58+01:00",
+          "inputs": [
+           "own-research",
+           "dossier",
+           "signals",
+           "reference-data",
+           "union-of-facts"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         },
          {
           "p": 0.4292,
           "p_if": 0.38,
@@ -3121,34 +3531,60 @@
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-07T19:16:14+01:00",
+        "at_blind": "2026-12-07T21:17:54+01:00",
         "inputs_blind": [
          "dossier",
+         "union-of-facts",
          "reference-data"
         ],
-        "p_if_blind": 0.2,
+        "p_if_blind": 0.25,
         "p_if_not_blind": 0.32,
-        "reason_blind": "Wider class: a head of government was elected within two days of a failed first ballot in 12 of 13 (n=13), but 9 of those 13 had a paper majority that merely leaked, so I move far below it (about -3.5 log-odds) on dated facts: by Monday's announcements the blocs stand 39 to 39 with five BSW abstentions. If a second ballot is held in the window, election needs three hidden votes for Siegmund in that ballot (about 15%, given he just fell short) or a completed third ballot by Wednesday night, which requires a rejected dissolution vote although AfD and Left have 47 votes for it, new ballot papers under the court order, and no 39-39 tie (about 5%). If no second ballot is held in the window, the only route to YES is election in the first ballot; that case is roughly a third of all the NO outcomes of the main claim (first-ballot election about 14% of all cases against about 44% NO in total). Main risk in both directions: the secret ballot, where BSW members voted for AfD candidates in October despite announcements.",
-        "base_rate": {
-         "class": "German head-of-government elections since 1990 with a failed first ballot: head of government elected within two days",
-         "rate": 0.92,
-         "n": 13,
-         "source": "/home/claude/overmorrow/data/dossiers/2026-12-10/de-lsa-premier-elected-10.md",
-         "hint": "no-paper-majority state-premier elections: 7 of 7 elected on the day (n=7)"
-        },
-        "at": "2026-12-07T19:42:22+01:00",
+        "p_blind": 0.2801,
+        "reason_blind": "Wider class 12/13 (n=13) elected within two days after a failed first ballot, hint 7/7, but both rest on paper majorities or a quickly reached relative-majority ballot; here the blocs stand 39:39 with five announced BSW abstentions (7 Dec), and the third ballot needs a rejected dissolution vote first and by the announcements ends in a tie. Case for YES if a second ballot is held: hidden votes for Siegmund (October: +4 and +5 in secret ballots; dpa reports talk of hidden second-ballot votes to avoid new elections) about 0.19, Zieschang at 42 via Left plus three BSW about 0.03, a full third-ballot sequence with a non-tie by Wednesday about 0.03: 0.25. If no second ballot is held by Wednesday, the only YES route is election in the first ballot: about 0.16 of the roughly 0.49 no-second-ballot mass, 0.32; the rest is postponement to 15 Dec or a slipped sitting (other-scheduled 0.078, taken as 0.04 here).",
+        "sources": [
+         "data/dossiers/2026-12-10/de-lsa-premier-elected-10.md",
+         "data/dossiers/2026-12-10/de-lsa-premier-elected-10.union.md",
+         "data/dossiers/2026-12-10/de-lsa-premier-elected-10.signals.md",
+         "node scripts/refdata/slip.mjs"
+        ],
+        "at": "2026-12-07T21:24:29+01:00",
         "inputs": [
          "dossier",
+         "union-of-facts",
          "reference-data",
-         "signals",
-         "union-of-facts"
+         "signals"
         ],
-        "p_if": 0.23,
-        "p_if_not": 0.32,
-        "reason": "p_if stays at 0.23; p_if_not moves from 0.35 to 0.32. Most of the union of facts was already in the dossier: 42 votes needed, 39 to 39 with five announced BSW abstentions, a dissolution vote that AfD and Left can carry before any third ballot, new ballot papers under the court order, and a tie on paper in a third ballot. The one fact new to me is that the CDU group decides only on Tuesday morning whether its members leave the chamber during the vote, as it had originally resolved; a walkout would remove the CDU as a source of hidden votes in the first ballot and leave only the five BSW members, so I lower the chance of a first-ballot election a little (about -0.15 log-odds), and that is the only route to YES when no second ballot is held in the window. For the second-ballot branch the facts cut both ways and cancel: dpa reports talk of hidden votes for Siegmund precisely in a second ballot to avoid the dissolution vote, and AfD members privately doubt a repeat of their result, while the Left may move to Zieschang, which still gives her only 39. A third ballot completed by Wednesday night remains about 5%: Volksstimme itself names adjournment to 15 December for it.",
-        "p": 0.2705,
-        "p_blind": 0.2528,
+        "p_if": 0.27,
+        "p_if_not": 0.33,
+        "p": 0.2958,
+        "reason": "Nothing changed: I had already read the union and the BILD fact (Schulze files Zieschang's nomination on 7 Dec; she is 'electable for all 15' CDU members) in round one, and it adds no vote to either side: Zieschang stays at 31, or 39 with the Left, against Siegmund's 39 and five announced BSW abstentions. Wider class 12/13 (n=13) elected within two days after a failed first ballot and hint 7/7 rest on paper majorities or a quickly reached relative-majority ballot, which this case lacks; a third ballot needs a rejected dissolution vote first (AfD+Left hold 47) and by the announcements ends 39:39. If a second ballot is held by Wednesday: hidden votes for Siegmund (October +4 and +5 in secret ballots, dpa on talk of hidden second-ballot votes) about 0.21, Zieschang at 42 about 0.03, a completed non-tied third ballot about 0.03: 0.27. If none is held, the only YES route is election in the first ballot, about 0.17 of roughly 0.49 no-second-ballot mass: 0.33; the rest is postponement to 15 Dec or a slipped sitting (other-scheduled 0.078, taken as 0.04). Our earlier 24% for Siegmund on Tuesday is consistent with this.",
         "rounds": [
+         {
+          "p": 0.2958,
+          "p_if": 0.27,
+          "p_if_not": 0.33,
+          "at": "2026-12-07T21:21:18+01:00",
+          "inputs": [
+           "dossier",
+           "union-of-facts",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening check: rerun after the vendors' confirmed facts (before the union of facts); Wider class 12/13 (n=13) elected within two days after a failed first ballot, hint 7/7, but both rest on paper majorities or a quickly reached relative-majority ballot; here the blocs stand 39:39 with five announced BSW abstentions (7 Dec), and a third ballot needs a rejected dissolution vote first and by the announcements ends in a tie. Case for YES if a second ballot is held: hidden votes for Si"
+         },
+         {
+          "p": 0.2705,
+          "p_if": 0.23,
+          "p_if_not": 0.32,
+          "at": "2026-12-07T19:42:22+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals",
+           "union-of-facts"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         },
          {
           "p": 0.284,
           "p_if": 0.23,
@@ -3166,30 +3602,55 @@
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
-        "at": "2026-12-07T19:42:26+01:00",
+        "anchor": "Vote-count model (unchanged): hidden votes for Siegmund, binomial models.mjs atleast 20 0.08 3 = 0.21 raised to 0.30 for the correlated BSW bloc; ballot 2 Siegmund >=42 about 0.30, Zieschang 42 about 0.02, third ballot won by Wed about 0.03 => p_if 0.35; first-ballot election 0.285 of 0.51 no-second-ballot worlds => p_if_not 0.55",
+        "sources": [
+         "https://polymarket.com/event/next-ministerprasident-of-sachsen-anhalt-20260806155819619",
+         "https://kalshi.com/markets/kxsaxanhmp",
+         "https://www.infranken.de/deutschland/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-art-6415755",
+         "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-szenarien-bsw-100.html",
+         "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/faq-siegmund-afd-cdu-bsw-linke-spd-landtag-ablauf-2026-protest,wahl-ministerpraesident-118.html",
+         "https://www.volksstimme.de/sachsen-anhalt/landespolitik/ministerpraesident-wahl-liveticker-afd-siegmund-angern-grimm-benne-zieschang-4366520",
+         "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-ergebnis-zieschang,liveticker-ministerpraesident-wahl-106.html",
+         "https://www.bild.de/politik/ministerpraesidenten-wahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-cdu-kandidatin-6b16edeab7d040826c923cb7"
+        ],
+        "at": "2026-12-07T21:24:47+01:00",
         "inputs": [
          "dossier",
+         "union-of-facts",
          "reference-data",
-         "signals",
-         "union-of-facts"
+         "signals"
         ],
-        "p_if": 0.38,
-        "p_if_not": 0.44,
-        "reason": "The anchor stays the model from my final step: the wider class (12 of 13 heads of government elected within two days of a failed first ballot) cut hard because nobody has 42 by the announcements, with p_if built from hidden votes in ballot two plus a third ballot by Wednesday, and p_if_not from election in the first ballot against a failed first ballot followed by postponement. The union of facts moves p_if up slightly (0.35 to 0.38) for two reasons. First, ZDF and MDR say all ballots and the dissolution vote can run in one sitting. Second, Volksstimme reports that many AfD members privately doubt they could repeat their 6 September result, which makes it less certain that AfD and Left carry the dissolution and so leaves room for a third ballot. The open CDU decision on whether to leave the chamber also matters, because it would lower the bar in a third ballot. Against that, the MDR reporter expects the Left to find it hard to back Zieschang, which keeps ballots one and two near 39 to 31 or 39 to 39. Nothing in the union changes the first-ballot odds, so p_if_not stays at 0.44. From our earlier figures (Siegmund on Tuesday at 24%) I keep a first-ballot election plausible but not the base case. Main risk: the second ballot is put off to 15 December, or the opponents hold firm at 39 against 39.",
-        "anchor": {
-         "kind": "model",
-         "value": 0.39,
-         "source": "seat arithmetic and wider class 12/13 adjusted for no paper majority; implied unconditional 0.55x0.35+0.45x0.44"
-        },
-        "base_rate": {
-         "class": "German head-of-government elections since 1990 whose first ballot failed: head of government elected within two days",
-         "rate": 0.92,
-         "n": 13,
-         "source": "dossier de-lsa-premier-elected-10.md Base rate",
-         "hint": "7 of 7 premiers elected the same day in elections without a paper majority (n=7)"
-        },
-        "p": 0.407,
+        "p_if": 0.35,
+        "p_if_not": 0.55,
+        "p": 0.436,
+        "reason": "Unchanged after reading the union. Tonight's confirmed fact (CDU files Zieschang's nomination, said to be electable for all 15 CDU members) was already in my evening dossier and in my figures. The union adds the third-ballot details: the Volksstimme report that many AfD members privately doubt they would repeat their result in a new election, which makes a third ballot without dissolution slightly more plausible; and Höhne's view that defectors from BSW or CDU are possible. But the court-ordered 'No' option and 39 v 39 with BSW abstaining still point to a tie, and the dpa line that dissolution and third ballot may each be adjourned keeps that route small by Wednesday. So I keep 0.35 if a second ballot is held, driven by secret defections in ballot 2. I keep 0.55 if none is held, where YES needs a first-ballot election and the rest is postponement. Markets: no dated market; Polymarket's undated 0.865 for Siegmund also covers new elections, so it does not move these conditionals. Earlier figures in this case: caution only.",
         "rounds": [
+         {
+          "p": 0.436,
+          "p_if": 0.35,
+          "p_if_not": 0.55,
+          "at": "2026-12-07T21:18:35+01:00",
+          "inputs": [
+           "dossier",
+           "union-of-facts",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening check: rerun after the vendors' confirmed facts (before the union of facts); Wider class: 12 of 13 German heads of government elected within two days of a failed first ballot, but the 7-case hint and the dossier show this case lacks the usual paper majority: 39 AfD v 39 (if the Left joins Zieschang) with 5 BSW abstaining, so ballot 2 is decided only by secret defections; a third ballot needs a rejected dissolution (AfD+Left hold 47) and the court-ordered 'No' option makes "
+         },
+         {
+          "p": 0.407,
+          "p_if": 0.38,
+          "p_if_not": 0.44,
+          "at": "2026-12-07T19:42:26+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals",
+           "union-of-facts"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         },
          {
           "p": 0.3905,
           "p_if": 0.35,
@@ -3207,32 +3668,57 @@
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-07T19:16:16+01:00",
+        "at_blind": "2026-12-07T21:17:39+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_if_blind": 0.8,
-        "p_if_not_blind": 0.4,
-        "reason_blind": "If a second ballot is held, a Minister-President is elected by 9 Dec if someone reaches 42 in ballot two or if a third ballot (simple majority, CDU says it will then be in the room) is held the same or next day; Siegmund says he will run only in ballot one, so a plurality winner such as Zieschang or von Angern is plausible; risk is a break or adjournment after ballot two or three. If no second ballot is held, the likeliest reason is that Siegmund won in the first ballot (YES), the other branch is a postponement (NO); I put about 40% on YES in that branch.",
+        "p_if_blind": 0.15,
+        "p_if_not_blind": 0.22,
+        "p_blind": 0.1801,
+        "reason_blind": "If a second ballot is held, the first failed and a second needs the same 42 votes; with 39:39 and BSW abstaining, success needs defectors, about 15%; a third ballot needs a dissolution vote first so not by Wed. If no second ballot, the main route is election in the first ballot (about 11% unconditional) against postponement or a failed first ballot with a later second, so about 22% in that branch. Secret ballot and a split CDU group keep a surprise first-ballot win possible.",
         "sources": [
-         "https://www.volksstimme.de/panorama/mp-wahl-cdu-will-im-dritten-wahlgang-im-plenarsaal-sein-4338611",
-         "https://www.volksstimme.de/panorama/schulze-bereitet-amtsubergabe-in-sachsen-anhalt-vor-4366960"
+         "https://www.freitag.de/autoren/sebastian-baehr/wahl-in-sachsen-anhalt-kann-tamara-zieschang-afd-mann-ulrich-siegmund-stoppen",
+         "https://systemische-politikberatung.de/ministerpraesidentenwahl-sachsen-anhalt/",
+         "data/dossiers/2026-12-10/de-lsa-premier-elected-10.union.md"
         ],
-        "at": "2026-12-07T19:42:53+01:00",
+        "at": "2026-12-07T21:24:58+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals",
          "union-of-facts"
         ],
-        "p_if": 0.38,
-        "p_if_not": 0.45,
-        "reason": "Lowered p_if from 0.85 to 0.38. The union file corrects my earlier assumption that a third ballot follows at once and elects a plurality winner: after a failed second ballot the Landtag must first vote on ending its term (AfD 39 plus Left 8 can pass it, and the Left has resolved to vote for it), and only if that fails does a third ballot follow; the third ballot also needs a No option, and by the announced votes it is 39 for Siegmund against 39 No with 5 BSW abstentions, which elects nobody; the sitting is called for 8 Dec only and a third ballot might be adjourned to 15 Dec. So a YES given a second ballot rests mainly on Siegmund reaching 42 in ballot two through hidden votes (this Landtag gave Rausch four more votes than AfD plus BSW hold; the AfD leader expects election in ballot one or two; markets put him at about 0.83 eventually), which I put near 30-35%, plus a small share for a same-day third ballot with defectors. p_if_not stays near 0.45: the no-second-ballot branch is mainly a first-ballot Siegmund win (YES), against a postponement or adjournment (NO).",
-        "searches_group": 4,
-        "p": 0.394,
-        "p_blind": 0.72,
+        "p_if": 0.17,
+        "p_if_not": 0.2,
+        "p": 0.1829,
+        "reason": "Little changed. The union confirms the arithmetic: 39 AfD against 39 for CDU, SPD, Greens and Left, BSW 5 abstaining, so nobody reaches 42 unless secret-ballot defectors appear (Rausch drew four extra votes in the Landtag election; dpa reports talk of hidden votes for Siegmund in a second ballot). A third ballot by Wednesday is very unlikely because AfD (39) plus Left (8) can pass the dissolution vote first, so election can only come in ballot 1 or 2. I keep p_if at 0.17 (second ballot held, defectors needed) and p_if_not at 0.20 (mostly a first-ballot surprise, the rest are postponement branches).",
         "rounds": [
+         {
+          "p": 0.1886,
+          "p_if": 0.18,
+          "p_if_not": 0.2,
+          "at": "2026-12-07T21:21:37+01:00",
+          "inputs": [
+           "own-research",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening check: rerun after the vendors' confirmed facts (before the union of facts); If a second ballot is held, the first failed and a second needs the same 42 votes; with 39:39 and BSW abstaining, success needs defectors, about 15%; a third ballot needs a dissolution vote first so not by Wed. If no second ballot, the main route is election in the first ballot (about 11% unconditional) against postponement or a failed first ballot with a later second, so about 22% in that branch."
+         },
+         {
+          "p": 0.394,
+          "p_if": 0.38,
+          "p_if_not": 0.45,
+          "at": "2026-12-07T19:42:53+01:00",
+          "inputs": [
+           "own-research",
+           "reference-data",
+           "signals",
+           "union-of-facts"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         },
          {
           "p": 0.78,
           "p_if": 0.85,
@@ -3250,8 +3736,8 @@
       ],
       "missing": [],
       "disagreement": {
-       "cause": "inputs",
-       "note": "Round one spanned 50 points on the implied figure (chance if a second ballot is held: 0.34, 0.38, 0.23, 0.35, 0.85): The outsider assumed a third ballot with a plurality winner would follow the same or next day and that Siegmund runs only in the first ballot; it lacked the dossier facts that a third ballot needs a rejected dissolution vote, that the court ordered a 'No' option, that the blocs tie with the BSW abstaining in every ballot, and that Siegmund withdrew the first-ballot-only line in November. The four forecasters with the dossier describe the same routes. All five were given the union of facts without figures (data/dossiers/2026-12-10/de-lsa-premier-elected-10.union.md) and forecast once more; the spread after it is 17 points."
+       "cause": "genuine",
+       "note": "Evening check (7 Dec, after the vendors' confirmed facts): the five implied figures spanned 33 points, the outsider lowest. All five were given the updated union of facts (data/dossiers/2026-12-10/de-lsa-premier-elected-10.union.md, now ending with tonight's fact on the CDU filing Zieschang's nomination) and forecast once more; none moved by more than a point. Same facts, different judgement on hidden votes for Siegmund in a secret ballot and on whether a third ballot can follow by Wednesday: the spread is kept and the evidence is mixed. Evening desk: Round one spanned 50 points on the implied figure (chance if a second ballot is held: 0.34, 0.38, 0.23, 0.35, 0.85): The outsider assumed a third ballot with a plurality winner would follow the same or next day and that Siegmund runs only in the first ballot; it lacked the dossier facts that a third ballot needs a rejected dissolution vote, that the court ordered a 'No' option, that the blocs tie with the BSW abstaining in every ballot, and that Siegmund withdrew the first-ballot-only line in November. The four forecasters with the dossier describe the same routes. All five were given the union of facts without figures (data/dossiers/2026-12-10/de-lsa-premier-elected-10.union.md) and forecast once more; the spread after it is 17 points."
       },
       "base_rate": {
        "class": "German head-of-government elections since 1990 whose first ballot elected nobody: a head of government elected within two days of the first ballot",
@@ -3264,15 +3750,15 @@
         "n": 7
        }
       },
-      "combined": 0.3741,
+      "combined": 0.3769,
       "combination": {
        "method": "depends",
-       "note": "main figure (0.68) × p_if + (1 − main) × p_if_not; p_if and p_if_not are the geometric means of the five forecasters' odds; each agent's p is the same formula with that agent's own figures",
-       "p_if": 0.341,
-       "p_if_not": 0.4445
+       "note": "main figure (0.57) × p_if + (1 − main) × p_if_not; p_if and p_if_not are the geometric means of the five forecasters' odds; each agent's p is the same formula with that agent's own figures",
+       "p_if": 0.3184,
+       "p_if_not": 0.4545
       },
       "calibrated": null,
-      "spread": 0.173,
+      "spread": 0.3316,
       "research": {
        "at": "2026-12-07T19:35:01+01:00",
        "question": "By Monday evening's announcements, can any candidate reach 42 in a second ballot, and can a third ballot with a relative majority be reached and decided by Wednesday night; in particular, what do the Left and the BSW do after the first ballot?",
@@ -3351,6 +3837,31 @@
          "trace": "data/dossiers/2026-12-10/de-lsa-premier-elected-10.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-07T21:26:20+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 16,
+       "facts_confirmed": 0,
+       "added": [
+        "https://www.bild.de/politik/ministerpraesidenten-wahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-cdu-kandidatin-6b16edeab7d040826c923cb7"
+       ],
+       "reforecast": true,
+       "before": 0.3741,
+       "after": 0.3769,
+       "material": [
+        "CDU group leader Sven Schulze told BILD on Monday evening he would officially file Zieschang's nomination with the Landtag that evening, and the CDU group's business manager said Zieschang is electable for all 15 CDU members."
+       ],
+       "also_added_from_sibling": [
+        "https://www.bild.de/politik/ministerpraesidenten-wahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-cdu-kandidatin-6b16edeab7d040826c923cb7"
+       ],
+       "already_in_dossier": 18,
+       "dropped": [],
+       "checked_by": "claude-opus-5-5"
       }
      }
     }
@@ -4579,7 +5090,7 @@
      "kind": "binary",
      "label": "Transition for existing hen farms at most 12 years",
      "text": "The legislative proposal the European Commission adopts on Wednesday 9 December 2026 gives existing laying-hen farms a transition of at most 12 years to end cage housing.",
-     "criterion": "YES if a proposal adopted and published or presented by the Commission by 23:59 Brussels time on 9 Dec 2026 sets, for existing laying-hen holdings, an end of cage housing no later than 12 years after the act's entry into force (or application); if the text gives a fixed calendar date instead, YES if that date is not later than 31 Dec 2038. NO if the period is longer than 12 years or the date later than 31 Dec 2038, if no end date or period for existing laying-hen holdings is set, or if no such proposal is adopted on 9 Dec (postponement = NO). Source: Commission press release / Q&A / the proposal text of 9 Dec, or Agence Europe / Euractiv. If these are late or unreadable, the claim stays pending, not NO.",
+     "criterion": "YES if a proposal adopted and published or presented by the Commission by 23:59 Brussels time on 9 Dec 2026 sets, for existing laying-hen holdings, an end of cage housing no later than 12 years after the act's entry into force. A period the text counts from a later date (such as the date of application) is counted from entry into force by adding the interval between entry into force and that date as the text sets it; if the text gives a fixed calendar date instead, YES if that date is not later than 31 Dec 2038. If the proposal's legal text and the Commission's press release or Q&A differ, the legal text decides. NO if the period so counted is longer than 12 years or the date later than 31 Dec 2038, if no end date or period for existing laying-hen holdings is set, or if no such proposal is adopted on 9 Dec (postponement = NO). Source: the proposal text of 9 Dec, else the Commission press release / Q&A, or Agence Europe / Euractiv. If these are late or unreadable, the claim stays pending, not NO.",
      "resolution_source": "https://ec.europa.eu/commission/presscorner/home/en ; https://agenceurope.eu/en/bulletin/sommaire ; https://www.euractiv.com/",
      "schedule": "official",
      "slip_class": "eu-commission-adoption",
@@ -4594,7 +5105,7 @@
      "cs": {
       "label": "Přechodné období pro stávající chovy nejvýše 12 let",
       "text": "Legislativní návrh, který Evropská komise přijme ve středu 9. prosince 2026, dá stávajícím chovům nosnic na ukončení klecového ustájení přechodné období nejvýše 12 let.",
-      "criterion": "ANO, pokud návrh přijatý a zveřejněný nebo představený Komisí do 23:59 bruselského času 9. prosince 2026 stanoví pro stávající chovy nosnic konec klecového ustájení nejpozději 12 let od vstupu předpisu v platnost (nebo od jeho použitelnosti); uvede-li text místo lhůty pevné datum, pak ANO, pokud toto datum není pozdější než 31. prosince 2038. NE, pokud je lhůta delší než 12 let nebo datum pozdější než 31. prosince 2038, pokud návrh pro stávající chovy nosnic žádnou lhůtu ani datum nestanoví nebo pokud 9. prosince žádný takový návrh přijat nebude (odklad = NE). Zdroj: tisková zpráva Komise, otázky a odpovědi nebo text návrhu z 9. prosince, případně Agence Europe či Euractiv. Budou-li opožděné nebo nečitelné, zůstává tvrzení nevyhodnocené, nikoli NE."
+      "criterion": "ANO, pokud návrh přijatý a zveřejněný nebo představený Komisí do 23:59 bruselského času 9. prosince 2026 stanoví pro stávající chovy nosnic konec klecového ustájení nejpozději 12 let od vstupu předpisu v platnost. Lhůta, kterou text počítá od pozdějšího data (například od data použitelnosti), se přepočte od vstupu v platnost tak, že se k ní přičte doba mezi vstupem v platnost a tímto datem, jak ji text stanoví; uvede-li text místo lhůty pevné datum, pak ANO, pokud toto datum není pozdější než 31. prosince 2038. Liší-li se právní text návrhu od tiskové zprávy nebo otázek a odpovědí Komise, rozhoduje právní text. NE, pokud je takto počítaná lhůta delší než 12 let nebo datum pozdější než 31. prosince 2038, pokud návrh pro stávající chovy nosnic žádnou lhůtu ani datum nestanoví nebo pokud 9. prosince žádný takový návrh přijat nebude (odklad = NE). Zdroj: text návrhu z 9. prosince, jinak tisková zpráva Komise či otázky a odpovědi, případně Agence Europe či Euractiv. Budou-li opožděné nebo nečitelné, zůstává tvrzení nevyhodnocené, nikoli NE."
      },
      "dossier": "data/dossiers/2026-12-10/eu-cages-transition-10.md",
      "signals": "data/dossiers/2026-12-10/eu-cages-transition-10.signals.md",
@@ -4808,6 +5319,17 @@
         }
        ]
       }
+     },
+     "wording_check": {
+      "at": "2026-12-07T21:25:45+01:00",
+      "flagged_by": [
+       "openai",
+       "google",
+       "xai"
+      ],
+      "changed": true,
+      "was": "YES if a proposal adopted and published or presented by the Commission by 23:59 Brussels time on 9 Dec 2026 sets, for existing laying-hen holdings, an end of cage housing no later than 12 years after the act's entry into force (or application); if the text gives a fixed calendar date instead, YES if that date is not later than 31 Dec 2038. NO if the period is longer than 12 years or the date later than 31 Dec 2038, if no end date or period for existing laying-hen holdings is set, or if no such proposal is adopted on 9 Dec (postponement = NO). Source: Commission press release / Q&A / the proposal text of 9 Dec, or Agence Europe / Euractiv. If these are late or unreadable, the claim stays pending, not NO.",
+      "why": "All three models described a real case the criterion left open: the proposal counts the period from the date of application (often one to two years after entry into force), or the legal article sets a fixed date while the press release or Q&A speaks of 12 years. The old text allowed 'entry into force (or application)' without saying which controls. The dossier's risk list already treated a period counted from application that ends more than 12 years after entry into force as NO, and the leaked draft counts from entry into force, so the criterion now measures from entry into force (adding any gap to the application date) and lets the legal text decide over press material. What is forecast is unchanged: the claim text (at most 12 years for existing laying-hen farms) stays as it was."
      }
     }
    ]
@@ -5171,6 +5693,34 @@
          "trace": "data/dossiers/2026-12-10/fr-senate-plf-votes-10.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-07T21:26:20+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 20,
+       "facts_confirmed": 4,
+       "added": [
+        "https://www.publicsenat.fr/actualites/politique/photovoltaiques-le-senat-supprime-la-possibilite-pour-letat-de-resilier-avant-leur-terme-danciens-contrats-dachat-delectricite-solaire",
+        "https://x.com/publicsenat/status/2129986919648108688",
+        "https://nosparlementaires.fr/actualites/portrait-marie-caroline-le-pen-senatoriales-sarthe",
+        "https://www.publicsenat.fr/actualites/politique/budget-2027-calendrier-49-3-ordonnancesquelles-sont-les-echeances-a-venir-et-les-scenarios-possibles"
+       ],
+       "reforecast": false,
+       "before": 0.5003,
+       "material": [],
+       "already_in_dossier": 10,
+       "dropped": [
+        {
+         "fact": "Google's cited page for the 70-day deadline (village-justice.com via redirect)",
+         "url": "https://www.village-justice.com/articles/plf-2027-crypto-actifs-sursis-imposition-sur-les-echanges-avec-les-stablecoins,60449.html",
+         "why": "The redirected page does not give the 17 Dec date. The fact was confirmed on Public Sénat instead (see confirmed)."
+        }
+       ],
+       "checked_by": "claude-opus-5-5"
       }
      }
     },
@@ -6958,157 +7508,203 @@
      },
      "dossier": "data/dossiers/2026-12-10/eu-gc-nuctech-10.md",
      "signals": "data/dossiers/2026-12-10/eu-gc-nuctech-10.signals.md",
-     "probability": 0.75,
+     "probability": 0.68,
      "forecast": {
       "agents": [
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-07T19:15:53+01:00",
+        "at_blind": "2026-12-07T21:17:52+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.72,
-        "p_held_blind": 0.96,
-        "p_if_held_blind": 0.75,
-        "reason_blind": "No sourced wide class; on the class alone I stay within 15-85%. Challenges to Commission inspection decisions are mostly dismissed, but partial annulments do occur (I start near 0.70 dismissed in full); the hint is Nuctech's 0 of 2 in interim proceedings, where the President found three of five pleas merely stated, which I count as up about 0.25 log-odds. The extraterritorial legal-hold request on mailboxes in China is the most exposed part and a partial annulment there makes the claim NO, so I do not move further. Held 0.96: cjeu-judgment slip 0.018 plus a small extra risk because the date rests on an MLex headline, not the court calendar. Main risk: the court sets first limits on Art. 14 FSR and annuls the related requests in part.",
+        "p_blind": 0.62,
+        "p_held_blind": 0.98,
+        "p_if_held_blind": 0.63,
+        "reason_blind": "No wider class in pipeline/reference-data (General Court annulment statistics not obtained); from general knowledge roughly two-thirds to three-quarters of annulment actions before the General Court are dismissed in full, and challenges to Commission inspection decisions mostly fail, but partial annulments for over-broad scope are not rare (Casino/Intermarché/Les Mousquetaires 2020 and two others cited in the dossier). Adjustments: novel FSR Art. 14 question on extraterritorial mailboxes in China, judged by an extended chamber (signals legal importance, mild move toward partial annulment of the legal-hold request), versus Nuctech losing both interim rounds with three pleas 'merely stated', and the possibility the later requests are held non-actionable (inadmissible counts as YES). Hint (n=2 interim rounds lost) used only as a small upward nudge. Delivery: curia judicial calendar lists judgment T-284/24 on 9 Dec 09:30; slip class cjeu-judgment 0.018, so p_held 0.98.",
         "base_rate": {
-         "class": "General Court actions against Commission inspection decisions dismissed in full (unsourced prior)",
-         "rate": 0.7,
+         "class": "none in reference data; general knowledge: General Court actions for annulment dismissed in full (approx.)",
+         "rate": 0.68,
          "n": 0,
-         "source": "no class of >=10 available; slip from node scripts/refdata/slip.mjs cjeu-judgment (0.018)",
-         "hint": "Nuctech interim measures refused at GC (Aug 2024) and CJ (Mar 2025), n=2"
+         "hint": {
+          "class": "Nuctech interim-measure rounds in this case lost",
+          "rate": 1,
+          "n": 2
+         }
         },
-        "at": "2026-12-07T19:21:36+01:00",
+        "sources": [
+         "data/dossiers/2026-12-10/eu-gc-nuctech-10.md",
+         "node scripts/refdata/slip.mjs cjeu-judgment"
+        ],
+        "at": "2026-12-07T21:19:28+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.72,
-        "p_held": 0.96,
-        "p_if_held": 0.75,
-        "reason": "Final: unchanged from blind; no market, bookmaker or model matches this judgment and we have no earlier figures in this case, so nothing moves the base-rate estimate. Blind reasoning: No sourced wide class; on the class alone I stay within 15-85%. Challenges to Commission inspection decisions are mostly dismissed, but partial annulments do occur (I start near 0.70 dismissed in full); the hint is Nuctech's 0 of 2 in interim proceedings, where the President found three of five pleas merely stated, which I count as up about 0.25 log-odds. The extraterritorial legal-hold request on mailboxes in China is the most exposed part and a partial annulment there makes the claim NO, so I do not move further. Held 0.96: cjeu-judgment slip 0.018 plus a small extra risk because the date rests on an MLex headline, not the court calendar. Main risk: the court sets first limits on Art. 14 FSR and annuls the related requests in part."
+        "p": 0.62,
+        "p_held": 0.98,
+        "p_if_held": 0.63,
+        "reason": "No wider class in pipeline/reference-data (General Court annulment statistics not obtained); from general knowledge roughly two-thirds to three-quarters of annulment actions before the General Court are dismissed in full, and challenges to Commission inspection decisions mostly fail, but partial annulments for over-broad scope are not rare (Casino/Intermarché/Les Mousquetaires 2020 and two others cited in the dossier). Adjustments: novel FSR Art. 14 question on extraterritorial mailboxes in China, judged by an extended chamber (signals legal importance, mild move toward partial annulment of the legal-hold request), versus Nuctech losing both interim rounds with three pleas 'merely stated', and the possibility the later requests are held non-actionable (inadmissible counts as YES). Hint (n=2 interim rounds lost) used only as a small upward nudge. Delivery: curia judicial calendar lists judgment T-284/24 on 9 Dec 09:30; slip class cjeu-judgment 0.018, so p_held 0.98. Signals: no market matched; our earlier figures in this case: none, so nothing to take from them; figures unchanged.",
+        "rounds": [
+         {
+          "p": 0.72,
+          "at": "2026-12-07T19:21:36+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-07T19:17:56+01:00",
+        "at_blind": "2026-12-07T21:18:10+01:00",
         "inputs_blind": [
-         "own-research",
-         "reference-data"
+         "own-research"
         ],
-        "p_blind": 0.65,
-        "p_held_blind": 0.98,
-        "p_if_held_blind": 0.67,
-        "reason_blind": "Start from challenges to Commission inspection decisions (mostly antitrust dawn raids): most are dismissed, but a sizeable minority end in partial annulment (Intermarché/Casino 2020, upheld in part on appeal in 2023), so roughly 70% full dismissal. The interim-relief rulings went against Nuctech at both the GC (2024) and the Court of Justice (March 2025). Adjustment down about -0.2 log-odds: the case went to an extended five-judge chamber (hearing 14 April 2026, VBB) on novel questions - whether data on servers in China that Chinese law bars from export is 'accessible' under Art. 14(2)(b) FSR and compatibility with public international law - which raises the chance of a partial annulment of the data-production requests. Slip risk 1.8%. Main risk: the court annuls only the requests for China-held mailboxes, which counts as NO.",
-        "base_rate": {
-         "class": "Challenges to Commission inspection decisions dismissed in full at the General Court",
-         "rate": 0.7,
-         "n": 0,
-         "source": "own estimate from GC dawn-raid case law",
-         "hint": "first FSR inspection case; extended composition"
-        },
+        "p_blind": 0.7,
+        "reason_blind": "MLex (14 Nov, updated 26 Nov) reports that the General Court will deliver its judgment in Nuctech's challenge to the FSR inspections on 9 Dec. Announced delivery dates rarely slip (about 2%). Class: actions against Commission inspection decisions and information requests at the General Court. Most are dismissed in full, but partial annulments occur (for example Casino/Intermarché on the scope of the inspection), so I put full dismissal at about 70%. The interim-relief requests failed both at the General Court (2024) and on appeal at the Court of Justice (Reuters, March 2025), which suggests the claimed illegality is not obvious. Nuctech's points on the scope of the extraterritorial requests and the first-ever FSR inspection add some risk of a partial annulment. Roughly 0.98 that the judgment is delivered times 0.72 for full dismissal, rounded to 0.70.",
         "sources": [
+         "https://www.mlex.com/mlex/articles/2550188",
+         "https://www.aol.com/news/chinese-security-firm-nuctech-loses-183029236.html",
+         "https://curia.europa.eu/site/plugins/CalCuriaPlugin/jsp/exportJudicialCalendar.jsp",
          "https://vbb.com/articles/eu-foreign-subsidies-regulation-fsr-vbb-acts-in-first-challenge-to-inspections-and-requests-to-access-digital-material/",
-         "https://www.aol.com/chinese-security-firm-nuctech-loses-183029236.html"
+         "https://legalblogs.wolterskluwer.com/competition-blog/partial-annulment-of-european-commission-decisions-to-order-dawn-raid-inspections/"
         ],
-        "at": "2026-12-07T19:25:40+01:00",
+        "at": "2026-12-07T21:20:20+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals",
          "reference-data"
         ],
-        "p": 0.65,
-        "p_held": 0.97,
-        "p_if_held": 0.67,
-        "reason": "Unchanged at 0.65. The dossier confirms what I had found (interim relief refused by the GC in Aug 2024 and the Court of Justice in Mar 2025, three of five pleas only 'merely stated'; first judgment on Art. 14 FSR) and adds the MLex report of a 9 Dec ruling date, not confirmed on the court calendar, so p_held 0.97. The extended-composition hearing on the extraterritorial China-held mailboxes still leaves a meaningful chance of a partial annulment of the data requests, which is NO. No market or model; no earlier figures of ours in this case.",
-        "searches_group": 8
+        "p": 0.6,
+        "reason": "The curia judicial calendar now confirms delivery of T-284/24 on 9 Dec at 09:30, so I put the chance it is held at about 0.99. Class: challenges to Commission inspection decisions are usually dismissed, but partial annulments on scope are a recurring outcome (Casino, Intermarché and Les Mousquetaires in 2020, after two earlier ones). The case sits before the Fourth Chamber in extended composition, the first judgment on Art. 14 FSR, and a central issue is the legal hold on and production of 21 mailboxes stored in China. Extended composition and a novel extraterritorial question raise the chance that the court sets limits and annuls the requests in part, which would make the claim NO. The failed interim-relief bids (General Court 2024, Court of Justice 2025) speak only to a prima facie case. I lower my blind 0.70 to about 0.99 × 0.61. Our earlier figures in this case: none; no market exists.",
+        "searches": 4,
+        "rounds": [
+         {
+          "p": 0.65,
+          "at": "2026-12-07T19:25:40+01:00",
+          "inputs": [
+           "own-research",
+           "dossier",
+           "signals",
+           "reference-data"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-07T19:16:18+01:00",
+        "at_blind": "2026-12-07T21:17:56+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.68,
-        "p_held_blind": 0.96,
-        "p_if_held_blind": 0.71,
-        "reason_blind": "No class of 10 or more comparable cases is given, so the class alone stays inside 15-85%; the hint is Nuctech's two failed interim attempts (n=2), which test prima facie case and urgency, not merits. Held: slip rate 0.018 plus about 2 points because the date comes from an MLex headline (updated 26 Nov) and not from the court calendar (p_held 0.96). Case for NO if held: challenges to Commission inspection decisions are the type of annulment action where partial annulment is comparatively frequent, because the court checks whether the Commission had sufficient indications for each part of the inspection's scope; this is the first judgment on Art. 14 FSR, and the request reaching mailboxes stored in China is a separable act that could fall alone. Against that, the President found three of five pleas merely stated, the Court of Justice confirmed the refusal of interim measures including on the data-access point, and the later requests may be dismissed as inadmissible, which counts as dismissal; I put full dismissal at 0.71 given delivery. Main risk: partial annulment limited to scope or to the extraterritorial data requests.",
-        "base_rate": {
-         "class": "earlier rulings in the same case (interim measures)",
-         "rate": 1,
-         "n": 2,
-         "source": "dossier hint; wide class not obtained",
-         "hint": "2 of 2 against Nuctech, interim only"
-        },
-        "at": "2026-12-07T19:29:10+01:00",
+        "p_blind": 0.63,
+        "p_held_blind": 0.985,
+        "p_if_held_blind": 0.64,
+        "reason_blind": "Timing: slip class cjeu-judgment 0.018 (estimate, own 0/2); the Court's own calendar read tonight lists delivery 9 Dec 09:30, Fourth Chamber extended composition, so p_held 0.985. Case against full dismissal: no wide class with n was obtained, so I stay inside 15-85%; inspection decisions are the type of act the General Court trims (Casino/Intermarche/Les Mousquetaires 2020 and two earlier partial annulments), an extended composition on the first Art. 14 FSR case signals a point of principle, and the 21 mailboxes on servers in China raise a real public-international-law question where any annulment of one request makes the claim NO. For dismissal: both interim rulings (Aug 2024, Mar 2025) found no prima facie case, with three pleas merely asserted; the subsequent requests may be held not challengeable (inadmissible counts as dismissal); the Commission has since moved to the in-depth phase; EU courts usually uphold access to data reachable from EU entities. Honest estimate about 0.64 if delivered.",
+        "sources": [],
+        "at": "2026-12-07T21:20:50+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.68,
-        "p_held": 0.96,
-        "p_if_held": 0.71,
-        "reason": "Unchanged against the blind estimate: the signals file holds no matching market, no bookmaker price and no published model, so there is nothing to weigh against the dossier. Still p_held 0.96 (date from an MLex headline) and 0.71 for full dismissal given delivery, the main risk being a partial annulment limited to the scope of the inspection or to the mailboxes held in China. Earlier figures in this case: none, so nothing is taken from them."
+        "p": 0.63,
+        "p_held": 0.985,
+        "p_if_held": 0.64,
+        "reason": "Timing: slip class cjeu-judgment 0.018 (estimate, own 0/2); the Court's own calendar read tonight lists delivery 9 Dec 09:30, Fourth Chamber extended composition, so p_held 0.985. Case against full dismissal: no wide class with n was obtained, so I stay inside 15-85%; inspection decisions are the type of act the General Court trims (Casino/Intermarche/Les Mousquetaires 2020 and two earlier partial annulments), an extended composition on the first Art. 14 FSR case signals a point of principle, and the 21 mailboxes on servers in China raise a real public-international-law question where any annulment of one request makes the claim NO. For dismissal: both interim rulings (Aug 2024, Mar 2025) found no prima facie case, with three pleas merely asserted; the subsequent requests may be held not challengeable (inadmissible counts as dismissal); the Commission has since moved to the in-depth phase; EU courts usually uphold access to data reachable from EU entities. Honest estimate about 0.64 if delivered. Signals: no market or published model, and there are no earlier figures of ours in this case, so nothing to take from that record; blind figure kept.",
+        "rounds": [
+         {
+          "p": 0.68,
+          "at": "2026-12-07T19:29:10+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
-        "at": "2026-12-07T19:15:37+01:00",
+        "anchor": "No market or bookmaker (signals). Anchor = small reference set of General Court judgments on actions against Commission inspection/information-request decisions (from general knowledge, not read tonight: dismissed in full e.g. Prysmian 2014, Orange 2017, Alcogroup 2017 (inadmissible), Qualcomm RFI 2019, Meta RFI 2023; partial annulment e.g. Nexans 2012, Ceske drahy 2018, Casino/Intermarche/Mousquetaires 2020) -> roughly 5-6 of 10-11 dismissed in full, ~0.53; times p_held 0.98 (calendar-confirmed, slip class cjeu-judgment 0.018).",
+        "sources": [
+         "data/dossiers/2026-12-10/eu-gc-nuctech-10.md",
+         "data/dossiers/2026-12-10/eu-gc-nuctech-10.signals.md",
+         "https://curia.europa.eu/site/jcms/p1_1000081715/en/statistics-concerning-the-judicial-activity-of-the-general-court-2025"
+        ],
+        "at": "2026-12-07T21:18:15+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.7,
-        "p_held": 0.97,
-        "p_if_held": 0.72,
-        "reason": "No market exists; the anchor is the model slip rate for cjeu-judgment (0.018) times an outcome rate, with no wide class in the dossier and a 2-of-2 hint (Nuctech lost interim measures at both court levels), so I start inside the 15-85 band. Challenges to Commission inspection decisions usually fail on the merits, and the interim judge found three of five pleas merely stated, which supports about +0.9 log-odds towards dismissal; against that, this is the first judgment on Art. 14 FSR and a partial annulment limited to the legal-hold request for mailboxes stored in China is a realistic path to NO. p_held 0.97 is a little below the model because the date comes from an MLex headline, not the court calendar. No earlier figures of ours exist in this case, so nothing is taken from them. Main risk: partial annulment of the extraterritorial requests.",
-        "anchor": {
-         "kind": "model",
-         "value": 0.71,
-         "source": "slip.mjs cjeu-judgment 0.018 x outcome 0.72"
-        },
-        "base_rate": {
-         "class": "Nuctech's earlier attempts in this case (interim measures)",
-         "rate": 1,
-         "n": 2,
-         "source": "dossier hint",
-         "hint": "interim, not merits; no wide class"
-        }
+        "p": 0.5,
+        "reason": "Delivery is confirmed on the Court's own calendar for 9 Dec 09:30 (Fourth Chamber, extended composition), so postponement risk is ~2%. My anchor class of inspection-decision challenges gives about 0.53 for a full dismissal; the dossier shows the Court annulled dawn-raid decisions in part in several cases (2020 French retailers plus two others), which is exactly the NO path. Adjustments: extended composition and a first-ever FSR Art. 14 ruling on extraterritorial reach (21 mailboxes on servers in China) raise the chance the Court trims part of the requests (down); the interim-relief orders found three pleas merely stated and the legal-hold requests may be held non-challengeable, which counts as YES (up). Net about 0.51, times 0.98 -> 0.50. No earlier figures in this case.",
+        "searches": 1,
+        "rounds": [
+         {
+          "p": 0.7,
+          "at": "2026-12-07T19:15:37+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-07T19:15:31+01:00",
+        "at_blind": "2026-12-07T21:17:52+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.55,
-        "reason_blind": "Judgment delivery on the day is about 98 percent per the cjeu-judgment class (n=2, hint only). The General Court usually upholds Commission inspection decisions, but this is the first Foreign Subsidies Regulation inspection case and Nuctech has attacked reasoning and proportionality, so partial annulment of the decision or the related requests is plausible. I estimate about 57 percent for full dismissal. Main risk is a split outcome.",
-        "base_rate": {
-         "class": "cjeu-judgment",
-         "rate": 0.018,
-         "n": 2,
-         "source": "slip.mjs",
-         "hint": "small class, hint only"
-        },
-        "at": "2026-12-07T19:30:37+01:00",
+        "p_blind": 0.65,
+        "p_held_blind": 0.98,
+        "p_if_held_blind": 0.66,
+        "reason_blind": "MLex headline says Nuctech gets a 9 Dec ruling, so delivery is near certain (cjeu-judgment slip 1.8%). The General Court and Court of Justice already refused interim relief (T-284/24 R, C-720/24 P(R)) and the Commission's inspection powers were treated as lawful there; Commission usually wins on FSR inspection power, but a partial annulment on a ground such as statement of reasons or one request is a real path, so full dismissal about two in three.",
+        "sources": [
+         "https://www.mlex.com/mlex/trade/articles/2550188"
+        ],
+        "at": "2026-12-07T21:21:29+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "p": 0.55,
-        "reason": "Nothing changed against the blind estimate: no market, bookmaker or model matched this claim and there are no earlier figures in this case. Judgment delivery on the day is about 98 percent per the cjeu-judgment class (n=2, hint only). The General Court usually upholds Commission inspection decisions, but this is the first Foreign Subsidies Regulation inspection case and Nuctech has attacked reasoning and proportionality, so partial annulment of the decision or the related requests is plausible. I estimate about 57 percent for full dismissal. Main risk is a split outcome.",
-        "searches_group": 4
+        "p": 0.65,
+        "p_held": 0.98,
+        "p_if_held": 0.66,
+        "reason": "MLex headline says Nuctech gets a 9 Dec ruling, so delivery is near certain (cjeu-judgment slip 1.8%). The General Court and Court of Justice already refused interim relief (T-284/24 R, C-720/24 P(R)) and the Commission's inspection powers were treated as lawful there; Commission usually wins on FSR inspection power, but a partial annulment on a ground such as statement of reasons or one request is a real path, so full dismissal about two in three. Signals: no market or bookmaker; no earlier figures in this case.",
+        "searches": 4,
+        "rounds": [
+         {
+          "p": 0.55,
+          "at": "2026-12-07T19:30:37+01:00",
+          "inputs": [
+           "own-research",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         }
+        ]
        }
       ],
       "missing": [],
@@ -7124,7 +7720,7 @@
         "n": 2
        }
       },
-      "combined": 0.6622,
+      "combined": 0.6009,
       "combination": {
        "method": "calibrated",
        "weights": {
@@ -7140,11 +7736,11 @@
        },
        "version": "2026-12-07"
       },
-      "calibrated": 0.7476,
-      "spread": 0.17,
+      "calibrated": 0.6761,
+      "spread": 0.15,
       "decomposition": {
-       "p_held": 0.9653,
-       "p_if_held": 0.7769,
+       "p_held": 0.9827,
+       "p_if_held": 0.692,
        "p_if_not_held": 0
       },
       "research": {
@@ -7221,6 +7817,55 @@
          "trace": "data/dossiers/2026-12-10/eu-gc-nuctech-10.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-07T21:26:20+01:00",
+       "providers": [
+        "openai",
+        "xai",
+        "google"
+       ],
+       "facts_listed": 18,
+       "facts_confirmed": 5,
+       "added": [
+        "https://curia.europa.eu/site/plugins/CalCuriaPlugin/jsp/exportJudicialCalendar.jsp",
+        "https://ieu-monitoring.com/event/eu-court-of-justice-judicial-calendar-for-9-december-2026",
+        "https://vbb.com/articles/eu-foreign-subsidies-regulation-fsr-vbb-acts-in-first-challenge-to-inspections-and-requests-to-access-digital-material/",
+        "https://theconversation.com/could-lawfare-become-warfare-between-brussels-and-beijing-294290",
+        "https://legalblogs.wolterskluwer.com/competition-blog/partial-annulment-of-european-commission-decisions-to-order-dawn-raid-inspections/"
+       ],
+       "reforecast": true,
+       "before": 0.6622,
+       "after": 0.6009,
+       "material": [
+        "The Court's own judicial calendar lists delivery of the judgment (code A) in T-284/24 Nuctech Warsaw Company Limited and InsTech Netherlands v Commission on 9 December 2026 at 09:30, Fernando Pessoa Courtroom, General Court Fourth Chamber in extended composition.",
+        "Applicants' counsel (Van Bael & Bellis) reports that the oral hearing in T-284/24 took place on 14 April 2026 before the General Court sitting in extended composition, and that a central issue was whether the Commission could require the EU subsidiaries to place a legal hold on and produce 21 mailboxes archived on Nuctech servers in China, i.e. whether such data is 'accessible' under Article 14(2)(b) FSR and compatible with public international law.",
+        "On 5 October 2020 the General Court partially annulled the Commission's inspection decisions against French retailers (T-249/17 Casino, T-254/17 Intermarché, T-255/17 Les Mousquetaires) for defining the scope too broadly, following two other recent partial annulments on similar grounds."
+       ],
+       "already_in_dossier": 10,
+       "dropped": [
+        {
+         "fact": "Commission FSR implementation report (COM(2026)368) dated 2026-07-14 records the annulment action as still pending",
+         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52026DC0368",
+         "why": "Text confirmed ('the proceedings related to the action for annulment of the Inspection Decision remain pending before the General Court'), but the publication date could not be read on the page (PDF not readable); also not material, since the judgment date supersedes it."
+        },
+        {
+         "fact": "15 May 2026 announcement was issued jointly by the Ministry of Justice and MOFCOM under the Regulations on Countering Unlawful Extraterritorial Jurisdiction (google detail)",
+         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUyh7smzelBm23AyqD9_idhBt6WHVgfvbdZo50DXEupUsXWkz9hP-amfQboubg4T7iiX1ctq9-wbyQq_1CW4ofix5BfH18XUYXB0GVwbyttogDoJdCB_HeQshnjcY6-sBOmaHIZghPZPB-vV_J0KfejGezJJfuDp87t_81Pa81u70ujC2tCeumdrdKWCTAbNRqfahhw1ksWdTMfgbw5becwA9xUOfIHqTRyWHoXgtllP1RaJ6Uefy7AxS68ibc4DfSNQ==",
+         "why": "Redirect led to a Simmons & Simmons page that returned no text. The joint-ministry and legal-basis details are unconfirmed; the core fact is confirmed via The Conversation."
+        },
+        {
+         "fact": "Curia French-language judicial calendar page",
+         "url": "https://curia.europa.eu/site/jcms/d2_5117/fr/calendrier-judiciaire",
+         "why": "The page returned encoded data and no readable listing; the same fact was confirmed via the Curia calendar export."
+        },
+        {
+         "fact": "Claims that the General Court has partially annulled clauses in 'several recent dawn raid rulings' on indicia/Article 7 grounds (google reasoning)",
+         "url": "",
+         "why": "Undated, unsourced generalisation in a model's reasoning; only the 2020 French retailers cases were confirmed."
+        }
+       ],
+       "checked_by": "claude-opus-5-5"
       }
      }
     }
