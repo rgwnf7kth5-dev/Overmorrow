@@ -2250,6 +2250,27 @@
          "trace": "data/dossiers/2026-12-11/cz-modi-second-11.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-08T21:24:16+01:00",
+       "providers": [
+        "openai",
+        "xai",
+        "google"
+       ],
+       "facts_listed": 14,
+       "facts_confirmed": 3,
+       "added": [
+        "https://ommcomnews.com/india-news/india-us-close-to-sealing-trade-deal-says-foreign-secretary-misri/",
+        "https://mzv.gov.cz/newdelhi/cz/oeu/podzimni_serie_incomingovych_misi_z.html",
+        "https://www.mea.gov.in/Portal/ForeignRelation/India-Czech_Republic.pdf"
+       ],
+       "reforecast": false,
+       "before": 0.5833,
+       "material": [],
+       "already_in_dossier": 12,
+       "dropped": [],
+       "checked_by": "claude-opus-5-5"
       }
      }
     },
@@ -3359,7 +3380,7 @@
      "kind": "binary",
      "label": "Prague passes 2027 budget with Pirates' votes",
      "text": "On Thursday 10 December 2026 the Prague City Assembly approves the capital's budget for 2027 with the votes of the opposition Pirates.",
-     "criterion": "YES if, between 09:00 and 23:59 Prague time on Thursday 10 December 2026, the Prague City Assembly (Zastupitelstvo hl. m. Prahy) approves in its final vote the city's own budget for 2027 AND the Pirates voted for it: either the assembly's voting record (praha.eu) shows at least four of the seven Pirate members voting in favour, or ČTK, ČT24 or another national outlet reports that the Pirates (their club) voted for or supported the budget in the vote. NO if the budget is approved without them (the record shows three or fewer Pirate votes in favour, or the report says the opposition or the Pirates did not support it, abstained or voted against), if the budget is rejected, or if the final vote does not take place by 23:59 on 10 December (postponed, session interrupted and continued on 11 December, item withdrawn). If neither the record nor any report says how the Pirates voted, the claim stays pending, not NO.",
+     "criterion": "YES if, between 09:00 and 23:59 Prague time on Thursday 10 December 2026, the Prague City Assembly (Zastupitelstvo hl. m. Prahy) approves in its final vote the city's own budget for 2027 AND the Pirates voted for it: either the assembly's voting record (praha.eu) shows at least four of the seven Pirate members voting in favour, or ČTK, ČT24 or another national outlet reports that the Pirates (their club) voted for or supported the budget in the vote. NO if the budget is approved without them (the record shows three or fewer Pirate votes in favour, or the report says the opposition or the Pirates did not support it, abstained or voted against), if the budget is rejected, or if the final vote does not take place by 23:59 on 10 December (postponed, session interrupted and continued on 11 December, item withdrawn). If neither the record nor any report says how the Pirates voted, the claim stays pending, not NO. If the voting record and a report disagree on how the Pirates voted, the voting record on praha.eu decides; a report decides only while the record is not available or does not show the Pirate members’ individual votes.",
      "resolution_source": "https://www.ceskenoviny.cz/ (ČTK report on the session) ; https://ct24.ceskatelevize.cz/ ; Prague City Assembly voting record, https://praha.eu",
      "schedule": "official",
      "slip_class": "other-scheduled",
@@ -3374,7 +3395,7 @@
      "cs": {
       "label": "Praha schválila rozpočet na rok 2027 i s hlasy Pirátů",
       "text": "Zastupitelstvo hlavního města Prahy ve čtvrtek 10. prosince 2026 schválí rozpočet metropole na rok 2027 i s hlasy opozičních Pirátů.",
-      "criterion": "ANO, pokud pražské zastupitelstvo ve čtvrtek 10. prosince 2026 mezi 9:00 a 23:59 pražského času v závěrečném hlasování schválí rozpočet vlastního hlavního města Prahy na rok 2027 A ZÁROVEŇ pro něj hlasovali Piráti: buď záznam o hlasování (praha.eu) ukáže, že pro hlasovali nejméně čtyři ze sedmi pirátských zastupitelů, nebo ČTK, ČT24 či jiné celostátní médium uvede, že Piráti (jejich klub) pro rozpočet hlasovali či ho při hlasování podpořili. NE, pokud bude rozpočet schválen bez nich (pro hlasovali nejvýše tři Piráti, nebo podle zprávy opozice či Piráti rozpočet nepodpořili, zdrželi se nebo byli proti), pokud bude rozpočet zamítnut, nebo pokud se o něm do 23:59 dne 10. prosince závěrečně nehlasuje (odklad, přerušení a pokračování 11. prosince, stažení bodu). Pokud záznam ani žádná zpráva neuvede, jak Piráti hlasovali, zůstává tvrzení nevyhodnocené, nikoli NE."
+      "criterion": "ANO, pokud pražské zastupitelstvo ve čtvrtek 10. prosince 2026 mezi 9:00 a 23:59 pražského času v závěrečném hlasování schválí rozpočet vlastního hlavního města Prahy na rok 2027 A ZÁROVEŇ pro něj hlasovali Piráti: buď záznam o hlasování (praha.eu) ukáže, že pro hlasovali nejméně čtyři ze sedmi pirátských zastupitelů, nebo ČTK, ČT24 či jiné celostátní médium uvede, že Piráti (jejich klub) pro rozpočet hlasovali či ho při hlasování podpořili. NE, pokud bude rozpočet schválen bez nich (pro hlasovali nejvýše tři Piráti, nebo podle zprávy opozice či Piráti rozpočet nepodpořili, zdrželi se nebo byli proti), pokud bude rozpočet zamítnut, nebo pokud se o něm do 23:59 dne 10. prosince závěrečně nehlasuje (odklad, přerušení a pokračování 11. prosince, stažení bodu). Pokud záznam ani žádná zpráva neuvede, jak Piráti hlasovali, zůstává tvrzení nevyhodnocené, nikoli NE. Pokud se záznam o hlasování a zpráva v tom, jak Piráti hlasovali, rozcházejí, rozhoduje záznam o hlasování na praha.eu; zpráva rozhoduje jen tehdy, když záznam není k dispozici nebo neukazuje, jak hlasovali jednotliví pirátští zastupitelé."
      },
      "dossier": "data/dossiers/2026-12-11/cz-prague-budget-11.md",
      "signals": "data/dossiers/2026-12-11/cz-prague-budget-11.signals.md",
@@ -3683,6 +3704,17 @@
         }
        ]
       }
+     },
+     "wording_check": {
+      "at": "2026-12-08T21:27:38+01:00",
+      "flagged_by": [
+       "openai",
+       "google",
+       "xai"
+      ],
+      "changed": true,
+      "was": "YES if, between 09:00 and 23:59 Prague time on Thursday 10 December 2026, the Prague City Assembly (Zastupitelstvo hl. m. Prahy) approves in its final vote the city's own budget for 2027 AND the Pirates voted for it: either the assembly's voting record (praha.eu) shows at least four of the seven Pirate members voting in favour, or ČTK, ČT24 or another national outlet reports that the Pirates (their club) voted for or supported the budget in the vote. NO if the budget is approved without them (the record shows three or fewer Pirate votes in favour, or the report says the opposition or the Pirates did not support it, abstained or voted against), if the budget is rejected, or if the final vote does not take place by 23:59 on 10 December (postponed, session interrupted and continued on 11 December, item withdrawn). If neither the record nor any report says how the Pirates voted, the claim stays pending, not NO.",
+      "why": "All three models described a real case the criterion left open: the praha.eu record shows three or fewer Pirate votes in favour while ČTK or ČT24 reports that the Pirate club supported the budget, so the YES clause (a report) and the NO clause (the record) would both be met with no precedence. The criterion now lets the official voting record decide and uses reports only when the record is unavailable or does not show individual votes. What is forecast is unchanged: the claim text (the budget approved with the Pirates’ votes) stays as it was."
      }
     },
     {
@@ -4049,10 +4081,18 @@
      },
      "dossier": "data/dossiers/2026-12-11/ch-snb-forecast-11.md",
      "signals": "data/dossiers/2026-12-11/ch-snb-forecast-11.signals.md",
-     "probability": 0.66,
+     "probability": 0.73,
      "forecast": {
-      "missing": [],
-      "disagreement": null,
+      "missing": [
+       {
+        "step": "research (rerun)",
+        "why": "the five figures again span more than 15 points; no second research step was run in the evening check because the evening's research question (how the Q4 overshoot carries into the 2027 annual average and how the quarterly path rounds) is answered in part by the confirmed September quarterly table now in the dossier; the morning run may add one"
+       }
+      ],
+      "disagreement": {
+       "cause": "genuine",
+       "note": "In the rerun after the vendors' facts were added the five figures spanned 26 points (0.55, 0.78, 0.7, 0.61, 0.52). The base-rate (0.55) and evidence (0.78) forecasters read the same dossier, including the newly confirmed September quarterly path for 2027 (1.2, 0.9, 0.7, 0.7) and the December record 2021-2025 (next-year figure raised once in five); they weigh the overshoot of October and November inflation against the December record differently. The outsider (0.52) sits beside the base-rate figure, so a union of facts would not close the gap. The spread is judgement on the same facts: the evidence is mixed."
+      },
       "base_rate": {
        "class": "SNB annual-average inflation forecast figure raised against the previous quarter's figure for the same year, assessments Sep 2025 - Sep 2026 (14 comparisons from five press releases; not independent)",
        "rate": 0.5,
@@ -4068,121 +4108,223 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-08T19:07:00+01:00",
+        "at_blind": "2026-12-08T21:18:12+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.48,
+        "p_blind": 0.55,
         "p_held_blind": 0.995,
-        "p_if_held_blind": 0.48,
-        "reason_blind": "Start from the wider class of SNB annual-average revisions vs the previous quarter: raised 7 of 14 (0.50), hint for next-year figure 2 of 5 (0.40). Upward pressure: Oct/Nov CPI (avg 1.45%) above the 1.2% Q4 path, core at a one-year high, oil futures dearer, most previews expect an upward revision; downward: franc stronger (95->92 per euro, cited by SNB in March 2026 as lowering the medium term), November energy prices fell, Nomura sees only a near-term change, and a rate hike would condition the path lower. Main risk is rounding: a small upward shift of the path leaves 2027 at 0.8%. Slip 0.005 (central-bank-decision).",
+        "p_if_held_blind": 0.55,
+        "reason_blind": "Class: SNB next-year annual-average revisions, Dec 2021-Dec 2025 plus Sep 2025-Sep 2026 releases (dossier, SNB releases): raised 3 of 9 (0.33); dossier's wider all-figures class 7/14 (0.50); start ~0.40 (log-odds -0.4). Adjust +0.6 log-odds: Oct/Nov CPI (1.5/1.4) above the SNB's Q4 path of 1.2%, the same pattern that preceded the Jun and Sep 2026 raises, core rising to 0.6%, oil futures reportedly higher, several analysts (Bloomberg Econ, Newsquawk, Sarasin, EFG, Continuum) expect an upward revision; and the September quarterly path for 2027 (1.2/0.9/0.7/0.7, mean 0.875 of rounded quarters) puts the unrounded 0.8 near its upper rounding edge, so small carry-over into Q1-Q2 2027 can tip it to 0.9. Against: franc ~3% stronger vs euro, energy fell 2.3% m/m in Nov, Nomura sees medium term unchanged, possible hike conditioning lowers the path, Dec assessments raised next-year figure only 1/5. Net ~0.55 if held; slip rate 0.005 gives p_held 0.995.",
         "base_rate": {
-         "class": "SNB conditional-forecast annual-average figure raised vs previous quarter (Sep 2025-Sep 2026 releases)",
-         "rate": 0.5,
-         "n": 14,
-         "source": "dossier Base rate (SNB press releases)",
+         "class": "SNB conditional forecast, annual average for the following year vs previous assessment, Dec 2021-Dec 2025 (Dec) and Sep 2025-Sep 2026 (all quarters)",
+         "rate": 0.33,
+         "n": 9,
+         "source": "SNB press releases as quoted in dossier data/dossiers/2026-12-11/ch-snb-forecast-11.md; wider class all comparable figures 7/14 (0.50) per dossier",
          "hint": {
-          "class": "next-year figure raised, last five assessments",
-          "rate": 0.4,
+          "class": "December assessments 2021-2025, following-year figure vs September",
+          "rate": 0.2,
           "n": 5
          }
         },
         "sources": [
-         "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924",
-         "https://www.swissinfo.ch/eng/swiss-inflation-slows-for-the-first-time-in-four-months/92472579",
-         "https://www.mitrade.com/insights/news/live-news/article-6-2295482-20261204"
+         "data/dossiers/2026-12-11/ch-snb-forecast-11.md",
+         "node scripts/refdata/slip.mjs central-bank-decision (rate 0.005)",
+         "data/dossiers/2026-12-11/ch-snb-forecast-11.signals.md"
         ],
-        "at": "2026-12-08T19:13:54+01:00",
+        "at": "2026-12-08T21:20:53+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.48,
+        "p": 0.55,
         "p_held": 0.995,
-        "p_if_held": 0.48,
-        "reason": "Start from the wider class of SNB annual-average revisions vs the previous quarter: raised 7 of 14 (0.50), hint for next-year figure 2 of 5 (0.40). Upward pressure: Oct/Nov CPI (avg 1.45%) above the 1.2% Q4 path, core at a one-year high, oil futures dearer, most previews expect an upward revision; downward: franc stronger (95->92 per euro, cited by SNB in March 2026 as lowering the medium term), November energy prices fell, Nomura sees only a near-term change, and a rate hike would condition the path lower. Main risk is rounding: a small upward shift of the path leaves 2027 at 0.8%. Slip 0.005 (central-bank-decision). Final: unchanged; no market or model prices the forecast revision, and the rate markets (about 14-15% hike) match the conditioning risk I already allowed. No earlier figures in this case."
+        "p_if_held": 0.55,
+        "reason": "Base class SNB next-year annual-average revisions (Dec 2021-Dec 2025 Decembers plus Sep 2025-Sep 2026): raised 3/9 (0.33), wider all-figures class 7/14 (0.50); start ~0.40, +0.6 log-odds for the Q4 overshoot vs the SNB's 1.2% path (the pattern before the Jun and Sep 2026 raises), rising core, analysts expecting an upward revision, and the September 2027 quarterly path sitting near the upper rounding edge of 0.8; offset by the stronger franc, November energy drop and possible hike conditioning. Signals contain no market on the forecast; rate markets price a hike at ~13-15%, consistent with the hike risk already assumed, so no change; 'Our earlier figures in this case' is None, so nothing to take from it. Slip rate 0.005 gives p_held 0.995.",
+        "searches": 0,
+        "rounds": [
+         {
+          "p": 0.48,
+          "p_held": 0.995,
+          "p_if_held": 0.48,
+          "at": "2026-12-08T19:13:54+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-08T19:08:54+01:00",
+        "at_blind": "2026-12-08T21:18:48+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.75,
-        "reason_blind": "Start: central-bank-decision slip 0.005, assessment and forecast table published every quarter. Since September (2027 at 0.8%, 2026 at 0.7%) inflation overshot the SNB's own path: October 1.5% (Schlegel: higher than the SNB expected), November 1.4%, core 0.6%, and the franc had weakened; an economist quoted after the November CPI expects the SNB to 'revise up its inflation forecasts'. The higher starting point carries into 2027 H1, so a 2027 figure of 0.9%+ is the likelier outcome (+). Main risks: SNB attributes the overshoot to energy that unwinds (oil fell in November) and keeps 2027 at 0.8%, or a hike lowers the conditioned path.",
+        "p_blind": 0.79,
+        "reason_blind": "Since the 24 Sep assessment (2027 at 0.8%, Q4 2026 at 1.2%, rate 0%) every input to the 2027 figure has moved up: CPI was 1.5% in October and 1.4% in November, so Q4 will come in near 1.4% against the forecast 1.2%; oil futures are reported higher than in September; the franc has kept weakening (REER about -4% YTD per ING); and the September text already said the forecast was being lifted for the franc. These carry into the first half of 2027 even with energy base effects, so a 2027 revision to at least 0.9% is the likely outcome. Against: core is only 0.6%, petroleum prices fell in November, BAK expects energy prices in 2027 below 2026, and if the SNB hikes or conditions on a higher rate its conditional path is lower by perhaps 0.05-0.1 pp, which could hold 2027 at 0.8%. Holding the assessment is near certain (central-bank-decision slip rate 0.005, 0/22 own). Roughly 0.8 that the figure rises, times 0.995 that the assessment is held.",
         "base_rate": {
-         "class": "SNB annual-average forecast figures compared with the previous quarter, raised",
-         "rate": 0.5,
-         "n": 14,
-         "source": "dossier Base rate (SNB press releases Sep 2025–Sep 2026)",
-         "hint": {
-          "class": "next-year figure revision direction, last five assessments",
-          "rate": 0.4,
-          "n": 5
-         }
+         "class": "central-bank-decision (postponement only); no documented class exists for the direction of SNB annual-forecast revisions, so the revision probability rests on the dated facts",
+         "rate": 0.005,
+         "n": 22,
+         "source": "node scripts/refdata/slip.mjs central-bank-decision (prior 0.01, own 0/22)",
+         "hint": null
         },
         "sources": [
-         "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924",
-         "https://investinglive.com/news/switzerland-november-cpi-1-4-vs-1-4-y-y-expected/",
-         "https://www.swissinfo.ch/eng/swiss-inflation-slows-for-the-first-time-in-four-months/92472579",
-         "https://investinglive.com/central-banks/snb-watches-for-second-round-swiss-inflation-effects-as-december-rate-hike-bets-build/",
-         "https://www.cash.ch/news/top-news/weshalb-die-snb-beim-zinsentscheid-im-dezember-uberraschen-kann-990078",
-         "https://www.mitrade.com/insights/news/live-news/article-6-2295482-20261204"
+         {
+          "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924",
+          "published": "2026-09-24",
+          "read": "2026-12-08T20:18:03Z",
+          "excerpt": "It puts average annual inflation at 0.7% for 2026, 0.8% for 2027 and 0.8% for 2028 (cf. table). The forecast is based on the assumption that the SNB policy rate is 0% over the entire forecast horizon."
+         },
+         {
+          "url": "https://investinglive.com/news/switzerland-november-cpi-1-4-vs-1-4-y-y-expected/",
+          "published": "2026-12-02",
+          "read": "2026-12-08T20:18:10Z",
+          "excerpt": "Prior 1.5% ... Core CPI Y/Y +0.6% vs +0.5% prior ... the market is pricing an 89% probability of no change to the policy rate in December, but almost three rate hikes in 2027."
+         },
+         {
+          "url": "https://think.ing.com/articles/swiss-national-bank-preview-inflation-offers-no-case-for-a-rate-hike",
+          "published": "2026-12-04",
+          "read": "2026-12-08T20:18:16Z",
+          "excerpt": "Admittedly, inflation is slightly higher than in the SNB's September forecast, which anticipated an average of 1.2% in the fourth quarter ... The real effective exchange rate has fallen by around 4% since the beginning of the year"
+         },
+         {
+          "url": "https://www.cash.ch/news/top-news/weshalb-die-snb-beim-zinsentscheid-im-dezember-uberraschen-kann-990078",
+          "published": "2026-12-04T07:40:00+01:00",
+          "read": "2026-12-08T20:18:31Z",
+          "excerpt": "Auch die Terminkontrakte für Öl hätten sich seit September verteuert, weshalb die SNB ihren Inflationsausblick nun wohl nach oben anpassen müsse"
+         },
+         {
+          "url": "https://www.plattformj.ch/artikel/248828/",
+          "published": "2026-11-25T11:20:56+01:00",
+          "read": "2026-12-08T20:18:32Z",
+          "excerpt": "Für den März 2027 wiederum zeichnet sich ein breiter Konsens ab. Zahlreiche SNB-Experten erwarten dann eine erste Erhöhung um 25 Basispunkte"
+         },
+         {
+          "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924",
+          "published": "2026-09-24",
+          "read": "2026-12-08T20:18:03Z",
+          "excerpt": "It puts average annual inflation at 0.7% for 2026, 0.8% for 2027 and 0.8% for 2028 (cf. table)."
+         },
+         {
+          "url": "https://investinglive.com/news/switzerland-november-cpi-1-4-vs-1-4-y-y-expected/",
+          "published": "2026-12-02",
+          "read": "2026-12-08T20:18:10Z",
+          "excerpt": "Prior 1.5% ... Core CPI Y/Y +0.6% vs +0.5% prior"
+         },
+         {
+          "url": "https://think.ing.com/articles/swiss-national-bank-preview-inflation-offers-no-case-for-a-rate-hike",
+          "published": "2026-12-04",
+          "read": "2026-12-08T20:18:16Z",
+          "excerpt": "Admittedly, inflation is slightly higher than in the SNB's September forecast, which anticipated an average of 1.2% in the fourth quarter."
+         },
+         {
+          "url": "https://www.cash.ch/news/top-news/weshalb-die-snb-beim-zinsentscheid-im-dezember-uberraschen-kann-990078",
+          "published": "2026-12-04T07:40:00+01:00",
+          "read": "2026-12-08T20:18:31Z",
+          "excerpt": "Auch die Terminkontrakte für Öl hätten sich seit September verteuert, weshalb die SNB ihren Inflationsausblick nun wohl nach oben anpassen müsse"
+         },
+         {
+          "url": "https://www.plattformj.ch/artikel/248828/",
+          "published": "2026-11-25T11:20:56+01:00",
+          "read": "2026-12-08T20:18:32Z",
+          "excerpt": "Für den März 2027 wiederum zeichnet sich ein breiter Konsens ab."
+         },
+         {
+          "url": "data/dossiers/2026-12-11/ch-snb-forecast-11.md",
+          "note": "dossier incl. section added after the vendors' search (September quarterly table, December revision history 2021-2025, FSO November detail, Continuum 7 Dec)"
+         }
         ],
-        "at": "2026-12-08T19:18:45+01:00",
+        "at": "2026-12-08T21:21:14+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals",
          "reference-data"
         ],
-        "p": 0.64,
-        "reason": "The dossier's wider class of SNB annual-average revisions (n=14, from Sep 2025 to Sep 2026) gives 7 raised, 4 unchanged and 3 lowered (0.50 raised). The Q4 2026 overshoot (Oct 1.5%, Nov 1.4%, against a 1.2% path) and oil futures above September levels push the figure up, and Bloomberg, Newsquawk, EFG and J. Safra Sarasin expect an upward revision. Lowered from my blind figure because the franc is stronger (95 to 92 Rappen per euro), November energy fell, Nomura expects the medium term unchanged, and a 0.1 pp move in the 2027 average with one-decimal rounding is far from certain. A hike (about 15% priced) would also condition the path lower. Signals: no market prices the forecast; no earlier figures of ours in this case."
+        "p": 0.78,
+        "reason": "The blind case holds and the dossier sharpens it. The September quarterly path for 2027 (1.2, 0.9, 0.7, 0.7) averages 0.875 on rounded figures but was published as 0.8, so the unrounded 2027 average sits in the upper part of 0.80-0.85 and a shift of roughly 0.05 pp is enough for 0.9%. October and November average 1.45% against a Q4 path of 1.2%, energy is still 12.6% above a year earlier, oil futures are reported dearer than in September, and Bloomberg Economics, Newsquawk, J. Safra Sarasin, EFG and Continuum all expect an upward revision, Continuum explicitly for 2027. Against: the franc is stronger against the euro since September (95 to 92 Rappen; Nomura: NEER similar, medium term unchanged), energy fell 2.3% m/m in November, base effects pull 2027 down, December revisions of the next year were up only once in five years (2021-2025), and a hike (about 15% on Polymarket/Kalshi) would condition the path on a higher rate. Holding the assessment is near certain (slip rate 0.005). From 'Our earlier figures in this case' I take nothing, as there are none; the signals price only the rate decision, which I use only for the conditioning risk. I trim slightly from the blind 0.79 for the stronger franc I had not seen.",
+        "searches": 8,
+        "rounds": [
+         {
+          "p": 0.64,
+          "at": "2026-12-08T19:18:45+01:00",
+          "inputs": [
+           "own-research",
+           "dossier",
+           "signals",
+           "reference-data"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-08T19:07:52+01:00",
+        "at_blind": "2026-12-08T21:18:23+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.57,
+        "p_blind": 0.7,
         "p_held_blind": 0.995,
-        "p_if_held_blind": 0.57,
-        "reason_blind": "Start from the wider class of SNB annual-average revisions (raised 7 of 14, rate 0.50), with the hint of 2 raises in 5 for the next-year figure, both of them the latest two. Up: October and November CPI (1.5%, 1.4%) run about 0.25 pp above the SNB path of 1.2% for Q4, core is at a one-year high, and several houses expect an upward revision. Case against: the overshoot sits in Q4 2026 and the path already falls through 2027 on energy base effects; the franc is about 3% stronger against the euro, which the SNB cited in March 2026 for a lower medium term; November energy prices fell; Nomura expects only a slight near-term change; one-decimal rounding can leave 0.8%; a hike would lower the conditioned path. No analyst gives a number for 2027, so I stay only modestly above even.",
+        "p_if_held_blind": 0.7,
+        "reason_blind": "Strongest case for NO: (1) in the five December assessments 2021-2025 the next-year average was raised only once; (2) the overshoot is in Q4 2026 and the SNB already has inflation falling through 2027 as energy drops out; November energy fell 2.3% m/m, the franc is about 3% stronger against the euro than in September (the SNB cut its medium-term path for that reason in March 2026), Nomura expects only a slight near-term revision and an unchanged medium term, Q3 GDP was weak and the SNB saw no second-round effects; (3) one-decimal rounding can leave 0.8 even if the release says 'higher'; (4) a surprise hike (some houses call for it) would condition the path on a higher rate and lower it; (5) postponement 0.5%. Honest estimate: the case for NO is weaker than it looks. The September quarterly path for 2027 (1.2, 0.9, 0.7, 0.7) averages 0.875 on rounded figures yet was published as 0.8, so the unrounded average sits at roughly 0.83-0.85, just under the rounding line: an upward shift of only 0.01-0.03 pp gives 0.9. October 1.5% and November 1.4% run about 0.2-0.25 pp above the Q4 path of 1.2%, which mechanically lifts the starting point and Q1 2027 (year-on-year persistence), core is up to 0.6%, imported prices +3.3% y/y, oil futures dearer than in September (EFG), and Bloomberg Economics, Newsquawk, J. Safra Sarasin, EFG, ING and Continuum all expect an upward revision; the past December cuts came in disinflation, not after an overshoot. Offsets (franc, November energy drop, possible hike) keep it well short of certain. From the wider class 0.50 (n=14) I move up about 0.85 log-odds on the dated facts (CPI prints above path, quarterly table near the rounding line).",
         "base_rate": {
-         "class": "SNB annual-average forecast figures compared with the previous assessment, Sep 2025–Sep 2026: raised",
+         "class": "SNB annual-average inflation figure raised against the previous quarter's release (all comparable figures, Sep 2025-Sep 2026)",
          "rate": 0.5,
          "n": 14,
-         "source": "SNB press releases as counted in the dossier",
+         "source": "dossier, SNB press releases Sep 2025-Sep 2026",
          "hint": {
-          "class": "next-year annual average raised at an assessment",
-          "rate": 0.4,
+          "class": "December assessments 2021-2025: next-year annual average raised against September",
+          "rate": 0.2,
           "n": 5
          }
         },
         "sources": [
-         "/home/claude/overmorrow/data/dossiers/2026-12-11/ch-snb-forecast-11.md",
-         "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924",
+         "data/dossiers/2026-12-11/ch-snb-forecast-11.md",
+         "node scripts/refdata/slip.mjs central-bank-decision (0.005, own 0/22)",
+         "https://www.snb.ch/public/asset/en/www-snb-ch/publications/communication/press-releases-restricted/pre_20260924/publications0_en/pre_20260924.en.pdf",
          "https://www.swissinfo.ch/eng/swiss-inflation-slows-for-the-first-time-in-four-months/92472579",
          "https://www.mitrade.com/insights/news/live-news/article-6-2295482-20261204",
-         "/home/claude/overmorrow/data/dossiers/2026-12-11/ch-snb-forecast-11.signals.md"
+         "https://dam-api.bfs.admin.ch/hub/api/dam/assets/37069777/master",
+         "data/dossiers/2026-12-11/ch-snb-forecast-11.signals.md",
+         "https://polymarket.com/event/swiss-national-bank-decision-in-december-2026",
+         "https://kalshi.com/markets/kxcbdswiss"
         ],
-        "at": "2026-12-08T19:15:06+01:00",
+        "at": "2026-12-08T21:21:36+01:00",
         "inputs": [
          "dossier",
-         "reference-data",
-         "signals"
+         "signals",
+         "reference-data"
         ],
-        "p": 0.57,
+        "p": 0.7,
         "p_held": 0.995,
-        "p_if_held": 0.57,
-        "reason": "Start from the wider class of SNB annual-average revisions (raised 7 of 14, rate 0.50), with the hint of 2 raises in 5 for the next-year figure, both of them the latest two. Up: October and November CPI (1.5%, 1.4%) run about 0.25 pp above the SNB path of 1.2% for Q4, core is at a one-year high, and several houses expect an upward revision. Case against: the overshoot sits in Q4 2026 and the path already falls through 2027 on energy base effects; the franc is about 3% stronger against the euro, which the SNB cited in March 2026 for a lower medium term; November energy prices fell; Nomura expects only a slight near-term change; one-decimal rounding can leave 0.8%; a hike would lower the conditioned path. No analyst gives a number for 2027, so I stay only modestly above even. Final: unchanged. The signals hold no market or model on the forecast figure; the rate markets put a hike near 15%, which I had already allowed for as a downside (a forecast conditioned on a higher rate). No earlier figures in this case."
+        "p_if_held": 0.7,
+        "reason": "Unchanged from the blind estimate. The signals file has no market, bookmaker or model on the forecast revision itself; 'Our earlier figures in this case' is empty (none), so I take nothing from it. The only relevant signal is the rate decision: Polymarket 0.134 and Kalshi 0.15 for a 25 bp rise, swaps (2 Dec) 89% no change. A rise would condition the path on a higher rate and lower it somewhat, but the SNB would only raise if it saw more inflation, so the roughly 14% rise scenario is close to neutral for the 2027 figure and I do not move on it. Case for NO: next-year average raised in only 1 of 5 December assessments 2021-2025; overshoot sits in Q4 2026 while the SNB path already falls through 2027; November energy -2.3% m/m; franc about 3% stronger against the euro than in September; Nomura expects only a slight near-term revision; weak Q3 GDP, no second-round effects; one-decimal rounding can leave 0.8. Case for YES, which I judge stronger: the September quarterly path for 2027 (1.2, 0.9, 0.7, 0.7) averages 0.875 on rounded figures but was published as 0.8, so the unrounded average is about 0.83-0.85, just under the rounding line, and a shift of 0.01-0.03 pp is enough; October 1.5% and November 1.4% run 0.2-0.25 pp above the Q4 path of 1.2% and carry into early 2027 year on year; core 0.6%, imported prices +3.3% y/y, oil futures dearer than in September; Bloomberg Economics, Newsquawk, J. Safra Sarasin, EFG, ING and Continuum expect an upward revision. From the wider class 0.50 (n=14) that is about +0.85 log-odds on dated facts. Postponement 0.5% (central-bank-decision, own 0/22).",
+        "searches": 0,
+        "rounds": [
+         {
+          "p": 0.57,
+          "p_held": 0.995,
+          "p_if_held": 0.57,
+          "at": "2026-12-08T19:15:06+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         }
+        ]
        },
        {
         "role": "anchor",
@@ -4199,55 +4341,91 @@
          }
         },
         "sources": [
-         "https://www.swissinfo.ch/eng/swiss-inflation-slows-for-the-first-time-in-four-months/92472579",
-         "https://www.mitrade.com/insights/news/live-news/article-6-2295482-20261204",
-         "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924"
+         "data/dossiers/2026-12-11/ch-snb-forecast-11.md",
+         "data/dossiers/2026-12-11/ch-snb-forecast-11.signals.md",
+         "https://www.snb.ch/public/asset/en/www-snb-ch/publications/communication/press-releases-restricted/pre_20260924/publications0_en/pre_20260924.en.pdf",
+         "https://polymarket.com/event/swiss-national-bank-decision-in-december-2026",
+         "https://kalshi.com/markets/kxcbdswiss",
+         "node scripts/refdata/models.mjs release 0.875 0.85 0.07 -> 0.6395 (run 2026-12-08T20:18Z)",
+         "node scripts/refdata/models.mjs release 0.84 0.85 0.07 -> 0.4432 (run 2026-12-08T20:18Z)",
+         "node scripts/refdata/slip.mjs central-bank-decision -> 0.005 (run 2026-12-08T20:18Z)"
         ],
-        "at": "2026-12-08T19:07:35+01:00",
+        "at": "2026-12-08T21:18:22+01:00",
         "inputs": [
          "signals",
          "dossier",
          "reference-data"
         ],
-        "p": 0.56,
-        "reason": "No market prices the forecast revision, so the anchor is a model: Oct/Nov CPI average 1.45% vs the SNB's 1.2% Q4 path (+0.25 pp overshoot), and a level overshoot in late 2026 carries partly into early-2027 y/y rates; on an annual average that is roughly +0.05 to +0.15 pp, against a 0.05 rounding gap to 0.9. Adjustments: up for dearer oil futures (EFG) and core inflation at a one-year high, and for four analyst houses expecting an upward revision; down for the stronger franc (95->92 per euro, which the SNB cited for lowering the medium term in March 2026), November energy falling, Nomura expecting only near-term change, and a ~14% chance (markets) of a hike that would condition the path lower. Revision-direction hint 2/5 up (wider 7/14 up) gives no strong prior. Slip 0.005. No earlier figures in this case."
+        "p": 0.61,
+        "p_held": 0.995,
+        "p_if_held": 0.61,
+        "reason": "No market, bookmaker or published model prices the forecast figure (signals: no match; Polymarket/Kalshi price only the rate: hold 0.85, +25 bp 0.13-0.15), so the anchor is the release model from scripts/refdata/models.mjs on the SNB's own September path: the quarterly table (Q1-Q4 2027: 1.2, 0.9, 0.7, 0.7, rounded mean 0.875) against a published annual 0.8 puts the unrounded September 2027 average at about 0.825-0.849, i.e. just below the 0.85 rounding threshold; with a hold, the Q4 2026 overshoot (Oct 1.5, Nov 1.4 vs path 1.2) carried partly into Q1-Q2 2027, partly offset by the stronger franc (95->92 Rappen/EUR) and November's energy fall (-2.3% m/m), gives an expected underlying 0.875, sd 0.07 -> release(0.875, 0.85, 0.07) = 0.64; with a hike (market 0.15) the path conditioned on a higher rate is lower, release(0.84, 0.85, 0.07) = 0.44; mixture 0.85*0.64 + 0.15*0.44 = 0.61, times slip-class hold probability 0.995 (central-bank-decision 0/22, rate 0.005) = 0.61. The dossier's December history (next-year figure raised 1 of 5 in Dec 2021-2025) argues lower, but in those years the pre-meeting prints were below rather than above the SNB's path; analysts (Bloomberg Economics, Newsquawk, Continuum, Safra Sarasin, EFG) expect an upward revision without giving a 2027 number, Nomura only near-term. From 'Our earlier figures in this case' I take nothing, as there are none.",
+        "searches": 0,
+        "rounds": [
+         {
+          "p": 0.56,
+          "at": "2026-12-08T19:07:35+01:00",
+          "inputs": [
+           "signals",
+           "dossier",
+           "reference-data"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-08T19:08:03+01:00",
+        "at_blind": "2026-12-08T21:18:19+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.6,
+        "p_blind": 0.5,
         "p_held_blind": 0.99,
-        "p_if_held_blind": 0.61,
-        "reason_blind": "SNB raised 2027 from 0.7 (June) to 0.8 (Sept 2026) on energy prices and weaker franc; Swiss CPI accelerated in October to a near three-year high and ECB/Fed have been hiking, so upward revisions look more likely than not. Rounding to 0.1 means any upward drift of the horizon gives 0.9, but energy inflation is expected to fade in 2027 and the SNB may keep 0.8. I did not find the November CPI or economists' forecast figures.",
+        "p_if_held_blind": 0.51,
+        "reason_blind": "September forecast 0.7/0.8/0.8 (2026/27/28). Nov CPI 1.4% vs SNB Q4 1.2%; 2026 average likely 0.8 vs 0.7; CHF ~7% weaker vs USD, real effective -4% YTD; Continuum expects 2027 inflation 'a little higher'; ING sees decline toward 1% in 2027 and oil lower. Rounding to one decimal makes 0.8 vs 0.9 close to a coin flip, slight tilt up.",
         "base_rate": {
-         "class": "SNB quarterly forecast revised up after a rise in realised inflation",
-         "rate": 0.55,
+         "class": "SNB December assessments held as scheduled",
+         "rate": 0.99,
          "n": null,
-         "source": "own judgement; slip.mjs central-bank-decision 0/22",
+         "source": "scheduled meeting",
          "hint": null
         },
         "sources": [
-         "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924",
-         "https://www.swissinfo.ch/eng/swiss-inflation-accelerates-to-highest-in-almost-three-years/92318152"
+         "https://think.ing.com/articles/swiss-national-bank-preview-inflation-offers-no-case-for-a-rate-hike",
+         "https://continuumeconomics.com/a/c81c7712/snb-to-stay-put-this-week-and-acknowledge-recent-chf-weakness",
+         "https://www.actionforex.com/live-comments/655217-snb-holds-at-0-raises-inflation-forecasts-on-oil-and-weaker-franc/"
         ],
-        "at": "2026-12-08T19:16:23+01:00",
+        "at": "2026-12-08T21:21:50+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "p": 0.68,
+        "p": 0.52,
         "p_held": 0.99,
-        "p_if_held": 0.69,
-        "reason": "SNB raised 2027 from 0.7 (June) to 0.8 (Sept 2026) on energy prices and weaker franc; Swiss CPI accelerated in October to a near three-year high and ECB/Fed have been hiking, so upward revisions look more likely than not. Rounding to 0.1 means any upward drift of the horizon gives 0.9, but energy inflation is expected to fade in 2027 and the SNB may keep 0.8. I did not find the November CPI or economists' forecast figures. Signals: no market on the forecast; Nov CPI 1.4% and swaps/economists pricing hikes in 2027 imply the SNB lifts its 2027 path from 0.8%, a hike would not lower it much. Earlier-figures block: none."
+        "p_if_held": 0.525,
+        "reason": "No signal prices the forecast revision; rate-hike pricing (15% in Dec, ~3 hikes priced for 2027) shows markets see upside inflation risk, a small upward tilt, offset by a possible hike conditioning the forecast lower; no earlier figures in this case.",
+        "searches": 3,
+        "rounds": [
+         {
+          "p": 0.68,
+          "p_held": 0.99,
+          "p_if_held": 0.69,
+          "at": "2026-12-08T19:16:23+01:00",
+          "inputs": [
+           "own-research",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         }
+        ]
        }
       ],
-      "combined": 0.5877,
+      "combined": 0.6383,
       "combination": {
        "method": "calibrated",
        "weights": {
@@ -4263,11 +4441,11 @@
        },
        "version": "2026-12-08"
       },
-      "calibrated": 0.6644,
-      "spread": 0.2,
+      "calibrated": 0.725,
+      "spread": 0.26,
       "decomposition": {
        "p_held": 0.995,
-       "p_if_held": 0.6633,
+       "p_if_held": 0.7337,
        "p_if_not_held": 0
       },
       "baseline": {
@@ -4345,6 +4523,46 @@
          "trace": "data/dossiers/2026-12-11/ch-snb-forecast-11.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-08T21:24:16+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 16,
+       "facts_confirmed": 7,
+       "added": [
+        "https://www.snb.ch/public/asset/en/www-snb-ch/publications/communication/press-releases-restricted/pre_20260924/publications0_en/pre_20260924.en.pdf",
+        "https://www.snb.ch/public/asset/en/www-snb-ch/publications/communication/press-releases/2021/pre_20211216/publications0_en/pre_20211216.en.pdf",
+        "https://dam-api.bfs.admin.ch/hub/api/dam/assets/37069777/master",
+        "https://www.admin.ch/en/newnsb/u8yX5hRNMGol",
+        "https://www.snb.ch/en/publications/communication/summaries/zus_20261022",
+        "https://think.ing.com/articles/swiss-national-bank-preview-inflation-offers-no-case-for-a-rate-hike/",
+        "https://continuumeconomics.com/a/7997f4da/snb-to-stay-put-this-week-and-acknowledge-recent-chf-weakness"
+       ],
+       "reforecast": true,
+       "before": 0.5877,
+       "after": 0.6383,
+       "material": [
+        "The table in the SNB's September 2026 press release gives the conditional inflation forecast by quarter at 0% policy rate as 0.7% (Q3 2026), 1.2% (Q4 2026), 1.2% (Q1 2027), 0.9% (Q2 2027), 0.7% (Q3 2027) and 0.7% (Q4 2027), with the 2027 annual average shown as 0.8%.",
+        "In the five December assessments 2021-2025, the SNB's annual-average forecast for the following year moved against September as follows: 2022 0.7% to 1.0% (up), 2023 2.4% to 2.4% (unchanged), 2024 2.2% to 1.9% (down), 2025 0.6% to 0.3% (down), 2026 0.5% to 0.3% (down): raised once in five."
+       ],
+       "already_in_dossier": 9,
+       "dropped": [
+        {
+         "fact": "Google's reasoning: the CPI price level entering 2027 is about 0.2 pp above the SNB's September projection, creating a mechanical carry-over into 2027.",
+         "url": "(provider reasoning)",
+         "why": "The model's own inference, not a fact stated on a page."
+        },
+        {
+         "fact": "September 2026 CPI inflation was 1.0% (part of listed fact 8).",
+         "url": "https://statistik.admin.ch/en/asset/36894291",
+         "why": "The October release I read gives October 1.5% and +0.2% m/m but not September's 1.0%; not confirmed on a page read (the rest of fact 8 is already in the dossier)."
+        }
+       ],
+       "checked_by": "claude-opus-5-5"
       }
      }
     },
@@ -4992,6 +5210,49 @@
          "trace": "data/dossiers/2026-12-11/cz-energy-committee-11.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-08T21:24:16+01:00",
+       "providers": [
+        "google",
+        "openai",
+        "xai"
+       ],
+       "facts_listed": 12,
+       "facts_confirmed": 0,
+       "added": [],
+       "reforecast": false,
+       "before": 0.5116,
+       "material": [],
+       "already_in_dossier": 7,
+       "dropped": [
+        {
+         "fact": "Print 369 was on the agenda of a closed 4th meeting of the energy subcommittee on 3 December 2026.",
+         "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=369",
+         "why": "psp.cz unreachable (connection reset on www and public hosts, tried twice, 2026-12-08T20:13-20:15Z); no other outlet found reporting it; not confirmed on a page read."
+        },
+        {
+         "fact": "As of 5 December 2026 no written amendments to print 369 had been logged.",
+         "url": "https://www.hlidaczakon.cz/tisk/10-369",
+         "why": "hlidaczakon.cz unreachable (502); its mirror https://cosepece.cz/tisk/369 (data updated 8 Dec 2026 20:17, read 2026-12-08T20:13:51Z) lists the bill's stages and votes but does not state an amendment count, so the claim is not confirmed."
+        },
+        {
+         "fact": "Committee chair Radim Fiala set a timetable for print 369 (announced 25 Nov).",
+         "url": "https://www.psp.cz/sqw/hp.sqw?k=3512",
+         "why": "psp.cz unreachable; not confirmed on a page read."
+        },
+        {
+         "fact": "Chair's decision No. 5: written amendments by 2 Dec, ministry table by noon 8 Dec, committee discussion on Thu 10 Dec 2026.",
+         "url": "https://www.psp.cz/img/files/f6b06c1c2c23c9.pdf",
+         "why": "psp.cz unreachable; two narrow web searches found no other outlet; not confirmed."
+        },
+        {
+         "fact": "The 4 Dec invitation to the 18th meeting schedules it for 10 Dec from 09:30 with print 369 as the first bill, rapporteur Roman Kubíček.",
+         "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=292963",
+         "why": "psp.cz unreachable (orig2 and text2 variants); not confirmed. Would have been material (hour and item position are listed as NOT established in the dossier) if confirmed."
+        }
+       ],
+       "checked_by": "claude-opus-5-5"
       }
      }
     },
@@ -6400,13 +6661,16 @@
      "signals": "data/dossiers/2026-12-11/us-fed-capital-second-11.signals.md",
      "depends": {
       "on": "us-fed-capital-vote-11",
-      "p_if": 0.7432,
-      "p_if_not": 0.3079
+      "p_if": 0.5363,
+      "p_if_not": 0.4087
      },
-     "probability": 0.58,
+     "probability": 0.49,
      "forecast": {
       "missing": [],
-      "disagreement": null,
+      "disagreement": {
+       "cause": "inputs",
+       "note": "After the vendors' facts were added the five figures spanned 39 points (0.5044, 0.562, 0.382, 0.4806, 0.7736): the outsider, who by design does not read the dossier, lacked the confirmed precedents of the FDIC acting after a Fed open meeting (June 2025 eSLR proposal, 2013 Basel III final rule) and the absence of an FDIC meeting. All five were given the union of facts without figures (data/dossiers/2026-12-11/us-fed-capital-second-11.union.md) and forecast once more (0.5044, 0.562, 0.382, 0.4806, 0.5116; earlier figures in each agent's rounds). What remains is judgement on the same facts: the evidence is mixed."
+      },
       "base_rate": {
        "class": "no class of ten or more cases could be compiled tonight (joint Fed–FDIC–OCC final rules announced by all three on one day)",
        "rate": null,
@@ -6423,116 +6687,261 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-08T19:07:05+01:00",
+        "at_blind": "2026-12-08T21:18:23+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_if_blind": 0.75,
-        "p_if_not_blind": 0.45,
-        "reason_blind": "Hint n=3: all three recent joint capital rulemakings were announced by the agencies together on one day (eSLR even waited six days for a joint release), and the interagency rule cleared OIRA together; a Fed open meeting on a joint rule (as on 19 March) normally ends with a joint release. Against: the FDIC shows no meeting and would have to act notationally, and the OCC timing is unknown. Given the main claim (Fed approves Thursday, one dissent) 0.75. If the main claim fails, roughly 60% of that branch is still a Fed approval with a different tally (0 or 2+ dissents) and the rest is no approval (certain NO), so p_if_not about 0.45.",
+        "p_if_blind": 0.55,
+        "p_if_not_blind": 0.43,
+        "reason_blind": "Class: joint Fed-FDIC-OCC capital rulemakings acted on at a Fed open meeting, scored on whether all three announced on the day of the meeting. Confirmed in the dossier: March 2026 proposals yes (FDIC met same morning), June 2025 eSLR proposal no (FDIC notational vote and joint release two days after the Fed meeting), July 2013 Basel III final no (Fed alone, FDIC/OCC a week later) = 1/3; the dossier's hint (3/3 joint-day releases 2025-26) shows the agencies now wait for each other rather than announce separately, which cuts both ways (a joint release, but possibly after 10 Dec). No class of ten or more exists, so I stay within 15-85% and start near 45%. Adjustments (+0.4 log-odds total): FDIC Chairman Hill testified on 1 Dec that the FDIC is working closely with the Fed and OCC to finalize before year-end, OIRA review of the interagency rule is reported concluded, and the FDIC board acts easily by notational vote (CBLR final April 2026 same day as the Fed); against: no FDIC meeting is announced and the 2025 eSLR proposal shows a two-day lag after a Fed open meeting even under the current leadership. p_if = 0.55. p_if_not: A fails mostly on the vote tally (Cook could join Barr, or zero dissents) with approval still happening; I put roughly 20% of A-NO mass on no approval on Thursday (slip rate other-scheduled 0.076 plus 'discussion' wording and lawsuit), giving 0.8 x 0.55 = 0.44, trimmed to 0.43 because a split board slightly raises the chance the release is held.",
         "base_rate": {
-         "class": "none of ten or more",
-         "rate": null,
-         "n": 0,
-         "source": "dossier us-fed-capital-second-11",
+         "class": "joint Fed-FDIC-OCC capital rulemakings acted on at a Fed open Board meeting: all three agencies announce on the day of the meeting (cases confirmed in the dossier: 2013 final, June 2025 eSLR proposal, March 2026 proposals)",
+         "rate": 0.33,
+         "n": 3,
+         "source": "data/dossiers/2026-12-11/us-fed-capital-second-11.md (Fed releases bcreg20130702a, bcreg20250627a, bcreg20260319a; FDIC board-matters 2025); slip: node scripts/refdata/slip.mjs other-scheduled = 0.076 (12/157)",
          "hint": {
-          "class": "joint Fed-FDIC-OCC capital rulemakings 2025-26 announced together on one day",
+          "class": "joint capital rulemakings of the three agencies 2025-26 announced together on one day (dossier hint)",
           "rate": 1,
           "n": 3
          }
         },
         "sources": [
-         "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20251125b.htm",
+         "data/dossiers/2026-12-11/us-fed-capital-second-11.md",
+         "https://www.fdic.gov/news/speeches/2026/oversight-prudential-regulators-0",
+         "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20250627a.htm",
+         "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20130702a.htm",
+         "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260319a.htm",
          "https://www.fdic.gov/news/board-matters",
-         "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260319a.htm"
+         "node scripts/refdata/slip.mjs other-scheduled",
+         "data/dossiers/2026-12-11/us-fed-capital-second-11.signals.md",
+         "data/dossiers/2026-12-11/us-fed-capital-second-11.union.md"
         ],
-        "at": "2026-12-08T19:13:42+01:00",
+        "at": "2026-12-08T21:25:04+01:00",
         "inputs": [
          "dossier",
+         "signals",
          "reference-data",
-         "signals"
+         "union-of-facts"
         ],
-        "p_if": 0.75,
-        "p_if_not": 0.45,
-        "reason": "Hint n=3: all three recent joint capital rulemakings were announced by the agencies together on one day (eSLR even waited six days for a joint release), and the interagency rule cleared OIRA together; a Fed open meeting on a joint rule (as on 19 March) normally ends with a joint release. Against: the FDIC shows no meeting and would have to act notationally, and the OCC timing is unknown. Given the main claim (Fed approves Thursday, one dissent) 0.75. If the main claim fails, roughly 60% of that branch is still a Fed approval with a different tally (0 or 2+ dissents) and the rest is no approval (certain NO), so p_if_not about 0.45. Step 2: unchanged; no signal on joint issuance and no case ledger.",
-        "p": 0.63,
-        "p_blind": 0.63
+        "p_if": 0.55,
+        "p_if_not": 0.43,
+        "reason": "Union of facts adds no fact I did not already weigh (same precedents, Hill testimony, no FDIC meeting, OIRA status unconfirmed at reginfo.gov), so no move; signals have no number and Our earlier figures in this case is empty. Base: joint Fed-FDIC-OCC capital rulemakings acted on at a Fed open meeting, all three announcing on the meeting day, 1/3 confirmed in the dossier (2013 final no, June 2025 eSLR proposal no, March 2026 proposals yes); no class of ten or more exists, so I stay within 15-85% and start near 45%. +0.4 log-odds for FDIC Chairman Hill's 1 Dec testimony on finalizing jointly before year-end, the concluded OIRA review and the FDIC's easy notational vote (CBLR final April 2026 same day as the Fed); held back by no announced FDIC meeting and the two-day lag after the June 2025 Fed open meeting. p_if = 0.55. p_if_not: about 20% of A-NO mass is no approval on Thursday (slip rate other-scheduled 0.076, 'discussion' wording, lawsuit), the rest is approval with 0 or 2+ dissents, giving about 0.44, trimmed to 0.43 because a split board slightly raises the chance the release is held.",
+        "searches": 0,
+        "p": 0.5044,
+        "p_blind": 0.5044,
+        "rounds": [
+         {
+          "p": 0.63,
+          "p_if": 0.75,
+          "p_if_not": 0.45,
+          "at": "2026-12-08T19:13:42+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         },
+         {
+          "p": 0.5044,
+          "p_if": 0.55,
+          "p_if_not": 0.43,
+          "at": "2026-12-08T21:19:50+01:00",
+          "inputs": [
+           "dossier",
+           "signals",
+           "reference-data"
+          ],
+          "reason": "rerun after the vendors' facts were added, before the union of facts"
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-08T19:09:50+01:00",
+        "at_blind": "2026-12-08T21:18:53+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_if_blind": 0.6,
-        "p_if_not_blind": 0.38,
-        "reason_blind": "The March 2026 proposals were a joint release with FDIC and OCC on the same day (FDIC board met that day), and ABA describes the 10 Dec item as joint agency rulemaking. But FDIC's board page shows no upcoming meeting as of 8 Dec, so FDIC would need a notational vote (it has used them for final capital rules, e.g. CBLR April 2026); OCC can act by signature. I put joint same-day adoption at ~0.6 given Fed approval. If the main claim is NO, ~1/3 of that is no Fed approval (then NO) and ~2/3 approval with another tally (then ~0.6), so p_if_not ~0.38.",
+        "p_if_blind": 0.8,
+        "p_if_not_blind": 0.68,
+        "reason_blind": "The Fed meets on 10 Dec at 10:00 ET on 'proposed joint agency rulemaking' (ABA, 4 Dec); the package is interagency and FDIC sent it to OIRA on 13 Nov (American Banker, 17 Nov), and both the closest precedents - the eSLR final rule (25 Nov 2025) and the March 19 2026 proposals - came as one joint Fed/FDIC/OCC release the same day. Against: as of 8 Dec evening fdic.gov Board Matters shows 'no upcoming meetings' (for March 2026 the FDIC met in open session the same day), so the FDIC would have to act by notational vote, which it does use (e.g. the CBLR final rule); the OIRA review page still shows 'Pending', and the 2013 Basel III final rule was adopted by the FDIC/OCC a week after the Fed. p_if: given Fed approval, about 0.8 that FDIC and OCC announce the same day. p_if_not: A NO includes no Fed approval (I put about 15% of A-NO mass there, which makes the claim NO) plus approval with 0 or 2+ dissents (same ~0.8), so ~0.85*0.8 = 0.68.",
         "base_rate": {
-         "class": "joint Fed-FDIC-OCC capital rulemakings announced together on one day (2025-26)",
-         "rate": 1,
+         "class": "US final bank-capital rules adopted by the Fed at an open meeting where the FDIC and OCC issued the same rule on the same day (from memory: 2013 Basel III no, 2025 eSLR yes, 2026 proposals yes as a related proposal case); not in pipeline/reference-data, n < 10",
+         "rate": 0.7,
          "n": 3,
-         "source": "dossier hint",
-         "hint": null
+         "source": "own knowledge plus fed/fdic/occ releases read 8 Dec 2026; wider class: schedule slip, other-scheduled, slip rate 0.076 (n=157) via scripts/refdata/slip.mjs",
+         "hint": {
+          "class": "other-scheduled (slip)",
+          "rate": 0.076,
+          "n": 157
+         }
         },
         "sources": [
-         "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260319a.htm",
-         "https://www.fdic.gov/news/board-matters",
+         {
+          "url": "https://bankingjournal.aba.com/2026/12/fed-to-hold-dec-10-meeting-on-bank-capital-rules/",
+          "published": "2026-12-04T10:46:51-05:00",
+          "read": "2026-12-08T20:17:58Z",
+          "excerpt": "The Federal Reserve Board will meet in open session on Thursday, Dec. 10, at 10 a.m. ET for a discussion and possible vote on proposed joint agency rulemaking to lower capital requirements for banks"
+         },
+         {
+          "url": "https://www.americanbanker.com/news/bank-capital-rules-inch-closer-to-finalization",
+          "published": "2026-11-17T20:06:32+00:00",
+          "read": "2026-12-08T20:18:15Z",
+          "excerpt": "The Federal Deposit Insurance Corp. submitted the interagency capital rules to the White House on Nov. 13."
+         },
+         {
+          "url": "https://www.fdic.gov/news/board-matters/2026",
+          "published": null,
+          "read": "2026-12-08T20:18:06Z",
+          "excerpt": "Upcoming Meetings There are no upcoming meetings. ... Thursday, March 19, 2026 Open Meeting The FDIC Board of Directors met in open session on March 19, at 10:00 a.m., ET."
+         },
+         {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260319a.htm",
+          "published": "2026-03-19",
+          "read": "2026-12-08T20:18:05Z",
+          "excerpt": "Joint Press Release ... Federal Deposit Insurance Corporation, Federal Reserve Board, Office of the Comptroller of the Currency"
+         },
+         {
+          "url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1599615",
+          "published": null,
+          "read": "2026-12-08T20:18:19Z",
+          "excerpt": "Pending EO 12866 Regulatory Review (page title; details not rendered)"
+         },
+         {
+          "url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261210open.htm",
+          "published": null,
+          "read": "2026-12-08T20:18:30Z",
+          "excerpt": "Open Board Meeting on December 10, 2026"
+         },
          "https://bankingjournal.aba.com/2026/12/fed-to-hold-dec-10-meeting-on-bank-capital-rules/",
-         "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261210open.htm"
+         "https://www.americanbanker.com/news/bank-capital-rules-inch-closer-to-finalization",
+         "https://www.fdic.gov/news/board-matters/2026",
+         "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260319a.htm",
+         "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261210open.htm",
+         "https://www.fdic.gov/news/speeches/2026/oversight-prudential-regulators-0",
+         "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20250627a.htm",
+         "https://www.fdic.gov/news/board-matters/2025",
+         "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20130702a.htm",
+         "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20251125b.htm"
         ],
-        "at": "2026-12-08T19:17:51+01:00",
+        "at": "2026-12-08T21:25:15+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals",
-         "reference-data"
+         "reference-data",
+         "union-of-facts"
         ],
-        "p_if": 0.65,
-        "p_if_not": 0.45,
-        "reason": "Hint n=3: all recent joint capital rulemakings were announced together on one day (eSLR final, March proposals, CBLR final with an FDIC notational vote the same day); OIRA review was reported concluded 25 Nov. Against: FDIC shows no meeting and would need a notational vote; in the eSLR case the joint release came six days after the Fed's vote, but here the Fed votes in an open meeting so its approval is public that day and a separate later FDIC/OCC action would make this NO. Given Fed approval ~0.65. If the main claim is NO, roughly a quarter of that is no Fed vote (then NO) and three quarters is approval with another tally (then ~0.65), so p_if_not ~0.45 (raised from blind 0.38 because more of the main NO now comes from the tally).",
-        "p": 0.574,
-        "p_blind": 0.5494
+        "p_if": 0.6,
+        "p_if_not": 0.5,
+        "reason": "The union of facts adds nothing I had not already weighed: same precedents (open-meeting cases: same day only in March 2026 when the FDIC met that morning; two days later in June 2025; a week later in 2013; the eSLR final release came six days after the Fed vote date), no FDIC meeting announced, no OCC timetable, OIRA conclusion unconfirmed at the primary source, against Hill's 1 Dec statement that the FDIC works closely with the Fed and OCC to finalise before year end and the agencies' habit of issuing one joint release. So I keep p_if 0.60. p_if_not = about 0.85 (share of A-NO in which the Fed still approves) x 0.6, which is about 0.50. From the signals I take nothing: there is no market, and Our earlier figures in this case is None.",
+        "searches": 5,
+        "p": 0.562,
+        "p_blind": 0.7544,
+        "rounds": [
+         {
+          "p": 0.574,
+          "p_if": 0.65,
+          "p_if_not": 0.45,
+          "at": "2026-12-08T19:17:51+01:00",
+          "inputs": [
+           "own-research",
+           "dossier",
+           "signals",
+           "reference-data"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         },
+         {
+          "p": 0.562,
+          "p_if": 0.6,
+          "p_if_not": 0.5,
+          "at": "2026-12-08T21:20:14+01:00",
+          "inputs": [
+           "own-research",
+           "dossier",
+           "signals",
+           "reference-data"
+          ],
+          "reason": "rerun after the vendors' facts were added, before the union of facts"
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-08T19:07:41+01:00",
+        "at_blind": "2026-12-08T21:18:24+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_if_blind": 0.78,
-        "p_if_not_blind": 0.58,
-        "reason_blind": "Hint only (n=3): all three joint capital rulemakings of 2025-26 were announced by the agencies together, and the interagency rule cleared the White House review as one package; no wider class, so I stay under 0.85. Case for NO: the FDIC shows no meeting and must act by notational vote, the OCC timetable is unknown, and a Fed-only release saying the others will follow is possible. If the main claim fails, about a quarter of that is no Fed approval on Thursday (NO here) and the rest is approval with another tally, where the joint-release chance is unchanged.",
+        "p_if_blind": 0.42,
+        "p_if_not_blind": 0.32,
+        "reason_blind": "Case for NO: the FDIC has no board meeting announced and would need a notational vote on or before Thursday; the OCC has no timetable on record; the Fed's notice mentions only its own meeting. In the cases where the Fed held an open meeting and the FDIC did not meet the same morning, the agencies did not announce together that day: June 2025 eSLR proposal (Fed meeting 25 June, FDIC notational vote and joint release 27 June), July 2013 Basel III final rule (Fed alone, FDIC and OCC a week later). Same-day joint announcements (19 March 2026 proposals) came with an FDIC open meeting the same morning, which is absent now. Hill's testimony promises only 'before the end of the year', which leaves three weeks after Thursday. Case for YES: the 2025-26 hint is 3/3 for joint announcements, the FDIC did act by notational vote on the Fed's vote date on 23 April 2026, OIRA review of the interagency rule is reported finished, the three agency heads are aligned and coordinating closely, and a joint release is the usual form. Honest estimate: slightly below even, 0.42 given the Fed approves with one dissent. If A is NO, roughly a fifth to a quarter of that mass is no Fed approval on Thursday (slip 0.076 plus 'discussion' wording), where this claim is NO; the rest (0 or 2+ dissents) leaves the joint-timing question unchanged, so 0.32.",
         "base_rate": {
-         "class": "none of ten or more",
-         "rate": null,
-         "n": 0,
-         "source": "/home/claude/overmorrow/data/dossiers/2026-12-11/us-fed-capital-second-11.md",
+         "class": "Fed open-meeting actions on joint Fed-FDIC-OCC capital rules documented in the dossier: all three agencies announce on the day of the Fed meeting",
+         "rate": 0.33,
+         "n": 3,
+         "source": "dossier: 19 March 2026 (yes), 25 June 2025 eSLR proposal (no, joint release 27 June), 2 July 2013 Basel III final (no)",
          "hint": {
-          "class": "joint Fed-FDIC-OCC capital rulemakings 2025-26 announced together on one day",
+          "class": "joint capital rulemakings of the three agencies 2025-26 announced together on one day (dossier hint)",
           "rate": 1,
           "n": 3
          }
         },
         "sources": [
-         "/home/claude/overmorrow/data/dossiers/2026-12-11/us-fed-capital-second-11.md",
-         "/home/claude/overmorrow/data/dossiers/2026-12-11/us-fed-capital-second-11.signals.md"
+         "data/dossiers/2026-12-11/us-fed-capital-second-11.md",
+         "https://www.fdic.gov/news/board-matters/2025",
+         "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20250627a.htm",
+         "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20130702a.htm",
+         "https://www.fdic.gov/news/speeches/2026/oversight-prudential-regulators-0",
+         "https://www.fdic.gov/news/board-matters",
+         "node scripts/refdata/slip.mjs other-scheduled",
+         "data/dossiers/2026-12-11/us-fed-capital-second-11.signals.md",
+         "data/dossiers/2026-12-11/us-fed-capital-second-11.union.md"
         ],
-        "at": "2026-12-08T19:14:40+01:00",
+        "at": "2026-12-08T21:25:33+01:00",
         "inputs": [
          "dossier",
          "reference-data",
-         "signals"
+         "signals",
+         "union-of-facts"
         ],
-        "p_if": 0.78,
-        "p_if_not": 0.58,
-        "reason": "Hint only (n=3): all three joint capital rulemakings of 2025-26 were announced by the agencies together, and the interagency rule cleared the White House review as one package; no wider class, so I stay under 0.85. Case for NO: the FDIC shows no meeting and must act by notational vote, the OCC timetable is unknown, and a Fed-only release saying the others will follow is possible. If the main claim fails, about a quarter of that is no Fed approval on Thursday (NO here) and the rest is approval with another tally, where the joint-release chance is unchanged. Final: unchanged. No market, odds or model on joint issuance; no earlier figures in this case.",
-        "p": 0.678,
-        "p_blind": 0.678
+        "p_if": 0.42,
+        "p_if_not": 0.32,
+        "reason": "Unchanged: the union of facts contains no dated fact that I had not already weighed from the dossier (the FDIC's 13 November OIRA submission, Hill's 1 December testimony, the five precedents, the absence of an FDIC meeting and of an OCC timetable were all in it), so there is no ground to move; from 'Our earlier figures in this case' I take nothing because there are none. Against a same-day joint announcement: no FDIC meeting is announced, so a notational vote on or before Thursday is needed; the OCC's timing is unknown; when the Fed held an open meeting without an FDIC meeting the same morning (25 June 2025, 2 July 2013) the three did not announce together that day, and Hill promised only 'before the end of the year'. For it: joint releases are the rule in 2025-26, the FDIC voted notationally on the Fed's vote date on 23 April 2026, the interagency rule went through OIRA, the agency heads are aligned. Slightly below even, 0.42 given Fed approval with one dissent. If A is NO, about a fifth to a quarter of that mass is no Fed approval on Thursday (slip 0.076 plus 'discussion' wording), where this claim is NO; otherwise the timing question is the same, so 0.32.",
+        "searches": 0,
+        "p": 0.382,
+        "p_blind": 0.382,
+        "rounds": [
+         {
+          "p": 0.678,
+          "p_if": 0.78,
+          "p_if_not": 0.58,
+          "at": "2026-12-08T19:14:40+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         },
+         {
+          "p": 0.382,
+          "p_if": 0.42,
+          "p_if_not": 0.32,
+          "at": "2026-12-08T21:20:32+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "rerun after the vendors' facts were added, before the union of facts"
+         }
+        ]
        },
        {
         "role": "anchor",
@@ -6545,64 +6954,130 @@
          "hint": null
         },
         "sources": [
+         "https://www.fdic.gov/news/speeches/2026/oversight-prudential-regulators-0",
+         "https://www.fdic.gov/news/board-matters/2025",
+         "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20250627a.htm",
+         "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20130702a.htm",
+         "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260319a.htm",
          "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20251125b.htm",
          "https://www.fdic.gov/news/board-matters",
-         "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260319a.htm"
+         "https://public-inspection.federalregister.gov/2026-24886.pdf",
+         "https://www.fdic.gov/news/board-matters/2026",
+         "https://bankingjournal.aba.com/2026/12/fed-to-hold-dec-10-meeting-on-bank-capital-rules/",
+         "https://www.federalreserve.gov/aboutthefed/boardvotes.htm"
         ],
-        "at": "2026-12-08T19:08:30+01:00",
+        "at": "2026-12-08T21:25:43+01:00",
         "inputs": [
          "signals",
          "dossier",
-         "reference-data"
+         "reference-data",
+         "union-of-facts"
         ],
-        "p_if": 0.72,
-        "p_if_not": 0.48,
-        "reason": "No market. Anchor: joint capital rulemakings of the three agencies in 2025-26 were all announced jointly on one day (3/3, hint), and the agencies waited for each other (eSLR) rather than announcing separately; OIRA review of the interagency rule is reported concluded. Against: the FDIC shows no meeting (needs a notational vote by Thursday) and the OCC timetable is not on record, so I start from ~0.85 on the hint and pull toward 0.5 by about one log-odds unit for small n: p_if 0.72. p_if_not: given the main claim fails, about 0.67 of that mass is 'approved Thursday with a different tally' (0.88-0.61)/0.39, in which a joint release is as likely as otherwise: 0.67 x 0.72 = 0.48.",
-        "p": 0.6264
+        "p_if": 0.53,
+        "p_if_not": 0.4,
+        "reason": "Union of facts read: it contains no fact my final estimate did not already use (same five precedents, Hill testimony of 1 Dec, OIRA submission, no FDIC meeting announced, slip rate 0.076, vote history), so figures unchanged. No liquid market, bookmaker or published model exists (signals: no match on Polymarket, Kalshi, Manifold, Metaculus), so the anchor is a decomposition built from the dossier's dated precedents. Conditional on the Fed approving on Thursday, the question is whether FDIC and OCC announce adoption the same day. Precedents in the dossier, counted as 'all three announced on the day of the Fed's action': March 2026 proposals (FDIC met the same morning, joint release same day: yes), April 2026 community-bank leverage final (Fed vote and FDIC notational vote same day: yes), November 2025 eSLR final (Fed vote 19 Nov, joint release 25 Nov: no), June 2025 eSLR proposal (FDIC cancelled its meeting, notational vote and joint release two days after the Fed's open meeting: no), July 2013 Basel III final (Fed announced alone, FDIC/OCC later: no) - 2 of 5, about 0.40 (n<10, no wider class compiled). Adjustment up about +0.5 log-odds on dated facts: FDIC Chairman Hill testified on 1 Dec 2026 that the FDIC is working closely with the Fed and OCC to finalize before year-end; the interagency rule went through OIRA jointly (review reportedly concluded 25 Nov); the OCC acts by the Comptroller's signature alone; and an open Fed meeting makes the vote public, so the agencies have reason to align on that day rather than hold the release. Remaining downside: the FDIC shows no announced meeting and must vote notationally on or before Thursday, the configuration that slipped two days in June 2025, and the 2013 Fed release shows the Fed is willing to announce alone. Net p_if 0.53. For p_if_not: P(no Fed approval Thursday) about 0.12 (slip class other-scheduled 0.076 plus 'discussion of final rules' wording and the pending lawsuit) and P(approval with exactly one dissent) about 0.5 (Barr near certain, Cook voted against the eSLR final), so about a quarter of A-NO worlds have no approval: 0.76 x 0.53 = 0.40. From 'Our earlier figures in this case' I take nothing: there are none.",
+        "searches": 0,
+        "p": 0.4806,
+        "rounds": [
+         {
+          "p": 0.6264,
+          "p_if": 0.72,
+          "p_if_not": 0.48,
+          "at": "2026-12-08T19:08:30+01:00",
+          "inputs": [
+           "signals",
+           "dossier",
+           "reference-data"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         },
+         {
+          "p": 0.4806,
+          "p_if": 0.53,
+          "p_if_not": 0.4,
+          "at": "2026-12-08T21:18:33+01:00",
+          "inputs": [
+           "signals",
+           "dossier",
+           "reference-data"
+          ],
+          "reason": "rerun after the vendors' facts were added, before the union of facts"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-08T19:07:22+01:00",
+        "at_blind": "2026-12-08T21:18:11+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_if_blind": 0.8,
-        "p_if_not_blind": 0.02,
-        "reason_blind": "March proposal was joint by Fed, OCC and FDIC; final rules usually come the same day or in a joint release, but FDIC or OCC could lag by a day.",
+        "p_if_blind": 0.88,
+        "p_if_not_blind": 0.6,
+        "reason_blind": "Fed announced open board meeting 10 Dec 10:00 ET with final rules on agenda (ABA Banking Journal 4 Dec). March 2026 proposals were joint Fed/OCC/FDIC, so a joint release same day is the norm. If A YES (Fed approves with one dissent) joint issuance is very likely, residual risk is FDIC/OCC acting later or on another day. If A NO, it is mostly because of a different dissent count (0 or 2+), which leaves joint issuance likely, plus a minority of cases of postponement/no approval; slip rate other-scheduled 7.6%.",
         "base_rate": {
          "class": "other-scheduled",
          "rate": 0.076,
          "n": 157,
-         "source": "slip.mjs",
+         "source": "scripts/refdata/slip.mjs",
          "hint": null
         },
         "sources": [
-         "https://bankingjournal.aba.com/2026/12/fed-to-hold-dec-10-meeting-on-bank-capital-rules/"
+         "https://bankingjournal.aba.com/2026/12/fed-to-hold-dec-10-meeting-on-bank-capital-rules/",
+         "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261210open.htm",
+         "https://www.fdic.gov/news/board-matters/2026"
         ],
-        "at": "2026-12-08T19:16:08+01:00",
+        "at": "2026-12-08T21:25:58+01:00",
         "inputs": [
          "own-research",
          "reference-data",
-         "signals"
+         "signals",
+         "union-of-facts"
         ],
-        "p_if": 0.8,
-        "p_if_not": 0.02,
-        "reason": "No market; unchanged. Joint March proposal by the three agencies makes same-day release likely, with some risk FDIC or OCC lags. No ledger.",
-        "p": 0.371,
-        "p_blind": 0.371
+        "p_if": 0.58,
+        "p_if_not": 0.4,
+        "reason": "Union facts lower my earlier 0.88/0.60: the FDIC has no board meeting announced (notational vote possible) and precedents are mixed on same-day joint release: 2013 and Nov 2025 (Fed vote 19 Nov, joint release 25 Nov) were later, June 2025 two days later, while 19 Mar 2026 and 23 Apr 2026 were same day. Hill says FDIC is working with Fed and OCC to finish by year end and OIRA review appears done, so same-day coordination stays more likely than not. If A is NO, mostly differing dissent count or slip, joint release on the day is less likely still.",
+        "searches": 3,
+        "p": 0.5116,
+        "p_blind": 0.7736,
+        "rounds": [
+         {
+          "p": 0.371,
+          "p_if": 0.8,
+          "p_if_not": 0.02,
+          "at": "2026-12-08T19:16:08+01:00",
+          "inputs": [
+           "own-research",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         },
+         {
+          "p": 0.7736,
+          "p_if": 0.88,
+          "p_if_not": 0.6,
+          "at": "2026-12-08T21:20:42+01:00",
+          "inputs": [
+           "own-research",
+           "reference-data",
+           "signals"
+          ],
+          "reason": "rerun after the vendors' facts were added, before the union of facts"
+         }
+        ]
        }
       ],
-      "combined": 0.5778,
+      "combined": 0.4878,
       "calibrated": null,
       "combination": {
        "method": "depends",
        "note": "main figure (0.62) × p_if + (1 − main) × p_if_not; p_if is the geometric mean of the five forecasters' odds, p_if_not likewise; each agent's p is the same formula with that agent's own figures",
-       "p_if": 0.7432,
-       "p_if_not": 0.3079
+       "p_if": 0.5363,
+       "p_if_not": 0.4087
       },
-      "spread": 0.15,
+      "spread": 0.18,
       "baseline": {
        "status_quo": "unclear"
       },
@@ -6663,6 +7138,79 @@
          "trace": "data/dossiers/2026-12-11/us-fed-capital-second-11.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-08T21:24:16+01:00",
+       "providers": [
+        "xai",
+        "openai",
+        "google"
+       ],
+       "facts_listed": 16,
+       "facts_confirmed": 3,
+       "added": [
+        "https://www.fdic.gov/news/speeches/2026/oversight-prudential-regulators-0",
+        "https://www.fdic.gov/news/board-matters/2025 ; https://www.federalreserve.gov/newsevents/pressreleases/bcreg20250627a.htm",
+        "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20130702a.htm"
+       ],
+       "reforecast": true,
+       "before": 0.5778,
+       "after": 0.4878,
+       "material": [
+        "In prepared testimony to the House Financial Services Committee on 1 December 2026, FDIC Chairman Travis Hill said the capital proposals' comment period closed on 18 June 2026 and that the FDIC is working closely with the Federal Reserve and the OCC to finalize the capital rules before the end of the year.",
+        "For the 2025 eSLR capital proposal, the Fed held its open Board meeting on 25 June 2025, the FDIC cancelled its 26 June board meeting and approved the rule by notational vote on Friday 27 June 2025, and the joint Fed-FDIC-OCC press release is dated 27 June 2025, two days after the Fed's meeting.",
+        "When the Fed approved the original U.S. Basel III final capital rule at its open meeting on Tuesday 2 July 2013, it announced alone; its release said the FDIC would consider the rule on 9 July 2013 and the OCC expected to act by 9 July 2013."
+       ],
+       "already_in_dossier": 14,
+       "dropped": [
+        {
+         "fact": "A status check of agency and Federal Register postings found no final Basel III Endgame rule from the three agencies since the 18 June comment close.",
+         "url": "https://ezelman.com/us/",
+         "why": "An undated aggregator status note, not a dated event; in substance it restates what the dossier already implies (no final rule yet), so it was not opened."
+        }
+       ],
+       "checked_by": "claude-opus-5-5"
+      },
+      "union": "data/dossiers/2026-12-11/us-fed-capital-second-11.union.md",
+      "research": {
+       "at": "2026-12-08T21:28:00+01:00",
+       "question": "Will the FDIC and the OCC act on the final Basel III capital rule on the same day as the Fed's open Board meeting (Thursday 10 Dec 2026), yielding a joint release or FDIC/OCC releases dated 10 Dec?",
+       "finding": "No new dated fact settles it. As of the evening of 8 Dec the FDIC's Board Matters page lists no upcoming meeting (its latest entry is a 17 Nov notational vote), so an FDIC same-day approval could only come by notational vote, which the FDIC posts after the fact. American Banker (17 Nov) reported that the FDIC submitted the interagency rule to OIRA on 13 Nov, which shows a single joint rulemaking in prepublication review. ABA Banking Journal (4 Dec) describes the Fed's 10 Dec agenda as a vote on 'proposed joint agency rulemaking'. No OCC statement, Gould/Hill remark or press report found says whether FDIC/OCC will release on 10 Dec or later; the OIRA review page (rrid=1599615) returned empty fields.",
+       "sources": [
+        {
+         "url": "https://www.fdic.gov/news/board-matters/2026",
+         "published": "undated listing page (latest entry Tuesday, November 17, 2026)",
+         "read": "2026-12-08T20:26:43Z",
+         "excerpt": "There are no upcoming meetings. Please check back later for an announcement and a link to the meeting livestream. ... Tuesday, November 17, 2026 Notational Vote By notational vote, the Board approved a Notice of Proposed Rulemaking: Implementing the 21st Century ROAD to Housing Act – Custodial Deposits"
+        },
+        {
+         "url": "https://www.americanbanker.com/news/bank-capital-rules-inch-closer-to-finalization",
+         "published": "2026-11-17T20:06:32+00:00",
+         "read": "2026-12-08T20:26:42Z",
+         "excerpt": "The Federal Deposit Insurance Corp. submitted the interagency capital rules to the White House on Nov. 13. A joint rulemaking on revised bank capital rules has been submitted to the Office of Information and Regulatory Affairs (OIRA) for prepublication review"
+        },
+        {
+         "url": "https://bankingjournal.aba.com/2026/12/fed-to-hold-dec-10-meeting-on-bank-capital-rules/",
+         "published": "2026-12-04T10:46:51-05:00",
+         "read": "2026-12-08T20:26:38Z",
+         "excerpt": "The Federal Reserve Board will meet in open session on Thursday, Dec. 10, at 10 a.m. ET for a discussion and possible vote on proposed joint agency rulemaking to lower capital requirements for banks ... According to the agenda, the board will discuss final rules to implement the proposals."
+        },
+        {
+         "url": "https://www.americanbanker.com/news/torres-urges-fed-to-finalize-basel-framework-this-week",
+         "published": "2026-12-07T20:06:40+00:00",
+         "read": "2026-12-08T20:26:55Z",
+         "excerpt": "A Democrat on the House Financial Services Committee is urging the Federal Reserve to finalize its long-awaited capital rule this week."
+        },
+        {
+         "url": "https://whtc.com/2026/12/01/bowman-fed-set-to-finalize-basel-bank-capital-rules-by-end-of-year/",
+         "published": "2026-12-01T16:08:51+00:00",
+         "read": "2026-12-08T20:27:03Z",
+         "excerpt": "Fed Vice Chair for Supervision Michelle Bowman told the US Congress she expects to finalize the so-called Basel rules by the end of the year. (Reuters, Pete Schroeder)"
+        }
+       ],
+       "decisive": false,
+       "model": "claude-opus-5-5",
+       "searches": 6
       }
      }
     }
@@ -7022,7 +7570,7 @@
      },
      "dossier": "data/dossiers/2026-12-11/de-munichre-target-11.md",
      "signals": "data/dossiers/2026-12-11/de-munichre-target-11.signals.md",
-     "probability": 0.86,
+     "probability": 0.79,
      "forecast": {
       "missing": [],
       "disagreement": {
@@ -7044,32 +7592,50 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-08T19:07:26+01:00",
+        "at_blind": "2026-12-08T21:18:20+01:00",
         "inputs_blind": [
          "dossier",
+         "union-of-facts",
          "reference-data"
         ],
-        "p_blind": 0.6,
-        "p_held_blind": 0.97,
-        "p_if_held_blind": 0.62,
-        "reason_blind": "Start from the wider class company-results-beat-threshold (0.80, n=15), moved towards the 6/6 hint of December targets at or above the original current-year target, but that hint comes wholly from a rising price cycle. Adjust down: falling P&C prices (July -5.5%, bigger fall expected for Jan 2027), Swiss Re set its 2027 target below 2026, the per-share consensus implies a small fall and the only house figure (RBC) sits exactly at 6.3, so a 6.0-6.2 target is a real possibility given Munich Re's habit of setting targets marginally below consensus. Offsets: raised 2026 outlook 6.6, higher reinvestment yield, Ambition 2030 growth path. Slip class company-event 0.004, raised to ~0.03 for the confirmed cyber attack on ERGO/MEAG and the unread company calendar.",
+        "p_blind": 0.75,
+        "p_held_blind": 0.96,
+        "p_if_held_blind": 0.78,
+        "reason_blind": "Held: company-event slip rate 0.004 (own 0/44), date now confirmed on Munich Re's own event calendar read 8 Dec; I widen the miss risk to ~4% for the cyber attack (all internet-facing systems offline, 'considerable time' to restore) and a small chance of an outlook without a group net-profit figure (not seen 2020-2025). Level: wider class company-results-beat-threshold 12/15 = 0.80 (log-odds +1.39) as start; the n=6 hint (6/6 targets at or above the prior original target, 5/6 strictly above) would push up, but all six were set in rising prices, so I do not take the full push. Against: falling prices (Jan 2027 renewal expected worse than July -5.5%), Swiss Re cut its 2027 EPS target, 2026 profit flattered by major losses at 8.1% vs ~18% expected. For: Ambition 2030 promises >8% average EPS growth, so a target below the original 2026 target is awkward; Hannover Re set +7%; FactSet EPS 2027 x ~126m shares ~ EUR6.4bn; RBC base EUR6.3bn with scope for 6.4; investment-yield tailwind; buy-back lowers share count. Net: ~-0.1 log-odds from the class, 0.78 given held. p = 0.96 x 0.78 = 0.75. p_if: given >=6.3, the mass splits between exactly 6.3 (RBC base, the company's habit of guiding a touch below consensus) and 6.4+ (EPS-growth ambition, hint 5/6 strictly above): about even, 0.50.",
         "base_rate": {
-         "class": "company-results-beat-threshold",
+         "class": "company-results-beat-threshold (pipeline/reference-classes.json)",
          "rate": 0.8,
          "n": 15,
-         "source": "pipeline/reference-classes.json",
+         "source": "pipeline/reference-classes.json own record 12 yes / 3 no; slip: node scripts/refdata/slip.mjs company-event = 0.004 (0/44)",
          "hint": {
-          "class": "Munich Re December target >= original current-year target, 2021-2026",
+          "class": "Munich Re December target for next year at or above prior year's original target, 2021-2026",
           "rate": 1,
           "n": 6
          }
         },
         "sources": [
-         "https://trading-treff.de/trading/muenchener-rueck-aktie-kursziel-steht-bei-rbc-jetzt-bei-560-euro",
+         "https://www.munichre.com/en/company/investors/event-calendar.html",
          "https://www.munichre.com/en/company/investors/mandatory-announcements/ad-hoc-announcements/2025-12-10-ad-hoc.html",
-         "https://www.finanztrends.de/news/muenchener-rueck-aktie-swiss-re-sendet-preisdruck-signal/",
-         "https://www.ftd.de/boerse/aktien/2026-10-26-munich-re-aktie-prognose-2027/"
+         "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2025/media-release-2025-12-11.html",
+         "https://www.munichre.com/content/dam/munichre/mrwebsiteslaunches/2026-q3/MunichRe-Presentation-IR-Q3-2026_EN.pdf",
+         "https://www.webull.ca/news-detail/16017963176961024",
+         "https://www.reinsurancene.ws/munich-re-works-to-restore-online-services-after-cyber-attacks/",
+         "https://www.ftd.de/boerse/aktien/2026-10-26-munich-re-aktie-prognose-2027/",
+         "https://www.boersen-zeitung.de/kapitalmaerkte/hannover-rueck-setzt-sich-ehrgeizige-ziele-gewinn-kratzt-an-naechster-milliarden-marke",
+         "https://live.deutsche-boerse.com/nachrichten/ROUNDUP-Rueckversicherer-Swiss-Re-enttaeuscht-mit-Gewinnziel---Aktie-faellt-ae2234fd-296f-4927-9e1c-081dfa4b024c"
         ],
+        "at": "2026-12-08T21:21:57+01:00",
+        "inputs": [
+         "dossier",
+         "union-of-facts",
+         "reference-data",
+         "signals"
+        ],
+        "p": 0.75,
+        "p_held": 0.96,
+        "p_if_held": 0.78,
+        "reason": "Unchanged from blind: the signals add no market, bookmaker or published model (only a loose share-price dip after Swiss Re, already reflected in the dossier facts on price pressure), and from \"Our earlier figures in this case\" I take nothing, since there are none. Held: company-event slip rate 0.004 (own 0/44), date now confirmed on Munich Re's own event calendar read 8 Dec; I widen the miss risk to ~4% for the cyber attack (all internet-facing systems offline, 'considerable time' to restore) and a small chance of an outlook without a group net-profit figure (not seen 2020-2025). Level: wider class company-results-beat-threshold 12/15 = 0.80 (log-odds +1.39) as start; the n=6 hint (6/6 targets at or above the prior original target, 5/6 strictly above) would push up, but all six were set in rising prices, so I do not take the full push. Against: falling prices (Jan 2027 renewal expected worse than July -5.5%), Swiss Re cut its 2027 EPS target, 2026 profit flattered by major losses at 8.1% vs ~18% expected. For: Ambition 2030 promises >8% average EPS growth, so a target below the original 2026 target is awkward; Hannover Re set +7%; FactSet EPS 2027 x ~126m shares ~ EUR6.4bn; RBC base EUR6.3bn with scope for 6.4; investment-yield tailwind; buy-back lowers share count. Net: ~-0.1 log-odds from the class, 0.78 given held. p = 0.96 x 0.78 = 0.75. p_if: given >=6.3, the mass splits between exactly 6.3 (RBC base, the company's habit of guiding a touch below consensus) and 6.4+ (EPS-growth ambition, hint 5/6 strictly above): about even, 0.50.",
+        "searches": 0,
         "rounds": [
          {
           "p": 0.6,
@@ -7077,98 +7643,177 @@
           "p_if_held": 0.62,
           "at": "2026-12-08T19:14:04+01:00",
           "reason": "round one, before the research step gave all five the new facts (union of facts, no figures)"
+         },
+         {
+          "p": 0.7,
+          "p_held": 0.97,
+          "p_if_held": 0.72,
+          "at": "2026-12-08T19:28:51+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals",
+           "union-of-facts"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
          }
-        ],
-        "at": "2026-12-08T19:28:51+01:00",
-        "inputs": [
-         "dossier",
-         "reference-data",
-         "signals",
-         "union-of-facts"
-        ],
-        "p": 0.7,
-        "p_held": 0.97,
-        "p_if_held": 0.72,
-        "reason": "Same start (company-results-beat-threshold 0.80, n=15; hint 6/6). The union adds three dated facts that move me up: the Ambition 2030 commitment to EPS growth of more than 8% a year on average makes a target below the original 2026 figure awkward; the FactSet 2027 EPS consensus times ~126m shares implies about €6.4bn, so a target set marginally below consensus (as in 2025) still lands at or above 6.3; and Hannover Re set its 2027 target 7% above its 2026 target despite the same price cycle. Swiss Re's -2% and RBC's 6.3 keep real downside risk (a 6.0-6.2 target). p_held unchanged at 0.97 (cyber attack, slip 0.004)."
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-08T19:10:07+01:00",
+        "at_blind": "2026-12-08T21:19:21+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.67,
-        "reason_blind": "Outlook for 2027 is due 10 Dec 07:30 (aktiencheck, sharedeals); company-event slip rate 0.004 (0/44), raised slightly to ~4% for the cyberattack on ERGO/MEAG now being worked through, so P(held, with a number) ~0.96. Anchor is the sell side: RBC (Cohen) expects exactly EUR 6.3bn, and P/E 10.7 (2026e) vs 11.2 (2027e) implies analysts already see a slight fall from the raised 2026 target of 6.6bn; Swiss Re on 3 Dec guided 2027 below 2026 citing softening P&C reinsurance prices, which pulls down. Against that, Ambition 2030 promises >8% average EPS growth and the original 2026 target was 6.3bn, so management has a strong incentive not to go below 6.3bn; Munich Re targets are usually conservative round numbers. I put P(>=6.3 | held) ~0.70; main risk a Swiss-Re-style 6.0-6.2bn guide.",
+        "p_blind": 0.71,
+        "reason_blind": "Munich Re's investor calendar lists 10 Dec 2026 'earnings outlook 2027', announcement approx. 07:30 CET, and the company-event slip rate is ~0.4%, so a numerical 2027 net-profit target in the window is near-certain (~0.96, leaving room for a figure-less or non-net-result outlook). The threshold sits exactly at the centre of expectations: RBC (Ben Cohen, 1 Dec, via dpa-AFX/aktiencheck) expects a 2027 target of EUR 6.3bn, equal to the original 2026 target and below the raised 2026 outlook of 6.6bn; 2027 consensus EPS 50.69 is ~2.6% below 2026 (~EUR 6.3-6.4bn at a buyback-reduced share count). Against: Swiss Re on 3-4 Dec set its 2027 target (>4.2bn USD) below its 2026 target (4.5bn) citing P&C price competition, and July renewals saw risk-adjusted price declines of 5.5%. For: Munich Re's annual targets have not fallen below the prior year's original target in recent years (flat only once, 2021), Ambition 2030 promises >8% average annual EPS growth, L&H reinsurance is growing strongly (Q3 L&H revenue +31%), and Hannover Re on 25 Nov raised its 2027 target by EUR 200m over 2026 despite soft pricing. P(target >= 6.3 | published) ~0.74, so p ~0.71; given >= 6.3, a figure above 6.3 (e.g. 6.4-6.5bn, in line with growth ambition and buybacks) versus exactly 6.3 (RBC's call, conservative-guidance habit) is roughly even, slight lean above: 0.55.",
         "base_rate": {
-         "class": "company-results-beat-threshold (pipeline/reference-classes.json)",
-         "rate": 0.8,
-         "n": 15,
-         "source": "dossier Base rate; node scripts/refdata/slip.mjs company-event",
+         "class": "Munich Re next-year Group net-profit target not below the previous year's original target (targets for 2019-2026, from company releases as recalled; own-research class)",
+         "rate": 0.88,
+         "n": 8,
+         "source": "own research: Munich Re target history 2018-2026 (2.3, 2.5, 2.8, 2.8, 3.3, 4.0, 5.0, 6.0, 6.3 bn EUR); 2026 target 6.3bn confirmed in the ad-hoc of 10 Dec 2025",
          "hint": {
-          "class": "Munich Re December target >= previous original target",
-          "rate": 1,
-          "n": 6
+          "class": "European big-3 reinsurers (Munich Re, Swiss Re, Hannover Re) next-year profit target at or above the prior year's original target, recent cycles incl. Swiss Re's 2027 cut",
+          "rate": 0.8,
+          "n": 15
          }
         },
         "sources": [
+         {
+          "url": "https://www.munichre.com/en/company/investors/event-calendar.html",
+          "read": "2026-12-08T20:18:36Z",
+          "excerpt": "10 December 2026 Munich Re earnings outlook 2027 Announcement approx. 7:30 a.m. (CET) Call/audiocast with analysts and investors 9:00 a.m. (CET) Andrew Buchanan, CFO"
+         },
+         {
+          "url": "https://aktiencheck.de/artikel/munich-re-aktie-ausblick-2027-gewinnziel-kursziele-unter-kurs",
+          "published": "2026-12-06T13:31:54Z",
+          "read": "2026-12-08T20:18:49Z",
+          "excerpt": "Analyst Ben Cohen hob das Ziel am 1. Dezember von 530 Euro an. Er erwartet, dass Munich Re für 2027 einen Nettogewinn von 6,3 Milliarden Euro anpeilt. Das entspräche der ursprünglichen Prognose für 2026, läge aber unter dem aktuellen Ausblick von 6,6 Milliarden Euro."
+         },
+         {
+          "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/quarterly-statement-3-2026.html",
+          "read": "2026-12-08T20:18:00Z",
+          "excerpt": "Outlook: Profit target for 2026 raised from €6.3bn to €6.6bn"
+         },
+         {
+          "url": "https://www.munichre.com/en/company/investors/mandatory-announcements/ad-hoc-announcements/2025-12-10-ad-hoc.html",
+          "read": "2026-12-08T20:18:34Z",
+          "excerpt": "earnings per share to grow annually by more than 8% on average ... Munich Re will pursue an IFRS net profit of €6.3bn in 2026 (consensus: €6.35bn)"
+         },
+         {
+          "url": "https://www.ftd.de/boerse/aktien/2026-10-26-munich-re-aktie-prognose-2027/",
+          "published": "2026-10-26T15:46:39Z",
+          "read": "2026-12-08T20:18:29Z",
+          "excerpt": "Für das Geschäftsjahr 2027 ... erwarten 18 Analysten im Mittel 50,69 Euro Gewinn je Aktie. Gegenüber den gleichzeitig angezeigten 52,04 Euro für 2026 entspricht das einem Rückgang um 2,59 Prozent."
+         },
+         {
+          "url": "https://aktiencheck.de/artikel/munich-re-aktie-swiss-re-preiskampf-2026-12-04",
+          "published": "2026-12-04T08:04:39Z",
+          "read": "2026-12-08T20:18:49Z",
+          "excerpt": "Swiss Re strebt für 2027 ... einen Konzerngewinn von mehr als 4,2 Milliarden Dollar an. Für 2026 lag das Ziel bei 4,5 Milliarden Dollar."
+         },
+         {
+          "url": "https://www.cash.ch/news/hannover-ruck-peilt-weitere-rekordgewinne-an-aktie-verliert-987978",
+          "published": "2026-11-25T11:18:15+01:00",
+          "read": "2026-12-08T20:18:51Z",
+          "excerpt": "Der Überschuss solle 2027 auf mindestens 2,9 Milliarden Euro steigen ... nun 200 Millionen mehr vor als für 2026."
+         },
+         {
+          "url": "https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/munich-re-raises-profit-target-as-landh-growth-offsets-pandc-softening-597150.aspx",
+          "published": "2026-11-12T06:28:44Z",
+          "read": "2026-12-08T20:18:29Z",
+          "excerpt": "Munich Re deliberately reduced its written volume by 9.1% at the July renewals on a risk-adjusted price decline of 5.5%"
+         },
+         "https://www.munichre.com/en/company/investors/event-calendar.html",
          "https://aktiencheck.de/artikel/munich-re-aktie-ausblick-2027-gewinnziel-kursziele-unter-kurs",
-         "https://aktiencheck.de/artikel/muenchener-rueck-aktie-analyse",
-         "https://aktiencheck.de/artikel/munich-re-aktie-swiss-re-preiskampf-2026-12-04",
-         "https://www.sharedeals.de/munich-re-aktie-gewinnziel-rauf-preise-runter/",
+         "https://www.webull.ca/news-detail/16017963176961024",
          "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/quarterly-statement-3-2026.html",
+         "https://www.munichre.com/content/dam/munichre/mrwebsiteslaunches/2026-q3/MunichRe-Presentation-IR-Q3-2026_EN.pdf",
          "https://www.munichre.com/en/company/investors/mandatory-announcements/ad-hoc-announcements/2025-12-10-ad-hoc.html",
          "https://www.ftd.de/boerse/aktien/2026-10-26-munich-re-aktie-prognose-2027/",
-         "https://www.ariva.de/news/wochenvorschau-termine-bis-21-dezember-2026-12233274"
+         "https://aktiencheck.de/artikel/munich-re-aktie-swiss-re-preiskampf-2026-12-04",
+         "https://www.cash.ch/news/hannover-ruck-peilt-weitere-rekordgewinne-an-aktie-verliert-987978",
+         "https://www.reinsurancene.ws/jan-1-reinsurance-renewal-focus-broadens-beyond-price-munich-re-cfo/",
+         "https://www.reinsurancene.ws/munich-re-works-to-restore-online-services-after-cyber-attacks/",
+         "https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/munich-re-raises-profit-target-as-landh-growth-offsets-pandc-softening-597150.aspx"
         ],
+        "at": "2026-12-08T21:22:27+01:00",
+        "inputs": [
+         "own-research",
+         "dossier",
+         "signals",
+         "reference-data",
+         "union-of-facts"
+        ],
+        "p": 0.7,
+        "reason": "Publication in the window is near-certain (~0.95): Munich Re's own investor calendar (read by me and confirmed in the added facts) lists the 2027 earnings outlook for 10 Dec at ~07:30 CET, the board named the date on 12 Nov, and the company-event slip rate is 0.4%; the cyber attack (all internet-facing systems taken offline, restart 'may take considerable time') adds a small postponement/format risk, though the calendar page was readable tonight and ad-hocs go out via EQS. On size, the threshold sits at the centre of expectations: RBC's base case is EUR 6.3bn 'with scope for a target of EUR6.4bn'; FactSet EPS consensus 50.69 times ~126m shares implies ~6.3-6.4bn; normalising 2026 for 9M major losses of 8.1% vs an ~18% budget and lighter reserve releases puts underlying 2026 near 6.2-6.4bn, before further January price cuts (CFO: 'again a tough renewal') offset by a 4.7% reinvestment yield, L&H growth and At-Bay. Swiss Re cut its 2027 target only ~2% on EPS while Hannover Re raised its by 7%; Munich Re has not set a target below the prior year's original target in 2021-2026 (6/6, n<10, adjusted down within one log-odds unit for the first soft-market year) and Ambition 2030 promises >8% average EPS growth, but it set its last target marginally below consensus. P(>=6.3 | published) ~0.74, p ~0.70; given >=6.3, exactly 6.3 (RBC base, conservative habit) versus 6.4+ (RBC's scope, consensus arithmetic, buyback-aided EPS growth) is about even, 0.52. From 'Our earlier figures in this case' I take nothing, as there are none; markets and bookmakers offer no signal.",
+        "searches": 6,
         "rounds": [
          {
           "p": 0.63,
           "at": "2026-12-08T19:19:08+01:00",
           "reason": "round one, before the research step gave all five the new facts (union of facts, no figures)"
+         },
+         {
+          "p": 0.67,
+          "at": "2026-12-08T19:29:12+01:00",
+          "inputs": [
+           "own-research",
+           "dossier",
+           "signals",
+           "reference-data",
+           "union-of-facts"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
          }
-        ],
-        "at": "2026-12-08T19:29:12+01:00",
-        "inputs": [
-         "own-research",
-         "dossier",
-         "signals",
-         "reference-data",
-         "union-of-facts"
-        ],
-        "p": 0.67,
-        "reason": "Union adds Hannover Re's 25 Nov 2027 target: +7% on its 2026 target and above consensus despite a larger major-loss budget, the closer German peer, which offsets part of the Swiss Re signal I had weighted; it also confirms the EPS consensus implies roughly EUR 6.4bn net profit for 2027. Still against: RBC at exactly 6.3, Munich Re's habit of setting just under consensus, faster price falls, Goldman's sell call. P(held with figure) ~0.96 (cyberattack, no sign of delay) x P(>=6.3 | held) ~0.70 (up from 0.66)."
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-08T19:07:57+01:00",
+        "at_blind": "2026-12-08T21:18:27+01:00",
         "inputs_blind": [
          "dossier",
-         "reference-data"
+         "reference-data",
+         "union-of-facts"
         ],
-        "p_blind": 0.75,
-        "p_held_blind": 0.985,
-        "p_if_held_blind": 0.76,
-        "reason_blind": "Start from the wider class company-results-beat-threshold (12/15, 0.80, n=15) with the hint that Munich Re never set a December target below the original target of the running year (6/6, n=6). Case for NO: first target set after two years of falling prices, renewal of January 2027 expected worse than July (-5.5%), Swiss Re has just put its 2027 target below this year, 2026 was flattered by few major losses, EPS consensus for 2027 is below 2026, and the only house figure (RBC) sits exactly on the threshold, so any conservatism (the company put its last target just below consensus) gives 6.0-6.2. Against that: a flat 6.3 already counts as YES, the Ambition 2030 growth promises and five years of beaten targets make a cut below the original 2026 figure awkward, reinvestment yield and L&H are tailwinds. Slip small but above the class rate because of the cyber attack and the unread company calendar; main risk is a target of 6.0-6.2 or one given on another basis.",
+        "p_blind": 0.74,
+        "p_held_blind": 0.95,
+        "p_if_held_blind": 0.78,
+        "reason_blind": "Case for NO, as strong as it can be made. (a) No figure in the window: the slip class gives 0.004 (0/44), but on 7-8 Dec the group took all internet-facing systems offline after cyber attacks and says full restoration 'may take considerable time'; a board busy with an incident could move the outlook or the release could come without a group figure. Against that, the company's own event calendar read on 8 Dec still lists 10 Dec 07:30 with the CFO call, the EQS channel worked on 8 Dec (buy-back release), and an unreadable site only leaves the claim pending; I put p_held at 0.95, well below the class rate. (b) A figure below 6.3bn: 2026's 6.6bn rests on major losses of 8.1% of revenue in 9M against a budget of ~18%, so the normalised starting point is nearer or below the original 6.3bn; prices fell 2.5%, 3.1% and 5.5% through 2026 with a 'tough' January 2027 renewal ahead, written volume was cut 9.1% in July and the revenue forecast lowered to 62bn; Swiss Re set its 2027 target below 2026 and loosened its combined ratio; Goldman went to Sell; the six-year record of rising targets comes entirely from a hard market. Honest weighing: the only house figure for the target (RBC) is 6.3bn with 'scope for 6.4bn'; EPS consensus of 50.69 times roughly 124-126m shares gives about 6.3-6.4bn and the company set last year's target only marginally below consensus; Ambition 2030 (EPS growth >8% a year on average, RoE >18%) makes a target below the original 2026 figure in the programme's second year hard to present; Hannover Re raised its target 7% above consensus; the CFO calls pricing still technically adequate (2021 level); reinvestment yield 4.7%, L&H above plan, reserve releases held back (4.6% vs ~6%), At-Bay closing in Q1; 'around 6.3' also counts. A cut to 6.0-6.2bn remains a real tail in a soft market, so p_if_held 0.78 and p = 0.95 x 0.78 = 0.74. Second claim: 6.3bn exactly is the natural conservative figure (matches RBC, repeats the original 2026 target, leaves room to beat for a sixth or seventh year), while 6.4bn or more needs the company to lean on the combined-ratio target and Ambition 2030 optics against falling prices; p_if 0.42.",
         "base_rate": {
-         "class": "company-results-beat-threshold",
+         "class": "company-results-beat-threshold (pipeline/reference-classes.json): a listed company's reported figure beats a consensus-based threshold",
          "rate": 0.8,
          "n": 15,
-         "source": "pipeline/reference-classes.json",
+         "source": "dossier, Base rate section (own record 12 yes, 3 no); slip class company-event 0.004 (prior 0.02, own 0/44) from scripts/refdata/slip.mjs",
          "hint": {
-          "class": "Munich Re December target at or above the original target of the running year, 2020-2025",
+          "class": "Munich Re December targets 2021-2026: next year's target at or above the target originally set for the current year",
           "rate": 1,
           "n": 6
          }
         },
         "sources": [
-         "https://trading-treff.de/trading/muenchener-rueck-aktie-kursziel-steht-bei-rbc-jetzt-bei-560-euro",
-         "https://www.ftd.de/boerse/aktien/2026-10-26-munich-re-aktie-prognose-2027/",
-         "https://www.finanztrends.de/news/muenchener-rueck-aktie-swiss-re-sendet-preisdruck-signal/",
-         "https://www.munichre.com/en/company/investors/mandatory-announcements/ad-hoc-announcements/2025-12-10-ad-hoc.html"
+         "data/dossiers/2026-12-11/de-munichre-target-11.md",
+         "data/dossiers/2026-12-11/de-munichre-second-11.md",
+         "data/dossiers/2026-12-11/de-munichre-target-11.union.md",
+         "node scripts/refdata/slip.mjs company-event",
+         "data/dossiers/2026-12-11/de-munichre-target-11.signals.md",
+         "data/dossiers/2026-12-11/de-munichre-second-11.signals.md"
         ],
+        "at": "2026-12-08T21:22:52+01:00",
+        "inputs": [
+         "dossier",
+         "reference-data",
+         "union-of-facts",
+         "signals"
+        ],
+        "p": 0.74,
+        "p_held": 0.95,
+        "p_if_held": 0.78,
+        "reason": "Unchanged from the blind estimate: the signals files hold no market, bookmaker or published model for the size of the target, and from 'Our earlier figures in this case' I take nothing because there are none (first claim of this case). The share's 2.5% fall on 3 December after Swiss Re's targets and its flat close on 8 December are a loose signal already reflected in the peer fact. Case for NO: (a) no figure in the window: slip class 0.004 (0/44), raised because the group took all internet-facing systems offline after the cyber attacks of 7-8 Dec and says restoration 'may take considerable time'; against that the company's own calendar read on 8 Dec still lists 10 Dec 07:30 with the CFO call, the EQS channel worked on 8 Dec, and an unreadable site only leaves the claim pending; p_held 0.95. (b) a figure below 6.3bn: 2026's 6.6bn rests on major losses of 8.1% of revenue in 9M against a budget of ~18%; prices fell 2.5%, 3.1% and 5.5% through 2026 with a 'tough' January 2027 renewal ahead, volume cut 9.1% in July, revenue forecast lowered to 62bn; Swiss Re set its 2027 target below 2026; the six-year record of rising targets comes from a hard market. Weighing: RBC's house figure is 6.3bn with 'scope for 6.4bn'; EPS consensus 50.69 times about 124-126m shares gives about 6.3-6.4bn and last year's target sat only marginally below consensus; Ambition 2030 (EPS growth >8% a year on average) makes a target below the original 2026 figure hard to present; Hannover Re raised its target 7%; CFO calls pricing technically adequate; reinvestment yield 4.7%, L&H above plan, reserve releases held back, At-Bay closing in Q1; 'around 6.3' counts. p_if_held 0.78, p = 0.95 x 0.78 = 0.74. Second claim: 6.3bn exactly is the natural conservative figure (matches RBC, repeats the original 2026 target, leaves room to beat), 6.4bn or more needs the company to lean on the combined-ratio target and Ambition 2030 optics against falling prices; p_if 0.42.",
+        "searches": 0,
         "rounds": [
          {
           "p": 0.75,
@@ -7176,19 +7821,21 @@
           "p_if_held": 0.76,
           "at": "2026-12-08T19:15:22+01:00",
           "reason": "round one, before the research step gave all five the new facts (union of facts, no figures)"
+         },
+         {
+          "p": 0.77,
+          "p_held": 0.985,
+          "p_if_held": 0.78,
+          "at": "2026-12-08T19:29:38+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals",
+           "union-of-facts"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
          }
-        ],
-        "at": "2026-12-08T19:29:38+01:00",
-        "inputs": [
-         "dossier",
-         "reference-data",
-         "signals",
-         "union-of-facts"
-        ],
-        "p": 0.77,
-        "p_held": 0.985,
-        "p_if_held": 0.78,
-        "reason": "Small move up from my earlier figure. The union adds three facts that weaken the case for a target below the threshold: Hannover Re set its 2027 target 7% above its 2026 one and above analysts in the same price environment (so Swiss Re is not the only peer signal), the Ambition 2030 text promises average EPS growth above 8% a year, and the EPS consensus times the share count gives a net profit of roughly the threshold to one step above it (about 126m shares now, fewer after the buy-back). It leaves the case for NO standing: the board put its last target just under consensus, RBC sits exactly on the threshold, analysts expect a target below the record year, the January renewal is expected worse, and a consensus only marginally above the threshold leaves little room for the usual conservatism. Starting class unchanged (company-results-beat-threshold 12/15, hint 6/6 never below the original target); slip unchanged, nothing new on the cyber attack."
+        ]
        },
        {
         "role": "anchor",
@@ -7205,68 +7852,105 @@
          }
         },
         "sources": [
-         "https://trading-treff.de/trading/muenchener-rueck-aktie-kursziel-steht-bei-rbc-jetzt-bei-560-euro",
+         "node scripts/refdata/models.mjs release 6.33 6.25 0.25 -> 0.6255; release 6.33 6.35 0.25 -> 0.4681 (run 2026-12-08T21:18+01:00)",
+         "node scripts/refdata/slip.mjs company-event -> 0.004",
          "https://www.ftd.de/boerse/aktien/2026-10-26-munich-re-aktie-prognose-2027/",
+         "https://trading-treff.de/trading/muenchener-rueck-aktie-kursziel-steht-bei-rbc-jetzt-bei-560-euro",
+         "https://www.webull.ca/news-detail/16017963176961024",
          "https://www.munichre.com/en/company/investors/mandatory-announcements/ad-hoc-announcements/2025-12-10-ad-hoc.html",
-         "https://www.finanztrends.de/news/muenchener-rueck-aktie-swiss-re-sendet-preisdruck-signal/"
+         "https://www.munichre.com/content/dam/munichre/mrwebsiteslaunches/2026-q3/MunichRe-Presentation-IR-Q3-2026_EN.pdf",
+         "https://www.munichre.com/en/company/investors/event-calendar.html",
+         "https://www.reinsurancene.ws/jan-1-reinsurance-renewal-focus-broadens-beyond-price-munich-re-cfo/",
+         "https://www.reinsurancene.ws/munich-re-works-to-restore-online-services-after-cyber-attacks/",
+         "https://live.deutsche-boerse.com/nachrichten/ROUNDUP-Rueckversicherer-Swiss-Re-enttaeuscht-mit-Gewinnziel---Aktie-faellt-ae2234fd-296f-4927-9e1c-081dfa4b024c",
+         "https://www.boersen-zeitung.de/kapitalmaerkte/hannover-rueck-setzt-sich-ehrgeizige-ziele-gewinn-kratzt-an-naechster-milliarden-marke"
         ],
-        "rounds": [
-         {
-          "p": 0.72,
-          "at": "2026-12-08T19:12:16+01:00",
-          "reason": "round one, before the research step gave all five the new facts (union of facts, no figures)"
-         }
-        ],
-        "at": "2026-12-08T19:30:02+01:00",
+        "at": "2026-12-08T21:18:35+01:00",
         "inputs": [
          "signals",
          "dossier",
          "reference-data",
          "union-of-facts"
         ],
-        "p": 0.77,
-        "reason": "Up from 0.72. Three new facts point upwards. Hannover Re set its 2027 target 7% above its 2026 target (≥€2.9bn), above analysts' expectations and with a larger major-loss budget: a German peer facing the same price cycle chose growth. The Ambition 2030 text promises EPS growth above 8% a year on average, which a target below the original 2026 figure would contradict early in the programme. The share count of about 126m confirms that the FactSet EPS consensus implies about €6.4bn net. Against these, Swiss Re cut its target by 2% and the headline says analysts expect a target below the record year (6.6), which is compatible with 6.3-6.5. RBC's 6.3 is still the only house figure. Main risk: a cautious 6.0-6.2bn because of the January renewal. Slip is negligible."
+        "p": 0.59,
+        "reason": "No market, bookmaker or published model exists (signals: market searches returned nothing), so the anchor is pReleaseAbove from scripts/refdata/models.mjs with the target ~ Normal(6.33, 0.25) in €bn: centre from the FactSet 2027 EPS consensus €50.69 x ~125m shares after the buy-back (~€6.34bn) and RBC's base €6.3bn with 'scope for €6.4bn'; sd 0.25 because only one house figure exists and the consensus predates the Q3 raise; thresholds at one-decimal rounding (>=6.25 for T, >=6.35 for S) give T 0.626 and S 0.468 (S|T 0.75). Adjustments, stated: (1) down ~0.03 for T because Munich Re set its last target marginally below consensus (6.3 vs 6.35) and the 2026 figure of 6.6 rests on major losses of 8.1% of revenue in 9M against an ~18% budget, so a normal budget plus a tougher 1 January 2027 renewal (CFO: 'again a tough renewal'; Swiss Re's 2027 target below 2026) takes the run-rate nearer 6.0; offset in part by the Ambition 2030 >8% average EPS growth path, five years of targets at or above the prior one, Hannover Re's +7% target and the 4.7% reinvestment yield; (2) S|T cut from 0.75 to 0.62 because round, repeated figures carry point mass and €6.3bn exactly (the original 2026 target, RBC's base) is the single most likely outcome; (3) p_held ~0.99: slip class company-event 0.004, raised slightly for the cyber attack, though the company's own calendar read on 8 Dec still lists 10 Dec 07:30. Our earlier figures in this case: none, so nothing to anchor on or depart from.",
+        "searches": 0,
+        "rounds": [
+         {
+          "p": 0.72,
+          "at": "2026-12-08T19:12:16+01:00",
+          "reason": "round one, before the research step gave all five the new facts (union of facts, no figures)"
+         },
+         {
+          "p": 0.77,
+          "at": "2026-12-08T19:30:02+01:00",
+          "inputs": [
+           "signals",
+           "dossier",
+           "reference-data",
+           "union-of-facts"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-08T19:07:31+01:00",
+        "at_blind": "2026-12-08T21:18:26+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.87,
-        "reason_blind": "Munich Re guides in December; company-event slip rate 0/44. Prior 2026 target was 6.3bn (consensus 6.35), later raised to 6.6bn; RBC expects 6.3bn for 2027, EPS consensus implies about 6.6bn, Ambition 2030 promises >8% EPS growth a year. Swiss Re's weak 2027 guidance and softer pricing are the risk of a target below 6.3bn.",
+        "p_blind": 0.66,
+        "reason_blind": "Munich Re publishes 2027 outlook on 10 Dec (date announced, ~97%). Consensus 2027 EPS 50.69 (-2.6% vs 52.04 for 2026, FactSet 26 Oct) implies net ~6.5bn; RBC expects target exactly 6.3bn; Goldman 3% below consensus. Munich Re guides conservatively (2026 target 6.3 vs raised 6.6; targets rose in recent years), soft pricing and normal cat load argue for a cut from 2026 level, but 6.3+ still more likely than not. 6.3 is a focal point, so a figure strictly above it is slightly less likely than not.",
         "base_rate": {
-         "class": "company-event",
-         "rate": 0.996,
-         "n": 44,
-         "source": "slip.mjs",
+         "class": "company-event guidance published on announced date",
+         "rate": 0.97,
+         "n": null,
+         "source": "own judgement; no reference class consulted for the level",
          "hint": null
         },
         "sources": [
-         "https://aktiencheck.de/artikel/munich-re-aktie-ausblick-2027-gewinnziel-kursziele-unter-kurs",
-         "https://www.munichre.com/de/unternehmen/investoren/pflichtveroeffentlichungen/ad-hoc-meldungen/2025-12-10-ad-hoc.html"
+         "https://aktiencheck.de/artikel/munich-re-aktie-63-milliarden-euro-gewinn-fuer-2027-was-rbc-am-10-dezember",
+         "https://www.ftd.de/boerse/aktien/2026-10-26-munich-re-aktie-prognose-2027/",
+         "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/munich-re-s-earnings-outlook-divides-the-street-as-goldman-turns-seller/70585179",
+         "https://aktiencheck.de/artikel/munich-re-aktie-gewinnziel-2027-ausblick-donnerstag-2026-12-07",
+         "data/dossiers/2026-12-11/de-munichre-target-11.union.md",
+         "data/dossiers/2026-12-11/de-munichre-target-11.signals.md",
+         "data/dossiers/2026-12-11/de-munichre-second-11.signals.md"
         ],
-        "rounds": [
-         {
-          "p": 0.87,
-          "at": "2026-12-08T19:16:36+01:00",
-          "reason": "round one, before the research step gave all five the new facts (union of facts, no figures)"
-         }
-        ],
-        "at": "2026-12-08T19:30:17+01:00",
+        "at": "2026-12-08T21:23:04+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals",
          "union-of-facts"
         ],
-        "p": 0.89,
-        "reason": "The union confirms date and time (10 Dec 07:30) and that no delay is reported despite the cyber attacks. All six earlier December targets were at or above the previous original target, and 2026 was raised to 6.6bn; EPS consensus times the share count gives about 6.4bn. Against that, RBC's 6.3bn, Swiss Re's weak 2027 guidance and falling renewal prices make a target below 6.3bn possible, while Hannover Re raised its target 7%. The union moves me slightly up from my blind figure."
+        "p": 0.7,
+        "reason": "Signals: no market or bookmaker, no earlier figures in this case, so nothing moves from that. Union file: date/time confirmed (10 Dec 07:30), six consecutive higher December targets, 2025 result 6.121bn, EPS consensus implies about 6.4bn and Munich Re has set targets slightly below consensus (6.3 vs 6.35 last year); against that Swiss Re's soft 2027 target and falling prices. Raised p slightly from 0.66 to 0.70; 6.3 remains a focal point so strictly above it stays just under even.",
+        "searches": 3,
+        "rounds": [
+         {
+          "p": 0.87,
+          "at": "2026-12-08T19:16:36+01:00",
+          "reason": "round one, before the research step gave all five the new facts (union of facts, no figures)"
+         },
+         {
+          "p": 0.89,
+          "at": "2026-12-08T19:30:17+01:00",
+          "inputs": [
+           "own-research",
+           "reference-data",
+           "signals",
+           "union-of-facts"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         }
+        ]
        }
       ],
-      "combined": 0.7708,
+      "combined": 0.6986,
       "combination": {
        "method": "calibrated",
        "weights": {
@@ -7282,11 +7966,11 @@
        },
        "version": "2026-12-08"
       },
-      "calibrated": 0.8622,
-      "spread": 0.22,
+      "calibrated": 0.7917,
+      "spread": 0.16,
       "decomposition": {
-       "p_held": 0.9788,
-       "p_if_held": 0.8787,
+       "p_held": 0.9553,
+       "p_if_held": 0.827,
        "p_if_not_held": 0
       },
       "baseline": {
@@ -7366,6 +8050,47 @@
          "trace": "data/dossiers/2026-12-11/de-munichre-target-11.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-08T21:24:16+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 15,
+       "facts_confirmed": 8,
+       "added": [
+        "https://www.munichre.com/content/dam/munichre/mrwebsiteslaunches/2026-q3/MunichRe-Presentation-IR-Q3-2026_EN.pdf",
+        "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2025/media-release-2025-12-11.html",
+        "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/quarterly-statement-3-2026.html",
+        "https://www.reinsurancene.ws/jan-1-reinsurance-renewal-focus-broadens-beyond-price-munich-re-cfo/",
+        "https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/munich-re-raises-profit-target-as-landh-growth-offsets-pandc-softening-597150.aspx",
+        "https://www.munichre.com/en/company/investors/event-calendar.html",
+        "https://www.reinsurancene.ws/munich-re-works-to-restore-online-services-after-cyber-attacks/",
+        "https://www.webull.ca/news-detail/16017963176961024"
+       ],
+       "reforecast": true,
+       "before": 0.7708,
+       "after": 0.6986,
+       "material": [
+        "Munich Re's Q3 2026 presentation (12 Nov 2026) shows P&C reinsurance major losses at 8.1% of net insurance revenue for 9M 2026 (€967m) and 14.9% for Q3 (€646m), against an average annual expectation of ~18%; reserve releases were -4.6% in 9M against an expected ~-6%.",
+        "Munich Re's Ambition 2030 financial targets (11 Dec 2025) include average EPS growth of more than 8% per year through 2030, RoE above 18% and a total payout ratio above 80%; the P&C reinsurance combined ratio is to be 79-83% by 2030."
+       ],
+       "already_in_dossier": 9,
+       "dropped": [
+        {
+         "fact": "Berenberg forecast on 12 Nov 2026 that Munich Re would guide to €6.3bn for 2027 and €6.5bn for 2028.",
+         "url": "https://www.webull.ca/news-detail/15916529177849856",
+         "why": "Only the headline 'Berenberg: Munich Re Earnings Mix Shifting to Investments; Hold Maintained' is readable; the article body and the 2027/2028 figures could not be confirmed on any page read (Google source links returned 403/405; one narrow search found nothing)."
+        },
+        {
+         "fact": "Openai lead 1: dpa-AFX report on cyber attacks (vr-profibroker page).",
+         "url": "https://boerse.vr-profibroker.de/marktinfos/kurse_einzelkurs_news.htn?i=113481&id=51198336&navId=marktUebersicht&offset=0&rzbk=0223&rzid=XC&suche=1&u=8171507",
+         "why": "Already in dossier in substance; the page returned only its headline ('Hackerangriff auf Munich Re und Ergo: Geschäft läuft grundsätzlich weiter') and no date, so the newer detail is taken from the Reinsurance News page instead."
+        }
+       ],
+       "checked_by": "claude-opus-5-5"
       }
      }
     },
@@ -7395,10 +8120,10 @@
      "signals": "data/dossiers/2026-12-11/de-munichre-second-11.signals.md",
      "depends": {
       "on": "de-munichre-target-11",
-      "p_if": 0.6265,
+      "p_if": 0.5023,
       "p_if_not": 0
      },
-     "probability": 0.54,
+     "probability": 0.4,
      "forecast": {
       "missing": [],
       "disagreement": {
@@ -7420,145 +8145,255 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-08T19:07:26+01:00",
+        "at_blind": "2026-12-08T21:18:20+01:00",
         "inputs_blind": [
          "dossier",
+         "union-of-facts",
          "reference-data"
         ],
-        "p_if_blind": 0.55,
-        "p_if_not_blind": 0,
-        "reason_blind": "If not >=6.3 (target lower or none published) this claim cannot be YES, so p_if_not 0. Given >=6.3, a large share of mass sits exactly at 6.3 (RBC's figure, equal to the original 2026 target, a natural conservative anchor); hint 5/6 strictly above the original current-year target comes from a rising cycle. Against that, the 2026 outlook was raised to 6.6 and Munich Re set targets of 6.0 and 6.3 with steps of 0.3-1.0bn upward in the hint years; I put roughly 45% of the conditional mass on exactly 6.3.",
+        "p_if_blind": 0.5,
+        "reason_blind": "Held: company-event slip rate 0.004 (own 0/44), date now confirmed on Munich Re's own event calendar read 8 Dec; I widen the miss risk to ~4% for the cyber attack (all internet-facing systems offline, 'considerable time' to restore) and a small chance of an outlook without a group net-profit figure (not seen 2020-2025). Level: wider class company-results-beat-threshold 12/15 = 0.80 (log-odds +1.39) as start; the n=6 hint (6/6 targets at or above the prior original target, 5/6 strictly above) would push up, but all six were set in rising prices, so I do not take the full push. Against: falling prices (Jan 2027 renewal expected worse than July -5.5%), Swiss Re cut its 2027 EPS target, 2026 profit flattered by major losses at 8.1% vs ~18% expected. For: Ambition 2030 promises >8% average EPS growth, so a target below the original 2026 target is awkward; Hannover Re set +7%; FactSet EPS 2027 x ~126m shares ~ EUR6.4bn; RBC base EUR6.3bn with scope for 6.4; investment-yield tailwind; buy-back lowers share count. Net: ~-0.1 log-odds from the class, 0.78 given held. p = 0.96 x 0.78 = 0.75. p_if: given >=6.3, the mass splits between exactly 6.3 (RBC base, the company's habit of guiding a touch below consensus) and 6.4+ (EPS-growth ambition, hint 5/6 strictly above): about even, 0.50.",
         "base_rate": {
-         "class": "company-results-beat-threshold",
+         "class": "company-results-beat-threshold (pipeline/reference-classes.json)",
          "rate": 0.8,
          "n": 15,
-         "source": "pipeline/reference-classes.json",
+         "source": "pipeline/reference-classes.json own record 12 yes / 3 no; slip: node scripts/refdata/slip.mjs company-event = 0.004 (0/44)",
          "hint": {
-          "class": "Munich Re December target strictly above original current-year target, 2021-2026",
-          "rate": 0.83,
+          "class": "Munich Re December target for next year at or above prior year's original target, 2021-2026",
+          "rate": 1,
           "n": 6
          }
         },
         "sources": [
-         "https://trading-treff.de/trading/muenchener-rueck-aktie-kursziel-steht-bei-rbc-jetzt-bei-560-euro",
-         "https://www.boersen-zeitung.de/banken-finanzen/kapitalanlage-und-geringe-belastung-aus-grossschaeden-praegen-geschaeft-der-munich-re"
+         "https://www.munichre.com/en/company/investors/event-calendar.html",
+         "https://www.munichre.com/en/company/investors/mandatory-announcements/ad-hoc-announcements/2025-12-10-ad-hoc.html",
+         "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2025/media-release-2025-12-11.html",
+         "https://www.munichre.com/content/dam/munichre/mrwebsiteslaunches/2026-q3/MunichRe-Presentation-IR-Q3-2026_EN.pdf",
+         "https://www.webull.ca/news-detail/16017963176961024",
+         "https://www.reinsurancene.ws/munich-re-works-to-restore-online-services-after-cyber-attacks/",
+         "https://www.ftd.de/boerse/aktien/2026-10-26-munich-re-aktie-prognose-2027/",
+         "https://www.boersen-zeitung.de/kapitalmaerkte/hannover-rueck-setzt-sich-ehrgeizige-ziele-gewinn-kratzt-an-naechster-milliarden-marke",
+         "https://live.deutsche-boerse.com/nachrichten/ROUNDUP-Rueckversicherer-Swiss-Re-enttaeuscht-mit-Gewinnziel---Aktie-faellt-ae2234fd-296f-4927-9e1c-081dfa4b024c"
         ],
+        "at": "2026-12-08T21:21:57+01:00",
+        "inputs": [
+         "dossier",
+         "union-of-facts",
+         "reference-data",
+         "signals"
+        ],
+        "p_if": 0.5,
+        "reason": "Unchanged from blind: the signals add no market, bookmaker or published model (only a loose share-price dip after Swiss Re, already reflected in the dossier facts on price pressure), and from \"Our earlier figures in this case\" I take nothing, since there are none. Held: company-event slip rate 0.004 (own 0/44), date now confirmed on Munich Re's own event calendar read 8 Dec; I widen the miss risk to ~4% for the cyber attack (all internet-facing systems offline, 'considerable time' to restore) and a small chance of an outlook without a group net-profit figure (not seen 2020-2025). Level: wider class company-results-beat-threshold 12/15 = 0.80 (log-odds +1.39) as start; the n=6 hint (6/6 targets at or above the prior original target, 5/6 strictly above) would push up, but all six were set in rising prices, so I do not take the full push. Against: falling prices (Jan 2027 renewal expected worse than July -5.5%), Swiss Re cut its 2027 EPS target, 2026 profit flattered by major losses at 8.1% vs ~18% expected. For: Ambition 2030 promises >8% average EPS growth, so a target below the original 2026 target is awkward; Hannover Re set +7%; FactSet EPS 2027 x ~126m shares ~ EUR6.4bn; RBC base EUR6.3bn with scope for 6.4; investment-yield tailwind; buy-back lowers share count. Net: ~-0.1 log-odds from the class, 0.78 given held. p = 0.96 x 0.78 = 0.75. p_if: given >=6.3, the mass splits between exactly 6.3 (RBC base, the company's habit of guiding a touch below consensus) and 6.4+ (EPS-growth ambition, hint 5/6 strictly above): about even, 0.50.",
+        "searches": 0,
+        "p_if_not": 0,
+        "p": 0.375,
+        "p_if_not_blind": 0,
+        "p_blind": 0.375,
         "rounds": [
          {
           "p_if": 0.55,
           "p_if_not": 0,
           "at": "2026-12-08T19:14:04+01:00",
           "reason": "round one, before the research step gave all five the new facts (union of facts, no figures)"
+         },
+         {
+          "p": 0.434,
+          "p_if": 0.62,
+          "p_if_not": 0,
+          "at": "2026-12-08T19:28:51+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals",
+           "union-of-facts"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
          }
-        ],
-        "at": "2026-12-08T19:28:51+01:00",
-        "inputs": [
-         "dossier",
-         "reference-data",
-         "signals",
-         "union-of-facts"
-        ],
-        "p_if": 0.62,
-        "p_if_not": 0,
-        "reason": "p_if_not stays 0 (cannot be YES if the main claim fails). Given >=6.3, the union shifts conditional mass off exactly 6.3: implied consensus near €6.4bn, the >8% average EPS growth ambition and Hannover Re's +7% target make a step above the original 6.3 more likely than I had; RBC's 6.3 and the -2% Swiss Re guide keep a substantial point mass at 6.3 (about 38% of the conditional mass).",
-        "p": 0.434,
-        "p_blind": 0.33
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-08T19:10:07+01:00",
+        "at_blind": "2026-12-08T21:19:21+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_if_blind": 0.64,
-        "p_if_not_blind": 0,
-        "reason_blind": "Conditional on a stated figure >=6.3bn, the question is whether it is 6.3 exactly (RBC's call, equal to the original 2026 target) or higher. My distribution given a figure: <6.3 ~30%, 6.3 ~25%, 6.4-6.5 ~20%, >=6.6 ~25%, so P(>=6.4 | >=6.3) ~0.64. If the main claim fails (figure below 6.3 or no figure) this claim cannot be YES.",
+        "p_if_blind": 0.55,
+        "reason_blind": "Munich Re's investor calendar lists 10 Dec 2026 'earnings outlook 2027', announcement approx. 07:30 CET, and the company-event slip rate is ~0.4%, so a numerical 2027 net-profit target in the window is near-certain (~0.96, leaving room for a figure-less or non-net-result outlook). The threshold sits exactly at the centre of expectations: RBC (Ben Cohen, 1 Dec, via dpa-AFX/aktiencheck) expects a 2027 target of EUR 6.3bn, equal to the original 2026 target and below the raised 2026 outlook of 6.6bn; 2027 consensus EPS 50.69 is ~2.6% below 2026 (~EUR 6.3-6.4bn at a buyback-reduced share count). Against: Swiss Re on 3-4 Dec set its 2027 target (>4.2bn USD) below its 2026 target (4.5bn) citing P&C price competition, and July renewals saw risk-adjusted price declines of 5.5%. For: Munich Re's annual targets have not fallen below the prior year's original target in recent years (flat only once, 2021), Ambition 2030 promises >8% average annual EPS growth, L&H reinsurance is growing strongly (Q3 L&H revenue +31%), and Hannover Re on 25 Nov raised its 2027 target by EUR 200m over 2026 despite soft pricing. P(target >= 6.3 | published) ~0.74, so p ~0.71; given >= 6.3, a figure above 6.3 (e.g. 6.4-6.5bn, in line with growth ambition and buybacks) versus exactly 6.3 (RBC's call, conservative-guidance habit) is roughly even, slight lean above: 0.55.",
         "base_rate": {
-         "class": "company-results-beat-threshold (pipeline/reference-classes.json)",
-         "rate": 0.8,
-         "n": 15,
-         "source": "dossier Base rate",
+         "class": "Munich Re next-year Group net-profit target not below the previous year's original target (targets for 2019-2026, from company releases as recalled; own-research class)",
+         "rate": 0.88,
+         "n": 8,
+         "source": "own research: Munich Re target history 2018-2026 (2.3, 2.5, 2.8, 2.8, 3.3, 4.0, 5.0, 6.0, 6.3 bn EUR); 2026 target 6.3bn confirmed in the ad-hoc of 10 Dec 2025",
          "hint": {
-          "class": "Munich Re December target strictly above previous original target",
-          "rate": 0.83,
-          "n": 6
+          "class": "European big-3 reinsurers (Munich Re, Swiss Re, Hannover Re) next-year profit target at or above the prior year's original target, recent cycles incl. Swiss Re's 2027 cut",
+          "rate": 0.8,
+          "n": 15
          }
         },
         "sources": [
+         {
+          "url": "https://www.munichre.com/en/company/investors/event-calendar.html",
+          "read": "2026-12-08T20:18:36Z",
+          "excerpt": "10 December 2026 Munich Re earnings outlook 2027 Announcement approx. 7:30 a.m. (CET) Call/audiocast with analysts and investors 9:00 a.m. (CET) Andrew Buchanan, CFO"
+         },
+         {
+          "url": "https://aktiencheck.de/artikel/munich-re-aktie-ausblick-2027-gewinnziel-kursziele-unter-kurs",
+          "published": "2026-12-06T13:31:54Z",
+          "read": "2026-12-08T20:18:49Z",
+          "excerpt": "Analyst Ben Cohen hob das Ziel am 1. Dezember von 530 Euro an. Er erwartet, dass Munich Re für 2027 einen Nettogewinn von 6,3 Milliarden Euro anpeilt. Das entspräche der ursprünglichen Prognose für 2026, läge aber unter dem aktuellen Ausblick von 6,6 Milliarden Euro."
+         },
+         {
+          "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/quarterly-statement-3-2026.html",
+          "read": "2026-12-08T20:18:00Z",
+          "excerpt": "Outlook: Profit target for 2026 raised from €6.3bn to €6.6bn"
+         },
+         {
+          "url": "https://www.munichre.com/en/company/investors/mandatory-announcements/ad-hoc-announcements/2025-12-10-ad-hoc.html",
+          "read": "2026-12-08T20:18:34Z",
+          "excerpt": "earnings per share to grow annually by more than 8% on average ... Munich Re will pursue an IFRS net profit of €6.3bn in 2026 (consensus: €6.35bn)"
+         },
+         {
+          "url": "https://www.ftd.de/boerse/aktien/2026-10-26-munich-re-aktie-prognose-2027/",
+          "published": "2026-10-26T15:46:39Z",
+          "read": "2026-12-08T20:18:29Z",
+          "excerpt": "Für das Geschäftsjahr 2027 ... erwarten 18 Analysten im Mittel 50,69 Euro Gewinn je Aktie. Gegenüber den gleichzeitig angezeigten 52,04 Euro für 2026 entspricht das einem Rückgang um 2,59 Prozent."
+         },
+         {
+          "url": "https://aktiencheck.de/artikel/munich-re-aktie-swiss-re-preiskampf-2026-12-04",
+          "published": "2026-12-04T08:04:39Z",
+          "read": "2026-12-08T20:18:49Z",
+          "excerpt": "Swiss Re strebt für 2027 ... einen Konzerngewinn von mehr als 4,2 Milliarden Dollar an. Für 2026 lag das Ziel bei 4,5 Milliarden Dollar."
+         },
+         {
+          "url": "https://www.cash.ch/news/hannover-ruck-peilt-weitere-rekordgewinne-an-aktie-verliert-987978",
+          "published": "2026-11-25T11:18:15+01:00",
+          "read": "2026-12-08T20:18:51Z",
+          "excerpt": "Der Überschuss solle 2027 auf mindestens 2,9 Milliarden Euro steigen ... nun 200 Millionen mehr vor als für 2026."
+         },
+         {
+          "url": "https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/munich-re-raises-profit-target-as-landh-growth-offsets-pandc-softening-597150.aspx",
+          "published": "2026-11-12T06:28:44Z",
+          "read": "2026-12-08T20:18:29Z",
+          "excerpt": "Munich Re deliberately reduced its written volume by 9.1% at the July renewals on a risk-adjusted price decline of 5.5%"
+         },
+         "https://www.munichre.com/en/company/investors/event-calendar.html",
          "https://aktiencheck.de/artikel/munich-re-aktie-ausblick-2027-gewinnziel-kursziele-unter-kurs",
-         "https://aktiencheck.de/artikel/muenchener-rueck-aktie-analyse",
-         "https://www.ftd.de/boerse/aktien/2026-10-26-munich-re-aktie-prognose-2027/"
+         "https://www.webull.ca/news-detail/16017963176961024",
+         "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/quarterly-statement-3-2026.html",
+         "https://www.munichre.com/content/dam/munichre/mrwebsiteslaunches/2026-q3/MunichRe-Presentation-IR-Q3-2026_EN.pdf",
+         "https://www.munichre.com/en/company/investors/mandatory-announcements/ad-hoc-announcements/2025-12-10-ad-hoc.html",
+         "https://www.ftd.de/boerse/aktien/2026-10-26-munich-re-aktie-prognose-2027/",
+         "https://aktiencheck.de/artikel/munich-re-aktie-swiss-re-preiskampf-2026-12-04",
+         "https://www.cash.ch/news/hannover-ruck-peilt-weitere-rekordgewinne-an-aktie-verliert-987978",
+         "https://www.reinsurancene.ws/jan-1-reinsurance-renewal-focus-broadens-beyond-price-munich-re-cfo/",
+         "https://www.reinsurancene.ws/munich-re-works-to-restore-online-services-after-cyber-attacks/",
+         "https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/munich-re-raises-profit-target-as-landh-growth-offsets-pandc-softening-597150.aspx"
         ],
+        "at": "2026-12-08T21:22:27+01:00",
+        "inputs": [
+         "own-research",
+         "dossier",
+         "signals",
+         "reference-data",
+         "union-of-facts"
+        ],
+        "p_if": 0.52,
+        "reason": "Publication in the window is near-certain (~0.95): Munich Re's own investor calendar (read by me and confirmed in the added facts) lists the 2027 earnings outlook for 10 Dec at ~07:30 CET, the board named the date on 12 Nov, and the company-event slip rate is 0.4%; the cyber attack (all internet-facing systems taken offline, restart 'may take considerable time') adds a small postponement/format risk, though the calendar page was readable tonight and ad-hocs go out via EQS. On size, the threshold sits at the centre of expectations: RBC's base case is EUR 6.3bn 'with scope for a target of EUR6.4bn'; FactSet EPS consensus 50.69 times ~126m shares implies ~6.3-6.4bn; normalising 2026 for 9M major losses of 8.1% vs an ~18% budget and lighter reserve releases puts underlying 2026 near 6.2-6.4bn, before further January price cuts (CFO: 'again a tough renewal') offset by a 4.7% reinvestment yield, L&H growth and At-Bay. Swiss Re cut its 2027 target only ~2% on EPS while Hannover Re raised its by 7%; Munich Re has not set a target below the prior year's original target in 2021-2026 (6/6, n<10, adjusted down within one log-odds unit for the first soft-market year) and Ambition 2030 promises >8% average EPS growth, but it set its last target marginally below consensus. P(>=6.3 | published) ~0.74, p ~0.70; given >=6.3, exactly 6.3 (RBC base, conservative habit) versus 6.4+ (RBC's scope, consensus arithmetic, buyback-aided EPS growth) is about even, 0.52. From 'Our earlier figures in this case' I take nothing, as there are none; markets and bookmakers offer no signal.",
+        "searches": 6,
+        "p_if_not": 0,
+        "p": 0.364,
+        "p_if_not_blind": 0,
+        "p_blind": 0.3905,
         "rounds": [
          {
           "p_if": 0.53,
           "p_if_not": 0,
           "at": "2026-12-08T19:19:08+01:00",
           "reason": "round one, before the research step gave all five the new facts (union of facts, no figures)"
+         },
+         {
+          "p": 0.3685,
+          "p_if": 0.55,
+          "p_if_not": 0,
+          "at": "2026-12-08T19:29:12+01:00",
+          "inputs": [
+           "own-research",
+           "dossier",
+           "signals",
+           "reference-data",
+           "union-of-facts"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
          }
-        ],
-        "at": "2026-12-08T19:29:12+01:00",
-        "inputs": [
-         "own-research",
-         "dossier",
-         "signals",
-         "reference-data",
-         "union-of-facts"
-        ],
-        "p_if": 0.55,
-        "p_if_not": 0,
-        "reason": "Union changes little here: an implied consensus near EUR 6.4bn and a company that set its last target 0.05bn under consensus put 6.3 and 6.4+ close to even among figures of at least 6.3; Hannover Re's above-consensus target nudges slightly up (0.53 to 0.55). Impossible if the main claim fails.",
-        "p": 0.3685,
-        "p_blind": 0.4288
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-08T19:07:57+01:00",
+        "at_blind": "2026-12-08T21:18:27+01:00",
         "inputs_blind": [
          "dossier",
-         "reference-data"
+         "reference-data",
+         "union-of-facts"
         ],
-        "p_if_blind": 0.47,
-        "p_if_not_blind": 0,
-        "reason_blind": "If the main claim fails the target is below 6.3 or absent, so this one cannot be YES. Given a target of 6.3 or more, the question is flat against growth: hint 5/6 (n=6) strictly above the original target, all in a rising-price phase; wider class 0.80 (n=15) is a poor fit. Case for exactly 6.3: RBC names 6.3, EPS consensus implies net profit a little below 2026, prices fall, and the board habitually guides just under consensus; case for 6.4-6.6: the company wants to show growth under Ambition 2030 and 2026 will land near 6.6. I put the two about level, slightly below even.",
+        "p_if_blind": 0.42,
+        "reason_blind": "Case for NO, as strong as it can be made. (a) No figure in the window: the slip class gives 0.004 (0/44), but on 7-8 Dec the group took all internet-facing systems offline after cyber attacks and says full restoration 'may take considerable time'; a board busy with an incident could move the outlook or the release could come without a group figure. Against that, the company's own event calendar read on 8 Dec still lists 10 Dec 07:30 with the CFO call, the EQS channel worked on 8 Dec (buy-back release), and an unreadable site only leaves the claim pending; I put p_held at 0.95, well below the class rate. (b) A figure below 6.3bn: 2026's 6.6bn rests on major losses of 8.1% of revenue in 9M against a budget of ~18%, so the normalised starting point is nearer or below the original 6.3bn; prices fell 2.5%, 3.1% and 5.5% through 2026 with a 'tough' January 2027 renewal ahead, written volume was cut 9.1% in July and the revenue forecast lowered to 62bn; Swiss Re set its 2027 target below 2026 and loosened its combined ratio; Goldman went to Sell; the six-year record of rising targets comes entirely from a hard market. Honest weighing: the only house figure for the target (RBC) is 6.3bn with 'scope for 6.4bn'; EPS consensus of 50.69 times roughly 124-126m shares gives about 6.3-6.4bn and the company set last year's target only marginally below consensus; Ambition 2030 (EPS growth >8% a year on average, RoE >18%) makes a target below the original 2026 figure in the programme's second year hard to present; Hannover Re raised its target 7% above consensus; the CFO calls pricing still technically adequate (2021 level); reinvestment yield 4.7%, L&H above plan, reserve releases held back (4.6% vs ~6%), At-Bay closing in Q1; 'around 6.3' also counts. A cut to 6.0-6.2bn remains a real tail in a soft market, so p_if_held 0.78 and p = 0.95 x 0.78 = 0.74. Second claim: 6.3bn exactly is the natural conservative figure (matches RBC, repeats the original 2026 target, leaves room to beat for a sixth or seventh year), while 6.4bn or more needs the company to lean on the combined-ratio target and Ambition 2030 optics against falling prices; p_if 0.42.",
         "base_rate": {
-         "class": "company-results-beat-threshold",
+         "class": "company-results-beat-threshold (pipeline/reference-classes.json): a listed company's reported figure beats a consensus-based threshold",
          "rate": 0.8,
          "n": 15,
-         "source": "pipeline/reference-classes.json",
+         "source": "dossier, Base rate section (own record 12 yes, 3 no); slip class company-event 0.004 (prior 0.02, own 0/44) from scripts/refdata/slip.mjs",
          "hint": {
-          "class": "Munich Re December target strictly above the original target of the running year, 2020-2025",
-          "rate": 0.83,
+          "class": "Munich Re December targets 2021-2026: next year's target at or above the target originally set for the current year",
+          "rate": 1,
           "n": 6
          }
         },
         "sources": [
-         "https://trading-treff.de/trading/muenchener-rueck-aktie-kursziel-steht-bei-rbc-jetzt-bei-560-euro",
-         "https://www.ftd.de/boerse/aktien/2026-10-26-munich-re-aktie-prognose-2027/"
+         "data/dossiers/2026-12-11/de-munichre-target-11.md",
+         "data/dossiers/2026-12-11/de-munichre-second-11.md",
+         "data/dossiers/2026-12-11/de-munichre-target-11.union.md",
+         "node scripts/refdata/slip.mjs company-event",
+         "data/dossiers/2026-12-11/de-munichre-target-11.signals.md",
+         "data/dossiers/2026-12-11/de-munichre-second-11.signals.md"
         ],
+        "at": "2026-12-08T21:22:52+01:00",
+        "inputs": [
+         "dossier",
+         "reference-data",
+         "union-of-facts",
+         "signals"
+        ],
+        "p_if": 0.42,
+        "reason": "Unchanged from the blind estimate: the signals files hold no market, bookmaker or published model for the size of the target, and from 'Our earlier figures in this case' I take nothing because there are none (first claim of this case). The share's 2.5% fall on 3 December after Swiss Re's targets and its flat close on 8 December are a loose signal already reflected in the peer fact. Case for NO: (a) no figure in the window: slip class 0.004 (0/44), raised because the group took all internet-facing systems offline after the cyber attacks of 7-8 Dec and says restoration 'may take considerable time'; against that the company's own calendar read on 8 Dec still lists 10 Dec 07:30 with the CFO call, the EQS channel worked on 8 Dec, and an unreadable site only leaves the claim pending; p_held 0.95. (b) a figure below 6.3bn: 2026's 6.6bn rests on major losses of 8.1% of revenue in 9M against a budget of ~18%; prices fell 2.5%, 3.1% and 5.5% through 2026 with a 'tough' January 2027 renewal ahead, volume cut 9.1% in July, revenue forecast lowered to 62bn; Swiss Re set its 2027 target below 2026; the six-year record of rising targets comes from a hard market. Weighing: RBC's house figure is 6.3bn with 'scope for 6.4bn'; EPS consensus 50.69 times about 124-126m shares gives about 6.3-6.4bn and last year's target sat only marginally below consensus; Ambition 2030 (EPS growth >8% a year on average) makes a target below the original 2026 figure hard to present; Hannover Re raised its target 7%; CFO calls pricing technically adequate; reinvestment yield 4.7%, L&H above plan, reserve releases held back, At-Bay closing in Q1; 'around 6.3' counts. p_if_held 0.78, p = 0.95 x 0.78 = 0.74. Second claim: 6.3bn exactly is the natural conservative figure (matches RBC, repeats the original 2026 target, leaves room to beat), 6.4bn or more needs the company to lean on the combined-ratio target and Ambition 2030 optics against falling prices; p_if 0.42.",
+        "searches": 0,
+        "p_if_not": 0,
+        "p": 0.3108,
+        "p_if_not_blind": 0,
+        "p_blind": 0.3108,
         "rounds": [
          {
           "p_if": 0.47,
           "p_if_not": 0,
           "at": "2026-12-08T19:15:22+01:00",
           "reason": "round one, before the research step gave all five the new facts (union of facts, no figures)"
+         },
+         {
+          "p": 0.3388,
+          "p_if": 0.44,
+          "p_if_not": 0,
+          "at": "2026-12-08T19:29:38+01:00",
+          "inputs": [
+           "dossier",
+           "reference-data",
+           "signals",
+           "union-of-facts"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
          }
-        ],
-        "at": "2026-12-08T19:29:38+01:00",
-        "inputs": [
-         "dossier",
-         "reference-data",
-         "signals",
-         "union-of-facts"
-        ],
-        "p_if": 0.44,
-        "p_if_not": 0,
-        "reason": "Slightly lower than my earlier conditional figure. The union makes the arithmetic explicit: the EPS consensus implies a 2027 net profit of about the threshold to one step above it, depending on the share count after the buy-back, and the company states consensus next to its target and last year set the target just below it; with RBC naming the threshold figure itself, a flat target is a little more likely than a higher one given that the main claim holds. Hannover Re’s raised target and the Ambition 2030 growth promise keep the higher figure well in play, so the move is small. If the main claim fails this one cannot be YES.",
-        "p": 0.3388,
-        "p_blind": 0.3525
+        ]
        },
        {
         "role": "anchor",
@@ -7575,81 +8410,125 @@
          }
         },
         "sources": [
+         "node scripts/refdata/models.mjs release 6.33 6.25 0.25 -> 0.6255; release 6.33 6.35 0.25 -> 0.4681 (run 2026-12-08T21:18+01:00)",
+         "node scripts/refdata/slip.mjs company-event -> 0.004",
+         "https://www.ftd.de/boerse/aktien/2026-10-26-munich-re-aktie-prognose-2027/",
          "https://trading-treff.de/trading/muenchener-rueck-aktie-kursziel-steht-bei-rbc-jetzt-bei-560-euro",
-         "https://www.ftd.de/boerse/aktien/2026-10-26-munich-re-aktie-prognose-2027/"
+         "https://www.webull.ca/news-detail/16017963176961024",
+         "https://www.munichre.com/en/company/investors/mandatory-announcements/ad-hoc-announcements/2025-12-10-ad-hoc.html",
+         "https://www.munichre.com/content/dam/munichre/mrwebsiteslaunches/2026-q3/MunichRe-Presentation-IR-Q3-2026_EN.pdf",
+         "https://www.munichre.com/en/company/investors/event-calendar.html",
+         "https://www.reinsurancene.ws/jan-1-reinsurance-renewal-focus-broadens-beyond-price-munich-re-cfo/",
+         "https://www.reinsurancene.ws/munich-re-works-to-restore-online-services-after-cyber-attacks/",
+         "https://live.deutsche-boerse.com/nachrichten/ROUNDUP-Rueckversicherer-Swiss-Re-enttaeuscht-mit-Gewinnziel---Aktie-faellt-ae2234fd-296f-4927-9e1c-081dfa4b024c",
+         "https://www.boersen-zeitung.de/kapitalmaerkte/hannover-rueck-setzt-sich-ehrgeizige-ziele-gewinn-kratzt-an-naechster-milliarden-marke"
         ],
-        "rounds": [
-         {
-          "p_if": 0.5,
-          "p_if_not": 0,
-          "at": "2026-12-08T19:12:16+01:00",
-          "reason": "round one, before the research step gave all five the new facts (union of facts, no figures)"
-         }
-        ],
-        "at": "2026-12-08T19:30:02+01:00",
+        "at": "2026-12-08T21:18:35+01:00",
         "inputs": [
          "signals",
          "dossier",
          "reference-data",
          "union-of-facts"
         ],
-        "p_if": 0.58,
+        "p_if": 0.62,
+        "reason": "No market, bookmaker or published model exists (signals: market searches returned nothing), so the anchor is pReleaseAbove from scripts/refdata/models.mjs with the target ~ Normal(6.33, 0.25) in €bn: centre from the FactSet 2027 EPS consensus €50.69 x ~125m shares after the buy-back (~€6.34bn) and RBC's base €6.3bn with 'scope for €6.4bn'; sd 0.25 because only one house figure exists and the consensus predates the Q3 raise; thresholds at one-decimal rounding (>=6.25 for T, >=6.35 for S) give T 0.626 and S 0.468 (S|T 0.75). Adjustments, stated: (1) down ~0.03 for T because Munich Re set its last target marginally below consensus (6.3 vs 6.35) and the 2026 figure of 6.6 rests on major losses of 8.1% of revenue in 9M against an ~18% budget, so a normal budget plus a tougher 1 January 2027 renewal (CFO: 'again a tough renewal'; Swiss Re's 2027 target below 2026) takes the run-rate nearer 6.0; offset in part by the Ambition 2030 >8% average EPS growth path, five years of targets at or above the prior one, Hannover Re's +7% target and the 4.7% reinvestment yield; (2) S|T cut from 0.75 to 0.62 because round, repeated figures carry point mass and €6.3bn exactly (the original 2026 target, RBC's base) is the single most likely outcome; (3) p_held ~0.99: slip class company-event 0.004, raised slightly for the cyber attack, though the company's own calendar read on 8 Dec still lists 10 Dec 07:30. Our earlier figures in this case: none, so nothing to anchor on or depart from.",
+        "searches": 0,
         "p_if_not": 0,
-        "reason": "Up from 0.50. Given a target of at least 6.3bn, the union makes 6.4bn or more somewhat likelier. The implied consensus is about €6.4bn (50.69 EPS × ~126m shares, with buy-backs lowering the count further), and Munich Re sets its target close to consensus (6.3 vs 6.35 last year). Hannover Re and Ambition 2030 favour growth. RBC's 6.3 and Swiss Re's cut keep exactly 6.3 a strong mode. p_if_not stays 0, because this claim is a subset of the main claim.",
-        "p": 0.4466
+        "p": 0.3658,
+        "rounds": [
+         {
+          "p_if": 0.5,
+          "p_if_not": 0,
+          "at": "2026-12-08T19:12:16+01:00",
+          "reason": "round one, before the research step gave all five the new facts (union of facts, no figures)"
+         },
+         {
+          "p": 0.4466,
+          "p_if": 0.58,
+          "p_if_not": 0,
+          "at": "2026-12-08T19:30:02+01:00",
+          "inputs": [
+           "signals",
+           "dossier",
+           "reference-data",
+           "union-of-facts"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-08T19:07:31+01:00",
+        "at_blind": "2026-12-08T21:18:26+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_if_blind": 0.88,
-        "p_if_not_blind": 0,
-        "reason_blind": "If a figure of 6.3bn or more is published, 6.4bn or more is likely because the 2026 outlook is already 6.6bn and growth is promised; the exact 6.3 stays plausible if management is cautious like RBC. If the main claim fails, this claim cannot be YES.",
+        "p_if_blind": 0.45,
+        "reason_blind": "Munich Re publishes 2027 outlook on 10 Dec (date announced, ~97%). Consensus 2027 EPS 50.69 (-2.6% vs 52.04 for 2026, FactSet 26 Oct) implies net ~6.5bn; RBC expects target exactly 6.3bn; Goldman 3% below consensus. Munich Re guides conservatively (2026 target 6.3 vs raised 6.6; targets rose in recent years), soft pricing and normal cat load argue for a cut from 2026 level, but 6.3+ still more likely than not. 6.3 is a focal point, so a figure strictly above it is slightly less likely than not.",
         "base_rate": {
-         "class": "company-event",
-         "rate": 0.996,
-         "n": 44,
-         "source": "slip.mjs",
+         "class": "company-event guidance published on announced date",
+         "rate": 0.97,
+         "n": null,
+         "source": "own judgement; no reference class consulted for the level",
          "hint": null
         },
         "sources": [
-         "https://www.ftd.de/boerse/aktien/2026-10-26-munich-re-aktie-prognose-2027/"
+         "https://aktiencheck.de/artikel/munich-re-aktie-63-milliarden-euro-gewinn-fuer-2027-was-rbc-am-10-dezember",
+         "https://www.ftd.de/boerse/aktien/2026-10-26-munich-re-aktie-prognose-2027/",
+         "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/munich-re-s-earnings-outlook-divides-the-street-as-goldman-turns-seller/70585179",
+         "https://aktiencheck.de/artikel/munich-re-aktie-gewinnziel-2027-ausblick-donnerstag-2026-12-07",
+         "data/dossiers/2026-12-11/de-munichre-target-11.union.md",
+         "data/dossiers/2026-12-11/de-munichre-target-11.signals.md",
+         "data/dossiers/2026-12-11/de-munichre-second-11.signals.md"
         ],
-        "rounds": [
-         {
-          "p_if": 0.88,
-          "p_if_not": 0,
-          "at": "2026-12-08T19:16:36+01:00",
-          "reason": "round one, before the research step gave all five the new facts (union of facts, no figures)"
-         }
-        ],
-        "at": "2026-12-08T19:30:17+01:00",
+        "at": "2026-12-08T21:23:04+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals",
          "union-of-facts"
         ],
-        "p_if": 0.86,
+        "p_if": 0.45,
+        "reason": "Signals: no market or bookmaker, no earlier figures in this case, so nothing moves from that. Union file: date/time confirmed (10 Dec 07:30), six consecutive higher December targets, 2025 result 6.121bn, EPS consensus implies about 6.4bn and Munich Re has set targets slightly below consensus (6.3 vs 6.35 last year); against that Swiss Re's soft 2027 target and falling prices. Raised p slightly from 0.66 to 0.70; 6.3 remains a focal point so strictly above it stays just under even.",
+        "searches": 3,
         "p_if_not": 0,
-        "reason": "Given a figure of 6.3bn or more, the 6.6bn raised 2026 outlook, the >8% EPS growth promise, buy-backs and Hannover Re's rise point to 6.4bn or more, but a flat 6.3bn like the RBC call stays likely enough. The union changes little here. If the main claim fails this claim cannot be YES.",
-        "p": 0.7654,
-        "p_blind": 0.7656
+        "p": 0.315,
+        "p_if_not_blind": 0,
+        "p_blind": 0.297,
+        "rounds": [
+         {
+          "p_if": 0.88,
+          "p_if_not": 0,
+          "at": "2026-12-08T19:16:36+01:00",
+          "reason": "round one, before the research step gave all five the new facts (union of facts, no figures)"
+         },
+         {
+          "p": 0.7654,
+          "p_if": 0.86,
+          "p_if_not": 0,
+          "at": "2026-12-08T19:30:17+01:00",
+          "inputs": [
+           "own-research",
+           "reference-data",
+           "signals",
+           "union-of-facts"
+          ],
+          "reason": "evening desk figure before the vendors' facts were added"
+         }
+        ]
        }
       ],
-      "combined": 0.5388,
+      "combined": 0.3968,
       "calibrated": null,
       "combination": {
        "method": "depends",
-       "note": "main figure (0.86) × p_if + (1 − main) × p_if_not; p_if is the geometric mean of the five forecasters' odds, p_if_not their plain mean (all at or near zero); each agent's p is the same formula with that agent's own figures",
-       "p_if": 0.6265,
+       "note": "main figure (0.79) × p_if + (1 − main) × p_if_not; p_if is the geometric mean of the five forecasters' odds, p_if_not 0 (a figure above €6.3bn implies at least €6.3bn); each agent's p is its own target figure × its own p_if",
+       "p_if": 0.5023,
        "p_if_not": 0
       },
-      "spread": 0.42,
+      "spread": 0.0642,
       "union": "data/dossiers/2026-12-11/de-munichre-target-11.union.md",
       "baseline": {
        "status_quo": "unclear"
@@ -7710,6 +8589,44 @@
          "trace": "data/dossiers/2026-12-11/de-munichre-second-11.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-08T21:24:16+01:00",
+       "providers": [
+        "xai",
+        "google",
+        "openai"
+       ],
+       "facts_listed": 16,
+       "facts_confirmed": 8,
+       "added": [
+        "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/quarterly-statement-3-2026.html",
+        "https://www.munichre.com/content/dam/munichre/mrwebsiteslaunches/2026-q3/MunichRe-Presentation-IR-Q3-2026_EN.pdf",
+        "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2025/media-release-2025-12-11.html",
+        "https://www.webull.ca/news-detail/16017963176961024",
+        "https://www.reinsurancene.ws/jan-1-reinsurance-renewal-focus-broadens-beyond-price-munich-re-cfo/",
+        "https://www.munichre.com/en/company/investors/event-calendar.html",
+        "https://www.reinsurancene.ws/munich-re-works-to-restore-online-services-after-cyber-attacks/",
+        "https://www.eqs-news.com/news/other-capital-market-information/munchener-ruckversicherungs-gesellschaft-aktiengesellschaft-in-munchen-release-of-a-capital-market-information/99b0b576-88f4-4203-a505-2d42901a0b2e_en"
+       ],
+       "reforecast": true,
+       "before": 0.5388,
+       "after": 0.3968,
+       "material": [
+        "Munich Re's Q3 2026 media release states Q3 major-loss expenditure was 14.9% of net insurance revenue, below the expected value of 18%, and 9M net result €5,667m (5,176m).",
+        "Munich Re's Q3 2026 presentation (12 Nov 2026) shows P&C reinsurance major losses at 8.1% of net insurance revenue for 9M 2026 (€967m) and 14.9% for Q3 (€646m), against an average annual expectation of ~18%; reserve releases were -4.6% in 9M against an expected ~-6%.",
+        "Munich Re's Ambition 2030 financial targets (11 Dec 2025) include average EPS growth of more than 8% per year through 2030, RoE above 18% and a total payout ratio above 80%; the P&C reinsurance combined ratio is to be 79-83% by 2030.",
+        "MT Newswires reported RBC's note (Ben Cohen) as saying the key variable for the 2027 target will be the P&C reinsurance combined-ratio target, which has greater sensitivity to Group net income than top-line growth, 'with scope for a target of EUR6.4bn', while RBC's base expectation is €6.3bn."
+       ],
+       "already_in_dossier": 10,
+       "dropped": [
+        {
+         "fact": "Berenberg forecast on 12 Nov 2026 that Munich Re would guide to €6.3bn for 2027 and €6.5bn for 2028.",
+         "url": "https://www.webull.ca/news-detail/15916529177849856",
+         "why": "Only the headline 'Berenberg: Munich Re Earnings Mix Shifting to Investments; Hold Maintained' is readable; the article body and the 2027/2028 figures could not be confirmed on any page read (Google source links returned 403/405; one narrow search found nothing)."
+        }
+       ],
+       "checked_by": "claude-opus-5-5"
       }
      }
     }
