@@ -1,0 +1,395 @@
+{
+  "edition": "2026-12-10",
+  "frozen_at": "2026-12-08T12:35:00+01:00",
+  "revisions": [
+    {
+      "claim": "de-lsa-second-ballot-10",
+      "probability": 0.99,
+      "kind": "confirmation",
+      "reason": "The first ballot in Magdeburg on Tuesday morning elected nobody (Siegmund 41 votes, one short of 42; Zieschang 26), and the second ballot was held at noon on Tuesday: voting closed at 12:26 and the count began, so only the announcement of the result remains (forecasters 0.98, 0.98, 0.98, 0.98, 0.94).",
+      "reason_cs": "První kolo v Magdeburku v úterý dopoledne nikoho nezvolilo (Siegmund 41 hlasů, o jeden méně než potřebných 42; Zieschang 26) a druhé kolo se konalo v úterý v poledne: hlasování skončilo ve 12:26 a začalo sčítání, zbývá tedy jen vyhlášení výsledku (odhady prognostiků 0,98, 0,98, 0,98, 0,98, 0,94).",
+      "sources": [
+        {
+          "title": "tagesschau liveblog: Stimmenabgabe ist abgeschlossen – Auszählung startet (8 Dec 12:26 CET)",
+          "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html"
+        },
+        {
+          "title": "MDR live ticker: Siegmund scheitert im 1. Wahlgang; 2. Wahlgang (8 Dec 12:20 CET)",
+          "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-ergebnis-zieschang-dienstag,liveticker-ministerpraesident-wahl-106.html"
+        }
+      ]
+    },
+    {
+      "claim": "de-lsa-premier-elected-10",
+      "probability": 0.76,
+      "kind": "forecast",
+      "reason": "In the first ballot on Tuesday the AfD's Siegmund got 41 votes, two more than his party holds and one short of the 42 needed, and the second ballot was held at noon on Tuesday; if it fails, a third ballot needs only a relative majority, while dissolution needs a two-thirds vote the AfD can block (forecasters 0.68, 0.62, 0.55, 0.64, 0.82). The fact moves the outcome given a ballot, not its timing.",
+      "reason_cs": "V úterním prvním kole získal Siegmund z AfD 41 hlasů, o dva víc, než má jeho strana poslanců, a o jeden méně než potřebných 42; druhé kolo se konalo v úterý v poledne. Pokud nevyjde, ve třetím kole stačí prostá většina, kdežto rozpuštění sněmu vyžaduje dvoutřetinovou většinu, kterou AfD může zablokovat (odhady prognostiků 0,68, 0,62, 0,55, 0,64, 0,82). Nová skutečnost mění výsledek hlasování, nikoli jeho termín.",
+      "sources": [
+        {
+          "title": "MDR live ticker: AfD-Kandidat Siegmund scheitert im 1. Wahlgang (8 Dec)",
+          "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-ergebnis-zieschang-dienstag,liveticker-ministerpraesident-wahl-106.html"
+        },
+        {
+          "title": "tagesschau liveblog: Zweiter Wahlgang hat begonnen (8 Dec 12:26 CET)",
+          "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "claim": "de-lsa-second-ballot-10",
+      "at": "2026-12-08T12:34:00+01:00",
+      "agents": [
+        {
+          "role": "base-rate",
+          "model": "claude-opus-5-5",
+          "at_blind": "2026-12-08T12:26:57+01:00",
+          "inputs_blind": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data"
+          ],
+          "p_blind": 0.95,
+          "reason_blind": "Class: German state head-of-government ballots already under way in the sitting; result announced the same day in about 0.97 of cases (Saxony-Anhalt 2021, Saxony 2024, Thuringia 2020 and 2024 within the hour). Residual risk: disruption or a voided ballot.",
+          "at": "2026-12-08T12:28:15+01:00",
+          "inputs": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data",
+            "signals"
+          ],
+          "p": 0.98,
+          "reason": "Second ballot under way; voting closed 12:26 and counting began (tagesschau, MDR). Announcement near certain; residual risk a voided or repeated ballot or an interruption.",
+          "p_held": 0.99,
+          "p_if_held": 0.99,
+          "searches": 4
+        },
+        {
+          "role": "evidence",
+          "model": "claude-opus-5-5",
+          "at_blind": "2026-12-08T12:27:10+01:00",
+          "inputs_blind": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data"
+          ],
+          "p_blind": 0.97,
+          "reason_blind": "MDR 12:25: the second ballot began after the 90-minute pause with the same three candidates; a secret ballot under way is almost always counted and announced within minutes.",
+          "at": "2026-12-08T12:31:48+01:00",
+          "inputs": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data",
+            "signals"
+          ],
+          "p": 0.98,
+          "reason": "tagesschau 12:26: voting closed, count started, sitting suspended during the count; only the announcement remains. Markets do not bear on this.",
+          "p_held": 0.995,
+          "p_if_held": 0.99,
+          "searches": 8
+        },
+        {
+          "role": "adversarial",
+          "model": "claude-fable-5-2",
+          "at_blind": "2026-12-08T12:27:03+01:00",
+          "inputs_blind": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data"
+          ],
+          "p_blind": 0.97,
+          "reason_blind": "Second ballot already began; only failure routes are an aborted or annulled ballot before the President announces a result. The AfD presiding officer wants a quick result; the first count took under an hour.",
+          "at": "2026-12-08T12:30:34+01:00",
+          "inputs": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data",
+            "signals"
+          ],
+          "p": 0.98,
+          "reason": "All votes of the second ballot cast at 12:26, counting under way; only an annulment or a refusal to announce could still fail it.",
+          "p_held": 0.99,
+          "p_if_held": 0.99,
+          "searches": 4
+        },
+        {
+          "role": "anchor",
+          "model": "claude-opus-5-5",
+          "at": "2026-12-08T12:28:30+01:00",
+          "inputs": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data",
+            "signals"
+          ],
+          "p": 0.98,
+          "reason": "Second ballot began about 12:08; voting closed 12:26 and counting started. The President normally announces within minutes, far inside the window. Residual: annulled or disputed ballot, procedural halt. No market on this claim.",
+          "p_held": 0.99,
+          "p_if_held": 0.99,
+          "searches": 4
+        },
+        {
+          "role": "outsider",
+          "model": "claude-sonnet-5-5",
+          "at_blind": "2026-12-08T12:27:30+01:00",
+          "inputs_blind": [
+            "overnight-facts",
+            "own-research"
+          ],
+          "p_blind": 0.93,
+          "reason_blind": "Second ballot already began about 12:00-12:20 with all three candidates; a result is announced within the hour unless the sitting is adjourned.",
+          "at": "2026-12-08T12:29:00+01:00",
+          "inputs": [
+            "overnight-facts",
+            "own-research",
+            "signals"
+          ],
+          "p": 0.94,
+          "reason": "Markets do not change the procedural logic; ballot in progress, result by 23:59 on 9 Dec very likely.",
+          "searches": 3
+        }
+      ],
+      "combined": 0.975,
+      "combination": {
+        "method": "calibrated",
+        "weights": {
+          "base-rate": 1,
+          "evidence": 1,
+          "adversarial": 1,
+          "anchor": 1,
+          "outsider": 1
+        },
+        "platt": {
+          "a": 0.2076,
+          "b": 1.3411
+        },
+        "version": "2026-12-08"
+      },
+      "calibrated": 0.99,
+      "spread": 0.04,
+      "morning": 0.57,
+      "market": null,
+      "market_note": "Polymarket Siegmund next Minister-President 0.835, Kalshi 0.90 (read 7 Dec evening; no deadline, Siegmund only): context, not a matching market. Anchor: markets resolve on whoever is eventually elected with no deadline; the claim needs anyone elected by 23:59 Berlin on 9 Dec.",
+      "red_team": {
+        "for_morning": "Almost nothing is left for 57%: it priced an election in the first ballot or a postponement, both now ruled out; only an annulled ballot or an indefinite suspension after a disturbance could still make it NO, tail risks that rest on no unweighed fact.",
+        "further": "A count like this ends with an announcement within 20 to 40 minutes and 35 hours of margin remain; 99.5% or more is defensible.",
+        "verdict": "The case for going further is stronger but the gap is about half a point; 99% stands. The new fact moves p_held.",
+        "model": "claude-opus-5-5",
+        "at": "2026-12-08T12:32:29+01:00"
+      },
+      "decomposition": {
+        "morning": {
+          "p_held": 0.951,
+          "p_if_held": 0.5994
+        },
+        "afternoon": {
+          "p_held": 0.99,
+          "p_if_held": 1
+        }
+      }
+    },
+    {
+      "claim": "de-lsa-premier-elected-10",
+      "at": "2026-12-08T12:34:00+01:00",
+      "agents": [
+        {
+          "role": "base-rate",
+          "model": "claude-opus-5-5",
+          "at_blind": "2026-12-08T12:26:57+01:00",
+          "inputs_blind": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data"
+          ],
+          "p_blind": 0.62,
+          "reason_blind": "Class: German state elections of a head of government after a failed first ballot; about half elected in the second ballot (Haseloff 2021, Kretschmer 2024), a same-day third ballot elects by relative majority (Kemmerich 2020). Siegmund is one vote short in a secret ballot.",
+          "at": "2026-12-08T12:28:15+01:00",
+          "inputs": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data",
+            "signals"
+          ],
+          "p": 0.68,
+          "reason": "Siegmund needs one more vote; hidden votes already ran +2 for him. If the second ballot fails, a dissolution vote follows and a third ballot may be put off to 15 December.",
+          "p_held": 0.99,
+          "p_if_held": 0.69,
+          "p_if": 0.69,
+          "p_if_not": 0.03,
+          "searches": 4
+        },
+        {
+          "role": "evidence",
+          "model": "claude-opus-5-5",
+          "at_blind": "2026-12-08T12:27:10+01:00",
+          "inputs_blind": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data"
+          ],
+          "p_blind": 0.55,
+          "reason_blind": "Siegmund 41, one short of 42, with two votes from outside the AfD; about 0.5 he gets 42 now. Zieschang cannot reach 42 with the BSW abstaining. A third ballot by Wednesday after a failed second is uncertain.",
+          "at": "2026-12-08T12:31:48+01:00",
+          "inputs": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data",
+            "signals"
+          ],
+          "p": 0.62,
+          "reason": "Second ballot about 0.55 for Siegmund; if it fails the AfD likely blocks dissolution and seeks a third ballot where 41 beats about 39, possibly by Wednesday (about 0.3). Markets support an eventual Siegmund win, not the deadline.",
+          "p_held": 0.995,
+          "p_if_held": 0.62,
+          "p_if": 0.62,
+          "p_if_not": 0.3,
+          "searches": 8
+        },
+        {
+          "role": "adversarial",
+          "model": "claude-fable-5-2",
+          "at_blind": "2026-12-08T12:27:03+01:00",
+          "inputs_blind": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data"
+          ],
+          "p_blind": 0.45,
+          "reason_blind": "One more defector elects Siegmund, but pressure in the 90-minute pause could cost him the two extra votes. A third ballot needs No ballot papers under the court order and may be adjourned to 15 Dec or replaced by a dissolution vote.",
+          "at": "2026-12-08T12:30:34+01:00",
+          "inputs": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data",
+            "signals"
+          ],
+          "p": 0.55,
+          "reason": "Markets (0.84-0.90, no deadline) favour Siegmund overall; he is one vote short. Against: the CDU used the longer pause to hold the line; a third ballot by Wednesday is uncertain.",
+          "p_held": 0.99,
+          "p_if_held": 0.56,
+          "p_if": 0.56,
+          "p_if_not": 0.03,
+          "searches": 4
+        },
+        {
+          "role": "anchor",
+          "model": "claude-opus-5-5",
+          "at": "2026-12-08T12:28:30+01:00",
+          "inputs": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data",
+            "signals"
+          ],
+          "p": 0.64,
+          "reason": "Vote-count model: P(net gain of at least one vote in round two) about 0.47; if not, dissolution needs two thirds and the AfD can block it, leaving a third ballot by 9 Dec with p about 0.32: 0.47 + 0.53 x 0.32 = 0.64.",
+          "p_held": 0.99,
+          "p_if_held": 0.65,
+          "p_if": 0.65,
+          "p_if_not": 0.3,
+          "searches": 4
+        },
+        {
+          "role": "outsider",
+          "model": "claude-sonnet-5-5",
+          "at_blind": "2026-12-08T12:27:30+01:00",
+          "inputs_blind": [
+            "overnight-facts",
+            "own-research"
+          ],
+          "p_blind": 0.8,
+          "reason_blind": "Siegmund one vote short with two votes beyond the AfD seats; may reach 42 in round two or win a third ballot by relative majority, probably the same or next day.",
+          "at": "2026-12-08T12:29:00+01:00",
+          "inputs": [
+            "overnight-facts",
+            "own-research",
+            "signals"
+          ],
+          "p": 0.82,
+          "reason": "Markets give Siegmund 0.84-0.90 as eventual Minister-President; a third ballot allows a plurality win, likely within the window.",
+          "p_if": 0.8,
+          "p_if_not": 0.35,
+          "searches": 3
+        }
+      ],
+      "combined": 0.6698,
+      "combination": {
+        "method": "calibrated",
+        "weights": {
+          "base-rate": 1,
+          "evidence": 1,
+          "adversarial": 1,
+          "anchor": 1,
+          "outsider": 1
+        },
+        "platt": {
+          "a": 0.2076,
+          "b": 1.3411
+        },
+        "version": "2026-12-08"
+      },
+      "calibrated": 0.76,
+      "spread": 0.27,
+      "morning": 0.38,
+      "market": null,
+      "market_note": "Polymarket Siegmund next Minister-President 0.835, Kalshi 0.90 (read 7 Dec evening; no deadline, Siegmund only): context, not a matching market. Anchor: markets resolve on whoever is eventually elected with no deadline; the claim needs anyone elected by 23:59 Berlin on 9 Dec.",
+      "red_team": {
+        "for_morning": "The vote is secret; pressure during the pause (calls on Merz, protest outside the Landtag, CDU whipping) could peel off the two extra votes, and after a failed second ballot the third could be set for a later sitting, which is NO; that gives roughly 0.67, not 0.38.",
+        "further": "Siegmund needs one vote more than in round one; defectors usually hold or grow, a third ballot needs only a relative majority where he leads widely, and dissolution needs two thirds which the AfD can block; 0.80-0.88 is defensible.",
+        "verdict": "Revising up is clearly right; the case for going further is somewhat stronger, but the timing of a possible third ballot is genuinely uncertain, so 76% stands. The two-thirds dissolution threshold was weighed by the anchor. The new fact moves p_if_held (the outcome given a ballot).",
+        "model": "claude-opus-5-5",
+        "at": "2026-12-08T12:32:29+01:00"
+      },
+      "decomposition": {
+        "morning": {
+          "p_held": 0.951,
+          "p_if_held": 0.3996
+        },
+        "afternoon": {
+          "p_held": 0.99,
+          "p_if_held": 0.768
+        }
+      },
+      "depends": {
+        "on": "de-lsa-second-ballot-10",
+        "p_if": 0.6698,
+        "p_if_not": 0.1355
+      }
+    }
+  ],
+  "factcheck": {
+    "flags": 6,
+    "checked": 6,
+    "wrong": 3,
+    "right": 1,
+    "open": 2,
+    "notes": [
+      "ch-federal-council: elimination rule read in the context of the third round; the Bundesversammlung instructions (Art. 132(4) ParlG) add the under-10-votes rule from round two and the tie exception: imprecise, not wrong",
+      "cz-us-liechtenstein: IV. ÚS 2099/25 is dated 30 July 2025, not August: corrected",
+      "cz-us-russian-citizenship (2 flags): exemptions for asylum holders, §16 and §28 applications confirmed in the petition: corrected",
+      "eu-college-animal-welfare (2 flags): chick-culling exceptions and the Copa-Cogeca wording could not be settled on the cited pages: open"
+    ]
+  },
+  "meta": {
+    "unreachable": [
+      "psp.cz (connection reset)"
+    ],
+    "findings": "work/2026-12-10/afternoon.md",
+    "no_new_facts": "No material fact after the morning freeze found for the other 12 stories; no new story added."
+  }
+}
