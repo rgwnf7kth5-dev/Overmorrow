@@ -938,6 +938,51 @@
      ],
      "note": "Weekly re-forecast: nothing material since 24 Nov. The repo rate stands at 4.00% after the 5 Nov hike, so the question only fails on a cut on 17 Dec, which nobody on the Board has floated.",
      "note_cs": "Týdenní přepočet: od 24. listopadu nic podstatného. Repo sazba je po listopadovém zvýšení 4,00 %, takže otázka selže jen při snížení 17. prosince, o kterém nikdo z bankovní rady nemluví."
+    },
+    {
+     "at": "2026-12-08T19:37:06+01:00",
+     "p": 0.97,
+     "combined": 0.968,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.97,
+       "reason": "The repo rate is already 4.00% after the 5 Nov hike, so only a cut on 17 Dec gives NO. Cuts at the meeting right after a hike are almost absent from the central-bank record, inflation is steady at 2.4% and no Board member has floated easing; political criticism from the PM does not set the rate.",
+       "at": "2026-12-08T19:11:59+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.97,
+       "reason": "The repo rate is already 4.00% after the 5 Nov hike, so the question fails only on a cut on 17 Dec. A cut one meeting after a hike, with flash CPI steady at 2.4%, would be a sharp reversal; the PM's criticism does not bind the Board and no member has floated easing.",
+       "at": "2026-12-08T19:12:31+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.96,
+       "reason": "Case for NO: flash CPI flat at 2.4% with a monthly fall, a prime minister blaming the bank for dear mortgages, and a Board that hiked only five weeks ago could in theory reverse. But a cut one meeting after a hike with no Board member floating it would be without precedent, and political pressure makes a visible retreat less, not more, likely; the residual is for an unforeseen shock or a surprise in the final CPI on 10 Dec.",
+       "at": "2026-12-08T19:07:06+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.97,
+       "reason": "No market found (two searches returned only unrelated contracts), so the anchor is the ČNB record in central-banks.json: with the repo already at 4.00% the question fails only on a cut on 17 Dec, and no Board member has floated one. The flash CPI of 2.4% and Babiš's criticism of the bank are not signals of a cut by an independent Board that hiked five weeks ago.",
+       "at": "2026-12-08T19:13:22+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.97,
+       "reason": "The rate already stands at 4.00% after the November hike, so only a cut on 17 Dec fails it. Political pressure from the PM is not a Board signal and inflation is steady at 2.4%.",
+       "at": "2026-12-08T19:06:53+01:00"
+      }
+     ],
+     "market": null,
+     "note": "Weekly re-forecast. The repo rate has stood at 4.00% since the November hike, so the question now asks only whether the Bank Board avoids a cut on 17 December; the flash estimate put November inflation at 2.4%, no board member has floated a cut, and Prime Minister Babiš's criticism of the bank over mortgage rates on 8 December has no bearing on the board's vote.",
+     "note_cs": "Týdenní přepočet. Repo sazba je od listopadového zvýšení na 4,00 %, takže otázka už zní jen tak, zda bankovní rada 17. prosince sazby nesníží; předběžný odhad listopadové inflace vyšel na 2,4 %, žádný člen rady o snížení nemluví a kritika ČNB kvůli hypotékám, kterou 8. prosince pronesl premiér Babiš, na hlasování rady vliv nemá."
     }
    ],
    "result": null
@@ -8617,6 +8662,58 @@
      },
      "note": "Weekly re-forecast. Eurostat's November flash on 1 Dec came in soft (HICP 3.7% against 3.9% expected, core 2.4%), but reports still call a 25bp hike on 17 Dec all but promised; analysts now talk of a 'dovish hike' and doubt further moves. Money markets price about 24bp.",
      "note_cs": "Týdenní přepočet. Rychlý odhad Eurostatu za listopad z 1. prosince vyšel měkce (HICP 3,7 % proti očekávaným 3,9 %, jádrová inflace 2,4 %), zprávy ale zvýšení o 25 bazických bodů 17. prosince stále označují za téměř jisté; analytici mluví o „holubičím zvýšení“ a pochybují o dalších krocích. Peněžní trhy oceňují zhruba 24 bazických bodů."
+    },
+    {
+     "at": "2026-12-08T19:37:06+01:00",
+     "p": 0.92,
+     "combined": 0.921,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.92,
+       "reason": "Decisions that markets price at over 90% a week ahead, with the Governing Council's own minutes pointing to a hike, almost always come through. The soft November flash and the talk of a 'dovish hike' keep a small chance of a hold; no new guidance has appeared since the last entry.",
+       "at": "2026-12-08T19:11:59+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.92,
+       "reason": "Nothing new beyond the soft November flash already in the last entry; the October account and OIS pricing (~93-94%) still point to a 25bp hike on 17 Dec. Residual risk is a dovish surprise given softer inflation and a hold-and-signal option before the quiet period.",
+       "at": "2026-12-08T19:12:31+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.9,
+       "reason": "Case for NO: the November flash undershot (3.7 vs 3.9, core 2.4), a nominee says the ground is shifting, and a soft Fed message on 9 Dec could let the doves argue for waiting until the new projections are digested. Still, the October account said only timing was at issue, markets price nearly a full move and the Council rarely disappoints pricing above 90% a week out; I shade slightly below the last figure for the soft data and the absence of fresh guidance before the quiet period.",
+       "at": "2026-12-08T19:07:06+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.94,
+       "reason": "Polymarket prices a 25bp hike on 17 Dec at about 0.97 with modest liquidity, and OIS priced 93-94% in late November. I shade slightly below the exchange because the November flash was soft and a thin market can overstate certainty, but nothing since 1 Dec changes the guidance.",
+       "at": "2026-12-08T19:13:22+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.92,
+       "reason": "Money markets and the October account point to a hike that is close to promised; the soft flash only suggests a dovish hike. The remaining risk is a surprise hold after the quiet period starts.",
+       "at": "2026-12-08T19:06:53+01:00"
+      }
+     ],
+     "market": {
+      "source": "polymarket",
+      "kind": "exchange",
+      "url": "https://polymarket.com/event/ecb-interest-rates-december-2026",
+      "p": 0.9685,
+      "read_at": "2026-12-08T18:11:57Z"
+     },
+     "note": "Weekly re-forecast. Nothing in the past week has changed the picture ahead of the 17 December meeting: no new guidance from the Governing Council was found, and money markets still price a quarter-point increase almost fully. The risk remains a surprise hold if the December projections lower the inflation path.",
+     "note_cs": "Týdenní přepočet. Před zasedáním 17. prosince se za poslední týden nic nezměnilo: Rada guvernérů nedala žádný nový signál a peněžní trhy dál téměř plně počítají se zvýšením o čtvrt procentního bodu. Rizikem zůstává překvapivé ponechání sazeb, pokud prosincová prognóza sníží výhled inflace.",
+     "market_note": "Close match (25bp increase at the December 2026 meeting; our question counts any hike, so slightly broader). Volume about 55k USD, liquidity about 21k USD."
     }
    ],
    "result": null
@@ -9956,6 +10053,51 @@
       "p": 0.71,
       "read_at": "2026-12-07T18:46:10Z"
      }
+    },
+    {
+     "at": "2026-12-08T19:37:06+01:00",
+     "p": 0.89,
+     "combined": 0.889,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.9,
+       "reason": "The 49.3 route is now confirmed by its use on the PLFSS, and the official calendar puts the first 49.3 on the PLF at 11 Dec, with three weeks of slack. It fails only if the government falls on 11 Dec before the PLF reading or changes procedure, and the RN signals that rule out censure make that unlikely.",
+       "at": "2026-12-08T19:11:59+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.89,
+       "reason": "The 49.3 route is now chosen (used on the PLFSS on 8 Dec) and the official calendar dates a 49.3 on the PLF revenue part to Fri 11 Dec after a CMP expected to fail on 9 Dec, with two more PLF 49.3 to follow before 18-19 Dec. Remaining risks are a surprise CMP agreement or vote without 49.3, or the government falling to a PLFSS censure first, which RN signals it will not back.",
+       "at": "2026-12-08T19:12:31+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.87,
+       "reason": "Case for NO: the government could fall on Friday's or Monday's censure votes before engaging responsibility on the state budget, the calendar could slip, or Lecornu could switch to ordinances or a special law if the Senate text or the joint committee changes the plan. But the route is now chosen (49.3 already used on the social-security bill), the official calendar dates the first use on the state budget to 11 Dec with three weeks of slack, and RN signals it will not censure; the 49.3 on the revenue part may even be engaged before the censure votes are held.",
+       "at": "2026-12-08T19:07:06+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.88,
+       "reason": "No market found. The anchor is the official calendar given to the conference of presidents: 49.3 on the PLF revenue part on Fri 11 Dec, after the 8 Dec 49.3 on the PLFSS confirmed the 49.3 route over ordinances. The main residual risks are that the PLFSS censure on 11 Dec topples the government first or a calendar or procedural change, both small with RN signalling no censure.",
+       "at": "2026-12-08T19:13:22+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.9,
+       "reason": "The official calendar now puts a 49.3 on the PLF revenue part on 11 Dec, and the PLFSS 49.3 confirms the route. RN will not censure, so the process should continue; the risk is a change of procedure or a collapse before the PLF.",
+       "at": "2026-12-08T19:06:53+01:00"
+      }
+     ],
+     "market": null,
+     "note": "Up from 78%. Sébastien Lecornu used Article 49.3 on the social-security budget on 8 December (which does not count here), and the timetable for the state budget is now fixed: Senate vote and joint committee on 9 December, new reading in the Assembly from Friday 11 December, where the government is expected to invoke 49.3 on the revenue part. The National Rally signals it will not back the two censure motions voted on Friday, the one event that could stop the government before then.",
+     "note_cs": "Zvýšení ze 78 %. Sébastien Lecornu 8. prosince použil článek 49.3 u rozpočtu sociálního zabezpečení (což se zde nepočítá) a harmonogram státního rozpočtu je teď pevný: 9. prosince hlasování Senátu a smírčí výbor, od pátku 11. prosince nové čtení v Národním shromáždění, kde má vláda článek 49.3 uplatnit u příjmové části. Národní sdružení dává najevo, že páteční dva návrhy na vyslovení nedůvěry nepodpoří; jen ty by mohly vládu zastavit dřív."
     }
    ],
    "result": null
@@ -18342,6 +18484,58 @@
      },
      "note": "Weekly re-forecast. No exchange agreed in Abu Dhabi on 11 Nov has taken place and no date has been announced; 13 days remain, and an exchange of at least 1,000 for 1,000 would have to happen in one or a few rounds by 15 Dec.",
      "note_cs": "Týdenní přepočet. Výměna dohodnutá 11. listopadu v Abú Zabí se zatím neuskutečnila a termín nebyl oznámen; zbývá 13 dní a výměna nejméně 1000 za 1000 by musela proběhnout v jednom či několika kolech do 15. prosince."
+    },
+    {
+     "at": "2026-12-08T19:37:06+01:00",
+     "p": 0.26,
+     "combined": 0.256,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.33,
+       "reason": "Kyiv's top official now names a date inside the window, which raises the odds well above the last entry. Still, announced swap timetables in this war often slip (the late-November target already did), the swap may run in stages past 15 Dec, and 'more than 1,000 people' may be the total rather than 1,000 per side, as the criterion requires.",
+       "at": "2026-12-08T19:11:59+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.22,
+       "reason": "Budanov on 7 Dec gave a first concrete target (end of this week, before the 15 Dec deadline), which lifts the chance an exchange starts in the window. But earlier targets slipped, no stage had started by 8 Dec evening, he spoke of 'more than 1,000 people' (possibly total, not per side) and 'not necessarily everyone at once', while the criterion needs 1,000 per side completed by 15 Dec; the last exchange (23 Oct) was 270 each.",
+       "at": "2026-12-08T19:12:31+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.2,
+       "reason": "Case for YES: Budanov now names a target inside the window, the size was agreed in Abu Dhabi, and the May 2025 swap ran three days once it started. Against it: it is a hope, his earlier date slipped, Moscow has confirmed no date, nothing had begun by Tuesday evening, stages 'not necessarily all at once' can run past 15 Dec, and 'more than 1,000 people' may be the total rather than 1,000 per side that both official bodies must report as completed.",
+       "at": "2026-12-08T19:07:06+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.22,
+       "reason": "Polymarket's 'major prisoner exchange by 15 Dec' trades at 0.225 while any exchange by 15 Dec is 0.51, so the market already weighs Budanov's 7 Dec target of 'more than 1,000 people' by the end of the week. Our criterion is stricter (1,000 per side, completed by 15 Dec), and Kyiv's previous target slipped and stages may run past the deadline, so I stay at the market and do not go above it.",
+       "at": "2026-12-08T19:13:22+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.33,
+       "reason": "Budanov's first concrete date falls inside the window, but an earlier target already slipped and Moscow has not confirmed. Stages may run past 15 Dec, and the 1,000 per side threshold may not be met if the total is meant.",
+       "at": "2026-12-08T19:06:53+01:00"
+      }
+     ],
+     "market": {
+      "source": "polymarket",
+      "kind": "exchange",
+      "url": "https://polymarket.com/event/russia-x-ukraine-major-prisoner-exchange-byptptpt",
+      "p": 0.225,
+      "read_at": "2026-12-08T18:13:00Z"
+     },
+     "note": "Up from 18%. Ukraine's Kyrylo Budanov said on 7 December that Kyiv hopes to exchange more than 1,000 people by the end of this week, and Jared Kushner spoke with the Kremlin's Yuri Ushakov on 8 December about an exchange before Western Christmas. Against that: an earlier target slipped, Russia has named no date, the exchange may come in stages that run past 15 December, and the figure may be a total, not 1,000 for each side.",
+     "note_cs": "Zvýšení z 18 %. Šéf ukrajinské rozvědky Kyrylo Budanov 7. prosince řekl, že Kyjev doufá ve výměnu více než tisíce lidí do konce tohoto týdne, a Jared Kushner 8. prosince mluvil s kremelským poradcem Jurijem Ušakovem o výměně před západními Vánocemi. Proti tomu stojí, že dřívější termín nevyšel, Rusko žádné datum neuvedlo, výměna může proběhnout po etapách až po 15. prosinci a uváděný počet může být souhrnný, nikoli tisíc na každé straně.",
+     "market_note": "Partial match: same deadline (15 Dec), but the market's definition of 'major' could not be read and may be looser than 1,000 per side. Volume about 5.8k USD, liquidity about 7.6k USD; thin."
     }
    ]
   },
