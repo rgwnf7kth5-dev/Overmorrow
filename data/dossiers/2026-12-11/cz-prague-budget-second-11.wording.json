@@ -1,0 +1,32 @@
+{
+ "claim": "On Thursday 10 December 2026 the Prague City Assembly approves the capital's budget for 2027 with at least 50 of the 65 votes in favour, i.e. with votes from beyond the 47-seat STAN–Spolu–Praha sobě coalition.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-08T19:22:29Z",
+   "ambiguous": true,
+   "scenario": "If ČTK reports 50 votes in favour but the official voting record shows 49, one reader could resolve YES using the qualifying news report while another could resolve NO using the official record. The criterion does not say which source takes precedence.",
+   "yes_requires": "The Prague City Assembly approves the city's own 2027 budget in a final vote between 09:00 and 23:59 Prague time on 10 December 2026, with at least 50 votes in favour. The party affiliation of those voting in favour is not a separate requirement.",
+   "decided_by": "The Assembly's final vote, as documented in its voting record on praha.eu or reported by ČTK, ČT24, or another national outlet. If the vote takes place but no eligible source gives the number in favou"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-08T19:22:29Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Between 09:00 and 23:59 Prague time on Thursday 10 December 2026, the Prague City Assembly approves the city's 2027 budget in its final vote with 50 or more votes in favour.",
+   "decided_by": "The Prague City Assembly's voting record (praha.eu), or reports by ČTK, ČT24, or another national outlet."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-08T19:23:02Z",
+   "ambiguous": true,
+   "scenario": "praha.eu records 49 votes in favour on that final budget vote while ČT24 or another national outlet reports 50 or more. The criterion accepts those sources with 'or' and states no priority if they disagree, so one reader resolves YES from the outlet and another NO from the official record.",
+   "yes_requires": "Between 09:00 and 23:59 Prague time on 10 December 2026, the Prague City Assembly approves in its final vote the city's own 2027 budget, and the votes in favour reported by the praha.eu voting record or by ČTK, ČT24 or another national outlet are 50 or more.",
+   "decided_by": "The assembly voting record on praha.eu, or ČTK, ČT24, or another national outlet, under the criterion."
+  }
+ ]
+}

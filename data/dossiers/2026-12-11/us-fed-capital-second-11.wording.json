@@ -1,0 +1,32 @@
+{
+ "claim": "The final Basel III capital rule is issued on Thursday 10 December 2026 by all three federal bank regulators — the Federal Reserve, the FDIC and the OCC — together.",
+ "runs": [
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-08T19:24:39Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Federal Reserve Board, the FDIC, and the OCC must all announce the adoption of the final Basel III rule revising risk-based capital requirements for large banking organizations on 10 December 2026 (by 23:59 America/New_York), via either a joint press release of all three agencies or separate press releases by each of the three agencies dated 10 December 2026.",
+   "decided_by": "Official press releases on the Federal Reserve's press-release page, fdic.gov, and occ.gov."
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-08T19:24:50Z",
+   "ambiguous": true,
+   "scenario": "If all three agencies publish a qualifying joint release at 9:30 a.m. New York time on December 10, one reader could resolve YES because the criterion accepts a December 10 release and all three adoptions were announced by 11:59 p.m. Another could resolve NO because the release preceded the explicit 10:00 a.m. start of the event window.",
+   "yes_requires": "All three agencies—the Federal Reserve Board, the FDIC, and the OCC—must announce their adoption of the final rule revising risk-based capital requirements for the largest, most internationally active banking organizations. The stated window is 10:00 a.m. through 11:59 p.m. New York time on December 10, 2026. The announcements must be documented by either a joint release dated December 10 naming a",
+   "decided_by": "The Federal Reserve's press-release page and the official FDIC and OCC news releases. A joint release must be headed 'Joint Press Release' and name all three agencies. If the deciding sources are late"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-08T19:25:17Z",
+   "ambiguous": true,
+   "scenario": "Qualifying releases dated 10 December 2026 are posted at 09:15 America/New_York. One reader applies the criterion's 'by 23:59' test and resolves YES; the other applies the event window, which starts at 10:00 and makes the claim NO if the event falls outside it, and resolves NO.",
+   "yes_requires": "By 23:59 America/New_York on 10 December 2026, the Federal Reserve, the FDIC, and the OCC have all announced adoption of the final rule revising risk-based capital requirements for the largest, most internationally active banking organizations, shown by a joint press release of the three agencies dated 10 December 2026 or by separate FDIC and OCC releases dated that day alongside the Fed's, with t",
+   "decided_by": "The Federal Reserve press-release page, fdic.gov news releases, and occ.gov news releases; if those sources are late or unreadable the claim stays pending, not NO."
+  }
+ ]
+}

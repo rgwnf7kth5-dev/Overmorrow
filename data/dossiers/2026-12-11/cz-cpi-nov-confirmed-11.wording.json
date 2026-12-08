@@ -1,0 +1,32 @@
+{
+ "claim": "The Czech Statistical Office's definitive release of 10 December 2026 puts the year-on-year rise of consumer prices in November 2026 at 2.4%, the same as its flash estimate.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-08T19:24:00Z",
+   "ambiguous": true,
+   "scenario": "If the definitive release reports 2.4% and is published at 23:59:30 Prague time, one reader could resolve YES because the criterion includes the 23:59 minute, while another could resolve NO because the explicit event window ends at 23:59:00.",
+   "yes_requires": "The Czech Statistical Office must publish its definitive November 2026 CPI release on 10 December 2026, Prague time, and report a 2.4% year-on-year increase, to one decimal place, for the all-items index.",
+   "decided_by": "The publication time and the reported all-items year-on-year figure in ČSÚ’s definitive release, “Indexy spotřebitelských cen - inflace - listopad 2026.” The 4 December flash estimate does not decide "
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-08T19:24:08Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Czech Statistical Office (ČSÚ) must publish the definitive release 'Indexy spotřebitelských cen - inflace - listopad 2026' on 10 December 2026 (Prague time), and the headline year-on-year ('meziročně') change in the total consumer price index for November 2026 reported to one decimal place must be 2.4%.",
+   "decided_by": "The Czech Statistical Office (ČSÚ) release at csu.gov.cz/rychle-informace/indexy-spotrebitelskych-cen-inflace-listopad-2026."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-08T19:27:25Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "ČSÚ's release 'Indexy spotřebitelských cen - inflace - listopad 2026' is published on 10 December 2026 within the Prague-time window and states that the year-on-year (meziročně) change in the total consumer price index, all items, for November 2026 is 2.4% to one decimal (2.35 to 2.45).",
+   "decided_by": "The Czech Statistical Office, by the figure in that named release on the specified csu.gov.cz page; the 4 December flash estimate does not decide."
+  }
+ ]
+}

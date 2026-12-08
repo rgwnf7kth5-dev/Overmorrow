@@ -577,7 +577,22 @@
        "note": "Close match: Polymarket 'Next Israeli government formed by December 10, 2026?' (day ends 23:59 US Eastern, seven hours after our window; rules not read). Partial: later-deadline lines of the same event, 'Vote of confidence passes in Knesset by December 31?', Manifold 'sworn in by December 11'. Kalshi and Metaculus returned nothing."
       },
       "dossier": "data/dossiers/2026-12-11/il-confidence-won-11.md",
-      "signals": "data/dossiers/2026-12-11/il-confidence-won-11.signals.md"
+      "signals": "data/dossiers/2026-12-11/il-confidence-won-11.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:08:39Z",
+         "p_blind": 0.7,
+         "p": 0.46,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     },
     {
@@ -837,7 +852,22 @@
        "note": "Polymarket has a vote-count event ('How many Knesset members will vote for the new Israeli government?', buckets cut at 59/60) but its lines sum to about 2.08 on volumes of $120–320: unfilled opening quotes, no date condition; not usable as a price. Nothing else matched the count."
       },
       "dossier": "data/dossiers/2026-12-11/il-confidence-60-11.md",
-      "signals": "data/dossiers/2026-12-11/il-confidence-60-11.signals.md"
+      "signals": "data/dossiers/2026-12-11/il-confidence-60-11.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:08:49Z",
+         "p_blind": 0.28,
+         "p": 0.24,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     }
    ]
@@ -1224,7 +1254,22 @@
        "note": "Kalshi KXCPIYOY-26NOV-T3.7 'above 3.7%' Yes 0.18 (bid 0.16/ask 0.18, 239k contracts) is the same event; Polymarket buckets 3.8% and higher sum to about 0.17. Manifold and Metaculus: nothing."
       },
       "dossier": "data/dossiers/2026-12-11/us-cpi-nov-above-11.md",
-      "signals": "data/dossiers/2026-12-11/us-cpi-nov-above-11.signals.md"
+      "signals": "data/dossiers/2026-12-11/us-cpi-nov-above-11.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:08:31Z",
+         "p_blind": 0.65,
+         "p": 0.62,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     }
    ]
@@ -1531,7 +1576,22 @@
        "note": "Nothing matched: only unrelated questions (Saxony-Anhalt premier election, Berlin coalition, federal coalition break, cannabis) were returned."
       },
       "dossier": "data/dossiers/2026-12-11/de-mpk-main-11.md",
-      "signals": "data/dossiers/2026-12-11/de-mpk-main-11.signals.md"
+      "signals": "data/dossiers/2026-12-11/de-mpk-main-11.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:09:26Z",
+         "p_blind": 0.76,
+         "p": 0.72,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     },
     {
@@ -1770,7 +1830,22 @@
        "note": "Nothing matched: only unrelated questions (Saxony-Anhalt premier election, Berlin coalition, federal coalition break, cannabis) were returned."
       },
       "dossier": "data/dossiers/2026-12-11/de-mpk-second-11.md",
-      "signals": "data/dossiers/2026-12-11/de-mpk-second-11.signals.md"
+      "signals": "data/dossiers/2026-12-11/de-mpk-second-11.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:08:30Z",
+         "p_blind": 0.88,
+         "p": 0.91,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     }
    ]
@@ -2131,7 +2206,51 @@
       },
       "union": "data/dossiers/2026-12-11/cz-modi-second-11.union.md",
       "dossier": "data/dossiers/2026-12-11/cz-modi-second-11.md",
-      "signals": "data/dossiers/2026-12-11/cz-modi-second-11.signals.md"
+      "signals": "data/dossiers/2026-12-11/cz-modi-second-11.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:08:33Z",
+         "p_blind": 0.45,
+         "p": 0.42,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-08T19:15:39Z",
+         "p": 0.38,
+         "searches": 7,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-11/cz-modi-second-11.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:17:57Z",
+         "p": 0.42,
+         "searches": 24,
+         "sources": 16,
+         "trace": "data/dossiers/2026-12-11/cz-modi-second-11.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-08T19:16:25Z",
+         "p": 0.34,
+         "searches": 20,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-11/cz-modi-second-11.research.json"
+        }
+       ]
+      }
      }
     },
     {
@@ -2395,7 +2514,22 @@
        "note": "Nothing matched: only unrelated questions were returned (e.g. Polymarket 'Modi out by December 31, 2026?'); no question on the Prague visit, a partnership upgrade or signed documents on Polymarket, Kalshi, Manifold or Metaculus."
       },
       "dossier": "data/dossiers/2026-12-11/cz-modi-main-11.md",
-      "signals": "data/dossiers/2026-12-11/cz-modi-main-11.signals.md"
+      "signals": "data/dossiers/2026-12-11/cz-modi-main-11.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:09:12Z",
+         "p_blind": 0.42,
+         "p": 0.25,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     }
    ]
@@ -2696,7 +2830,22 @@
        "note": "Nothing matched: no question on the length of the programme or on anything said at it on Polymarket, Kalshi, Manifold or Metaculus."
       },
       "dossier": "data/dossiers/2026-12-11/ru-putin-main-11.md",
-      "signals": "data/dossiers/2026-12-11/ru-putin-main-11.signals.md"
+      "signals": "data/dossiers/2026-12-11/ru-putin-main-11.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:09:05Z",
+         "p_blind": 0.65,
+         "p": 0.64,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     },
     {
@@ -2947,7 +3096,22 @@
        "source": "https://tass.com/world/2217457"
       },
       "dossier": "data/dossiers/2026-12-11/ru-putin-second-11.md",
-      "signals": "data/dossiers/2026-12-11/ru-putin-second-11.signals.md"
+      "signals": "data/dossiers/2026-12-11/ru-putin-second-11.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:09:12Z",
+         "p_blind": 0.14,
+         "p": 0.08,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     }
    ]
@@ -3172,7 +3336,22 @@
        "note": "Nothing matched: only unrelated questions (Champions League, Bayern v Slavia, Berlin mayor) were returned."
       },
       "dossier": "data/dossiers/2026-12-11/cz-prague-approved-11.md",
-      "signals": "data/dossiers/2026-12-11/cz-prague-approved-11.signals.md"
+      "signals": "data/dossiers/2026-12-11/cz-prague-approved-11.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:09:05Z",
+         "p_blind": 0.92,
+         "p": 0.93,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     },
     {
@@ -3488,7 +3667,22 @@
        "note": "Nothing matched: only unrelated questions (Champions League, Bayern v Slavia, Berlin mayor) were returned."
       },
       "dossier": "data/dossiers/2026-12-11/cz-prague-budget-11.md",
-      "signals": "data/dossiers/2026-12-11/cz-prague-budget-11.signals.md"
+      "signals": "data/dossiers/2026-12-11/cz-prague-budget-11.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:09:33Z",
+         "p_blind": 0.42,
+         "p": 0.42,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     },
     {
@@ -3768,7 +3962,22 @@
        "note": "Nothing matched: only unrelated questions (Champions League, Bayern v Slavia, Berlin mayor) were returned."
       },
       "dossier": "data/dossiers/2026-12-11/cz-prague-budget-second-11.md",
-      "signals": "data/dossiers/2026-12-11/cz-prague-budget-second-11.signals.md"
+      "signals": "data/dossiers/2026-12-11/cz-prague-budget-second-11.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:09:51Z",
+         "p_blind": 0.32,
+         "p": 0.32,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     }
    ]
@@ -4092,7 +4301,51 @@
        "decisive": false
       },
       "dossier": "data/dossiers/2026-12-11/ch-snb-forecast-11.md",
-      "signals": "data/dossiers/2026-12-11/ch-snb-forecast-11.signals.md"
+      "signals": "data/dossiers/2026-12-11/ch-snb-forecast-11.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:09:45Z",
+         "p_blind": 0.72,
+         "p": 0.62,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-08T19:18:55Z",
+         "p": 0.48,
+         "searches": 7,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-11/ch-snb-forecast-11.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:20:22Z",
+         "p": 0.62,
+         "searches": 15,
+         "sources": 16,
+         "trace": "data/dossiers/2026-12-11/ch-snb-forecast-11.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-08T19:20:26Z",
+         "p": 0.46,
+         "searches": 14,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-11/ch-snb-forecast-11.research.json"
+        }
+       ]
+      }
      }
     },
     {
@@ -4360,7 +4613,22 @@
        "note": "Polymarket 'no change' 0.8505 and Kalshi 'maintain the current rate' 0.85 match the claim's question and decision; Manifold and Metaculus returned nothing."
       },
       "dossier": "data/dossiers/2026-12-11/ch-snb-rate-11.md",
-      "signals": "data/dossiers/2026-12-11/ch-snb-rate-11.signals.md"
+      "signals": "data/dossiers/2026-12-11/ch-snb-rate-11.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:09:54Z",
+         "p_blind": 0.82,
+         "p": 0.86,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     }
    ]
@@ -4680,7 +4948,51 @@
        "decisive": false
       },
       "dossier": "data/dossiers/2026-12-11/cz-energy-committee-11.md",
-      "signals": "data/dossiers/2026-12-11/cz-energy-committee-11.signals.md"
+      "signals": "data/dossiers/2026-12-11/cz-energy-committee-11.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:09:55Z",
+         "p_blind": 0.62,
+         "p": 0.68,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-08T19:14:53Z",
+         "p": 0.82,
+         "searches": 7,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-11/cz-energy-committee-11.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:14:20Z",
+         "p": 0.86,
+         "searches": 9,
+         "sources": 3,
+         "trace": "data/dossiers/2026-12-11/cz-energy-committee-11.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-08T19:15:47Z",
+         "p": 0.79,
+         "searches": 23,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-11/cz-energy-committee-11.research.json"
+        }
+       ]
+      }
      }
     },
     {
@@ -4974,7 +5286,22 @@
        "note": "Nothing matched: only unrelated Polymarket UEFA EURO 2028 contracts were returned; nothing from Kalshi, Manifold or Metaculus."
       },
       "dossier": "data/dossiers/2026-12-11/cz-energy-second-11.md",
-      "signals": "data/dossiers/2026-12-11/cz-energy-second-11.signals.md"
+      "signals": "data/dossiers/2026-12-11/cz-energy-second-11.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:10:15Z",
+         "p_blind": 0.12,
+         "p": 0.12,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     }
    ]
@@ -5338,7 +5665,22 @@
        "decisive": true
       },
       "dossier": "data/dossiers/2026-12-11/eu-tte-second-11.md",
-      "signals": "data/dossiers/2026-12-11/eu-tte-second-11.signals.md"
+      "signals": "data/dossiers/2026-12-11/eu-tte-second-11.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:10:11Z",
+         "p_blind": 0.86,
+         "p": 0.83,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     }
    ]
@@ -5674,7 +6016,22 @@
        "note": "Nothing matched: only UEFA EURO 2028 winner contracts were returned; no contract on Czech consumer prices on any of the four sources."
       },
       "dossier": "data/dossiers/2026-12-11/cz-cpi-nov-confirmed-11.md",
-      "signals": "data/dossiers/2026-12-11/cz-cpi-nov-confirmed-11.signals.md"
+      "signals": "data/dossiers/2026-12-11/cz-cpi-nov-confirmed-11.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:10:12Z",
+         "p_blind": 0.96,
+         "p": 0.95,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     }
    ]
@@ -5999,7 +6356,22 @@
        "decisive": false
       },
       "dossier": "data/dossiers/2026-12-11/us-fed-capital-vote-11.md",
-      "signals": "data/dossiers/2026-12-11/us-fed-capital-vote-11.signals.md"
+      "signals": "data/dossiers/2026-12-11/us-fed-capital-vote-11.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:10:32Z",
+         "p_blind": 0.76,
+         "p": 0.72,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     },
     {
@@ -6247,7 +6619,51 @@
        "note": "Nothing matched: only unrelated questions (Fed rate hikes, FOMC dissents on rate decisions, Powell leaving the Board, other central banks). No question on the capital-rule vote, its tally or joint issuance on Polymarket, Kalshi, Manifold or Metaculus."
       },
       "dossier": "data/dossiers/2026-12-11/us-fed-capital-second-11.md",
-      "signals": "data/dossiers/2026-12-11/us-fed-capital-second-11.signals.md"
+      "signals": "data/dossiers/2026-12-11/us-fed-capital-second-11.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:10:35Z",
+         "p_blind": 0.78,
+         "p": 0.78,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-08T19:13:35Z",
+         "p": 0.82,
+         "searches": 6,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-11/us-fed-capital-second-11.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:14:21Z",
+         "p": 0.82,
+         "searches": 14,
+         "sources": 18,
+         "trace": "data/dossiers/2026-12-11/us-fed-capital-second-11.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-08T19:13:33Z",
+         "p": 0.74,
+         "searches": 15,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-11/us-fed-capital-second-11.research.json"
+        }
+       ]
+      }
      }
     }
    ]
@@ -6523,7 +6939,22 @@
        "note": "Nothing matched: only unrelated Meta share-price, capex and AI-model questions and unrelated court questions."
       },
       "dossier": "data/dossiers/2026-12-11/eu-cjeu-meta-11.md",
-      "signals": "data/dossiers/2026-12-11/eu-cjeu-meta-11.signals.md"
+      "signals": "data/dossiers/2026-12-11/eu-cjeu-meta-11.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:10:34Z",
+         "p_blind": 0.83,
+         "p": 0.85,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     }
    ]
@@ -6891,7 +7322,51 @@
       },
       "union": "data/dossiers/2026-12-11/de-munichre-target-11.union.md",
       "dossier": "data/dossiers/2026-12-11/de-munichre-target-11.md",
-      "signals": "data/dossiers/2026-12-11/de-munichre-target-11.signals.md"
+      "signals": "data/dossiers/2026-12-11/de-munichre-target-11.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:10:55Z",
+         "p_blind": 0.62,
+         "p": 0.63,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-08T19:17:09Z",
+         "p": 0.78,
+         "searches": 7,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-11/de-munichre-target-11.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:17:24Z",
+         "p": 0.78,
+         "searches": 5,
+         "sources": 9,
+         "trace": "data/dossiers/2026-12-11/de-munichre-target-11.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-08T19:18:16Z",
+         "p": 0.78,
+         "searches": 9,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-11/de-munichre-target-11.research.json"
+        }
+       ]
+      }
      }
     },
     {
@@ -7191,7 +7666,51 @@
        "note": "Nothing matched: only unrelated questions were returned; no market on Munich Re or its 2027 target."
       },
       "dossier": "data/dossiers/2026-12-11/de-munichre-second-11.md",
-      "signals": "data/dossiers/2026-12-11/de-munichre-second-11.signals.md"
+      "signals": "data/dossiers/2026-12-11/de-munichre-second-11.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:10:59Z",
+         "p_blind": 0.45,
+         "p": 0.42,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-08T19:12:26Z",
+         "p": 0.47,
+         "searches": 7,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-11/de-munichre-second-11.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:12:24Z",
+         "p": 0.52,
+         "searches": 10,
+         "sources": 18,
+         "trace": "data/dossiers/2026-12-11/de-munichre-second-11.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-08T19:12:24Z",
+         "p": 0.4,
+         "searches": 17,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-11/de-munichre-second-11.research.json"
+        }
+       ]
+      }
      }
     }
    ]
@@ -7490,7 +8009,22 @@
        "note": "Nothing matched; only unrelated questions were returned."
       },
       "dossier": "data/dossiers/2026-12-11/de-bfh-main-11.md",
-      "signals": "data/dossiers/2026-12-11/de-bfh-main-11.signals.md"
+      "signals": "data/dossiers/2026-12-11/de-bfh-main-11.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-08T19:10:57Z",
+         "p_blind": 0.81,
+         "p": 0.85,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     }
    ]
@@ -7981,5 +8515,36 @@
    "why": "no dated, checkable event",
    "source": "https://www.novinky.cz/"
   }
- ]
+ ],
+ "external_run": {
+  "at": "2026-12-08T19:29:43Z",
+  "providers": [
+   "openai gpt-6.2-sol",
+   "google gemini-4-argon",
+   "xai grok-4.7"
+  ],
+  "binary_claims": 24,
+  "forecasts": 24,
+  "contested": [
+   "de-munichre-second-11",
+   "us-fed-capital-second-11",
+   "cz-energy-committee-11",
+   "cz-modi-second-11",
+   "de-munichre-target-11",
+   "ch-snb-forecast-11"
+  ],
+  "research": 18,
+  "wording_flags": [
+   {
+    "claim": "cz-prague-budget-11",
+    "flagged_by": [
+     "openai",
+     "google",
+     "xai"
+    ],
+    "file": "data/dossiers/2026-12-11/cz-prague-budget-11.wording.json"
+   }
+  ],
+  "failed": []
+ }
 }

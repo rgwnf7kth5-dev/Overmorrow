@@ -1,0 +1,32 @@
+{
+ "claim": "During the \"Results of the Year\" programme on Thursday 10 December 2026 Vladimir Putin names a date for the next round of Russia–US–Ukraine talks or says that a date for it has been agreed.",
+ "runs": [
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-08T19:21:55Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "During the 'Results of the Year with Vladimir Putin' programme held on 10 December 2026 (Moscow time), Vladimir Putin personally names a specific calendar date (day or days of a named month) for the next round of Russia–US–Ukraine talks on Ukraine, or states that the date for that round has been agreed or set.",
+   "decided_by": "The official Kremlin transcript (kremlin.ru) or reports by TASS or Interfax."
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-08T19:21:57Z",
+   "ambiguous": true,
+   "scenario": "If Putin says, 'The next round may take place on 18 December, but no date has been agreed,' one reader could count the specific date because the exclusion for tentative statements applies only when no date is named. Another could read 'names a date for the next round' as requiring Putin to identify the actual date, not merely a candidate.",
+   "yes_requires": "During the 10 December 2026 broadcast of Results of the Year with Vladimir Putin, within the 12:00–23:59 Moscow-time window, Putin himself must name a specific day or days of a named month for the next round of Russia–US–Ukraine delegation talks on Ukraine, or say that the date for that round has been agreed or set.",
+   "decided_by": "The Kremlin transcript on kremlin.ru or reporting by TASS or Interfax must attribute the qualifying statement to Putin during the programme. A date supplied only by someone else does not count. If the"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-08T19:22:41Z",
+   "ambiguous": true,
+   "scenario": "TASS reports that Putin set 15 December for the next Russia–US–Ukraine round, while the Kremlin transcript of the same remarks quotes him only as saying the sides are close to a date and hope to meet in December. One reader treats the TASS report as enough under the or-rule; the other treats the transcript as showing he neither named a calendar date nor said a date had been agreed, so a contradicted flash does not count.",
+   "yes_requires": "During the programme “Results of the Year with Vladimir Putin” held on 10 December 2026 (Moscow time), Putin himself names a calendar day or days of a named month for the next Ukraine talks between delegations of Russia, the United States and Ukraine, or says that the date of that round has been agreed or set, and that statement is in the Kremlin transcript on kremlin.ru or is reported by TASS or ",
+   "decided_by": "Putin’s own words as recorded in the Kremlin transcript (kremlin.ru) or reported by TASS or Interfax"
+  }
+ ]
+}

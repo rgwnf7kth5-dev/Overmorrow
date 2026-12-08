@@ -1,0 +1,32 @@
+{
+ "claim": "On Thursday 10 December 2026 the Prague City Assembly approves the capital's budget for 2027 with the votes of the opposition Pirates.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-08T19:22:21Z",
+   "ambiguous": true,
+   "scenario": "The official record shows only three Pirate members voting in favour, but a national outlet reports that the Pirate club supported the budget in the vote. The criterion makes the record sufficient for NO and the report sufficient for YES, without saying which takes precedence.",
+   "yes_requires": "Between 09:00 and 23:59 Prague time on 10 December 2026, the Prague City Assembly must approve the city's own 2027 budget in a final vote. The official voting record must show at least four of the seven Pirate members voting in favour, or ČTK, ČT24, or another national outlet must report that the Pirate club supported the budget in that vote.",
+   "decided_by": "The Assembly's final vote determines whether the budget passed within the window. Pirate support is determined by the official voting record on praha.eu or qualifying national reporting. Rejection or "
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-08T19:22:24Z",
+   "ambiguous": true,
+   "scenario": "The official voting record on praha.eu shows that only 2 or 3 Pirate members voted in favour (triggering the explicit NO condition 'the record shows three or fewer Pirate votes in favour'), while a national media outlet loosely reports that 'the Pirates supported the budget' because those 2 or 3 votes provided the decisive margin (triggering the YES condition). Because the criterion uses 'either... or' without establishing source hierarchy, one reader would resolve YES based on the media report and another would resolve NO based on the official voting record.",
+   "yes_requires": "Between 09:00 and 23:59 Prague time on 10 December 2026, the Prague City Assembly approves the city's 2027 budget in a final vote, AND either the official voting record shows at least 4 of the 7 Pirate members voted in favour, or a national media outlet (such as ČTK or ČT24) reports that the Pirate club voted for or supported the budget.",
+   "decided_by": "The Prague City Assembly voting record on praha.eu, or reports from ČTK, ČT24, or another national media outlet."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-08T19:23:03Z",
+   "ambiguous": true,
+   "scenario": "The budget passes in a final vote inside the window; praha.eu shows only three Pirate members voting in favour, while ČTK reports that the Pirate club supported the budget. The YES clause (a national outlet reported support) and the NO clause (three or fewer recorded yes votes) are both met, and the criterion gives no precedence between them.",
+   "yes_requires": "Between 09:00 and 23:59 Prague time on Thursday 10 December 2026, the Prague City Assembly adopts the city's own 2027 budget in its final vote, and the Pirates count as voting for it: the praha.eu voting record shows at least four of the seven Pirate members voting in favour, or ČTK, ČT24, or another national outlet reports that the Pirate club voted for or supported that vote.",
+   "decided_by": "The Assembly voting record on praha.eu, or reporting by ČTK, ČT24, or another national outlet."
+  }
+ ]
+}

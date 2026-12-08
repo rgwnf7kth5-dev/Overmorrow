@@ -1,0 +1,32 @@
+{
+ "claim": "The Knesset votes confidence in (approves) the government of Gadi Eisenkot on Thursday 10 December 2026.",
+ "runs": [
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-08T19:20:33Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Between 00:00 and 23:59 Asia/Jerusalem on Thursday 10 December 2026, the Knesset plenum must hold a vote on the establishment of the government presented by Gadi Eisenkot, and more Members of Knesset (MKs) must vote in favour than against.",
+   "decided_by": "Official Knesset records (main.knesset.gov.il, news or plenum votes) and reporting from either the Jerusalem Post or the Times of Israel."
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-08T19:20:40Z",
+   "ambiguous": true,
+   "scenario": "If the vote concludes at 23:59:30 local time, one reader could count it because 'through 23:59' ordinarily includes the entire final minute, while another could exclude it because the explicit event window ends at 23:59:00.",
+   "yes_requires": "On Thursday 10 December 2026, within the stated Asia/Jerusalem window, the Knesset plenum must vote on establishing the government presented by Gadi Eisenkot, with more MKs voting in favour than against. A tie fails.",
+   "decided_by": "The official Knesset record must show the vote and its result, and either The Jerusalem Post or The Times of Israel must report it. Late or unreadable sources leave the claim pending, not NO."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-08T19:22:06Z",
+   "ambiguous": true,
+   "scenario": "The Knesset plenum-votes page records a completed vote that day with more MKs in favour than against, while the Knesset news page and both named newspapers report the vote as rejected, annulled, or not reached before midnight. One reader treats the votes database as decisive and resolves YES; another treats the news page and press reports as decisive and resolves NO, because the criterion requires the result as recorded by the Knesset and reported by those outlets but does not say which source controls if they disagree.",
+   "yes_requires": "Between 00:00 and 23:59 Asia/Jerusalem on Thursday 10 December 2026, the Knesset plenum holds the vote on establishment of the government presented by Gadi Eisenkot, more MKs vote in favour than against, and that approval is recorded by the Knesset (main.knesset.gov.il news / plenum votes) and reported by the Jerusalem Post or the Times of Israel.",
+   "decided_by": "The Knesset record on main.knesset.gov.il (news / plenum votes), together with a report by the Jerusalem Post or the Times of Israel."
+  }
+ ]
+}

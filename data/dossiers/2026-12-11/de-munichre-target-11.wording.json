@@ -1,0 +1,32 @@
+{
+ "claim": "Munich Re announces on Thursday 10 December 2026 a Group net-profit target for 2027 of at least €6.3 billion.",
+ "runs": [
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-08T19:25:22Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Munich Re must publish a media release or ad-hoc announcement on 10 December 2026 (between 00:00 and 23:59 Europe/Berlin) containing a Group IFRS net result target or outlook for the 2027 financial year with a stated figure (including one qualified by 'around' or 'ca.', or the lower end of a stated range) of at least €6.3 billion.",
+   "decided_by": "Official media releases or ad-hoc announcements by Munich Re on munichre.com, or reports of the release by dpa-AFX or Börsen-Zeitung."
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-08T19:25:23Z",
+   "ambiguous": true,
+   "scenario": "Munich Re posts a qualifying release in the window, but dpa-AFX does not carry it. One reader treats 'as also carried by dpa-AFX' as a separate requirement and resolves NO; another treats it as a reference to a corroborating source and resolves YES from the official release alone.",
+   "yes_requires": "On 10 December 2026, within the specified Europe/Berlin window, Munich Re must publish a media release or ad-hoc announcement stating a 2027 Group IFRS net-result target or outlook of at least €6.3 billion. An approximate figure counts at its stated value; for a range, the lower end must be at least €6.3 billion.",
+   "decided_by": "Munich Re’s dated release on munichre.com supplies the figure and publication time. If the site is late or unreadable, resolution stays pending until the release is readable or reporting by dpa-AFX or"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-08T19:26:54Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Between 00:00 and 23:59 Europe/Berlin on 10 December 2026, Munich Re publishes a media release or ad-hoc announcement on munichre.com stating a numerical target or outlook for the Group's IFRS net result for financial year 2027 of €6.3 billion or more; a figure qualified by 'around' or 'ca.' counts as stated, and if a range is given its lower end is the figure that counts.",
+   "decided_by": "The text of that Munich Re release on munichre.com; if the site is late or unreadable, the release text once readable, or dpa-AFX or Börsen-Zeitung reports of the release."
+  }
+ ]
+}

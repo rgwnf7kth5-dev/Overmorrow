@@ -1,0 +1,32 @@
+{
+ "claim": "Vladimir Putin's \"Results of the Year\" programme (combined call-in and press conference) on Thursday 10 December 2026 lasts at least 4 hours 15 minutes.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-08T19:21:49Z",
+   "ambiguous": true,
+   "scenario": "If TASS reports 'about 4 hours 15 minutes' and Interfax reports exactly 4 hours 14 minutes, one reader could count the TASS figure and resolve YES. Another could treat the approximate TASS figure as insufficient to establish that the threshold was met, use Interfax, and resolve NO. The criterion does not say how to handle approximate figures at the cutoff.",
+   "yes_requires": "The programme must take place and be completed within the stated window on 10 December 2026 (12:00–23:59 Moscow time), and the applicable duration must be at least 4 hours 15 minutes.",
+   "decided_by": "Use the duration TASS reports after the programme ends. If TASS gives no figure in hours and minutes, use Interfax's figure; if neither gives one, use the running time of the full video on kremlin.ru."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-08T19:21:50Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The programme 'Results of the Year with Vladimir Putin' must take place and be completed on 10 December 2026 (Moscow time), and its officially reported duration must be at least 4 hours and 15 minutes.",
+   "decided_by": "The duration figure in hours and minutes reported by TASS after the event ends; if TASS does not provide one, the figure reported by Interfax; if neither does, the running time of the full video on kr"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-08T19:23:18Z",
+   "ambiguous": true,
+   "scenario": "After the programme ends, TASS publishes two hours-and-minutes figures, or revises one—for example an early dispatch that it lasted 4 hours 10 minutes and a later one that the broadcast lasted 4 hours 20 minutes, or both \"spoke for 4 hours 10 minutes\" and \"lasted about 4 hours 20 minutes\" in the same coverage. One reader treats a reported length of at least 4 hours 15 minutes as decisive and resolves YES; the other uses the shorter figure, or treats \"about\" as not establishing the threshold, and resolves NO.",
+   "yes_requires": "The programme \"Results of the Year with Vladimir Putin\" is held and completed on 10 December 2026 (Moscow time) during the window 12:00–23:59 Moscow time, and its length is at least 4 hours 15 minutes: the hours-and-minutes figure TASS reports after it ends; if TASS gives no such figure, Interfax's; if neither does, the running time of the full video on kremlin.ru.",
+   "decided_by": "TASS's post-event hours-and-minutes length report, falling back to Interfax and then the full-video running time on kremlin.ru, under the stated resolution rule."
+  }
+ ]
+}

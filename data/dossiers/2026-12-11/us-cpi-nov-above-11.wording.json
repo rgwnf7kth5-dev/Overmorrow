@@ -1,0 +1,32 @@
+{
+ "claim": "The 12-month change in US consumer prices (CPI-U, all items, not seasonally adjusted) for November 2026, as first published by the Bureau of Labor Statistics on 10 December 2026, is 3.7% or higher, i.e. at or above September's 3.7%.",
+ "runs": [
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-08T19:20:39Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Bureau of Labor Statistics must publish the November 2026 Consumer Price Index news release on 10 December 2026 (between 00:00 and 23:59 US Eastern time), and the release must state that the unadjusted 12-month percent change in the CPI-U all items index is 3.7% or higher.",
+   "decided_by": "The Bureau of Labor Statistics (BLS) Consumer Price Index news release for November 2026 (specifically the headline text and Table A at bls.gov)."
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-08T19:20:41Z",
+   "ambiguous": true,
+   "scenario": "If the original release says 3.7% in the summary sentence but lists 3.6% in Table A, one reader could resolve YES using the sentence and another could resolve NO using the table. The criterion names both but does not say which controls if they disagree.",
+   "yes_requires": "The BLS must publish its November 2026 CPI news release within the specified December 10, 2026 Eastern Time window and report a first-published 12-month increase of at least 3.7% for the U.S. all-items CPI-U before seasonal adjustment.",
+   "decided_by": "The original BLS November 2026 CPI news release, specifically its 12-month all-items sentence and Table A. Later revisions do not count."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-08T19:22:13Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The BLS Consumer Price Index news release for November 2026 must be published between 00:00 and 23:59 US Eastern time on Thursday 10 December 2026 and must give the 12-month percent change of the CPI-U all items index before seasonal adjustment as 3.7 percent or more, in the sentence 'Over the last 12 months, the all items index increased … percent before seasonal adjustment' and in Table A.",
+   "decided_by": "The Bureau of Labor Statistics, in that first-published CPI news release (later revisions do not count)."
+  }
+ ]
+}

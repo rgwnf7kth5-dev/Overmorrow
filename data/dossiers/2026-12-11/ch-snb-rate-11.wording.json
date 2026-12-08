@@ -1,0 +1,32 @@
+{
+ "claim": "In its monetary policy assessment of Thursday 10 December 2026 the Swiss National Bank leaves the SNB policy rate unchanged at 0%.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-08T19:22:58Z",
+   "ambiguous": true,
+   "scenario": "If the window closes with the SNB website unreadable and no accessible fallback report, readers cannot tell whether a decision was published in time. One could apply the end-of-window rule and resolve NO, while another could apply the explicit unreadable-source exception and leave the claim pending.",
+   "yes_requires": "The SNB must announce in its 10 December 2026 monetary policy assessment, between 09:30 and 23:59 Zurich time, that it is keeping the SNB policy rate unchanged at 0%. Changes to sight-deposit terms or foreign-exchange intervention wording do not count.",
+   "decided_by": "The SNB's official press release, or a report from Keystone-SDA/AWP or SRF if the SNB website is late or unreadable."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-08T19:23:02Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Swiss National Bank must publish its monetary policy assessment press release on 10 December 2026 between 09:30 and 23:59 CET (Europe/Zurich), stating that the SNB policy rate remains unchanged at 0%.",
+   "decided_by": "The SNB's official press release on snb.ch, or agency reports from Keystone-SDA/AWP or SRF if snb.ch is late or unreadable."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-08T19:25:13Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "A Swiss National Bank press release on the 10 December 2026 monetary policy assessment, published between 09:30 and 23:59 Europe/Zurich, states that the SNB policy rate stays at 0%.",
+   "decided_by": "The SNB press release on snb.ch; if that site is late or unreadable, Keystone-SDA/AWP or SRF reports of the decision. If none of those sources is readable, the claim stays pending rather than resolvin"
+  }
+ ]
+}

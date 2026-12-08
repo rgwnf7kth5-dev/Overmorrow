@@ -1,0 +1,32 @@
+{
+ "claim": "Chancellor Friedrich Merz and the heads of government of the German Länder adopt at least one joint decision (Beschluss) at their meeting in the Federal Chancellery in Berlin on Thursday 10 December 2026.",
+ "runs": [
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-08T19:20:44Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Chancellor and the heads of government of the German Länder must adopt at least one joint decision ('beschlossen', 'Beschluss gefasst', or 'verabschiedet') at their meeting on 10 December 2026, as reported by the specified sources.",
+   "decided_by": "The Federal Government (bundesregierung.de or press conference), the MPK chair state Rhineland-Palatinate, or news reports from dpa, tagesschau.de, or ZDFheute."
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-08T19:20:51Z",
+   "ambiguous": true,
+   "scenario": "The participants adopt a joint decision within the window, but the first eligible report appears on 11 December. One reader treats the reporting cutoff as strict and leaves the claim pending; another reads the late-source clause as allowing the claim to resolve YES once the delayed report confirms timely adoption.",
+   "yes_requires": "Between 08:00 and 23:59 Europe/Berlin on 10 December 2026, Chancellor Friedrich Merz and the Länder heads of government must meet at the Federal Chancellery in Berlin and formally adopt at least one joint decision on any subject. A decision counts even if Saxony-Anhalt votes against it or does not vote, or if a protocol declaration is recorded. A Länder-only decision, a press conference by itself,",
+   "decided_by": "A Federal Government page or press conference on the 10 December meeting, the MPK chair state Rhineland-Palatinate, dpa, tagesschau.de, or ZDFheute."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-08T19:21:49Z",
+   "ambiguous": true,
+   "scenario": "A listed outlet says the Chancellor and Minister-Presidents 'einigten sich' or presented a joint paper during the Berlin talks, without 'beschlossen', 'Beschluss gefasst', or 'verabschiedet', and without separating that outcome from a Beschluss of the preceding Länder-only MPK. One reader treats the Einigung as the required adopted joint decision; the other treats it as a statement of intent or a Länder-only decision.",
+   "yes_requires": "By 23:59 Europe/Berlin on 10 December 2026, a listed source reports that Chancellor Merz and the Länder heads of government adopted (beschlossen, Beschluss gefasst, or verabschiedet) at least one joint decision at their meeting that day; a decision without or against Saxony-Anhalt, or with a protocol declaration, counts. A Länder-only decision at the preceding MPK, a press conference, a statement ",
+   "decided_by": "Reporting by the Federal Government (bundesregierung.de page or press conference on that meeting), the MPK chair state Rhineland-Palatinate, or dpa, tagesschau.de, or ZDFheute. Late or unreadable sour"
+  }
+ ]
+}

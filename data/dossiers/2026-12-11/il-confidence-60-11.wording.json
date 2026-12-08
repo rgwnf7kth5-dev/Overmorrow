@@ -1,0 +1,32 @@
+{
+ "claim": "The Knesset approves Gadi Eisenkot's government on Thursday 10 December 2026 with at least 60 votes in favour.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-08T19:20:31Z",
+   "ambiguous": true,
+   "scenario": "If the government is approved with 60 votes in favour at 23:59:30 local time, one reader could count it because the criterion says 'through 23:59', while another could resolve NO because the exact event window ends at 23:59:00.",
+   "yes_requires": "On 10 December 2026 within the stated Asia/Jerusalem window, the Knesset plenum must vote to establish the government presented by Gadi Eisenkot. The announced tally must show at least 60 votes in favour and more votes in favour than against.",
+   "decided_by": "The official Knesset record at main.knesset.gov.il, with the result also reported by either the Jerusalem Post or the Times of Israel. If the required sources are merely late or unreadable, the claim "
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-08T19:20:33Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Between 00:00 and 23:59 Asia/Jerusalem on 10 December 2026, the Knesset plenum must vote on and approve the establishment of the government presented by Gadi Eisenkot with an announced count of 60 or more votes in favour (and more in favour than against).",
+   "decided_by": "Official Knesset records (main.knesset.gov.il) combined with reporting by the Jerusalem Post or the Times of Israel."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-08T19:21:02Z",
+   "ambiguous": true,
+   "scenario": "The Knesset site records a 61–58 approval of the government presented by Eisenkot, the Times of Israel reports 59 votes in favour, and the Jerusalem Post says only that the government was approved without a count. One reader treats the Knesset tally as decisive and any press report of the vote as enough; the other requires a press report of at least 60 yes votes and therefore does not resolve YES, or treats the Times of Israel figure as NO.",
+   "yes_requires": "Between 00:00 and 23:59 Asia/Jerusalem on Thursday 10 December 2026, the Knesset plenum votes on establishing the government presented by Gadi Eisenkot, the government is approved with more votes in favour than against, and the announced number of votes in favour is at least 60, as recorded on main.knesset.gov.il and reported by the Jerusalem Post or the Times of Israel.",
+   "decided_by": "The Knesset record at main.knesset.gov.il, together with a report by the Jerusalem Post or the Times of Israel."
+  }
+ ]
+}

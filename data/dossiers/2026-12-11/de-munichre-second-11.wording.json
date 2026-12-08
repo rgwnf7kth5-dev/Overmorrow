@@ -1,0 +1,32 @@
+{
+ "claim": "Munich Re announces on Thursday 10 December 2026 a Group net-profit target for 2027 above €6.3 billion (that is, €6.4 billion or more).",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-08T19:25:38Z",
+   "ambiguous": true,
+   "scenario": "If Munich Re posts a qualifying release on time and Börsen-Zeitung reports it, but dpa-AFX does not carry it, one reader could treat 'as also carried by dpa-AFX' as a requirement and resolve NO. Another could read it as identifying a corroborating source and resolve YES based on the official release.",
+   "yes_requires": "Munich Re publishes a media release or ad-hoc announcement on munichre.com within the specified 10 December 2026 Europe/Berlin window stating a 2027 Group IFRS net-result target or outlook of €6.4 billion or more. An 'around' or 'ca.' figure counts as stated; for a range, the lower endpoint must meet the threshold.",
+   "decided_by": "Munich Re’s release text and publication time. If the site is late or unreadable, the claim stays pending until the release text is readable or a dpa-AFX or Börsen-Zeitung report establishes what was "
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-08T19:25:45Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Munich Re must publish a media release or ad-hoc announcement between 00:00 and 23:59 Europe/Berlin on 10 December 2026 stating a 2027 Group IFRS net result target or outlook that is above €6.3 billion (€6.4 billion or more at one-decimal rounding, using the lower bound if a range is given).",
+   "decided_by": "Official media release or ad-hoc announcement on munichre.com, or reports of the release by dpa-AFX or Börsen-Zeitung."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-08T19:28:55Z",
+   "ambiguous": true,
+   "scenario": "dpa-AFX carries inside the 10 December Berlin window a Munich Re release stating a 2027 Group IFRS net-result target of €6.5bn, but munichre.com posts it only after 23:59 (still dated 10 December). One reader treats the in-window wire report and the 'site merely late' clause as YES; the other treats website publication outside the window as the event not occurring in-window, hence NO.",
+   "yes_requires": "Between 00:00 and 23:59 Europe/Berlin on 10 December 2026, Munich Re publishes a media release or ad-hoc announcement on munichre.com stating a target or outlook for the Group's IFRS net result for financial year 2027 of €6.4bn or more at the company's one-decimal rounding ('around'/'ca.' counts as that figure; a range counts by its lower end).",
+   "decided_by": "The text of that Munich Re release on munichre.com, or, if the site is late or unreadable, dpa-AFX or Börsen-Zeitung reports of the same release."
+  }
+ ]
+}
