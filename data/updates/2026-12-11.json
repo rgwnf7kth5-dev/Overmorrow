@@ -1,0 +1,675 @@
+{
+  "edition": "2026-12-11",
+  "frozen_at": "2026-12-09T12:40:00+01:00",
+  "summary": "Afternoon: the chance of at least 60 votes for Eisenkot's government is cut and the forecast for the length of Putin's year-end programme raised; three corrections.",
+  "summary_cs": "Odpoledne: nižší šance, že Eisenkotova vláda získá aspoň 60 hlasů, vyšší odhad délky Putinova výročního pořadu; tři opravy.",
+  "revisions": [
+    {
+      "claim": "il-confidence-60-11",
+      "probability": 0.38,
+      "kind": "forecast",
+      "reason": "Ynet reported on Wednesday that four votes were still uncertain a day before the swearing-in (Yashar's Elyasaf Peretz undecided, Naftali Bennett expected to abstain, two United Torah Judaism members leaning towards the opposition), and Jewish Insider's count of 61-62 yes votes rests on every member of the bloc, UTJ and Ra'am voting yes, with the Joint List now expected to abstain; the main claim stays at 83% (forecasters' chance of at least 60 if approved: 0.50, 0.48, 0.40, 0.45; outsider 0.35 unconditional).",
+      "reason_cs": "Ynet ve středu napsal, že den před složením slibu jsou stále nejisté čtyři hlasy (Elyasaf Peretz z Jašaru je nerozhodnutý, Naftali Bennett se má zdržet, dva poslanci Sjednoceného judaismu Tóry se kloní k opozici), a součet 61–62 hlasů pro podle Jewish Insider předpokládá, že pro budou všichni poslanci bloku, Sjednoceného judaismu Tóry i Ra'am, zatímco Společná kandidátka se má podle posledních zpráv zdržet; hlavní odhad zůstává 83 % (šance na aspoň 60 hlasů při schválení podle prognostiků: 0,50, 0,48, 0,40, 0,45; outsider 0,35 bez podmínky).",
+      "sources": [
+        {
+          "title": "Ynet: Eisenkot faces four uncertain votes a day before his government's swearing-in (9 Dec, 11:06 UTC)",
+          "url": "https://www.ynetnews.com/article/h10annixxe"
+        },
+        {
+          "title": "Jewish Insider: Eisenkot close to forming coalition without relying on Joint List votes (9 Dec, 11:00 UTC)",
+          "url": "https://jewishinsider.com/2026/12/gadi-eisenkot-yashar-israeli-government-united-torah-judaism-joint-list/"
+        }
+      ]
+    },
+    {
+      "claim": "ru-putin-main-11",
+      "probability": 0.7,
+      "kind": "forecast",
+      "reason": "A fact-check after publication found that Putin's call-in show and press conference were first combined in December 2020, a programme of about four and a half hours, so three of the four combined editions ran past 4 hours 15 minutes, not two of three as the morning edition said (forecasters 0.62, 0.58, 0.58, 0.64, 0.62).",
+      "reason_cs": "Ověření po vydání ukázalo, že Putinova přímá linka a tisková konference byly poprvé spojeny už v prosinci 2020 do pořadu o délce asi čtyř a půl hodiny, takže 4 hodiny 15 minut přesáhly tři ze čtyř spojených ročníků, ne dva ze tří, jak uvedlo ranní vydání (odhady prognostiků 0,62, 0,58, 0,58, 0,64, 0,62).",
+      "sources": [
+        {
+          "title": "Kremlin: Vladimir Putin's annual news conference, 17 December 2020",
+          "url": "http://en.kremlin.ru/events/president/news/64671"
+        },
+        {
+          "title": "Interfax: Putin's 2020 news conference lasted about four and a half hours",
+          "url": "https://www.interfax.ru/russia/741803"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "claim": "il-confidence-won-11",
+      "at": "2026-12-09T12:36:00+01:00",
+      "agents": [
+        {
+          "role": "base-rate",
+          "model": "claude-opus-5-5",
+          "at_blind": "2026-12-09T12:21:00+01:00",
+          "inputs_blind": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data"
+          ],
+          "p_blind": 0.82,
+          "reason_blind": "Own slip class other-scheduled 0.924 and near-certain passage of investiture votes brought to the floor; date now set by the Speaker for Thursday 14:00, UTJ deal still unsigned before the 24-hour filing deadline.",
+          "at": "2026-12-09T12:31:00+01:00",
+          "inputs": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data",
+            "signals",
+            "union-of-facts"
+          ],
+          "p": 0.8,
+          "p_held": 0.85,
+          "p_if_held": 0.94,
+          "reason": "The Speaker's notice mostly confirms a Thursday plan the morning already priced; the filing deadline passed with no report of a UTJ filing and the Arrangements Committee must still approve; if held, 47 + 8 Ra'am + most of UTJ against about 48 passes.",
+          "rounds": [
+            {
+              "p": 0.84,
+              "at": "2026-12-09T12:21:00+01:00",
+              "reason": "Speaker's formal notice for Thursday 14:00 and Tibi's pledge of Joint List votes remove most of the date doubt."
+            },
+            {
+              "p": 0.81,
+              "at": "2026-12-09T12:26:00+01:00",
+              "reason": "Union of facts: no report of the UTJ filing, four uncertain votes (Ynet); Monday fallback makes postponing cheap."
+            }
+          ],
+          "searches": 2
+        },
+        {
+          "role": "evidence",
+          "model": "claude-opus-5-5",
+          "at_blind": "2026-12-09T12:21:00+01:00",
+          "inputs_blind": [
+            "own-research",
+            "dossier",
+            "overnight-facts",
+            "reference-data"
+          ],
+          "p_blind": 0.8,
+          "reason_blind": "Speaker Kahana set Thursday 14:00 pending routine Arrangements Committee approval; Eisenkot has said he will swear in a government with or without UTJ.",
+          "at": "2026-12-09T12:31:00+01:00",
+          "inputs": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data",
+            "signals",
+            "union-of-facts"
+          ],
+          "p": 0.78,
+          "p_held": 0.83,
+          "p_if_held": 0.94,
+          "reason": "Speaker's notice largely priced in the morning; no report of a UTJ filing after the 13:30 Israel deadline; if held, 47+7+8 against 48-50 makes approval about 0.94.",
+          "rounds": [
+            {
+              "p": 0.81,
+              "at": "2026-12-09T12:22:00+01:00",
+              "reason": "Ynet 11:06 UTC counts four uncertain votes; no confirmation of the UTJ filing; Tibi's pledge makes losing a held vote unlikely."
+            },
+            {
+              "p": 0.8,
+              "at": "2026-12-09T12:26:00+01:00",
+              "reason": "Joint List now expected to abstain; without UTJ the vote would more likely be postponed than lost."
+            }
+          ],
+          "searches": 6
+        },
+        {
+          "role": "adversarial",
+          "model": "claude-fable-5-2",
+          "at_blind": "2026-12-09T12:22:00+01:00",
+          "inputs_blind": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data"
+          ],
+          "p_blind": 0.57,
+          "reason_blind": "UTJ deal unsigned and filing unconfirmed near the deadline; four uncertain votes; legal deadline Monday makes a slip cheap.",
+          "at": "2026-12-09T12:31:00+01:00",
+          "inputs": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data",
+            "signals",
+            "union-of-facts"
+          ],
+          "p": 0.7,
+          "p_held": 0.75,
+          "p_if_held": 0.94,
+          "reason": "Jewish Insider count of 61-62 yes against 47-48 no removes a tie scenario; the remaining doubt is the day: no report of the UTJ filing or the committee's approval, and the Speaker's notice confirms a plan the morning already priced.",
+          "rounds": [
+            {
+              "p": 0.61,
+              "at": "2026-12-09T12:22:00+01:00",
+              "reason": "Four uncertain votes from a ceiling of 61 make a tie possible and give a motive to postpone."
+            },
+            {
+              "p": 0.71,
+              "at": "2026-12-09T12:26:00+01:00",
+              "reason": "Count 61-62 against 47-48 removes the tie; doubt is almost all about the day."
+            }
+          ],
+          "searches": 4
+        },
+        {
+          "role": "anchor",
+          "model": "claude-opus-5-5",
+          "at": "2026-12-09T12:31:00+01:00",
+          "inputs": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data",
+            "signals",
+            "union-of-facts"
+          ],
+          "p": 0.74,
+          "p_held": 0.79,
+          "p_if_held": 0.94,
+          "reason": "Anchored on the morning 0.83: the Speaker's notice partly confirms what was priced; the filing deadline passed with no report of a signed UTJ deal and the committee must still approve; approval if held 0.94. No current market price found.",
+          "rounds": [
+            {
+              "p": 0.86,
+              "at": "2026-12-09T12:21:00+01:00",
+              "reason": "Speaker's formal date removes most of the morning's doubt about the day."
+            },
+            {
+              "p": 0.76,
+              "at": "2026-12-09T12:26:00+01:00",
+              "reason": "UTJ deal unsigned five minutes before the deadline; UTJ threatened to vote against a government brought before a signed deal."
+            }
+          ],
+          "searches": 1
+        },
+        {
+          "role": "outsider",
+          "model": "claude-sonnet-5-5",
+          "at_blind": "2026-12-09T12:21:00+01:00",
+          "inputs_blind": [
+            "overnight-facts",
+            "own-research"
+          ],
+          "p_blind": 0.84,
+          "reason_blind": "Session fixed for Thursday 14:00; only a simple majority of votes cast needed; bloc plus Arab parties likely enough.",
+          "at": "2026-12-09T12:31:00+01:00",
+          "inputs": [
+            "overnight-facts",
+            "own-research",
+            "signals",
+            "union-of-facts"
+          ],
+          "p": 0.82,
+          "reason": "Fixed date and simple majority keep it likely; pending committee approval, unsigned UTJ deal and a possible gap in Tropper's seat trim it.",
+          "rounds": [
+            {
+              "p": 0.85,
+              "at": "2026-12-09T12:21:00+01:00",
+              "reason": "In line with the morning figure; Joint List pledge and fixed date support a slight raise."
+            },
+            {
+              "p": 0.85,
+              "at": "2026-12-09T12:26:00+01:00",
+              "reason": "Joint List abstention does not hurt passage; main risks one-vote margin and a slip."
+            }
+          ],
+          "searches": 1
+        }
+      ],
+      "combined": 0.7707,
+      "combination": {
+        "method": "calibrated",
+        "weights": {
+          "base-rate": 1,
+          "evidence": 1,
+          "adversarial": 1,
+          "anchor": 1,
+          "outsider": 1
+        },
+        "platt": {
+          "a": 0.2342,
+          "b": 1.3417
+        },
+        "version": "2026-12-09"
+      },
+      "calibrated": 0.8654,
+      "spread": 0.12,
+      "morning": 0.83,
+      "market": null,
+      "market_note": "No current price found; the morning Polymarket reading (0.79 for a new prime minister by 10 December, 04:13 UTC) was not reused.",
+      "research": {
+        "at": "2026-12-09T12:24:00+01:00",
+        "question": "Was the UTJ agreement signed and the government filed by the Wednesday 13:30 Israel deadline, and what is the vote count?",
+        "finding": "No report of a signed or filed UTJ agreement by about 11:30 UTC; Jewish Insider (11:00 UTC) counts 61-62 yes against 47-48 no with Ra'am voting yes and the Joint List expected to abstain; Ynet (11:06 UTC) names four uncertain votes.",
+        "sources": [
+          "https://www.jpost.com/israel-news/article-917592",
+          "https://jewishinsider.com/2026/12/gadi-eisenkot-yashar-israeli-government-united-torah-judaism-joint-list/",
+          "https://www.ynetnews.com/article/h10annixxe"
+        ]
+      },
+      "disagreement": {
+        "cause": "inputs",
+        "note": "Round 1 differed on the Joint List (Tibi's pledge against Kan's abstention report) and on the Ynet count; all five got the union of facts (round 2), then the red team's facts (round 3). Spread 0.25 in round 1, 0.12 at the end."
+      },
+      "red_team": {
+        "for_morning": "The Speaker's notice partly confirms a Thursday plan the morning already priced (Ynet, Polymarket 0.79); it is conditional on a UTJ filing whose deadline passed without a report and on the Arrangements Committee; new negatives (four uncertain votes, UTJ threat) arrived after the freeze.",
+        "further": "A Speaker does not schedule an investiture without a count; 61-62 yes against 47-48 no; if the filing went through, 0.90+ is justified.",
+        "verdict": "The case for the morning figure was stronger in round 2 and rested on facts the forecasters had not weighed; after round 3 the recomputation is 0.87, below the threshold, and the morning 83% stands. The new fact moves p_held.",
+        "model": "claude-opus-5-5",
+        "at": "2026-12-09T12:29:00+01:00"
+      },
+      "decomposition": {
+        "morning": {
+          "p_held": 0.883,
+          "p_if_held": 0.94
+        },
+        "afternoon": {
+          "p_held": 0.92,
+          "p_if_held": 0.94
+        }
+      },
+      "decomposition_note": "Geometric mean of the base-rate and adversarial p_held is 0.80; raised to 0.92 so that p_held x p_if_held matches the calibrated 0.87, as in the morning.",
+      "note": "Below the display threshold (0.83 to 0.87: 4 points, 0.31 in log-odds); the morning figure stands for readers."
+    },
+    {
+      "claim": "il-confidence-60-11",
+      "at": "2026-12-09T12:36:00+01:00",
+      "agents": [
+        {
+          "role": "base-rate",
+          "model": "claude-opus-5-5",
+          "at": "2026-12-09T12:31:00+01:00",
+          "inputs": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data",
+            "signals",
+            "union-of-facts"
+          ],
+          "p_if": 0.5,
+          "p_if_not": 0,
+          "p": 0.43,
+          "reason": "The 61-62 yes count never relied on the Joint List; four uncertain votes and Tropper's replacement possibly not seated leave a coin flip near the 2021 count of 60.",
+          "rounds": [
+            {
+              "p": 0.6,
+              "at": "2026-12-09T12:21:00+01:00",
+              "reason": "p_if 0.60: Tibi pledged Joint List votes."
+            },
+            {
+              "p": 0.5,
+              "at": "2026-12-09T12:26:00+01:00",
+              "reason": "p_if 0.50: Joint List now expected to abstain."
+            }
+          ],
+          "searches": 2
+        },
+        {
+          "role": "evidence",
+          "model": "claude-opus-5-5",
+          "at": "2026-12-09T12:31:00+01:00",
+          "inputs": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data",
+            "signals",
+            "union-of-facts"
+          ],
+          "p_if": 0.48,
+          "p_if_not": 0,
+          "p": 0.37,
+          "reason": "A maximum of 62 yes, Peretz and two wavering UTJ MKs, and Tropper's seat possibly vacant leave barely any margin.",
+          "rounds": [
+            {
+              "p": 0.6,
+              "at": "2026-12-09T12:22:00+01:00",
+              "reason": "p_if 0.60 on Tibi's pledge."
+            },
+            {
+              "p": 0.45,
+              "at": "2026-12-09T12:26:00+01:00",
+              "reason": "p_if 0.45 with the Joint List abstaining."
+            }
+          ],
+          "searches": 6
+        },
+        {
+          "role": "adversarial",
+          "model": "claude-fable-5-2",
+          "at": "2026-12-09T12:31:00+01:00",
+          "inputs": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data",
+            "signals",
+            "union-of-facts"
+          ],
+          "p_if": 0.4,
+          "p_if_not": 0,
+          "p": 0.28,
+          "reason": "Ceiling 61-62 with four flagged waverers; Tropper's replacement may not be seated.",
+          "rounds": [
+            {
+              "p": 0.38,
+              "at": "2026-12-09T12:22:00+01:00",
+              "reason": "p_if 0.38: ceiling 61 with four uncertain votes."
+            },
+            {
+              "p": 0.4,
+              "at": "2026-12-09T12:26:00+01:00",
+              "reason": "p_if 0.40."
+            }
+          ],
+          "searches": 4
+        },
+        {
+          "role": "anchor",
+          "model": "claude-opus-5-5",
+          "at": "2026-12-09T12:31:00+01:00",
+          "inputs": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data",
+            "signals",
+            "union-of-facts"
+          ],
+          "p_if": 0.45,
+          "p_if_not": 0,
+          "p": 0.33,
+          "reason": "Four uncertain votes cut into a 61-62 ceiling; the morning p_if was 0.54.",
+          "rounds": [
+            {
+              "p": 0.66,
+              "at": "2026-12-09T12:21:00+01:00",
+              "reason": "p_if 0.66 with Joint List votes."
+            },
+            {
+              "p": 0.45,
+              "at": "2026-12-09T12:26:00+01:00",
+              "reason": "p_if 0.45."
+            }
+          ],
+          "searches": 1
+        },
+        {
+          "role": "outsider",
+          "model": "claude-sonnet-5-5",
+          "at": "2026-12-09T12:31:00+01:00",
+          "inputs": [
+            "overnight-facts",
+            "own-research",
+            "signals",
+            "union-of-facts"
+          ],
+          "p": 0.35,
+          "reason": "Path to 60 is 47+7+8=62 and fails if UTJ does not sign, Tropper's seat is empty or Peretz and two UTJ MKs vote no.",
+          "rounds": [
+            {
+              "p": 0.58,
+              "at": "2026-12-09T12:21:00+01:00",
+              "reason": "Joint List yes votes would give 66."
+            },
+            {
+              "p": 0.4,
+              "at": "2026-12-09T12:26:00+01:00",
+              "reason": "Joint List abstaining."
+            }
+          ],
+          "searches": 1
+        }
+      ],
+      "combined": 0.3504,
+      "combination": {
+        "method": "calibrated",
+        "weights": {
+          "base-rate": 1,
+          "evidence": 1,
+          "adversarial": 1,
+          "anchor": 1,
+          "outsider": 1
+        },
+        "platt": {
+          "a": 0.2342,
+          "b": 1.3417
+        },
+        "version": "2026-12-09"
+      },
+      "calibrated": null,
+      "spread": 0.15,
+      "morning": 0.45,
+      "market": null,
+      "depends": {
+        "on": "il-confidence-won-11",
+        "p_if": 0.4572,
+        "p_if_not": 0
+      },
+      "published_rule": "main 0.83 (displayed, unchanged) x p_if 0.4572 = 0.3795; rounded 0.38",
+      "red_team": {
+        "for_morning": "The Joint List was never on the morning path to 60, so its abstention changes nothing; Jewish Insider expects the UTJ deal to be signed.",
+        "further": "Four uncertain votes go straight to the yes count; from 62, losing three leaves 59; Tropper's seat may be vacant; the 2021 precedent was 60-59. About 0.35-0.37.",
+        "verdict": "The case that the revision does not go far enough is stronger; base the reason on the Ynet count rather than the Joint List. The new facts move p_if_held (the outcome), not timing.",
+        "model": "claude-opus-5-5",
+        "at": "2026-12-09T12:29:00+01:00"
+      },
+      "decomposition": {
+        "morning": {
+          "p_main": 0.83,
+          "p_if": 0.5389
+        },
+        "afternoon": {
+          "p_main": 0.83,
+          "p_if": 0.4572
+        }
+      }
+    },
+    {
+      "claim": "ru-putin-main-11",
+      "at": "2026-12-09T12:36:00+01:00",
+      "agents": [
+        {
+          "role": "base-rate",
+          "model": "claude-opus-5-5",
+          "at_blind": "2026-12-09T12:30:00+01:00",
+          "inputs_blind": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data"
+          ],
+          "p_blind": 0.6,
+          "reason_blind": "Combined editions now 3 of 4 at 4 h 15 min or more (2020 about 4.5 h per Interfax); blended with December (4 of 6) and long-run (7 of 15) classes, about 0.62 if held.",
+          "at": "2026-12-09T12:31:00+01:00",
+          "inputs": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data",
+            "signals"
+          ],
+          "p": 0.62,
+          "p_held": 0.96,
+          "p_if_held": 0.645,
+          "reason": "2020 was already in the December class; only the combined subset changes from 2 of 3 to 3 of 4.",
+          "searches": 2
+        },
+        {
+          "role": "evidence",
+          "model": "claude-opus-5-5",
+          "at_blind": "2026-12-09T12:30:00+01:00",
+          "inputs_blind": [
+            "own-research",
+            "dossier",
+            "overnight-facts",
+            "reference-data"
+          ],
+          "p_blind": 0.62,
+          "reason_blind": "Combined editions 3 of 4 at 4 h 15 min; no new statement on length or format since the morning.",
+          "at": "2026-12-09T12:34:00+01:00",
+          "inputs": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data",
+            "signals"
+          ],
+          "p": 0.58,
+          "reason": "2020 was already counted in the wider classes and was a remote Covid hybrid, so the correction adds little independent information.",
+          "rounds": [
+            {
+              "p": 0.62,
+              "at": "2026-12-09T12:31:00+01:00",
+              "reason": "Correction from 2 of 3 to 3 of 4 lifts the base rate."
+            }
+          ],
+          "searches": 2
+        },
+        {
+          "role": "adversarial",
+          "model": "claude-fable-5-2",
+          "at_blind": "2026-12-09T12:30:00+01:00",
+          "inputs_blind": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data"
+          ],
+          "p_blind": 0.55,
+          "reason_blind": "2020 was a Covid hybrid by video link; the in-person combined format is still 2 of 3, and the passes cleared the bar by 12 minutes.",
+          "at": "2026-12-09T12:31:00+01:00",
+          "inputs": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data",
+            "signals"
+          ],
+          "p": 0.58,
+          "p_held": 0.96,
+          "p_if_held": 0.6,
+          "reason": "The class change barely matters; two consecutive 4:27 runs suggest a settled format but the margin is thin.",
+          "searches": 0
+        },
+        {
+          "role": "anchor",
+          "model": "claude-opus-5-5",
+          "at": "2026-12-09T12:31:00+01:00",
+          "inputs": [
+            "dossier",
+            "overnight-facts",
+            "own-research",
+            "reference-data",
+            "signals"
+          ],
+          "p": 0.64,
+          "reason": "From the published 0.62: the combined class moves from 2 of 3 to 3 of 4; small shift because 2020 was already in the December class. No market on length.",
+          "searches": 0
+        },
+        {
+          "role": "outsider",
+          "model": "claude-sonnet-5-5",
+          "at_blind": "2026-12-09T12:30:00+01:00",
+          "inputs_blind": [
+            "overnight-facts",
+            "own-research"
+          ],
+          "p_blind": 0.45,
+          "reason_blind": "Combined runs near 4 h; a 4 h 15 min bar sits at the upper end of the range.",
+          "at": "2026-12-09T12:34:00+01:00",
+          "inputs": [
+            "overnight-facts",
+            "own-research",
+            "signals"
+          ],
+          "p": 0.62,
+          "reason": "Combined editions 3 of 4 at 4 h 15 min or more (2020 ~4:30, 2024 and 2025 4:27) and December events 4 of 6 outweigh my memory of a short 2025; 2023 shows a miss is possible.",
+          "rounds": [
+            {
+              "p": 0.5,
+              "at": "2026-12-09T12:31:00+01:00",
+              "reason": "Recent runs near 4 h; the format fact says nothing about length."
+            }
+          ],
+          "searches": 2
+        }
+      ],
+      "combined": 0.6083,
+      "combination": {
+        "method": "calibrated",
+        "weights": {
+          "base-rate": 1,
+          "evidence": 1,
+          "adversarial": 1,
+          "anchor": 1,
+          "outsider": 1
+        },
+        "platt": {
+          "a": 0.2342,
+          "b": 1.3417
+        },
+        "version": "2026-12-09"
+      },
+      "calibrated": 0.6952,
+      "spread": 0.06,
+      "morning": 0.62,
+      "market": null,
+      "red_team": {
+        "for_morning": "The fact reclassifies an edition already counted in the 7-of-15 and 4-of-6 classes; 2020 was a remote Covid hybrid; the Platt step stretches a small raw move; a proportionate update is 1-3 points.",
+        "further": "The combined format is the most relevant class: 3 of 4 cleared 4:15, the last two ran 4:27, and an unverified 4 h 40 min slot points up; 0.70-0.72 is defensible.",
+        "verdict": "Case for the morning stronger in round 1 and named double counting and the hybrid format as unweighed; the evidence and outsider forecasters reran with them (round 2). The fact moves p_if_held.",
+        "model": "claude-opus-5-5",
+        "at": "2026-12-09T12:33:00+01:00"
+      },
+      "decomposition": {
+        "morning": {
+          "p_held": 0.96,
+          "p_if_held": 0.6458
+        },
+        "afternoon": {
+          "p_held": 0.96,
+          "p_if_held": 0.7292
+        }
+      }
+    }
+  ],
+  "added": [],
+  "factcheck": {
+    "flags": 8,
+    "checked": 8,
+    "wrong": 3,
+    "right": 4,
+    "open": 1,
+    "notes": [
+      "ru-putin-yearend: first combined edition was December 2020, not 2023: corrected; a premise of ru-putin-main-11, re-forecast",
+      "eu-energy-council: Commission adopted its energy-security package on 2 December, before the debate: corrected",
+      "de-munich-re-outlook: attacks confirmed on unnamed group entities; ERGO and MEAG affected by the shutdown: corrected",
+      "il-knesset-confidence (3 flags): seven-day clock and Tropper's Tuesday resignation right; timing of Rabbi Lando's instruction open",
+      "us-fed-capital-rules: 6.0% refers to tier 1 capital requirements, matches Barr's statement in substance: right",
+      "eu-energy-council (excise): supported by the OEIL summary: right"
+    ]
+  },
+  "meta": {
+    "unreachable": [
+      "timesofisrael.com (HTTP 403)",
+      "israel.com (HTTP 429)",
+      "archynewsy.com (HTTP 403)",
+      "docs.rferl.org (HTTP 404)",
+      "commission.europa.eu (HTTP 429)",
+      "marketscreener.com (empty page)"
+    ],
+    "findings": "work/2026-12-11/afternoon.md",
+    "no_new_facts": "No material fact after the morning freeze found for the other stories (Modi visit, Prague budget, energy committee, Fed capital rule, Munich Re and others); no new story added."
+  }
+}
