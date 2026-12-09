@@ -1,0 +1,32 @@
+{
+ "claim": "The funding bill that the US Congress clears by 23:59 Eastern time on Friday 11 December 2026 contains the National Defense Authorization Act for fiscal year 2027.",
+ "runs": [
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-09T19:57:31Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Between 23:00 ET on 9 December 2026 and 23:59 ET on 11 December 2026, both the US House of Representatives and the US Senate must pass the exact same text of a bill that extends federal appropriations beyond 11 December 2026, and that same bill text must include the FY2027 National Defense Authorization Act (as a designated division, title, or the conferenced NDAA text).",
+   "decided_by": "Bill text and summary on congress.gov, roll call votes on senate.gov and clerk.house.gov, or reports by CBS News, NBC News, AP, Reuters, or Roll Call."
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-09T19:57:31Z",
+   "ambiguous": true,
+   "scenario": "If the funding measure has no formally designated NDAA division or title but reproduces the conference agreement with a few substantive provisions omitted, one reader could count it as the conferenced NDAA text and another could require the full text. The criterion does not specify how much alteration or omission is allowed.",
+   "yes_requires": "From 23:00 ET on December 9 through 23:59 ET on December 11, 2026, both chambers must pass identical text of a measure extending federal appropriations beyond December 11. That same text must include the FY2027 NDAA as a designated division or title, or include the conferenced NDAA text. A separately passed NDAA does not count.",
+   "decided_by": "Congress.gov bill text and summaries establish what the measure contains; Senate.gov and Clerk.House.gov roll calls establish passage. Reports by CBS News, NBC News, AP, Reuters, or Roll Call may also"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-09T20:00:25Z",
+   "ambiguous": true,
+   "scenario": "The Senate holds open the final vote on the House funding text, which contains a division designated as the FY2027 NDAA, from 23:40 ET on 11 December until 00:17 ET on 12 December. The clerk’s roll call is dated 12 December, while AP and Roll Call report that the bill passed before 23:59 ET. The criterion gives the roll call and those outlets equal authority and does not say whether the official close time or contemporaneous reports control, so one careful reader resolves NO and another YES.",
+   "yes_requires": "Between 23:00 ET on 9 December 2026 and 23:59 ET on 11 December 2026, both chambers pass the same text of one measure that extends federal appropriations beyond 11 December 2026, and that text includes the FY2027 NDAA as a division or title so designated or as the conferenced NDAA text. Presidential signature is not required; an NDAA passed only as a separate bill does not count.",
+   "decided_by": "Bill text and summary on congress.gov, senate.gov and clerk.house.gov roll calls, or reports by CBS News, NBC News, AP, Reuters, or Roll Call. If none of those sources can be read, the claim stays pen"
+  }
+ ]
+}

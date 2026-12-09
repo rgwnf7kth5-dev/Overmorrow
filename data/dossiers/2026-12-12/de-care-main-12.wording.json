@@ -1,0 +1,32 @@
+{
+ "claim": "On Friday 11 December 2026 the Bundestag passes the care-insurance reform (Pflegeneuordnungsgesetz) in a roll-call final vote with at least 310 yes votes.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-09T20:00:29Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Between 09:00 and 23:59 Europe/Berlin on 11 December 2026, the Bundestag must adopt the Pflegeneuordnungsgesetz (Drucksachen 21/8869 and 21/9361) in a final roll-call vote on the bill itself, with at least 310 yes votes. Votes on amendments or resolution motions do not count.",
+   "decided_by": "The Bundestag’s official roll-call results for 11 December 2026 or the President’s announcement in the plenary record. If neither source can be read, the claim stays pending."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-09T20:00:38Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Bundestag must adopt the Pflegeneuordnungsgesetz (Drucksachen 21/8869, 21/9361) in a roll-call final vote on 11 December 2026 by 23:59 Europe/Berlin time, with the published result showing at least 310 yes votes.",
+   "decided_by": "The Bundestag's official roll-call results for 11 December 2026 on bundestag.de ('Namentliche Abstimmungen', PDF/XLSX list) or the President's announcement in the plenary record."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-09T20:03:08Z",
+   "ambiguous": true,
+   "scenario": "The bundestag.de roll-call list shows 308 yes votes on the bill while the President's announcement in the plenary record states 312 (or the reverse), and both remain available. The criterion names both as deciding sources and gives no priority if they conflict, so one careful reader resolves NO and the other YES.",
+   "yes_requires": "Inside 09:00–23:59 Europe/Berlin on 11 December 2026, the Bundestag adopts the government bill 'Entwurf eines Gesetzes zur Neuordnung der Pflegeversicherung (Pflegeneuordnungsgesetz)' (Drucksachen 21/8869, 21/9361) by a namentliche Abstimmung on the bill itself, and the deciding source shows at least 310 yes votes.",
+   "decided_by": "The Bundestag roll-call results for 11 December 2026 on bundestag.de ('Namentliche Abstimmungen', PDF/XLSX) or the President's announcement of that result in the plenary record; if neither can be read"
+  }
+ ]
+}

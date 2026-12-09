@@ -1,0 +1,32 @@
+{
+ "claim": "EU finance ministers (ECOFIN Council) reach a general approach on the recast Directive on administrative cooperation in the field of taxation (DAC recast, COM(2026) 308) at their meeting in Brussels on Friday 11 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-09T20:00:00Z",
+   "ambiguous": true,
+   "scenario": "An eligible source reports a political agreement subject to one member state's parliamentary scrutiny reservation, without saying whether the reservation prevented that state from assenting. One reader could count the reported political agreement as YES; another could treat it as provisional and resolve NO because unanimity was not secured during the window.",
+   "yes_requires": "ECOFIN must reach a general approach, political agreement, or agreement on the text of the DAC recast (COM(2026) 308) at its Brussels meeting between 11:00 and 23:59 Brussels time on 11 December 2026, and an eligible source must report it. A progress report, postponement, or agreement reached later does not qualify.",
+   "decided_by": "ECOFIN's action, as reported in a Council press release or meeting outcome on consilium.europa.eu, or by the Czech Ministry of Finance, Agence Europe, or ČTK. If no eligible source can be read, the cl"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-09T20:00:17Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The ECOFIN Council must reach a general approach, political agreement, or agreement on the text of the recast Directive on administrative cooperation in the field of taxation (DAC recast, COM(2026) 308) between 11:00 and 23:59 Europe/Brussels on 11 December 2026.",
+   "decided_by": "Official reports from the Council's press release or meeting outcome on consilium.europa.eu, the Czech Ministry of Finance, Agence Europe, or ČTK."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-09T20:01:51Z",
+   "ambiguous": true,
+   "scenario": "The Council outcome says ECOFIN agreed only a partial general approach on some chapters of the DAC recast and left other parts open. One reader treats that as neither a general approach nor agreement on the directive and resolves NO; another treats a partial general approach as a general approach or agreement on the text and resolves YES.",
+   "yes_requires": "Between 11:00 and 23:59 Europe/Brussels on 11 December 2026, the ECOFIN Council agrees a general approach, a political agreement, or an agreement on the text of the Council Directive on administrative cooperation in the field of taxation (recast), and that outcome is reported by a Council press release or meeting outcome on consilium.europa.eu, or by the Czech Ministry of Finance, Agence Europe, o",
+   "decided_by": "The Council press release or meeting outcome on consilium.europa.eu, or a report by the Czech Ministry of Finance, Agence Europe, or ČTK."
+  }
+ ]
+}

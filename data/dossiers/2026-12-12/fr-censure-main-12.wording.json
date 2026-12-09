@@ -1,0 +1,32 @@
+{
+ "claim": "On Friday 11 December 2026 the French National Assembly rejects both left-wing censure motions against Sébastien Lecornu's government, and the Socialist motion receives at least 175 votes in favour.",
+ "runs": [
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-09T19:57:41Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "On 11 December 2026 between 09:00 and 23:59 Europe/Paris time, the French National Assembly must hold votes on both specified censure motions (the Panot/Chatelain/Peu motion and the Vallaud motion) tabled under Article 49(3) regarding part one of the 2027 PLFSS, neither motion must reach the absolute majority required for adoption, and the Vallaud (Socialist) motion must receive at least 175 votes",
+   "decided_by": "Official voting results (scrutins) or sitting records (compte rendu) published on assemblee-nationale.fr, or LCP or AFP reports of the official count if the official website has not yet published them"
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-09T19:57:41Z",
+   "ambiguous": true,
+   "scenario": "If the Assembly has not published its records and LCP reports 175 votes for the Vallaud motion while AFP reports 174, both reports are eligible fallback sources. The criterion gives neither priority, so one reader could resolve YES and another NO even if both agree that the motions were voted on in time and rejected.",
+   "yes_requires": "Both specified Article 49(3) censure motions on the new reading of Part One of the 2027 PLFSS must be voted on between 09:00 and 23:59 Paris time on 11 December 2026. Neither may reach the applicable absolute majority, and the Vallaud (Socialist) motion must receive at least 175 votes in favour.",
+   "decided_by": "The National Assembly’s official vote results or sitting record, including the stated majority threshold (288 if 574 seats are filled); if those records have not yet been published, an LCP or AFP repo"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-09T19:59:46Z",
+   "ambiguous": true,
+   "scenario": "Before the Assembly site publishes, LCP reports 175 votes for the Vallaud motion and AFP reports 174, or the scrutin and the compte rendu differ by that one vote. Those sources are equally authorized and unranked, so one reader resolves YES and the other NO.",
+   "yes_requires": "By 23:59 Europe/Paris on 11 December 2026 the National Assembly votes on both named Article 49(3) censure motions on the new reading of part one of the 2027 PLFSS (Panot, Chatelain, Peu and 115 deputies; Vallaud and 59 deputies); neither reaches absolute majority (288 if 574 seats are filled, or the majority stated in the official result); and the official count gives the Vallaud motion at least 1",
+   "decided_by": "Official scrutins on assemblee-nationale.fr or the compte rendu of the sitting; LCP or AFP reports of the official count only if that site has not yet published them. If no source can be read, the cla"
+  }
+ ]
+}

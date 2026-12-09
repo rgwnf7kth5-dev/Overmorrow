@@ -504,7 +504,51 @@
        "note": "p is 1 − Yes price (0.32) of 'Will the US government be shut down on Dec 12, 2026?'; Polymarket 'Government shutdown by December 12?' No 0.685 (vol ~$505k). Both settle on shutdown status, not on clearance by 23:59 ET — near but not identical question."
       },
       "dossier": "data/dossiers/2026-12-12/us-funding-main-12.md",
-      "signals": "data/dossiers/2026-12-12/us-funding-main-12.signals.md"
+      "signals": "data/dossiers/2026-12-12/us-funding-main-12.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-09T19:45:54Z",
+         "p_blind": 0.62,
+         "p": 0.62,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-09T19:50:21Z",
+         "p": 0.85,
+         "searches": 4,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-12/us-funding-main-12.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-09T19:51:13Z",
+         "p": 0.72,
+         "searches": 4,
+         "sources": 9,
+         "trace": "data/dossiers/2026-12-12/us-funding-main-12.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-09T19:53:35Z",
+         "p": 0.61,
+         "searches": 12,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-12/us-funding-main-12.research.json"
+        }
+       ]
+      }
      }
     },
     {
@@ -673,7 +717,22 @@
        "note": "No exact match. Closest proxies: Kalshi 'FY2027 NDAA becomes law before Dec 15, 2026' Yes 0.11 (vol ~4.7k, requires enactment); Kalshi 'one bill with the FY2027 NDAA and a stopgap becomes law before Jan 1, 2027' 0.51; Polymarket 'FY2027 NDAA becomes law by Dec 31, 2026' 0.575 (thin)."
       },
       "dossier": "data/dossiers/2026-12-12/us-funding-version-12.md",
-      "signals": "data/dossiers/2026-12-12/us-funding-version-12.signals.md"
+      "signals": "data/dossiers/2026-12-12/us-funding-version-12.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-09T19:45:57Z",
+         "p_blind": 0.18,
+         "p": 0.12,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     }
    ]
@@ -950,7 +1009,22 @@
        "note": "Only 2027 presidential-election markets and unrelated long-range France questions; nothing on the 11 Dec censure votes, their counts or a 49.3 on the PLF."
       },
       "dossier": "data/dossiers/2026-12-12/fr-censure-main-12.md",
-      "signals": "data/dossiers/2026-12-12/fr-censure-main-12.signals.md"
+      "signals": "data/dossiers/2026-12-12/fr-censure-main-12.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-09T19:46:05Z",
+         "p_blind": 0.67,
+         "p": 0.72,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     },
     {
@@ -1196,7 +1270,51 @@
        "note": "Only 2027 presidential-election markets and unrelated long-range France questions; nothing on the 11 Dec censure votes, their counts or a 49.3 on the PLF."
       },
       "dossier": "data/dossiers/2026-12-12/fr-censure-lfi-12.md",
-      "signals": "data/dossiers/2026-12-12/fr-censure-lfi-12.signals.md"
+      "signals": "data/dossiers/2026-12-12/fr-censure-lfi-12.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-09T19:45:59Z",
+         "p_blind": 0.42,
+         "p": 0.35,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-09T19:53:13Z",
+         "p": 0.72,
+         "searches": 6,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-12/fr-censure-lfi-12.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-09T19:54:55Z",
+         "p": 0.35,
+         "searches": 12,
+         "sources": 20,
+         "trace": "data/dossiers/2026-12-12/fr-censure-lfi-12.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-09T19:57:24Z",
+         "p": 0.38,
+         "searches": 17,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-12/fr-censure-lfi-12.research.json"
+        }
+       ]
+      }
      }
     },
     {
@@ -1430,7 +1548,22 @@
        "note": "Only 2027 presidential-election markets and unrelated long-range France questions; nothing on the 11 Dec censure votes, their counts or a 49.3 on the PLF."
       },
       "dossier": "data/dossiers/2026-12-12/fr-493-plf-12.md",
-      "signals": "data/dossiers/2026-12-12/fr-493-plf-12.signals.md"
+      "signals": "data/dossiers/2026-12-12/fr-493-plf-12.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-09T19:46:02Z",
+         "p_blind": 0.45,
+         "p": 0.45,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     }
    ]
@@ -1696,7 +1829,22 @@
        "note": "Nothing matched: only unrelated Polymarket, Metaculus and Manifold questions."
       },
       "dossier": "data/dossiers/2026-12-12/eu-ets-main-12.md",
-      "signals": "data/dossiers/2026-12-12/eu-ets-main-12.signals.md"
+      "signals": "data/dossiers/2026-12-12/eu-ets-main-12.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-09T19:45:58Z",
+         "p_blind": 0.58,
+         "p": 0.55,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     },
     {
@@ -1887,7 +2035,22 @@
        "note": "Nothing matched."
       },
       "dossier": "data/dossiers/2026-12-12/eu-ets-czech-12.md",
-      "signals": "data/dossiers/2026-12-12/eu-ets-czech-12.signals.md"
+      "signals": "data/dossiers/2026-12-12/eu-ets-czech-12.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-09T19:46:33Z",
+         "p_blind": 0.36,
+         "p": 0.44,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     }
    ]
@@ -2176,7 +2339,51 @@
        "note": "No market on the negotiating box, its date or content, or on the 2028-2034 MFF; only unrelated EU questions returned."
       },
       "dossier": "data/dossiers/2026-12-12/eu-mff-box-12.md",
-      "signals": "data/dossiers/2026-12-12/eu-mff-box-12.signals.md"
+      "signals": "data/dossiers/2026-12-12/eu-mff-box-12.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-09T19:46:35Z",
+         "p_blind": 0.78,
+         "p": 0.8,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-09T19:48:25Z",
+         "p": 0.89,
+         "searches": 6,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-12/eu-mff-box-12.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-09T19:49:22Z",
+         "p": 0.82,
+         "searches": 6,
+         "sources": 9,
+         "trace": "data/dossiers/2026-12-12/eu-mff-box-12.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-09T19:49:47Z",
+         "p": 0.81,
+         "searches": 11,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-12/eu-mff-box-12.research.json"
+        }
+       ]
+      }
      }
     },
     {
@@ -2369,7 +2576,51 @@
        "note": "No market on the negotiating box, its date or content, or on the 2028-2034 MFF; only unrelated EU questions returned."
       },
       "dossier": "data/dossiers/2026-12-12/eu-mff-ets-12.md",
-      "signals": "data/dossiers/2026-12-12/eu-mff-ets-12.signals.md"
+      "signals": "data/dossiers/2026-12-12/eu-mff-ets-12.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-09T19:46:34Z",
+         "p_blind": 0.6,
+         "p": 0.56,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-09T19:51:50Z",
+         "p": 0.72,
+         "searches": 6,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-12/eu-mff-ets-12.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-09T19:52:26Z",
+         "p": 0.72,
+         "searches": 8,
+         "sources": 6,
+         "trace": "data/dossiers/2026-12-12/eu-mff-ets-12.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-09T19:53:20Z",
+         "p": 0.4,
+         "searches": 10,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-12/eu-mff-ets-12.research.json"
+        }
+       ]
+      }
      }
     }
    ]
@@ -2684,7 +2935,51 @@
        "note": "No market, bookmaker or platform question on the rally or on Klempíř found; all results unrelated."
       },
       "dossier": "data/dossiers/2026-12-12/cz-protest-main-12.md",
-      "signals": "data/dossiers/2026-12-12/cz-protest-main-12.signals.md"
+      "signals": "data/dossiers/2026-12-12/cz-protest-main-12.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-09T19:46:37Z",
+         "p_blind": 0.68,
+         "p": 0.62,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-09T19:49:42Z",
+         "p": 0.72,
+         "searches": 5,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-12/cz-protest-main-12.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-09T19:50:39Z",
+         "p": 0.62,
+         "searches": 16,
+         "sources": 15,
+         "trace": "data/dossiers/2026-12-12/cz-protest-main-12.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-09T19:51:41Z",
+         "p": 0.61,
+         "searches": 14,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-12/cz-protest-main-12.research.json"
+        }
+       ]
+      }
      }
     }
    ]
@@ -2978,7 +3273,51 @@
        "note": "No market, bookmaker or platform question on this Council meeting; results unrelated."
       },
       "dossier": "data/dossiers/2026-12-12/eu-ecofin-main-12.md",
-      "signals": "data/dossiers/2026-12-12/eu-ecofin-main-12.signals.md"
+      "signals": "data/dossiers/2026-12-12/eu-ecofin-main-12.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-09T19:46:40Z",
+         "p_blind": 0.85,
+         "p": 0.82,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-09T19:47:48Z",
+         "p": 0.96,
+         "searches": 5,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-12/eu-ecofin-main-12.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-09T19:48:57Z",
+         "p": 0.25,
+         "searches": 18,
+         "sources": 14,
+         "trace": "data/dossiers/2026-12-12/eu-ecofin-main-12.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-09T19:49:04Z",
+         "p": 0.9,
+         "searches": 26,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-12/eu-ecofin-main-12.research.json"
+        }
+       ]
+      }
      }
     },
     {
@@ -3240,7 +3579,22 @@
        "note": "No market, bookmaker or platform question on the EDP decisions; results unrelated."
       },
       "dossier": "data/dossiers/2026-12-12/eu-ecofin-edp-12.md",
-      "signals": "data/dossiers/2026-12-12/eu-ecofin-edp-12.signals.md"
+      "signals": "data/dossiers/2026-12-12/eu-ecofin-edp-12.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-09T19:46:36Z",
+         "p_blind": 0.94,
+         "p": 0.92,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     }
    ]
@@ -3541,7 +3895,22 @@
        "note": "No market, bookmaker line or platform question on this vote or its count; only unrelated questions returned."
       },
       "dossier": "data/dossiers/2026-12-12/de-care-main-12.md",
-      "signals": "data/dossiers/2026-12-12/de-care-main-12.signals.md"
+      "signals": "data/dossiers/2026-12-12/de-care-main-12.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-09T19:47:17Z",
+         "p_blind": 0.62,
+         "p": 0.68,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     }
    ]
@@ -3851,7 +4220,22 @@
        "note": "No market on Czech fuel caps."
       },
       "dossier": "data/dossiers/2026-12-12/cz-fuel-second-12.md",
-      "signals": "data/dossiers/2026-12-12/cz-fuel-second-12.signals.md"
+      "signals": "data/dossiers/2026-12-12/cz-fuel-second-12.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-09T19:47:03Z",
+         "p_blind": 0.78,
+         "p": 0.78,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     }
    ]
@@ -4182,7 +4566,22 @@
        "note": "No market, platform or bookmaker question on the October 2026 monthly figure. Related only: Polymarket UK GDP Q4 2026 q/q ladder (different quantity, closes 2027-02-12, thin)."
       },
       "dossier": "data/dossiers/2026-12-12/uk-gdp-growth-12.md",
-      "signals": "data/dossiers/2026-12-12/uk-gdp-growth-12.signals.md"
+      "signals": "data/dossiers/2026-12-12/uk-gdp-growth-12.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-09T19:47:08Z",
+         "p_blind": 0.66,
+         "p": 0.62,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     }
    ]
@@ -4488,7 +4887,22 @@
        "note": "No market or platform question on the JEC appeal; only Melilla assembly-election, general-election and investiture markets (different questions)."
       },
       "dossier": "data/dossiers/2026-12-12/es-jec-main-12.md",
-      "signals": "data/dossiers/2026-12-12/es-jec-main-12.signals.md"
+      "signals": "data/dossiers/2026-12-12/es-jec-main-12.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-09T19:47:14Z",
+         "p_blind": 0.85,
+         "p": 0.85,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      }
     }
    ]
@@ -5023,5 +5437,26 @@
    "why": "a running story of the day with nothing dated on Friday; diary",
    "source": "https://www.ceskenoviny.cz/"
   }
- ]
+ ],
+ "external_run": {
+  "at": "2026-12-09T20:03:08Z",
+  "providers": [
+   "openai gpt-6.2-sol",
+   "google gemini-4-argon",
+   "xai grok-4.7"
+  ],
+  "binary_claims": 16,
+  "forecasts": 16,
+  "contested": [
+   "eu-ecofin-main-12",
+   "eu-mff-box-12",
+   "cz-protest-main-12",
+   "us-funding-main-12",
+   "eu-mff-ets-12",
+   "fr-censure-lfi-12"
+  ],
+  "research": 18,
+  "wording_flags": [],
+  "failed": []
+ }
 }

@@ -1,0 +1,32 @@
+{
+ "claim": "At the EU Environment Council on Friday 11 December 2026 a general approach on the revision of the EU Emissions Trading System is reached and the Czech Republic is reported among the member states that voted against it, abstained or declared that they do not support it.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-09T19:58:46Z",
+   "ambiguous": true,
+   "scenario": "Suppose a Reuters report lists several opponents without saying the list is exhaustive and does not mention Czechia, and no other eligible source reports Czechia's position by the cutoff. One reader could resolve NO because Czechia was not named in a report listing opponents; another could leave it pending because a non-exhaustive list does not report Czechia's position.",
+   "yes_requires": "The EU Environment Council must reach a general approach or political agreement on its position on ETS revision 2026/0212(COD) between 09:30 and 23:59 Brussels time on 11 December 2026. An eligible source must report that Czechia voted against, abstained, or stated that it did not or could not support the agreement. A statement for the minutes alongside support does not count.",
+   "decided_by": "The Council's action and its timing determine whether the agreement qualifies. Czechia's position is determined by the Council's press release or voting record, the Czech government or minister, ČTK, "
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-09T19:58:53Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Between 09:30 and 23:59 Brussels time on 11 December 2026, the EU Environment Council must reach a general approach (or political agreement on the Council position) on the ETS revision (2026/0212(COD)), AND at least one specified source must report that the Czech Republic voted against, abstained, or stated it does not/cannot support that general approach.",
+   "decided_by": "The Council of the EU (press release or voting record), the Czech government or minister, ČTK, Agence Europe, Euractiv, or Reuters."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-09T20:00:04Z",
+   "ambiguous": true,
+   "scenario": "The Council reaches a general approach inside the window; Reuters reports that the Czech Republic abstained or said it cannot support it, while the Council record or Euractiv reports that the Czech Republic supported it, or lists the opposing and abstaining states and does not name the Czech Republic. The YES and NO conditions are then both met, so one careful reader resolves YES and another NO.",
+   "yes_requires": "Between 09:30 and 23:59 Brussels time on 11 December 2026, the EU Environment Council reaches a general approach or political agreement on the Council position on the ETS revision (directive amending Directive 2003/87/EC and Decision (EU) 2015/1814, 2026/0212(COD)), and a named source—the Council press release or voting record, the Czech government or a Czech minister, ČTK, Agence Europe, Euractiv",
+   "decided_by": "Whether the Environment Council reached that approach, as shown by the Council, and the Czech position as reported by the Council press release or voting record, the Czech government or a Czech minist"
+  }
+ ]
+}

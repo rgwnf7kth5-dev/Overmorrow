@@ -1,0 +1,32 @@
+{
+ "claim": "By 23:59 Eastern time on Friday 11 December 2026 both chambers of the US Congress have passed, in identical form, a bill that funds the federal government beyond 11 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-09T19:57:30Z",
+   "ambiguous": true,
+   "scenario": "A partial funding package could cover most agencies by count but omit several large departments that account for most federal discretionary spending. One reader could count agencies and resolve YES, while another could judge coverage by spending and resolve NO. The criterion does not specify how to measure 'most agencies.'",
+   "yes_requires": "From 23:00 ET on December 9 through 23:59 ET on December 11, 2026, the second chamber must pass a measure or agree to the other chamber's amendment so that both chambers have approved identical text extending appropriations for all or most federal agencies beyond December 11. The extension can be of any length, and the president's signature is not required.",
+   "decided_by": "The decisive action's time comes from the Senate or House Clerk roll-call record or Congress.gov's actions list. For a voice vote or unanimous consent, use the time reported by the Congressional Recor"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-09T19:57:32Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Between 23:00 ET on 9 December 2026 and 23:59 ET on 11 December 2026, both the US House of Representatives and the US Senate must have passed identical text of a bill extending appropriations for all or most federal agencies beyond 11 December 2026.",
+   "decided_by": "Roll-call records on senate.gov or clerk.house.gov, or action logs on congress.gov; for voice votes or unanimous consent, the time reported by the Congressional Record, CBS News, NBC News, AP, Reuters"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-09T19:59:21Z",
+   "ambiguous": true,
+   "scenario": "The second chamber clears a qualifying government-wide stopgap by voice vote or unanimous consent near the deadline, and listed sources disagree with no priority rule: the Congressional Record times the action after 23:59 ET on 11 December 2026 while AP and Reuters time it before 23:59, so one careful reader resolves NO and another YES.",
+   "yes_requires": "Between 23:00 ET on 9 December 2026 and 23:59 ET on 11 December 2026, the second chamber passes a bill or agrees to the other chamber's amendment so that the House and Senate have both approved the same text of one measure extending appropriations for all or most federal agencies, not a single department, beyond 11 December 2026 (the House stopgap to 19 March 2027, the Senate package on H.R. 2913,",
+   "decided_by": "The decisive vote time on the senate.gov or clerk.house.gov roll-call record or congress.gov actions; for a voice vote or unanimous consent, the time reported by the Congressional Record, CBS News, NB"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "claim": "On Friday 11 December 2026 the government invokes Article 49.3 of the Constitution on the 2027 finance bill (PLF) in the National Assembly.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-09T19:57:46Z",
+   "ambiguous": true,
+   "scenario": "If an engagement is announced at 23:59:30 Paris time during a late sitting, one reader could count it because the criterion says through 23:59, naturally including that full minute. Another could exclude it because the explicit event window ends at 23:59:00.",
+   "yes_requires": "On 11 December 2026, within the Europe/Paris event window, the Prime Minister or a minister acting on the Prime Minister’s behalf must formally engage the government’s responsibility under Article 49(3) before the National Assembly on all or part of the 2027 finance bill (PLF), at any reading. A 49.3 on the social-security financing bill (PLFSS) does not count.",
+   "decided_by": "The official record of the National Assembly’s 11 December sittings on assemblee-nationale.fr, or a report from LCP or AFP. If none of those sources can be read, the claim stays pending rather than re"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-09T19:57:53Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Between 00:00 and 23:59 Europe/Paris on 11 December 2026, the Prime Minister or a minister acting on his behalf must formally announce before the National Assembly that the government engages its responsibility under Article 49.3 of the Constitution on all or part of the 2027 finance bill (PLF).",
+   "decided_by": "The official compte rendu of the sittings on assemblee-nationale.fr, or reports by LCP or AFP."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-09T19:58:42Z",
+   "ambiguous": true,
+   "scenario": "AFP or LCP reports that Article 49.3 was engaged on the PLF on the evening of 11 December, while the compte rendu of that day's sittings omits it, records only a PLFSS 49.3 or a statement of intent, or timestamps the formal act after 23:59 on 12 December. The criterion lists those sources as alternatives and gives no rule if they conflict, so one careful reader can resolve YES and another NO.",
+   "yes_requires": "Between 00:00 and 23:59 Europe/Paris on 11 December 2026, the Prime Minister or a minister acting for him engages the government's responsibility under Article 49(3) before the National Assembly on all or part of the projet de loi de finances pour 2027, in any reading.",
+   "decided_by": "The compte rendu of the 11 December sittings on assemblee-nationale.fr, or an LCP or AFP report of that engagement; if none of those sources can be read, the claim stays pending rather than NO."
+  }
+ ]
+}

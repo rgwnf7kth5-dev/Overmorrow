@@ -1,0 +1,32 @@
+{
+ "claim": "The maximum retail price of diesel that the Czech Finance Ministry sets on Friday 11 December 2026 for Saturday 12 to Monday 14 December is lower than CZK 41.87 per litre, the cap valid on Thursday 10 December.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-09T20:00:44Z",
+   "ambiguous": true,
+   "scenario": "If the Ministry publishes a corrected notice on 11 December that changes the 12 December cap from CZK 41.86 to CZK 41.87, and ČTK still reports the original figure, one reader could use the first qualifying announcement and resolve YES while another could use the corrected official cap and resolve NO. The criterion does not specify which version or source takes precedence.",
+   "yes_requires": "By 23:59 on 11 December 2026 (Europe/Prague), the Czech Finance Ministry must issue a notice setting the maximum retail price of B7 diesel for 12 December at CZK 41.86 per litre or less, including VAT. If the notice was issued on time but is not yet readable, the claim remains pending.",
+   "decided_by": "The Czech Finance Ministry sets the cap. The criterion accepts the figure in its Cenový věstník, on mf.gov.cz, or as reported by ČTK."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-09T20:00:48Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Czech Finance Ministry must issue a notice on 11 December 2026 (by 23:59 Europe/Prague) setting the maximum retail price for diesel (B7) for 12 December 2026 at CZK 41.86 per litre (including VAT) or lower.",
+   "decided_by": "The Czech Finance Ministry's Cenový věstník, mf.gov.cz, or reporting by ČTK."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-09T20:01:16Z",
+   "ambiguous": true,
+   "scenario": "By 23:59 Europe/Prague on 11 December 2026, ČTK or mf.gov.cz states a diesel (B7) cap of 41.86 or lower for 12 December, but no Cenový věstník notice with a diesel maximum for that date has been issued; one reader treats the parenthetical source as enough for YES, while another applies the rule that no such notice by the deadline is NO. The same split arises if the věstník and ČTK give prices on opposite sides of 41.86/41.87.",
+   "yes_requires": "The diesel (B7) maximum price in CZK per litre including VAT declared for 12 December 2026 is 41.86 or lower, as stated in the Finance Ministry’s Cenový věstník issued on Friday 11 December 2026, or as given on mf.gov.cz or reported by ČTK.",
+   "decided_by": "The Czech Finance Ministry’s Cenový věstník issued on 11 December 2026, alternatively the figure given on mf.gov.cz or reported by ČTK."
+  }
+ ]
+}

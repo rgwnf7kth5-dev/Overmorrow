@@ -1,0 +1,32 @@
+{
+ "claim": "UK GDP grew in October 2026: the ONS's first estimate of the month-on-month change, published on 11 December 2026, is above 0.0%, i.e. +0.1% or more at one decimal.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-09T20:00:54Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The ONS must publish its first October 2026 monthly GDP estimate within the stated UK-time window on 11 December 2026, and the bulletin must report that real GDP rose by at least 0.1% from September to October, at one decimal place.",
+   "decided_by": "The publication time and the month-on-month real GDP figure in the original ONS bulletin ‘GDP monthly estimate, UK: October 2026’. Later revisions do not count."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-09T20:00:58Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The ONS bulletin 'GDP monthly estimate, UK: October 2026', published on 11 December 2026 (UK time), must report the month-on-month change in real GDP for October 2026 as +0.1% or higher (to one decimal place).",
+   "decided_by": "The Office for National Statistics (ONS) via its 'GDP monthly estimate, UK: October 2026' bulletin."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-09T20:02:38Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The ONS bulletin 'GDP monthly estimate, UK: October 2026' is published between 00:00 and 23:59 UK time on 11 December 2026 and states the month-on-month change in real GDP for October 2026 as +0.1% or more at one decimal place.",
+   "decided_by": "The Office for National Statistics, in that named bulletin (first estimate only; later revisions do not count)."
+  }
+ ]
+}
