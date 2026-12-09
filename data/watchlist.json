@@ -1585,6 +1585,51 @@
      "market": null,
      "note": "Weekly re-forecast. Bank forecasts for the November flash (4 Dec) run 2.4–2.7% after October's 2.4%; fuel prices fell in November and the price caps rise only from 3 Dec, which affects December. A 3.0% final figure would need a surprise of about three times the usual size.",
      "note_cs": "Týdenní přepočet. Odhady bank pro předběžný údaj za listopad (4. 12.) se pohybují mezi 2,4 a 2,7 % po říjnových 2,4 %; pohonné hmoty v listopadu zlevnily a cenové stropy rostou až od 3. 12., což se projeví v prosinci. Definitivní údaj 3,0 % by vyžadoval zhruba trojnásobné překvapení oproti obvyklému."
+    },
+    {
+     "at": "2026-12-09T20:43:49+01:00",
+     "p": 0.03,
+     "combined": 0.01,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.01,
+       "reason": "Class: ČSÚ final CPI vs flash estimate; the final y/y figure almost always matches the flash or differs by 0.1 pp. The November flash was 2.4%, so 3.0% would need a 0.6 pp revision, which has essentially no precedent. Residual risk only from a resolution or data error.",
+       "at": "2026-12-09T20:25:10+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.01,
+       "reason": "The CSU flash for November (4 Dec) was 2.4%, unchanged from October; the full release is due shortly, and revisions to the y/y rate from flash to final are typically 0.0-0.1 pp. Reaching 3.0% would require an unprecedented revision.",
+       "at": "2026-12-09T20:26:00+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.01,
+       "reason": "The flash estimate for November was 2.4% and the final CSU figure almost never differs from the flash by more than 0.1 to 0.2 pp. A final reading of 3.0% would need a revision of 0.6 pp, which has no precedent; the only residual is a data error.",
+       "at": "2026-12-09T20:25:16+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.01,
+       "reason": "Anchor: the ČSÚ flash estimate for November was 2.4% y/y; the full release typically revises the flash by 0 or ±0.1 pp, so reaching 3.0% would need a revision of 0.6 pp, which does not occur in the series. No market found.",
+       "at": "2026-12-09T20:27:39+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.01,
+       "reason": "The ČSÚ flash estimate already gives 2.4% y/y for November, final due 10 Dec; revision to 3.0% is essentially impossible.",
+       "at": "2026-12-09T20:25:18+01:00"
+      }
+     ],
+     "market": null,
+     "note": "Weekly re-forecast. The flash estimate of 4 December put November inflation at 2.4%; the definitive figure is due on Thursday 10 December and would have to be revised by 0.6 points to reach 3.0%. The published figure stays at the board's minimum of 3%; the forecasters gave 1%.",
+     "note_cs": "Týdenní přepočet. Předběžný odhad ze 4. prosince udává listopadovou inflaci 2,4 %; definitivní údaj vyjde ve čtvrtek 10. prosince a na 3,0 % by musel být revidován o 0,6 bodu. Zveřejněný údaj zůstává na nejnižší hodnotě tabule, 3 %; odhady činily 1 %."
     }
    ],
    "result": null
@@ -2179,7 +2224,13 @@
      "note_cs": "Předseda Sněmovny Okamura na popud koalice svolal na středu 9. prosince mimořádnou schůzi se třetím čtením snížení podpor v nezaměstnanosti, zmírněného koaličním pozměňovacím návrhem pro lidi nad 52 let a rodiče a pečující (ČTK, 2. 12.). Pevný termín, koaliční většina a v záloze další dny třetích čtení 16. a 18. prosince."
     }
    ],
-   "result": null
+   "result": {
+    "outcome": "yes",
+    "evidence": "https://www.psp.cz/sqw/hlasy.sqw?G=89560",
+    "note": "The Chamber passed print 300 (Labour Code amendment cutting unemployment benefits, with the coalition amendment) in third reading on 9 Dec 2026 at 13:24, vote no. 39 of meeting 39: 83 yes, 64 no, 159 present (quorum 80). It goes to the Senate.",
+    "note_cs": "Sněmovna 9. prosince ve 13:24 schválila ve třetím čtení novelu zákoníku práce se snížením podpor v nezaměstnanosti (tisk 300) v koaliční úpravě, hlasování č. 39: 83 pro, 64 proti. Předloha míří do Senátu.",
+    "resolved_at": "2026-12-09T20:43:49+01:00"
+   }
   },
   {
    "id": "cz-bank-levy-bill",
@@ -6337,7 +6388,13 @@
      "note_cs": "Týdenní přepočet. Fed před zasedáním mlčí; údaje o pracovních místech za listopad vyjdou v pátek 4. prosince, před zasedáním 8.–9. prosince; Polymarket oceňuje zvýšení sazeb asi na 0,99."
     }
    ],
-   "result": null
+   "result": {
+    "outcome": "yes",
+    "evidence": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "note": "FOMC statement of 9 Dec 2026 raised the target range by 1/4 point to 4–4.25%.",
+    "note_cs": "Fed ve středečním prohlášení FOMC zvýšil cílové pásmo sazby o čtvrt bodu na 4 až 4,25 procenta.",
+    "resolved_at": "2026-12-09T20:43:49+01:00"
+   }
   },
   {
    "id": "us-iran-talks-resume",
@@ -6993,6 +7050,58 @@
      },
      "note": "Weekly re-forecast. On 2 Dec Trump said he is not looking for a deal and Iran's speaker Ghalibaf threatened Gulf oil exports unless the US lifts its naval blockade (Al Jazeera); an LNG tanker was hit leaving Hormuz the same day. Qatar and Pakistan are still trying to revive talks, with no date.",
      "note_cs": "Týdenní přepočet. Trump 2. prosince řekl, že o dohodu neusiluje, a íránský předseda parlamentu Ghalíbáf pohrozil vývozu ropy ze Zálivu, pokud USA nezruší námořní blokádu (Al-Džazíra); týž den byl při výjezdu z Hormuzu zasažen tanker s LNG. Katar a Pákistán se dál snaží rozhovory obnovit, termín není."
+    },
+    {
+     "at": "2026-12-09T20:43:49+01:00",
+     "p": 0.07,
+     "combined": 0.074,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.05,
+       "reason": "Class: stalled US–Iran tracks resuming a same-venue round within ~10 weeks, ~25% (n≈6, hint only), scaled down for three weeks left and an active war. New US sanctions on 8 Dec ('we've only just begun') and no announced date or venue; Araghchi's Baghdad visit is regional diplomacy, not a US round. Main upside risk: a sudden Qatar/Pakistan-brokered meeting, which tends to be announced only days ahead.",
+       "at": "2026-12-09T20:25:10+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.06,
+       "reason": "No round scheduled or announced: the US Treasury added new Iran sanctions on 8 Dec with Bessent saying 'we've only just begun', Trump said on 2 Dec he is not seeking a deal, and Araghchi's Baghdad visit (9 Dec) produced only talk of de-escalation. Three weeks remain, and a same-venue round confirmed by both sides would need a fast turnaround through Qatar or Pakistan.",
+       "at": "2026-12-09T20:26:00+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.05,
+       "reason": "Case for YES: Araghchi's Baghdad trip and the continuing Qatari and Pakistani mediation show channels exist, and wars sometimes turn to talks abruptly. But the US added sanctions on 8 Dec and says it has only begun, Trump says he seeks no deal, Iran holds to its seven conditions, and the criterion needs a same-venue round confirmed by both governments within three weeks.",
+       "at": "2026-12-09T20:25:16+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.07,
+       "reason": "Anchor: Polymarket 'no qualifying US-Iran senior diplomatic meeting by 31 Dec' at 92% (liquid, ~$62k; the 'next meeting by 31 Dec' market at 7.5%). Our criterion also requires confirmation by both governments, slightly narrower, and new US sanctions on 8 Dec with no talks scheduled point the same way, so 0.07.",
+       "at": "2026-12-09T20:27:39+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.2,
+       "reason": "Iran refused talks until its conditions are met and the sides only pass messages via Qatar and Pakistan. A confirmed in-person round by both governments within three weeks is unlikely.",
+       "at": "2026-12-09T20:25:18+01:00"
+      }
+     ],
+     "market": {
+      "source": "Polymarket",
+      "kind": "exchange",
+      "url": "https://polymarket.com/event/next-us-iran-senior-diplomatic-meeting-by",
+      "p": 0.08,
+      "read_at": "2026-12-09T20:25+01:00",
+      "matches": "Good: same deadline, senior same-venue meeting; ours additionally needs confirmation from both governments."
+     },
+     "note": "Weekly re-forecast. No round of talks is announced: the US Treasury imposed new sanctions on Iran on 8 December, Abbas Araghchi visited Baghdad and Pakistan offers to pass messages between the two sides. Three weeks remain.",
+     "note_cs": "Týdenní přepočet. Žádné kolo jednání není ohlášeno: americké ministerstvo financí 8. prosince uvalilo na Írán nové sankce, Abbás Arakčí navštívil Bagdád a Pákistán nabízí, že bude mezi oběma stranami předávat vzkazy. Do konce lhůty zbývají tři týdny."
     }
    ],
    "result": null
@@ -10497,6 +10606,58 @@
      "market": null,
      "note": "Weekly re-forecast by all five forecasters. No censure motion filed; on 2 Dec the cabinet authorised the use of Article 49.3, which would open the way to a motion; the Senate is still voting on the state budget.",
      "note_cs": "Týdenní přepočet všemi pěti prognostiky. Žádný návrh na vyslovení nedůvěry nebyl podán; vláda 2. prosince schválila možné použití článku 49.3, které by cestu k návrhu otevřelo; Senát o státním rozpočtu dosud hlasuje."
+    },
+    {
+     "at": "2026-12-09T20:43:49+01:00",
+     "p": 0.17,
+     "combined": 0.17,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.19,
+       "reason": "Class: Fifth Republic censure motions adopted, 2 of ~160 (1%), but conditional on a minority government using 49.3 with the RN pivotal the relevant hint is 2024 (Barnier fell on the first 49.3 censure the RN joined). Two motions on 11 Dec plus at least one more PLFSS 49.3 (18 Dec) and three PLF 49.3s give several shots before 31 Dec, and Le Pen now openly conditions non-censure on the pensioners' allowance. Main risk the other way: the RN has said it will not censure automatically and the government can still concede on the €1,000 cap.",
+       "at": "2026-12-09T20:25:10+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.16,
+       "reason": "Two left motions are voted Fri 11 Dec; the left has 193 of the 288 votes needed, so only the RN's 120 can topple Lecornu. The government removed the RN's stated red line (pensions fully indexed, Farandou 8 Dec), but Le Pen rejects the EUR 1,000 cap on pensioners' 10% allowance and conditions abstention on more concessions (8-9 Dec). With roughly five more 49.3 censure opportunities before 31 Dec the exposure is repeated, but a cheap concession on the allowance is the likely outcome; main risk is an RN decision to bring the government down before the 2027 presidential race.",
+       "at": "2026-12-09T20:26:00+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.17,
+       "reason": "Case for YES: the arithmetic works the moment the RN's 120 join the left's 193 (313 against 288 needed), Le Pen is now openly conditioning her stance on the pensioners' allowance, and there are several chances before 31 Dec (11 Dec, 18 Dec, then the state-budget 49.3s). Against: the RN has so far implied it will not vote censure, the government can still concede on the EUR 1,000 cap at Friday's seminar, and the RN would have to vote a left-wing text. Clearly higher than last week, but a concession or RN abstention remains the likelier path.",
+       "at": "2026-12-09T20:25:16+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.18,
+       "reason": "Anchor: Kalshi 'successful vote of no confidence in France in 2026' at 18% (thin), consistent with Polymarket 'France passes a national budget by 31 Dec' at 82%. The Fifth Republic base rate (1%) is far below because the RN now openly conditions its stance and at least five censure opportunities remain (11 Dec, 18 Dec, three PLF 49.3s); left 193 + RN 120 clears 288. I keep the market number: RN has so far preferred extracting concessions to toppling.",
+       "at": "2026-12-09T20:27:39+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.15,
+       "reason": "Lecornu survived several censure motions in early 2026 and is again preparing 49.3 with Socialist/RN talks; both camps usually stop short of toppling before Christmas. Residual risk from a failed compromise.",
+       "at": "2026-12-09T20:25:18+01:00"
+      }
+     ],
+     "market": {
+      "source": "Kalshi",
+      "kind": "exchange",
+      "url": "https://kalshi.com/markets/kxvoncfr",
+      "p": 0.18,
+      "read_at": "2026-12-09T20:25+01:00",
+      "matches": "Close: any successful no-confidence vote in France in 2026 (same deadline, same government); thin volume (~1.2k), so weighted lightly; cross-checked with Polymarket budget-by-31-Dec at 82%."
+     },
+     "note": "Up from 11%. The two left-wing censure motions on the social-security budget are voted on Friday 11 December; the left has 193 of the 288 votes needed and the National Rally decides. Marine Le Pen now ties her stance to the pensioners' tax allowance, which the government keeps capped, and an RN deputy says the party rules nothing out, while others still prefer an imperfect budget to none. About seven uses of Article 49.3 are expected in all, so several more censure votes follow before 31 December (the next on the finance bill, expected Monday 14 December).",
+     "note_cs": "Zvýšení z 11 %. O dvou návrzích levice na vyslovení nedůvěry kvůli rozpočtu sociálního zabezpečení se hlasuje v pátek 11. prosince; levice má 193 z potřebných 288 hlasů a rozhoduje Národní sdružení. Marine Le Pen nyní svůj postoj váže na daňovou úlevu pro důchodce, jejíž strop vláda zatím drží, a poslanec RN říká, že strana nic nevylučuje; jiní dál dávají přednost nedokonalému rozpočtu před žádným. Celkem se čeká asi sedm použití článku 49.3, takže do 31. prosince přijde ještě několik hlasování o nedůvěře (další kvůli státnímu rozpočtu zřejmě v pondělí 14. prosince)."
     }
    ],
    "result": null
@@ -16156,6 +16317,51 @@
      "market": null,
      "note": "Weekly re-forecast; no new development found.",
      "note_cs": "Týdenní přepočet; nic nového jsme nenašli."
+    },
+    {
+     "at": "2026-12-09T20:43:49+01:00",
+     "p": 0.03,
+     "combined": 0.03,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.03,
+       "reason": "Class: sitting EU prime ministers with a functioning majority leaving office within ~7 weeks absent an acute crisis, a low single-digit percentage. Nothing new: the government met routinely on 9 Dec and coalition friction has not produced a no-confidence vote. Residual risk is health or a sudden coalition break, neither currently signalled.",
+       "at": "2026-12-09T20:25:10+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.03,
+       "reason": "No sign of a move against Fico: the government met routinely on 9 Dec and no coalition partner threatens a no-confidence vote. Base risk over seven weeks from coalition friction is small.",
+       "at": "2026-12-09T20:26:00+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.03,
+       "reason": "Case for YES: coalition friction and the general exclusion of health questions leave only a political exit, and nothing points to one: the government meets routinely and no no-confidence motion with a majority is in sight. Seven weeks with the Christmas recess in between make an exit by 31 Jan very unlikely.",
+       "at": "2026-12-09T20:25:16+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.03,
+       "reason": "No market found. Anchor: a European PM in a stable coalition with no open crisis leaves office at roughly 10-15% a year, which gives about 2% over the 7.5 weeks to 31 Jan; I add a point for the persistent coalition friction around Fico. No new facts.",
+       "at": "2026-12-09T20:27:39+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.03,
+       "reason": "No sign of a coalition collapse or no-confidence majority; base rate for a sitting PM leaving in a given 7 weeks is very low.",
+       "at": "2026-12-09T20:25:18+01:00"
+      }
+     ],
+     "market": null,
+     "note": "Weekly re-forecast. No sign of a government crisis in Slovakia: the cabinet met as usual on 9 December and no coalition party questions Robert Fico's position.",
+     "note_cs": "Týdenní přepočet. Na Slovensku nejsou známky vládní krize: kabinet 9. prosince zasedal jako obvykle a žádná koaliční strana postavení Roberta Fica nezpochybňuje."
     }
    ]
   },
@@ -20227,6 +20433,139 @@
      },
      "note": "New question. Funding runs out after Fri 11 Dec; on Saturday there was no deal and no bill text, and Democrats' language limiting the Iran war is unresolved. Both caucuses say they do not want a shutdown, and a short stopgap into January is an easy fallback. The Senate's first procedural vote is on Mon 7 Dec.",
      "note_cs": "Nová otázka. Financování vlády končí po pátku 11. prosince; v sobotu neexistovala dohoda ani text zákona a spor o formulaci demokratů omezující válku s Íránem trvá. Oba senátní kluby tvrdí, že uzavření vlády nechtějí, a krátké provizorium do ledna je snadným východiskem. První procedurální hlasování v Senátu je v pondělí 7. prosince."
+    },
+    {
+     "at": "2026-12-09T20:43:49+01:00",
+     "p": 0.12,
+     "combined": 0.118,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.06,
+       "reason": "Class: US funding deadlines with a bipartisan CR already passed by one chamber end in a lapse with OMB shutdown orders rarely (roughly 1 in 10 or fewer of modern deadlines produce a shutdown; lower once a clean CR passes the House 344–74). Thune says the House CR is available to the Senate, so the fallback exists before 12:00 a.m. 12 Dec; a brief weekend lapse without OMB orders does not count. Risk: Senate procedure (30 hours) or a fight over the broader package or the Iran provision running past the deadline into an actual shutdown.",
+       "at": "2026-12-09T20:25:10+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.06,
+       "reason": "The House passed a clean stopgap to 19 March by 344-74 on 9 Dec with Democratic leaders' backing, and Thune said it is 'available' to the Senate, which is also moving its broader package with the same date; funding expires 00:00 Sat 12 Dec. A lapse needs the Senate to fail to clear either vehicle with 60 votes over the Iran provision and OMB to order shutdown; a weekend gap closed before Monday would not count. Democrats take both chambers on 3 Jan, so the window to 31 Dec is short.",
+       "at": "2026-12-09T20:26:00+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.07,
+       "reason": "Case for YES: the Senate is pursuing a broader package with the Iran provision unsettled and up to 30 hours of debate, so the clock could run past midnight on Friday and one senator can slow the fallback. But the House passed a clean stopgap to 19 March by 344 to 74, Thune calls it available, and the criterion excludes a brief weekend lapse that ends before OMB orders a shutdown; once a stopgap to March passes there is no further cliff in December.",
+       "at": "2026-12-09T20:25:16+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.25,
+       "reason": "Anchor: Polymarket 'government shutdown by December 31?' at 29% (liquid, ~$39k) and Kalshi 'shut down on Dec 12' at 32%, read after the House passed the clean stopgap 344-74. I move a few points below because our criterion excludes a short weekend lapse that ends before OMB orders a shutdown, and the House CR is a ready bipartisan fallback for the Senate before Friday midnight; the unresolved Iran provision in the Senate package keeps real risk.",
+       "at": "2026-12-09T20:27:39+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.3,
+       "reason": "Deadline is 11 Dec with no Senate deal announced, Iran-war language dispute and House leaders resisting one big package. Most such deadlines end in a stopgap, but Democrats' leverage and short time make a lapse real.",
+       "at": "2026-12-09T20:25:18+01:00"
+      }
+     ],
+     "market": {
+      "source": "Polymarket",
+      "kind": "exchange",
+      "url": "https://polymarket.com/event/government-shutdown-by",
+      "p": 0.29,
+      "read_at": "2026-12-09T20:25+01:00",
+      "matches": "Good: same deadline; market counts any lapse while ours needs an OMB shutdown order (slightly narrower), adjusted down ~4 points."
+     },
+     "note": "Down from 21%. On 9 December the House passed a stopgap to 19 March by 344 votes to 74 with Democratic support, so a bill that only needs the Senate's agreement now exists. The Senate still pursues a broader package and postponed its first procedural vote, and the Iran-war provision is unsettled; a lapse of a few hours without shutdown orders would not count. The forecasters differ (6% to 30%): the market for a shutdown by year-end stood near 29% after the House vote.",
+     "note_cs": "Snížení z 21 %. Sněmovna reprezentantů 9. prosince schválila poměrem 344 ku 74 i s hlasy demokratů prozatímní rozpočet do 19. března, takže existuje předloha, které stačí souhlas Senátu. Senát dál prosazuje širší balík a první procedurální hlasování odložil, sporné zůstává ustanovení o válce s Íránem; několikahodinový výpadek financování bez příkazů k uzavření úřadů se nepočítá. Odhady se rozcházejí (6 až 30 %): trh na uzavření vlády do konce roku byl po hlasování Sněmovny kolem 29 %.",
+     "market_note": "The market's question, deadline or settlement differs from the board question (see the anchor forecaster's reason); four of the five forecasters put the figure well below it."
+    }
+   ]
+  },
+  {
+   "id": "cz-klempir-out-jan",
+   "scope": "cz",
+   "topic": "Culture Minister Klempíř",
+   "question": "Will Oto Klempíř cease to be Czech Minister of Culture by 31 January 2027?",
+   "question_cs": "Přestane být Oto Klempíř do 31. ledna 2027 ministrem kultury?",
+   "criterion": "Yes if, by 23:59 on 31 January 2027 (Prague time), Oto Klempíř has ceased to hold the office of Minister of Culture: the President has accepted his resignation or dismissed him on the Prime Minister's proposal (the date of the President's act decides), or the whole government has ended. An announced intention to resign, a call for his dismissal or a no-confidence motion that fails does not count. Otherwise no.",
+   "criterion_cs": "Ano, pokud Oto Klempíř do 31. ledna 2027 23:59 pražského času přestane zastávat úřad ministra kultury: prezident přijme jeho demisi nebo ho na návrh premiéra odvolá (rozhoduje datum prezidentova úkonu), případně skončí celá vláda. Ohlášený úmysl odstoupit, výzva k odvolání ani neúspěšné hlasování o nedůvěře se nepočítají. Jinak ne.",
+   "resolution_source": "https://vlada.gov.cz/cz/vlada/",
+   "opened": "2026-12-09",
+   "resolves_by": "2027-01-31T23:59:00+01:00",
+   "background": "On 7 December 2026 Culture Minister Oto Klempíř (nominated by the Motoristé) dismissed Eduard Stehlík as director of the Lidice Memorial over his remark that Defence Minister Jaromír Zůna might one day be tried for treason. TOP 09 called on Prime Minister Babiš to dismiss the minister, other opposition parties, President Pavel and the Lidice council criticised the step, and Milion chvilek called a rally at the ministry for Friday 11 December. Babiš said the step was the minister's decision; Klempíř said he would do it again. He has stayed in office through protests in March, April and June 2026.",
+   "sources": [
+    {
+     "title": "ČTK: Klempíř odvolal ředitele Památníku Lidice Stehlíka kvůli slovům o vlastizradě (7 Dec 2026)",
+     "url": "https://www.ceskenoviny.cz/zpravy/klempir-odvolal-reditele-pamatniku-lidice-stehlika-kvuli-slovum-o-vlastizrade/2912062"
+    },
+    {
+     "title": "ČT24: Zaměstnanci Památníku Lidice podpořili Stehlíka (8 Dec 2026)",
+     "url": "https://ct24.ceskatelevize.cz/clanek/domaci/zamestnanci-pamatniku-lidice-podporili-stehlika-zbaveni-se-oponenta-mini-pavel-380303"
+    },
+    {
+     "title": "ČTK: TOP 09 vyzvala Babiše k odvolání ministra Klempíře (9 Dec 2026)",
+     "url": "https://www.ceskenoviny.cz/zpravy/top-09-vyzvala-babise-k-odvolani-ministra-klempire-kvuli-personalni-politice/2912956"
+    }
+   ],
+   "base_rate": {
+    "class": "Czech ministers under public pressure since 2014 who left office within about eight weeks (the base-rate forecaster's own count, not a repository dataset; the minister left where the prime minister or a coalition partner had turned against him)",
+    "rate": 0.44,
+    "n": 18,
+    "source": "forecaster's count, 9 Dec 2026; background rate of a minister leaving outside reshuffles about 2% in 54 days"
+   },
+   "history": [
+    {
+     "at": "2026-12-09T20:43:49+01:00",
+     "p": 0.06,
+     "combined": 0.06,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.06,
+       "reason": "Two reference classes: the background rate at which an individual Czech minister leaves office outside reshuffles is roughly 0.1-0.2 per year, about 2% over 54 days; among Czech ministers under public pressure since 2014 (my own count, below), roughly 8 of 18 left within about eight weeks, but nearly every departure came when the PM or a coalition partner turned on the minister (plagiarism, criminal-adjacent scandal, a personal breach such as Prymula), while ministers criticised mainly by the opposition and street protests (Hamacek 2021, Rakusan 2022, Valek, Baxa, Cernochova, Klempir himself in March-June 2026) stayed, and Stanek, the closest analogue (a culture minister firing institution directors in 2019), lasted over three months. Here Babis has said it is the minister's own decision, only the opposition demands dismissal, Klempir is a coalition partner's (Motoriste) nominee, and he has already survived two protest waves, so the conditional class points well below the raw 45%; I adjust from the ~2% background upwards for the live pressure and land at 6%.",
+       "at": "2026-12-09T20:36:16+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.07,
+       "reason": "Klempíř has survived repeated protest waves (students in March-April, 'Oto, zabal to!' march 21 June 2026) and Motoristé chairman Macinka said on 13 June 2026 that a dismissal would have to be proposed by him 'and that will not happen'. In the Lidice case Stehlík likened Babiš himself and Zůna to collaborators, Babiš on 8 Dec called it the minister's decision, and Klempíř says he would do it again; pressure so far comes from the opposition (TOP 09, 9 Dec), the President and the Lidice council (9 Dec), not from ANO or SPD. I found no report of the outcome of the 9 Dec evaluation meeting; the residual risk is a year-end reshuffle around the first-anniversary review on 14 Dec (pundits have speculated since July that some ministers would go by Christmas), plus ordinary background hazard over 54 days.",
+       "at": "2026-12-09T20:36:18+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.06,
+       "reason": "The strongest case for a departure: the dismissal of the Lidice director drew criticism from the President and the memorial's own council, a rally is called for 11 Dec, the cabinet's first-year stocktaking on 14 Dec is a natural moment for a reshuffle, and the Motoristé could swap a minister who has become a liability before the licence-fee bill; the criterion also counts any end of the whole government. Against it: Babiš has said it is the minister's decision and he will not deal with it, Klempíř says he would do it again, the opposition lacks the votes, and he sat out the March, April and June 2026 protests; even a resignation announced in January would need the President's act by 31 Jan. No reference class for ministers leaving office exists in pipeline/reference-classes.json; a rough rate of about 15% of ministers leaving per year gives about 2% for 54 days, which I raise roughly threefold for the live controversy.",
+       "at": "2026-12-09T20:35:57+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.06,
+       "reason": "No market matches (both searches returned only unrelated sports markets), so the anchor is a hazard model: Czech cabinets lose roughly 1-2 of ~17 ministers a year, about 10% per minister per year or ~1.5% over 54 days, raised about fourfold for a minister under an acute, cross-party scandal with a dismissal call and a street protest, giving ~6%. I do not go higher because Babiš has explicitly left the matter to the minister rather than criticising him (unlike Zuna, priced at 7%), the opposition lacks the votes, Motoriste are a needed coalition partner, and Klempir already survived protests in March, April and June 2026.",
+       "at": "2026-12-09T20:36:30+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.05,
+       "reason": "Klempíř has survived months of protests, artist disputes and opposition calls for dismissal (Million Chimes demanded his end earlier) and the Babiš government has a stable majority and backs its ministers. Dismissals of ministers in the first year of such a cabinet are rare; the Lidice affair and a Friday demonstration add some pressure, but a 7-week window with a failed no-confidence vote as the likely outcome keeps this low.",
+       "at": "2026-12-09T20:35:51+01:00"
+      }
+     ],
+     "market": null,
+     "note": "New question. The pressure on Oto Klempíř comes from the opposition, the President, the Lidice council and the street, not from inside the coalition: Andrej Babiš calls the dismissal of the Lidice Memorial's director the minister's own decision, and the Motoristé chairman said in June that he would have to propose the minister's removal himself and would not. Klempíř has stayed through three waves of protest this year. The risk is a reshuffle around the cabinet's first-year review on 14 December or a turn by the prime minister if Friday's rally is large.",
+     "note_cs": "Nová otázka. Tlak na Oto Klempíře přichází od opozice, prezidenta, obce Lidice a z ulice, ne z koalice: Andrej Babiš označuje odvolání ředitele Památníku Lidice za rozhodnutí ministra a předseda Motoristů v červnu řekl, že odvolání by musel navrhnout on sám a že to neudělá. Klempíř letos ustál tři vlny protestů. Rizikem je obměna vlády kolem bilance prvního roku 14. prosince nebo obrat premiéra, bude-li páteční demonstrace velká."
     }
    ]
   }
