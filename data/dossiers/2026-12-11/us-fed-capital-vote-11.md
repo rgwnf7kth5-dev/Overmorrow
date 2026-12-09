@@ -102,3 +102,9 @@ No earlier claim of this case in our editions.
 - https://finance.ec.europa.eu/news/commission-proposes-postpone-one-additional-year-market-risk-prudential-requirements-under-basel-iii-2025-06-12_en
 - https://www.pwc.co.uk/industries/financial-services/understanding-regulatory-developments/pra-publishes-final-basel-3-1-rules.html
 - https://www.nationalmortgagenews.com/news/feds-jefferson-voices-concerns-over-basel-iii-capital-proposal (2023 article, not used)
+
+## Overnight facts (morning of 9 Dec 2026, added 05:13 CET)
+
+- ABA Banking Journal (8 Dec, 17:55 ET; https://bankingjournal.aba.com/2026/12/fdic-board-to-meet-thursday-for-votes-on-capital-rules-stablecoin-regulation/), citing an FDIC announcement: the FDIC Board meets on Thursday 10 Dec at 10:00 ET with a possible vote on the final capital rule, alongside GENIUS Act rules and the 2027 budget. (Earlier in this dossier no FDIC meeting had been announced.)
+- The Federal Reserve Board's open-meeting notice for 10 Dec is unchanged (https://www.federalreserve.gov/aboutthefed/boardmeetings/20261210open.htm).
+- Precedent: on 19 March 2026 the federal bank regulators issued their joint release on the proposals the same day as the Fed Board meeting (see above).

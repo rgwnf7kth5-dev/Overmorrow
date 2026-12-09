@@ -115,3 +115,9 @@ Earlier claims of this running story in our editions, oldest first (9; 0 still p
 - https://en.wikipedia.org/wiki/2026_Israeli_legislative_election
 - https://en.wikipedia.org/wiki/Thirty-sixth_government_of_Israel
 - Not readable: https://main.knesset.gov.il/en/news/pressreleases (empty page), https://www.timesofisrael.com/ (HTTP 403), https://www.israelnationalnews.com/news/438180 (HTTP 403), Ynet articles bkuwatnl7x and ryadz2ckxx (headline only).
+
+## Overnight facts (morning of 9 Dec 2026, added 05:13 CET)
+
+- Chili Tropper resigned his Knesset seat on Tuesday evening, 8 Dec (JPost, https://www.jpost.com/israel-news/politics-and-diplomacy/article-917541; Ynet, https://www.ynetnews.com/article/r1c22trlmg). Ynet: he resigned to allow for a possible Thursday swearing-in. The next name on the list, Nir Hagbi, takes the seat. (Earlier in this dossier Tropper was described as staying.)
+- Ynet (updated 23:04 UTC, 8 Dec; https://www.ynetnews.com/article/sktafeilxg) reports the swearing-in planned for 13:30 on Thursday 10 Dec and talks with United Torah Judaism on portfolios running into the night before Wednesday's filing deadline; a UTJ deal is described as able to secure 61 votes.
+- JPost (article 917541) still speaks of "Thursday or this upcoming Sunday"; a strategist quoted by JPost (https://www.jpost.com/israel-news/politics-and-diplomacy/article-917554) expects UTJ to join at the beginning of next week. No report by 04:08 UTC on 9 Dec confirms the UTJ agreement signed or filed.

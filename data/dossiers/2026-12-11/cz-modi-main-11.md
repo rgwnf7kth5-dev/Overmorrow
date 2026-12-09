@@ -95,4 +95,4 @@ No earlier claim of this case in our editions.
 - https://www.morungexpress.com/pm-modis-dec-10-17-four-nation-tour-to-deepen-indias-bilateral-partnerships-mea
 - https://www.dynamitenews.com/international/pm-modis-december-foreign-tour-to-cover-europe-canada-and-us-g20-summit-on-agenda
 - https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Narendra_Modi
-- Not readable: zpravy.kurzy.cz (HTTP 403), aninews.in (HTTP 403), theprint.in (browser check), mea.gov.in press releases and bilateral documents (page renders without its list), narendramodi.in (timeout), idnes.cz search (HTTP 403).
+- Not readable: a Czech financial news site, zpravy at kurzycz (HTTP 403), aninews.in (HTTP 403), theprint.in (browser check), mea.gov.in press releases and bilateral documents (page renders without its list), narendramodi.in (timeout), idnes.cz search (HTTP 403).
