@@ -1,0 +1,192 @@
+{
+ "edition": "2026-12-12",
+ "frozen_at": "2026-12-10T12:27:00+01:00",
+ "summary": "Afternoon: no forecast changes; one correction to the EU finance ministers report.",
+ "summary_cs": "Odpoledne: předpovědi beze změny; jedna oprava ve zprávě o ministrech financí EU.",
+ "revisions": [],
+ "checks": [
+  {
+   "claim": "es-jec-main-12",
+   "at": "2026-12-10T12:26:40+01:00",
+   "agents": [
+    {
+     "role": "base-rate",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-10T12:25:41+01:00",
+     "inputs_blind": [
+      "dossier",
+      "overnight-facts",
+      "reference-data"
+     ],
+     "p_blind": 0.69,
+     "reason_blind": "Base rate 0 of 8 recent count appeals upheld and slip rate 0.076, but JEC sources say not every appeal will be resolved on Friday, so p_held about 0.77 and p_if_held about 0.9.",
+     "at": "2026-12-10T12:25:44+01:00",
+     "inputs": [
+      "dossier",
+      "overnight-facts",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.72,
+     "p_held": 0.8,
+     "p_if_held": 0.9,
+     "reason": "Estrella Digital (10 Dec 10:15) says the JEC examines the PP and Vox Melilla appeals on Friday and La Región that the Thursday session moved to Friday; Libertad Digital and La Región quote JEC sources that some appeals run to 14–15 December, but Melilla is the oldest file. Outcome prior unchanged: 0 of 8 upheld, small risk of an order for census or border records.",
+     "searches": 0
+    },
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-10T12:25:55+01:00",
+     "inputs_blind": [
+      "own-research",
+      "dossier",
+      "overnight-facts"
+     ],
+     "p_blind": 0.64,
+     "reason_blind": "Friday meeting confirmed and Estrella Digital names the Melilla appeals for it; Libertad Digital says some appeals slip to 14–15 December.",
+     "at": "2026-12-10T12:26:00+01:00",
+     "inputs": [
+      "own-research",
+      "dossier",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.64,
+     "p_held": 0.71,
+     "p_if_held": 0.9,
+     "reason": "Timing is the main risk: the Friday meeting is confirmed (El Confidencial, La Región) and Estrella Digital names Melilla for it, but JEC sources quoted by Libertad Digital say not all appeals are done until 14 or 15 December and Melilla could be grouped with the later rulings. If decided, full dismissal is very likely (0 of 8 upheld, the JEC already backed the Melilla board once).",
+     "searches": 5
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-10T12:25:40+01:00",
+     "inputs_blind": [
+      "dossier",
+      "overnight-facts"
+     ],
+     "p_blind": 0.75,
+     "reason_blind": "Friday session confirmed by several outlets, one naming Melilla; 0 of 8 count appeals upheld; main loss a slip to Monday or Tuesday.",
+     "at": "2026-12-10T12:25:44+01:00",
+     "inputs": [
+      "dossier",
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.74,
+     "p_held": 0.8,
+     "p_if_held": 0.93,
+     "reason": "Strongest case against: JEC sources say not all appeals are done until 14–15 December, the observations period ends only on Friday, and the PP vote-buying testimonies could push the JEC to defer Melilla or ask for records. Against that, Melilla is the oldest file, the Friday meeting was convened for it and Estrella Digital names it.",
+     "searches": 0
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-10T12:25:45+01:00",
+     "inputs": [
+      "dossier",
+      "overnight-facts",
+      "reference-data",
+      "signals",
+      "own-research"
+     ],
+     "p": 0.69,
+     "p_held": 0.77,
+     "p_if_held": 0.9,
+     "reason": "No market (rules comparison not applicable); model P(decided Friday) × P(full dismissal | decided) from the other-scheduled slip prior 0.92, cut to 0.77 for the JEC sources saying only most appeals are decided Friday, against Estrella Digital naming Melilla for Friday; 0.9 if decided from 8 of 8 count appeals rejected.",
+     "searches": 1
+    },
+    {
+     "role": "outsider",
+     "model": "claude-sonnet-5-5",
+     "at_blind": "2026-12-10T12:25:37+01:00",
+     "inputs_blind": [
+      "overnight-facts"
+     ],
+     "p_blind": 0.5,
+     "reason_blind": "Hearing completed so a Friday decision on Melilla is likely (about 0.65), dismissal if decided about 0.88.",
+     "at": "2026-12-10T12:25:40+01:00",
+     "inputs": [
+      "overnight-facts",
+      "signals"
+     ],
+     "p": 0.52,
+     "p_held": 0.62,
+     "p_if_held": 0.85,
+     "reason": "Estrella Digital names Melilla for Friday while Libertad Digital says only most appeals are resolved Friday; timing is the main uncertainty, and a partial order for records would resolve NO.",
+     "searches": 0
+    }
+   ],
+   "combined": 0.6658,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "base-rate": 1,
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1,
+     "outsider": 1
+    },
+    "platt": {
+     "a": 0.2432,
+     "b": 1.3521
+    },
+    "version": "2026-12-10"
+   },
+   "calibrated": 0.7641,
+   "spread": 0.22,
+   "morning": 0.75,
+   "market": null,
+   "market_note": "No market or platform question on the JEC appeal (morning market search 9 Dec 19:08 UTC); nothing new found.",
+   "disagreement": {
+    "cause": "genuine",
+    "note": "Spread 0.22, under the 0.25 limit; all five read the same four post-freeze reports and differ on whether Melilla is among the files left for 14–15 December. No market involved."
+   },
+   "red_team": {
+    "for_morning": "The new facts concern timing and on balance back a Friday ruling: Estrella Digital names the Melilla appeals for Friday, La Región says the Thursday meeting moved to Friday (ruling out an early decision), El Confidencial confirms it; on the merits the JEC almost never orders recounts or repeat votes on vote-buying allegations.",
+    "further": "Downward: Libertad Digital quotes JEC sources that Friday resolves only most appeals, the rest by 14 or 15 December, and Melilla is the most contested, fact-heavy file; an order for census or border records counts as in part.",
+    "verdict": "Keep the morning figure; the recomputation (0.76) is below the threshold. The new facts act on p_held (net unchanged to slightly up); nothing bears on p_if_held. Re-forecast at once if a report says Melilla is left for 14 or 15 December.",
+    "model": "claude-opus-5-5",
+    "at": "2026-12-10T12:26:28+01:00"
+   },
+   "decomposition": {
+    "morning": {
+     "p_held": 0.75,
+     "p_if_held": 1
+    },
+    "afternoon": {
+     "p_held": 0.76,
+     "p_if_held": 1
+    }
+   },
+   "decomposition_note": "Stored morning decomposition kept its form (p_if_held 1); forecasters put p_held 0.62–0.80 and p_if_held 0.85–0.93 (geometric-mean product 0.67, calibrated 0.76). The new facts move only p_held.",
+   "note": "Below the display threshold (0.75 to 0.76: 1 point, 0.08 in log-odds); the morning figure stands for readers."
+  }
+ ],
+ "added": [],
+ "factcheck": {
+  "flags": 10,
+  "checked": 10,
+  "wrong": 1,
+  "right": 8,
+  "open": 1,
+  "notes": [
+   "eu-ecofin-dec: nicotine pouches already must carry a positive excise duty (Art. 22(5)); the 2029 report evaluates implementation, not whether a minimum is needed: corrected; not a premise of any claim",
+   "eu-env-council-ets: twelve vs sixteen states in October: open (Polish ministry counts 16 attendees of a 12 October meeting; may count something else)",
+   "us-funding-deadline 45-50 vote, eu-env-council-ets cap path, es-jec-vox-appeals courts, eu-ecofin-dec unanimity, DAC1-DAC9, AML registers, cz-fuel-caps VAT and premium fuels: right or imprecise, not false"
+  ]
+ },
+ "meta": {
+  "unreachable": [
+   "consilium.europa.eu (HTTP 403)",
+   "carbon-pulse.com (HTTP 403)",
+   "ceskatelevize.cz (request rejected)",
+   "republicancloakroom.senate.gov (proxy 502)",
+   "lemonde.fr (HTTP 402)",
+   "aerztezeitung.de (client challenge)",
+   "zakonyprolidi.cz (cookie wall)"
+  ],
+  "findings": "work/2026-12-12/afternoon.md",
+  "no_new_facts": "No material fact after the morning freeze for the US funding, French censure, EU environment, MFF, ECOFIN, Bundestag care, Prague protest, Czech fuel cap and UK GDP stories (only schedule confirmations); the Czech fuel notice for Friday was not yet published at 12:25. No newly announced event for 11 December qualified as a new story."
+ }
+}
