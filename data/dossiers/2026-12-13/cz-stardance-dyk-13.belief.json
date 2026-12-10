@@ -1,0 +1,26 @@
+{
+  "claim": "cz-stardance-dyk-13",
+  "model": "claude-opus-5-5",
+  "started_at": "2026-12-10T19:36:57+01:00",
+  "finished_at": "2026-12-10T19:38:30+01:00",
+  "steps": [
+    {"n": 1, "action": "prior", "target": "reference class: three-pair final of a televoted dance show; slip class tv-scheduled (no slip data needed; live final rarely moved)", "found": "Uniform prior over three finalists, slightly reduced for the small chance the final is not decided that day.",
+     "belief": {"p": 0.33, "confidence": "low", "for": [], "against": ["Two other finalists (Tomášová/Ondráček, Pšenička/Otáhalová)"], "open": ["Who leads in judges' scores and public support", "How the final winner is decided"]}},
+    {"n": 2, "action": "search", "target": "StarDance 2026 finále Vojtěch Dyk Catharina Málek", "found": "Result titles include a ČTK headline (30 Oct 2026) calling Dyk the continuing favourite and confirm the final is planned; no score detail.",
+     "belief": {"p": 0.42, "confidence": "low", "for": ["ČTK headline 30 Oct 2026 names Dyk the favourite (title in search result) — https://www.ceskenoviny.cz/zpravy/2885318"], "against": ["Headline is stale (round 3)"], "open": ["Semifinal scores", "Voting mechanism in the final"]}},
+    {"n": 3, "action": "search", "target": "StarDance semifinále 2026 Dyk Tomášová Pšenička postup do finále body porota", "found": "Found Blesk semifinal recap (6 Dec 2026) with scores.",
+     "belief": {"p": 0.42, "confidence": "low", "for": ["ČTK headline 30 Oct 2026 Dyk favourite — https://www.ceskenoviny.cz/zpravy/2885318"], "against": [], "open": ["Read semifinal recap for scores"]}},
+    {"n": 4, "action": "read", "target": "https://www.blesk.cz/clanek/854268", "found": "Semifinal 5 Dec: first dance Dyk 39/40 (Viennese waltz), Tomášová 39/40, Pšenička 35/40; Sandeva 31 and 34; final planned for 12 Dec 2026.",
+     "belief": {"p": 0.45, "confidence": "low", "for": ["Dyk 39/40 in semifinal waltz, top-equal with Tomášová; judges praise — Blesk 6 Dec 2026 https://www.blesk.cz/clanek/854268", "ČTK 30 Oct 2026 headline Dyk favourite"], "against": ["Tomášová equally strong with judges (39/40)", "Pšenička 35 but popular youngest contestant"], "open": ["Viewer support; whether final is televote-only"]}},
+    {"n": 5, "action": "search", "target": "StarDance finále o vítězi rozhodují diváci hlasování Dyk Tomášová Pšenička favorit", "found": "Results point to a Blesk 4 Dec piece and past finals (Hes 2024 won); no explicit statement of the final voting rule in snippets.",
+     "belief": {"p": 0.45, "confidence": "low", "for": ["Dyk 39/40 semifinal", "ČTK headline Dyk favourite"], "against": ["Tomášová strong with judges"], "open": ["Blesk 4 Dec article on who is strongest"]}},
+    {"n": 6, "action": "read", "target": "https://www.blesk.cz/clanek/854210", "found": "Blesk 4 Dec 2026: pre-semifinal analysis says Dyk is the only semifinalist never below 30 points all season and has no weak discipline; Tomášová seen as lacking a fan base yet she survived the semifinal while Sandeva went out. NOTE: this page turned out to be a bookmakers' article and quoted Fortuna outright odds (Dyk 1.65, Pšenička 3.0) — seen before submit by accident, disclosed here.",
+     "belief": {"p": 0.50, "confidence": "medium", "for": ["Dyk never below 30 judges' points all season, no weak discipline — Blesk 4 Dec 2026 https://www.blesk.cz/clanek/854210", "Dyk 39/40 in semifinal waltz — Blesk 6 Dec 2026 https://www.blesk.cz/clanek/854268", "Dyk is a widely known singer/actor, likely broad voter base"], "against": ["Tomášová survived the semifinal although expected to go out, suggesting late fan mobilisation — Blesk 4 Dec vs semifinal result", "Pšenička rated able to beat Dyk in single dances", "Three-way televote can surprise"], "open": ["Post-semifinal public mood/polls (none found)"]}},
+    {"n": 7, "action": "submit", "target": "", "found": "Submitted p_blind 0.50 (contaminated by accidentally seen pre-semifinal odds).",
+     "belief": {"p": 0.50, "confidence": "medium", "for": ["Dyk never below 30 judges' points all season — https://www.blesk.cz/clanek/854210", "Dyk 39/40 semifinal — https://www.blesk.cz/clanek/854268"], "against": ["Tomášová's surprising semifinal survival", "Pšenička's rise"], "open": []}}
+  ],
+  "p_blind": 0.50,
+  "p": 0.52,
+  "searches": 3,
+  "note": "Blind phase not fully clean: the read at step 6 (https://www.blesk.cz/clanek/854210) unexpectedly contained Fortuna odds, and search titles mentioned 'Bookmakeři: Favoritem ... je stále Dyk'. Signals file read after submit: pre-semifinal Fortuna Dyk 1.65 (~0.55 implied in a four-pair field), no post-semifinal odds, no markets."
+}
