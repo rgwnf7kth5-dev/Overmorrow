@@ -1,0 +1,32 @@
+{
+ "claim": "President Trump signs into law a bill funding the US federal government beyond 11 December 2026 by 23:59 Eastern time on Saturday 12 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-10T19:16:57Z",
+   "ambiguous": true,
+   "scenario": "Trump signs at 23:45 ET on December 10, and the only available listed source is a White House statement giving December 10 as the signing date. One reader treats the signing as YES because it occurred inside the explicit window; another finds that the official statement does not qualify because the criterion accepts only December 11 or 12 as official signing dates.",
+   "yes_requires": "President Trump signs a measure funding all or most federal agencies beyond December 11, 2026, between 23:30 ET on December 10 and 23:59 ET on December 12. The White House or Congress.gov must give December 11 or 12 as the signing date, or AP, Reuters, CBS News, or NBC News must report that the signing occurred within the window.",
+   "decided_by": "The White House bill-signing statement, Congress.gov, or reporting from AP, Reuters, CBS News, or NBC News. If no listed source can yet be read, the claim stays pending rather than resolving NO."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-10T19:17:00Z",
+   "ambiguous": true,
+   "scenario": "Congress passes and the President signs a 'minibus' appropriations package funding several, but not all, remaining federal departments (for example, 4 out of 8 unfunded agencies). Two careful readers could disagree on whether this satisfies the undefined threshold of 'all or most agencies'.",
+   "yes_requires": "Between 23:30 ET on 10 December 2026 and 23:59 ET on 12 December 2026, President Trump signs a measure extending appropriations for all or most federal agencies beyond 11 December 2026.",
+   "decided_by": "A White House 'bill signed' statement or congress.gov listing 11 or 12 December 2026 as the signing date, or a report from AP, Reuters, CBS News, or NBC News confirming the signing occurred within the"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-10T19:17:58Z",
+   "ambiguous": true,
+   "scenario": "The signed measure funds a majority of departments by count but excludes one or more large ones, such as Defense. One reader treats that as most agencies and resolves YES; another treats most as unmet by budget or operational share and resolves NO.",
+   "yes_requires": "Between 23:30 ET on 10 December 2026 and 23:59 ET on 12 December 2026, the President signs a measure extending appropriations for all or most federal agencies (not a single department) past 11 December 2026, and a White House bill-signed statement or congress.gov dates the signing to 11 or 12 December 2026, or AP, Reuters, CBS News, or NBC News reports that the signing had occurred by that deadlin",
+   "decided_by": "The White House bill-signed statement, congress.gov, or AP, Reuters, CBS News, or NBC News; if none of those sources can yet be read, the claim stays pending rather than NO."
+  }
+ ]
+}

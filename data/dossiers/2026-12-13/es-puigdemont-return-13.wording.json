@@ -1,0 +1,32 @@
+{
+ "claim": "Carles Puigdemont enters the building of the Parliament of Catalonia in Barcelona on Saturday 12 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-10T19:17:01Z",
+   "ambiguous": true,
+   "scenario": "If a designated outlet reports that Puigdemont was inside the building but only in a foyer or corridor, one reader could treat the three named locations as examples and resolve YES, while another could treat them as an exhaustive list and resolve NO.",
+   "yes_requires": "At least one designated outlet explicitly reports that Carles Puigdemont was physically inside the Parliament of Catalonia building in Barcelona during the stated CET window on Saturday, 12 December 2026. An outdoor appearance alone does not count.",
+   "decided_by": "Explicit reporting by ACN/Catalan News, EFE, El País, La Vanguardia, or RTVE."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-10T19:17:06Z",
+   "ambiguous": true,
+   "scenario": "The criterion specifies 'inside the building of the Parliament of Catalonia (the institutional reception, the audience office or the Auditorium)'. If Puigdemont enters the Parliament building—for example, entering the entrance vestibule, a corridor, the plenary hall (hemicicle), or being detained just inside the doors—without specifically entering one of those three parenthetically listed rooms, two careful readers could disagree on whether the parenthetical list is strictly exhaustive or merely illustrative.",
+   "yes_requires": "Carles Puigdemont must be physically inside the building of the Parliament of Catalonia in Barcelona between 00:00 and 23:59 CET on Saturday, 12 December 2026.",
+   "decided_by": "Explicit reports by ACN/Catalan News, EFE, El País, La Vanguardia, or RTVE."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-10T19:17:25Z",
+   "ambiguous": true,
+   "scenario": "A listed outlet reports that he entered the Parliament building, the chamber, or another interior space, but does not say he was in the institutional reception, the audience office, or the Auditorium. One reader treats any reported presence inside the building as YES; another counts only those three named spaces.",
+   "yes_requires": "Between 00:00 and 23:59 CET on 12 December 2026, Carles Puigdemont is inside the Parliament of Catalonia building in Barcelona, in the institutional reception, the audience office, or the Auditorium, and that presence is explicitly reported by at least one of ACN/Catalan News, EFE, El País, La Vanguardia, or RTVE.",
+   "decided_by": "Explicit reporting by ACN/Catalan News, EFE, El País, La Vanguardia, or RTVE."
+  }
+ ]
+}

@@ -564,7 +564,22 @@
        "note": "Two shutdown markets (Kalshi, Polymarket) found; no market on the day of signature."
       },
       "dossier": "data/dossiers/2026-12-13/us-funding-signed-13.md",
-      "signals": "data/dossiers/2026-12-13/us-funding-signed-13.signals.md"
+      "signals": "data/dossiers/2026-12-13/us-funding-signed-13.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-10T19:09:36Z",
+         "p_blind": 0.82,
+         "p": 0.88,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      },
      "probability": 0.94
     },
@@ -788,7 +803,51 @@
       },
       "dossier": "data/dossiers/2026-12-13/us-funding-friday-13.md",
       "signals": "data/dossiers/2026-12-13/us-funding-friday-13.signals.md",
-      "adjustment": "Dependent claim (METHODOLOGY 20): the published figure is the main claim's published figure × p_if + (1 − it) × p_if_not, with p_if and p_if_not the geometric means of the five forecasters' odds; the calibration acts through the main claim."
+      "adjustment": "Dependent claim (METHODOLOGY 20): the published figure is the main claim's published figure × p_if + (1 − it) × p_if_not, with p_if and p_if_not the geometric means of the five forecasters' odds; the calibration acts through the main claim.",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-10T19:09:33Z",
+         "p_blind": 0.16,
+         "p": 0.35,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-10T19:12:58Z",
+         "p": 0.78,
+         "searches": 5,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-13/us-funding-friday-13.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-10T19:13:26Z",
+         "p": 0.8,
+         "searches": 8,
+         "sources": 11,
+         "trace": "data/dossiers/2026-12-13/us-funding-friday-13.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-10T19:13:40Z",
+         "p": 0.64,
+         "searches": 11,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-13/us-funding-friday-13.research.json"
+        }
+       ]
+      }
      },
      "probability": 0.27
     }
@@ -1004,6 +1063,21 @@
        "p_held": 0.93,
        "p_if_held": 0.999,
        "p_if_not_held": 0
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-10T19:09:28Z",
+         "p_blind": 0.95,
+         "p": 0.95,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
       }
      },
      "probability": 0.96
@@ -1179,7 +1253,22 @@
       },
       "dossier": "data/dossiers/2026-12-13/es-puigdemont-crowd-13.md",
       "signals": "data/dossiers/2026-12-13/es-puigdemont-crowd-13.signals.md",
-      "adjustment": "Dependent claim (METHODOLOGY 20): the published figure is the main claim's published figure × p_if + (1 − it) × p_if_not, with p_if and p_if_not the geometric means of the five forecasters' odds; the calibration acts through the main claim."
+      "adjustment": "Dependent claim (METHODOLOGY 20): the published figure is the main claim's published figure × p_if + (1 − it) × p_if_not, with p_if and p_if_not the geometric means of the five forecasters' odds; the calibration acts through the main claim.",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-10T19:09:33Z",
+         "p_blind": 0.3,
+         "p": 0.35,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      },
      "probability": 0.49
     }
@@ -1395,6 +1484,50 @@
        "p_held": 0.9612,
        "p_if_held": 0.645,
        "p_if_not_held": 0
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-10T19:09:33Z",
+         "p_blind": 0.72,
+         "p": 0.73,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-10T19:15:30Z",
+         "p": 0.42,
+         "searches": 4,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-13/de-afd-protest-13.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-10T19:16:14Z",
+         "p": 0.72,
+         "searches": 6,
+         "sources": 16,
+         "trace": "data/dossiers/2026-12-13/de-afd-protest-13.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-10T19:16:52Z",
+         "p": 0.64,
+         "searches": 9,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-13/de-afd-protest-13.research.json"
+        }
+       ]
       }
      },
      "probability": 0.62
@@ -1621,6 +1754,50 @@
        "new_decisive_fact": false,
        "rerun": false,
        "note": "No new decisive fact: the spread stands and the evidence is mixed."
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-10T19:09:30Z",
+         "p_blind": 0.72,
+         "p": 0.72,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-10T19:11:52Z",
+         "p": 0.62,
+         "searches": 3,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-13/cz-mvcr-outage-13.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-10T19:12:23Z",
+         "p": 0.8,
+         "searches": 6,
+         "sources": 12,
+         "trace": "data/dossiers/2026-12-13/cz-mvcr-outage-13.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-10T19:12:46Z",
+         "p": 0.64,
+         "searches": 11,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-13/cz-mvcr-outage-13.research.json"
+        }
+       ]
       }
      },
      "probability": 0.76
@@ -1893,6 +2070,50 @@
        ],
        "new_decisive_fact": true,
        "rerun": true
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-10T19:10:33Z",
+         "p_blind": 0.38,
+         "p": 0.42,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-10T19:14:19Z",
+         "p": 0.3,
+         "searches": 6,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-13/cz-stardance-psenicka-13.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-10T19:15:20Z",
+         "p": 0.38,
+         "searches": 7,
+         "sources": 13,
+         "trace": "data/dossiers/2026-12-13/cz-stardance-psenicka-13.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-10T19:16:02Z",
+         "p": 0.32,
+         "searches": 16,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-13/cz-stardance-psenicka-13.research.json"
+        }
+       ]
       }
      },
      "probability": 0.42,
@@ -2137,6 +2358,50 @@
        ],
        "new_decisive_fact": true,
        "rerun": true
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-10T19:10:23Z",
+         "p_blind": 0.37,
+         "p": 0.3,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-10T19:13:36Z",
+         "p": 0.38,
+         "searches": 6,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-13/cz-stardance-tomasova-13.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-10T19:14:03Z",
+         "p": 0.25,
+         "searches": 5,
+         "sources": 12,
+         "trace": "data/dossiers/2026-12-13/cz-stardance-tomasova-13.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-10T19:14:51Z",
+         "p": 0.31,
+         "searches": 18,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-13/cz-stardance-tomasova-13.research.json"
+        }
+       ]
       }
      },
      "probability": 0.41
@@ -2391,7 +2656,49 @@
         "searches": 3,
         "trace": "data/dossiers/2026-12-13/cz-stardance-dyk-13.belief.json",
         "note": "Run before the research step on the rules of the final; its blind phase was not clean (one page it read quoted bookmakers' odds), as the trace says."
-       }
+       },
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-10T19:10:41Z",
+         "p_blind": 0.22,
+         "p": 0.34,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-10T19:11:28Z",
+         "p": 0.32,
+         "searches": 6,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-13/cz-stardance-dyk-13.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-10T19:11:25Z",
+         "p": 0.38,
+         "searches": 5,
+         "sources": 11,
+         "trace": "data/dossiers/2026-12-13/cz-stardance-dyk-13.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-10T19:12:14Z",
+         "p": 0.38,
+         "searches": 10,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-13/cz-stardance-dyk-13.research.json"
+        }
+       ]
       }
      },
      "probability": 0.16
@@ -3309,5 +3616,45 @@
    "status": "researched, forecast and not proposed",
    "why": "The five forecasters put an agreement by Saturday night at 13% (0.09 to 0.30). Nothing else in the story is dated for Saturday, so it could only run as a report that a deal did not come. The edition’s single allowance for a main claim under 50% goes to the StarDance final, where something does happen and the favourite of three stands at 42%; the Belgian conclave goes to the diary with its next step (De Wever’s deadline of 1 January). If a deal is announced on Friday, the morning run may bring the story back for what the agreement contains."
   }
- ]
+ ],
+ "external_run": {
+  "at": "2026-12-10T19:19:30Z",
+  "providers": [
+   "openai gpt-6.2-sol",
+   "google gemini-4-argon",
+   "xai grok-4.7"
+  ],
+  "binary_claims": 9,
+  "forecasts": 9,
+  "contested": [
+   "cz-stardance-dyk-13",
+   "cz-mvcr-outage-13",
+   "us-funding-friday-13",
+   "cz-stardance-tomasova-13",
+   "cz-stardance-psenicka-13",
+   "de-afd-protest-13"
+  ],
+  "research": 18,
+  "wording_flags": [
+   {
+    "claim": "us-funding-signed-13",
+    "flagged_by": [
+     "openai",
+     "google",
+     "xai"
+    ],
+    "file": "data/dossiers/2026-12-13/us-funding-signed-13.wording.json"
+   },
+   {
+    "claim": "es-puigdemont-return-13",
+    "flagged_by": [
+     "openai",
+     "google",
+     "xai"
+    ],
+    "file": "data/dossiers/2026-12-13/es-puigdemont-return-13.wording.json"
+   }
+  ],
+  "failed": []
+ }
 }

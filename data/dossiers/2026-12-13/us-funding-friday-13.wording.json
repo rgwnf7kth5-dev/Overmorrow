@@ -1,0 +1,32 @@
+{
+ "claim": "President Trump signs the bill funding the US federal government beyond 11 December 2026 on Friday 11 December 2026 (Eastern time), before funding lapses at midnight.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-10T19:16:56Z",
+   "ambiguous": true,
+   "scenario": "If Reuters reports that Trump signed at 11:59:30 p.m. ET on December 11, one reader could resolve YES because the signing occurred before midnight, while another could resolve NO because it occurred after the event window's explicit 11:59:00 p.m. cutoff.",
+   "yes_requires": "President Trump must sign a measure extending federal appropriations for all or most agencies beyond December 11, 2026, on Friday, December 11, Eastern time, within the stated event window.",
+   "decided_by": "A White House bill-signing statement or Congress.gov giving December 11 as the signing date, or an AP, Reuters, CBS News, or NBC News report confirming that he signed before midnight ET on December 11"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-10T19:16:59Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "President Trump must sign a legislative measure extending appropriations for all or most federal agencies beyond December 11, 2026, on Friday, December 11, 2026, before midnight Eastern Time.",
+   "decided_by": "A White House 'bill signed' statement, congress.gov, AP, Reuters, CBS News, or NBC News."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-10T19:17:44Z",
+   "ambiguous": true,
+   "scenario": "He signs on Friday a partial continuing resolution that funds many but not all agencies—for example a majority of departments by count but not by spending—and the official sources date it 11 December. One reader treats that as “most agencies” and resolves YES; the other, seeing the same bill, does not and resolves NO. Readers can also split if one named source dates the signature Friday and another places it after midnight ET on the 12th, since the YES and NO clauses would both apply and neither is prioritized, or if the only reported time is after the window’s 23:59:00 ET end but still before",
+   "yes_requires": "President Trump signs a measure extending appropriations for all or most federal agencies past 11 December 2026, and either a White House “bill signed” statement or congress.gov gives Friday 11 December 2026 as that signing day, or AP, Reuters, CBS News, or NBC News reports he signed it before midnight Eastern time that Friday; the signing must also fall in the event window.",
+   "decided_by": "The White House bill-signed statement, congress.gov, or AP, Reuters, CBS News, or NBC News, under the stated YES/NO rules and the America/New_York event window."
+  }
+ ]
+}

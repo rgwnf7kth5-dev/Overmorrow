@@ -1,0 +1,32 @@
+{
+ "claim": "The rally called by Campact and Fridays for Future at the Brandenburg Gate in Berlin on Saturday 12 December 2026 takes place and the Berlin police put the number of participants at 10,000 or more.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-10T19:17:13Z",
+   "ambiguous": true,
+   "scenario": "The criterion refers to a reporting deadline but specifies only the event window. If the rally takes place in that window and rbb24 first reports a police peak of 12,000 the next morning, one reader could resolve YES because the window governs when the rally must occur, while another could leave it pending because they treat the end of the event window as the reporting deadline.",
+   "yes_requires": "The Campact and Fridays for Future rally at Platz des 18. März must take place during the stated Berlin-time window on 12 December 2026. By the reporting deadline, an eligible outlet must report a Berlin police peak estimate of at least 10,000. A police estimate that also includes the 14:00 PRÜF rally at Pariser Platz qualifies. If police give no number, their description must be “Zehntausende” or",
+   "decided_by": "The highest applicable Berlin police estimate or, if no number is given, the police description, as reported by dpa, rbb24, tagesschau.de, Tagesspiegel, or Berliner Zeitung. Organisers’ estimates do n"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-10T19:17:14Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The rally called by Campact and Fridays for Future at the Brandenburg Gate (Platz des 18. März) must take place on Saturday, 12 December 2026 between 14:00 and 23:59 Berlin time, and the highest participant figure given by the Berlin police (including a combined figure with the 14:00 PRÜF rally at Pariser Platz) must be at least 10,000, or described by police without a number as 'Zehntausende' or ",
+   "decided_by": "Berlin police figures or descriptions as reported by dpa, rbb24, tagesschau.de, Tagesspiegel, or Berliner Zeitung."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-10T19:19:03Z",
+   "ambiguous": true,
+   "scenario": "The called rally is postponed, but a gathering still forms at Platz des 18. März on Saturday afternoon and a listed outlet quotes police at 12,000 in der Spitze for it. One reader treats that assembly as the rally having been held (YES); the other treats the called rally as not held that day (NO).",
+   "yes_requires": "The Campact and Fridays for Future rally is held at the Brandenburg Gate (Platz des 18. März) on Saturday 12 December 2026 and occurs within 14:00–23:59 Europe/Berlin, and dpa, rbb24, tagesschau.de, Tagesspiegel, or Berliner Zeitung reports a Berlin police figure for it of at least 10,000 (the highest figure, including 'in der Spitze', and including a figure that also covers the 14:00 PRÜF rally a",
+   "decided_by": "The Berlin police figure or wording, as reported by dpa, rbb24, tagesschau.de, Tagesspiegel, or Berliner Zeitung; the organisers' figure does not count."
+  }
+ ]
+}
