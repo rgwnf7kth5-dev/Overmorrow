@@ -6,10 +6,8 @@
       "nrsr.sk vote records (bot check)",
       "customs.gov.cn (no readable figure)"
     ],
-    "pending": [
-      "eu-epsco-meddev-9"
-    ],
-    "pending_note": "Run of 10 Dec 05:00: 21 of 22 claims resolved; eu-epsco-meddev-9 left pending: the Council's pages refuse the reader and no independent outlet reporting the outcome was found; retry in the next run (72 h limit 13 Dec 05:00)."
+    "pending": [],
+    "pending_note": "Run of 10 Dec 05:00: 21 of 22 claims resolved; eu-epsco-meddev-9 left pending: the Council's pages refuse the reader and no independent outlet reporting the outcome was found; retry in the next run (72 h limit 13 Dec 05:00). Run of 11 Dec 05:05: eu-epsco-meddev-9 resolved yes from Pharmazeutische Zeitung and the Czech Health Ministry (Council site still 403)."
   },
   "results": [
     {
@@ -124,7 +122,7 @@
     {
       "claim": "cz-unemp-nov-9",
       "outcome": "measured",
-      "value": 5.0,
+      "value": 5,
       "evidence": "https://up.gov.cz/nezamestnanost-v-cesku-listopad-2026",
       "note": "The Labour Office's release of 8 December 2026 gives the share of unemployed persons at 30 November 2026 as 5.0 % (371,650 job seekers).",
       "resolved_at": "2026-12-10T05:12:00+01:00",
@@ -346,6 +344,22 @@
         ],
         "disagree": [],
         "note": "Both models report 30.2% in US dollar terms, matching the AFP report read directly."
+      }
+    },
+    {
+      "claim": "eu-epsco-meddev-9",
+      "outcome": "yes",
+      "evidence": "https://www.pharmazeutische-zeitung.de/eu-staaten-einigen-sich-auf-gemeinsame-position-172559/",
+      "note": "The Council pages refuse the reader; Pharmazeutische Zeitung (8 Dec, 15:30) reports that EU health ministers at the EPSCO Council that day agreed a common position on the medical-devices (MDR) reform, and the Czech Health Ministry press release reports the Council meeting backed the simplification of the rules.",
+      "resolved_at": "2026-12-11T05:05:00+01:00",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both cite the Council press release and meeting page of 8 Dec, which report the negotiating mandate agreed, consistent with the two outlets read."
       }
     }
   ],
