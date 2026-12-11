@@ -1,0 +1,204 @@
+{
+ "edition": "2026-12-13",
+ "frozen_at": "2026-12-11T12:27:00+01:00",
+ "summary": "Afternoon: Portál občana unlikely back before Monday; one forecast lowered.",
+ "summary_cs": "Odpoledne: Portál občana se před pondělím spíš nevrátí; jedna předpověď snížena.",
+ "revisions": [
+  {
+   "claim": "cz-mvcr-outage-13",
+   "probability": 0.35,
+   "kind": "forecast",
+   "reason": "At Friday's press conference Interior Minister Metnar said he expects the vast majority of agendas back by Monday and his deputy refused to promise a date; DIA says Portál občana stays down until the ministry's systems run again, although the base registers and NIA are back (forecasters 0.35, 0.37, 0.34, 0.33, 0.33).",
+   "reason_cs": "Ministr vnitra Metnar v pátek na tiskové konferenci řekl, že drtivou většinu agend čeká obnovenou do pondělí, a jeho náměstek odmítl slíbit termín; podle DIA zůstane Portál občana mimo provoz, dokud nepoběží systémy ministerstva, přestože základní registry a NIA už fungují (odhady 0,35; 0,37; 0,34; 0,33; 0,33).",
+   "sources": [
+    {
+     "title": "ČTK: Metnar: Kyberútok byl velmi razantní, weby odstaveny preventivně (11 Dec 2026, 10:24)",
+     "url": "https://www.ceskenoviny.cz/zpravy/zive-tiskova-konference-metnara-ke-kyberutoku-na-weby-ministerstva-vnitra/2913857"
+    },
+    {
+     "title": "ISVS.CZ: Kyberútok na vnitro: registry a NIA běží, doklady a evidence obyvatel jsou stále omezené (11 Dec 2026, 12:17)",
+     "url": "https://www.isvs.cz/kyberutok-na-vnitro-registry-a-nia-bezi-doklady-a-evidence-obyvatel-jsou-stale-omezene/"
+    },
+    {
+     "title": "DIA: Dočasná nedostupnost Portálu občana, PVS a eDokladů (11 Dec 2026)",
+     "url": "https://www.dia.gov.cz/cs"
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "claim": "cz-mvcr-outage-13",
+   "at": "2026-12-11T12:25:00+01:00",
+   "agents": [
+    {
+     "role": "base-rate",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-11T12:22:10+01:00",
+     "inputs_blind": [
+      "dossier",
+      "overnight-facts",
+      "reference-data"
+     ],
+     "p_blind": 0.55,
+     "reason_blind": "The wide class (9 of 9 state web outages restored within about 50 h) is mostly DDoS cases; this is a precautionary shutdown after an intrusion like 29 Nov (about 48 h, a day later than first expected), with a wider scope and a window ending about 54 h after the start.",
+     "base_rate": {
+      "class": "Czech state portals switched off as a precaution after an intrusion, restored within about 54 h (narrow)",
+      "rate": 0.6,
+      "n": 1,
+      "source": "data/dossiers/2026-12-13/cz-mvcr-outage-13.md, Base rate (29 Nov–1 Dec 2026)"
+     },
+     "at": "2026-12-11T12:23:40+01:00",
+     "inputs": [
+      "dossier",
+      "overnight-facts",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.35,
+     "reason": "Metnar aims at the vast majority of agendas by Monday with weekend work, Klučka refuses to promise a date, and DIA says the portal stays down until the ministry services run again: restoration points past Saturday 23:59. The quick return of the base registers and NIA leaves some chance of an earlier portal return.",
+     "searches": 0
+    },
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-11T12:22:40+01:00",
+     "inputs_blind": [
+      "own-research"
+     ],
+     "p_blind": 0.4,
+     "reason_blind": "Metnar at the 10:24 press conference: weekend work, vast majority of agendas back by Monday; Klučka: irresponsible to promise a date; registers and NIA back; DIA still lists Portál občana, PVS and eDoklady as down (11 Dec).",
+     "at": "2026-12-11T12:23:10+01:00",
+     "inputs": [
+      "own-research",
+      "dossier",
+      "overnight-facts",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.37,
+     "reason": "The partial restoration shows progress, but the portal depends on the ministry network, which is still off, and the minister's own target for most agendas is Monday. In the only close precedent the restoration came a day later than first expected after security testing.",
+     "searches": 2
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-11T12:22:20+01:00",
+     "inputs_blind": [
+      "dossier",
+      "overnight-facts",
+      "reference-data"
+     ],
+     "p_blind": 0.55,
+     "reason_blind": "Intrusion-type wording, the one comparable case took about 48 h and slipped a day; wider scope here; the window ends Saturday night and needs a statement naming the portal.",
+     "at": "2026-12-11T12:23:45+01:00",
+     "inputs": [
+      "dossier",
+      "overnight-facts",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.34,
+     "reason": "Strongest case against: the official expectation (most agendas by Monday) sits a day and a half after the deadline, the portal sits on the unsegmented ministry network and needs the agenda systems that are still off, then DIA security testing and an explicit statement. For YES: staged, fast restoration so far; \"by Monday\" may be an outer bound.",
+     "searches": 0
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-11T12:23:50+01:00",
+     "inputs": [
+      "dossier",
+      "overnight-facts",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.33,
+     "reason": "No market (none found in the morning search). Lognormal time-to-restoration from Thu 17:50, median moved from 45–50 h to about 70 h for Metnar's Monday target, sigma 0.6; conditional on still down at 18.7 h this gives about 0.32 for an official statement by Sat 23:59 (about 54 h); a little added because the portal is a DIA service that could return ahead of the agendas.",
+     "searches": 0
+    },
+    {
+     "role": "outsider",
+     "model": "claude-sonnet-5-5",
+     "at_blind": "2026-12-11T12:22:05+01:00",
+     "inputs_blind": [
+      "union-of-facts"
+     ],
+     "p_blind": 0.5,
+     "reason_blind": "Registers and NIA back within about 18 h; the portal is a front end that could return within the 36 h left; against: unsegmented network, no restoration time, weekend.",
+     "at": "2026-12-11T12:23:50+01:00",
+     "inputs": [
+      "union-of-facts",
+      "overnight-facts"
+     ],
+     "p": 0.33,
+     "reason": "Metnar's target of the vast majority of agendas by Monday and Klučka's refusal to name a date put the main restoration after the deadline; the portal could still come back early as a priority front end.",
+     "searches": 0
+    }
+   ],
+   "combined": 0.3438,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "base-rate": 1,
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1,
+     "outsider": 1
+    },
+    "platt": {
+     "a": 0.2437,
+     "b": 1.3531
+    },
+    "version": "2026-12-11"
+   },
+   "calibrated": 0.3474,
+   "spread": 0.04,
+   "morning": 0.76,
+   "market": null,
+   "market_note": "No market or platform question on the outage (morning market search 10 Dec 17:53 UTC found none); nothing new.",
+   "disagreement": {
+    "cause": "genuine",
+    "note": "Spread 0.04 after the Metnar press-conference fact, found by the evidence forecaster, was given to the other four (their earlier finals without it: base-rate 0.50, adversarial 0.54, anchor 0.52, outsider 0.50). No market involved."
+   },
+   "red_team": {
+    "model": "claude-opus-5-5",
+    "at": "2026-12-11T12:26:30+01:00",
+    "for_morning": "The portal's main dependencies came back fast (base registers overnight, NIA, the login identity, on Friday morning); the portal could reopen in reduced form without the agenda back-ends, Metnar's Monday is a ceiling for the whole agenda estate, and in the 29 Nov case DIA announced the return about 48 h after the shutdown, inside a 54 h window. But no source says the portal can run without the agenda systems; DIA's own notice ties it to the ministry services still off, so this case is speculative.",
+    "further": "Every official signal points past Saturday: Monday target, no date, DIA ties the portal to the ministry services, the portal is the exposed IIS front end that was itself breached on 29 Nov and is a natural candidate to come back last after testing; the 29 Nov return slipped a day. On this view 0.20–0.25.",
+    "verdict": "The case for the revision is clearly stronger; the morning base rate (mostly DDoS cases) no longer fits once officials described a staged, weekend-long, safety-first restoration aimed at Monday. The new facts move timing (p_held), not the outcome. Nothing newer found at 12:25 CET (DIA notice unchanged, portal unreachable). Recommended 0.33; the combined 0.35 is within two points and stands."
+   },
+   "decomposition": {
+    "morning": {
+     "p_held": 0.76,
+     "p_if_held": 1
+    },
+    "afternoon": {
+     "p_held": 0.35,
+     "p_if_held": 1
+    }
+   },
+   "decomposition_note": "slip_class none; the claim is itself a timing question (restoration within the window), so the new facts move only p_held; nothing bears on whether a restoration, once made, is announced.",
+   "note": "Revision published: 0.76 to 0.35 (41 points)."
+  }
+ ],
+ "added": [],
+ "factcheck": {
+  "flags": 0,
+  "checked": 0,
+  "wrong": 0,
+  "right": 0,
+  "open": 0,
+  "notes": [
+   "data/external/factcheck/2026-12-13.json: no flags for any of the five stories."
+  ]
+ },
+ "meta": {
+  "unreachable": [
+   "aroundprague.cz (HTTP 403)",
+   "thehill.com (HTTP 403)",
+   "obcan.portal.gov.cz and mvcr.gov.cz (no answer)"
+  ],
+  "findings": "work/2026-12-13/afternoon.md",
+  "no_new_facts": "No material fact after the morning freeze for the US funding signature (Senate vote still set for Friday), Puigdemont's return, the Berlin rally or the StarDance final. No newly announced event for 12 December qualified as a new story; nightly air attacks excluded by rule."
+ }
+}
