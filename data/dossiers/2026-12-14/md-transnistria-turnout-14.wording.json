@@ -1,0 +1,32 @@
+{
+ "claim": "Turnout in the \"presidential election\" held in Transnistria on Sunday 13 December 2026, as announced by the region's election commission after the polls close, is 35% or higher, about the level of the 2021 presidential vote.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-11T19:17:51Z",
+   "ambiguous": true,
+   "scenario": "If the vote is held on 13 December but the commission first announces full-day turnout of at least 35.0% just after midnight local time, one reader could resolve YES because the vote occurred within the event window and the criterion sets no announcement deadline. Another could resolve NO because they read the event window’s 23:59 cutoff as applying to the announcement as well.",
+   "yes_requires": "The vote must be held on Sunday, 13 December 2026, and the commission’s first post-close announcement of full-day turnout as of 20:00 local time, including early voting, must be at least 35.0%. If that announcement gives only a voter count, at least 137,023 of the 391,494 registered voters must have voted. Later corrections do not count.",
+   "decided_by": "The Transnistrian Central Election Commission’s first qualifying announcement, as reported by Novosti Pridnestrovya, TASS, Interfax, RIA Novosti, NewsMaker, or Radio Europa Liberă. If none of those so"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-11T19:17:56Z",
+   "ambiguous": true,
+   "scenario": "The Event Window requires the event to happen before 23:59 on 13 December 2026 (saying the claim is NO otherwise), while the Criterion relies on the commission's announcement after polls close at 20:00. If the vote occurs on 13 December, polls close at 20:00, and the commission's first full-day turnout figure of >=35.0% is not announced until the morning of 14 December 2026, two readers could disagree on whether the event happened within the window (resolving YES) or missed the 23:59 deadline (resolving NO).",
+   "yes_requires": "The presidential election in Transnistria is held on Sunday, 13 December 2026, and the first full-day turnout figure (including early voting, at the 20:00 poll close) announced by the Transnistrian Central Election Commission is 35.0% or higher (or at least 137,023 voters if only a raw count is given).",
+   "decided_by": "The first post-poll-close announcement by the Transnistrian Central Election Commission, as reported by Novosti Pridnestrovya, TASS, Interfax, RIA Novosti, NewsMaker, or Radio Europa Liberă."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-11T19:20:08Z",
+   "ambiguous": true,
+   "scenario": "The named outlets disagree about that first commission figure, one reporting 34.7% and another 35.4%, and the wording does not say which source or timestamp controls. One reader uses the earliest report and resolves NO; another treats any listed report of a commission figure at or above 35.0% as sufficient and resolves YES.",
+   "yes_requires": "The vote is held on 13 December 2026, and the first full-day turnout for the whole vote (early voting included, as of the close of polls at 20:00 local time) that the Transnistrian Central Election Commission announces after the polls close, as reported by Novosti Pridnestrovya, TASS, Interfax, RIA Novosti, NewsMaker, or Radio Europa Liberă, is 35.0% or higher (or at least 137,023 voters if only a",
+   "decided_by": "The Transnistrian Central Election Commission’s first post-close full-day turnout announcement, as reported by those named outlets; a later correction does not count."
+  }
+ ]
+}

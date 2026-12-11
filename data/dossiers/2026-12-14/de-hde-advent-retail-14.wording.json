@@ -1,0 +1,32 @@
+{
+ "claim": "The survey of retailers by the German retail federation HDE on the week before the third Advent, published by 23:59 CET on Sunday 13 December 2026, finds more than half of the retailers surveyed dissatisfied with business in that week.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-11T19:18:02Z",
+   "ambiguous": true,
+   "scenario": "If dpa reports a qualifying majority at 18:00 CET on 11 December, one reader could resolve YES because the criterion accepts dpa reports published on or before 13 December. Another could resolve NO because the report appeared before the event window opened at 19:00 CET on 11 December.",
+   "yes_requires": "By 23:59 CET on 13 December 2026, an HDE press release on einzelhandel.de dated 13 December or earlier, or a dpa report published by 13 December, must report that more than 50% of surveyed retailers were dissatisfied with business in the week before the third Advent. Wording such as 'a majority' or 'most' counts; dissatisfaction with the Christmas season so far does not.",
+   "decided_by": "The publication timing and the week-specific survey result in the qualifying HDE press release or dpa report."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-11T19:18:06Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Handelsverband Deutschland (HDE) must publish its survey of retailers regarding the week before the third Advent by 23:59 CET on 13 December 2026 (via einzelhandel.de or dpa), and the release must state that more than 50 percent (or a majority, more than half, or most) of surveyed retailers were dissatisfied with business in that specific week.",
+   "decided_by": "Handelsverband Deutschland (HDE) press release on einzelhandel.de or dpa reporting."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-11T19:19:49Z",
+   "ambiguous": true,
+   "scenario": "The einzelhandel.de text is dated 13.12.2026 and says more than half of retailers were dissatisfied with that week's business, but the page or dpa copy becomes available only on Monday 14 December. One reader treats the 13.12.2026 date as timely publication and resolves YES; another treats Monday availability as publication after the deadline and the event window and resolves NO.",
+   "yes_requires": "By 23:59 CET on 13 December 2026, HDE publishes its retailer survey on the week before the third Advent as a press release on einzelhandel.de dated 13.12.2026 or earlier, or as a dpa copy published on or before 13 December, and that text puts the share of surveyed retailers dissatisfied with business in that week above 50 percent (wording that a majority, more than half, or most are dissatisfied w",
+   "decided_by": "The HDE press release on einzelhandel.de and/or a dpa copy of that survey, read against the stated criterion and event window."
+  }
+ ]
+}

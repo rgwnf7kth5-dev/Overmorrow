@@ -250,7 +250,7 @@
     "combined": 0.01,
     "entry": true,
     "weekly": true,
-    "spread": 0.0
+    "spread": 0
    },
    {
     "id": "rs-student-list-pm",
@@ -412,7 +412,7 @@
        "source": "own count from mfa.gov.cn / fmprc.gov.cn announcement and arrival pages (table in the dossier); exception: Lima, November 2024 (arrived the day after)",
        "hint": {
         "class": "the same, trips to the United States only (San Francisco 2023, Washington 2026)",
-        "rate": 1.0,
+        "rate": 1,
         "n": 2
        }
       },
@@ -580,6 +580,21 @@
        "p_held": 0.99,
        "p_if_held": 0.9596,
        "p_if_not_held": 0
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-11T19:09:30Z",
+         "p_blind": 0.88,
+         "p": 0.87,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
       }
      },
      "probability": 0.95
@@ -658,12 +673,12 @@
       "disagreement": null,
       "base_rate": {
        "class": "Outages of Czech state web services after attacks or failures 2022–2026 with a known restoration time: restored within about 78 h of the start",
-       "rate": 1.0,
+       "rate": 1,
        "n": 9,
        "source": "own count, data/dossiers/2026-12-14/cz-mvcr-outage-14.md (Base rate; rows sourced in data/dossiers/2026-12-13/cz-mvcr-outage-13.md). Mostly DDoS and failures fixed within hours; this outage has already lasted 25 h, longer than eight of the nine",
        "hint": {
         "class": "Precautionary shutdown after an intrusion lasting more than 24 h (Portál občana 29 Nov–1 Dec 2026, restored at about 48 h, a day later than first expected)",
-        "rate": 1.0,
+        "rate": 1,
         "n": 1
        }
       },
@@ -705,7 +720,7 @@
         "searches": 0,
         "base_rate": {
          "class": "Czech state web outage restored within ~78 h (narrow: precautionary shutdown after intrusion)",
-         "rate": 1.0,
+         "rate": 1,
          "n": 9,
          "source": "dossier cz-mvcr-outage-14 table; narrow hint n=1 at ~48 h"
         },
@@ -748,7 +763,7 @@
         "model": "claude-opus-5-5",
         "base_rate": {
          "class": "Czech state web service outages, restored within ~78 h",
-         "rate": 1.0,
+         "rate": 1,
          "n": 9,
          "source": "dossier own count"
         },
@@ -822,7 +837,51 @@
        "note": "No market or platform question on the outage or on the portal's restoration; all results unrelated."
       },
       "dossier": "data/dossiers/2026-12-14/cz-mvcr-outage-14.md",
-      "signals": "data/dossiers/2026-12-14/cz-mvcr-outage-14.signals.md"
+      "signals": "data/dossiers/2026-12-14/cz-mvcr-outage-14.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-11T19:09:31Z",
+         "p_blind": 0.42,
+         "p": 0.58,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-11T19:12:17Z",
+         "p": 0.67,
+         "searches": 5,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-14/cz-mvcr-outage-14.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-11T19:12:48Z",
+         "p": 0.62,
+         "searches": 6,
+         "sources": 8,
+         "trace": "data/dossiers/2026-12-14/cz-mvcr-outage-14.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-11T19:13:27Z",
+         "p": 0.34,
+         "searches": 10,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-14/cz-mvcr-outage-14.research.json"
+        }
+       ]
+      }
      },
      "probability": 0.54
     }
@@ -904,12 +963,12 @@
       "disagreement": null,
       "base_rate": {
        "class": "Rounds of Belgian federal budget talks 2021-2026 that were dated or billed as decisive (8 rounds of the 2026 negotiation plus 5 weekend rounds of Oct 2021, Oct 2022, Oct 2023, autumn 2025 and Nov 2025): agreement announced by 23:59 on the last day of the round as billed (weekend rounds: by Sunday 23:59)",
-       "rate": 0.0,
+       "rate": 0,
        "n": 13,
        "source": "own count from VRT, Bruzz, Brussels Times and the dossier of 10 Dec (data/dossiers/2026-12-14/be-budget-deal-14.md, Base rate); note that 4 of the 5 weekend rounds of 2021-2025 produced a deal on the following Monday or Tuesday",
        "hint": {
         "class": "Dated rounds/deadlines of the 2026 Arizona budget negotiation ending with an announced agreement",
-        "rate": 0.0,
+        "rate": 0,
         "n": 8
        }
       },
@@ -998,7 +1057,7 @@
         "model": "claude-opus-5-5",
         "base_rate": {
          "class": "Belgian federal budget rounds billed decisive, deal by end of round (dossier own count)",
-         "rate": 0.0,
+         "rate": 0,
          "n": 13,
          "source": "data/dossiers/2026-12-14/be-budget-deal-14.md"
         },
@@ -1078,6 +1137,50 @@
        "p_held": 0.97,
        "p_if_held": 0.0928,
        "p_if_not_held": 0
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-11T19:09:30Z",
+         "p_blind": 0.22,
+         "p": 0.16,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-11T19:15:11Z",
+         "p": 0.32,
+         "searches": 5,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-14/be-budget-deal-14.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-11T19:15:53Z",
+         "p": 0.28,
+         "searches": 6,
+         "sources": 11,
+         "trace": "data/dossiers/2026-12-14/be-budget-deal-14.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-11T19:17:04Z",
+         "p": 0.32,
+         "searches": 14,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-14/be-budget-deal-14.research.json"
+        }
+       ]
       }
      },
      "probability": 0.09
@@ -1156,12 +1259,12 @@
       "disagreement": null,
       "base_rate": {
        "class": "votes of French green/socialist party members or party parliaments on a leadership-backed strategic text or choice, 2010–2026, found in pages read: share for the leadership line at 60% or more",
-       "rate": 1.0,
+       "rate": 1,
        "n": 10,
        "source": "own count in data/dossiers/2026-12-14/fr-ecologistes-lfi-14.md (Wikipedia Les Écologistes and NUPES pages, Public Sénat, Brut/AFP, Ouest-France, L'Échiquier social); not exhaustive; lowest values 62% and 65%; this vote differs in that insiders' forecasts (60–65%, 60–70%) put the threshold at the lower edge of the expected range",
        "hint": {
         "class": "members-wide votes of Les Verts/EELV/Les Écologistes on a leadership-backed text or choice (2010 statutes, 2017 convergence, 2025 statutes, Dec 2025 designation, July 2026 autonomous candidacy): 60% or more",
-        "rate": 1.0,
+        "rate": 1,
         "n": 5
        }
       },
@@ -1205,7 +1308,7 @@
         "searches": 3,
         "base_rate": {
          "class": "French green/socialist party votes on a leadership-backed strategic text, share >= 60%",
-         "rate": 1.0,
+         "rate": 1,
          "n": 10,
          "source": "dossier fr-ecologistes-lfi-14 base-rate list"
         },
@@ -1250,7 +1353,7 @@
         "model": "claude-opus-5-5",
         "base_rate": {
          "class": "French green/socialist members' or party-council votes on leadership-backed strategic text, share >= 60%",
-         "rate": 1.0,
+         "rate": 1,
          "n": 10,
          "source": "dossier own count"
         },
@@ -1329,6 +1432,50 @@
        "p_held": 0.955,
        "p_if_held": 0.8168,
        "p_if_not_held": 0
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-11T19:09:31Z",
+         "p_blind": 0.68,
+         "p": 0.68,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-11T19:14:16Z",
+         "p": 0.84,
+         "searches": 5,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-14/fr-ecologistes-lfi-14.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-11T19:15:31Z",
+         "p": 0.72,
+         "searches": 8,
+         "sources": 15,
+         "trace": "data/dossiers/2026-12-14/fr-ecologistes-lfi-14.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-11T19:15:27Z",
+         "p": 0.7,
+         "searches": 11,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-14/fr-ecologistes-lfi-14.research.json"
+        }
+       ]
       }
      },
      "probability": 0.78
@@ -1567,7 +1714,51 @@
        "note": "no matching question on any platform"
       },
       "dossier": "data/dossiers/2026-12-14/cz-rail-timetable-change-14.md",
-      "signals": "data/dossiers/2026-12-14/cz-rail-timetable-change-14.signals.md"
+      "signals": "data/dossiers/2026-12-14/cz-rail-timetable-change-14.signals.md",
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-11T19:09:37Z",
+         "p_blind": 0.68,
+         "p": 0.68,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-11T19:13:25Z",
+         "p": 0.78,
+         "searches": 4,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-14/cz-rail-timetable-change-14.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-11T19:14:15Z",
+         "p": 0.78,
+         "searches": 4,
+         "sources": 7,
+         "trace": "data/dossiers/2026-12-14/cz-rail-timetable-change-14.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-11T19:14:38Z",
+         "p": 0.7,
+         "searches": 12,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-14/cz-rail-timetable-change-14.research.json"
+        }
+       ]
+      }
      },
      "probability": 0.71
     }
@@ -1894,7 +2085,49 @@
         "steps": 11,
         "searches": 4,
         "trace": "data/dossiers/2026-12-14/cz-klempir-petition-14.belief.json"
-       }
+       },
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-11T19:09:32Z",
+         "p_blind": 0.78,
+         "p": 0.72,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-11T19:11:15Z",
+         "p": 0.79,
+         "searches": 6,
+         "sources": 23,
+         "trace": "data/dossiers/2026-12-14/cz-klempir-petition-14.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-11T19:11:08Z",
+         "p": 0.9,
+         "searches": 5,
+         "sources": 10,
+         "trace": "data/dossiers/2026-12-14/cz-klempir-petition-14.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-11T19:11:23Z",
+         "p": 0.9,
+         "searches": 13,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-14/cz-klempir-petition-14.research.json"
+        }
+       ]
       }
      },
      "probability": 0.72
@@ -2249,7 +2482,49 @@
         "steps": 9,
         "searches": 4,
         "trace": "data/dossiers/2026-12-14/md-transnistria-turnout-14.belief.json"
-       }
+       },
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-11T19:10:18Z",
+         "p_blind": 0.72,
+         "p": 0.78,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-11T19:11:47Z",
+         "p": 0.69,
+         "searches": 6,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-14/md-transnistria-turnout-14.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-11T19:12:07Z",
+         "p": 0.88,
+         "searches": 6,
+         "sources": 23,
+         "trace": "data/dossiers/2026-12-14/md-transnistria-turnout-14.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-11T19:13:39Z",
+         "p": 0.52,
+         "searches": 17,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-14/md-transnistria-turnout-14.research.json"
+        }
+       ]
       }
      },
      "probability": 0.82
@@ -2341,7 +2616,7 @@
        "source": "own count from einzelhandel.de/presse/pressearchiv (2022-2025) and /presse/aktuellemeldungen (2026); see dossier table",
        "hint": {
         "class": "same, releases since the 1st Advent 2025 (weekly share stated every time, 55-62%)",
-        "rate": 1.0,
+        "rate": 1,
         "n": 6
        }
       },
@@ -2515,6 +2790,21 @@
        "threshold": 50,
        "scale": 3.1,
        "source": "Consensus: HDE release of 6 Dec 2026 (59% dissatisfied with the week before the 2nd Advent; 55% the week before). Scale: sample sd of the 6 week-to-week changes in the weekly dissatisfied share in HDE releases 2023, 2025, 2026 (+5, +1, -3, +4, 0, +4 points; three values read from 'fast 60', 'gut 60', 'über 60'), einzelhandel.de/presse/pressearchiv. Unit: percent of retailers surveyed."
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-argon",
+         "at": "2026-12-11T19:10:03Z",
+         "p_blind": 0.84,
+         "p": 0.88,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
       }
      },
      "probability": 0.92
@@ -3854,5 +4144,45 @@
    "rationale": "eu-gcc-statement-14: base-rate 0.41, evidence 0.37, adversarial 0.3, anchor 0.45, outsider 0.5; geometric mean of odds 0.404, calibrated 0.4299; published 43%; base rate: joint texts of foreign ministers' meetings (G7 2023–2026 and EU–GCC Joint Councils 2022, 2025) published by the end of the day the meeting ended 0.8 (n 10); no matching market.",
    "not_proposed": "Researched to dossier level and forecast (a joint statement published on Sunday itself: 43% after the rerun on the union of facts; a scouts' lead confirmed on the Council page title and the Austrian parliament's EU database). The meeting starts at 19:00 and the statement is more likely dated Monday, so the story could only be a non-event on Sunday; it belongs to the next edition (the statement and its content on Monday). Diary."
   }
- ]
+ ],
+ "external_run": {
+  "at": "2026-12-11T19:20:08Z",
+  "providers": [
+   "openai gpt-6.2-sol",
+   "google gemini-4-argon",
+   "xai grok-4.7"
+  ],
+  "binary_claims": 8,
+  "forecasts": 8,
+  "contested": [
+   "cz-klempir-petition-14",
+   "md-transnistria-turnout-14",
+   "cz-mvcr-outage-14",
+   "cz-rail-timetable-change-14",
+   "fr-ecologistes-lfi-14",
+   "be-budget-deal-14"
+  ],
+  "research": 18,
+  "wording_flags": [
+   {
+    "claim": "cz-rail-timetable-change-14",
+    "flagged_by": [
+     "openai",
+     "google",
+     "xai"
+    ],
+    "file": "data/dossiers/2026-12-14/cz-rail-timetable-change-14.wording.json"
+   },
+   {
+    "claim": "md-transnistria-turnout-14",
+    "flagged_by": [
+     "openai",
+     "google",
+     "xai"
+    ],
+    "file": "data/dossiers/2026-12-14/md-transnistria-turnout-14.wording.json"
+   }
+  ],
+  "failed": []
+ }
 }

@@ -1,0 +1,32 @@
+{
+ "claim": "The members of France's Les Écologistes approve the coalition agreement with La France insoumise behind Jean-Luc Mélenchon's 2027 presidential candidacy with at least 60% of the votes cast, in a result announced by 23:59 on Sunday 13 December 2026 (Paris time).",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-11T19:17:18Z",
+   "ambiguous": true,
+   "scenario": "If the party announces a qualifying result at 08:45 Paris time on 13 December and a listed outlet confirms it, one reader could resolve YES because the criterion says 'by 23:59,' while another could resolve NO because the separate event window starts at 09:00 and expressly excludes events outside it.",
+   "yes_requires": "Les Écologistes must announce that at least 60.00% of votes cast (suffrages exprimés) in its 10–13 December 2026 electronic membership vote backed the coalition agreement with La France insoumise supporting Jean-Luc Mélenchon's 2027 presidential candidacy. The announcement must occur from 09:00 through 23:59 Paris time on 13 December 2026 and be reported by at least one listed outlet. If the party",
+   "decided_by": "The official Les Écologistes announcement, as reported by AFP, LCP, Public Sénat, franceinfo, Le Monde, HuffPost, or Ouest-France."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-11T19:17:20Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The members of Les Écologistes must approve the coalition agreement with La France insoumise behind Jean-Luc Mélenchon's 2027 presidential candidacy with at least 60.00% of the votes cast (suffrages exprimés) in the 10–13 December 2026 electronic vote, and the result must be announced by 23:59 Paris time on Sunday 13 December 2026.",
+   "decided_by": "The official result announced by Les Écologistes and reported by AFP, LCP, Public Sénat, franceinfo, Le Monde, HuffPost, or Ouest-France."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-11T19:18:32Z",
+   "ambiguous": true,
+   "scenario": "Before 23:59 Paris time, Les Écologistes and AFP announce partial results with yes at 61% of suffrages exprimés and say the final tally will come the next day. One reader treats that announced share as the result and resolves YES; another treats a partial count as not the result and, with no complete result by the deadline, resolves NO.",
+   "yes_requires": "Within 09:00–23:59 Paris time on 13 December 2026, Les Écologistes announce the result of the members’ electronic vote of 10–13 December 2026, at least one of AFP, LCP, Public Sénat, franceinfo, Le Monde, HuffPost or Ouest-France reports that announcement, and the yes share is 60.00% or more of votes cast (suffrages exprimés), or the party’s only stated yes percentage if it gives just one.",
+   "decided_by": "Les Écologistes’ announcement of that vote, as reported by AFP, LCP, Public Sénat, franceinfo, Le Monde, HuffPost or Ouest-France."
+  }
+ ]
+}
