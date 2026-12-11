@@ -176,8 +176,8 @@
  "economy": "Three stories with topic economy: be-budget-conclave, cz-rail-timetable-change, de-hde-advent-retail.",
  "geography": "8 stories: 3 cz, 4 europe, 1 world (us-china-xi-miami); home share 88%. No story about EU institutions (the EU–Gulf ministers' meeting was researched and not proposed). World bar: Xi's arrival opens the G20 and the Trump–Xi meeting on which the US–China trade truce (it runs to 10 January) depends.",
  "easy_main": "Main claims at 90% or more (limit 2): us-china-xi-arrival-14 (95%) and de-hde-advent-retail-14 (92%). The first is the day's scheduled headline (an arrival announced by China's foreign ministry; no more open outcome is dated for Sunday: the Trump–Xi meeting is on Monday). The second sits just above the line after calibration (forecasters 0.80–0.88); if the morning wants room for another certain headline, reframe it to the level of the share (for instance at least the 59% of the week before) with the ensemble. Secondary claims at 95% or more either way: none (no proposed story has a secondary claim).",
- "negative_main": "Main claims below 50%: one, be-budget-deal-14 (9%), with awaited {what: clarity on a framework agreement announced for Friday or this weekend at the latest; source: VRT live blog of 11 Dec}. cz-mvcr-outage-14 stands at 54% (forecasters 0.42–0.55): if the morning ensemble puts it below 50%, it cannot run as a second non-event; lead that story with what is restored by then or move it to the diary. Researched and not proposed because they could only run as non-events: ua-holiday-truce (46% and 6%) and eu-gcc-ministerial (43%). No headline is inverted.",
- "reports_what_happens": "Main claims: us-china-xi-arrival-14 95%, cz-mvcr-outage-14 54%, be-budget-deal-14 9%, fr-ecologistes-lfi-14 78%, cz-rail-timetable-change-14 71%, cz-klempir-petition-14 72%, md-transnistria-turnout-14 82%, de-hde-advent-retail-14 92%. Seven of the eight stories lead with something that takes place by Sunday night and that a newspaper would report on its own: an arrival for a summit, a public service restored after an attack, the result of a party's membership vote, the first day of new rail operators, a petition passing a round number, an election turnout, a trade body's survey figure. One (the Belgian budget conclave) reports that an announced outcome did not come, with awaited.",
+ "negative_main": "Main claims below 50%: one, be-budget-deal-14 (14% after the evening check; 9% before), with awaited {what: clarity on a framework agreement announced for Friday or this weekend at the latest; source: VRT live blog of 11 Dec}. cz-mvcr-outage-14 stands at 50% after the evening check (forecasters 0.40–0.55; 54% before): if the morning ensemble puts it below 50%, it cannot run as a second non-event; lead that story with what is restored by then or move it to the diary. Researched and not proposed because they could only run as non-events: ua-holiday-truce (46% and 6%) and eu-gcc-ministerial (43%). No headline is inverted.",
+ "reports_what_happens": "Main claims (after the evening check of 11 Dec): us-china-xi-arrival-14 95%, cz-mvcr-outage-14 50%, be-budget-deal-14 14%, fr-ecologistes-lfi-14 74%, cz-rail-timetable-change-14 71%, cz-klempir-petition-14 72%, md-transnistria-turnout-14 82%, de-hde-advent-retail-14 92%. Seven of the eight stories lead with something that takes place by Sunday night and that a newspaper would report on its own: an arrival for a summit, a public service restored after an attack, the result of a party's membership vote, the first day of new rail operators, a petition passing a round number, an election turnout, a trade body's survey figure. One (the Belgian budget conclave) reports that an announced outcome did not come, with awaited.",
  "diary": [
   {
    "date": "2026-12-13",
@@ -686,125 +686,181 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-11T19:05:41+01:00",
+        "at_blind": "2026-12-11T21:16:32+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.45,
-        "reason_blind": "Wide class (dossier): Czech state web outages 2022-2026 restored within about 78 h in 9 of 9, but eight of them were DDoS or failures fixed within hours, and this one has already lasted 25 h, so the class conditioned on survival past a day is essentially the single precautionary-shutdown case (n=1, back at about 48 h, a day later than first expected). With fewer than ten relevant cases I start from the generic outage-declared-resolved-by-deadline class (prior 0.5, own 3-0) rather than 9/9. Dated facts pull down: the minister's only horizon is 'the vast majority of agendas by Monday' and his deputy refuses any date; the portal depends on the ministry's underlying network being re-enabled in stages and DIA may add its own security testing, and a Monday-morning restart misses the window by hours. Pulling up: work continues through the weekend, registers and NIA (which the portal needs) are already back, and in the earlier case DIA itself announced the return. Net about -0.2 logit from 0.5; the case record (2 of 2 earlier restoration claims happened) is a weak upward hint I do not weight much because those were the smaller November outage.",
+        "p_blind": 0.35,
+        "reason_blind": "The dossier's wide class (Czech state web-service outages 2022-2026) is 9 of 9 restored within about 78 h, but n < 10 and no wider class exists, so I cap the class-only start at 85% (log-odds +1.73); the case record (2/2 earlier restoration claims in this story came true) and the narrow hint (29 Nov-1 Dec precautionary shutdown, back at about 48 h, a day late) nudge up only slightly. The class is mostly DDoS and failures fixed within hours, while this outage has already lasted 25 h with Portal obcana, PVS and eDoklady still down at 19:20 CET on 11 Dec (Denik N), so conditioning on survival cuts the class sharply. Dated facts pull further down: Metnar's only horizon on 11 Dec is the 'vast majority of agendas by Monday' and it does not name the portal; Klucka refused any date; the whole ministry network was switched off and the attacker probably reached the internal network (Denik N, unconfirmed), so restarts are staged and security-checked, and the portal depends on ministry 'podkladove sluzby' plus likely its own DIA testing as on 30 Nov-1 Dec. Main risk to NO: a Monday-morning restart timed before offices open, or a ministry statement that does not name Portal obcana. Main risk to YES: the ministry already restored registers and NIA within a day and works through the weekend, so a Sunday-evening DIA announcement is quite plausible. Net about -2.3 log-odds from the capped start, to 0.35.",
         "base_rate": {
-         "class": "outage-declared-resolved-by-date (generic), narrowed by dossier table of Czech state outages",
-         "rate": 0.5,
-         "n": 3,
-         "source": "pipeline/reference-classes.json outage-declared-resolved-by-date; dossier table n=9 (9/9) and narrow hint n=1"
+         "class": "Outages of Czech state web services after attacks or failures, 2022-2026, restored within ~78 h (dossier own count; capped at 85% as n<10 and no wider class)",
+         "rate": 0.85,
+         "n": 9,
+         "source": "data/dossiers/2026-12-14/cz-mvcr-outage-14.md, Base rate table (raw 9/9); slip class none (slip.mjs: no class)",
+         "hint": {
+          "class": "Precautionary shutdown of Portal obcana after intrusion lasting >24 h (29 Nov-1 Dec 2026), restored within 78 h",
+          "rate": 1,
+          "n": 1
+         }
         },
-        "at": "2026-12-11T19:09:48+01:00",
+        "searches": 0,
+        "at": "2026-12-11T21:19:13+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.48,
-        "reason": "Wide class (dossier): Czech state web outages 2022-2026 restored within about 78 h in 9 of 9, but eight of them were DDoS or failures fixed within hours, and this one has already lasted 25 h, so the class conditioned on survival past a day is essentially the single precautionary-shutdown case (n=1, back at about 48 h, a day later than first expected). With fewer than ten relevant cases I start from the generic outage-declared-resolved-by-deadline class (prior 0.5, own 3-0) rather than 9/9. Dated facts pull down: the minister's only horizon is 'the vast majority of agendas by Monday' and his deputy refuses any date; the portal depends on the ministry's underlying network being re-enabled in stages and DIA may add its own security testing, and a Monday-morning restart misses the window by hours. Pulling up: work continues through the weekend, registers and NIA (which the portal needs) are already back, and in the earlier case DIA itself announced the return. Net about -0.2 logit from 0.5; the case record (2 of 2 earlier restoration claims happened) is a weak upward hint I do not weight much because those were the smaller November outage. Step 2: no market; our five forecasters put the Saturday-night version at 0.35 after Metnar's 'by Monday', and one more day (Sunday, the last day before the Monday target) plausibly adds 10-15 points; our earlier figures in this case went 2 of 2 with outcomes 21 points more yes than our numbers, a tiny sample that I read as a slight warning against excess caution; up from 0.45 to 0.48."
+        "p": 0.4,
+        "reason": "The signals file adds no market and no outside figure: no platform question exists and no expert gives a restoration time, so Metnar's 'vast majority of agendas by Monday' (not naming the portal) and Klucka's refusal of a date remain the only expectations, both already in my blind figure. From 'Our earlier figures in this case' I take that our two resolved figures in this story both came true (2 of 2, outcomes ran about 21 points more often yes than we said), which is a slight push upward but at n = 2 worth little. The neighbouring claim (portal back by Saturday 23:59) was cut to 0.35 at 12:25 on Friday; this claim has an extra 24 hours through Sunday 23:59, so it should sit somewhat above that figure, although no progress on the portal was reported between that update and Denik N's 20:19 piece, which lowers the Saturday share. Weighing that consistency check against my blind reasoning (25 h already elapsed, staged restart of the whole ministry network, likely extra DIA testing, risk of a Monday-morning restart just outside the window), I move from 0.35 to 0.40. Main risks are unchanged: a restart timed for Monday morning, or a ministry announcement that does not name Portal obcana.",
+        "rounds": [
+         {
+          "p": 0.48,
+          "at": "2026-12-11T19:09:48+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors' search were confirmed and added to the dossier",
+          "p_blind": 0.45
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-11T19:07:38+01:00",
+        "at_blind": "2026-12-11T21:17:29+01:00",
         "inputs_blind": [
          "own-research"
         ],
-        "p_blind": 0.4,
-        "reason_blind": "Portál občana has been offline since Thursday 10 Dec after the Interior Ministry shut down its whole network. The basic registers came back overnight and NIA on Friday morning. Metnar (Friday press conference) expects 'the vast majority of agendas' back by Monday and says staff will work through the weekend. Deputy minister Klučka said it would be 'irresponsible to promise a date'. The attack still appears to be under way: ČNB joined the preventive restrictions at 17:00 Friday, and experts suspect a broad DDoS-type campaign. A similar earlier Portál občana outage lasted two days. A public statement of availability by Sunday 23:59 is plausible but below even. Restoration is aimed at Monday's office operations, and a citizen-facing portal may come back last or carefully.",
-        "searches": 0,
+        "p_blind": 0.47,
+        "reason_blind": "No usable reference class (slip class 'none'); the nearest analogue is the 29 Nov 2026 attack on Portál občana itself, after which DIA restored the portal, PVS and eDoklady within about two days (Lupa.cz, 1 Dec), with n=1. In this incident the ministry switched off its whole network on the evening of 10 Dec. The base registers came back overnight and NIA on the morning of 11 Dec (ČT24/Lupa/isvs.cz). That fast staged recovery favours YES, and so does the dependency fact: the portal is off only because the ministry's underlying services are down. On the other side, Minister Metnar's stated target (11 Dec press conference, ČTK 2913857) is that 'the vast majority of agendas' come back 'by Monday', and Deputy Minister Klučka called it irresponsible to promise any date. As of DIA's 11 Dec notice, read about 21:15, the portal was still unavailable. A Monday-morning restart therefore sits right at the window edge. My central case is a weekend restart announced on X by DIA, with roughly equal odds of a slip to Monday 14 Dec or later. The main risk is that the ministry brings agenda systems back first and holds the public-facing portal until security testing is finished, after the Sunday deadline.",
         "base_rate": {
-         "class": "Czech state web outage restored within ~78 h (narrow: precautionary shutdown after intrusion)",
-         "rate": 1,
-         "n": 9,
-         "source": "dossier cz-mvcr-outage-14 table; narrow hint n=1 at ~48 h"
+         "class": "none (no slip class); analogue: Czech eGov portal outages after cyberattacks restored within ~3 days",
+         "rate": 0.5,
+         "n": null,
+         "source": "judgement",
+         "hint": {
+          "class": "Portál občana outage after 29 Nov 2026 attack, restored in ~2 days",
+          "rate": 1,
+          "n": 1
+         }
         },
-        "at": "2026-12-11T19:11:00+01:00",
+        "searches": 4,
+        "at": "2026-12-11T21:19:25+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "p": 0.45,
-        "reason": "The wide class is 9 of 9 state web outages fixed within about 78 h, but most were DDoS attacks or failures fixed within hours. The only close analogue, the precautionary shutdown of 29 Nov to 1 Dec, took about 48 h and came back a day later than first expected. This outage has already lasted 25 h and depends on the ministry's network being switched back on in stages. Metnar targets 'the vast majority of agendas' by Monday without naming the portal, and Klučka refuses to give a date. Our neighbouring Saturday claim was revised to 0.35; one more day raises the chance, and our record in this case (2/2 right, with outcomes 21 points more often yes than our figures) nudges me up slightly from my blind 0.40. The main risk is that the portal is switched on only on Monday morning, behind the counter agendas."
+        "p": 0.46,
+        "reason": "The dossier confirms what my blind research found. The base registers and NIA are back, and the portal is down only because the ministry's underlying services are. The minister's target is still 'vast majority of agendas by Monday', with no date for Portál občana, and the 29 Nov analogue came back at about 48 h, a day later than first expected. Tonight's added facts lean slightly against YES. Deník N at 19:20/20:19 says the portal is still down, and it reports, unconfirmed, that the attacker used NemesIIS and may have reached the ministry's internal network. That would argue for careful, staged re-checking rather than a quick restart. The ministry's evening post says only that the crisis staff meets again on Saturday morning, with no timing. The wide base-rate class (9/9 restored within 78 h) is mostly DDoS outages and failures fixed within hours, so I give it little weight beyond what I already had. Our earlier figures in this case went 2/2, both resolving YES above our figures, but with n=2 and different circumstances I take only a slight nudge up from them. Our afternoon 0.35 for the Saturday deadline, plus one extra day of weekend work, sits consistently with a Sunday figure just under one half. The main risk is still a restart timed for Monday morning, before offices open. I lower my figure by one point to 0.46.",
+        "rounds": [
+         {
+          "p": 0.45,
+          "at": "2026-12-11T19:11:00+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors' search were confirmed and added to the dossier",
+          "p_blind": 0.4
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-11T19:06:09+01:00",
+        "at_blind": "2026-12-11T21:16:29+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.33,
-        "reason_blind": "Class: Czech state web outages restored within about 78 h, 9 of 9, but eight were DDoS or failures fixed in hours; the one comparable (29 Nov, precautionary shutdown after intrusion) took 48 h and came back a day later than first expected (n=1). At Friday 19:00 the portal has been down 25 h, the minister's only horizon is 'vast majority of agendas by Monday', his deputy refuses any date, and the portal sits behind the ministry's staged network restart and then DIA's own testing. The case for YES: work runs through the weekend, registers, NIA and document intake are already back, and a restart ready for Monday morning could well be announced on Sunday evening. Against: counter agendas for Monday come first, a citizen portal is a natural last item, a return in the small hours of Monday misses by hours, and the criterion needs a statement naming the portal. I put Saturday at about 0.12 and Sunday at about 0.21 more.",
+        "p_blind": 0.42,
+        "reason_blind": "No fitting reference class with n>=10: the dossier's wide class of Czech state web outages (9 of 9 restored within ~78 h) is mostly DDoS and failures fixed within hours and this outage has already outlasted eight of them, so I use it only as a weak upward pull; the single close comparable (29 Nov-1 Dec 2026 precautionary shutdown) returned at ~48 h, a day later than first expected. As of Friday evening (CTK 15:15, Denik N 19:20-20:19) Portal obcana, PVS and eDoklady were still down, the ministry's own websites were down, and DIA's notice gives no time and says the portal waits for the ministry's underlying services. The only official horizon is Metnar's 'vast majority of agendas by Monday', a hope not naming the portal, while deputy Klucka called any date irresponsible; a restart timed for Monday morning misses the window by hours. The case for NO: the whole ministry network was switched off, reports point to an actual intrusion into the internal network (NemesIIS, unconfirmed), systems are re-enabled only after checks, counter agendas needed Monday likely take priority over the citizen portal, DIA may add its own security testing as on 30 Nov-1 Dec, and the criterion needs an explicit statement naming the portal. The case for YES: registers and NIA (the portal's main dependencies) were back within ~16 h, work continues through the weekend with a crisis staff on Saturday morning, there are ~50 h left in the window, and DIA announced the return promptly itself last time. Main risk to my number: restoration order is unknown, so the portal could come back on Saturday or only on Monday morning.",
         "base_rate": {
-         "class": "Czech state web service outages restored within ~78 h (mostly DDoS/failures)",
-         "rate": 1,
-         "n": 9,
-         "source": "dossier own count; narrow class n=1"
+         "class": "none fitting (unscheduled restoration after a multi-day precautionary shutdown of Czech state systems); slip class none",
+         "rate": null,
+         "n": null,
+         "source": "dossier data/dossiers/2026-12-14/cz-mvcr-outage-14.md, Base rate section; no class in pipeline/reference-data",
+         "hint": {
+          "class": "Czech state web-service outages 2022-2026 restored within ~78 h (dossier own count; mostly short DDoS/failures) and, narrower, precautionary shutdown lasting >24 h (1 of 1, at ~48 h)",
+          "rate": 1,
+          "n": 9
+         }
         },
-        "at": "2026-12-11T19:12:16+01:00",
+        "searches": 0,
+        "at": "2026-12-11T21:19:39+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.42,
-        "reason": "Class: Czech state web outages restored within about 78 h, 9 of 9, but eight were DDoS or failures fixed in hours; the one comparable (29 Nov, precautionary shutdown after intrusion) took 48 h and came a day later than first expected (n=1). At Friday 19:00 the portal has been down 25 h, the minister speaks of the vast majority of agendas by Monday, his deputy refuses any date, and the portal waits on the ministry staged restart and then DIA testing; a return in the small hours of Monday misses, counter agendas come first, and the criterion needs a statement naming the portal. For YES: work runs through the weekend, registers, NIA and document intake are back, and a restart ready for Monday could be announced on Sunday evening. From our earlier figures I take two things: our afternoon figure for the window ending 24 h earlier was 0.35 (five forecasters 0.33-0.37), which this longer window must exceed, and in this case outcomes came 21 points more often yes than our figures (only 2 resolved claims, so a small push). I still think Saturday is nearer 0.2 than 0.35, and raise my blind 0.33 to 0.42, about 0.2 for Saturday plus 0.22 for Sunday."
+        "p": 0.45,
+        "reason": "Blind figure 0.42; final 0.45, a small move up. The signals file has no market, no odds and no expert timing, so nothing external to anchor on. The only new input is our own afternoon panel figure of about 0.35 for the neighbouring claim with a window ending 24 h earlier (Saturday 23:59); a Sunday deadline adds a full working day that the minister explicitly named, so a figure for this claim should sit clearly above that, which my blind number did only narrowly. From 'Our earlier figures in this case' I take little: we were on the right side 2 of 2 times and the outcome ran about 21 points more often yes than our figures, but n = 2 and both were the smaller 29 Nov incident where DIA controlled the restart, so it is only a slight pull toward yes. The adversarial case for NO still holds and keeps me below 50%: the stated target is Monday, the deputy minister refuses a date, the portal waits on the ministry's staged network restart after a probable internal intrusion, counter agendas for Monday may come first, DIA may add its own testing, and the criterion needs a statement naming the portal. Note: the at_blind time in my blind file (21:40) was an estimate, not read from the clock; the clock read 21:19:28 at step 2, so the blind was written shortly before that.",
+        "rounds": [
+         {
+          "p": 0.42,
+          "at": "2026-12-11T19:12:16+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors' search were confirmed and added to the dossier",
+          "p_blind": 0.33
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
         "base_rate": {
-         "class": "Czech state web service outages, restored within ~78 h",
+         "class": "precautionary shutdown of Czech state services after an intrusion lasting >24 h, restored within ~78 h (narrow hint); wide class of Czech state web outages 2022-2026 restored within ~78 h",
          "rate": 1,
-         "n": 9,
-         "source": "dossier own count"
+         "n": 1,
+         "source": "dossier base-rate table (own count): narrow 1 of 1 (29 Nov-1 Dec 2026, ~48 h); wide 9 of 9 but mostly DDoS/failures fixed in hours and uninformative after 25 h of outage; slip class 'none' has no entry in reference data"
         },
-        "anchor": "No market. Our own afternoon figure for the Saturday-deadline sibling claim (0.35, 11 Dec 12:25) extended by one more day of restoration hazard toward the minister's 'by Monday' target.",
-        "at": "2026-12-11T19:06:06+01:00",
+        "anchor": "No market or bookmaker odds exist (signals: four market searches, no match). Anchor is a restoration-time model: node scripts/refdata/models.mjs derive 48 84 160 '<' 78 = 0.415 (q10 48 h = Sat evening, q50 84 h = just before Monday opening per Metnar's 'by Monday', q90 160 h), cross-checked against our own 0.35 for the window 24 h shorter (cz-mvcr-outage-13 afternoon update) plus one extra weekend day.",
+        "at": "2026-12-11T21:16:33+01:00",
         "inputs": [
          "signals",
          "dossier",
          "reference-data"
         ],
-        "p": 0.55,
-        "reason": "Wide class of Czech state web outages restored within ~78 h is 9/9 (n=9), but it is mostly DDoS/failures of hours; this precautionary shutdown of the whole ministry network had passed 25 h with no portal time given. The only multi-day analogue (29 Nov-1 Dec) took ~48 h and came a day after first expectation. Metnar targets 'vast majority of agendas by Monday' with weekend work, which makes a Sunday evening restart plausible, but the portal waits on ministry 'underlying services', may come after counter-facing agendas, and Klučka refuses a date. Starting from 0.35 for Saturday, adding Sunday's share gives about 0.55; the case record (our figures ran 21 points low, n=2) argues against going lower. Main risk: restart timed for Monday morning, or no statement naming Portál občana."
+        "p": 0.43,
+        "reason": "The portal had been down about 27 h at the time of writing with no announced time; the only official horizon is Metnar's 'vast majority of agendas by Monday', which does not name Portál občana, and his deputy refuses any date. The portal depends on the ministry's network coming back in stages and DIA may add its own security testing, as on 30 Nov-1 Dec when the return came a day after the first expectation, so a Monday-morning restart just outside the window is the modal outcome. Against that, the ministry is working through the weekend, the crisis staff meets on Saturday morning, registers, NIA and ID-application intake are already back, and the ministry has an incentive to have citizen services up before offices open Monday, which can mean Sunday evening. The criterion also needs an explicit statement naming the portal; DIA did announce the return itself last time, so that costs only a few points. On the case record, our two earlier restoration calls in this story resolved yes and outcomes ran 21 points more yes than our figures, which I take as a small-n hint to lean slightly up from the 0.415 model value, not as a strong correction. Final 0.43.",
+        "rounds": [
+         {
+          "p": 0.55,
+          "at": "2026-12-11T19:06:06+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors' search were confirmed and added to the dossier"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-11T19:06:08+01:00",
+        "at_blind": "2026-12-11T21:16:39+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.55,
-        "reason_blind": "Outage since 10 Dec; minister Metnar said most agendas should be restored by Monday and work continues over the weekend; Klucka refused a date. Basic registers and NIA already back; Portal obcana is a key public service, but restoration could come Monday. Needs an explicit statement by Sunday.",
-        "searches": 0,
+        "p_blind": 0.5,
+        "reason_blind": "Slip class 'none' is not in the reference data, so there is no postponement rate; this is an open-ended recovery-time question. The 11 Dec ČTK story (10:24, updated 15:15) says Portál občana, Portál veřejné správy and eDoklady have been off since Thursday 10 Dec. Minister Metnar said the vast majority of agendas should be restored by Monday and that the ministry works through the weekend. The registers and the national identity authority were already brought back overnight, so restoration is going step by step. Deputy minister Klučka refused to give a date, calling that irresponsible. The precedent is the 30 Nov attack on the same portal: it was down Sunday to Tuesday ~09:00 (about 2 days) with security testing before relaunch. Here the outage is much broader and began Thursday. Restoration on Sunday is plausible, but 'by Monday' could mean Monday morning or later, so a Monday or Tuesday relaunch is a real risk. The portal is a public-facing, high-risk service and may be restored last.",
         "base_rate": {
-         "class": "none",
-         "rate": 0,
-         "n": 0,
-         "source": "none"
+         "class": "none (no matching class; own precedent)",
+         "rate": 0.5,
+         "n": 1,
+         "source": "echo24 2026-12-01 on the prior portal outage; ceskenoviny 2913857"
         },
-        "at": "2026-12-11T19:13:03+01:00",
+        "searches": 2,
+        "at": "2026-12-11T21:19:51+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "p": 0.52,
-        "reason": "Signals: our forecasters put restoration by Saturday at 0.35 after Metnar's 'by Monday' and Klucka's refusal to name a date; Sunday gives one more day, so about 0.5. Case record (earlier portal claims both yes) nudges slightly up only."
+        "p": 0.55,
+        "reason": "No market or platform question exists, so the signals add little new. The neighbouring Saturday-23:59 claim sits at 0.35 after Metnar's 'by Monday' and Klučka's refusal to name a date. This claim adds Sunday, the day when 'working through the weekend' would deliver, so I move slightly above my blind 0.50. Our earlier figures in this case were right 2 of 2 times and ran about 21 points under the actual yes frequency, which is only a small sample but nudges me up, not down. The main risk is a Monday or Tuesday relaunch after security testing, as in the 30 Nov outage, and a partial restoration that leaves the portal itself off until later.",
+        "rounds": [
+         {
+          "p": 0.52,
+          "at": "2026-12-11T19:13:03+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors' search were confirmed and added to the dossier",
+          "p_blind": 0.55
+         }
+        ]
        }
       ],
-      "combined": 0.4839,
+      "combined": 0.4577,
       "combination": {
        "method": "calibrated",
        "weights": {
@@ -820,8 +876,8 @@
        },
        "version": "2026-12-11"
       },
-      "calibrated": 0.539,
-      "spread": 0.13,
+      "calibrated": 0.5036,
+      "spread": 0.15,
       "baseline": {
        "status_quo": "no"
       },
@@ -881,12 +937,54 @@
          "trace": "data/dossiers/2026-12-14/cz-mvcr-outage-14.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-11T21:24:00+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 14,
+       "facts_confirmed": 3,
+       "added": [
+        "https://denikn.cz/2287574/utocnici-statni-spravu-ochromili-zrejme-pomoci-predem-zname-chyby-v-systemech-microsoft/",
+        "https://denikn.cz/minuta/2286678/"
+       ],
+       "reforecast": true,
+       "before": 0.4839,
+       "material": [
+        "Deník N reported on Friday 11 December 2026 at 19:20 CET (updated 20:19) that Portál občana, Portál veřejné správy and eDoklady were still not working and that the Interior Ministry's main website was down, with the ministry communicating only via social media.",
+        "On 11 December 2026, Deník N cited an unnamed source as saying the attack exploited the Microsoft NemesIIS vulnerability, and Hlídač státu's Michal Bláha said the outage of internal agenda systems suggested the attacker had got from a web server into the ministry's internal network. Neither claim is officially confirmed."
+       ],
+       "already_in_dossier": 14,
+       "dropped": [
+        {
+         "fact": "Reporting says the current focus of restoration is Portál občana itself (xai reasoning).",
+         "url": "https://www.newstream.cz/politika/kyberutok-na-vnitro-omezil-vyrizovani-dokladu-data-obcanu-nejspis-neunikla-rika-metnar",
+         "why": "No page I read says this: Newstream, Deník N, CNN Prima, Seznam Zprávy, Blesk, ČT24 or Novinky. zive.cz and tn.nova.cz refused scripted reading."
+        },
+        {
+         "fact": "Klučka said the attack was not aimed at Portál občana itself and the portal only needs reconnecting to verified services (google reasoning).",
+         "url": "https://www.lupa.cz/aktuality/dulezite-online-sluzby-staty-opet-nefunguji-byly-odstaveny-kvuli-utoku/",
+         "why": "The pages I read quote Klučka only as saying the attack was not aimed at the registers or agenda systems (already in the dossier). The part about Portál občana is the model's own inference and is not on any page."
+        },
+        {
+         "fact": "Any statement on Friday 11 Dec by DIA, the ministry or the minister that Portál občana has been restored.",
+         "url": "https://www.dia.gov.cz/cs/aktuality",
+         "why": "None found. At 20:12Z DIA's news page still has the 11 Dec unavailability notice as its newest item. Front pages of ČTK, ČT24, Lupa.cz, Novinky, Seznam Zprávy and ISVS (20:12Z), plus two web searches, showed no restoration report."
+        }
+       ],
+       "checked_by": "claude-opus-5-5",
+       "published_before": 0.54,
+       "after": 0.4577,
+       "published_after": 0.5
       }
      },
-     "probability": 0.54
+     "probability": 0.5
     }
    ],
-   "rationale": "cz-mvcr-outage-14: base-rate 0.48, evidence 0.45, adversarial 0.42, anchor 0.55, outsider 0.52; geometric mean of odds 0.4839, calibrated 0.539; published 54%; base rate: Outages of Czech state web services after attacks or failures 2022–2026 with a known restoration time: restored within about 78 h of the start 1.0 (n 9); no matching market."
+   "rationale": "cz-mvcr-outage-14: base-rate 0.48, evidence 0.45, adversarial 0.42, anchor 0.55, outsider 0.52; geometric mean of odds 0.4839, calibrated 0.539; published 54%; base rate: Outages of Czech state web services after attacks or failures 2022–2026 with a known restoration time: restored within about 78 h of the start 1.0 (n 9); no matching market. Evening check (11 Dec, after the vendors' search): 3 facts confirmed on their pages and added to the dossier, the five forecasters reran: base-rate 0.4, evidence 0.46, adversarial 0.45, anchor 0.43, outsider 0.55; geometric mean of odds 0.4577, calibrated 0.5036; published 50% (was 54%)."
   },
   {
    "id": "be-budget-conclave",
@@ -976,129 +1074,185 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-11T19:06:29+01:00",
+        "at_blind": "2026-12-11T21:16:30+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.135,
-        "reason_blind": "Wider class coalition-deal-announced-short-window 4/22 = 0.18 (logit -1.5); the Belgian classes are 0/8 (2026 rounds) and 0/13 (decisive rounds 2021-2026 concluded by the last billed day; Laplace ~0.07), so move down ~0.6 logit toward them. Up ~+0.5 for the dated endgame facts: conclave 'to the finish', VRT 'today or this weekend at the latest', bar is only a presidents' framework deal. Down ~-0.2 for Vooruit saying Thursday the proposal won't do and the Bouchez-CD&V Verlinden rift. Net ~-1.8 logit, p_if_held ~0.14. p_held 0.97: negotiation-round slip 0.169, but the Friday session was already running into the window. Main risk upward: a Friday-night or Sunday-night deal; historically such marathons end Monday/Tuesday.",
+        "p_blind": 0.2,
+        "reason_blind": "Wider class from the dossier: Belgian federal budget rounds 2021-2026 that were dated or billed as decisive, agreement announced by the end of the round as billed: 0 of 13 (Laplace about 0.07, log-odds -2.6); the small class of this negotiation's 2026 rounds is 0 of 8 and points the same way, so no adjustment from it. Weekend rounds in 2021-2025 did often end in a deal, but on the Monday or Tuesday after, which is NO here. I move up by about 1.3 log-odds on dated facts: De Wever's conclave is billed 'to the finish' from Friday and VRT (11 Dec) says clarity must come 'today or this weekend at the latest'; VRT's 20:32 update says the parties want the budget 'however angry they are' and the table has been revised since Wednesday; per De Tijd/21news only about 1 bn of the 10 bn remains open; and a presidents' framework agreement is a lower bar than a detailed budget. Against: Vooruit said on 10 Dec the proposal on the table would not do, the index remains the recurring problem, the Bouchez-CD&V quarrel damaged trust, no weekend session is dated, negotiators go home at night so Sunday can be adjourned to Monday, and the hard deadline is 1 January, not this weekend. Main risk to NO: the Friday session (still running at 20:32) or a Saturday session produces a framework deal; main risk to YES: adjournment to Monday or a night deal announced after midnight Sunday.",
         "base_rate": {
-         "class": "coalition-deal-announced-short-window (wider) / Belgian decisive budget rounds",
-         "rate": 0.18,
-         "n": 22,
-         "source": "pipeline/reference-classes.json; dossier own count 0/13"
+         "class": "Belgian federal budget rounds 2021-2026 dated or billed as decisive, agreement announced by the end of the round as billed (dossier own count)",
+         "rate": 0.067,
+         "n": 13,
+         "source": "data/dossiers/2026-12-14/be-budget-deal-14.md, Base rate section (0/13, Laplace-smoothed)",
+         "hint": {
+          "class": "dated rounds/deadlines of the 2026 Arizona budget negotiation ending in an announced agreement",
+          "rate": 0,
+          "n": 8
+         }
         },
-        "at": "2026-12-11T19:09:30+01:00",
+        "searches": 0,
+        "at": "2026-12-11T21:18:22+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.135,
-        "reason": "Start from the wider class coalition-deal-announced-short-window, 4/22 = 0.18 (logit -1.5). Then -0.6 toward the Belgian record: 0/13 decisive rounds concluded by their billed last day (Laplace about 0.07). +0.5 for the dated endgame facts: the conclave is billed 'to the finish', VRT says clarity must come 'this weekend at the latest', and a presidents' framework deal is enough. -0.2 for Vooruit's objection and the Verlinden rift. That gives p_if_held 0.14. Signals: Kalshi 'deal before 15 Dec' at 0.24 is very thin (volume 186), also covers all of Monday, which is when such marathons have historically ended, and has unread rules, so it is a loose upper bound consistent with about 0.14 for the Sunday window. Our earlier figures in this case were well calibrated (5/5, no bias), so no adjustment. p_held 0.97 because the Friday session was already running into the window.",
-        "p_held": 0.97,
-        "p_if_held": 0.14
+        "p": 0.18,
+        "reason": "My blind figure was 0.20, built from the wider class of 0/13 Belgian budget rounds concluded by the end of the round as billed, moved up about 1.3 log-odds for the 'to the finish' billing, the roughly 1 bn gap left and the lower bar of a framework agreement. The only matching market, Kalshi's thin 'deal before Dec 15' (volume 186), is at 0.24 and unchanged since 10 Dec. Its window also takes in Monday 14 Dec, and in this class Monday is when weekend rounds have usually ended, so for a window closing Sunday 23:59 it implies something nearer 0.15-0.18. The 'government falls by 31 Dec' contract rose from 0.38 to 0.505, a small sign that traders see failure as more likely, not a deal this weekend. The expectations quoted (De Vadder, Vooruit on 10 Dec) are skeptical. Our earlier figures in this case were on the right side 5 of 5 times with no bias, but none was about a deal, so they do not change the level; I take them only as a reason not to stray far from a well-grounded figure. Net: I trim slightly, to 0.18.",
+        "p_held": 0.83,
+        "p_if_held": 0.22,
+        "rounds": [
+         {
+          "p": 0.135,
+          "at": "2026-12-11T19:09:30+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors' search were confirmed and added to the dossier",
+          "p_blind": 0.135
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-11T19:07:56+01:00",
+        "at_blind": "2026-12-11T21:17:01+01:00",
         "inputs_blind": [
          "own-research"
         ],
-        "p_blind": 0.3,
-        "reason_blind": "VRT (11 Dec) reports a 'make or break' weekend: the conclave of De Wever and the five presidents began Monday and held its 4th session Friday at 15:00, and sources say it should be clear 'today or at the latest this weekend' whether a framework deal is possible. But talks have run for seven months, La Libre headlines 'crise gouvernementale', and Bouchez (MR) broke ranks on the Verlinden motion on Thursday, angering CD&V and N-VA; Mahdi publicly doubts partners want a deal. Belgian budget conclaves under De Wever have repeatedly missed self-imposed deadlines before eventually settling, so a deal within this specific weekend is less likely than not.",
-        "searches": 0,
+        "p_blind": 0.36,
+        "reason_blind": "No good base-rate class exists for 'this conclave round closes a framework deal within a 53-hour window'. The negotiation-round slip rate (0.17, own 4/23) only measures whether a session takes place, so I give it little weight. A loose prior is that Belgian budget conclaves usually do close, but mostly near the hard deadline, and that deadline is 31 Dec/1 Jan, not this weekend. Dated facts: on 7 Dec a 'last-chance' conclave opened. On 9-10 Dec they talked for 10 hours until 02:00 with no deal. De Tijd (10 Dec) put the remaining gap at about EUR 1bn of 10bn. Vooruit said 'with what's on the table we won't land' and still disputes the index guarantee, compensating cuts in health care and pensions, and a millionaires' levy. VRT sources (10-11 Dec) call the weekend 'make or break', and the session resumed at 15:00 on Fri 11 Dec. VRT's 20:32 live blog says 'the will is there' but the index problem keeps coming back. Bouchez's breach over the Verlinden vote on 10 Dec has soured the mood. Seven months of near-misses and a slack deadline (31 Dec, with an EU summit next week) make a slip to the following week the main risk. The closing gap and the explicit weekend push keep a deal within the window plausible.",
         "base_rate": {
-         "class": "Belgian budget round billed as decisive concludes by its last day",
-         "rate": 0.05,
-         "n": 13,
-         "source": "dossier be-budget-deal-14 own count 2021-2026"
+         "class": "Belgian federal budget conclave reaching a framework deal within a weekend framed as decisive, with the hard deadline ~3 weeks later",
+         "rate": 0.35,
+         "n": null,
+         "source": "judgmental prior from past De Wever/Arizona budget rounds (deals tended to come late, after missed informal target dates); schedule-slip.json negotiation-round 0.169 used only as a hint",
+         "hint": {
+          "class": "negotiation-round (slip)",
+          "rate": 0.169,
+          "n": 23
+         }
         },
-        "at": "2026-12-11T19:10:35+01:00",
+        "searches": 4,
+        "at": "2026-12-11T21:18:35+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "p": 0.17,
-        "reason": "The dossier's counts are stark: 0 of 8 dated 2026 rounds ended in agreement, and 0 of 13 billed-decisive Belgian budget rounds 2021-2026 concluded by the last day as billed; weekend rounds that did succeed ended on Monday or Tuesday (4 of 5), i.e. after this window, and negotiators go home at night so a Sunday session can be adjourned. Vooruit said on Thursday the proposal on the table would not do, and the Bouchez/Verlinden quarrel damaged trust; De Wever's real deadline is 1 January. Kalshi 'deal before 15 Dec' at 0.24 (thin, includes Monday) is an upper bound. Our earlier figures in this case were 5/5 right with confident calls, which gives no reason to doubt the dossier's counts; I move down from blind 0.30."
+        "p": 0.23,
+        "reason": "I move down from my blind 0.36, mainly because of the dossier's counts. Of 8 dated rounds in 2026, 0 ended in a deal. Of 13 billed-decisive Belgian budget rounds since 2021, 0 closed by the last day as billed. Of the 5 weekend rounds in 2021-2025, the 4 that produced a deal announced it on Monday or Tuesday, which falls outside this window. The negotiators do not stay overnight, so a Sunday session can simply be adjourned. Le Soir reports that next week's EU summit has moved to late January, which removes one reason to finish before Monday. The hard deadline is still 1 January. The thin Kalshi market puts 'deal before 15 Dec' at 0.24, and its window includes Monday, so that figure is an upper bound for ours. Against this, about EUR 1bn of 10bn is still open, the bar is only a presidents' framework deal, VRT's 20:32 update says all parties 'want to find the budget', and the round is explicitly billed as make-or-break this weekend. Our earlier figures in this case came true 5 of 5 times (Brier 0.021) with no lean either way, so I see no reason to shade the figure up or down for our own bias.",
+        "rounds": [
+         {
+          "p": 0.17,
+          "at": "2026-12-11T19:10:35+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors' search were confirmed and added to the dossier",
+          "p_blind": 0.3
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-11T19:06:26+01:00",
+        "at_blind": "2026-12-11T21:16:31+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.07,
-        "reason_blind": "Class: Belgian federal budget rounds 2021-2026 dated or billed as decisive, agreement announced by 23:59 of the last billed day: 0 of 13; this negotiation alone 0 of 8; weekend rounds that did succeed were announced on Monday or Tuesday morning (4 of 5), i.e. after this window. Dated facts: Vooruit said on Thursday the proposal on the table would not land; Bouchez's non-vote on Verlinden on Thursday night damaged trust with CD&V and N-VA; the negotiators do not stay overnight and no Saturday or Sunday session is announced; there is no hard date before 1 January. Case for YES: De Wever wants to go 'to the finish', VRT says clarity must come today or this weekend, Mahdi called Friday a day of truth, and a presidents' framework agreement is a lower bar than a detailed budget, with about 53 hours of window left. Clarity can equally be a breakdown or an adjournment to Monday, and a deal struck in the night to Monday is NO. I use a Laplace-style 1/15 for the class and add little for the 'moment of truth' wording. Main risk to NO: a sudden framework deal on Saturday or Sunday evening.",
+        "p_blind": 0.13,
+        "reason_blind": "Class: dated or 'decisive' rounds of Belgian federal budget talks 2021-2026 with an agreement announced by 23:59 of the last billed day: 0 of 13 (dossier's own count), of which 0 of 8 in this 2026 negotiation; I shrink that toward a prior and take about 0.07 as the outside rate. The strongest case for YES, which I built first: De Wever wants to go 'to the finish' from Friday, VRT says clarity must come 'today or this weekend at the latest', only about 1 bn of the 10 bn is still open (21news/De Tijd, 10 Dec), the bar is a presidents' framework agreement rather than a detailed budget, the window has more than two days left, and VRT's Friday 20:32 update says the parties moved quickly from the Verlinden quarrel to the substance because they 'want to find the budget'. Against: Vooruit said on Thursday that the proposal would not allow landing on Friday, the index remained 'the same problem' on Friday evening, trust was damaged again by Bouchez's non-vote, and the page summary still read 'in het slop'. Nothing forces a result by Sunday: the hard date is 1 January, provisional twelfths for January-March 2027 are already tabled, the European summit of next week is postponed so De Wever is free to continue, and the negotiators do not stay overnight, so adjournment to Monday is cheap. Even successful Belgian weekend rounds (4 of 5 in 2021-2025) landed on the Monday or Tuesday morning, after this window, and a deal announced after midnight on Sunday is NO. The main risk to my number is a sudden framework agreement in a Saturday or Sunday night session, announced before midnight on Sunday; a breakdown or a suspension is the other way the weekend can end, and both are NO.",
         "base_rate": {
-         "class": "Belgian federal budget rounds billed as decisive, deal by end of billed day, 2021-2026",
-         "rate": 0,
+         "class": "Belgian federal budget rounds 2021-2026 dated or billed as decisive, agreement announced by 23:59 of the last billed day",
+         "rate": 0.07,
          "n": 13,
-         "source": "dossier be-budget-deal-14, own count"
+         "source": "dossier be-budget-deal-14, own count 0/13, shrunk (Laplace (0+1)/(13+2))",
+         "hint": {
+          "class": "dated rounds of the 2026 Arizona budget negotiation ending with an announced agreement",
+          "rate": 0,
+          "n": 8
+         }
         },
-        "at": "2026-12-11T19:11:54+01:00",
+        "searches": 0,
+        "at": "2026-12-11T21:18:48+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.07,
-        "reason": "Class: Belgian federal budget rounds 2021-2026 dated or billed as decisive, agreement announced by 23:59 of the last billed day: 0 of 13; this negotiation alone 0 of 8; weekend rounds that did succeed were announced on Monday or Tuesday morning (4 of 5), i.e. after this window. Dated facts: Vooruit said on Thursday the proposal on the table would not land; Bouchez's non-vote on Verlinden on Thursday night damaged trust with CD&V and N-VA; the negotiators do not stay overnight and no Saturday or Sunday session is announced; there is no hard date before 1 January. Case for YES: De Wever wants to go 'to the finish', VRT says clarity must come today or this weekend, Mahdi called Friday a day of truth, and a presidents' framework agreement is a lower bar than a detailed budget, with about 53 hours of window left. Clarity can equally be a breakdown or an adjournment to Monday, and a deal struck in the night to Monday is NO. I use a Laplace-style 1/15 for the class and add little for the 'moment of truth' wording. Main risk to NO: a sudden framework deal on Saturday or Sunday evening. Signals: Kalshi 0.24 for a deal before 15 Dec is very thin (volume 186) and its window includes Monday, when past weekend deals were announced, so it is an upper bound consistent with 0.07 for Sunday night; the government-fall market rose from 0.38 to 0.505 in a day, which points away from a quick deal; from our earlier figures in this case (5 of 5 on the right side, no bias) I take no correction; unchanged from blind.",
-        "p_held": 0.97,
-        "p_if_held": 0.072
+        "p": 0.13,
+        "reason": "Unchanged from my blind 0.13. The only matching market is Kalshi's 'budget deal before Dec 15' at 0.24 (volume 186, very thin, unchanged since 10 Dec, settlement rules unread); its window also includes Monday 14 Dec, the day on which Belgian weekend rounds have typically landed (4 of 5 in 2021-2025), so it is an upper bound and is consistent with roughly half of its mass falling inside our Sunday-night window. The Polymarket 'government falls by 31 Dec' price rose from 0.38 to 0.505 in a day (thin), which points to a higher chance of breakdown, not of a deal, and does not lift my figure. Expectations quoted (De Vadder, Vooruit's 'no agreement tomorrow with the current proposals', Mahdi's question marks) were already in the dossier. From 'Our earlier figures in this case' I take that our favoured side came true 5 of 5 times at an average stated 87% with no bias either way, so there is no reason to correct my figure up or down on that account. The case for YES remains a sudden presidents' framework agreement in a Saturday or Sunday session announced before midnight on Sunday; against it stand 0 of 13 decisive rounds concluded on time, the open index dispute, no hard date before 1 January and cheap adjournment to Monday.",
+        "p_held": 0.83,
+        "p_if_held": 0.16,
+        "rounds": [
+         {
+          "p": 0.07,
+          "at": "2026-12-11T19:11:54+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors' search were confirmed and added to the dossier",
+          "p_blind": 0.07
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
         "base_rate": {
-         "class": "Belgian federal budget rounds billed decisive, deal by end of round (dossier own count)",
+         "class": "Belgian federal budget rounds billed as decisive, 2021-2026, concluded by 23:59 of the billed last day (dossier own count)",
          "rate": 0,
          "n": 13,
-         "source": "data/dossiers/2026-12-14/be-budget-deal-14.md"
+         "source": "data/dossiers/2026-12-14/be-budget-deal-14.md, Base rate section; slip class negotiation-round 0.169 (n=23) via scripts/refdata/slip.mjs"
         },
-        "anchor": "Kalshi 'Belgium 2027 federal budget deal before Dec 15, 2026' 0.24 (very thin, volume 186), window includes Monday 14 Dec: an upper bound.",
-        "at": "2026-12-11T19:06:08+01:00",
+        "anchor": "Kalshi 'Belgium 2027 federal budget deal before Dec 15, 2026' read 2026-12-11T20:17Z: last 0.24, bid 0.22 / ask 0.31 (midpoint ~0.265), volume 186 (very thin). Its window runs to Mon 14 Dec 05:59 CET, so it bounds our Sunday-23:59 window from above; I take ~0.25 and subtract ~0.04 for an overnight Sunday-to-Monday announcement, and ~0.01 for settlement/criterion mismatch, giving ~0.20. Cross-check: Kalshi Jan 1 contract bid 0.55 / ask 0.64, so the market puts roughly 40% of the eventual-before-year-end mass on this weekend.",
+        "at": "2026-12-11T21:17:22+01:00",
         "inputs": [
          "signals",
          "dossier",
          "reference-data"
         ],
-        "p": 0.14,
-        "reason": "The market already includes Monday, and in the wider class 4 of 5 weekend rounds that produced a deal did so on Monday or Tuesday, never by Sunday 23:59 (0/13 by end of the billed round). The 2026 rounds have gone 0/8, Vooruit said Thursday the proposal on the table would not do, and the Bouchez-Verlinden row damaged trust. Upward: De Wever wants to go 'to the finish', VRT says clarity must come 'today or this weekend at the latest', and a framework agreement of presidents is a lower bar. I take a bit over half the market's mass for the shorter window."
+        "p": 0.2,
+        "reason": "The thin Kalshi Dec 15 contract (0.24, bid 0.22/ask 0.31) is the only quantitative anchor; because it also counts a deal announced in the early hours of Monday, the Sunday-23:59 window must sit a few points lower. The base rates argue further down (0 of 8 dated 2026 rounds ended in agreement; 0 of 13 Belgian budget rounds billed as decisive concluded by the billed last day, with weekend deals typically landing Monday/Tuesday), while the presidents' framework-agreement bar is lower than a detailed budget and the 'to the finish' framing plus VRT's 'today or this weekend at the latest' argue up. At 21:30 Friday the session was still running, VRT's De Smedt reports the will to land a deal despite the Bouchez-Verlinden anger, but the index remains the sticking point and Vooruit still wants the table moved its way, with only ~1 bn euros left to find. Negotiators do not stay overnight, no Saturday/Sunday session is dated, and De Wever's real deadline is 1 January, so adjournment to next week is an easy path. From the case record I take that our earlier calls in this story were well-calibrated but all concerned meetings happening, not deals, so they give no reason to shade toward optimism about an agreement. I land slightly below the market at 0.20.",
+        "rounds": [
+         {
+          "p": 0.14,
+          "at": "2026-12-11T19:06:08+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors' search were confirmed and added to the dossier"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-11T19:06:12+01:00",
+        "at_blind": "2026-12-11T21:17:07+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.33,
-        "reason_blind": "Conclave opened at the Lambermont on 7 Dec (DH/Belga). VRT on 11 Dec: Bouchez (MR) 'planted a bomb under the conclave' on Thursday evening, and De Wever and the presidents met again in a tense atmosphere. Negotiation-round slips 4/23 (0.17). Day 5 to 7 of a conclave with a public blow-up could end either in a framework deal over the weekend or in another suspension; I put it a little below even.",
-        "searches": 1,
+        "p_blind": 0.4,
+        "reason_blind": "Class negotiation-round (slip rate ~0.17 for a scheduled round, but here the event is an open-ended deal, not a scheduled meeting, so the slip rate only partly applies). Dated facts: since October the Arizona coalition has failed repeatedly to close a EUR 10bn-by-2029 budget; on 3 Dec De Wever announced a finish-style conclave and a 1 January deadline, after which he would declare the government finished; the party-presidents conclave opened at the Lambermont on Mon 7 Dec, billed as the last chance, with presidents first agreeing the broad lines and then line by line, and the deputy PMs working out details last. I could not find any reading of the state of play on 10-11 Dec. A weekend is the classic Belgian time for a deal and a presidents' framework deal counts, but Vooruit's demands (millionaire contribution, index protection) have blocked every earlier round, and the 1 Jan deadline leaves room for slipping to the week of 14 Dec or later. Main risk: no deal in this 2.5-day window even if one comes before Christmas.",
         "base_rate": {
          "class": "negotiation-round",
          "rate": 0.17,
          "n": 23,
-         "source": "slip.mjs"
+         "source": "pipeline/reference-data slip.mjs (estimate, own 4/23 slipped)"
         },
-        "at": "2026-12-11T19:12:43+01:00",
+        "searches": 5,
+        "at": "2026-12-11T21:19:01+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "p": 0.2,
-        "reason": "Kalshi 'deal before 15 Dec' is 0.24 (very thin), and it also covers Monday, so it is an upper bound for our window. VRT's De Vadder says Bouchez's move makes a deal harder, and Vooruit said current proposals will not get a deal. Our earlier figures in this case were right 5 of 5. Lowered from 0.33."
+        "p": 0.18,
+        "reason": "Down from 0.40. Kalshi prices a deal before 15 Dec at 0.24 (very thin, and an upper bound since it includes Monday), unchanged from 10 Dec, while the 1 Jan contract is 0.52. Vooruit said on 10 Dec that current proposals will not produce a deal 'tomorrow', and VRT's De Vadder (11 Dec) says Bouchez's move makes any deal harder, so the weekend looks unfavourable. The 1 Jan deadline leaves room for a deal later in December. From our earlier figures I take that they were right 5 of 5 times, but they are not about this claim, so I only trust our process modestly; I did not move on them. A presidents' framework deal counts, which keeps some chance of a weekend breakthrough, so I stay near the market, slightly below it.",
+        "rounds": [
+         {
+          "p": 0.2,
+          "at": "2026-12-11T19:12:43+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors' search were confirmed and added to the dossier",
+          "p_blind": 0.33
+         }
+        ]
        }
       ],
-      "combined": 0.1363,
+      "combined": 0.1816,
       "combination": {
        "method": "calibrated",
        "weights": {
@@ -1114,8 +1268,8 @@
        },
        "version": "2026-12-11"
       },
-      "calibrated": 0.095,
-      "spread": 0.13,
+      "calibrated": 0.1426,
+      "spread": 0.1,
       "baseline": {
        "status_quo": "no"
       },
@@ -1134,8 +1288,8 @@
       "dossier": "data/dossiers/2026-12-14/be-budget-deal-14.md",
       "signals": "data/dossiers/2026-12-14/be-budget-deal-14.signals.md",
       "decomposition": {
-       "p_held": 0.97,
-       "p_if_held": 0.0928,
+       "p_held": 0.83,
+       "p_if_held": 0.1687,
        "p_if_not_held": 0
       },
       "shadow": {
@@ -1181,12 +1335,57 @@
          "trace": "data/dossiers/2026-12-14/be-budget-deal-14.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-11T21:24:00+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 16,
+       "facts_confirmed": 5,
+       "added": [
+        "https://www.vrt.be/vrtnws/nl/liveblog/pieterjan-de-smedt-hoe-kwaad-men-ook-is-op-elkaar-men-wil-die~1796023339820/",
+        "https://www.lesoir.be/787847/article/2026-12-10/laches-par-pedro-sanchez-les-europeens-forces-de-reporter-leur-sommet-sur-le",
+        "https://www.21news.be/nl/federale-begroting-de-wever-wil-vrijdag-akkoord-bereiken-vooruit-verzet-zich-tegen-besparingen-op-pensioenen/",
+        "https://belconlawblog.com/2026/12/08/provisional-twelfths-belgium-budget-article-174-constitution/"
+       ],
+       "reforecast": true,
+       "before": 0.1363,
+       "material": [
+        "VRT live blog update of Friday 11 Dec evening (page modified 20:32 CET): the conclave that began at 15:00 was still under way; political reporter Pieterjan De Smedt (Terzake) said the table had been put back on the table with changes since Wednesday, that the index remains the recurring problem, and that other parties doubt Vooruit's real intentions while Vooruit says it wants a deal if a good balance is found. No agreement, breakdown or end of session was reported; page summary still says the talks are 'in het slop'.",
+        "Same VRT update (11 Dec evening): during the first hour the session dealt with the Verlinden affair and Bouchez's attitude, but then moved quickly to the budget substance because the parties want to find the budget 'however angry they are with each other'.",
+        "On 10 Dec 2026 Le Soir reported that the European Council summit planned for the following week was postponed to the second half of January."
+       ],
+       "already_in_dossier": 12,
+       "dropped": [
+        {
+         "fact": "Nieuwsblad: some parties think a deal is not far off but Vooruit does not; whether broad lines are agreed this weekend remains to be seen; EU summit cancellation gives De Wever more time.",
+         "url": "https://www.nieuwsblad.be/politiek/cdv-speelt-het-hard-mahdi-dreigt-regering-te-laten-vallen-als-verlinden-niet-gesteund-wordt/165961141.html",
+         "why": "Site refused scripted reading (403); only the summit postponement was confirmed via Le Soir; the 'more time' reading is interpretation."
+        },
+        {
+         "fact": "De Tijd: a framework on the 10 bn effort is aimed at by the end of the following week.",
+         "url": "https://www.tijd.be/politiek-economie/belgie/federaal/conclaaf-gaat-vrijdag-op-slot-de-wever-wil-tot-de-finish-gaan/10708934.html",
+         "why": "Paywalled; readable lead only confirms 'tot de finish' from Friday (already in dossier), not the end-of-next-week target."
+        },
+        {
+         "fact": "A wealth-tax consensus is forming; Rousseau warned against 'false hope' (xai reasoning).",
+         "url": "",
+         "why": "No cited page for these statements was read that contains them; unconfirmed."
+        }
+       ],
+       "checked_by": "claude-opus-5-5",
+       "published_before": 0.09,
+       "after": 0.1816,
+       "published_after": 0.14
       }
      },
-     "probability": 0.09
+     "probability": 0.14
     }
    ],
-   "rationale": "be-budget-deal-14: base-rate 0.135, evidence 0.17, adversarial 0.07, anchor 0.14, outsider 0.2; geometric mean of odds 0.1363, calibrated 0.095; published 9%; base rate: Rounds of Belgian federal budget talks 2021-2026 that were dated or billed as decisive (8 rounds of the 2026 negotiation plus 5 weekend rounds of Oct 2021, Oct 2022, Oct 2023, autumn 2025 and Nov 2025): agreement announced by 23:59 on the last day of the round as billed (weekend rounds: by Sunday 23:59) 0.0 (n 13); no matching market."
+   "rationale": "be-budget-deal-14: base-rate 0.135, evidence 0.17, adversarial 0.07, anchor 0.14, outsider 0.2; geometric mean of odds 0.1363, calibrated 0.095; published 9%; base rate: Rounds of Belgian federal budget talks 2021-2026 that were dated or billed as decisive (8 rounds of the 2026 negotiation plus 5 weekend rounds of Oct 2021, Oct 2022, Oct 2023, autumn 2025 and Nov 2025): agreement announced by 23:59 on the last day of the round as billed (weekend rounds: by Sunday 23:59) 0.0 (n 13); no matching market. Evening check (11 Dec, after the vendors' search): 5 facts confirmed on their pages and added to the dossier, the five forecasters reran: base-rate 0.18, evidence 0.23, adversarial 0.13, anchor 0.2, outsider 0.18; geometric mean of odds 0.1816, calibrated 0.1426; published 14% (was 9%)."
   },
   {
    "id": "fr-ecologistes-lfi-vote",
@@ -1272,129 +1471,180 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-11T19:05:41+01:00",
+        "at_blind": "2026-12-11T21:16:30+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.71,
-        "reason_blind": "Wider class (dossier): leadership-backed strategic votes of French green/socialist members or party parliaments reaching 60%: 10 of 10, Laplace 11/12 = 0.92 (logit +2.4); members-only Green votes 5 of 5, latest 86% and 65%. This case differs in kind: members are asked to give up their own candidate weeks after 65% backed an autonomous run, and every figure named by insiders (60-65%, 60-70%) puts 60% at the bottom edge, so the expected result is about 63-65% with a few points of spread; I move down 1.1 logit for that, and 0.2 more for the Mediapart story landing on the eve of the vote, giving about 0.74 if the result is announced. Postponement: other-scheduled slip rate 0.074 (13/175); voting already open and 10:00 Sunday announcement reported in two outlets, so I shave it to about 0.04. Main risk is a 55-59% 'petit oui' that approves the deal but misses the threshold.",
+        "p_blind": 0.63,
+        "reason_blind": "Wider class from the dossier (leadership-backed strategic votes of French green/socialist members or party parliaments reaching 60%+): 10 of 10, Laplace about 0.92 (logit ~2.4); the members-only hint (5/5, most recent 86% and 65%) agrees and does not move it. This case is unusual within the class: members are asked to drop their own candidate for Mélenchon months after voting 65% for an autonomous candidacy, and the dated expectations sit right at the threshold (HuffPost 11 Dec, leadership member after Mediapart: 60-65%; Ouest-France 10 Dec, both camps: 60-70%, a 'petit oui'), which I take as about -1.3 logit. The Mediapart investigation of 9 Dec and Léa Balage El Mariky, close to Tondelier, switching to 'no' on 10 Dec (Le Parisien 11 Dec) take another ~-0.4. Partly offsetting: the most hostile members have already left (Jadot in November, Verts Populaires in April), leaderships often low-ball expectations, and the 77% federal council vote and the 2017 Hamon deal at ~80% show large margins are common. That gives about 0.67 if held. Slip class other-scheduled is 0.074, but the vote is already under way with no reported problem and a fixed Sunday 10:00 announcement, so I use ~0.04. Main risk: a yes of 55-59%, which approves the agreement but fails the claim.",
         "base_rate": {
-         "class": "French green/socialist party votes on a leadership-backed strategic text, yes at 60%+ (dossier own count)",
+         "class": "Leadership-backed strategic votes of French green/socialist members or party parliaments, share for the leadership line >= 60% (dossier own count)",
          "rate": 0.92,
          "n": 10,
-         "source": "dossier fr-ecologistes-lfi-14, Base rate section; slip: scripts/refdata/slip.mjs other-scheduled 0.074 n=175"
+         "source": "data/dossiers/2026-12-14/fr-ecologistes-lfi-14.md, Base rate section (10/10, Laplace-smoothed)",
+         "hint": {
+          "class": "Members-wide votes of Verts/EELV/Écologistes only",
+          "rate": 1,
+          "n": 5
+         }
         },
-        "at": "2026-12-11T19:09:48+01:00",
+        "searches": 0,
+        "at": "2026-12-11T21:20:45+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.71,
-        "reason": "Wider class (dossier): leadership-backed strategic votes of French green/socialist members or party parliaments reaching 60%: 10 of 10, Laplace 11/12 = 0.92 (logit +2.4); members-only Green votes 5 of 5, latest 86% and 65%. This case differs in kind: members are asked to give up their own candidate weeks after 65% backed an autonomous run, and every figure named by insiders (60-65%, 60-70%) puts 60% at the bottom edge, so the expected result is about 63-65% with a few points of spread; I move down 1.1 logit for that, and 0.2 more for the Mediapart story landing on the eve of the vote, giving about 0.74 if the result is announced. Postponement: other-scheduled slip rate 0.074 (13/175); voting already open and 10:00 Sunday announcement reported in two outlets, so I shave it to about 0.04. Main risk is a 55-59% 'petit oui' that approves the deal but misses the threshold. Step 2: no market or platform question exists (Polymarket only prices the April 2027 winner); the signals repeat the insider ranges already in the dossier; there are no earlier figures of ours in this case, so nothing to take from that; unchanged.",
+        "p": 0.63,
+        "reason": "The signals file adds nothing new beyond the dossier. No market or platform covers the members' vote or its margin. The presidential-winner markets answer a different question. The expectations it lists (leadership 60-65% after Mediapart, both camps 60-70%, AFP's 'guère de doute') are the same statements I already used in the blind adjustment. They confirm that approval is near-certain but the 60% threshold sits at the bottom of the expected range. There are no earlier figures of ours in this case, so our own track record gives no reference class or calibration signal here. I keep the blind figure: class 10/10 (about 0.92) adjusted down for the threshold-at-the-edge expectations and the Mediapart / Balage El Mariky defection, giving about 0.66 if held, times about 0.96 for no slip of the Sunday 10:00 announcement.",
         "p_held": 0.96,
-        "p_if_held": 0.74
+        "p_if_held": 0.66,
+        "rounds": [
+         {
+          "p": 0.71,
+          "at": "2026-12-11T19:09:48+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors' search were confirmed and added to the dossier",
+          "p_blind": 0.71
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-11T19:07:38+01:00",
+        "at_blind": "2026-12-11T21:16:54+01:00",
         "inputs_blind": [
          "own-research"
         ],
-        "p_blind": 0.68,
-        "reason_blind": "Class: party-membership ratification votes of a leadership-negotiated alliance; the Greens' 2017 Hamon-Jadot deal passed with about 80%, and leadership-backed deals usually pass comfortably; other-scheduled slip rate 0.074 (13/175), which is lower here because the vote is electronic and the 10:00 Sunday announcement is fixed. Public Sénat (1 Dec) calls member approval 'a formality'; Tondelier has withdrawn her own candidacy, the deal gives 95 constituencies, and some anti-LFI members (Jadot wing) have already left the party, which raises the yes share. Main risks: Politis (23 Nov) described a ballot with several options (LFI alliance, Glucksmann deal, autonomous candidacy). If the ballot has several options, the LFI share of votes cast could land between 50 and 60% even if it wins. Ukraine/Europe objections and Mélenchon's unpopularity among moderate Greens could also produce a 55-60% result.",
-        "searches": 3,
+        "p_blind": 0.8,
+        "reason_blind": "Two parts: will the result be announced on time, and will the yes reach 60%. For the timing, the other-scheduled class postpones 7.4% of the time (13/175). An electronic members' vote that closes Sunday at 09:00, with the result due at 10:00 and the whole day as margin, should slip less often, maybe 3%. On the threshold, AFP (via Sud Radio and France 24, 10 Dec) says there is 'guère de doute' that members will approve. The federal council approved the single yes/no ballot by 77% on 30 Nov (reported by a blog written with AI assistance). In September members chose Tondelier as candidate with 86% on 54% turnout. Several things weigh against: Jadot and Mamère call the deal a 'trahison/capitulation', Voynet will vote no, and David Cormand predicts a 'oui de résignation'. Mediapart's antisemitism revelations about Mélenchon broke on 10 Dec, the day voting opened. My central estimate for the yes is about 68-72% of votes cast, with a standard deviation of about 8 points, which gives roughly 85-88% for at least 60%. After the timing risk I land at 0.80. The main risk is a large protest vote, from members who stay in the party but liked an autonomous candidacy, that pulls the yes into the 55-60% band.",
         "base_rate": {
-         "class": "French green/socialist party votes on a leadership-backed strategic text, share >= 60%",
-         "rate": 1,
-         "n": 10,
-         "source": "dossier fr-ecologistes-lfi-14 base-rate list"
+         "class": "other-scheduled (slip)",
+         "rate": 0.074,
+         "n": 175,
+         "source": "node scripts/refdata/slip.mjs other-scheduled"
         },
-        "at": "2026-12-11T19:11:00+01:00",
+        "searches": 4,
+        "at": "2026-12-11T21:20:58+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "p": 0.7,
-        "reason": "The dossier's wider class has the leadership's line at or above 60% in 10 of 10 French green/socialist party votes, and in 5 of 5 members-wide Green votes, the latest being 86% and 65%. The dossier settles my blind worry about a multi-option ballot: it is a single for/against question, and the federal council backed it with 77%. Against that, the threshold sits at the bottom of every insider range: a leadership member said 60-65% after the Mediapart story, and both camps say 60-70%, a 'petit oui'. A centre near 64% with about 5 points of error gives roughly 0.75-0.8 for the share, times about 0.97 for no slip (other-scheduled 0.074, less for an e-vote with a fixed 10:00 announcement). No earlier figures of ours exist in this case and no market matches."
+        "p": 0.68,
+        "reason": "I lower my blind 0.80 to 0.68 because the dossier shows the 60% threshold sits at the bottom of the range insiders expect, not well below it. After the Mediapart revelations, a member of the party leadership put the yes at 'entre 60 et 65 %' (HuffPost, 11 Dec), and both camps forecast 'entre 60 et 70 %', a 'petit oui' (Ouest-France, 10 Dec). That puts my central estimate near 64-66% rather than the 70% I assumed blind. In July, 65% of members voted for an autonomous candidacy, which this ballot now asks them to give up. Léa Balage El Mariky, close to Tondelier, has switched to no since Mediapart. Pulling the other way: party leaderships often lowball forecasts to manage expectations. The 10/10 base rate for leadership-backed strategic votes at 60% or more, the 2017 Jadot–Hamon deal passing with 79.5%, and the exits of Jadot's camp all argue against the yes falling much lower. The slip risk for an electronic vote with a 10:00 announcement and a full day of margin is about 3%. With a central yes around 65%, a standard deviation of about 6 points and the timing risk, I get about 0.68. There are no earlier figures of ours in this case, so that section gives no calibration signal.",
+        "rounds": [
+         {
+          "p": 0.7,
+          "at": "2026-12-11T19:11:00+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors' search were confirmed and added to the dossier",
+          "p_blind": 0.68
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-11T19:06:09+01:00",
+        "at_blind": "2026-12-11T21:16:35+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.66,
-        "reason_blind": "Class: French green/socialist internal votes on a leadership-backed strategic text, 10 of 10 at 60% or more (n=10, lowest 62% and 65%); members-only subset 5 of 5. The case against: the threshold is the floor of every insider forecast (a leadership member says 60-65%, both camps 60-70%), members are asked to drop their own candidate five months after 65% voted for an autonomous one, Tondelier's own base is described as the most divided, the Mediapart piece landed on the eve of the vote, and a resigned majority that stays home raises the weight of mobilised opponents; a 55-59% yes approves the deal and still fails the claim. For it: opponents (Jadot, Verts Populaires) have already left, the federal council gave 77%, and the 'entre 60 et 65' estimate was given after Mediapart. I put the yes share around 64 with a spread of about 6-7 points, so about 0.69 at or above 60. Slip: class rate 0.074 (13/175), cut to 0.05 because the vote opened on time and two outlets give Sunday 10:00, with a 14-hour margin.",
+        "p_blind": 0.55,
+        "reason_blind": "Class: French green/socialist internal votes on a leadership-backed strategic text, 10 of 10 at 60% or more (dossier's own count, not exhaustive; members-only hint 5 of 5), but that class overstates this case because here the threshold sits at the bottom edge of every insider forecast. A member of the leadership said 60-65% (HuffPost, 11 Dec, after the Mediapart publication of 9 Dec) and both camps said 60-70% (Ouest-France, 10 Dec, largely formed before Mediapart's effect was known); I centre the yes share near 62-63% with a spread of about 6 points. Case for NO: on the evening of 10 December Tondelier-ally deputy Lea Balage El Mariky told an internal party thread she would oppose the agreement (Le Parisien, 11 Dec), a sign that the most divided group, Tondelier's own supporters, is moving during the vote; in July 65% of members voted for an autonomous candidacy; a resigned yes camp may abstain while opponents (Satouri, Voynet, Baly, Bernard text) are mobilised; the federal council's 77% is a party-apparatus figure, not a members' one. Reporting risk: in February 2017 the party published the yes share with blank votes in the denominator (79.53% yes, 15.39% no, 5.08% blank), so a headline yes figure could fall a few points below the share of expressed votes and a 61-63% real yes could be read as under 60%. Against that, opponents have partly left already (Jadot in November, Verts Populaires in April), many members voted before the affair spread, and leaderships usually talk expectations down. Slip risk is small: the electronic vote opened on time on 10 December and two outlets give Sunday 10:00, leaving almost 14 hours of margin; I put about 3% on a suspension, challenge or no announcement by 23:59, below the class rate of 7.4%.",
         "base_rate": {
-         "class": "French green/socialist internal votes on a leadership-backed strategic text, yes share >= 60%",
+         "class": "French green/socialist party votes (members or party parliament) on a leadership-backed strategic text: share for the leadership line at 60% or more",
          "rate": 1,
          "n": 10,
-         "source": "dossier own count"
+         "source": "dossier own count from pages read (Wikipedia Les Ecologistes and NUPES, Public Senat, Brut/AFP, Ouest-France, L'Echiquier social); not exhaustive; slip rate from node scripts/refdata/slip.mjs other-scheduled = 0.074 (13/175, estimate)",
+         "hint": {
+          "class": "members-wide votes of Les Verts/EELV/Les Ecologistes only, 60% or more",
+          "rate": 1,
+          "n": 5
+         }
         },
-        "at": "2026-12-11T19:12:16+01:00",
+        "searches": 0,
+        "at": "2026-12-11T21:21:08+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.66,
-        "reason": "Class: French green/socialist internal votes on a leadership-backed strategic text, 10 of 10 at 60% or more (n=10, lowest 62% and 65%); members-only subset 5 of 5. The case against: the threshold is the floor of every insider forecast (a leadership member says 60-65%, both camps 60-70%), members are asked to drop their own candidate five months after 65% voted for an autonomous one, Tondelier's own base is described as the most divided, the Mediapart piece landed on the eve of the vote, and a resigned majority that stays home raises the weight of mobilised opponents; a 55-59% yes approves the deal and still fails the claim. For it: opponents (Jadot, Verts Populaires) have already left, the federal council gave 77%, and the 'entre 60 et 65' estimate was given after Mediapart. I put the yes share around 64 with a spread of about 6-7 points, so about 0.69 at or above 60. Slip: class rate 0.074 (13/175), cut to 0.05 because the vote opened on time and two outlets give Sunday 10:00, with a 14-hour margin. Signals: no market on the vote and no earlier figure of ours in this case, only the same insider ranges; nothing to move on.",
-        "p_held": 0.95,
-        "p_if_held": 0.69
+        "p": 0.55,
+        "reason": "Unchanged from my blind figure of 0.55. The signals file holds no market or platform question on this vote (the Polymarket presidential-winner prices answer a different question), and the expectations it lists (leadership member 60-65%, both camps 60-70%, AFP 'formality', a Green MP on a marginal Mediapart effect) are the same statements already in the dossier, so there is nothing new to weigh. From 'Our earlier figures in this case' I take nothing: there is no earlier claim in this case, so no record of how our figures fared. The threshold still sits at the bottom edge of every insider range, and Lea Balage El Mariky's switch to no on the evening of 10 December (Le Parisien) came after most of those forecasts were formed. The reporting risk stays: in February 2017 the party gave the yes share with blank votes in the denominator, which could put a headline figure a few points under the share of expressed votes. Slip risk stays near 3%, since the vote opened on time and the result is due at 10:00 on Sunday with almost 14 hours of margin. Note: the system clock read 21:21 at this step, so the 21:40 time I entered in the blind file was a guess and is about 20-25 minutes too late.",
+        "p_held": 0.97,
+        "p_if_held": 0.57,
+        "rounds": [
+         {
+          "p": 0.66,
+          "at": "2026-12-11T19:12:16+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors' search were confirmed and added to the dossier",
+          "p_blind": 0.66
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
         "base_rate": {
-         "class": "French green/socialist members' or party-council votes on leadership-backed strategic text, share >= 60%",
+         "class": "French green/socialist member or party-parliament votes on leadership-backed strategic text, yes share >= 60%",
          "rate": 1,
          "n": 10,
-         "source": "dossier own count"
+         "source": "dossier own count (pages read); slip class other-scheduled 13/175 = 0.074 from scripts/refdata/slip.mjs"
         },
-        "anchor": "No market (signals: none found). Model: yes share ~ Normal(63.5, 5.5) centred on the insider/press ranges (60-65, 60-70), P(>=60)=0.74 (models.mjs leadabove), times ~0.97 that the result is announced Sunday as scheduled.",
-        "at": "2026-12-11T19:06:06+01:00",
+        "anchor": "No market or bookmaker exists; model anchor = models.mjs release with consensus 64.5% yes (midpoint of insider ranges 60-65% post-Mediapart and 60-70%), threshold 60, surprise SD 6 points -> 0.773 (SD 7, centre 64 -> 0.716; two-piece derive q10 57 / q50 64.5 / q90 72 -> 0.779).",
+        "at": "2026-12-11T21:16:31+01:00",
         "inputs": [
          "signals",
          "dossier",
          "reference-data"
         ],
-        "p": 0.69,
-        "reason": "Anchor 0.74 x 0.97 = 0.72. Wider class of leadership-backed strategic votes in French green/socialist parties is 10/10 at 60%+ (n=10), but this vote asks members to drop their own candidate weeks after 65% backed an autonomous run, and every named forecast puts 60% at the bottom edge. Mediapart's revelations on the eve of the vote and the 'petit oui'/resignation framing push slightly down; departures of Jadot's camp push up. Moved to 0.69 because insider ranges for internal votes tend to be optimistic for the leadership line and the threshold sits at their floor. Main risk: a 55-59% approval."
+        "p": 0.66,
+        "reason": "The only quantitative inputs are insider expectations: a leadership member's 60-65% (given after the Mediapart story) and the shared 60-70% 'petit oui' forecast, which put the 60% line at the bottom edge of the expected range; a normal error of 6-7 points on such insider guesses gives about 0.72-0.77. I shade down because leadership estimates of their own vote tend to be optimistic, the Mediapart revelations landed on the eve of the vote and prompted at least one Tondelier-close MP (Balage El Mariky) to switch to no, and members voted 65% for an autonomous candidacy only in July. Against that, the wider class of leadership-backed strategic votes is 10/10 at 60%+, the federal council backed this text at 77%, and the most hostile members (Jadot, Verts Populaires) have already left. Schedule slip risk is small: the vote is running and two outlets give Sunday 10:00 for the result; I apply about 3%, below the class rate of 7.4% given no sign of trouble. The case record has no earlier claim, so there is no prior figure of ours to stay consistent with or correct. Net: about 0.70 conditional on announcement, times 0.97, rounded to 0.66 for the downside risks.",
+        "rounds": [
+         {
+          "p": 0.69,
+          "at": "2026-12-11T19:06:06+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors' search were confirmed and added to the dossier"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-11T19:06:08+01:00",
+        "at_blind": "2026-12-11T21:16:38+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.72,
-        "reason_blind": "Public Senat (1 Dec) calls member approval a formality; Tondelier polls 1-3%. Result announcement on Sunday 10:00 is near-certain (~0.97). Risk is a yes under 60% given internal opposition to LFI deal; party votes on alliances usually pass with 65-90%.",
-        "searches": 1,
+        "p_blind": 0.8,
+        "reason_blind": "Class other-scheduled, slip rate about 7% (13/175); the result is scheduled for 10:00 Sunday with a whole day of margin, so timing risk is about 4%. Tondelier announced the 13-page agreement on 30 Nov; Public Sénat (1 Dec) calls member approval 'supposed to be a formality'. The leadership backs the deal and Tondelier was re-elected at the congress, which is a leadership majority but a contested line. Against that: Le Temps reports deep rifts, pro-European and Ukraine concerns, Glucksmann calls it compromission, and Jadot and others have already left, which removes some opponents from the electorate. The main risk is a sizeable no camp pushing the yes under 60%. I put P(yes >= 60% | result announced) at about 0.84 and multiply by about 0.96 for timing. I found no member poll.",
         "base_rate": {
          "class": "other-scheduled",
          "rate": 0.074,
          "n": 175,
-         "source": "slip.mjs"
+         "source": "scripts/refdata/slip.mjs other-scheduled (slip rate; threshold part is judgement)"
         },
-        "at": "2026-12-11T19:13:03+01:00",
+        "searches": 2,
+        "at": "2026-12-11T21:21:22+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "p": 0.66,
-        "reason": "Signals: insiders expect 'between 60 and 65%' and 'between 60 and 70%', a 'petit oui', with the Mediapart revelations a drag; the threshold sits at the low end of that range, so slightly down from blind. Announcement on Sunday morning is near-certain."
+        "p": 0.68,
+        "reason": "No earlier figures of ours exist in this case, so nothing to calibrate against. The signals moved me down from 0.80: insiders and both camps expect 'between 60 and 65%' or 'between 60 and 70%', a 'petit oui', so the 60% threshold sits at the low edge of the expected range rather than comfortably below it. A new Mediapart publication on Mélenchon on 11 Dec may cost a few points among undecided members, though a Green MP calls it marginal. Treating the central expectation as about 64-65% with an sd of about 6 points gives P(>=60%) near 0.72 to 0.75. I multiply by about 0.96 for announcement timing (the result is due Sunday 10:00, with the whole day as margin). That gives about 0.68. Passing is near certain, but the margin over 60 is the real uncertainty.",
+        "rounds": [
+         {
+          "p": 0.66,
+          "at": "2026-12-11T19:13:03+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors' search were confirmed and added to the dossier",
+          "p_blind": 0.72
+         }
+        ]
        }
       ],
-      "combined": 0.6844,
+      "combined": 0.6412,
       "combination": {
        "method": "calibrated",
        "weights": {
@@ -1410,8 +1660,8 @@
        },
        "version": "2026-12-11"
       },
-      "calibrated": 0.7843,
-      "spread": 0.05,
+      "calibrated": 0.7368,
+      "spread": 0.13,
       "baseline": {
        "status_quo": "unclear"
       },
@@ -1429,8 +1679,8 @@
       "dossier": "data/dossiers/2026-12-14/fr-ecologistes-lfi-14.md",
       "signals": "data/dossiers/2026-12-14/fr-ecologistes-lfi-14.signals.md",
       "decomposition": {
-       "p_held": 0.955,
-       "p_if_held": 0.8168,
+       "p_held": 0.965,
+       "p_if_held": 0.7668,
        "p_if_not_held": 0
       },
       "shadow": {
@@ -1476,12 +1726,66 @@
          "trace": "data/dossiers/2026-12-14/fr-ecologistes-lfi-14.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-11T21:24:00+01:00",
+       "providers": [
+        "openai",
+        "xai",
+        "google"
+       ],
+       "facts_listed": 18,
+       "facts_confirmed": 4,
+       "added": [
+        "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-avant-le-vote-de-laccord-avec-lfi-les-revelations-de-mediapart-mettent-les-ecologistes-dans-lembarras-11-12-2026-JCFBJOBMOJBWHGYQ7P3RZFOXDA.php",
+        "https://www.rfi.fr/fr/france/20261210-france-l-accord-de-coalition-avec-lfi-soumis-au-vote-des-%C3%A9cologistes-entre-enthousiasme-et-r%C3%A9signation",
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-l-accord-hamon-jadot-approuve-par-les-ecologistes-55928",
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-laccord-historique-conclu-entre-les-ecologistes-et-lfi"
+       ],
+       "reforecast": true,
+       "before": 0.6844,
+       "material": [
+        "Le Parisien reported on 11 December 2026 that Paris deputy Léa Balage El Mariky, close to Marine Tondelier, wrote in an internal party thread on the evening of 10 December that she had decided to oppose the agreement with LFI after the Mediapart investigation.",
+        "Public Sénat (AFP) reported on 26 February 2017 that 79.53% of the Green primary electorate voted yes to the Jadot–Hamon agreement, with 15.39% no and 5.08% blank, despite a 'no' campaign by EELV's left wing that wanted a deal including Mélenchon."
+       ],
+       "already_in_dossier": 12,
+       "dropped": [
+        {
+         "fact": "Le Monde reported on 1 December 2026 that the agreement keeps support for Ukraine while providing for a gradual French withdrawal from NATO.",
+         "url": "https://www.lemonde.fr/politique/article/2026/12/01/presidentielle-2027-dans-leur-accord-avec-lfi-les-verts-decrochent-des-concessions-sur-l-europe-mais-ont-du-accepter-une-sortie-de-l-otan_6817267_823448.html",
+         "why": "paywalled (HTTP 402); the 'gradual withdrawal' wording could not be confirmed. Public Sénat and Linternaute instead report that the National Assembly will decide on NATO (see the confirmed entry)."
+        },
+        {
+         "fact": "The 2017 79.53% figure as reported by Le Monde.",
+         "url": "https://www.lemonde.fr/politique/article/2017/02/26/presidentielle-les-electeurs-ecologistes-approuvent-a-pres-de-80-l-accord-entre-hamon-et-jadot_5085810_823448.html",
+         "why": "Le Monde page is paywalled (HTTP 402); the fact was confirmed instead on Public Sénat (see the confirmed entry)."
+        },
+        {
+         "fact": "The vote has nearly 8,000 eligible members.",
+         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlLAbfd-7KX9bgKTiQ6-M2o5N7457fMNFeOhMnUAL0UuUNmdnY7Gs8qGT8UDulR_zYanVGO-QHli-V_BPCi8erm6m2kjdyWlIgQk7ThCLtxb4YNLx-be5_Z_cPusVH4BJzv5eGfXIeGpsnbpza4hqci7dHtHEzxbvGI-gP4DT0udu9JXjXX1Vz5IrYkIqlxbpoE_s0K7_qPEArPbZ6SZa3Ri-5tvDJD34KNlBy4E3CKyBewk_vtpqMCZqtTh-BLBqR6bmnkkYCXqAWCfruas0c",
+         "why": "the redirect leads to parlons-politique.fr (2026-12-10), which confirms the Thursday 09:00 to Sunday 09:00 schedule (already in the dossier) but gives no electorate figure. A search found nothing either, and RFI gives about 12,000 members."
+        },
+        {
+         "fact": "More than 70 Green elected officials and cadres opposed the rapprochement with LFI.",
+         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEcdXsdw4yAEa3-cwEzxDThx2nPx1EtJ2VAcO5LiP-klxx3lUCqSoU7qU5g3PBtR3pTz-YSy-AxFJOShAMn1a_r_SYeGpHcDI1NSPyJJ3aFQiSaFJxH66eNXgzkloaLyIGOit50xP4Z9D9XdQA5IGQCTZSQasan6zp0bMNI9cCFRTOXa-_mq9l0O_Mw44xWSeowGftpVmQ1_ZM4T4yuXmYUWwaUaEBwIFYe9ajp-NVfSv8Pxc=",
+         "why": "the redirect was refused (HTTP 403). No page read (Public Sénat, Le Temps, Politis, La DH, La Gazette) gives the figure. The 95 constituencies and government participation are already in the dossier."
+        },
+        {
+         "fact": "MP Cyrielle Chatelain said the vote would 'not be a formality' given opposition from over 70 officials (from the Google reasoning).",
+         "url": "",
+         "why": "no source found. Two web searches and the pages read did not show the statement."
+        }
+       ],
+       "checked_by": "claude-opus-5-5",
+       "published_before": 0.78,
+       "after": 0.6412,
+       "published_after": 0.74
       }
      },
-     "probability": 0.78
+     "probability": 0.74
     }
    ],
-   "rationale": "fr-ecologistes-lfi-14: base-rate 0.71, evidence 0.7, adversarial 0.66, anchor 0.69, outsider 0.66; geometric mean of odds 0.6844, calibrated 0.7843; published 78%; base rate: votes of French green/socialist party members or party parliaments on a leadership-backed strategic text or choice, 2010–2026, found in pages read: share for the leadership line at 60% or more 1.0 (n 10); no matching market."
+   "rationale": "fr-ecologistes-lfi-14: base-rate 0.71, evidence 0.7, adversarial 0.66, anchor 0.69, outsider 0.66; geometric mean of odds 0.6844, calibrated 0.7843; published 78%; base rate: votes of French green/socialist party members or party parliaments on a leadership-backed strategic text or choice, 2010–2026, found in pages read: share for the leadership line at 60% or more 1.0 (n 10); no matching market. Evening check (11 Dec, after the vendors' search): 4 facts confirmed on their pages and added to the dossier, the five forecasters reran: base-rate 0.63, evidence 0.68, adversarial 0.55, anchor 0.66, outsider 0.68; geometric mean of odds 0.6412, calibrated 0.7368; published 74% (was 78%)."
   },
   {
    "id": "cz-rail-timetable-change",
@@ -1526,7 +1830,7 @@
      "main": true,
      "label": "RegioJet runs every R9 train on its first day",
      "text": "On Sunday 13 December 2026, its first day on express line R9 (Praha–Havlíčkův Brod–Jihlava/Brno), RegioJet runs all its R9 trains: none is reported cancelled or replaced by a bus (planned track closures aside).",
-     "criterion": "YES if no report published by Zdopravy.cz, ČTK (ceskenoviny.cz), ČT24, iDNES.cz, Novinky.cz or Seznam Zprávy, and no statement by RegioJet or the Transport Ministry, says that a RegioJet train of line R9 scheduled for Sunday 13 December 2026 was cancelled on all or part of its route or replaced by a bus (for any cause: vehicle, staff, infrastructure or weather; a substitute bus under a track closure announced before 13 December does not count). NO if any of these sources reports such a cancellation or unplanned substitute bus on R9 on 13 December 2026, or if RegioJet's start on R9 is postponed. If neither Zdopravy.cz nor ČTK has published any readable coverage of the first day's operation, the claim stays pending, not NO.",
+     "criterion": "YES if no report published by Zdopravy.cz, ČTK (ceskenoviny.cz), ČT24, iDNES.cz, Novinky.cz or Seznam Zprávy, and no statement by RegioJet or the Transport Ministry, says that a RegioJet train of line R9 scheduled for Sunday 13 December 2026 was cancelled on all or part of its route or replaced by a bus (for any cause: vehicle, staff, infrastructure or weather; a substitute bus under a track closure announced before 13 December does not count). What counts is the day the train was scheduled to run, not the day of publication: a report or statement published up to the resolution check (05:00 CET on 15 December 2026) about an R9 train of 13 December counts. A train that ends its run short of its scheduled destination (passengers sent on by another train or by bus) counts as cancelled on part of its route; a delay alone does not. NO if any of these sources reports such a cancellation or unplanned substitute bus on R9 on 13 December 2026, or if RegioJet's start on R9 is postponed. If neither Zdopravy.cz nor ČTK has published any readable coverage of the first day's operation, the claim stays pending, not NO.",
      "resolution_source": "https://zdopravy.cz/",
      "schedule": "official",
      "slip_class": "none",
@@ -1541,7 +1845,7 @@
      "cs": {
       "label": "RegioJet první den na lince R9 vypraví všechny vlaky",
       "text": "V neděli 13. prosince 2026, první den provozu na rychlíkové lince R9 (Praha–Havlíčkův Brod–Jihlava/Brno), vypraví RegioJet všechny své vlaky této linky: žádný není podle dostupných zpráv odřeknut ani nahrazen autobusem (s výjimkou plánovaných výluk).",
-      "criterion": "ANO, pokud žádná zpráva Zdopravy.cz, ČTK (ceskenoviny.cz), ČT24, iDNES.cz, Novinek.cz ani Seznam Zpráv a žádné vyjádření RegioJetu či ministerstva dopravy neuvádí, že některý vlak RegioJetu linky R9 plánovaný na neděli 13. prosince 2026 byl v celé trase nebo její části odřeknut či nahrazen autobusem (z jakékoli příčiny: vozidlo, personál, infrastruktura i počasí; náhradní autobusová doprava při výluce oznámené před 13. prosincem se nepočítá). NE, pokud některý z těchto zdrojů takové odřeknutí či neplánovaný náhradní autobus na lince R9 dne 13. prosince 2026 uvede, nebo pokud RegioJet zahájení provozu na R9 odloží. Pokud Zdopravy.cz ani ČTK nezveřejní žádné dostupné zpravodajství o provozu prvního dne, zůstává tvrzení nerozhodnuté, nikoli NE."
+      "criterion": "ANO, pokud žádná zpráva Zdopravy.cz, ČTK (ceskenoviny.cz), ČT24, iDNES.cz, Novinek.cz ani Seznam Zpráv a žádné vyjádření RegioJetu či ministerstva dopravy neuvádí, že některý vlak RegioJetu linky R9 plánovaný na neděli 13. prosince 2026 byl v celé trase nebo její části odřeknut či nahrazen autobusem (z jakékoli příčiny: vozidlo, personál, infrastruktura i počasí; náhradní autobusová doprava při výluce oznámené před 13. prosincem se nepočítá). Rozhoduje den, kdy měl vlak jet, nikoli den zveřejnění: počítá se zpráva či vyjádření o vlaku R9 z 13. prosince zveřejněné až do vyhodnocení (15. prosince 2026 v 5:00 SEČ). Vlak, který jízdu ukončí před plánovanou cílovou stanicí (cestující pokračují jiným vlakem nebo autobusem), se počítá jako odřeknutý v části trasy; samotné zpoždění ne. NE, pokud některý z těchto zdrojů takové odřeknutí či neplánovaný náhradní autobus na lince R9 dne 13. prosince 2026 uvede, nebo pokud RegioJet zahájení provozu na R9 odloží. Pokud Zdopravy.cz ani ČTK nezveřejní žádné dostupné zpravodajství o provozu prvního dne, zůstává tvrzení nerozhodnuté, nikoli NE."
      },
      "dossier": "data/dossiers/2026-12-14/cz-rail-timetable-change-14.md",
      "signals": "data/dossiers/2026-12-14/cz-rail-timetable-change-14.signals.md",
@@ -1563,125 +1867,186 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-11T19:05:41+01:00",
+        "at_blind": "2026-12-11T21:16:32+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.68,
-        "reason_blind": "Class (dossier): first day of a new operator on an ordered Czech rail line 2019-2024, no cancellation or unplanned bus reported in 13 of 16 (0.81; Laplace 0.78, logit about +1.3); long-distance express takeovers 3 of 4 and RegioJet's own takeovers 3 of 4 (hints, n=4). R9 is larger than most rows (hourly Praha-Havlickuv Brod, 10-11 sets with one in reserve, older coaches pulled from commercial lines, crews new to the line) and the criterion counts any cause including infrastructure faults on a winter Sunday, while attention from readers and media is the highest of any row, so an incident is more likely both to occur and to be reported; I move down about 0.5 logit. Partly offsetting: RegioJet runs locomotives and coaches it has operated for years, as on R8 in 2019 which went cleanly, and Sunday has no tight working-day turnarounds. Postponement risk negligible (slip class none, generale zkouska held 10 Dec).",
+        "p_blind": 0.58,
+        "reason_blind": "Wide class from the dossier: first day of a new operator on a publicly ordered Czech rail line or bundle, Dec 2019 to Dec 2024, no cancellation or unplanned bus reported on day one in 13 of 16 (0.81; Laplace-smoothed about 0.78). The small hints (express takeovers 3/4, RegioJet takeovers 3/4) agree and do not move it much. No case record of our own; slip class 'none' has no entry in slip.mjs, and the fixed Europe-wide date and contract with no sign of postponement as of 11 Dec put slip risk under 1%. I move down about 0.9 log-odds on dated facts: R9 is much larger than most rows (hourly Praha to Havlíčkův Brod from 4:01 to 20:01 plus two-hourly Jihlava and Brno branches, so 30+ trains over a long route with single-track and reconstruction sections near Žďár). It runs on provisional loco-hauled sets pulled from commercial lines with only one reserve set (Zdopravy.cz 4 and 10 Dec), new crews, and a locomotive fault already on the 10 Dec demo run (iDNES). Infrastructure faults count, as with Arriva in 2024. Partly offsetting: RegioJet runs locomotives and coaches it knows (like R8 in 2019, which went fine), Sunday has no double-loco working days, and the weather warning misses the route. The main risk: with attention higher than in any class row, a single short-turned train or ad-hoc bus from any cause will be reported and resolves NO.",
         "base_rate": {
-         "class": "first day of a new operator on an ordered Czech passenger line, no cancellation/unplanned bus reported",
+         "class": "First day of a new operator on a publicly ordered Czech passenger rail line, Dec 2019 to Dec 2024: no cancelled train or unplanned bus reported on day one",
          "rate": 0.81,
          "n": 16,
-         "source": "dossier cz-rail-timetable-change-14, own count from Zdopravy.cz first-day reports 2019-2024"
+         "source": "dossier Base rate table (Zdopravy.cz first-day live reports 2019-2024)",
+         "hint": {
+          "class": "Takeovers of long-distance express lines (R21-26 Arriva 2019, R8 RegioJet 2019, R14 Arriva 2020, R23 RegioJet 2021)",
+          "rate": 0.75,
+          "n": 4
+         }
         },
-        "at": "2026-12-11T19:09:48+01:00",
+        "searches": 0,
+        "at": "2026-12-11T21:20:01+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.68,
-        "reason": "Class (dossier): first day of a new operator on an ordered Czech rail line 2019-2024, no cancellation or unplanned bus reported in 13 of 16 (0.81; Laplace 0.78, logit about +1.3); long-distance express takeovers 3 of 4 and RegioJet's own takeovers 3 of 4 (hints, n=4). R9 is larger than most rows (hourly Praha-Havlickuv Brod, 10-11 sets with one in reserve, older coaches pulled from commercial lines, crews new to the line) and the criterion counts any cause including infrastructure faults on a winter Sunday, while attention from readers and media is the highest of any row, so an incident is more likely both to occur and to be reported; I move down about 0.5 logit. Partly offsetting: RegioJet runs locomotives and coaches it has operated for years, as on R8 in 2019 which went cleanly, and Sunday has no tight working-day turnarounds. Postponement risk negligible (slip class none, generale zkouska held 10 Dec). Step 2: no market; Jancura's 'we will still be learning in the first days' is hedging, not new information; there are no earlier figures of ours in this case; unchanged."
+        "p": 0.58,
+        "reason": "I keep my blind figure of 0.58, because the signals file adds no information that would move it. It found no market or platform question and no bookmaker odds on the first day of the timetable or on RegioJet's R9 start. The only expectation on record is Jančura's qualitative remark that RegioJet will still be learning in the first days and weeks, which is already priced into my downward adjustment. From 'Our earlier figures in this case' I take nothing: this case has no earlier claim in our editions, so there is no track record to calibrate against. The estimate therefore stays the wide class rate (13 of 16 takeover first days with no reported cancellation, 0.81). It is lowered about 0.9 log-odds for R9's size, the provisional stock with one reserve set, the fault on the 10 Dec demo run, infrastructure causes counting, and higher media attention.",
+        "rounds": [
+         {
+          "p": 0.68,
+          "at": "2026-12-11T19:09:48+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors' search were confirmed and added to the dossier",
+          "p_blind": 0.68
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-11T19:07:38+01:00",
+        "at_blind": "2026-12-11T21:17:22+01:00",
         "inputs_blind": [
          "own-research"
         ],
-        "p_blind": 0.42,
-        "reason_blind": "Class: first-day operation of a new carrier on a Czech long-distance line, which often produces at least one cancelled or partially cancelled train (staff, vehicle, or handover problems); I estimate roughly half of such first days are clean. RegioJet has no PESA units and runs makeshift loco-hauled sets taken from its commercial lines. It is also starting the Ústí-region electric lines the same day after a large hiring drive, and the line runs hourly Praha–Havlíčkův Brod with two branches, so there are many trains. Snow and cooling are forecast for the weekend. Even one partial cancellation reported by Zdopravy (which runs a live first-day report) gives NO. In favour of YES: locomotive-hauled stock is mature and RegioJet has run Praha–Brno commercially for years.",
-        "searches": 2,
+        "p_blind": 0.55,
+        "reason_blind": "There is no fitting reference class (slip_class none), so I used a small hint class: Czech first days of an operator takeover on a state-ordered line. In 2019 RegioJet's Usti–Most train failed to depart on day one (reported by Echo24 and others) and Arriva had problems; the usual first-day trouble is delays rather than cancellations, and a single cancelled or partly cancelled train is enough for NO. Points for YES: RegioJet confirmed the 13 Dec start and is not postponing it (CTK 18 Nov, Zdopravy 9 Dec); it ran a public dress rehearsal Praha–Jihlava on 10 Dec without reported trouble (Denik 10 Dec); it uses proven loco-hauled stock instead of the late PESA units; and Sunday has fewer trains because the weekday Brno extras do not run. Points for NO: only 11 sets for 10 diagrams (one spare, per its operations director on Zdopravy, 4 Dec); the cars are older and were pulled from commercial lines; RegioJet starts the Usti network with 23 new units on the same day, so staff are stretched; and ČHMÚ forecasts snow turning to rain on Sunday (up to 8 cm in lower areas), which brings a risk of icing or fallen trees on the Vysočina line. Zdopravy usually runs a live first-day report and is likely to report even one cancelled train. Main risk: a single loco or set failure, or a weather problem, leads to a partial cancellation that gets reported.",
         "base_rate": {
-         "class": "new operator's first day on a Czech ordered line, no cancellation reported",
-         "rate": 0.81,
-         "n": 16,
-         "source": "dossier cz-rail-timetable-change-14 table (Zdopravy.cz live reports 2019-2024)"
+         "class": "Czech operator-takeover first days with no reported cancellation on the new line (hint only)",
+         "rate": 0.6,
+         "n": null,
+         "source": "own judgement from 2019-2024 first-day coverage (Echo24 16 Dec 2019; CT24 2019-2020)",
+         "hint": {
+          "class": "RegioJet/Arriva Dec 2019 takeovers, any reported non-departure",
+          "rate": 0.5,
+          "n": 2
+         }
         },
-        "at": "2026-12-11T19:11:00+01:00",
+        "searches": 6,
+        "at": "2026-12-11T21:20:13+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "p": 0.58,
-        "reason": "In the dossier's 16 Czech operator takeovers from 2019 to 2024, a first-day cancellation or unplanned bus was reported in 3 cases, so 13 of 16 were clean. For express takeovers and for RegioJet's own takeovers the figure is 3 of 4 each, and its 2019 R8 start with the same kind of loco-hauled stock was clean. My blind 0.42 was too pessimistic. I adjust down from 0.81 for several reasons. R9 is large, with hourly trains and 10-11 sets plus one reserve. The crews are new to the line, and RegioJet is starting 23 new units in the Ústí region the same day. Any cause counts, including infrastructure faults as in 2024. Scrutiny is unusually high because of the penalties and the makeshift sets, so a quiet cancellation is less likely to go unreported. The snow warning does not cover the route. No earlier figures of ours and no market."
+        "p": 0.62,
+        "reason": "I raise my blind 0.55 because the dossier counts a wider reference class than my own hints. In 16 operator takeovers from 2019 to 2024, a cancellation was reported on the first day in only 3 (13 of 16 = 0.81). Express lines went 3 of 4 without one, and so did RegioJet's own takeovers, its only failure being with newly imported diesel units. Here RegioJet runs loco-hauled stock it has used for years, as on R8 in 2019, which the ministry judged a proper start. I still mark down well below 0.81. R9 runs about 30+ trains on Sunday with only one spare set, and a locomotive already failed briefly near Jihlava on the 10 Dec demonstration run (iDNES). Crews are new to the line, and any cause counts, including infrastructure, as with Arriva in 2024. Scrutiny is the highest of any takeover in the table, and ČHMÚ forecasts snow turning to rain on Sunday, though the route is outside the warning area. On the other side, the table's 'no' rows may undercount quiet cancellations, while thin coverage this year would push toward YES by default. From 'Our earlier figures in this case' I take nothing: there are none, so there is no track record to calibrate against.",
+        "rounds": [
+         {
+          "p": 0.58,
+          "at": "2026-12-11T19:11:00+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors' search were confirmed and added to the dossier",
+          "p_blind": 0.42
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-11T19:06:09+01:00",
+        "at_blind": "2026-12-11T21:16:35+01:00",
         "inputs_blind": [
          "dossier",
          "reference-data"
         ],
-        "p_blind": 0.55,
-        "reason_blind": "Class: first day of a new operator on an ordered Czech rail line, no cancellation or unplanned bus reported in 13 of 16 (0.81); express takeovers 3 of 4, RegioJet's own 3 of 4. I move down by about 1.2 in log-odds: R9 is far larger than most rows (hourly Praha-Havlickuv Brod all day, 10-11 sets with one in reserve), the sets are older coaches gathered from other lines after Pesa delivered nothing, crews are new to the route, RegioJet starts five Usti lines the same day, the owner himself expects to 'learn in the first days', and the criterion counts any cause including an infrastructure fault or a collision on the Praha-Kolin corridor and a partial cancellation. Attention is the highest of any start, so one failed train would be reported by Zdopravy.cz. For YES: proven locomotives and coaches as on R8 in 2019, a Sunday without the two-locomotive working, no weather warning on the route, and the default is YES when nothing is reported. Postponement of the start is negligible.",
+        "p_blind": 0.71,
+        "reason_blind": "Class: first day of a new operator on a publicly ordered Czech rail line, 2019-2024 (dossier's own count): no cancelled train or unplanned bus reported in 13 of 16 (0.81); the express-line and RegioJet-only hints are both 3 of 4. The case for NO is stronger than the class average: R9 is larger than almost every row (hourly Praha-Havlickuv Brod all day, roughly 35-40 trains over a long route with single-track sections and a reconstruction site near Zdar), it runs on provisional sets of older coaches pulled from commercial lines because Pesa delivered none of 18 units (CTK 18 Nov), with only one reserve set for 10-11 in circulation, crews new to the line, and RegioJet starting five Usti lines the same day; the 10 Dec demonstration run itself had a short locomotive fault (iDNES). The criterion counts any cause, so an infrastructure fault or a person strike on the Praha-Kolin corridor that ends one train short also gives NO (as Arriva 2024, RegioJet R23 a week after its start in 2021), and one train is enough. I put the chance that at least one R9 train is cancelled wholly or partly at about 0.35-0.40 (carrier fault ~0.2, outside cause ~0.15-0.2), and the chance that one of the named sources reports it at about 0.75, since this is the most watched start and Zdopravy.cz will probably run a live report. Against that: locomotives and coaches RegioJet has run for years (like R8 in 2019, which started cleanly), a Sunday with no two-locomotive turnaround, 12 locomotives for 11 sets, no weather warning on the route, and unreported or delay-only trouble resolves YES. Postponement of the start is practically excluded two days out after the 10 Dec dress rehearsal (slip class none, no rate in the reference data). Main risk: a single uncoverable fault or line incident reported in the Zdopravy.cz running report.",
         "base_rate": {
-         "class": "first day of a new operator on a publicly ordered Czech rail line: no cancelled train or unplanned bus reported",
+         "class": "first day of a new operator on a publicly ordered Czech passenger rail line, Dec 2019 - Dec 2024: no cancelled train or unplanned substitute bus reported that day",
          "rate": 0.81,
          "n": 16,
-         "source": "dossier own count from Zdopravy.cz first-day reports"
+         "source": "dossier count from Zdopravy.cz first-day reports (no class in pipeline/reference-data; slip.mjs has no class 'none')",
+         "hint": {
+          "class": "takeovers of long-distance express lines (R21-26, R8, R14, R23)",
+          "rate": 0.75,
+          "n": 4
+         }
         },
-        "at": "2026-12-11T19:12:16+01:00",
+        "searches": 0,
+        "at": "2026-12-11T21:20:24+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.55,
-        "reason": "Class: first day of a new operator on an ordered Czech rail line, no cancellation or unplanned bus reported in 13 of 16 (0.81); express takeovers 3 of 4, RegioJet's own 3 of 4. I move down by about 1.2 in log-odds: R9 is far larger than most rows (hourly Praha-Havlickuv Brod all day, 10-11 sets with one in reserve), the sets are older coaches gathered from other lines after Pesa delivered nothing, crews are new to the route, RegioJet starts five Usti lines the same day, the owner himself expects to 'learn in the first days', and the criterion counts any cause including an infrastructure fault or a collision on the Praha-Kolin corridor and a partial cancellation. Attention is the highest of any start, so one failed train would be reported by Zdopravy.cz. For YES: proven locomotives and coaches as on R8 in 2019, a Sunday without the two-locomotive working, no weather warning on the route, and the default is YES when nothing is reported. Postponement of the start is negligible. Signals: no market and no earlier figure of ours; unchanged."
+        "p": 0.71,
+        "reason": "Unchanged from my blind 0.71: the signals file adds nothing that moves the figure. No market or platform question and no bookmaker odds exist on the R9 start, and nobody has published an expectation in numbers; the only outside voice is Jancura's remark that RegioJet will still be learning in the first days and weeks, which I had already read in the dossier. From 'Our earlier figures in this case' I take nothing, because there is no earlier claim of this case and so no record of how our figures came true. The estimate therefore still rests on the class of first days of a new operator (no cancellation or unplanned bus reported in 13 of 16), lowered for R9's size, the provisional older sets with one reserve set, new crews, the fault on the 10 Dec demonstration run and the any-cause wording that counts a line incident on Praha-Kolin or the single-track Zdar section. It is held up by stock RegioJet has run for years, 12 locomotives for 11 sets, a Sunday timetable, no weather warning on the route and the fact that unreported or delay-only trouble resolves YES. Main risk remains one uncoverable fault or line incident reported in a Zdopravy.cz running report.",
+        "rounds": [
+         {
+          "p": 0.55,
+          "at": "2026-12-11T19:12:16+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors' search were confirmed and added to the dossier",
+          "p_blind": 0.55
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
         "base_rate": {
-         "class": "first day of new operator on Czech ordered rail line, no cancellation reported",
-         "rate": 0.81,
+         "class": "first day of a new operator on a publicly ordered Czech passenger rail line, Dec 2019-Dec 2024: no cancellation/unplanned bus reported on day one",
+         "rate": 0.8125,
          "n": 16,
-         "source": "dossier own count from Zdopravy.cz live reports 2019-2024"
+         "source": "dossier own count from Zdopravy.cz first-day live reports (no class in pipeline/reference-data; slip.mjs has no class 'none')"
         },
-        "anchor": "No market. Base rate: first day of a new operator on a Czech ordered line, no cancellation/unplanned bus reported in 13/16 (0.81).",
-        "at": "2026-12-11T19:06:06+01:00",
+        "anchor": "No market, platform question or bookmaker odds exist (signals: four searches, no match) and no model in scripts/refdata/models.mjs fits a single-day operational outcome, so the anchor is the dossier's empirical base rate: 13 of 16 Czech operator takeovers (2019-2024) had no cancelled train or unplanned bus reported on day one = 0.81; Laplace-smoothed (13+1)/(16+2) = 0.78.",
+        "at": "2026-12-11T21:16:31+01:00",
         "inputs": [
          "signals",
          "dossier",
          "reference-data"
         ],
-        "p": 0.63,
-        "reason": "Anchor 0.81. Adjusted down for exposure: R9 is larger than most rows (hourly Praha-Havlíčkův Brod all day, 10-11 sets with one reserve), runs provisional coaches pulled from commercial lines after Pesa delivered nothing, crews are new to the line, and the criterion counts any cause including infrastructure faults on a winter Sunday (as Arriva 2024). Scrutiny is the highest of any takeover so a single partial cancellation would be reported. Partly offset by RegioJet using familiar locomotives/coaches (as on R8 in 2019, which went clean) and Sunday's lighter timetable without the double-loco workaround. Net about 0.63."
+        "p": 0.7,
+        "reason": "Starting from the smoothed 0.78 base rate, I adjust down because R9 is larger than most rows in the class (hourly Praha-Havlickuv Brod plus two-hourly Jihlava and Brno branches, roughly 30+ train runs on the day) with only one reserve set of coaches pulled from commercial lines, and the 10 December demonstration run already had a short locomotive fault (iDNES). The criterion counts any cause, including infrastructure faults and person strikes on the busy Praha-Kolin corridor or single-track Vysocina sections (cf. Arriva 2024 and RegioJet's R23 cancellations a week after its 2021 start), and attention on R9 is unusually high, so even a partial cancellation would likely be reported. Against that, RegioJet runs proven locomotives and coaches as on R8 in 2019 (clean start), a Sunday timetable avoids the tight weekday double-locomotive turnaround, the snow warning does not cover the route, and coverage that misses a single quietly cut train would resolve YES. A postponement looks very unlikely given the 10 December dress rehearsal. The case record has no earlier claim, so there is no prior figure of ours to stay consistent with. Net: about 0.70.",
+        "rounds": [
+         {
+          "p": 0.63,
+          "at": "2026-12-11T19:06:06+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors' search were confirmed and added to the dossier"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-11T19:06:08+01:00",
+        "at_blind": "2026-12-11T21:16:41+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.68,
-        "reason_blind": "No research done beyond priors: new RegioJet line first day; most first days run, but any reported cancellation or bus replacement from any cause makes NO, and coverage must exist or the claim stays pending.",
-        "searches": 0,
+        "p_blind": 0.55,
+        "reason_blind": "No exact class: slip_class 'none' is unknown in slip.mjs; nearest hint is launch (0.29 slip) and other-scheduled (0.07), but this claim is not about postponement, it is about zero reported cancellations or bus replacements across a whole new line on its first day. Dated fact: raillynews (2026-11-23) says none of the 18 Pesa EMUs will be ready, so RegioJet starts R9 with locomotive-hauled sets taken from other lines (shorter formations elsewhere), which strains rolling stock and staff on a launch day. Zdopravy and the press cover first days closely, so any single cancelled or bus-replaced train, whatever the cause, would be reported and counts as NO. Sunday traffic is light and RegioJet has run the line schedule prepared for months, and many first days pass cleanly. I lean slightly to YES, but the risk of a pending outcome with no coverage, and of some small cancellation, keeps me near a coin flip.",
         "base_rate": {
-         "class": "none",
-         "rate": 0,
-         "n": 0,
-         "source": "none"
+         "class": "launch (hint, no matching class)",
+         "rate": 0.29,
+         "n": 7,
+         "source": "scripts/refdata/slip.mjs launch (estimate)",
+         "hint": {
+          "class": "launch",
+          "rate": 0.29,
+          "n": 7
+         }
         },
-        "at": "2026-12-11T19:13:03+01:00",
+        "searches": 2,
+        "at": "2026-12-11T21:20:34+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "p": 0.65,
-        "reason": "Signals: Jancura says they will still be learning in the first days and weeks; a new line on day one makes some reported cancellation plausible. Slightly down from blind."
+        "p": 0.48,
+        "reason": "No earlier figures of ours exist in this case, so there is no track record to adjust for. No market covers the claim. The only new signal is Jancura's 10 Dec remark (Zdopravy.cz) that RegioJet will still be learning in the first days and weeks, which fits my blind concern: the line starts with locomotive-hauled sets borrowed from other routes because no Pesa unit is ready, and any single cancelled or bus-replaced R9 train reported by Zdopravy or CTK makes the claim NO. I moved from 0.55 to 0.48, slightly toward NO. A quiet Sunday, a prepared timetable and the pending outcome when there is no coverage keep it close to even.",
+        "rounds": [
+         {
+          "p": 0.65,
+          "at": "2026-12-11T19:13:03+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors' search were confirmed and added to the dossier",
+          "p_blind": 0.68
+         }
+        ]
        }
       ],
-      "combined": 0.6191,
+      "combined": 0.6213,
       "combination": {
        "method": "calibrated",
        "weights": {
@@ -1697,8 +2062,8 @@
        },
        "version": "2026-12-11"
       },
-      "calibrated": 0.7111,
-      "spread": 0.13,
+      "calibrated": 0.7137,
+      "spread": 0.23,
       "baseline": {
        "status_quo": "yes"
       },
@@ -1758,12 +2123,158 @@
          "trace": "data/dossiers/2026-12-14/cz-rail-timetable-change-14.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-11T21:24:00+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 16,
+       "facts_confirmed": 7,
+       "added": [
+        "https://www.idnes.cz/ekonomika/doprava/regiojet-predstavil-vlaky-pro-linku-do-brna-cestujici-zazili-i-kratkou-poruchu.A261210_102940_eko-doprava_cfr",
+        "https://zdarsky.denik.cz/zpravy-region/novy-jizdni-rad-zmeny-na-zdarsku-rychliky-krizanov/",
+        "https://zdopravy.cz/regiojet-musel-po-tydnu-provozu-zrusit-prvni-vlaky-na-r23-cestujici-si-stezovali-na-malo-informaci-99817/",
+        "https://zdopravy.cz/dokument-ministerstvo-hodnoti-prvni-dny-provozu-noveho-jizdniho-radu-39131/",
+        "https://www.expats.cz/czech-news/article/regiojet-to-accept-regional-tickets-as-it-takes-over-prague-vysocina-trains",
+        "https://www.novinykraje.cz/stredocesky/2026/12/11/rychliky-pres-kolin-prevezme-regiojet-slibene-nove-vlaky-zatim-nevyjedou/",
+        "https://havlickobrodsky.denik.cz/zpravy-region/regiojet-na-vysocine-prodej-jizdenek-ceny-a-casy-odjezdu-obsazenost/"
+       ],
+       "reforecast": true,
+       "before": 0.6191,
+       "material": [
+        "On 10 December 2026 iDNES.cz reported that RegioJet's demonstration run with the provisional R9 sets was interrupted by a short fault (headline; the details of a five-minute locomotive fault near Jihlava could not be read behind the consent wall).",
+        "On 11 December 2026 Žďárský deník reported (citing ČD spokeswoman Vanda Rajnochová) that reconstruction of the Žďár nad Sázavou – Sázava u Žďáru section, on R9's Brno branch, continues for the whole 2027 timetable with single-track working and slow running."
+       ],
+       "already_in_dossier": 6,
+       "dropped": [
+        {
+         "fact": "To cover R9, RegioJet withdrew coaches from its commercial Prague–Brno and Prague–Ostrava trains, shortening them from seven cars to five (25 Nov).",
+         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElLKvfj8UXLG_FQMiQsfWpzoTrWas399DgBUFi594ATQlhQ0PdE8Zq2S3JOmT-GLEXPNyNsiSKocHuyuyQDR4Umdf29udYla0plhdUFu3nSk7s8-OdjrqVQLtXFWqcEl10vybHQG0=",
+         "why": "redirect unreachable (connection reset); the seven-to-five detail was not found in Zdopravy.cz articles read or by WebSearch. The dossier already says the coaches came mainly from commercial lines."
+        },
+        {
+         "fact": "iROZHLAS (7 Dec): all R9 crew posts are filled; last trial run three days before the start; service begins with older sets.",
+         "url": "https://www.irozhlas.cz/zpravy-domov/nove-vlaky-nove-trasy-regiojet-prebira-po-ceskych-drahach-trasu-praha-brno-prida_2612071112_zfr",
+         "why": "HTTP 403; not found in any other outlet by WebSearch."
+        },
+        {
+         "fact": "Prague forecast for 13 December: about 1–4 °C and light rain.",
+         "url": "https://ceskepocasi.cz/praha/",
+         "why": "a weather forecast, not a fact."
+        },
+        {
+         "fact": "iDNES: the rehearsal train resumed within five minutes of a locomotive fault near Jihlava; an extra locomotive is needed for tight turnarounds.",
+         "url": "https://www.idnes.cz/ekonomika/doprava/regiojet-predstavil-vlaky-pro-linku-do-brna-cestujici-zazili-i-kratkou-poruchu.A261210_102940_eko-doprava_cfr",
+         "why": "only the headline was readable (consent wall); the five-minute and location details are unconfirmed. The headline fact is kept above."
+        },
+        {
+         "fact": "Reasoning (xai): RegioJet was still recruiting reserves in early December.",
+         "url": "https://zdopravy.cz/chybi-nam-jednotky-lidi-hlasi-regiojet-pred-nejvetsi-expanzi-v-historii-firmy-presto-chysta-dalsi-velky-nabor-305554/",
+         "why": "not confirmed: the page was not read within the time budget and the reasoning gives no date."
+        }
+       ],
+       "checked_by": "claude-opus-5-5",
+       "published_before": 0.71,
+       "after": 0.6213,
+       "published_after": 0.71
+      },
+      "research": {
+       "at": "2026-12-11T21:23:00+01:00",
+       "model": "claude-opus-5-5",
+       "question": "which fact would settle the difference? (how serious the fault on the 10 Dec R9 demonstration run was, and how much reserve stock RegioJet holds for R9)",
+       "finding": "The decisive fact would be the nature of the 10 Dec fault (component, delay, whether the locomotive was swapped) combined with the spare-set count; the fault details were not found: the only trace is the iDNES headline (10 Dec 13:12 GMT) calling it a 'krátká porucha', and neither Zdopravy's 10 Dec report on the same run nor Jihlavská Drbna's mentions any fault. On reserves, RegioJet's operations director said on 4 Dec that R9 needs 10 sets and RegioJet will have 11 (one spare for maintenance and swaps after defects), while Zdopravy on 10 Dec wrote that RegioJet needs 11 sets in total but will have 12 locomotives, so the two dated sources give different set counts. The stock is conventional coaches with class 362.2 or 388 TRAXX locomotives, pulled mainly from commercial lines; it is provisional, pending PESA units that are expected from February at the earliest. No Friday 11 Dec report on R9 readiness problems was found; the ministry said on 14 Nov that both carriers should be ready to start. Nothing decisive was found. No new decisive fact: the spread stands, the evidence is mixed.",
+       "sources": [
+        "https://zdopravy.cz/generalni-zkouska-regiojetu-proc-nekdy-pojedou-dve-lokomotivy-a-jak-to-bude-s-uznavanim-jizdenek-310993/",
+        "https://zdopravy.cz/podcast-provozni-reditel-regiojetu-popisuje-provizorium-s-linkou-r9-na-vysocine-i-start-novych-vlaku-v-usti-310072/",
+        "https://zdopravy.cz/mesic-do-velkeho-stridani-ceskych-drah-jak-jsou-tri-dopravci-pripraveni-306972/",
+        "https://zdopravy.cz/tag/r9",
+        "https://jihlavska.drbna.cz/spolecnost/908106-zluty-vlak-privezl-do-jihlavy-prvni-cestujici-nove-vozy-mohou-prijet-v-unoru.html",
+        "https://www.ceskenoviny.cz/zpravy/2903415",
+        "https://www.ceskenoviny.cz/zpravy/2909249",
+        "https://raillynews.com/2026/11/regiojet-takes-over-r9-line-as-18-pesa-trains-delay/",
+        "https://newsagentdata.com/news/a/1339591614-prvn-lut-vlak-s-cestuj-c-mi-dojel-do-jihlavy-regiojet-p",
+        "https://news.google.com/rss/search?q=RegioJet+R9+porucha&hl=cs&gl=CZ&ceid=CZ:cs"
+       ],
+       "searches": 6,
+       "facts": [
+        {
+         "fact": "iDNES headline reports a short fault during the R9 demonstration run; the body text could not be read (Google News redirect and consent wall).",
+         "url": "https://news.google.com/rss/search?q=RegioJet+R9+porucha&hl=cs&gl=CZ&ceid=CZ:cs",
+         "published": "2026-12-10T13:12:00Z",
+         "read_at": "2026-12-11T21:22:21+01:00",
+         "excerpt": "RegioJet představil dočasné vlaky pro linku Praha - Brno. Ukázkovou jízdu zpestřila i krátká porucha - iDNES.cz"
+        },
+        {
+         "fact": "Zdopravy's report on the 10 Dec general rehearsal gives the fleet plan: 11 sets needed and 12 locomotives (class 362.2 or 388 TRAXX), coaches pulled mainly from commercial lines; one weekday Brno train runs with two locomotives; the text read contains no mention of a fault.",
+         "url": "https://zdopravy.cz/generalni-zkouska-regiojetu-proc-nekdy-pojedou-dve-lokomotivy-a-jak-to-bude-s-uznavanim-jizdenek-310993/",
+         "published": "2026-12-10T13:00:01+00:00 (modified 18:31:28+00:00)",
+         "read_at": "2026-12-11T21:22:03+01:00",
+         "excerpt": "Dopravce potřebuje na výkony celkem 11 souprav, bude mít ale 12 lokomotiv."
+        },
+        {
+         "fact": "Same Zdopravy article: the coaches are mostly withdrawn from commercial lines, and Jančura says RegioJet will still be learning in the first days.",
+         "url": "https://zdopravy.cz/generalni-zkouska-regiojetu-proc-nekdy-pojedou-dve-lokomotivy-a-jak-to-bude-s-uznavanim-jizdenek-310993/",
+         "published": "2026-12-10T13:00:01+00:00",
+         "read_at": "2026-12-11T21:22:03+01:00",
+         "excerpt": "Víme, že se budeme ještě v prvních dnech a týdnech ještě učit a získávat zkušenosti."
+        },
+        {
+         "fact": "RegioJet operations director David Philipp: R9 needs 10 sets and RegioJet will have 11, so one spare set covers maintenance and swaps after defects.",
+         "url": "https://zdopravy.cz/podcast-provozni-reditel-regiojetu-popisuje-provizorium-s-linkou-r9-na-vysocine-i-start-novych-vlaku-v-usti-310072/",
+         "published": "2026-12-04T10:00:26+00:00",
+         "read_at": "2026-12-11T21:22:04+01:00",
+         "excerpt": "Na obsloužení linky R9 potřebujeme 10 souprav. Abychom dokázali pracovat i s údržbou, případně výměnou při různých závadách, budeme mít souprav 11"
+        },
+        {
+         "fact": "Jihlavská Drbna's report on the 10 Dec run to Jihlava: the first passengers arrived shortly after noon; the article mentions no fault and says the PESA units are expected at the end of February or in March.",
+         "url": "https://jihlavska.drbna.cz/spolecnost/908106-zluty-vlak-privezl-do-jihlavy-prvni-cestujici-nove-vozy-mohou-prijet-v-unoru.html",
+         "published": "2026-12-10T16:30:00+01:00",
+         "read_at": "2026-12-11T21:21:55+01:00",
+         "excerpt": "Pár minut po poledni dnes přivezl RegioJet na jihlavské městské nádraží první cestující z Prahy."
+        },
+        {
+         "fact": "The ministry has had an analysis prepared of the legal consequences of terminating RegioJet's contract; RegioJet acknowledges this.",
+         "url": "https://jihlavska.drbna.cz/spolecnost/908106-zluty-vlak-privezl-do-jihlavy-prvni-cestujici-nove-vozy-mohou-prijet-v-unoru.html",
+         "published": "2026-12-10T16:30:00+01:00",
+         "read_at": "2026-12-11T21:21:55+01:00",
+         "excerpt": "Je svatým právem ministerstva si nechat zpracovat studii, co by se stalo, kdyby k té výpovědi došlo."
+        },
+        {
+         "fact": "Ministry of Transport (14 Nov): based on its checkpoint reviews, both carriers should be ready to start on the timetable change date.",
+         "url": "https://zdopravy.cz/mesic-do-velkeho-stridani-ceskych-drah-jak-jsou-tri-dopravci-pripraveni-306972/",
+         "published": "2026-11-14T05:00:31+00:00",
+         "read_at": "2026-12-11T21:22:04+01:00",
+         "excerpt": "dopravci by měli být připraveni zahájit plnění na obou linkách dálkové dopravy k datu změny grafikonu"
+        },
+        {
+         "fact": "ČTK (18 Nov): PESA will deliver no unit in time; RegioJet will run conventional locomotive-hauled sets and must pull coaches from its Praha–Brno and Praha–Ostrava commercial lines.",
+         "url": "https://www.ceskenoviny.cz/zpravy/2903415",
+         "published": "2026-11-18T13:04:00+01:00",
+         "read_at": "2026-12-11T21:21:47+01:00",
+         "excerpt": "musí dopravce kvůli chybějícím novým vozům stáhnout část vagónů z komerčních linek z Prahy do Brna a z Prahy na Ostravsko"
+        }
+       ]
       }
      },
-     "probability": 0.71
+     "probability": 0.71,
+     "wording_check": {
+      "at": "2026-12-11T21:24:00+01:00",
+      "flagged_by": [
+       "openai",
+       "google",
+       "xai"
+      ],
+      "changed": true,
+      "was": "YES if no report published by Zdopravy.cz, ČTK (ceskenoviny.cz), ČT24, iDNES.cz, Novinky.cz or Seznam Zprávy, and no statement by RegioJet or the Transport Ministry, says that a RegioJet train of line R9 scheduled for Sunday 13 December 2026 was cancelled on all or part of its route or replaced by a bus (for any cause: vehicle, staff, infrastructure or weather; a substitute bus under a track closure announced before 13 December does not count). NO if any of these sources reports such a cancellation or unplanned substitute bus on R9 on 13 December 2026, or if RegioJet's start on R9 is postponed. If neither Zdopravy.cz nor ČTK has published any readable coverage of the first day's operation, the claim stays pending, not NO.",
+      "was_cs": "ANO, pokud žádná zpráva Zdopravy.cz, ČTK (ceskenoviny.cz), ČT24, iDNES.cz, Novinek.cz ani Seznam Zpráv a žádné vyjádření RegioJetu či ministerstva dopravy neuvádí, že některý vlak RegioJetu linky R9 plánovaný na neděli 13. prosince 2026 byl v celé trase nebo její části odřeknut či nahrazen autobusem (z jakékoli příčiny: vozidlo, personál, infrastruktura i počasí; náhradní autobusová doprava při výluce oznámené před 13. prosincem se nepočítá). NE, pokud některý z těchto zdrojů takové odřeknutí či neplánovaný náhradní autobus na lince R9 dne 13. prosince 2026 uvede, nebo pokud RegioJet zahájení provozu na R9 odloží. Pokud Zdopravy.cz ani ČTK nezveřejní žádné dostupné zpravodajství o provozu prvního dne, zůstává tvrzení nerozhodnuté, nikoli NE.",
+      "why": "Real gaps: the criterion did not say whether a report published after 23:59 on 13 December (e.g. on Monday 14 December) about a train of the 13th counts (OpenAI, Google), nor whether a train terminated early with passengers sent on by a later train is a partial cancellation (xAI). Both are now stated: the scheduled day of the train decides and reports up to the resolution check count; an early termination is a cancellation on part of the route, a delay is not. What is forecast is unchanged."
+     }
     }
    ],
-   "rationale": "cz-rail-timetable-change-14: base-rate 0.68, evidence 0.58, adversarial 0.55, anchor 0.63, outsider 0.65; geometric mean of odds 0.6191, calibrated 0.7111; published 71%; base rate: first day of a new operator on a publicly ordered Czech rail line or bundle, Dec 2019–Dec 2024: no cancelled train or unplanned substitute bus of that operator reported that day 0.81 (n 16); no matching market."
+   "rationale": "cz-rail-timetable-change-14: base-rate 0.68, evidence 0.58, adversarial 0.55, anchor 0.63, outsider 0.65; geometric mean of odds 0.6191, calibrated 0.7111; published 71%; base rate: first day of a new operator on a publicly ordered Czech rail line or bundle, Dec 2019–Dec 2024: no cancelled train or unplanned substitute bus of that operator reported that day 0.81 (n 16); no matching market. Evening check (11 Dec, after the vendors' search): 7 facts confirmed on their pages and added to the dossier, the five forecasters reran: base-rate 0.58, evidence 0.62, adversarial 0.71, anchor 0.7, outsider 0.48; geometric mean of odds 0.6213, calibrated 0.7137; published 71% (was 71%). After the rerun the five span 0.48–0.71 (more than 15 points): the research step asked which fact would settle it (the 10 Dec demonstration-run fault, the reserve stock) and found nothing decisive, so the spread stands and the evidence is mixed."
   },
   {
    "id": "cz-klempir-petition",
@@ -2128,6 +2639,49 @@
          "trace": "data/dossiers/2026-12-14/cz-klempir-petition-14.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-11T21:24:00+01:00",
+       "providers": [
+        "google",
+        "openai",
+        "xai"
+       ],
+       "facts_listed": 16,
+       "facts_confirmed": 3,
+       "added": [
+        "https://www.novinky.cz/clanek/domaci-minar-predal-na-vlade-petici-na-obranu-medii-verejne-sluzby-40579708",
+        "https://eurozpravy.cz/domaci/pavel-oznacil-odvolani-stehlika-za-klempirovu-snahu-zbavit-se-nazoroveho-oponenta.l27xtfmg",
+        "https://civic-forum.eu/members-corner/million-moments-for-democracy-the-largest-public-gathering-in-the-history-of-czech-republic-against-a-reckless-and-arrogant-style-of-governance"
+       ],
+       "reforecast": false,
+       "before": 0.6245,
+       "material": [],
+       "already_in_dossier": 13,
+       "dropped": [
+        {
+         "fact": "A live reading of the otozabalto.cz signatory list shortly after 16:00 on 11 Dec showed signature number 92,642 (xAI reasoning).",
+         "url": "https://otozabalto.cz/podepsali/1?sort=signature_number&dir=desc",
+         "why": "page returns HTTP 403 to scripted reading (tried 2026-12-11T20:12Z); no outlet carries the figure; unconfirmed"
+        },
+        {
+         "fact": "Tamda Media, citing CNN Prima NEWS, reported more than 91,000 signatures at 16:00 on 11 Dec.",
+         "url": "https://tamdamedia.eu/hang-tram-nguoi-bieu-tinh-truoc-bo-van-hoa-sec-yeu-cau-bo-truong-oto-klempir-tu-chuc",
+         "why": "confirmed on page (published 2026-12-11T16:38Z) but already in dossier via ČTK/ČT24/CNN Prima; counted as already_in_dossier"
+        },
+        {
+         "fact": "Seznam Zprávy (24 May 2026): media-law petition handed to the Government Office with 180,000 signatures.",
+         "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-milion-chvilek-pochoduje-za-media-cilem-je-urad-vlady-306871",
+         "why": "confirmed on page but dossier already has the same handover via ČTK (184,000); counted as already_in_dossier"
+        },
+        {
+         "fact": "Any signature count later than 16:00 on Friday 11 Dec.",
+         "url": "https://denikn.cz/minuta/2287357",
+         "why": "not found: Deník N minute (modified 19:56), Novinky (modified 18:26 CET), Seznam Zprávy 11 Dec rally report (17:20 CET) and two web searches give no newer count; the counter otozabalto.cz still returns 403"
+        }
+       ],
+       "checked_by": "claude-opus-5-5",
+       "published_before": 0.72
       }
      },
      "probability": 0.72
@@ -2190,7 +2744,7 @@
      "main": true,
      "label": "Transnistria vote: turnout at least 35%",
      "text": "Turnout in the \"presidential election\" held in Transnistria on Sunday 13 December 2026, as announced by the region's election commission after the polls close, is 35% or higher, about the level of the 2021 presidential vote.",
-     "criterion": "YES if the vote is held on Sunday 13 December 2026 and the turnout for the whole vote (early voting included, state at the close of polls at 20:00 local time) that the Transnistrian Central Election Commission announces first after the polls close, as reported by Novosti Pridnestrovya (novostipmr.com), TASS, Interfax, RIA Novosti, NewsMaker or Radio Europa Liberă, is 35.0% or higher. If the commission gives only a number of voters, it is divided by the 391,494 registered voters (35.0% = 137,023 voters). The first full-day figure counts; a later corrected figure does not change the result. NO if that figure is below 35.0%, or if the vote is not held on 13 December 2026 (postponement = NO). If no source can yet be read, the claim stays pending, not NO.",
+     "criterion": "YES if the vote is held on Sunday 13 December 2026 and the turnout for the whole vote (early voting included, state at the close of polls at 20:00 local time) that the Transnistrian Central Election Commission announces first after the polls close, as reported by Novosti Pridnestrovya (novostipmr.com), TASS, Interfax, RIA Novosti, NewsMaker or Radio Europa Liberă, is 35.0% or higher. If the commission gives only a number of voters, it is divided by the 391,494 registered voters (35.0% = 137,023 voters). The first full-day figure counts whenever it is announced, also after midnight (the window concerns the vote, not the announcement); a later corrected figure does not change the result. If the listed outlets report different first figures, the figure published by the commission itself (cikpmr.org) decides; if that cannot be read, the figure Novosti Pridnestrovya reports first. NO if that figure is below 35.0%, or if the vote is not held on 13 December 2026 (postponement = NO). If no source can yet be read, the claim stays pending, not NO.",
      "resolution_source": "https://novostipmr.com/ru/topics/vybory-2026",
      "schedule": "official",
      "slip_class": "election-held",
@@ -2205,7 +2759,7 @@
      "cs": {
       "label": "Podněstří: volební účast nejméně 35 %",
       "text": "Účast v „prezidentských volbách“, které se v neděli 13. prosince 2026 konají v Podněstří, dosáhne podle údaje tamní volební komise po uzavření volebních místností nejméně 35 procent, tedy zhruba úrovně prezidentských voleb z roku 2021.",
-      "criterion": "ANO, pokud se hlasování v neděli 13. prosince 2026 uskuteční a účast za celé volby (včetně předčasného hlasování, stav k uzavření volebních místností ve 20:00 místního času), kterou podněsterská ústřední volební komise oznámí jako první po uzavření místností a kterou uvede agentura Novosti Pridnestrovja (novostipmr.com), TASS, Interfax, RIA Novosti, NewsMaker nebo Radio Europa Liberă, činí 35,0 procenta nebo více. Uvede-li komise jen počet hlasujících, dělí se počtem 391 494 zapsaných voličů (35,0 % = 137 023 voličů). Rozhoduje první údaj za celý den; pozdější oprava výsledek nemění. NE, pokud je tento údaj nižší než 35,0 procenta nebo pokud se 13. prosince 2026 nehlasuje (odklad = NE). Nelze-li zatím žádný zdroj přečíst, zůstává tvrzení nerozhodnuté, nikoli NE."
+      "criterion": "ANO, pokud se hlasování v neděli 13. prosince 2026 uskuteční a účast za celé volby (včetně předčasného hlasování, stav k uzavření volebních místností ve 20:00 místního času), kterou podněsterská ústřední volební komise oznámí jako první po uzavření místností a kterou uvede agentura Novosti Pridnestrovja (novostipmr.com), TASS, Interfax, RIA Novosti, NewsMaker nebo Radio Europa Liberă, činí 35,0 procenta nebo více. Uvede-li komise jen počet hlasujících, dělí se počtem 391 494 zapsaných voličů (35,0 % = 137 023 voličů). Rozhoduje první údaj za celý den, ať je oznámen kdykoli, i po půlnoci (časové okno se týká hlasování, ne oznámení); pozdější oprava výsledek nemění. Uvedou-li jmenované zdroje rozdílné první údaje, rozhoduje údaj zveřejněný samotnou komisí (cikpmr.org); nelze-li jej přečíst, údaj, který jako první uvede agentura Novosti Pridnestrovja. NE, pokud je tento údaj nižší než 35,0 procenta nebo pokud se 13. prosince 2026 nehlasuje (odklad = NE). Nelze-li zatím žádný zdroj přečíst, zůstává tvrzení nerozhodnuté, nikoli NE."
      },
      "election": {
       "kind": "turnout",
@@ -2525,9 +3079,66 @@
          "trace": "data/dossiers/2026-12-14/md-transnistria-turnout-14.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-11T21:24:00+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 20,
+       "facts_confirmed": 5,
+       "added": [
+        "https://newsmaker.md/ru/davlenie-predskazuemyi-rezultat-i-natyanutaya-yavka-chego-jdat-ot-golosovaniya-v-pridnestrove",
+        "https://www.novostipmr.com/ru/news/26-11-27/ostk-prizyvaet-pridnestrovcev-priyti-na-vybory-tak-my-sokhranim",
+        "https://novostipmr.com/ru/news/26-11-26/dosrochnoe-golosovanie-na-vyborakh-prezidenta-pmr-proydyot-s-7-po",
+        "https://www.ridus.ru/cik-pmr-soobshil-o-gotovnosti-k-vyboram-prezidenta-13-dekabrya-1001524.html",
+        "https://rg.ru/2026/12/11/pridnestrove-gotovitsia-k-smene-prezidenta-na-fone-davleniia-kishineva.html"
+       ],
+       "reforecast": false,
+       "before": 0.7206,
+       "material": [],
+       "already_in_dossier": 13,
+       "dropped": [
+        {
+         "fact": "CEC approved the calendar for the 13 December vote on 30 July 2026.",
+         "url": "https://cikpmr.com/news-page/sostoyalos-ocherednoe-zasedanie-tsentralnoj-izbiratelnoj-komissii-pridnestrovskoj-moldavskoj-respubliki-3.html",
+         "why": "page unreachable (connection reset); not confirmed elsewhere; immaterial"
+        },
+        {
+         "fact": "Zona de Securitate (29 Nov) reported students and public employees pressured to vote early from 11 December.",
+         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzDRXsEoAY7DimfnGViF5fsIpkEPSQqBzA5iMGZwq8N1Rjg2SRAUPQxIZKuyVaV2w7JicCHc6xPXm0RayuBpIuRRQEW3nHMDg2BGXiaHJ4LF_FVsUux6VF1tReJAVPZF_e",
+         "why": "redirect returned 429, zonadesecuritate.md returned 403, two web searches did not find the article; similar claims are in the dossier (DW, Promo-LEX) and in NewsMaker (MOST)"
+        },
+        {
+         "fact": "Kasap told RIA Novosti on 8 Dec that turnout was expected to be higher than at the 2025 parliamentary election.",
+         "url": "https://ria.ru/20261208/pridnestrove-2136854379.html",
+         "why": "page read (published 2026-12-08T07:21+03:00), but the statement is an official's forecast of turnout, which the rules exclude; the 'many already voting early' part was not found in the readable text"
+        },
+        {
+         "fact": "61 health tents and 15,000 children's mock ballots with gingerbread on election day (from Google reasoning).",
+         "url": "https://novostipmr.com/ru/news/26-12-09/palatki-zdorovya-v-den-vyborov-prezidenta-pmr",
+         "why": "the page is an infographic and the figures are not in its text; the mock-ballot detail was not found on any page read"
+        }
+       ],
+       "checked_by": "claude-opus-5-5",
+       "published_before": 0.82
       }
      },
-     "probability": 0.82
+     "probability": 0.82,
+     "wording_check": {
+      "at": "2026-12-11T21:24:00+01:00",
+      "flagged_by": [
+       "openai",
+       "google",
+       "xai"
+      ],
+      "changed": true,
+      "was": "YES if the vote is held on Sunday 13 December 2026 and the turnout for the whole vote (early voting included, state at the close of polls at 20:00 local time) that the Transnistrian Central Election Commission announces first after the polls close, as reported by Novosti Pridnestrovya (novostipmr.com), TASS, Interfax, RIA Novosti, NewsMaker or Radio Europa Liberă, is 35.0% or higher. If the commission gives only a number of voters, it is divided by the 391,494 registered voters (35.0% = 137,023 voters). The first full-day figure counts; a later corrected figure does not change the result. NO if that figure is below 35.0%, or if the vote is not held on 13 December 2026 (postponement = NO). If no source can yet be read, the claim stays pending, not NO.",
+      "was_cs": "ANO, pokud se hlasování v neděli 13. prosince 2026 uskuteční a účast za celé volby (včetně předčasného hlasování, stav k uzavření volebních místností ve 20:00 místního času), kterou podněsterská ústřední volební komise oznámí jako první po uzavření místností a kterou uvede agentura Novosti Pridnestrovja (novostipmr.com), TASS, Interfax, RIA Novosti, NewsMaker nebo Radio Europa Liberă, činí 35,0 procenta nebo více. Uvede-li komise jen počet hlasujících, dělí se počtem 391 494 zapsaných voličů (35,0 % = 137 023 voličů). Rozhoduje první údaj za celý den; pozdější oprava výsledek nemění. NE, pokud je tento údaj nižší než 35,0 procenta nebo pokud se 13. prosince 2026 nehlasuje (odklad = NE). Nelze-li zatím žádný zdroj přečíst, zůstává tvrzení nerozhodnuté, nikoli NE.",
+      "why": "Real gaps: all three models saw a situation the criterion would not settle: a first full-day figure announced only after 23:59 on 13 December (OpenAI, Google: does the event window apply to the announcement?), and outlets reporting different first figures (xAI: which one controls?). Now stated: the window concerns the vote and a late announcement counts; the commission's own published figure decides, then the first report of Novosti Pridnestrovya. What is forecast is unchanged."
+     }
     }
    ],
    "rationale": "md-transnistria-turnout-14: base-rate 0.58, evidence 0.75, adversarial 0.66, anchor 0.78, outsider 0.8; geometric mean of odds 0.7206, calibrated 0.8214; published 82%; base rate: no wider class of ten or more cases found (turnout series for Abkhazia, South Ossetia and Nagorno-Karabakh could not be collected) None (n 0); no matching market."
