@@ -5166,7 +5166,12 @@
      "market_note": "polymarket 0.987: 'Next Israeli government formed by December 15, 2026?' earlier deadline than ours (31 Jan), so a floor; 'formed' ~ confidence vote; vol ~$471k, liq ~$65k. 'by Feb 28' 0.9865."
     }
    ],
-   "result": null
+   "result": {
+    "outcome": "yes",
+    "evidence": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o",
+    "note": "The Knesset approved Gadi Eisenkot's minority government by 58 votes to 50 on Thursday 10 December 2026 and it was sworn in the same day (BBC; Al Jazeera, 11 Dec). The Knesset's own site could not be read from here; the count rests on the BBC.",
+    "resolved_at": "2026-12-11T19:21:55+01:00"
+   }
   },
   {
    "id": "ru-ua-trilateral-talks-held",
@@ -5869,6 +5874,51 @@
      "market": null,
      "note": "Weekly re-forecast by all five forecasters. No ceasefire and no dated round of talks: on 4 Dec France and the UK accused Russia of \"blatant stalling tactics\" on the peace talks.",
      "note_cs": "Týdenní přepočet všemi pěti prognostiky. Příměří ani termín dalšího kola jednání nejsou: Francie a Británie 4. prosince obvinily Rusko z „okaté obstrukce“ v mírových rozhovorech."
+    },
+    {
+     "at": "2026-12-11T19:21:55+01:00",
+     "p": 0.03,
+     "combined": 0.025,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.03,
+       "reason": "Reference class: 0 of ~12 negotiation rounds 2022-2026 produced a general ceasefire. The Trump-announced 3-day holiday truces are explicitly excluded by the criterion and are unconfirmed by Kyiv; heavy strikes continue and no talks are dated. About seven weeks remain, so only a small allowance above the floor.",
+       "at": "2026-12-11T19:05:50+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.02,
+       "reason": "Trump's 11 Dec Truth Social announcement of Putin-agreed truces (31 Dec-2 Jan, 6-8 Jan) covers only holiday periods under 30 days, which the criterion excludes; Kyiv had not confirmed (Kyiv Independent front page, 11 Dec, https://kyivindependent.com/). The same day Russian strikes killed 25+ in Zaporizhzhia and a car bomb killed a general in Kyiv; no dated round of talks. Base rate 0/12.",
+       "at": "2026-12-11T19:06:59+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.02,
+       "reason": "Strongest case for yes: the Trump-Putin holiday truces are a first deliverable and could be extended into something open-ended. But the criterion excludes holiday and sub-30-day truces, Kyiv has not answered, neither capital has confirmed, and the announcement came on a day of mass-casualty strikes with no dated talks. Twelve rounds without a general ceasefire and seven weeks left keep this near the floor.",
+       "at": "2026-12-11T19:05:19+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.04,
+       "reason": "Polymarket's general-ceasefire ladder (2.45% by 31 Dec, 13.5% by 31 Mar) interpolates to about 5-6% by 31 Jan. I go a little below that because our criterion is stricter: both sides must announce it officially, and it must have entered into force and run for at least 30 days. Trump's three-day holiday truces are explicitly excluded, Kyiv has not confirmed them, and the same day brought heavy strikes and no dated talks.",
+       "at": "2026-12-11T19:07:49+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.02,
+       "reason": "Only holiday truces of 3 days were announced, which the criterion excludes. No dated talks, heavy strikes continue; a 30+ day general ceasefire in 7 weeks is very unlikely.",
+       "at": "2026-12-11T19:05:34+01:00"
+      }
+     ],
+     "market": null,
+     "note": "Weekly re-forecast. Trump said on 11 Dec that Putin had agreed to two holiday truces (31 Dec–2 Jan, 6–8 Jan); the criterion excludes holiday truces and pauses under 30 days, Kyiv has not answered and Russian strikes killed about 25 people in Zaporizhzhia the same day.",
+     "note_cs": "Týdenní přepočet. Trump 11. prosince oznámil, že Putin souhlasil se dvěma svátečními příměřími (31. 12.–2. 1. a 6.–8. 1.); kritérium sváteční a kratší než třicetidenní příměří nepočítá, Kyjev zatím neodpověděl a ruské údery téhož dne zabily v Záporoží asi 25 lidí."
     }
    ],
    "result": null
@@ -10357,7 +10407,12 @@
      "note_cs": "Zvýšení ze 78 %. Sébastien Lecornu 8. prosince použil článek 49.3 u rozpočtu sociálního zabezpečení (což se zde nepočítá) a harmonogram státního rozpočtu je teď pevný: 9. prosince hlasování Senátu a smírčí výbor, od pátku 11. prosince nové čtení v Národním shromáždění, kde má vláda článek 49.3 uplatnit u příjmové části. Národní sdružení dává najevo, že páteční dva návrhy na vyslovení nedůvěry nepodpoří; jen ty by mohly vládu zastavit dřív."
     }
    ],
-   "result": null
+   "result": {
+    "outcome": "yes",
+    "evidence": "https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027",
+    "note": "Sébastien Lecornu invoked Article 49.3 on the first (revenue) part of the 2027 finance bill on Friday 11 December 2026, as recorded in the National Assembly's dossier and reported by LCP and AFP.",
+    "resolved_at": "2026-12-11T19:21:55+01:00"
+   }
   },
   {
    "id": "fr-government-censured",
@@ -11321,6 +11376,59 @@
      },
      "note": "Correction of the reading behind the 4 December entry: the report that ambassadors had backed the package with about 1,650 listings matches the Coreper approval of 7 October (1,646 listings), which is not the 22nd package. The last confirmed state is the objections of Bulgaria and Italy (27 November); no Coreper agreement has been reported. Adoption at the foreign ministers' meeting on 14 December or by written procedure before the holidays remains possible.",
      "note_cs": "Oprava výkladu, o který se opíral záznam ze 4. prosince: zpráva, že velvyslanci balík s asi 1650 položkami podpořili, odpovídá schválení ve výboru Coreper ze 7. října (1646 položek), což není 22. balík. Posledním potvrzeným stavem jsou výhrady Bulharska a Itálie (27. listopadu); dohoda velvyslanců hlášena nebyla. Přijetí na jednání ministrů zahraničí 14. prosince nebo písemným postupem před svátky zůstává možné."
+    },
+    {
+     "at": "2026-12-11T19:21:55+01:00",
+     "p": 0.95,
+     "combined": 0.947,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.93,
+       "reason": "Coreper agreed on 11 Dec and formal adoption is scheduled at the 14 Dec FAC; the eu-council-adoption slip class gives ~5% slippage, and prior packages were adopted within days of Coreper agreement. Residual risk is a last-minute veto or a written procedure dragging past 31 Dec, but 17 days of slack remain.",
+       "at": "2026-12-11T19:05:50+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.95,
+       "reason": "Coreper agreed the 22nd package on 11 Dec after Bulgaria dropped its objections; formal vote by foreign ministers set for 14 Dec, with full details public within a day (https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/, 11 Dec). Once ambassadors reach unanimity, Council adoption almost always follows within days; residual risk is a last-minute hold or a written procedure slipping past 31 Dec.",
+       "at": "2026-12-11T19:06:59+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.94,
+       "reason": "Strongest case for no: unanimity can still break between Coreper and the ministers (a late hold by one capital), and the ČTK wording suggests formal adoption only at the end of a written procedure after 14 Dec, which could slip into the holidays. Against that, Coreper agreement after the objectors folded has almost always been followed by adoption within days, and there are 20 days of slack. The residual risk is a last-minute reservation or a written procedure left open past New Year.",
+       "at": "2026-12-11T19:05:19+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.95,
+       "reason": "Ambassadors (Coreper) agreed the package on 11 Dec after Bulgaria dropped its objections, and formal adoption is set for the 14 Dec Foreign Affairs Council. After a Coreper agreement, Council adoption has almost always followed within days. Even if the written procedure ČTK mentions follows the FAC, there are still two weeks left. The remaining risk is a last-minute veto by one member state or a slip of the written procedure past 31 Dec.",
+       "at": "2026-12-11T19:07:49+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.96,
+       "reason": "Coreper agreed after Bulgaria dropped objections; formal adoption set for 14 Dec FAC with written procedure to follow. Remaining risk is a late veto or slippage past year end, small.",
+       "at": "2026-12-11T19:05:34+01:00"
+      }
+     ],
+     "market": {
+      "source": "manifold",
+      "kind": "platform",
+      "url": "https://manifold.markets/JoeandSeth/will-the-eu-formally-adopt-its-2",
+      "p": 0.43,
+      "read_at": "2026-12-11T18:05:36Z",
+      "note": "Same question and deadline, but a thin play-money market that evidently has not priced in the 11 Dec Coreper agreement, so I give it little weight."
+     },
+     "note": "EU ambassadors agreed the 22nd package on 11 Dec after Bulgaria dropped its objections; foreign ministers vote on 14 Dec and a written procedure follows, with more than two weeks to the deadline.",
+     "note_cs": "Velvyslanci zemí EU se 11. prosince shodli na 22. balíku poté, co Bulharsko stáhlo námitky; ministři zahraničí hlasují 14. prosince, následuje písemná procedura a do termínu zbývají více než dva týdny.",
+     "market_note": "The platform price is a thin play-money figure that has not moved since before the ambassadors' agreement of 11 December; the forecast rests on the agreed text and the ministers' vote set for 14 December."
     }
    ],
    "result": null
@@ -11729,6 +11837,51 @@
      "market": null,
      "note": "Weekly re-forecast by all five forecasters. No movement towards a deal before the 17–18 Dec summit; on 4 Dec Meloni pressed for a more balanced budget.",
      "note_cs": "Týdenní přepočet všemi pěti prognostiky. Před summitem 17.–18. prosince se dohoda nepřibližuje; Meloni 4. prosince žádala vyváženější rozpočet."
+    },
+    {
+     "at": "2026-12-11T19:21:55+01:00",
+     "p": 0.03,
+     "combined": 0.01,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.01,
+       "reason": "Base rate 0/3 MFF deals within 18 months of proposal, and on 10 Dec Costa removed the MFF from the December summit and moved talks to late January. No leaders' meeting capable of agreeing remains in 2026.",
+       "at": "2026-12-11T19:05:50+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.01,
+       "reason": "On 10 Dec Costa removed the MFF from the December European Council and moved talks to the second half of January after Sánchez said he cannot legally commit Spain (https://euobserver.com/255168/...). No leaders' meeting able to agree remains in 2026.",
+       "at": "2026-12-11T19:06:59+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.01,
+       "reason": "Costa removed the MFF from the December European Council and moved it to the second half of January because Spain's caretaker PM cannot commit. The only path to yes is an extraordinary leaders' meeting or written statement of all 27 before New Year, for which there is no sign and a stated legal obstacle. Effectively a no awaiting the date.",
+       "at": "2026-12-11T19:05:19+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.01,
+       "reason": "Costa took the MFF off the December European Council and moved the negotiations to the second half of January, so no leaders' meeting able to agree the budget remains in 2026. The question is in effect a 'no' waiting for its date.",
+       "at": "2026-12-11T19:07:49+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.01,
+       "reason": "Costa removed the MFF from the December summit and moved talks to late January. No leaders' meeting remains in 2026.",
+       "at": "2026-12-11T19:05:34+01:00"
+      }
+     ],
+     "market": null,
+     "note": "Weekly re-forecast. António Costa moved the budget negotiation to a special summit in the second half of January; no leaders' meeting able to agree it remains in 2026. The forecasters' figure is 0.01; 0.03 is the lowest the board records.",
+     "note_cs": "Týdenní přepočet. António Costa přesunul jednání o rozpočtu na mimořádný summit ve druhé polovině ledna; v roce 2026 už se nekoná žádné jednání lídrů, které by jej mohlo schválit. Odhad prognostiků je 0,01; tabule nezaznamenává méně než 0,03."
     }
    ],
    "result": null
@@ -13018,6 +13171,58 @@
      ],
      "note": "Instead of narrowing to one name this week, 127 deputies of the Student List asked on 7 Dec to widen the shortlist (Šoškić is under discussion) and one deputy allows \"ten days more\": the vote is slipping towards January, with the presidential election on 27 Dec in between.",
      "note_cs": "Místo zúžení výběru na jedno jméno požádalo 7. prosince 127 poslanců Studentské listiny o rozšíření seznamu kandidátů (mluví se o Šoškićovi) a jeden z poslanců připouští „ještě deset dní“: volba premiéra se posouvá k lednu a mezitím jsou 27. prosince prezidentské volby."
+    },
+    {
+     "at": "2026-12-11T19:21:55+01:00",
+     "p": 0.67,
+     "combined": 0.669,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.6,
+       "reason": "No counted class; outside view is that a clear 140/250 majority usually elects a government before the legal deadline (15 Feb), but often late in the window. The List is still settling its selection rules and the 27 Dec presidential vote, a possible January runoff and holidays sit in between; Gasic as a reported frontrunner is a modest step forward. Seven weeks with a 15 Feb fallback deadline leaves this somewhat above even.",
+       "at": "2026-12-11T19:05:50+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.66,
+       "reason": "Student List holds a ~140/250 majority, so the vote is about timing. N1 (9 Dec) reported Gašić as the movement's pick, but RFE/RL (11 Dec, https://www.rferl.org/a/student-list-serbia-prime-minister/33917831.html) says talks again ended without a confirmed name and the MPs-vs-students weighting rules are still being set; N1's front page on 11 Dec still runs 'waiting for white smoke' commentary. MPs talk of New Year to mid-January, the presidential vote (27 Dec, possible runoff) intervenes, and the legal deadline is 15 Feb, so slippage into February is a real risk.",
+       "at": "2026-12-11T19:06:59+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.66,
+       "reason": "Strongest case for no: the List still has no confirmed nominee, the rules weighing MPs' against students' votes are only now being written, a law on ministries must come first, the presidential vote and Orthodox holidays intervene, and the binding legal deadline is 15 Feb, two weeks after this question's deadline, so a process that runs to the wire resolves no. Against that, the List holds about 140 seats, a leading name has emerged, MPs speak of New Year or mid-January, and budget, gas and NIS deadlines press. A vote in January remains more likely than not, but slippage into February is a real tail.",
+       "at": "2026-12-11T19:05:19+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.7,
+       "reason": "Polymarket prices a new Serbian government sworn in by 31 Jan at 0.76 (0.54 by 15 Jan). In Serbia the Assembly elects the PM and the cabinet together, and with 140 seats the PM would almost certainly come from the Student List. I shade the market down slightly for three reasons: RFE/RL says the process is bogged down and the rules for weighing votes are still unsettled; the 27 Dec presidential election and the Orthodox holidays fall in between; and the legal deadline of 15 Feb leaves room to slip past 31 Jan.",
+       "at": "2026-12-11T19:07:49+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.72,
+       "reason": "Large majority and strong pressure from deadlines; Gasic reportedly leading, MPs talk of New Year. Process is slow and the legal deadline is 15 Feb, so a vote after 31 Jan is a real risk.",
+       "at": "2026-12-11T19:05:34+01:00"
+      }
+     ],
+     "market": {
+      "source": "polymarket",
+      "kind": "exchange",
+      "url": "https://polymarket.com/event/new-serbian-government-sworn-in-by",
+      "p": 0.76,
+      "read_at": "2026-12-11T18:07:00Z",
+      "note": "Same deadline; the market resolves on the government being sworn in, which in Serbia happens at the same session that elects the PM. It does not condition on a Student List PM, but the next-PM markets put almost all the mass on Student List names."
+     },
+     "note": "The student plenums reportedly chose Jugoslav Gašić as their nominee (N1, 9 Dec) and a Student List MP calls a government by New Year realistic; the name is not confirmed, this week's talks again ended without a candidate (RFE/RL, 11 Dec) and the legal deadline is 15 February.",
+     "note_cs": "Studentská pléna podle N1 z 9. prosince vybrala jako kandidáta Jugoslava Gašiće a poslanec Studentské listiny označil vládu do Nového roku za reálnou; jméno není potvrzeno, jednání tento týden podle RFE/RL znovu skončila bez kandidáta a zákonná lhůta běží do 15. února."
     }
    ]
   },
@@ -14338,6 +14543,51 @@
      "market": null,
      "note": "Weekly re-forecast by all five forecasters. Analysts quoted by ČTK on 4 Dec expect no further ČNB hikes; the November CPI flash came in at 2.4% year on year.",
      "note_cs": "Týdenní přepočet všemi pěti prognostiky. Analytici citovaní ČTK 4. prosince další zvyšování sazeb ČNB nečekají; předběžný odhad listopadové inflace činí 2,4 % meziročně."
+    },
+    {
+     "at": "2026-12-11T19:21:55+01:00",
+     "p": 0.07,
+     "combined": 0.068,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.06,
+       "reason": "Needs a further 25 bp hike in December or February; the CNB rarely moves against consensus and analysts expect no more hikes, with November CPI 0.3 pp below the CNB forecast and oil falling. Expected early-2027 inflation above 3% keeps a small tail.",
+       "at": "2026-12-11T19:05:50+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.07,
+       "reason": "Needs a further 25 bp hike in December or February. November CPI confirmed at 2.4%, 0.3 pp below the ČNB forecast (ČTK, 10 Dec, https://www.ceskenoviny.cz/zpravy/inflace-v-listopadu-zustala-na-24-analytici-ale-ocekavaji-jeji-zrychleni-/2913374), oil fell to its lowest since August on 11 Dec, analysts expect no more hikes and Seidler is on record that further rate growth is not necessary now (cnb.cz title via search; page unreachable). The expected rise above 3% early 2027 is the only upside risk.",
+       "at": "2026-12-11T19:06:59+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.06,
+       "reason": "Strongest case for yes: analysts expect inflation clearly above 3% early in 2027, the koruna is weakening, and a new forecast in February could justify a second hike. But November CPI was 0.3 pp below the ČNB forecast, oil is at its lowest since August, Seidler said the November move does not start a cycle, and analysts expect no further hikes. A 25 bp rise in December or February is needed and nothing points to one.",
+       "at": "2026-12-11T19:05:19+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.07,
+       "reason": "A YES needs one more 25 bp hike from 4.00%. Kalshi prices a December hold at 99%. For February, analysts expect no further hikes, November CPI came in 0.3 pp below the ČNB forecast, and oil is at its lowest since August. The expected rise of inflation above 3% early in 2027 is probably already in the ČNB forecast, so a February hike is a tail. The reference table (retrieved 23 Oct) stops at 3.75%; I take the November hike to 4.00% from the board's own notes.",
+       "at": "2026-12-11T19:07:49+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.08,
+       "reason": "Analysts expect no further hikes and November CPI came in below the CNB forecast; oil is falling. Inflation expected above 3% early 2027 leaves a small tail for another hike.",
+       "at": "2026-12-11T19:05:34+01:00"
+      }
+     ],
+     "market": null,
+     "note": "Weekly re-forecast. Final November inflation was confirmed at 2.4%, 0.3 points below the ČNB's forecast; analysts expect no further increase and oil has fallen to its lowest since August.",
+     "note_cs": "Týdenní přepočet. Listopadová inflace byla potvrzena na 2,4 %, o 0,3 bodu pod prognózou ČNB; analytici další zvýšení sazeb nečekají a ropa klesla nejníže od srpna."
     }
    ]
   },
@@ -15258,6 +15508,58 @@
      "market": null,
      "note": "Weekly re-forecast by all five forecasters. No talks: Iran calls its seven conditions non-negotiable and Pakistan again offered Islamabad as a venue; the matching market fell from about 0.12 to about 0.05 since 27 Nov.",
      "note_cs": "Týdenní přepočet všemi pěti prognostiky. Jednání neprobíhají: Írán označuje svých sedm podmínek za nesmlouvavé a Pákistán znovu nabídl Islámábád jako místo rozhovorů; odpovídající trh od 27. listopadu klesl zhruba z 0,12 na 0,05."
+    },
+    {
+     "at": "2026-12-11T19:21:55+01:00",
+     "p": 0.03,
+     "combined": 0.022,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.02,
+       "reason": "Under three weeks left, no talks under way, Iran tightening its regime in the strait and the US compounding sanctions. Mediated-deal class rates apply only once a proposal is on the table, which it is not; near the floor.",
+       "at": "2026-12-11T19:05:50+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.02,
+       "reason": "No talks: on 11 Dec Iran announced a 24-month Hormuz ban on ships calling at Israeli ports from 1 Jan and repeated its seven non-negotiable conditions (https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know); Rubio (10 Dec) promised compounding pressure with no timeline, and mines hit two tankers. Both governments would have to confirm a deal within 20 days.",
+       "at": "2026-12-11T19:06:59+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.02,
+       "reason": "Strongest case for yes: Araghchi says the reopening plan and the June MoU remain on the table, and both sides are under economic strain, so a mediated surprise is conceivable. But there are no talks, Iran just announced a 24-month port-call ban and calls its seven demands non-negotiable, and Washington added sanctions and promised compounding pressure. Both governments confirming an arrangement within 20 days is very unlikely.",
+       "at": "2026-12-11T19:05:19+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.02,
+       "reason": "Polymarket's US-Iran Hormuz Agreement by 31 Dec trades at 1.85%. The next-meeting and blockade-end markets are also around 5% or below, and the week brought new US sanctions, Iran's 24-month port-call ban, mines and 'forever' rhetoric. Nothing justifies moving away from the market.",
+       "at": "2026-12-11T19:07:49+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.03,
+       "reason": "No talks, both sides hardening, and mutual public confirmation is required. Three weeks left.",
+       "at": "2026-12-11T19:05:34+01:00"
+      }
+     ],
+     "market": {
+      "source": "polymarket",
+      "kind": "exchange",
+      "url": "https://polymarket.com/event/us-iran-hormuz-agreement-byptptpt-20260803235957575",
+      "p": 0.0185,
+      "read_at": "2026-12-11T18:05:40Z",
+      "note": "Same deadline. Its exact resolution wording was not compared with ours (both sides must confirm)."
+     },
+     "note": "Weekly re-forecast. No talks are dated; Iran announced a 24-month ban on ships calling at Israeli ports and Washington added sanctions. Less than three weeks remain.",
+     "note_cs": "Týdenní přepočet. Žádná jednání nejsou ohlášena; Írán oznámil dvouletý zákaz pro lodě plující do izraelských přístavů a Washington přidal sankce. Zbývají necelé tři týdny."
     }
    ]
   },
@@ -16134,6 +16436,51 @@
      "market": null,
      "note": "Weekly re-forecast by all five forecasters. No new strike call at ČT or ČRo found; the Chamber media committee resumes the fee-abolition bill on 10 Dec.",
      "note_cs": "Týdenní přepočet všemi pěti prognostiky. Nová stávková výzva v ČT ani ČRo nalezena nebyla; mediální výbor Sněmovny se k zákonu o zrušení poplatků vrátí 10. prosince."
+    },
+    {
+     "at": "2026-12-11T19:21:55+01:00",
+     "p": 0.05,
+     "combined": 0.054,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.05,
+       "reason": "Strikes at ČT/ČRo are rare events tied to legislative triggers; the fee bill is frozen in committee possibly until 28 Jan, ČRo settled wages, and no strike call exists. About seven weeks remain with little trigger, so low single digits.",
+       "at": "2026-12-11T19:05:50+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.06,
+       "reason": "No strike call at ČT or ČRo found. The fee-abolition bill was adjourned in committee on 10 Dec with no date and a coalition rewrite not expected before Christmas; next sitting possibly as late as 28 Jan (https://www.ceskenoviny.cz/zpravy/komplexni-koalicni-zmena-financovani-televize-a-rozhlasu-asi-bude-az-po-vanocich/2913381), so no legislative trigger in most of the window. ČRo settled wage bargaining.",
+       "at": "2026-12-11T19:06:59+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.05,
+       "reason": "Strongest case for yes: the coalition's comprehensive rewrite will surface in January, ČT faces a 3% budget cut, a new union exists, and a short warning strike is cheap to call around a committee sitting by 28 Jan. But no strike call exists, ČRo has settled its collective bargaining, the bill is frozen with no trigger before late January, and management itself is lobbying for withdrawal by other means. A work stoppage inside the window would need the rewrite to land early and badly.",
+       "at": "2026-12-11T19:05:19+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.06,
+       "reason": "No market exists, so this is a hazard model: there has been no stoppage or strike call in the five weeks since 4 Nov. The fee-abolition bill is frozen in committee until late January at the earliest, which removes the legislative trigger for most of the remaining seven weeks. Czech Radio has also settled its pay round. What is left is a late-January committee move provoking a quick warning strike.",
+       "at": "2026-12-11T19:07:49+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.05,
+       "reason": "Bill frozen in committee until late January at the earliest, ČRo settled wages, no strike call. A strike needs a new trigger within the window.",
+       "at": "2026-12-11T19:05:34+01:00"
+      }
+     ],
+     "market": null,
+     "note": "Weekly re-forecast. No strike call; the media committee adjourned the licence-fee bill on 10 Dec without a date and the coalition's rewrite is due after Christmas.",
+     "note_cs": "Týdenní přepočet. Stávka svolána není; mediální výbor 10. prosince projednávání zákona o poplatcích přerušil bez termínu a koaliční přepracování má přijít až po Vánocích."
     }
    ]
   },
@@ -18391,6 +18738,51 @@
      "market": null,
      "note": "Weekly re-forecast by all five forecasters. No new step found; the Chamber economic committee may take up the energy-act amendment (print 369) on 10 Dec.",
      "note_cs": "Týdenní přepočet všemi pěti prognostiky. Nový krok nalezen nebyl; hospodářský výbor Sněmovny může novelu energetického zákona (tisk 369) projednat 10. prosince."
+    },
+    {
+     "at": "2026-12-11T19:21:55+01:00",
+     "p": 0.71,
+     "combined": 0.715,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.72,
+       "reason": "Government bills that reach a third-reading vote pass ~95% (10th term 29/30, n=19 class); timing is the issue. First reading on 24 Nov with a shortened 15-day committee period allows second reading from mid-Dec/January and third reading by February-March, but gov-bill readings slip ~60% per meeting and no committee step is confirmed; 3.5 months covers several sittings.",
+       "at": "2026-12-11T19:05:50+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.72,
+       "reason": "Passed first reading 24 Nov with the committee period cut to 15 days; the coalition holds 107-108 of 200 and government bills pass ~95% once voted. Two searches found no report of the economic committee or a second reading since then, so timing rests on getting a third reading through an obstructive opposition in the Jan-Mar sittings; 3.5 months is ample but not guaranteed.",
+       "at": "2026-12-11T19:06:59+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.78,
+       "reason": "Strongest case for no: the opposition already vetoed fast-track approval and can obstruct second and third readings, the committee stage on print 369 is unverified, the Chamber's winter agenda is crowded (budget, media bill), and the coalition may be in no hurry for a tool with no immediate price spike. Against that, the coalition holds 107 seats, the committee period was cut to 15 days, the bill is a government priority, and three and a half months remain. Timing risk is real but moderate.",
+       "at": "2026-12-11T19:05:19+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.72,
+       "reason": "The base rate is very high once a government bill reaches its final vote (0.95-0.99 in cz-chamber.json), and the coalition holds 107-108 seats. So the open question is timing. With the committee period cut to 15 days, a second reading is possible from mid-December, and there are several sittings before 31 March. I discount for opposition obstruction (ODS and TOP 09 already blocked the fast track), for no committee result being confirmed on 10 Dec, and for agenda competition with the budget and the fee bill.",
+       "at": "2026-12-11T19:07:49+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.62,
+       "reason": "Coalition has 107 seats and passed first reading; government bills almost always pass once voted. Opposition obstruction and the committee stage create timing risk, but about four months remain.",
+       "at": "2026-12-11T19:05:34+01:00"
+      }
+     ],
+     "market": null,
+     "note": "Weekly re-forecast. No step reported since the first reading; the coalition has the votes and three and a half months remain, the open part is the timetable.",
+     "note_cs": "Týdenní přepočet. Od prvního čtení není hlášen žádný krok; koalice má potřebné hlasy a zbývá tři a půl měsíce, nejistý je harmonogram."
     }
    ]
   },
@@ -20020,6 +20412,51 @@
      "market": null,
      "note": "Material change: on 3 Dec the SNS main board decided unanimously not to take part in the 27 Dec presidential election and to back no candidate; Saičić is so far the only proclaimed candidate (candidacies close at midnight on 6 Dec).",
      "note_cs": "Podstatná změna: hlavní výbor SNS 3. prosince jednomyslně rozhodl, že se prezidentských voleb 27. prosince nezúčastní a nikoho nepodpoří; Saičić je zatím jediným vyhlášeným kandidátem (přihlášky lze podat do půlnoci 6. prosince)."
+    },
+    {
+     "at": "2026-12-11T19:21:55+01:00",
+     "p": 0.91,
+     "combined": 0.907,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.87,
+       "reason": "The List won ~56% of seats in October, SNS fields and backs no one, and the field is Saicic vs two weak opponents (Dacic, Karic). Election-held slip is ~0.2%, and a runoff would fall around mid-January, inside the 24 Jan window. Residual risk: SNS voters consolidating behind Dacic, or delays to RIK declaration of a runoff result.",
+       "at": "2026-12-11T19:05:50+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.93,
+       "reason": "The ballot is final: Karić, Dačić, Saičić (RIK draw, 11 Dec, https://n1info.rs/vesti/rik-zreb-redosled-kandidata-predsednicki-izbori/); Nestorović was refused, Mihajlović withdrew and SNS fields and backs no one. Against two weak opponents and with SNS voters told to stay out, Saičić should win on 27 Dec or in a runoff within 15 days, both before 24 Jan; residual risk is annulment/repeat voting or delay.",
+       "at": "2026-12-11T19:06:59+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.88,
+       "reason": "Strongest case for no: SNS, while formally absent, could quietly steer its voters to Dačić and force a runoff around 10 Jan, after which objections and repeat votes at polling stations could delay the RIK's final declaration past 24 Jan; an outright Dačić win on low student turnout is the smaller tail. Against that, the Student List won a majority eight weeks ago, the only poll reported had Saičić clearly ahead, and his two opponents are weak, so a first-round win on 27 Dec with results in early January is the central case.",
+       "at": "2026-12-11T19:05:19+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.95,
+       "reason": "Polymarket gives Saičić 0.97 to win and 0.905 to take 65% or more in the first round, and Kalshi prices a Student-backed winner at 0.95. With SNS out, his opponents are only Dačić and Karić. The timing is fine: the first round is on 27 Dec, and even a run-off within 15 days would leave the RIK declaration well before 24 Jan. The residual is repeat voting or delays in the declaration, plus tail risks.",
+       "at": "2026-12-11T19:07:49+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.88,
+       "reason": "Saicic leads polls against Dacic and Karic, SNS backs no one, and the Student List holds a large majority. A runoff within about 15 days would still fall before 24 Jan; main risk is an upset or a delayed result.",
+       "at": "2026-12-11T19:05:34+01:00"
+      }
+     ],
+     "market": null,
+     "note": "Weekly re-forecast. The ballot is final (Karić, Dačić, Saičić): the commission refused Nestorović's candidacy, Mihajlović withdrew and Vučić's party backs nobody; the vote is on 27 December.",
+     "note_cs": "Týdenní přepočet. Kandidátní listina je konečná (Karić, Dačić, Saičić): komise odmítla Nestorovićovu kandidaturu, Mihajlović odstoupila a Vučićova strana nepodporuje nikoho; volí se 27. prosince."
     }
    ]
   },
@@ -20494,6 +20931,51 @@
      "market": null,
      "note": "Weekly re-forecast by all five forecasters. No new announcement on tariffs from the excess-capacity investigation found.",
      "note_cs": "Týdenní přepočet všemi pěti prognostiky. K clům z šetření nadměrných kapacit nebylo nalezeno žádné nové oznámení."
+    },
+    {
+     "at": "2026-12-11T19:21:55+01:00",
+     "p": 0.03,
+     "combined": 0.028,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.03,
+       "reason": "Comments close 5 Jan and hearings begin 25 Jan, leaving under a week before the deadline; Section 301 actions typically take months from proposal to effect. Nothing new since 4 Dec.",
+       "at": "2026-12-11T19:05:50+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.03,
+       "reason": "USTR comments are due 5 Jan and hearings start 25 Jan 2027 with finalisation 'in early 2027' (https://www.cov.com/news-and-insights/insights/2026/12/...); nothing new on the EU track (Trump's 10 Dec remarks concerned the China truce). A Federal Register determination in force within six days of hearings opening would be unprecedented.",
+       "at": "2026-12-11T19:06:59+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.02,
+       "reason": "Strongest case for yes: this administration has moved faster than procedure suggests before, and a proclamation could be issued right after hearings open. But comments run to 5 Jan, hearings start only on 25 Jan, Covington reports finalisation 'in early 2027', and a Federal Register action putting duties into effect within six days of the first hearing would be exceptional.",
+       "at": "2026-12-11T19:05:19+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.03,
+       "reason": "Comments are due 5 Jan and hearings start 25 Jan. Duties in force by 31 Jan would need a final determination, publication in the Federal Register and an effective date, all within six days of the hearings opening. The Kalshi before-1-Jan market at 9% is an upper bound that looks rich given that calendar. The only path is USTR cutting its own process short.",
+       "at": "2026-12-11T19:07:49+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.03,
+       "reason": "Comments close 5 Jan and hearings start 25 Jan, with finalisation said to be early 2027. Duties in force by 31 Jan are very unlikely.",
+       "at": "2026-12-11T19:05:34+01:00"
+      }
+     ],
+     "market": null,
+     "note": "Weekly re-forecast. Nothing new on the EU track: comments are due on 5 January and hearings begin on 25 January, six days before the deadline.",
+     "note_cs": "Týdenní přepočet. Ve věci EU nic nového: připomínky se podávají do 5. ledna a slyšení začínají 25. ledna, šest dní před termínem."
     }
    ]
   },
@@ -20614,6 +21096,51 @@
      "market": null,
      "note": "Weekly re-forecast by all five forecasters. No new step found; the Senate may take up the refinery tax at its December sitting (senat.cz could not be read).",
      "note_cs": "Týdenní přepočet všemi pěti prognostiky. Nový krok nalezen nebyl; Senát může daň z rafinerií projednat na prosincové schůzi (web senat.cz nebylo možné přečíst)."
+    },
+    {
+     "at": "2026-12-11T19:21:55+01:00",
+     "p": 0.09,
+     "combined": 0.09,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.12,
+       "reason": "The opposition Senate has 30 days from delivery (into early January); letting it lapse or a late rejection pushes promulgation past 31 Dec. Yes needs a quick Senate rejection plus override on 15-18 Dec, a prompt presidential signature and publication within days. No Senate step has been reported, and each quiet week weighs against.",
+       "at": "2026-12-11T19:05:50+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.1,
+       "reason": "No Senate committee or plenary step, override, signature or promulgation was found (two searches, ČTK front page 11 Dec); latest dated item is Orlen Unipetrol's 3 Dec complaint to the Commission. The opposition-controlled Senate likely rejects; an override needs the Senate to act before the Chamber's last sitting days of 15-18 Dec, then the president (who could take 15 days or return it over retroactivity concerns) and publication by 31 Dec. Each quiet day cuts the path further.",
+       "at": "2026-12-11T19:06:59+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.03,
+       "reason": "Strongest case for yes: the coalition needs the tax in force in 2026 to apply to this year's margins, so if the Senate acted early the Chamber could override on 15-18 Dec and the president could sign quickly. But the opposition-controlled Senate has no reason to hurry and can run out its 30 days into late December or simply let the bill lapse into law after New Year, no Senate step has been reported two weeks after passage, and the president has 15 days of his own. The chain of Senate, possible override, signature and publication in 20 days is very unlikely to complete.",
+       "at": "2026-12-11T19:05:19+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.1,
+       "reason": "For promulgation by 31 Dec, the opposition Senate would have to act quickly, and a rejection would need overriding at the 15-18 Dec Chamber sitting or an extra sitting. The president would then have to sign without using his 15 days, and the act would have to be published, all within 20 days. No Senate step has been reported a week after the last entry. The Senate has no incentive to speed up, and a presidential veto of a retroactive tax aimed at one company is plausible. The government's 2026 revenue motive keeps this from being negligible.",
+       "at": "2026-12-11T19:07:49+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.15,
+       "reason": "Opposition Senate has 30 days and often uses them; a rejection would need a Chamber override on 15-18 Dec or later, then presidential signature within 15 days and publication. Nothing reported since 4 Dec, so promulgation by 31 Dec is a stretch.",
+       "at": "2026-12-11T19:05:34+01:00"
+      }
+     ],
+     "market": null,
+     "note": "Weekly re-forecast. No Senate step, signature or promulgation has been reported (senat.cz could not be read); the Senate's 30 days, a possible Chamber override and the President's signature would all have to fit into the twenty days left.",
+     "note_cs": "Týdenní přepočet. Není hlášen žádný krok Senátu, podpis ani vyhlášení (web senat.cz se nepodařilo přečíst); třicetidenní lhůta Senátu, případné přehlasování Sněmovnou a podpis prezidenta by se musely vejít do zbývajících dvaceti dnů."
     }
    ],
    "result": null
