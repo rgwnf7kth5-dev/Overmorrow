@@ -1,0 +1,32 @@
+{
+ "claim": "On Monday 14 December 2026 the Czech Ministry of Transport and the consortium ViAlliance35 sign the concession contract for the PPP project to complete the D35 motorway between Opatovec and Mohelnice.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-12T19:16:30Z",
+   "ambiguous": true,
+   "scenario": "If a source outside the designated list confirms that the signing was postponed and all designated sources remain silent, one reader could resolve NO because the signing did not occur within the window, while another could keep the claim pending because none of the designated sources has reported.",
+   "yes_requires": "At least one designated source must report that the Czech Ministry of Transport, acting for the Czech state, and ViAlliance35 signed the concession contract for the D35 Opatovec–Mohelnice PPP project within the stated 14 December 2026 window, Europe/Prague time. The report itself may be published later.",
+   "decided_by": "Reporting from the Ministry of Transport (md.gov.cz), ČTK (ceskenoviny.cz), ČT24, or zdopravy.cz."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-12T19:16:47Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Czech Ministry of Transport and the consortium ViAlliance35 must sign the concession contract for the D35 Opatovec–Mohelnice PPP project on 14 December 2026 (Europe/Prague time), and this signing must be confirmed by at least one of the specified sources.",
+   "decided_by": "Reports from the Ministry of Transport (md.gov.cz), ČTK (ceskenoviny.cz), ČT24, or zdopravy.cz."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-12T19:17:18Z",
+   "ambiguous": true,
+   "scenario": "One listed outlet reports a 14 December ceremony at which the ministry and ViAlliance35 'signed the concession contract,' while another of the same outlets says it was only initialled then and both parties executed it on 15 December. One reader treats the first report as YES; another treats the contract as not signed on the 14th and resolves NO.",
+   "yes_requires": "A report by md.gov.cz, ČTK (ceskenoviny.cz), ČT24, or zdopravy.cz that the D35 Opatovec–Mohelnice PPP concession contract was signed by the Czech Ministry of Transport (the state) and ViAlliance35 on 14 December 2026 (Europe/Prague).",
+   "decided_by": "Those four named outlets under the criterion; the event window separately says non-occurrence that Prague day is NO, while silence from the outlets stays pending."
+  }
+ ]
+}

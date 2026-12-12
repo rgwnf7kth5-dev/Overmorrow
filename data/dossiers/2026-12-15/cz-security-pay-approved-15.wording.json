@@ -1,0 +1,32 @@
+{
+ "claim": "At its meeting on Monday 14 December 2026 the Czech government approves the government regulation raising the pay tariffs of members of the security corps from 1 January 2027.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-12T19:15:51Z",
+   "ambiguous": true,
+   "scenario": "If the cabinet approves an amended regulation that raises tariffs from 1 January 2027 for police and firefighters but not for the other listed corps, one reader could count it as approval with changes, while another could read the list as requiring the raise to cover every named corps.",
+   "yes_requires": "The Czech cabinet must approve the regulation, with or without amendments, at its 14 December 2026 meeting within the stated Prague-time window. The approved regulation must raise pay tariffs for members of the security corps effective 1 January 2027, and at least one listed source must confirm the approval.",
+   "decided_by": "The cabinet's decision, as reported in the Government Office's meeting results on vlada.gov.cz, the government resolution in ODOK, the government's post-meeting press conference, or a ČTK or ČT24 repo"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-12T19:15:56Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Czech cabinet must approve (with or without changes) the government regulation raising the pay tariffs of members of the security corps effective from 1 January 2027 during its meeting on 14 December 2026.",
+   "decided_by": "The Government Office's 'Výsledky jednání vlády 14. prosince 2026' on vlada.gov.cz, the government resolution in ODOK, the post-meeting government press conference, or a report by ČTK or ČT24."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-12T19:17:03Z",
+   "ambiguous": true,
+   "scenario": "The cabinet approves an amended text that still concerns security-corps pay but moves the start date off 1 January 2027 or covers only some listed corps, or one listed source reports approval while the official results say the item was postponed, interrupted, or returned for revision. One reader treats that as YES under ‘with or without changes’ or the any-listed-source rule; another treats the specified approval as not having occurred and resolves NO.",
+   "yes_requires": "On 14 December 2026, inside the Europe/Prague window, the cabinet approves—with or without changes—the government regulation raising pay tariffs of security-corps members (police, firefighters, customs, prison service, intelligence services, GIBS) from 1 January 2027, and at least one listed source states that.",
+   "decided_by": "The Government Office page ‘Výsledky jednání vlády 14. prosince 2026’ on vlada.gov.cz, a government resolution in ODOK, the post-meeting government press conference, or a ČTK or ČT24 report."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "claim": "On Monday 14 December 2026, at the G20 summit in Doral, representatives of the US and Vietnamese governments sign a bilateral US–Vietnam trade agreement.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-12T19:15:33Z",
+   "ambiguous": true,
+   "scenario": "If both governments sign a qualifying document in Washington on December 14 and an eligible source confirms it, one reader could resolve YES because the criterion specifies the date but not the venue. Another could resolve NO because the claim says the signing occurs at the G20 summit in Doral.",
+   "yes_requires": "Between 00:00 and 23:59 America/New_York on Monday, December 14, 2026, officials acting for both the US and Vietnamese governments must sign a bilateral trade agreement or a document formally concluding those trade negotiations. An unsigned statement, a results announcement, or company-level deals alone do not qualify.",
+   "decided_by": "A report from the White House, USTR, or the Vietnamese government (via baochinhphu.vn or VNA), or reports from at least two of AP, Reuters, AFP, Bloomberg, The New York Times, and The Wall Street Jour"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-12T19:15:34Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Representatives of the US and Vietnamese governments must sign a bilateral US-Vietnam trade agreement (or the signed document concluding the negotiations) on Monday, 14 December 2026 (America/New_York time).",
+   "decided_by": "Official reports from the White House, USTR, or the Vietnamese government (baochinhphu.vn, VNA), or reporting by at least two of AP, Reuters, AFP, Bloomberg, The New York Times, or The Wall Street Jou"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-12T19:16:36Z",
+   "ambiguous": true,
+   "scenario": "The sides sign a trade memorandum, framework, or agreement in principle, and the White House and VNA report it, while saying the binding reciprocal agreement will be completed later. One reader counts that signed instrument as a bilateral trade agreement or as the document concluding the negotiations; the other treats it as short of a trade agreement and resolves NO.",
+   "yes_requires": "On 14 December 2026, between 00:00 and 23:59 America/New_York, officials signing for the US and Vietnamese governments sign a bilateral US–Vietnam trade agreement, including the reciprocal trade agreement both sides say is concluded or the signed document concluding those negotiations, and that signing is reported by the White House, USTR, or the Vietnamese government through baochinhphu.vn or VNA",
+   "decided_by": "The written criterion, based on reports from the White House, USTR, baochinhphu.vn, or VNA, or from two of the named news organizations; if none of those sources has reported, the claim stays pending "
+  }
+ ]
+}

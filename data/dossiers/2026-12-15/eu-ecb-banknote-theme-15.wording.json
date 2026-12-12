@@ -1,0 +1,32 @@
+{
+ "claim": "At its euro banknotes design reveal on Monday 14 December 2026 the European Central Bank announces that the design selected for the next series of euro banknotes is based on the theme \"European culture\".",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-12T19:16:58Z",
+   "ambiguous": true,
+   "scenario": "The ECB selects a revised version of a shortlisted European culture proposal and describes the final version as combining both themes. One reader could count it as the shortlisted proposal and resolve YES; another could apply the explicit exclusion for combined designs and resolve NO.",
+   "yes_requires": "Within the stated 14 December 2026 CET window, the ECB must name a selected design at its reveal event or in its official press release or Future banknotes pages. The design must be one of the five shortlisted European culture proposals or be described by the ECB as based on European culture rather than as a combination of both themes.",
+   "decided_by": "The ECB's official reveal event, press release, or Future banknotes pages. If the relevant pages cannot yet be read, the claim stays pending rather than resolving NO on that basis."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-12T19:17:02Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "On 14 December 2026 (Europe/Berlin time), the European Central Bank must announce that the selected design for the next series of euro banknotes is based solely on the 'European culture' theme (either one of the five shortlisted 'European culture' proposals or a design the ECB explicitly describes as based on that theme).",
+   "decided_by": "The European Central Bank via its design reveal event, press release, or 'Future banknotes' webpage on 14 December 2026."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-12T19:17:38Z",
+   "ambiguous": true,
+   "scenario": "The live reveal and the same-day press release or Future banknotes page disagree—one presents a European culture proposal as the selected design, the other a Rivers and birds design, a design the text calls a combination of both themes, or no final selection—and the and/or wording gives those sources equal status with no priority, so careful readers can resolve YES and NO from the same facts.",
+   "yes_requires": "On 14 December 2026, inside the Europe/Berlin window, the ECB names a selected design for the future euro banknotes that is one of the five shortlisted European culture proposals, or that the ECB itself describes as based on the European culture theme, at the 17:30 CET design-reveal event and/or in an ECB press release or Future banknotes page published that day.",
+   "decided_by": "The European Central Bank's announcement that day, via the design-reveal event and/or the ECB press release or Future banknotes pages."
+  }
+ ]
+}

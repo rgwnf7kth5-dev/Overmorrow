@@ -1,0 +1,32 @@
+{
+ "claim": "The Interior Ministry's own website (mv.gov.cz, formerly mvcr.cz) is available again to the public by 23:59 on Monday 14 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-12T19:15:37Z",
+   "ambiguous": true,
+   "scenario": "The normal homepage loads during the window, but most pages it links to still return HTTP 503. One reader counts the homepage as normal content and resolves YES; another reads 'the website works again' as requiring more than the homepage and resolves NO if there is no other qualifying evidence.",
+   "yes_requires": "At least once from 19:00 CET on 12 December through 23:59 CET on 14 December 2026, mv.gov.cz or www.mvcr.cz must load normal Interior Ministry content for the public. A static emergency notice or HTTP 503 response does not count.",
+   "decided_by": "A timestamped observation, a report from ČTK, ČT24, Novinky or Seznam Zprávy, or a statement from the Interior Ministry or DIA establishing that the site worked during the window. If no source can yet"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-12T19:15:45Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The website mv.gov.cz (or www.mvcr.cz) must load its normal content (rather than a static emergency notice or HTTP 503 error) at least once between 19:00 CET on 12 December 2026 and 23:59 CET on 14 December 2026.",
+   "decided_by": "A timestamped recorded reading, a report by ČTK, ČT24, Novinky, or Seznam Zprávy, or a statement from the Interior Ministry or DIA confirming the website is working again."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-12T19:16:07Z",
+   "ambiguous": true,
+   "scenario": "A private timestamped screenshot shows HTTP 200 and a partial page (ministry header and some working links, other sections still down, wording unlike the cited outage notice and not a 503). One reader calls that normal public content proved by a recorded reading and resolves YES; another says it is not normal content and that a private screenshot is not a qualifying recorded reading, so with no named-outlet or ministry/DIA confirmation resolves NO.",
+   "yes_requires": "At any moment from 19:00 CET on 12 December 2026 through 23:59 CET on 14 December 2026, mv.gov.cz or www.mvcr.cz loads its normal public content, shown by a time-stamped recorded reading, a ČTK, ČT24, Novinky or Seznam Zprávy report, or an Interior Ministry or DIA statement that the site works again; a static emergency notice or HTTP 503 does not count.",
+   "decided_by": "The written criterion, applied to a time-stamped recorded reading or to a report or statement from ČTK, ČT24, Novinky, Seznam Zprávy, the Interior Ministry, or DIA."
+  }
+ ]
+}

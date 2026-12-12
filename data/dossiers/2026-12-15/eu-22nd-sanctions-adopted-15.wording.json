@@ -1,0 +1,32 @@
+{
+ "claim": "The Council of the EU formally adopts the 22nd package of restrictive measures against Russia on Monday 14 December 2026 (CET), at the Foreign Affairs Council or by a written procedure concluded that day.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-12T19:15:39Z",
+   "ambiguous": true,
+   "scenario": "If a written procedure concludes at 23:59:30 CET on 14 December and the Council records 14 December as the adoption date, one reader could count it because it falls within the final minute of that day. Another could rule NO because the explicit event window ends at 23:59:00 CET.",
+   "yes_requires": "The Council of the EU must formally adopt the 22nd package of restrictive measures against Russia on 14 December 2026, Brussels time, either at the Foreign Affairs Council or through a written procedure concluded within the event window. Coreper agreement alone does not count.",
+   "decided_by": "The adoption date stated in a Council act or Council press release controls. Confirmation may come from a Council press release, the Official Journal of the EU, or two of the listed news outlets. If c"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-12T19:15:39Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Council of the EU must formally adopt the 22nd package of restrictive measures against Russia on 14 December 2026 between 00:00 and 23:59 CET, either at the Foreign Affairs Council or via a written procedure concluded within that time window.",
+   "decided_by": "The adoption date stated in a Council of the EU act or press release (consilium.europa.eu), the Official Journal of the EU, or reporting by at least two specified major news outlets."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-12T19:16:25Z",
+   "ambiguous": true,
+   "scenario": "The Council press release dated 14 December says the 22nd package was adopted that day, but the Council Decision or Regulation is dated 15 December, or only one of the package’s legal acts is dated the 14th. One reader treats the press-release date as decisive and resolves YES; another treats the legal act’s date as formal adoption and resolves NO.",
+   "yes_requires": "The Council of the EU formally adopts the 22nd package of restrictive measures against Russia on 14 December 2026 between 00:00 and 23:59 CET, either at the Foreign Affairs Council or by a written procedure concluded in that window, and a consilium.europa.eu press release, the Official Journal, or two of the named outlets show that; the adoption date stated in the Council act or press release cont",
+   "decided_by": "A Council press release on consilium.europa.eu, the Official Journal of the EU, or two of the listed news outlets, with the adoption date stated in the Council act or press release controlling."
+  }
+ ]
+}

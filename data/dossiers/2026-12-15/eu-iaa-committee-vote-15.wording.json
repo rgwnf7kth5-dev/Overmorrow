@@ -1,0 +1,32 @@
+{
+ "claim": "On Monday 14 December 2026 the European Parliament's joint committee of ITRE, IMCO and INTA adopts its report on the Industrial Accelerator Act (2026/0068(COD)) with votes in favour amounting to at least two thirds of the votes cast for and against.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-12T19:16:12Z",
+   "ambiguous": true,
+   "scenario": "If the vote is formally postponed from the scheduled slot to later that evening at the same joint meeting and the report passes with the required majority before 23:59 CET, one reader could resolve NO under “postponement = NO,” while another could resolve YES because the vote occurred at the specified meeting within the event window.",
+   "yes_requires": "At the specified joint ITRE–IMCO–INTA meeting in Strasbourg, the committees must adopt the report on the Industrial Accelerator Act (2026/0068(COD)) between 19:15 and 23:59 CET on 14 December 2026. Votes in favour must be at least two thirds of votes in favour plus votes against, excluding abstentions.",
+   "decided_by": "The European Parliament’s press release on the vote, or, if it does not provide the tally, the committees’ published roll-call record. If the vote is known to have taken place but no tally has been pu"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-12T19:16:15Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The European Parliament's joint committee of ITRE, IMCO, and INTA must hold a vote on 14 December 2026 by 23:59 CET and adopt its report on the Industrial Accelerator Act (2026/0068(COD)) with votes in favour equal to at least two thirds of the sum of votes in favour and votes against (excluding abstentions).",
+   "decided_by": "The European Parliament press release on the vote, or failing that, the committees' published record of the roll-call vote."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-12T19:18:00Z",
+   "ambiguous": true,
+   "scenario": "The press release says the report was adopted by a two-thirds majority but gives no for/against split, while the roll-call shows 30 in favour and 16 against (below two thirds). One reader treats the press release as controlling and resolves YES; another treats that phrase as not a vote count, uses the roll-call, and resolves NO.",
+   "yes_requires": "At the ITRE–IMCO–INTA joint meeting on 14 December 2026, within 19:15–23:59 CET, the joint committee adopts its report (draft legislative resolution) on 2026/0068(COD), and votes in favour are at least two thirds of votes in favour plus votes against, abstentions excluded.",
+   "decided_by": "The European Parliament press release on the vote or, if that does not give the count, the committees' published roll-call record."
+  }
+ ]
+}
