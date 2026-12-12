@@ -13,9 +13,9 @@
  "cz_shortfall": "Four Czech stories against a target of 8. Monday 14 December has the cabinet (two decisions, merged into one story so that the edition does not lead three times with 90% or more) and Babiš's first-year press conference (statements only: diary), the D35 signature, the fuel-cap notice and the recovery from the cyberattack. The Chamber resumes on Tuesday, ČSÚ publishes on Tuesday and Wednesday, the Constitutional Court rules on Tuesday, the ČNB decides on Thursday; the ČNB's current account has no consensus; the Klempíř affair has no checkable step on Monday.",
  "economy": "Four stories with topic economy: eu-industrial-accelerator-vote, us-oracle-q2-results, cz-d35-ppp-concession, cz-fuel-caps; the cabinet story also carries the security-corps pay rise (CZK 3.6bn) as a secondary claim.",
  "geography": "10 stories: 4 cz, 4 europe, 2 world (us-g20-miami-opening, us-oracle-q2-results); home share 80%. Three stories about EU institutions (the sanctions package, the Industrial Accelerator Act vote, the ECB's banknotes). World bar: the G20 is the day's first-rank summit, with the US–China truce (to 10 January) and European leaders in attendance; Oracle is a major global company at the centre of the AI-financing sell-off (caveat in the story's notes: the sell-off coverage read does not name Oracle).",
- "easy_main": "Main claims at 90% or more (limit 2): cz-d35-concession-signed-15 (96%; the day's scheduled Czech headline, the largest motorway contract; no more open outcome of the signing exists) and eu-22nd-sanctions-adopted-15 (90%; forecasters 0.72–0.86, lifted over the line by the calibration: if the morning needs the slot, the open part is whether adoption comes at the Council itself or by a written procedure ending later). The security-corps pay rise (90%) was merged into the cabinet story as a secondary claim and the Sánchez–Feijóo meeting (98%) is not proposed, for this reason. Secondary claims at 95% or more either way: none.",
+ "easy_main": "Main claims at 90% or more (limit 2): cz-d35-concession-signed-15 (96%; the day's scheduled Czech headline, the largest motorway contract; no more open outcome of the signing exists) and eu-22nd-sanctions-adopted-15 (90%; forecasters 0.72–0.86, lifted over the line by the calibration: if the morning needs the slot, the open part is whether adoption comes at the Council itself or by a written procedure ending later). The security-corps pay rise (90%) was merged into the cabinet story as a secondary claim and the Sánchez–Feijóo meeting (98%) is not proposed, for this reason. Secondary claims at 95% or more either way: none. Evening check (12 Dec): after the vendors’ facts were confirmed and the forecasters reran, the main claims at 90% or more are cz-d35-concession-signed-15 (97%) and cz-kratom-ban-approved-15 (93%); eu-22nd-sanctions-adopted-15 fell to 74%.",
  "negative_main": "Main claims below 50%: one, eu-ecb-banknote-theme-15 (47%: the ECB picks a design on the theme \"European culture\"), with awaited {the ECB's design reveal scheduled for 14 December 17:30}. The likelier headline is the other theme; the morning should rewrite title_cs or reframe the claim towards \"Rivers and birds\" with the ensemble. No story reports that something was not said or did not happen.",
- "reports_what_happens": "Main claims: us-g20-vietnam-deal-15 62%, fr-censure-votes-15 64%, eu-22nd-sanctions-adopted-15 90%, cz-mvcr-web-15 60%, cz-kratom-ban-approved-15 86%, eu-iaa-committee-vote-15 58%, us-oracle-revenue-15 interval, cz-d35-concession-signed-15 96%, cz-fuel-diesel-15 interval, eu-ecb-banknote-theme-15 47%. All 10 stories lead with something that takes place on Monday and that a newspaper would report on its own: a signing, vote counts in two parliaments, a Council adoption, two cabinet decisions, a contract signature, two published figures (Oracle's revenue, the diesel cap), a website restored after an attack, a design chosen. Two lead with 90% or more; one stands below 50% and carries awaited.",
+ "reports_what_happens": "Main claims: us-g20-vietnam-deal-15 88%, fr-censure-votes-15 68%, eu-22nd-sanctions-adopted-15 74%, cz-mvcr-web-15 60%, cz-kratom-ban-approved-15 93%, eu-iaa-committee-vote-15 63%, us-oracle-revenue-15 interval, cz-d35-concession-signed-15 97%, cz-fuel-diesel-15 interval, eu-ecb-banknote-theme-15 47%. All 10 stories lead with something that takes place on Monday and that a newspaper would report on its own: a signing, vote counts in two parliaments, a Council adoption, two cabinet decisions, a contract signature, two published figures (Oracle's revenue, the diesel cap), a website restored after an attack, a design chosen. Two lead with 90% or more; one stands below 50% and carries awaited. (Figures updated by the evening check of 12 Dec after the vendors’ facts were confirmed and the five forecasters reran.)",
  "diary": [
   {
    "date": "2026-12-14",
@@ -550,110 +550,182 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-12T19:05:05+01:00",
+        "at_blind": "2026-12-12T21:17:30+01:00",
         "inputs_blind": [
-         "dossier",
-         "reference-data"
+         "data/dossiers/2026-12-15/us-g20-vietnam-deal-15.md (incl. Case record and evening addendum)",
+         "node scripts/refdata/slip.mjs negotiation-round (0.169, own 4/23)",
+         "pipeline/reference-classes.json: summit-announces-concluded-agreement 2/0, visit-day-documents-signed-count 2/0, visit-day-defence-document-signed 1/0, joint-session-signs-memorandum-or-agreement 1/2"
         ],
-        "p_blind": 0.64,
-        "reason_blind": "Slip class negotiation-round gives 0.169 (prior 0.15, own 4/23), so a held rate of about 0.83 to start from. There is no class of ten for 'a trade signing announced for a summit day takes place that day', so I stay inside 0.15-0.85. I move down because only one outlet (Türkiye Today) carries the White House run-down, Hanoi says only that the trip 'aims to promote the signing' and names no day, and Lam is in the US until 15 Dec, so Tuesday is possible. I take p_held about 0.70. Given that a signing takes place, the risk that it is only an unsigned joint statement or company deals is small, because the criterion explicitly counts 'the signed document concluding those negotiations', so p_if_held is about 0.92. 0.70 x 0.92 = 0.64.",
+        "p_blind": 0.85,
+        "reason_blind": "Wider class: negotiation-round slip class, 4/23 slipped (rate 0.169, n=23) -> 0.831 held, logit 1.59. Small own classes of pre-announced summit/visit-day signings or concluded agreements pool to 6/8 (0.75): used only as a check, pointing slightly down (-0.2). Dated facts up: 12 Dec White House Principal Deputy Press Secretary Anna Kelly on record that Trump signs a trade deal with Vietnam on Monday (Anadolu), Reuters 12 Dec US officials say Trump will sign with To Lam at the G20, Türkiye Today run-down puts the signing on Monday (+0.5); 9 Dec PM Le Minh Hung says talks completed, 10 Dec MFA says technical/legal procedures for signing being urgently completed, Lam travels with trade and finance ministers (+0.3); criterion accepts the signed document concluding negotiations, lowering format risk (+0.1). Down: no hour, Trump's bilateral time 'limited', Lam in the US to 15 Dec so a Tuesday slip is possible, Vietnamese side gives no day (-0.4). Net logit ~1.9 -> 0.87; times p_if_held 0.98 -> ~0.85.",
         "base_rate": {
-         "class": "negotiation-round (schedule slip)",
-         "rate": 0.169,
+         "class": "negotiation-round (held = not slipped)",
+         "rate": 0.83,
          "n": 23,
-         "source": "node scripts/refdata/slip.mjs negotiation-round (prior 0.15, own 4/23, estimate)"
+         "source": "node scripts/refdata/slip.mjs negotiation-round: prior 0.15, own 4/23, slip rate 0.169 (estimate)"
         },
-        "at": "2026-12-12T19:08:16+01:00",
+        "at": "2026-12-12T21:29:10+01:00",
         "inputs": [
          "dossier",
          "reference-data",
-         "signals"
+         "signals",
+         "union-of-facts"
         ],
-        "p": 0.56,
-        "reason": "From the signals I take Kalshi's thin 0.71 on 'agree to or announce a finalised deal before 16 Dec'. That is a wider event (no signature needed, Tuesday counts), so a Monday signing must sit clearly below it; Polymarket's 0.08 is left aside because its rules were not read. Slip class negotiation-round 0.169 gives about 0.83 held before case factors. The Monday slot rests on one outlet's account of the White House briefing, and Hanoi names no day, so I take p_held 0.62. If held, the criterion counts the signed document concluding the talks, so p_if_held is 0.90. 0.62 x 0.90 = 0.56, below the Kalshi upper reference as it must be.",
-        "p_held": 0.62,
-        "p_if_held": 0.9
+        "p": 0.78,
+        "reason": "Start from the negotiation-round slip class (4/23 slipped, so 0.83 held, n=23). Up: on 12 Dec Anna Kelly said on record that Trump signs a trade deal with Vietnam on Monday (Anadolu), and Reuters reported the same day that US officials say he will sign with To Lam at the G20. On 9 Dec the PM said talks were complete, and on 10 Dec Hanoi said signing procedures were being urgently finished. Lam travels with his trade and finance ministers. Down: the one new fact in the union is the October 2025 ASEAN precedent, when the US signed with Malaysia and Cambodia but gave Vietnam only an unsigned framework statement. That raises the risk of an unsigned outcome; the criterion accepts the signed document concluding negotiations, which partly answers it. A Tuesday slip is still possible (Lam stays to 15 Dec, no hour given, Trump's time limited). The wider Kalshi event is priced lower than my figure. Net: trimmed from 0.80 to 0.78.",
+        "p_held": 0.81,
+        "p_if_held": 0.96,
+        "rounds": [
+         {
+          "p": 0.56,
+          "at": "2026-12-12T19:08:16+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier",
+          "p_blind": 0.64
+         },
+         {
+          "p": 0.8,
+          "at": "2026-12-12T21:21:31+01:00",
+          "reason": "evening check, after the vendors’ facts were added, before the union of facts (Blind 0.85 from negotiation-round class (held 0.83, n=23) plus 12 Dec on-record White House statement (Kelly, Anadolu; Reuters) that Trump signs the Vietnam deal on Monday and 9-10 Dec Vietnamese statements that talks are concluded and signing procedures under way. Kalshi prices the wider event (agr)"
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-12T19:07:11+01:00",
+        "at_blind": "2026-12-12T21:17:56+01:00",
         "inputs_blind": [
          "own-research"
         ],
-        "p_blind": 0.3,
-        "reason_blind": "Vietnam's PM Le Minh Hung said on 27 Nov (Bloomberg) that negotiations were essentially concluded and technical details were being finalised for signing, and on 9 Dec (Bloomberg via The Star) that talks are concluded and 'both sides will soon announce the outcomes'; To Lam travels to the G20 at Trump's invitation. So a signing around the summit is plausible (precedent: Malaysia/Cambodia agreements signed in Trump's presence at ASEAN Oct 2025). But the claim needs a signing on Monday specifically, and I could not confirm the date of a Trump-To Lam meeting or any announced signing ceremony; the outcome may also come as an announcement or joint statement rather than a signed text (the Oct 2025 framework was an unsigned joint statement). P(signed during the visit) ~0.5 x P(on the 14th | signed) ~0.6 = ~0.3.",
-        "searches_agent_total": 10,
-        "at": "2026-12-12T19:09:35+01:00",
+        "p_blind": 0.78,
+        "reason_blind": "Reuters and AP (12 Dec 2026): White House (Anna Kelly) and US officials say Trump will sign a trade agreement with To Lam during the 14-15 Dec G20 at Doral; the Jerusalem Post (12 Dec) reports Kelly said the signing is scheduled for Monday 14 Dec, though Reuters/AP as read do not name the day. Vietnam: PM Le Minh Hung said on 9 Dec talks are concluded (Reuters-Yonhap/AP via Korea Times); MOFA (10 Dec) says both sides are finishing technical/legal steps to sign soon; VietnamNet/VOV (10-12 Dec) say the trip (12-15 Dec) aims to sign the agreement concluding ART negotiations, which counts under the criterion. To Lam left Hanoi 12 Dec. Risks: day slips to Tuesday (Tuesday is already full: Xi dinner, Central Asia declaration, press conference), last-minute text/legal snags, or the event becomes an unsigned announcement; the negotiation-round slip base rate is about 0.17. A single source gives Monday, so some uncertainty about the day remains.",
+        "searches": 4,
+        "at": "2026-12-12T21:29:23+01:00",
         "inputs": [
          "own-research",
          "dossier",
-         "signals"
+         "signals",
+         "union-of-facts"
         ],
-        "p": 0.58,
-        "reason": "The dossier adds what my own research lacked: a White House official's briefing (reported by Türkiye Today, a single outlet) lists 'the signing of a trade agreement with Vietnam' in Monday's Doral programme. VGP says the trip aims to 'promote the signing of an agreement concluding talks'. To Lam travels with his trade and finance ministers, and Hanoi declared the talks concluded on 9 Dec. Kalshi prices 0.71 that a deal is agreed or announced by 15 Dec; that is a wider event with no signature required, so it is an upper reference. Remaining risks: an unsigned joint statement or announcement of results instead of a signature, the signing sliding to Tuesday (Lam is in the US until the 15th), and the single-source schedule. Negotiation-round slip class 0.17. So ~0.8 that a signing happens during the trip x ~0.72 that it is Monday and a real signature = ~0.58."
+        "p": 0.77,
+        "reason": "The White House (Anna Kelly, on record via Anadolu, also reported by Türkiye Today and the Jerusalem Post) puts the signing with Vietnam on Monday 14 Dec. Reuters has officials saying Trump will sign with To Lam during the summit. Vietnam says talks concluded on 9 Dec and that the procedures for signing are being finished, and Lam is travelling with his trade and finance ministers. One fact in the union is new to me: at ASEAN in October 2025 Malaysia and Cambodia signed agreements while Vietnam got only an unsigned framework statement. That raises the risk that this event too becomes an unsigned statement or an 'announcement of results', so I trim my figure slightly. Day-slip risk remains (Lam is in the US until 15 Dec; negotiation-round slip rate about 0.17).",
+        "rounds": [
+         {
+          "p": 0.58,
+          "at": "2026-12-12T19:09:35+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier",
+          "p_blind": 0.3
+         },
+         {
+          "p": 0.8,
+          "at": "2026-12-12T21:21:47+01:00",
+          "reason": "evening check, after the vendors’ facts were added, before the union of facts (Three outlets (Anadolu, Türkiye Today, Jerusalem Post) report that the White House's Anna Kelly put the Vietnam signing on Monday 14 Dec, between the working lunch and the Erdogan meeting. Reuters and AP have officials saying Trump will sign it with To Lam during the summit. Vietnam says talks concl)"
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-12T19:05:32+01:00",
+        "at_blind": "2026-12-12T21:19:23+01:00",
         "inputs_blind": [
-         "dossier",
-         "reference-data"
+         "data/dossiers/2026-12-15/us-g20-vietnam-deal-15.md (full, incl. Case record and section added evening 2026-12-12)",
+         "node scripts/refdata/slip.mjs negotiation-round (0.169, prior 0.15, own 4/23)",
+         "own background knowledge: Trump signed reciprocal trade agreements with Malaysia and Cambodia on the scheduled day at the ASEAN summit, Kuala Lumpur, 26 Oct 2025"
         ],
-        "p_blind": 0.58,
-        "reason_blind": "Case against: the Monday signing rests on one outlet's account of a background briefing; Hanoi says only that the trip 'aims to promote the signing' with no day, no text or tariff rate is published, the White House calls bilateral time 'limited', and Lam stays to Tuesday, so a slide to 15 Dec or a downgrade to an unsigned joint statement (as with the October 2025 framework) is easy. Slip class negotiation-round gives 0.17 as a floor, and I add roughly as much again for the single-source day and the Tuesday alternative: P(a US-Vietnam signing ceremony on Monday) about 0.68. Case for: Vietnam's PM declared talks completed on 9 Dec, Lam brought the trade and finance ministers, the item is named in the official run-down of Monday, and the host likes signing ceremonies. If a ceremony is held, the criterion is broad (agreement or signed document concluding talks), so about 0.86 that what is signed qualifies rather than being a statement or commercial deals. 0.68 x 0.86 = 0.58.",
+        "p_blind": 0.79,
+        "reason_blind": "Case against: (1) slip class negotiation-round 0.169; the signing hangs on a legal text nobody has published, and on 10 Dec Vietnam's MFA spokesperson said both sides were still 'urgently completing the necessary technical and legal procedures' to sign. (2) Hanoi's own wording is weaker than Washington's: VGP 12 Dec says the trip 'aims to promote the signing of an agreement concluding talks', with no day; the PM on 9 Dec promised only that outcomes would be announced 'soon'. (3) Day risk: Lam is in the US until 15 Dec, Trump hosts all three sessions and bilateral time is 'limited'; a slide to Tuesday, or a Sunday-evening advance, gives NO. (4) Format risk: an unsigned joint statement or announcement of results, as in the Oct 2025 US-Vietnam 'framework', gives NO; Sept 2026 New York trip produced no deal despite 'could agree'. (5) Day-of schedule on a Trump-hosted summit is fluid, and the item is last in Monday's run-down. Case for, which I judge stronger: on 12 Dec White House deputy press secretary Anna Kelly said on the record that Trump will sign a trade deal with Vietnam on Monday 14 Dec (Anadolu; same run-down in Turkiye Today); Reuters 12 Dec: US officials say Trump will sign with To Lam during the summit; Vietnam's PM declared talks completed on 9 Dec; Lam flew with the trade, finance and foreign ministers; both sides have strong incentives (35% vs 20% tariff; a Trump ceremony at his own property). The criterion is broad: any official signing, and a signed document concluding negotiations counts, so Hanoi's weaker 'agreement on conclusion of negotiations' still resolves YES. White House-announced signings two days out at Trump-hosted events usually occur on the day (Kuala Lumpur Oct 2025). I take a slip somewhat below the class rate for the event occurring Monday (named day, on-record spokesperson) but keep about 0.15 for day/legal slippage, plus about 0.06 for format or sourcing shortfall.",
         "base_rate": {
-         "class": "negotiation-round (slip)",
+         "class": "negotiation-round (schedule slip)",
          "rate": 0.169,
          "n": 23,
-         "source": "node scripts/refdata/slip.mjs negotiation-round"
+         "source": "node scripts/refdata/slip.mjs negotiation-round (prior 0.15, own 4/23, estimate); no reference class exists for summit-day trade signings"
         },
-        "at": "2026-12-12T19:10:29+01:00",
+        "at": "2026-12-12T21:29:37+01:00",
         "inputs": [
          "dossier",
          "reference-data",
-         "signals"
+         "signals",
+         "union-of-facts"
         ],
-        "p": 0.51,
-        "reason": "Case against: the Monday signing rests on one outlet's account of a background briefing; Hanoi says only that the trip 'aims to promote the signing' with no day, no text or tariff rate is published, the White House calls bilateral time 'limited', and Lam stays to Tuesday, so a slide to 15 Dec or a downgrade to an unsigned joint statement (as with the October 2025 framework) is easy. Slip class negotiation-round gives 0.17 as a floor, and I add roughly as much again for the single-source day and the Tuesday alternative: P(a US-Vietnam signing ceremony on Monday) about 0.68. Case for: Vietnam's PM declared talks completed on 9 Dec, Lam brought the trade and finance ministers, the item is named in the official run-down of Monday, and the host likes signing ceremonies. If a ceremony is held, the criterion is broad (agreement or signed document concluding talks), so about 0.86 that what is signed qualifies rather than being a statement or commercial deals. 0.68 x 0.86 = 0.58. From the signals: Kalshi prices the wider event (agree to or announce a final deal, no signature needed, up to Tuesday night) at 0.71 on thin volume, which caps this narrower claim (signing, Monday only), and the Polymarket price of 0.08 on an unread rule set warns that what gets done may not be a clean new deal; I lower P(signing ceremony on Monday) from 0.68 to 0.60, giving 0.60 x 0.85 = 0.51.",
-        "p_held": 0.6,
-        "p_if_held": 0.85
+        "p": 0.77,
+        "reason": "Kept at 0.77: the union contains no fact I had not already weighed. Every item (Anna Kelly's on-record 12 Dec statement that Trump signs a trade deal with Vietnam on Monday 14 Dec; Reuters 12 Dec citing US officials, no day; To Lam's 12-15 Dec trip with trade and finance ministers; PM's 9 Dec 'talks completed'; 10 Dec 'urgently completing technical and legal procedures' and 'promote signing of the document concluding the negotiations'; the Oct 2025 ASEAN precedent where Malaysia and Cambodia signed but Vietnam got only an unsigned framework statement; negotiation-round slip 0.169) was in my blind and final reasoning. The Oct 2025 precedent cuts both ways: White House-announced signings happened on the day, while Vietnam specifically fell short then, but then nobody had declared the talks concluded or announced a Vietnam signing in advance, whereas now both capitals have. Main NO paths remain a slide to Tuesday 15 Dec (Lam stays to the 15th, Trump's bilateral time is limited, legal procedures were still open on 10 Dec) and a downgrade to an unsigned statement; the criterion's acceptance of a signed document concluding negotiations limits the format risk.",
+        "p_held": 0.83,
+        "p_if_held": 0.93,
+        "rounds": [
+         {
+          "p": 0.51,
+          "at": "2026-12-12T19:10:29+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier",
+          "p_blind": 0.58
+         },
+         {
+          "p": 0.77,
+          "at": "2026-12-12T21:22:08+01:00",
+          "reason": "evening check, after the vendors’ facts were added, before the union of facts (Blind 0.79, trimmed slightly. Signals: Kalshi 'agree to or announce a finalized trade deal with Vietnam before Dec 16' at 0.71 (read 12 Dec 17:57Z, volume only 1,102) is a wider event and wider window than this claim, so it is nominally an upper reference below my figure; but it is thin and was read)"
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
-        "anchor": "Kalshi KXVIETNAMDEAL before Dec 16, 2026: Yes 0.71 (upper reference, wider event and window), discounted for signature and Monday-only requirement; slip class negotiation-round 0.169",
-        "at": "2026-12-12T19:06:12+01:00",
+        "anchor": "Kalshi 'US agree to or announce finalized Vietnam trade deal before Dec 16' Yes 0.92 (vol 1,734, read 2026-12-12T20:18Z), cross-checked with negotiation-round slip rate 0.169 (hold 0.83)",
+        "at": "2026-12-12T21:29:50+01:00",
         "inputs": [
          "signals",
-         "reference-data"
+         "reference-data",
+         "dossier",
+         "union-of-facts"
         ],
-        "p": 0.52,
-        "reason": "Anchor is Kalshi 'US agrees to or announces a finalized trade deal with Vietnam before Dec 16' at 0.71 (vol 1,102), which is wider than this claim: it counts an unsigned announcement and a Tuesday event. I take off roughly 0.19 for those two routes (an announcement of results or joint statement instead of a signature, or a signing slipping to Tuesday), consistent with the negotiation-round slip rate of 0.169. The signals note the Monday signing rests on one outlet's background briefing and the Vietnamese side says only that the trip 'aims to promote the signing'; against that, talks are declared concluded and the trade minister travels. The Polymarket 0.081 'new trade deal' price is not used because its rules (likely excluding the 2025 framework) were not read. 0.71 x ~0.83 (held/signed rather than only announced) x ~0.9 (Monday rather than Tuesday) gives about 0.53, rounded to 0.52."
+        "p": 0.77,
+        "reason": "The only fact new to me is the October 2025 ASEAN precedent, where Malaysia and Cambodia signed but Vietnam got only an unsigned framework statement. That is real format risk and Hanoi's 10 Dec wording ('urgently completing' the legal steps, the trip 'aims to promote' a signing) fits it, so I go down from 0.80. I do not go further: this time the White House said on record that Trump signs on Monday, talks were declared complete on 9 Dec, and Lam brings his trade and finance ministers. My anchor is unchanged, the Kalshi agree-or-announce-by-16-Dec contract as a ceiling checked against the negotiation-round hold rate of 0.83, with a slip to Tuesday as the other main way to a NO.",
+        "rounds": [
+         {
+          "p": 0.52,
+          "at": "2026-12-12T19:06:12+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier"
+         },
+         {
+          "p": 0.8,
+          "at": "2026-12-12T21:18:14+01:00",
+          "reason": "evening check, after the vendors’ facts were added, before the union of facts"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-12T19:10:00+01:00",
+        "at_blind": "2026-12-12T21:17:35+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.55,
-        "reason_blind": "Search returned only the Oct 2025 framework, nothing on a Doral signing. Claim premise says both sides call negotiations concluded and a signing is planned at the G20. negotiation-round slip rate 0.17, plus risk that it is a joint statement not a signed agreement or lands on another day of the summit.",
-        "searches_agent_total": 6,
-        "at": "2026-12-12T19:25:00+01:00",
+        "p_blind": 0.27,
+        "reason_blind": "Vietnam PM Le Minh Hung said 9 Dec 2026 negotiations concluded and outcomes to be announced soon; Reuters 7 Dec: To Lam attends G20 on 14-15 Dec, expected to meet Trump there; US threatened 35% tariff (20% if deal signed), Florida finalisation expected. But no source found stating a signing is scheduled for Monday 14 Dec specifically; summit spans two days, bilateral meeting date unknown, outcome might be an announcement/joint statement rather than a signed agreement (Oct 2025 precedent was a joint statement on a framework). Slip class negotiation-round rate ~0.17 slip but that is for scheduled events; here the exact day and signing format are unconfirmed. Estimate ~0.27.",
+        "searches": 3,
+        "at": "2026-12-12T21:30:00+01:00",
         "inputs": [
          "own-research",
          "reference-data",
-         "signals"
+         "signals",
+         "union-of-facts"
         ],
-        "p": 0.5,
-        "reason": "Signals: Kalshi 0.71 for a deal announced or agreed before 16 Dec is an upper reference (wider event and window, signature not required); Polymarket 0.08 is unread and conflicting. Requiring a signature specifically on Monday, with negotiation-round slip 0.17, I put it at about 0.5."
+        "p": 0.78,
+        "reason": "White House on record (12 Dec) says Trump signs the Vietnam deal on Monday 14 Dec; Vietnam says talks concluded and legal procedures being completed; residual risk is slip to Tuesday (negotiation-round rate ~0.17) or an unsigned form as in Oct 2025.",
+        "rounds": [
+         {
+          "p": 0.5,
+          "at": "2026-12-12T19:25:00+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier",
+          "p_blind": 0.55
+         },
+         {
+          "p": 0.25,
+          "at": "2026-12-12T21:22:20+01:00",
+          "reason": "evening check, after the vendors’ facts were added, before the union of facts (Kalshi 0.71 is for a wider event (agree or announce, through 15 Dec) so an upper bound; signing on exactly Mon 14 Dec is narrower; Polymarket 0.08 conflicts; earlier Xi-arrival figure is a different story and gives no information here.)"
+         }
+        ]
        }
       ],
-      "combined": 0.5341,
+      "combined": 0.774,
       "combination": {
        "method": "calibrated",
        "weights": {
@@ -669,14 +741,17 @@
        },
        "version": "2026-12-12"
       },
-      "calibrated": 0.6195,
-      "spread": 0.08,
-      "disagreement": null,
+      "calibrated": 0.882,
+      "spread": 0.01,
+      "disagreement": {
+       "cause": "inputs",
+       "note": "The five forecasters spread over 55 points after the facts were added because the outsider (no dossier) had not found the White House statement; cause inputs: all five were given the union of the dated facts, numbers removed, and reran once (first numbers in rounds). Final spread 0.01."
+      },
       "decomposition": {
-       "p_held": 0.6263,
+       "p_held": 0.8889,
        "p_if_held": 0.99,
        "p_if_not_held": 0,
-       "note": "the calibrated figure exceeds the forecasters' mean p_held; p_held raised so that the product equals the published figure"
+       "note": "the published figure exceeds the forecasters’ mean p_held × 0.99; p_held raised so that the product equals the published figure"
       },
       "shadow": {
        "external": [
@@ -721,9 +796,60 @@
          "trace": "data/dossiers/2026-12-15/us-g20-vietnam-deal-15.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-12T21:33:10+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 17,
+       "facts_confirmed": 4,
+       "added": [
+        "https://aa.com.tr/en/americas/trump-to-join-armenia-azerbaijan-central-asian-leaders-for-peace-declaration-signing-at-g20-summit/4156977",
+        "https://www.internazionale.it/ultime-notizie-reuters/2026/12/12/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says",
+        "https://en.nhandan.vn/top-leaders-g20-attendance-to-advance-viet-nams-intl-role-bilateral-ties-with-us-spokesperson-post170225.html",
+        "https://en.vietnamplus.vn/top-leaders-g20-participation-to-enhance-national-standing-promote-global-cooperation-post356921.vnp"
+       ],
+       "reforecast": true,
+       "before": 0.5341,
+       "material": [
+        "On 12 Dec 2026 White House Principal Deputy Press Secretary Anna Kelly told reporters on a call that on Monday (14 Dec) Trump will attend the G20 working lunch, meet Erdogan and sign a trade deal with Vietnam (Anadolu Agency).",
+        "Reuters reported on 12 Dec 2026 that US officials said Trump will sign a trade agreement with Vietnamese President To Lam during next week's G20 summit (no day given in the copy read).",
+        "On 10 Dec 2026 Vietnam's foreign ministry spokesperson Pham Thu Hang said the two sides were urgently completing the technical and legal procedures needed to sign and implement the reciprocal trade agreement."
+       ],
+       "already_in_dossier": 9,
+       "dropped": [
+        {
+         "fact": "AP reported Trump expected to sign a trade deal with Vietnam at the G20, host a leaders' dinner Monday night and dine with Xi Tuesday.",
+         "url": "https://apnews.com/article/g20-summit-trump-xi-trade-erdogan-vietnam-c69daa5a7724b84904df5d577ee09a58",
+         "why": "AP refused scripted reading (HTTP 403); no other outlet carrying the AP copy found in one search"
+        },
+        {
+         "fact": "Inside U.S. Trade reported Anna Kelly said the Vietnam signing is scheduled for Monday.",
+         "url": "https://insidetrade.com/daily-news/us-set-sign-trade-deal-vietnam-g20-india-announcement-also-possible",
+         "why": "paywalled; only the headline ('U.S. set to sign trade deal with Vietnam at G20', 12 Dec 13:41) is visible, the Monday attribution is not on the page read; substance covered by the Anadolu report"
+        },
+        {
+         "fact": "Reuters (direct link) on the White House saying Trump will sign with Vietnam during the G20.",
+         "url": "https://www.reuters.com/world/china/trump-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-2026-12-12/",
+         "why": "HTTP 401; duplicate, confirmed via the Reuters copy on internazionale.it"
+        },
+        {
+         "fact": "Google lead: MFA spokesperson Pham Thu Hang on 10 Dec, racing to complete procedures for early signing.",
+         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVfPh_IGRRzFIuJ9U-_hEo3pac1GrXYf9vgzx0d4wrypz1xavUUVDw5ySY3uy2r0EQD2iEBaa2x4T2lw8vpUgYDLCY8m6uar-SuwVWHIzY5zD3qReuwtOJdlqTuQR8OdypnhvzgcBDoHtsjlhQ3zSeYT1IyAlLY3A=",
+         "why": "redirect refused (403); same fact confirmed on Nhan Dan page (listed in confirmed)"
+        }
+       ],
+       "checked_by": "claude-opus-5-5",
+       "published_before": 0.62,
+       "after": 0.774,
+       "published_after": 0.88,
+       "union_of_facts": "The five forecasters spread over 55 points after the facts were added because the outsider (no dossier) had not found the White House statement; cause inputs: all five were given the union of the dated facts, numbers removed, and reran once (first numbers in rounds)."
       }
      },
-     "probability": 0.62
+     "probability": 0.88
     }
    ],
    "rank": 1,
@@ -832,110 +958,156 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-12T19:05:05+01:00",
+        "at_blind": "2026-12-12T21:17:33+01:00",
         "inputs_blind": [
-         "dossier",
-         "reference-data"
+         "data/dossiers/2026-12-15/fr-censure-votes-15.md (full, incl. Case record and 'Added after the vendors' search')",
+         "node scripts/refdata/slip.mjs other-scheduled -> 0.068 (13/191)",
+         "pipeline/reference-classes.json (no tally class; only censure-motion-tabled-after-493)",
+         "scrutins 10419/10420 as quoted in dossier",
+         "LCP 11 Dec 17:20 (Tanguy: RN will not vote left PLF motions)",
+         "nosparlementaires.fr 12 Dec 07:17 (8 PS signatories absent Friday; 53 PS = record)"
         ],
-        "p_blind": 0.58,
-        "reason_blind": "Held: slip class other-scheduled gives 0.068. The four motions are on the Assembly's ICS agenda for the 09:00 sitting, and the 48-hour rule fixes the timing, so p_held is about 0.96. Tally: the wider class (n = 10, the top left-motion tally on days without RN votes) is 3/10 at 170 or more, logit -0.85. The hint class of PS-tabled motions is 3/3 (181, 189, 172). One unit towards it gives about 0.54. A dated fact supports a little more: three days earlier the same set-up produced 172, with LFI voting the PS motion, and Monday has two PS motions, so there are two (correlated) chances. Against that, 172 cleared the line by only 2, and a Monday morning brings attendance risk, since 14 PS deputies already did not vote on Friday. p_if_held 0.60, so 0.96 x 0.60 = 0.58.",
+        "p_blind": 0.6,
+        "reason_blind": "Wider class (dossier, n=10): highest left-motion tally on days RN did not vote it, Bayrou + Lecornu II: 3/10 >=170 -> logit -0.85. Small class PS-tabled motion with RN not voting (181 on 19 Feb 2025, 189 on 1 Jul 2025, 172 on 11 Dec 2026): 3/3, capped adjustment +1.0 -> +0.15. Dated facts +0.35: Friday 11 Dec PS motion got 172 (scrutin 10420: LFI 66, PS 53 record, Eco 38, GDR 14, NI 1) with the same 09:00 Monday-style slot; Monday has two PS (Vallaud) motions so the claim takes the max of two tallies; 8 of the 14 PS absentees Friday had signed the motion, so turnout can recover; RN confirmed it will not vote (Tanguy, LCP 11 Dec) so no upside but no change in structure. Against: margin only 2 votes; Houlie, Rousseau, Hollande, Guedj et al. stay out; any extra LFI/PS absences on a Monday morning or an LFI tactical abstention sinks it. p_if_held = logit 0.50 -> 0.62. p_held 0.96: slip class 0.068 but date fixed by agenda (ICS 12 Dec) and 49.3 48-hour rule, votes at 09:00 leave a full day of margin, no withdrawal signal. 0.96 x 0.62 = 0.60.",
         "base_rate": {
-         "class": "highest left censure-motion tally on days RN did not vote it (Bayrou + Lecornu II), >=170",
+         "class": "Highest left censure-motion tally on a day RN did not vote it (Bayrou + Lecornu II), >=170",
          "rate": 0.3,
          "n": 10,
-         "source": "dossier Base rate table (Wikipedia via fr-censure-main-12; LCP for 11 Dec); hint class PS-tabled 3/3"
+         "source": "dossier fr-censure-votes-15 Base rate section (tallies from Wikipedia via fr-censure-main-12 and LCP/scrutin 10420); adjusted by PS-tabled subclass 3/3 (n=3)"
         },
-        "at": "2026-12-12T19:08:16+01:00",
+        "at": "2026-12-12T21:22:36+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.58,
-        "reason": "From the signals I take that there is no market, and that our fr-budget-2027 record (7/7 right; on average outcomes came out yes more often than our figures) is too small to shift a vote-count claim. Its two NO-bound items were count thresholds set just above the outcome. Held: the agenda is firm and the slip class is 0.068, so p_held 0.96. Tally: the wider class gives 3/10 at 170 or more; one log-odds unit towards the PS-motion hint (3/3) gives 0.54, and Friday's 172 under the same set-up, with two PS motions on Monday, lifts it to 0.60. 172 was only 2 votes over the line, and PS turnout on a Monday morning is the swing. 0.96 x 0.60 = 0.58.",
+        "p": 0.59,
+        "reason": "Signals add no market or outside estimate on Monday's counts (searches empty; LCP only on adoption), so the blind build stands: wider class 3/10 >=170 (logit -0.85), PS-tabled subclass 3/3 (+1.0), dated facts +0.35 (172 on 11 Dec per scrutin 10420 with record 53 PS, two PS motions Monday so max of two tallies, 8 PS signatories absent Friday can return, RN confirmed not voting), against a 2-vote margin and Monday-morning absence risk. From 'Our earlier figures in this case' I take that the 7/7 under-confidence was on procedural events, while our two vote-count claims of 12 Dec both overshot (125 vs 150, 172 vs 175), so I trim slightly rather than push up: p_if_held 0.61; p_held 0.96 (slip class 0.068, date fixed by agenda and 49.3 48-hour rule, 09:00 votes). 0.96 x 0.61 = 0.59.",
         "p_held": 0.96,
-        "p_if_held": 0.6
+        "p_if_held": 0.61,
+        "rounds": [
+         {
+          "p": 0.58,
+          "at": "2026-12-12T19:08:16+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier",
+          "p_blind": 0.58
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-12T19:07:11+01:00",
+        "at_blind": "2026-12-12T21:18:26+01:00",
         "inputs_blind": [
          "own-research"
         ],
-        "p_blind": 0.42,
-        "reason_blind": "On Friday 11 Dec (LCP), the left's two motions on PLFSS part one got 125 (LFI/Ecolo/GDR) and 172 (PS motion); RN did not vote and says it will not censure. Lecornu then used a new 49.3 on PLFSS part two, and the left filed two new motions (Ecolo-led and PS-led), which by the 48h rule would most likely be voted on Monday 14 Dec (I did not confirm the date: p_held ~0.85). With RN abstaining, the maximum is the left bloc's attendance: Friday's 172 is just 2 above the 170 threshold, with 14 PS members (Hollande, Place publique) not voting. Monday attendance is often lower, so it is close to a coin flip: P(>=170 | held) ~0.5, times 0.85 = ~0.42.",
-        "searches_agent_total": 10,
-        "at": "2026-12-12T19:09:35+01:00",
+        "p_blind": 0.55,
+        "reason_blind": "On Fri 11 Dec 2026 (9am sitting) the two left motions on PLFSS part 1 were rejected: LFI/Eco/GDR motion 125 votes, PS-only motion 172 (LCP 11 Dec: 68/70 LFI, 38/39 Eco, 14/17 GDR, 53/67 PS; no vote from any other group). Lecornu then used 49.3 on PLFSS part 2 and PLF part 1; the left filed two motions on each (one Eco/LFI/GDR, one PS), to be examined Monday 14 Dec, morning per LCP. RN (Tanguy, 11 Dec) won't vote censure, so the tally is a left-only count. The best case Monday is the larger of up to two PS motions, against a precedent of 172, only 2 votes above the 170 line, with a left ceiling of about 193. Small swings in attendance or PS defections (Hollande, Place publique, Guedj etc. abstained) decide it; the state-budget motion could draw a bit more or less. Having two PS motions helps, while Monday-morning attendance and LFI discipline on a PS motion are risks. Postponement risk is low (other-scheduled base 0.068; constitutional 48h timing fits Monday). Estimate is slightly above a coin flip.",
+        "searches": 4,
+        "at": "2026-12-12T21:22:55+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "p": 0.56,
-        "reason": "The Assembly agenda (ICS) confirms four 49.3 motions voted at the 09:00 sitting on Monday 14 Dec: two left-bloc motions plus two PS (Vallaud) motions, on PLFSS part 2 and PLF part 1. That removes most of my scheduling doubt (other-scheduled slip ~0.07). RN says it will vote none, so the top tally is a PS motion carried by the left bloc (max 193). Friday's PS motion got 172, with 14 PS members absent including Hollande and Place publique. Among PS-tabled motions without RN votes, all three were at or above 170 (181, 189, 172). Two PS motions give two correlated chances, but Monday-morning attendance and 172 being only 2 above the line keep this near a coin flip. The case record shows our figures in this case ran too low on yes-outcomes; I give that little weight. ~0.56."
+        "p": 0.6,
+        "reason": "The agenda confirms four motions, all voted at the 09:00 sitting on 14 Dec, two of them PS (Vallaud), so postponement risk is small. Official scrutin 10420 gave the PS motion 172 on 11 Dec (LFI 66/70, PS 53/67, Eco 38/39, GDR 14/17, NI 1). That is only 2 above the line; RN will not vote. The closest class, PS-tabled motions without RN, is 181, 189 and 172, all at or above 170 (n=3). 8 of the 14 missing PS deputies had signed the motion and look like absentees who could return, while the 6 dissidents (Hollande, Place publique, Guedj...) stay out. The two PS motions give two correlated chances. Against that, 53 PS votes was a record, and a Monday-morning dip in turnout or a little LFI coolness on a PS motion would push the tallies below 170. From our earlier figures in this case I take no real lean to correct: 7/7 right, but the two pending censure-count claims (fr-censure-lfi-12, fr-censure-main-12) are both set to miss their thresholds, which argues against bias upward. I move from 0.55 to 0.60.",
+        "rounds": [
+         {
+          "p": 0.56,
+          "at": "2026-12-12T19:09:35+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier",
+          "p_blind": 0.42
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-12T19:05:32+01:00",
+        "at_blind": "2026-12-12T21:20:04+01:00",
         "inputs_blind": [
-         "dossier",
-         "reference-data"
+         "data/dossiers/2026-12-15/fr-censure-votes-15.md (full, incl. Case record and 'Added after the vendors' search')",
+         "node scripts/refdata/slip.mjs other-scheduled (prior 0.07, own 13/191, rate 0.068)",
+         "https://lcp.fr/actualites news list read 2026-12-12T20:19Z (no new item on Monday's motions)",
+         "one WebSearch 2026-12-12 evening (nothing new on Monday's motions)"
         ],
-        "p_blind": 0.6,
-        "reason_blind": "Friday's PS motion got 172, only two above the line, with 21 of 193 left deputies missing (14 PS). Case for NO: a series of seven 49.3s breeds fatigue (January 2026 tallies drifted 269, 267, 260), the same PS dissidents will stay away, and three more absentees on either motion suffice; the wider class (top left tally, RN not voting) cleared 170 in only 3 of 10. Case for YES: Monday has two PS motions, so two draws at roughly the same 172 mean, delegated votes keep turnout stable, the PS-motion hint class is 3 of 3 at or above 170, and RN has ruled out voting. Treating each PS tally as about 172 minus a drift of 1 with SD about 4 and strongly correlated, the maximum reaches 170 in about 0.62 of cases. The votes are fixed for the 09:00 sitting with a full day of margin, so P(announced Monday) 0.97; product 0.60.",
+        "p_blind": 0.54,
+        "reason_blind": "Case for NO: the only comparable tally is Friday 11 Dec's PS motion at 172 (scrutin 10420: LFI 66/70, PS 53/67, Eco 38/39, GDR 14/17, NI 1), just 2 above the line, so a net loss of 3 votes gives NO. Serial 49.3 motions drift down (Jan-Feb 2026: 269, 267, 260); Monday is the 2nd and 3rd round of seven, at 09:00 on a Monday, with stakes gone since RN said on 11 Dec it will not censure and Lecornu called the crisis averted; 53 PS votes was already the group's record against Lecornu (previous 20), six PS/Place publique deputies refuse on principle, and LFI (Panot and Cadalen withheld Friday) could withhold more from a rival PS text months before the presidential election. Plus slip: class rate 0.068, withdrawal or votes moved. Case for YES: two PS motions give two (correlated) draws and the claim takes the max; each is signed by Vallaud + 60 = 61 PS, and eight signatories missed Friday's vote, so PS has headroom up to 61; ceiling about 184 without RN; proxy votes are allowed in censure scrutins; PS-tabled motions without RN scored 181, 189, 172 (3 of 3 >=170, n=3). Agenda (ICS stamped 12 Dec 16:54Z) fixes all four votes in the 09:00 sitting, with a full day of margin, so I put slip below the class rate. Net: expected top tally about 171-172 with sd about 5, giving roughly 0.57 if held; times 0.95 held.",
         "base_rate": {
-         "class": "PS-tabled censure motion, RN not voting, tally >= 170 (hint); wider: top left tally with RN not voting",
-         "rate": 0.3,
-         "n": 10,
-         "source": "dossier Base rate (hint class 3/3, wider class 3/10)"
+         "class": "PS-tabled censure motion with RN not voting, tally >=170 (Bayrou + Lecornu II)",
+         "rate": 0.75,
+         "n": 3,
+         "source": "dossier base-rate section: 181 (19 Feb 2025), 189 (1 Jul 2025), 172 (11 Dec 2026), 3 of 3, shrunk toward the wider class 3 of 10; slip class other-scheduled 0.068 (13/191) from scripts/refdata/slip.mjs"
         },
-        "at": "2026-12-12T19:10:29+01:00",
+        "at": "2026-12-12T21:23:14+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.6,
-        "reason": "Friday's PS motion got 172, only two above the line, with 21 of 193 left deputies missing (14 PS). Case for NO: a series of seven 49.3s breeds fatigue (January 2026 tallies drifted 269, 267, 260), the same PS dissidents will stay away, and three more absentees on either motion suffice; the wider class (top left tally, RN not voting) cleared 170 in only 3 of 10. Case for YES: Monday has two PS motions, so two draws at roughly the same 172 mean, delegated votes keep turnout stable, the PS-motion hint class is 3 of 3 at or above 170, and RN has ruled out voting. Treating each PS tally as about 172 minus a drift of 1 with SD about 4 and strongly correlated, the maximum reaches 170 in about 0.62 of cases. The votes are fixed for the 09:00 sitting with a full day of margin, so P(announced Monday) 0.97; product 0.60. From the signals: no market or outside estimate exists; our case record ran too low on average (7 of 7 right at 73%), but the nearest earlier claim (PS motion 175+, stated 68%) failed at 172, so the two cancel and I keep the blind figure.",
-        "p_held": 0.97,
-        "p_if_held": 0.62
+        "p": 0.54,
+        "reason": "Unchanged from blind: the signals file holds no market, bookmaker line or outside estimate on Monday's vote counts. From 'Our earlier figures in this case' I take that our 7 of 7 record and 27-point underconfidence come from did-it-happen claims and support a high p_held, while the two tally-threshold claims of 11 Dec (LFI motion 125 against a 150 line, PS motion 172 against a 175 line) both fell short, so I add nothing for the count itself. Friday's PS motion got 172 (scrutin 10420), 2 above the line; serial 49.3 motions tend to drift down (269, 267, 260 in Jan-Feb 2026), stakes are low since RN said on 11 Dec it will not censure, and it is a Monday 09:00 sitting. Against that: two PS motions give two correlated draws, each signed by 61 PS deputies of whom eight missed Friday's vote, ceiling about 184 without RN, and PS-tabled motions without RN scored 181, 189, 172. Agenda stamped 12 Dec fixes all four votes in the morning sitting with a full day of margin, so slip is put a little under the class rate of 0.068.",
+        "p_held": 0.95,
+        "p_if_held": 0.57,
+        "rounds": [
+         {
+          "p": 0.6,
+          "at": "2026-12-12T19:10:29+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier",
+          "p_blind": 0.6
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
-        "anchor": "Dossier tallies of PS-tabled motions (181, 189, 172) with Friday's 172 weighted most, times other-scheduled hold rate 0.932",
-        "at": "2026-12-12T19:06:12+01:00",
+        "anchor": "No market or bookmaker line exists (signals file); models.mjs leadabove 172 6 169.5 = 0.66 (top tally centred on Friday's official 172, sd 6), times 1 - slip other-scheduled 0.068 adjusted to ~0.04 for a fixed agenda",
+        "at": "2026-12-12T21:17:31+01:00",
         "inputs": [
          "signals",
-         "reference-data"
+         "reference-data",
+         "dossier"
         ],
-        "p": 0.6,
-        "reason": "No market exists, so the anchor is the reference tallies: PS-tabled motions with RN abstaining drew 181 (Feb 2025), 189 (Jul 2025) and 172 (Fri 11 Dec 2026), all at or above 170 (n=3 hint); the wider class of left motions without RN support is 3/10, but the seven misses had no PS motion. The most recent and most similar case, Friday's PS motion at 172, clears 170 by only two votes, so the result hinges on attendance; modelling Monday's best PS motion as roughly 172 +/- 6 and taking the higher of two correlated PS motions gives about 0.64 if the votes happen. The other-scheduled slip rate is 0.068, and the 48-hour rule and agenda fix the date, so P(held) is about 0.94. 0.94 x 0.64 is about 0.60. I take from the signals that our earlier claims in this case ran 27 points under the outcome, but the 172 figure on Friday argues against moving higher."
+        "p": 0.64,
+        "reason": "No liquid market, bookmaker or platform question exists, so I anchor on a normal model of Monday's highest tally. I centre it on Friday's official 172 (scrutin 10420: LFI 66, PS 53, Eco 38, GDR 14, NI 1) with sd 6, which gives 0.66 for 170 or more. The left can supply at most 193 and RN says it will not vote the PLF motions, so the line sits only 2 votes below Friday's count. Taking the higher of two PS motions adds a little, about +0.02. Eight PS deputies signed Friday's motion but did not vote, so turnout has room to rise. Against that, a Monday 09:00 sitting risks more absences, the six PS dissidents stay out, and an LFI snub of the PS motions would sink it. Slip risk is the class rate 0.068 shaded to about 0.04, because the agenda and the 48-hour rule fix the sitting and it has a full day of margin. From our earlier figures in this case I take a 7/7 record with outcomes running 27 points above our numbers, but our two pending censure-count claims (fr-censure-lfi-12, fr-censure-main-12) are both resolving NO on counts below the line, so I add no upward correction. Net 0.64.",
+        "rounds": [
+         {
+          "p": 0.6,
+          "at": "2026-12-12T19:06:12+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-12T19:10:00+01:00",
+        "at_blind": "2026-12-12T21:18:14+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.45,
-        "reason_blind": "Search found no coverage of the motions. Threshold 170 sits between an RN-only tally (~140) and a combined left+RN tally (>200); with no knowledge of which groups back the motions it is near a coin flip, slightly below since most recent motions failed with fewer than 170. Slip rate other-scheduled 0.07.",
-        "searches_agent_total": 6,
-        "at": "2026-12-12T19:25:00+01:00",
+        "p_blind": 0.55,
+        "reason_blind": "LCP 11 Dec 2026: Lecornu's 49.3 on PLFSS part 1 drew two left motions, rejected that day with 125 (LFI/Eco/GDR) and 172 (PS motion, 288 needed; 53/67 PS, 2 LFI absent, RN none). Lecornu then triggered a 2nd 49.3 (PLFSS part 2) and a 3rd on the state budget (part 1); LCP says new motions are expected Monday 14 Dec, and the left (Ecolo/LFI/PCF and PS) announced two motions again on 11 Dec. RN said no censure (Tanguy: no reason on the state budget). So the best motion is likely the PS one, last at 172, only 2 above the 170 line; several motions on Monday (PLFSS part 2, state budget) give multiple draws, and PS unity may rise on the state budget, but fatigue or absences (14 PS missing on 11 Dec) could drop it to 165-169. Small RN-flip upside. Postponement risk about 7 pct (other-scheduled slip 13/191); date fixed by 48h rule and Conference of Presidents. Net about 0.55.",
+        "searches": 4,
+        "at": "2026-12-12T21:23:29+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "p": 0.4,
-        "reason": "Signals note that the earlier motions got 125 (LFI) and 172 (PS), so the largest motion is near the 170 line; Monday's motions are on a different text, possibly drawing less than the PS one, and LCP says the government is not expected to fall. Slightly below even."
+        "p": 0.55,
+        "reason": "Earlier figures show our past forecasts on this story were on the right side and slightly low on yes, but they concern different thresholds and add little here; signals found no market or count estimate. Key fact unchanged: PS motion got 172 on 11 Dec versus the 170 line, with two motions (and more on the state budget) due Monday, RN not censuring, about 7 pct postponement risk.",
+        "rounds": [
+         {
+          "p": 0.4,
+          "at": "2026-12-12T19:25:00+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier",
+          "p_blind": 0.45
+         }
+        ]
        }
       ],
-      "combined": 0.5483,
+      "combined": 0.5845,
       "combination": {
        "method": "calibrated",
        "weights": {
@@ -951,12 +1123,12 @@
        },
        "version": "2026-12-12"
       },
-      "calibrated": 0.6381,
-      "spread": 0.2,
+      "calibrated": 0.684,
+      "spread": 0.1,
       "disagreement": null,
       "decomposition": {
-       "p_held": 0.9653,
-       "p_if_held": 0.663,
+       "p_held": 0.955,
+       "p_if_held": 0.7121,
        "p_if_not_held": 0
       },
       "research": {
@@ -1028,9 +1200,59 @@
          "trace": "data/dossiers/2026-12-15/fr-censure-votes-15.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-12T21:33:10+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 15,
+       "facts_confirmed": 2,
+       "added": [
+        "https://nosparlementaires.fr/actualites/49-3-budget-2027-juvin-censures-janvier-bilan"
+       ],
+       "reforecast": true,
+       "before": 0.5483,
+       "material": [
+        "Of the 14 Socialist deputies who did not vote the PS (Vallaud) censure motion on 11 Dec 2026, eight had signed it (Aviragnet, Garot, Got, Hablot, Lhardit, Récalde, Rossi, William), and six neither signed nor voted it (Guedj, Hollande, Houlié, Pantel, Potier, Rousseau), per a 12 Dec 2026 article citing the Assembly's signatory list."
+       ],
+       "already_in_dossier": 15,
+       "dropped": [
+        {
+         "fact": "Scrutins 10419 (125) and 10420 (172, with breakdown) on 11 Dec 2026 (openai, google via civiqo, xai)",
+         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10420",
+         "why": "already in dossier (official scrutin pages read 12 Dec)"
+        },
+        {
+         "fact": "Four motions (two PLFSS part 2, two PLF part 1) scheduled for the 09:00 sitting on 14 Dec (AN actualités pages, Légifrance JORF, discussion_debat.pdf, nosparlementaires, libnanews, politiquematin)",
+         "url": "https://libnanews.com/budgets-2027-quatre-motions-de-censure-examinees-lundi/",
+         "why": "already in dossier (Assembly agenda ICS); restated on libnanews (2026-12-11T23:06Z), politiquematin (2026-12-12 18:39 +01:00) and nosparlementaires, read 20:14Z; the AN actualités pages timed out"
+        },
+        {
+         "fact": "Tanguy: RN will not table or vote the left's censure motions on the state budget (openai, google via actualtplus, xai)",
+         "url": "https://lcp.fr/actualites/budget-de-l-etat-pas-de-raison-de-censurer-annonce-le-depute-jean-philippe-tanguy-rn",
+         "why": "already in dossier; actualtplus.fr unreachable (502)"
+        },
+        {
+         "fact": "Google reasoning: voting on each pair of motions happens in the adjoining rooms over a 20-minute window, with the PLF pair voted later in the sitting, which gives late-arriving deputies a second chance",
+         "url": "",
+         "why": "no page given or read that says it; schedule order already in dossier"
+        },
+        {
+         "fact": "Google reasoning: the PLF usually keeps or slightly raises Socialist mobilisation",
+         "url": "",
+         "why": "opinion/speculation, not a dated fact"
+        }
+       ],
+       "checked_by": "claude-opus-5-5",
+       "published_before": 0.64,
+       "after": 0.5845,
+       "published_after": 0.68
       }
      },
-     "probability": 0.64
+     "probability": 0.68
     }
    ],
    "rank": 2
@@ -1131,110 +1353,154 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-12T19:05:05+01:00",
+        "at_blind": "2026-12-12T21:17:42+01:00",
         "inputs_blind": [
-         "dossier",
-         "reference-data"
+         "data/dossiers/2026-12-15/eu-22nd-sanctions-adopted-15.md (incl. Case record and 'Added after the vendors' search')",
+         "node scripts/refdata/slip.mjs eu-council-adoption -> 0.046 [estimate] (prior 0.10 n=6, own 0/7)",
+         "pipeline/reference-data/schedule-slip.json (eu-council-adoption)",
+         "pipeline/reference-classes.json (eu-council-political-agreement-on-agenda-item own 4/0; no wider sanctions-package class)"
         ],
-        "p_blind": 0.86,
-        "reason_blind": "Class eu-council-adoption gives a slip rate of 0.046 (prior 0.10, own 0/7), so 0.954 held (logit 3.0). The hint class of packages 14-21 (n = 8) shows formal adoption 0-6 days after the final Coreper deal, and at the FAC whenever a FAC fell in that week (14th-17th). Coreper closed on 11 Dec and Kyiv Independent says ministers will vote it on 14 Dec. I move down by about one unit of log-odds for the mode/day risk. The FAC agenda could not be read; ČTK wording (via the board) speaks of a written procedure after the ministers' vote, which could close on 15 Dec; and KI on 9 Dec spoke of 'Dec. 14-15'. No reservations were reported after the 11 Dec deal. The result is about 0.86, all of it in p_held, since adoption is the event itself.",
+        "p_blind": 0.64,
+        "reason_blind": "Wider class: slip class eu-council-adoption, P(slip)=0.046 -> 0.954 held (logit +3.0); small class packages 14-21 (n=8, partly unverified): adoption 0-6 days after a completed Coreper deal, and at the FAC whenever one fell that week (14th-17th; 15th: Coreper 11 Dec 2024, FAC 16 Dec 2024). Adjustments in log-odds: (1) -1.0: Council 'A' items list ST 16936/26 for the 14 Dec FAC (dated 11 Dec 2026) has 18 items, including three Coreper-11-Dec items, but NOT the 22nd package, so the slip class premise 'item listed for adoption' is not met (a supplementary A-list or written procedure remains possible since the deal came Friday evening). (2) -1.0: Irish Presidency on 11 Dec (Eunews) expects ministers to 'welcome the agreement reached, prior to the formal adoption', and the board record cites CTK that a written procedure follows the ministers' vote; Kyiv Independent 9 Dec spoke of adoption and publication 'Dec. 14-15'; a written procedure launched Monday may close Tuesday (NO). (3) +0.3: Agence Europe (11 Dec) says Council 'expected to adopt' at the 14 Dec meeting; Euronews (11 Dec) 'formally endorsed on Monday'; Kyiv Independent 11 Dec 'formally voted on ... Dec. 14'. Precedents 18th, 19th, 21st show written procedures closing same day. (4) -0.6: legal-linguistic finalisation of a large text agreed Friday evening with 36-month prolongation, and residual risk of the act being dated 15 Dec. No reservations reported after 11 Dec Coreper deal. Net logit ~0.6-0.7 -> 0.64.",
         "base_rate": {
-         "class": "eu-council-adoption (schedule slip)",
-         "rate": 0.046,
+         "class": "eu-council-adoption slip class (item listed for adoption at a scheduled Council adopted that day), adjusted by EU Russia sanctions packages 14-21 Coreper-to-adoption gaps",
+         "rate": 0.954,
          "n": 7,
-         "source": "node scripts/refdata/slip.mjs eu-council-adoption (prior 0.10 on n=6, own 0/7, estimate); hint: packages 14-21 Coreper-to-adoption gaps, n=8"
+         "source": "node scripts/refdata/slip.mjs eu-council-adoption (prior 0.10 on n=6 estimate, own 0/7; slip 0.046); dossier base-rate table packages 14-21 (n=8)"
         },
-        "at": "2026-12-12T19:08:16+01:00",
+        "at": "2026-12-12T21:26:51+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.86,
-        "reason": "From the signals I take nothing: there is no matching market, and Manifold's 0.43 by 31 Dec is thin, stale and play money. Class eu-council-adoption gives a slip rate of 0.046 (0.954 held). Packages 14-17 were adopted at the next FAC 4-6 days after Coreper, and Coreper closed on 11 Dec with no reservations reported since. I move down about one log-odds unit because the FAC agenda could not be read, and because a written procedure (ČTK wording, KI's 'Dec. 14-15') could close on 15 Dec. Result 0.86, all of it in p_held.",
-        "p_held": 0.86,
-        "p_if_held": 1
+        "p": 0.64,
+        "reason": "Blind reasoning stands: slip class eu-council-adoption 0.046 (held 0.954) as wider class, packages 14-21 (n=8) as support; minus 1.0 because the 11 Dec A-items list ST 16936/26 omits the package, minus 1.0 for the Presidency's 'welcome ... prior to the formal adoption' (Eunews 11 Dec) and CTK written-procedure wording (risk of closure on 15 Dec), plus 0.3 for Agence Europe/Euronews/Kyiv Independent saying adoption Monday, minus 0.6 for legal-linguistic finalisation and act-dating risk. Signals add nothing: the only market (Manifold, by 31 Dec, 0.431, play money, stale) does not match the claim and gets no weight; from 'Our earlier figures in this case' I take that there is no earlier claim, so no anchor. Final 0.64.",
+        "p_held": 0.65,
+        "p_if_held": 0.98,
+        "rounds": [
+         {
+          "p": 0.86,
+          "at": "2026-12-12T19:08:16+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier",
+          "p_blind": 0.86
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-12T19:07:11+01:00",
+        "at_blind": "2026-12-12T21:17:44+01:00",
         "inputs_blind": [
          "own-research"
         ],
-        "p_blind": 0.75,
-        "reason_blind": "After disputes (Bulgaria on athletes, Denmark on visas; Reuters/TASS 8 Dec, Euronews 10 Dec), Coreper agreed the 22nd package on Friday 11 Dec (Irish Presidency spokesperson via Evropeiska Pravda; Kyiv Independent). United24/Euronews reported that the aim was agreement before the 14 Dec FAC. Precedent: the 15th package went from Coreper on 11 Dec 2024 to formal FAC adoption on 16 Dec 2024. Risks: adoption by a written procedure concluded over the weekend or on Tuesday, or a late hold-out or legal-linguistic delay. So ~0.75.",
-        "searches_agent_total": 10,
-        "at": "2026-12-12T19:09:35+01:00",
+        "p_blind": 0.87,
+        "reason_blind": "Coreper reached unanimous agreement on the 22nd package on Fri 11 Dec 2026 after failing on 9 Dec (Eunews, Kyiv Independent, Evropska Pravda, 11 Dec). Kyiv Independent: the package 'will be formally voted on by EU foreign ministers when they meet in Brussels on Dec. 14'; Evropska Pravda: ministers 'expected to adopt' it Monday 14 Dec; Agence Europe (9 Dec) had already pencilled formal adoption for 14 Dec. The Irish Presidency's wording ('ministers to welcome the agreement reached, prior to the formal adoption') is slightly ambiguous and leaves room for a written procedure that could end on a later day. Earlier Slovak (sport ban) and Bulgarian objections appear settled by the Coreper deal; no weekend reports of new vetoes found. Class slip rate for eu-council-adoption is about 5%; I add extra risk for a one-day written-procedure overrun, a last-minute Hungarian/Slovak hold at ministerial level, or legal-linguistic finalisation delays. Searches: 4.",
+        "searches": 4,
+        "at": "2026-12-12T21:27:08+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "p": 0.8,
-        "reason": "Coreper finalised the package on 11 Dec (Kyiv Independent, Evropeiska Pravda, ORF), and Kyiv Independent says it 'will be formally voted on by EU foreign ministers when they meet in Brussels on Dec. 14'. In packages 14–17, a completed Coreper deal was adopted at the next FAC within 4–6 days. The 18th, 19th and 21st went by written procedure within 0–1 days, which is not relevant here since no written procedure was launched over the weekend. The eu-council-adoption slip class is 0.05. The main risks are the board's ČTK wording that a written procedure follows the ministers' vote (so the act could be dated the 15th), the 9 Dec 'Dec. 14-15' phrasing, the Council agenda being unconfirmed (page refused), and a late ministerial reopening over Denmark–France on visas. ~0.8."
+        "p": 0.72,
+        "reason": "Coreper deal on 11 Dec with no reported reservations since, and Kyiv Independent, Euronews, Agence Europe and Evropska Pravda all point to formal adoption at Monday's FAC; base rate (14th-21st adopted 0-6 days after Coreper, at the next FAC when there was one; slip class 0.046) supports YES. But the FAC 'A' items list (ST 16936/26, 11 Dec) leaves out the package, the Presidency speaks of ministers 'welcoming' the deal 'prior to the formal adoption', and ČTK (per board record) says a written procedure follows. So adoption may come by written procedure that could close on 15 Dec, or after legal-linguistic finalisation of a large text agreed on Friday evening. Precedents 18th/21st show written procedures often close the same day, and a supplementary A-item list is common, so I cut my blind 0.87 but YES stays the most likely outcome. Our earlier figures: none in this case, so nothing to anchor on; the Manifold by-31-Dec market at 0.43 is thin, stale and a different question.",
+        "rounds": [
+         {
+          "p": 0.8,
+          "at": "2026-12-12T19:09:35+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier",
+          "p_blind": 0.75
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-12T19:05:32+01:00",
+        "at_blind": "2026-12-12T21:19:36+01:00",
         "inputs_blind": [
-         "dossier",
-         "reference-data"
+         "data/dossiers/2026-12-15/eu-22nd-sanctions-adopted-15.md (full, incl. Case record and evening addendum)",
+         "node scripts/refdata/slip.mjs eu-council-adoption (0.046, prior 0.10, own 0/7, estimate)",
+         "https://www.eunews.it/en/2026/12/11/eu-ambassadors-give-the-go-ahead-to-the-22nd-package-of-sanctions-against-moscow/ (re-read 2026-12-12T20:19Z)",
+         "https://data.consilium.europa.eu/doc/document/ST-16936-2026-ADD-1/en/pdf and REV-1 (HTTP 404 on 2026-12-12T20:19Z: no addendum or revision to the A-items list published yet)"
         ],
-        "p_blind": 0.8,
-        "reason_blind": "Coreper closed the package on 11 Dec with no reservation reported since, and packages 14 to 17 were each adopted at the FAC that followed the ambassadors' deal; the slip class for listed Council items is 0.046. Case for NO: the FAC agenda could not be read, so the A-item listing is unconfirmed; the board record cites wording that a written procedure follows the ministers' vote and Kyiv Independent wrote 'Dec. 14-15', so a procedure closing on Tuesday or an act dated 15 Dec is a real path; Denmark and France still argue over visas at the same meeting, and a 36-month prolongation is a large legal text to finalise over a weekend. I put those together at about 0.18, four times the class rate, because the day rather than the outcome is what is uncertain. If adopted Monday, attribution to the 22nd package is near certain (0.98). 0.82 x 0.98 = 0.80.",
+        "p_blind": 0.55,
+        "reason_blind": "Case for NO: the slip class (0.046) assumes an item listed for adoption, and this one is not. The A-items list for the 14 Dec FAC (16936/26, dated 11 Dec) carries three other items approved by Coreper on 11 Dec but not the 22nd package, and no ADD/REV existed on the evening of 12 Dec. The Irish Presidency said on 11 Dec that ministers would 'welcome the agreement reached, prior to the formal adoption of the measures', i.e. adoption is a separate later step, most likely a written procedure (the ČTK wording on the board says the same). Coreper agreed only on Friday evening, leaving one working day for legal-linguistic finalisation of a large package with a 36-month prolongation, against 4-6 days before FAC adoptions of packages 14-17. Kyiv Independent on 9 Dec gave 'adoption and publication on Dec. 14-15'. A written procedure closing on Tuesday 15 Dec, or an act dated 15 Dec, is NO; a French-Danish visa dispute at ministerial level is a smaller added risk. Case for YES: no reservation reported after 11 Dec; Agence Europe, Euronews and Kyiv Independent (11-12 Dec) all point to Monday; written procedures for packages 18, 19 and 21 closed within 0-1 day of launch, so one launched around the FAC would probably close Monday; an A-items addendum on Monday morning is also still possible. Adoption within 14-15 Dec is very likely (~0.9); the split between the two days is near even with a tilt to Monday.",
         "base_rate": {
-         "class": "eu-council-adoption (slip)",
+         "class": "eu-council-adoption",
          "rate": 0.046,
          "n": 7,
-         "source": "node scripts/refdata/slip.mjs eu-council-adoption"
+         "source": "node scripts/refdata/slip.mjs eu-council-adoption (prior 0.10, own 0/7, estimate); poorly fitting because the package is not on the published A-items list. Dossier hint class: packages 14-21, Coreper deal to adoption in 0-6 days, n=8, mostly unverified"
         },
-        "at": "2026-12-12T19:10:29+01:00",
+        "at": "2026-12-12T21:27:28+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.8,
-        "reason": "Coreper closed the package on 11 Dec with no reservation reported since, and packages 14 to 17 were each adopted at the FAC that followed the ambassadors' deal; the slip class for listed Council items is 0.046. Case for NO: the FAC agenda could not be read, so the A-item listing is unconfirmed; the board record cites wording that a written procedure follows the ministers' vote and Kyiv Independent wrote 'Dec. 14-15', so a procedure closing on Tuesday or an act dated 15 Dec is a real path; Denmark and France still argue over visas at the same meeting, and a 36-month prolongation is a large legal text to finalise over a weekend. I put those together at about 0.18, four times the class rate, because the day rather than the outcome is what is uncertain. If adopted Monday, attribution to the 22nd package is near certain (0.98). 0.82 x 0.98 = 0.80. From the signals: the only related question (Manifold, by 31 Dec, 0.43, play money, not moved since the Coreper deal) is stale and does not match the day, so I take nothing from it and keep the blind figure.",
-        "p_held": 0.82,
-        "p_if_held": 0.98
+        "p": 0.55,
+        "reason": "Unchanged from blind. The signals add nothing usable: the only related market (Manifold, play money, volume 154, 0.431 for adoption by 31 Dec) has a different deadline and looks stale since the 11 Dec Coreper deal, so I give it no weight; no published estimates for 14 Dec. From 'Our earlier figures in this case' I take nothing, as there is no earlier claim of this case. The estimate rests on the dossier: the package is absent from the A-items list for the 14 Dec FAC (16936/26, dated 11 Dec; no addendum on the evening of 12 Dec), and the Irish Presidency said on 11 Dec that ministers would 'welcome the agreement reached, prior to the formal adoption of the measures', so adoption is most likely by a separate written procedure after a Friday-evening Coreper deal with one working day for legal-linguistic finalisation; Kyiv Independent (9 Dec) gave 'Dec. 14-15'. A procedure closing or an act dated 15 Dec is NO. Against that: no reservation reported after 11 Dec, Agence Europe, Euronews and Kyiv Independent (11-12 Dec) point to Monday, written procedures for packages 18, 19 and 21 closed within 0-1 day, and a Monday-morning A-items addendum remains possible. Adoption on 14-15 Dec about 0.9, with a modest tilt to Monday. The slip-class rate 0.046 fits poorly because the item is not listed for adoption.",
+        "p_held": 0.99,
+        "p_if_held": 0.56,
+        "rounds": [
+         {
+          "p": 0.8,
+          "at": "2026-12-12T19:10:29+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier",
+          "p_blind": 0.8
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
-        "anchor": "Slip class eu-council-adoption 0.046 (hold 0.954), marked down for written-procedure and agenda uncertainty",
-        "at": "2026-12-12T19:06:12+01:00",
+        "anchor": "Slip class eu-council-adoption, 0.046 slip (P about 0.95 for an item listed at a Council), discounted heavily because the package is not on the 11 Dec 'A' item list; no exchange or bookmaker market (Manifold 0.43 is for adoption by 31 Dec, thin, not usable)",
+        "at": "2026-12-12T21:17:32+01:00",
         "inputs": [
          "signals",
-         "reference-data"
+         "reference-data",
+         "dossier"
         ],
-        "p": 0.8,
-        "reason": "Anchor is the eu-council-adoption slip class (rate 0.046, so 0.954 hold), together with the n=8 hint that packages 14 to 21 were all formally adopted 0 to 6 days after Coreper agreement, at the FAC whenever one fell in that week (14th to 17th). Coreper agreed the 22nd package on 11 Dec and a FAC sits on Monday 14 Dec, so this matches the 15th-package pattern (Coreper 11 Dec 2024, FAC 16 Dec 2024). I mark it down from 0.95 because the item is not confirmed on the published FAC agenda, a ČTK report speaks of a written procedure that could close on 15 Dec, and Kyiv Independent gave 'Dec. 14-15' for adoption and publication; legal-linguistic finalisation of a large package adds risk. The Manifold 0.431 by-31-Dec price is thin play money and apparently not updated since the Coreper deal, so it is not used."
+        "p": 0.55,
+        "reason": "No liquid market exists, so I start from the slip-class rate (0.046 slip) for items listed at a Council. That rate does not apply cleanly: the Council's 'A' item list 16936/26 (11 Dec) leaves the 22nd package out. The Irish Presidency expects ministers to 'welcome the agreement reached, prior to the formal adoption'. ČTK (via the board record) and Kyiv Independent (9 Dec: 'Dec. 14-15') both point to a written procedure that could close on 15 Dec. And a large package agreed on Friday evening leaves little time for legal-linguistic finalisation. Against that, a supplementary 'A' item list on Monday is routine. Euronews, Agence Europe and Kyiv Independent all say formal adoption happens Monday. Recent written procedures (18th and 21st packages) closed the same day they were launched. Packages 14 to 17 were adopted at the first FAC after Coreper agreed them. No reservation has been reported since 11 Dec. Together this cuts the listed-item anchor of about 0.95 to a little better than even. We have no earlier figures in this case, so nothing carries over.",
+        "rounds": [
+         {
+          "p": 0.8,
+          "at": "2026-12-12T19:06:12+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-12T19:10:00+01:00",
+        "at_blind": "2026-12-12T21:19:22+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.2,
-        "reason_blind": "Nov 16 reporting (RFE/RL, Reuters) says the 22nd package negotiations only began mid-November, aim approval by Christmas. No evidence found of Coreper agreement; Dec 14 FAC is a plausible but only one of several possible dates (also Dec 18-19 summit period, written procedure). Slip rate 0.05 only applies if scheduled.",
-        "searches_agent_total": 6,
-        "at": "2026-12-12T19:25:00+01:00",
+        "p_blind": 0.02,
+        "reason_blind": "Own research: Meduza (12 Oct 2026), Novaya Gazeta Europe (12 Oct 2026) and a von der Leyen statement report that EU foreign ministers/Council already approved the 22nd package on 12 October 2026 (ambassadors backed it 7-8 Oct per IntelliNews). Formal adoption on 14 Dec 2026 is therefore very unlikely; a NO is near-certain unless the claim means a different package or the resolver mislabels. Slip rate for eu-council-adoption (0.046) is irrelevant since the event already happened on another date.",
+        "searches": 3,
+        "at": "2026-12-12T21:27:55+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "p": 0.72,
-        "reason": "Signals say Coreper agreed the package on 11 Dec, which raises my blind 0.2 sharply: formal adoption at Monday's FAC or by written procedure is the normal next step (eu-council-adoption slip 0.05). Residual risk is adoption on another day or a late holdout; Manifold 0.43 for by 31 Dec is stale."
+        "p": 0.68,
+        "reason": "My blind 0.02 rested on 12 Oct reports of a '22nd package' approval, but that was the ~1,600 listings; the signals file says the full package got Coreper agreement on 11 Dec, so formal adoption is pending and Monday's FAC (or a written procedure that day) is the natural slot, as with the 15th package (Coreper then FAC adoption); slip rate low (0.046) but risks are weekend written-procedure adoption, a holdout, and resolver confusion with the October act. No earlier figures in this case (case record empty), nothing taken from them.",
+        "rounds": [
+         {
+          "p": 0.72,
+          "at": "2026-12-12T19:25:00+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier",
+          "p_blind": 0.2
+         }
+        ]
        }
       ],
-      "combined": 0.7996,
+      "combined": 0.6306,
       "combination": {
        "method": "calibrated",
        "weights": {
@@ -1250,14 +1516,13 @@
        },
        "version": "2026-12-12"
       },
-      "calibrated": 0.9023,
-      "spread": 0.14,
+      "calibrated": 0.7392,
+      "spread": 0.17,
       "disagreement": null,
       "decomposition": {
-       "p_held": 0.9091,
-       "p_if_held": 0.99,
-       "p_if_not_held": 0,
-       "note": "the calibrated figure exceeds the forecasters' mean p_held; p_held raised so that the product equals the published figure"
+       "p_held": 0.8022,
+       "p_if_held": 0.9225,
+       "p_if_not_held": 0
       },
       "shadow": {
        "external": [
@@ -1302,9 +1567,97 @@
          "trace": "data/dossiers/2026-12-15/eu-22nd-sanctions-adopted-15.research.json"
         }
        ]
+      },
+      "research": {
+       "at": "2026-12-12T21:32:24+01:00",
+       "model": "claude-opus-5-5",
+       "question": "Will the Council's formal adoption of the 22nd Russia sanctions package be dated 14 Dec 2026 (FAC 'A' item addendum or written procedure ending that day) or later (written procedure ending 15 Dec or later / legal-linguistic revision pending)?",
+       "finding": "Nothing decisive found. No ST 16936/26 ADD 1 is published (data.consilium.europa.eu returned HTTP 404 at 20:31 UTC on 12 Dec). The ČTK wording (via Frekvence 1, 11 Dec 21:06; and ČT24, 11 Dec 16:53 +01:00, modified 19:36) says ministers must still confirm the deal at Monday's meeting in Brussels, and that 'afterwards' (poté / následně) the package will be formally approved by written procedure. It gives no date for when that procedure closes. It agrees with the Irish Presidency line quoted by Eunews: ministers 'welcome' the deal before formal adoption. Other outlets say formal approval happens at Monday's FAC: EUalive 12 Dec 07:36 ('still requires formal approval by EU foreign ministers at their meeting on Monday, 14 December'); Novinky 11 Dec 15:43Z; Factrail 11 Dec citing Reuters/Irish Presidency; TASR via Topky 11 Dec. These outlets may be blurring the political endorsement with the legal act. Precedent found: for the 21st package, Coreper agreed on Thu 23 Jul 2026 and the written procedure ran that same afternoon, so adoption was dated 23 Jul (European Pravda, 23 Jul; Squire Patton Boggs). That shows a written procedure can close the same day once texts are ready. No precedent of a Friday Coreper deal before a Monday FAC was confirmed within the search budget. Two things would settle it: (a) a Council press release or Official Journal (OJ L) acts dated 14 Dec, or (b) an announced written-procedure deadline. Neither existed in the sources found as of 12 Dec 21:30 CET.",
+       "sources": [
+        "https://www.frekvence1.cz/clanky/zpravy-ctk/zpravy-dne-eu-podporila-nove-sankce-proti-rusku-urady-resi-kyberutok.shtml",
+        "https://ct24.ceskatelevize.cz/clanek/svet/zastupci-statu-eu-podporili-22-balik-sankci-proti-rusku-miri-i-na-sportovce-380405",
+        "https://www.novinky.cz/clanek/valka-na-ukrajine-sankce-eu-dopadnou-i-na-sportovce-40613480",
+        "https://eualive.net/eu-ambassadors-agree-22nd-russia-sanctions-package-activating-combatant-visa-ban-and-restricting-russian-athletes/",
+        "https://factrail.ai/news/eu-22nd-russia-sanctions-ambassadors-agreement-december-2026",
+        "https://www.topky.sk/cl/11/9578729/Zelenskyj-privital-22--balik-sankcii-proti-Rusku--Nove-opatrenia-este-musia-schvalit-ministri-EU",
+        "https://data.consilium.europa.eu/doc/document/ST-16936-2026-ADD-1/en/pdf",
+        "https://www.eurointegration.com.ua/eng/news/2026/07/23/7242148/",
+        "https://www.squirepattonboggs.com/insights/publications/the-eu-adopts-its-21st-package-of-sanctions-against-russia-at-the-third-attempt/"
+       ]
+      },
+      "external_check": {
+       "at": "2026-12-12T21:33:10+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 19,
+       "facts_confirmed": 5,
+       "added": [
+        "https://data.consilium.europa.eu/doc/document/ST-16936-2026-INIT/en/pdf",
+        "https://www.eunews.it/en/2026/12/11/eu-ambassadors-give-the-go-ahead-to-the-22nd-package-of-sanctions-against-moscow/",
+        "https://agenceurope.eu/en/bulletin/article/14002/1/adoption-of-22nd-sanctions-package-against-russia-and-relations-with-israel-on-agenda-for-14-december-eu-council-meeting",
+        "https://www.euronews.com/2026/12/11/eu-sanctions-russias-banks-soldiers-and-athletes-as-bulgaria-lifts-veto",
+        "https://data.consilium.europa.eu/doc/document/CM-5233-2026-INIT/en/pdf"
+       ],
+       "reforecast": true,
+       "before": 0.7996,
+       "material": [
+        "The Council's list of non-legislative 'A' items for the 14 December 2026 Foreign Affairs Council (document 16936/26, dated 11 December 2026) has 18 items. It includes three items approved by Coreper on 11.12.2026 (hybrid rapid response team, EU-Ukraine defence industrial pact MoU, and restrictive measures on threats from organised actions or policies originating outside the EU). It does not list the 22nd Russia sanctions package.",
+        "On 11 December 2026 the Irish Presidency said it expects ministers at Monday's Foreign Affairs Council to 'welcome the agreement reached, prior to the formal adoption of the measures' (Eunews)."
+       ],
+       "already_in_dossier": 6,
+       "dropped": [
+        {
+         "fact": "Latvian MFA: the 14 December FAC is expected to approve the 22nd package.",
+         "url": "https://www.mfa.gov.lv/en/article/foreign-minister-girts-jaunzems-attend-eu-foreign-affairs-council-meeting-brussels",
+         "why": "the page was read and says 'The meeting is expected to approve the 22nd package', but it shows no publication date (undated); it restates the expectation anyway"
+        },
+        {
+         "fact": "Reuters: envoys agreed on Friday and the package needs foreign ministers' approval on Monday.",
+         "url": "https://www.reuters.com/world/eu-envoys-agree-new-russia-sanctions-banning-russian-combatants-athletes-2026-12-11/",
+         "why": "HTTP 401 and no syndicated copy found; it would only duplicate the dossier"
+        },
+        {
+         "fact": "Zelensky thanked Costa for the approval of the 22nd package in a call on 12 December.",
+         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvgvoQE3dPy1U-koDk-e4WmhfEFjAUtDzPXtwfWRnKg6Nh5TlTFiNxWH_LMb9Rxijg6hT5oHKDYvfyJeLqDzxZmvL40tn1MLnc6WYg-8fZ624YdLckUQQVD7AtDpiXxrIYOGVPDZGKPSbaoT7FeNu2J10jpRy2QZJj86X1AgKSqYQy2hQZAtQ36qtd7TX3tKv4trruKgxKFyr_3NRJ",
+         "why": "the redirect gave HTTP 403, president.gov.ua gave 403, and the pages the search turned up were older calls (Aug 2025, Oct 2026); not confirmed"
+        },
+        {
+         "fact": "Council media advisory: A items around 08:50, Russia/Ukraine at 09:00 on 14 December.",
+         "url": "https://www.consilium.europa.eu/bg/press/press-releases/2026/12/11/media-advisory-foreign-affairs-council-of-14-december-2026/",
+         "why": "HTTP 403 on both the consilium page and the Google redirect; not confirmed"
+        },
+        {
+         "fact": "Council forward look of 11 December: 14 December exchange of views on Russia's war against Ukraine.",
+         "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/forward-look-2026/",
+         "why": "HTTP 403; not confirmed (the agenda item itself is confirmed by CM 5233/26)"
+        },
+        {
+         "fact": "Council meeting page: FAC 14 December chaired by Kallas, with Russia/Ukraine on the agenda.",
+         "url": "https://www.consilium.europa.eu/en/meetings/fac/2026/12/14/",
+         "why": "HTTP 403, as the dossier already notes"
+        },
+        {
+         "fact": "European Pravda: foreign ministers expected to adopt the package on Monday 14 December.",
+         "url": "https://www.eurointegration.com.ua/eng/news/2026/12/11/7251954/",
+         "why": "the English text read does not mention Monday; only the Ukrainian headline says 'затвердження буде 14 грудня', which adds nothing to the dossier; the Coreper agreement and Irish spokesperson part are already in the dossier"
+        },
+        {
+         "fact": "12th package adopted 18 Dec 2023 and 15th on 16 Dec 2024 (reasoning).",
+         "url": "https://www.consilium.europa.eu/en/press/press-releases/2023/12/18/russia-s-war-of-aggression-against-ukraine-eu-adopts-12th-package-of-economic-and-individual-sanctions/",
+         "why": "background precedent; the 15th is already in the dossier and consilium refuses scripted reading"
+        }
+       ],
+       "checked_by": "claude-opus-5-5",
+       "published_before": 0.9,
+       "after": 0.6306,
+       "published_after": 0.74,
+       "spread_note": "final spread above 15 points; a research agent looked for the settling fact (forecast.research) and found nothing decisive, so the spread stands and the evidence is mixed."
       }
      },
-     "probability": 0.9
+     "probability": 0.74
     }
    ],
    "rank": 3
@@ -1652,110 +2005,152 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-12T19:11:04+01:00",
+        "at_blind": "2026-12-12T21:17:33+01:00",
         "inputs_blind": [
-         "dossier",
-         "reference-data"
+         "data/dossiers/2026-12-15/cz-kratom-ban-approved-15.md (incl. Case record and 'Added after the vendors' search')",
+         "node scripts/refdata/slip.mjs cz-government-item (rate 0.196, own 3/13, prior 0.12 n=6 estimate)",
+         "pipeline/reference-data/schedule-slip.json",
+         "pipeline/reference-classes.json (no separate cz-government approval class beyond the slip class)"
         ],
-        "p_blind": 0.82,
-        "reason_blind": "Class cz-government-item gives ~0.80 approved on the day (slip 0.196, n=13). Adjust modestly upward (~+0.2 log-odds): the prime minister personally drives it ('totální válka', 'smrtelný úder' in December), no Parliament needed, the responsible Motoristé minister backs it, and three sources (ČTK, Echo24, sellers' site linking ODok) place it on Monday's agenda. Against: fast comment procedure with RIA exemption request, open budget-revenue question, one Motoristé MP lobbying Babiš, and a small risk the adopted text covers only the extract. p_held 0.85, p_if_held 0.97 -> 0.82.",
+        "p_blind": 0.85,
+        "reason_blind": "Base class cz-government-item (published cabinet agenda item approved that day): slip 0.196 on own 3/13 blended with prior, so ~0.80 approval, logit 1.39. Adjustments: +0.4 the item is a personal PM priority (Babis 30 Nov press conf 'priorita', 6 Dec 'totalni valka', wants it done in December), needs only a government regulation, and the Government Office notice of 11 Dec names the amendment to the regulation on the list of included psychoactive substances for the 14 Dec meeting; +0.2 Finance Ministry said on 8 Dec it would respect the move, the Motoriste minister Stastny backs it (9 Dec), only dissent is MP Gregor who himself says it is likely decided; -0.3 procedural risk: comment-procedure and RIA exemption requested, fast track since ~3 Dec, VeKLEP record shows a 'version for the 9 Dec meeting' (possible earlier slip), Pikora (Motoriste) 'nothing decided', ODok programme unread by us. Content risk small: VeKLEP OVA 972/26 says kratom and its extract both move to included psychoactive substances. Net logit ~1.69 -> ~0.84-0.85 including ~2% content/adoption-form risk.",
         "base_rate": {
-         "class": "cz-government-item",
-         "rate": 0.804,
+         "class": "cz-government-item (published cabinet agenda item approved that day)",
+         "rate": 0.8,
          "n": 13,
-         "source": "node scripts/refdata/slip.mjs cz-government-item (slip 0.196, own 3/13, prior 0.12)"
+         "source": "node scripts/refdata/slip.mjs cz-government-item; pipeline/reference-data/schedule-slip.json (slip 0.196, own 3/13, prior 0.12 n=6 estimate)"
         },
-        "at": "2026-12-12T19:13:30+01:00",
+        "at": "2026-12-12T21:25:49+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.82,
-        "reason": "Class cz-government-item gives ~0.80 approved on the day (slip 0.196, n=13). Adjust modestly upward (~+0.2 log-odds): the prime minister personally drives it ('totální válka', 'smrtelný úder' in December), no Parliament needed, the responsible Motoristé minister backs it, and three sources (ČTK, Echo24, sellers' site linking ODok) place it on Monday's agenda. Against: fast comment procedure with RIA exemption request, open budget-revenue question, one Motoristé MP lobbying Babiš, and a small risk the adopted text covers only the extract. p_held 0.85, p_if_held 0.97 -> 0.82. Signals: no market; only qualitative views (Gregor 'most likely decided', Philipp 'if it passes comment, the government will approve'), consistent with the modest upward tilt already applied; unchanged.",
-        "p_held": 0.85,
-        "p_if_held": 0.97
+        "p": 0.85,
+        "reason": "Blind 0.85 kept: base class cz-government-item ~0.80 approval (slip 0.196, own 3/13) adjusted up for PM priority, item named in the 11 Dec Government Office notice, Finance Ministry acquiescence and only one dissenting Motoriste MP, down for fast-track/RIA-exemption procedural risk; signals add no market or published estimate (no Czech kratom market found), only qualitative 'likely decided' remarks from Gregor and Philipp already in the dossier; there are no earlier figures of ours in this case, so nothing to anchor or reconcile.",
+        "p_held": 0.87,
+        "p_if_held": 0.98,
+        "rounds": [
+         {
+          "p": 0.82,
+          "at": "2026-12-12T19:13:30+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier",
+          "p_blind": 0.82
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-12T19:12:30+01:00",
+        "at_blind": "2026-12-12T21:17:45+01:00",
         "inputs_blind": [
          "own-research"
         ],
-        "p_blind": 0.68,
-        "reason_blind": "ČTK (12 Dec) reports that the Health Ministry's regulation moving kratom to the psychoactive list, with sale ending from July 2027, is on Monday's government agenda. The government itself chose this route over the softer lex kratom it approved in September, which suggests political backing. Minister Vojtěch said on Thursday 'nothing is decided, the government must decide on Monday', and opposition and sellers are pushing back. SPD's separate friction with Vojtěch over alcohol rules hints at coalition tension. A controversial item with no deadline is more likely to be postponed or changed (e.g. only extract banned), so I am below the security-pay item.",
-        "searches_agent_total": 6,
-        "at": "2026-12-12T19:13:50+01:00",
+        "p_blind": 0.76,
+        "reason_blind": "ČTK (ceskenoviny.cz, 12 Dec 2026 07:35) and Zdravotnický deník (12 Dec) report the Health Ministry's material moving kratom to psychoactive substances with sale ending 1 July 2027 is on the agenda for Monday's government meeting; Vojtěch (10 Dec): 'nothing is decided, the government decides Monday'. PM Babiš declared 'total war' on kratom and said it would get a 'death blow this December' (video ~6 Dec), so the item has top-level backing in a coalition-majority cabinet. Legislative Council waiver of inter-ministerial consultation was sought, signalling a fast track. Risks: cz-government-item slip rate ~0.20 (refdata), possible procedural snags (EU TRIS notification/standstill, legislative council remarks, coalition partner reservations — SPD publicly opposed Vojtěch's separate alcohol-hours idea, not seen opposing the kratom ban), or a softened outcome (extract only). PM priority pushes below the base slip rate.",
+        "searches": 5,
+        "at": "2026-12-12T21:26:05+01:00",
         "inputs": [
          "own-research",
          "dossier",
          "signals"
         ],
-        "p": 0.78,
-        "reason": "ČTK, Echo24 and the sellers' site all place the regulation on Monday's agenda. From the dossier I take the decisive point: Babiš personally drives it ('total war on kratom', a 'death blow' in December), and the Motoristé minister Šťastný backs it. The only coalition dissent found is one Motoristé MP, who himself calls it 'most probably decided', and no Parliament vote is needed. Against: the slip class is 0.196, the RIA exemption and a rushed comment procedure could cause a Legislative Council hitch, and the adopted text could narrow to extract only. That moves me up from my blind 0.68. The signals show no market."
+        "p": 0.83,
+        "reason": "Raised from blind 0.76: the Government Office's own notice of 11 Dec names the amendment of the regulation on the list of included psychoactive substances for the 14 Dec meeting, and the VeKLEP record OVA 972/26 confirms the text moves kratom and its extract off the psychomodulating list. Babiš has called it a December priority (30 Nov press conference, 6 Dec video), Finance said on 8 Dec it would respect the move, and the Motoristé prevention minister Šťastný backs it; the only coalition dissent found is MP Gregor and Pikora's 'nothing decided', and Parliament has no role. Remaining risk: the cz-government-item slip rate of about 0.20, a fast-tracked text with a requested RIA and comment waiver that might hit a Legislative Council hitch, the VeKLEP version dated for a 9 Dec meeting (a possible earlier slip), and a small chance of a softened text. 'Our earlier figures in this case': none exist, so no anchor. No market found.",
+        "rounds": [
+         {
+          "p": 0.78,
+          "at": "2026-12-12T19:13:50+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier",
+          "p_blind": 0.68
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-12T19:12:00+01:00",
+        "at_blind": "2026-12-12T21:19:21+01:00",
         "inputs_blind": [
-         "dossier",
-         "reference-data"
+         "data/dossiers/2026-12-15/cz-kratom-ban-approved-15.md (full, incl. Case record and section added evening 2026-12-12)",
+         "node scripts/refdata/slip.mjs cz-government-item (prior 0.12, own 3/13, rate 0.196)"
         ],
-        "p_blind": 0.7,
-        "reason_blind": "Class rate about 0.80 approved on the day (slip 0.196, own 3/13). Strongest case for NO: the draft surfaced only on 3 Dec with a requested RIA exemption and a compressed comment procedure, so a Legislative Council or drafting hitch is plausible; a change to a list of regulated substances is the kind of technical rule that normally needs EU notification with a standstill, which could turn Monday into a decision in principle rather than adoption of the regulation; Finance loses about CZK 300m of expected revenue; a Motoriste MP is lobbying Babis; Vojtech himself says nothing is decided; and with effect only from July 2027 a week's delay costs nothing. Against: Babis has personally promised a blow in December, the responsible Motoriste minister backs it, no party or minister opposes, CTK and the sellers' site both say it is on Monday's programme. Taken up on the day 0.80; adopted in the form the criterion needs (kratom itself moved, a regulation actually adopted, not interrupted) 0.88: 0.70.",
+        "p_blind": 0.87,
+        "reason_blind": "Case for NO: class slip rate 0.196 (3 of 13 own); the draft surfaced only 3 Dec, with requested exemptions from RIA and from the comment procedure, so a Legislative Council objection or drafting hitch is plausible; a sales ban on a product is a technical regulation that may need EU (TRIS) notification, which could prompt 'interrupt and return' rather than adoption; Motoriste voices (MP Gregor, budget-committee chair Pikora 8 Dec 'nothing is decided') and Gregor's meeting with Babis could yield a request to postpone; Vojtech 10 Dec 'Nic neni rozhodnuto'; lost excise/VAT revenue (~CZK 300m) in the 2027 budget; our own reading of the ODok programme is missing and an addendum exists unread; a compromise text (extract only, stricter conditions) would also be NO. Against that: the Government Office notice of 11 Dec names the amendment to the regulation on included psychoactive substances among items for 14 Dec; VeKLEP record OVA 972/26 has a 'version for the government meeting' dated 9 Dec that moves kratom and its extract; CTK 12 Dec says the government takes it Monday; Babis personally drives it ('totalni valka', ban 'jeste v prosinci', 30 Nov and 6 Dec); Finance Ministry said 8 Dec it will respect the move; Motoriste minister Stastny backs it 9 Dec; no minister or coalition party opposes; no Parliament needed; effective date 1 July 2027 leaves room for notification after approval. A PM-owned item with no ministerial dissent slips well below the class rate; residual risk is mainly procedural (interruption for legislative/EU-notification reasons) or a last-minute coalition deal.",
         "base_rate": {
          "class": "cz-government-item",
-         "rate": 0.804,
+         "rate": 0.8,
          "n": 13,
-         "source": "node scripts/refdata/slip.mjs cz-government-item"
+         "source": "node scripts/refdata/slip.mjs cz-government-item: slip 0.196 (prior 0.12, own 3/13), pipeline/reference-data/schedule-slip.json"
         },
-        "at": "2026-12-12T19:14:23+01:00",
+        "at": "2026-12-12T21:26:24+01:00",
         "inputs": [
          "dossier",
          "reference-data",
          "signals"
         ],
-        "p": 0.7,
-        "reason": "Class rate about 0.80 approved on the day (slip 0.196, own 3/13). Strongest case for NO: the draft surfaced only on 3 Dec with a requested RIA exemption and a compressed comment procedure, so a Legislative Council or drafting hitch is plausible; a change to a list of regulated substances is the kind of technical rule that normally needs EU notification with a standstill, which could turn Monday into a decision in principle rather than adoption of the regulation; Finance loses about CZK 300m of expected revenue; a Motoriste MP is lobbying Babis; Vojtech himself says nothing is decided; and with effect only from July 2027 a week's delay costs nothing. Against: Babis has personally promised a blow in December, the responsible Motoriste minister backs it, no party or minister opposes, CTK and the sellers' site both say it is on Monday's programme. Taken up on the day 0.80; adopted in the form the criterion needs (kratom itself moved, a regulation actually adopted, not interrupted) 0.88: 0.70. From the signals: no market or earlier figure; the two qualitative views (Gregor 'most likely decided', Philipp 'if it passes the comment procedure the government approves it') were already in the dossier, so the figure stays.",
-        "p_held": 0.8,
-        "p_if_held": 0.88
+        "p": 0.87,
+        "reason": "Unchanged from blind. Signals add no market, bookmaker line or published estimate on the Czech regulation (only unrelated US kratom questions); the two qualitative views, coalition dissenter Gregor (9 Dec, 'most probably decided') and opposition MP Philipp (3 Dec, the government will approve it once through the comment procedure), agree with my reading; 'Our earlier figures in this case' is empty (no earlier claim), so I take nothing from it and have no anchor or own track record on this case. Case for NO stays: class slip 0.196 (3/13 own); draft surfaced 3 Dec with exemptions sought from RIA and the comment procedure, so a Legislative Council or EU-notification hitch could interrupt the item; Motoriste voices (Gregor, Pikora 8 Dec 'nothing is decided') might ask for delay; ~CZK 300m of budgeted revenue; ODok programme and its addendum unread by us; an extract-only or conditions-only compromise would be NO. Outweighed by: Government Office notice of 11 Dec naming the amendment to the regulation on included psychoactive substances for 14 Dec; VeKLEP OVA 972/26 version for the government meeting (9 Dec) moving kratom and its extract; CTK 12 Dec; Babis's personal commitment to act in December (30 Nov, 6 Dec); Finance Ministry's 8 Dec statement that it will respect the move; minister Stastny's support (9 Dec); no minister or coalition party opposed; no Parliament vote needed.",
+        "p_held": 0.92,
+        "p_if_held": 0.95,
+        "rounds": [
+         {
+          "p": 0.7,
+          "at": "2026-12-12T19:14:23+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier",
+          "p_blind": 0.7
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
-        "anchor": "cz-government-item slip rate 0.196 (n=13) -> 0.80",
-        "at": "2026-12-12T19:12:14+01:00",
+        "anchor": "Slip class cz-government-item: slip rate 0.196 (own 3/13, prior 0.12), so approval on the day about 0.80; no market or bookmaker line exists (signals file: only US kratom questions)",
+        "at": "2026-12-12T21:17:23+01:00",
         "inputs": [
          "signals",
-         "reference-data"
+         "reference-data",
+         "dossier"
         ],
-        "p": 0.7,
-        "reason": "Anchor is the cz-government-item model, about 0.80 approved on the day (slip 0.196, n=13). The PM drives the item personally and it needs no Parliament, and coalition voices quoted in the signals expect approval. I move down because the comment procedure was very fast (draft surfaced 3 Dec) with an RIA exemption request and an open budget question with Finance, which raise the odds of a Legislative Council or drafting hitch or a shift to a later meeting; a Motoristé request to postpone is possible; and the criterion fails if only extract or sale conditions change. No market exists."
+        "p": 0.85,
+        "reason": "No liquid market, bookmaker or platform covers the Czech regulation, so I anchor on the cz-government-item slip rate (about 0.80 approval on the day). I move up to 0.85 because of what was confirmed this evening. The Government Office's own 11 Dec notice names the amendment of the regulation on included psychoactive substances for the 14 Dec meeting. The VeKLEP record of OVA 972/26 states that kratom and its extract move off the psychomodulating list, which is what the criterion needs. Babiš is driving it personally ('totální válka', a December deadline). The Finance Ministry says it will respect the move, the Motoristé minister Šťastný backs it, and no Parliament vote is needed. I hold back from going higher because the comment procedure was cut short and an RIA exemption was requested, so a Legislative Council or drafting hitch is possible. There is some Motoristé unease (Gregor, Pikora's 'nic není rozhodnuté'), the Dodatek č. 1 was unread, and the ODok programme itself could not be read. Our earlier figures in this case: none exist, so I have nothing earlier to stay consistent with.",
+        "rounds": [
+         {
+          "p": 0.7,
+          "at": "2026-12-12T19:12:14+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-12T19:15:00+01:00",
+        "at_blind": "2026-12-12T21:19:15+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.68,
-        "reason_blind": "Per expats.cz (3-7 Dec), the Health Ministry proposed moving kratom to the list of included substances. It was in consultation, with opposition warnings about illegal markets, and was apparently placed on the 14 Dec agenda. Slip class rate 0.196. If held, approval is likely but there is a risk of amended content (for example, extract only) or coalition disagreement, so p_if_held is about 0.85.",
-        "searches_agent_total": 3,
-        "at": "2026-12-12T19:30:00+01:00",
+        "p_blind": 0.76,
+        "reason_blind": "ČTK/ceskenoviny 12 Dec 2026: MZd material on the government's agenda for Monday 14 Dec moves kratom to psychoactive substances, sale ban from July 2027; government itself decided in autumn to withdraw kratom from the controlled-sale list, so the item is government-backed. Vojtech: 'nothing decided until government votes'; opposition and sellers object. Slip rate for cz-government-item 0.196 (own 3/13, prior 0.12), plus small risk of amendment keeping kratom on psychomodulating list. ~0.76.",
+        "searches": 1,
+        "at": "2026-12-12T21:26:36+01:00",
         "inputs": [
          "own-research",
          "reference-data",
          "signals"
         ],
-        "p": 0.72,
-        "reason": "There are no markets. Two qualitative statements point to approval: MP Gregor (9 Dec) says it is 'most likely decided', and KDU-ČSL MP Philipp (3 Dec) says the government will approve it if it passes consultation. That raises p_if_held a little. Residual risks are slip (0.196) and a change in content."
+        "p": 0.8,
+        "reason": "No earlier figures exist in this case; signals show no markets but coalition MPs (Motoristé, 9 Dec) call it essentially decided and the government itself chose the ban route, so I nudge up slightly from 0.76 against a ~0.2 slip rate.",
+        "rounds": [
+         {
+          "p": 0.72,
+          "at": "2026-12-12T19:30:00+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier",
+          "p_blind": 0.68
+         }
+        ]
        }
       ],
-      "combined": 0.7473,
+      "combined": 0.8414,
       "combination": {
        "method": "calibrated",
        "weights": {
@@ -1771,14 +2166,14 @@
        },
        "version": "2026-12-12"
       },
-      "calibrated": 0.8589,
-      "spread": 0.12,
+      "calibrated": 0.9321,
+      "spread": 0.07,
       "disagreement": null,
       "decomposition": {
-       "p_held": 0.8687,
+       "p_held": 0.9394,
        "p_if_held": 0.99,
        "p_if_not_held": 0,
-       "note": "the calibrated figure exceeds the forecasters' mean p_held; p_held raised so that the product equals the published figure"
+       "note": "the published figure exceeds the forecasters’ mean p_held × 0.99; p_held raised so that the product equals the published figure"
       },
       "shadow": {
        "external": [
@@ -1823,9 +2218,66 @@
          "trace": "data/dossiers/2026-12-15/cz-kratom-ban-approved-15.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-12T21:33:10+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 14,
+       "facts_confirmed": 6,
+       "added": [
+        "https://vlada.gov.cz/cz/media-centrum/ocekavane-udalosti/13--prosince-2026-schuze-vlady-cr-230610/",
+        "https://www.hlidacstatu.cz/data/Detail/veklep/ALBSE2KHV5RT?qs=",
+        "https://www.echo24.cz/a/HRarV/zpravy-domov-kratom-vojtech-schillerova-rozpocet-dane-vlada-snemovna-regulace-zakaz-prodej-zdravotnictvi-finance-psychomodulace",
+        "https://vlada.gov.cz/cz/media-centrum/tiskove-konference/tiskova-konference-po-jednani-vlady--30--listopadu-2026-230370/",
+        "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-lex-kratom-by-mohl-omezit-i-prodej-alkoholu-zmeny-bude-navrhovat-vojtech-322512",
+        "https://www.zdravotnickydenik.cz/2026/12/konec-prodejen-a-e-shopu-s-kratomem-navrzen-pevny-termin/"
+       ],
+       "reforecast": true,
+       "before": 0.7473,
+       "material": [
+        "On 11 Dec 2026 the Government Office published its notice for the 14 Dec 2026 cabinet meeting (starting 07:00), naming among the items an amendment to the government regulation on the list of included psychoactive substances, followed by the post-meeting press conference and the first-year evaluation press conference.",
+        "The legislative library record (VeKLEP, mirrored by Hlídač státu) of material OVA 972/26 (MZDR 34201/2026), filed in its version for the government meeting on 9 Dec 2026, states that kratom and its extract are moved from the psychomodulating list to the included psychoactive substances list.",
+        "On 8 Dec 2026 the Finance Ministry spokesman told Echo24 the ministry would respect a Health Ministry proposal to move kratom to the included psychoactive substances, while the Motoristé chair of the Chamber budget committee, Vladimír Pikora, said he had not been consulted and that nothing was decided."
+       ],
+       "already_in_dossier": 6,
+       "dropped": [
+        {
+         "fact": "The official agenda supplement lists regulation 972/26 as item 22 for debate at the 14 Dec meeting.",
+         "url": "https://odok.gov.cz/portal/services/download/attachment/6dd1c1eb-9dac-4eed-a8ea-8e0045026506/",
+         "why": "ODok blocked scripted reading; item number and debate status not confirmed on any page read"
+        },
+        {
+         "fact": "ODok material page status 'placed on the government agenda' for 14 Dec (xAI).",
+         "url": "https://odok.gov.cz/portal/veklep/material/ALBSE2KHV5RT/",
+         "why": "ODok blocked; content confirmed only via the Hlídač státu mirror (see confirmed), which does not show the agenda status wording"
+        },
+        {
+         "fact": "Government meeting notice carried by Kurzy.cz.",
+         "url": "https://zpravy.kurzy.cz/885482-13-prosince-2026-schuze-vlady-cr/",
+         "why": "HTTP 403; superseded by the original vlada.gov.cz notice (confirmed)"
+        },
+        {
+         "fact": "Google: 12 Dec report on the material (vertex redirect AUZIYQHY...).",
+         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHY4kSTRbyiWog-nrsUFF38orkrRZvKeDlCpTa-wZ5AwO7JNuEcj-6oA-3JhGHHpNO7AAFS1PknOO_RRrIDelPW8pPPwacKA32VACyf5NrvGy9UtCnRvHGbBn5hRvehDPbcDg0LL0qtNmff6Np6Rnn-b_8wb6tP7jrN7qKzTej_XTces2w1El6lK2JD3gpjesKnjzO6N-2bag==",
+         "why": "already in dossier (ČTK 12 Dec); not re-read"
+        },
+        {
+         "fact": "March 2026 HHC reclassification by regulation as precedent (OpenAI reasoning).",
+         "url": "https://vlada.gov.cz/cz/ppov/zavislosti/aktuality/informace-k-zarazeni-latky-hhc-na-seznam-psychotropnich-latek-226103",
+         "why": "background only, not read; immaterial to whether Monday's item passes"
+        }
+       ],
+       "checked_by": "claude-opus-5-5",
+       "published_before": 0.86,
+       "after": 0.8414,
+       "published_after": 0.93
       }
      },
-     "probability": 0.86
+     "probability": 0.93
     },
     {
      "kind": "binary",
@@ -2117,110 +2569,184 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-12T19:05:05+01:00",
+        "at_blind": "2026-12-12T21:17:34+01:00",
         "inputs_blind": [
-         "dossier",
-         "reference-data"
+         "data/dossiers/2026-12-15/eu-iaa-committee-vote-15.md (incl. Case record and 'Added after the vendors' search')",
+         "node scripts/refdata/slip.mjs ep-plenary-vote (prior 0.04, own 1/4, rate 0.100)",
+         "pipeline/reference-data/ listing (no EP committee-vote class)"
         ],
-        "p_blind": 0.41,
-        "reason_blind": "Held: class ep-plenary-vote gives 0.10 (prior 0.04, own 1/4). The vote was moved once already (1 Dec to 14 Dec), but the compromise is closed and the vote is on the EP agenda of 11 Dec, so p_held is about 0.90. There is no class of ten for EP committee margins, so I stay inside 0.15-0.85 on the merits. The four compromise groups hold about 62.6% of seats, below two thirds. YES therefore needs ECR or the Left to abstain or partly vote yes, without notable EPP free-trade defections. ECR (with FdI) splitting or abstaining on an industrial-policy file is plausible, but no group outside the coalition has stated a position, and MLex reported centre-right calls for rejection in October. I put p_if_held at about 0.45, so 0.90 x 0.45 = 0.41.",
+        "p_blind": 0.46,
+        "reason_blind": "No wider class (>=10) of EP committee final votes with margins exists in reference data or dossier, so start at 0.50 and stay within 0.15-0.85. Small class: 9th-term industrial committee votes NZIA ITRE 25 Oct 2023 43-12 (78%) and CRMA ITRE 7 Sep 2023 53-1 (98%), n=2, both >=2/3: +0.4 log-odds, discounted for a more right-leaning 10th term. Arithmetic: EPP+S&D+Renew+Greens compromise (deal 7-8 Dec) holds ~62.6% of seats, ~116 of a ~185-seat joint committee, i.e. below 2/3 on its own; YES needs non-coalition abstentions/yes votes. Against: Warborn (EPP INTA coordinator) told Borderlex on 10 Dec 'As it stands, I cannot support the proposal'; Ehler/Niebler/Warborn tabled rejection 7 Oct, so several EPP defections likely (each ~0.5-0.6 pt and adds to 'against'); Borderlex 11 Dec says far right could vote against; ECR Week Ahead 11 Dec conditional, no voting line; ESN for rejection. For: The Left backed rapporteurs in Oct (could vote yes/abstain), PfE and ECR did not call for rejection in Oct, both wanted stricter preference (RN pro-'Made in EU', could abstain). Scenarios: ~8 EPP no + ECR/PfE/ESN no + Left abstain -> ~63% (NO); ECR abstains or Left votes yes -> 66-72% (YES). Net about a coin flip, slightly below: -0.3 log-odds for the EPP rebel signal => p_if_held ~0.52. Held: slip class 0.10; already postponed once (1 Dec -> 14 Dec) but compromise closed, EP agenda of 11 Dec and ECR Week Ahead confirm the 19:15 slot, mandate tied to plenary week => p_held 0.89. 0.89*0.52 = 0.46.",
         "base_rate": {
-         "class": "ep-plenary-vote (schedule slip; no margin class exists)",
-         "rate": 0.1,
-         "n": 4,
-         "source": "node scripts/refdata/slip.mjs ep-plenary-vote (prior 0.04, own 1/4, estimate)"
+         "class": "No wider class available; small class = EP 9th-term ITRE final votes on industrial-policy acts (NZIA, CRMA) reaching >=2/3 of for+against",
+         "rate": 1,
+         "n": 2,
+         "source": "dossier 'Added by the research step' (Agence Europe 2023-10-25; EP press release 2023-09-07); used only as a capped adjustment from 0.50"
         },
-        "at": "2026-12-12T19:08:16+01:00",
+        "at": "2026-12-12T21:30:08+01:00",
         "inputs": [
          "dossier",
          "reference-data",
-         "signals"
+         "signals",
+         "union-of-facts"
         ],
-        "p": 0.41,
-        "reason": "From the signals I take only Grudler's 'confident', which is about adoption rather than a two-thirds margin; the market search was incomplete. Held: slip class ep-plenary-vote gives 0.10, and the compromise is closed and on the EP agenda, so p_held 0.90. The four compromise groups hold about 62.6% of a ~185-seat joint committee, below two thirds. YES needs ECR or the Left to abstain or split, with few EPP defections, and no group outside the coalition has stated a position. p_if_held 0.45, so 0.90 x 0.45 = 0.41.",
-        "p_held": 0.9,
-        "p_if_held": 0.45
+        "p": 0.46,
+        "reason": "The union adds no fact I had not already weighed (Coreper's 9 Dec failure bears on the Council, not the committee vote), so I keep my figure. No wider class: start 0.50; NZIA 43-12 and CRMA 53-1 (n=2, 9th term) +0.4 log-odds, discounted for a more right-leaning 10th term; the coalition's ~62.6% is below 2/3 on its own, so YES needs ECR or Left abstentions, while Warborn's 10 Dec 'cannot support', the Oct rejection bid by Ehler/Niebler/Warborn and Borderlex's 11 Dec far-right warning point to EPP defections and more no votes (-0.3). p_if_held 0.52. p_held 0.89: slip class 0.10 and one earlier postponement, against a closed compromise and the slot confirmed on 9 and 11 Dec.",
+        "p_held": 0.89,
+        "p_if_held": 0.52,
+        "rounds": [
+         {
+          "p": 0.41,
+          "at": "2026-12-12T19:08:16+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier",
+          "p_blind": 0.41
+         },
+         {
+          "p": 0.46,
+          "at": "2026-12-12T21:23:45+01:00",
+          "reason": "evening check, after the vendors’ facts were added, before the union of facts (Signals add nothing new: no market or platform question found (search incomplete, no odds quoted), no published estimates, Grudler's 'confident' is a rapporteur's statement already in the dossier; from 'Our earlier figures in this case' I take nothing, as there is no earlier claim. Blind reasoning s)"
+         }
+        ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-12T19:07:11+01:00",
+        "at_blind": "2026-12-12T21:18:12+01:00",
         "inputs_blind": [
          "own-research"
         ],
         "p_blind": 0.5,
-        "reason_blind": "On about 8-9 Dec the EPP, S&D, Renew and Greens rapporteurs closed a compromise after 12 hours of talks, with the stated aim of adopting it in committee 'next Monday' (Democrata, 9 Dec); MLex earlier described the file as divisive (5,000+ amendments). Those four groups hold about 63% of seats; PfE, ESN and the Left (~22%) likely vote against. The two-thirds test (abstentions excluded) then depends on ECR: if it abstains or splits, about 70%+ is reachable; if it largely votes against, plus defections from liberal/free-trade members of the coalition, it falls to ~64%. The vote itself looks very likely to happen (small slip risk). Net ~0.5.",
-        "searches_agent_total": 10,
-        "at": "2026-12-12T19:09:35+01:00",
+        "reason_blind": "Holding the vote: the committee vote slipped from 1 Dec to 14 Dec. On 1 Dec (Biznis.rs, citing EP officials) the 14 Dec date looked 'nearly impossible' after the EPP split (on 7 Oct EPP coordinators Ehler and Warborn, with Niebler, tabled an amendment to reject the whole file). Then rapporteurs and shadows of EPP, S&D, Renew and Greens/EFA reached a deal overnight on 7-8 Dec (Agence Europe 8 Dec, Journal de l'Automobile 9 Dec). On 11 Dec Agence Europe confirmed the joint meeting on the evening of 14 Dec, where MEPs vote directly on the mandate. Rapporteur Grudler said on 9 Dec he was 'confident' and hoped no one would withdraw support. The slip class gives about 10% postponement, but with a signed deal I put P(held) at about 0.92. Margin: the four deal groups hold about 63% of EP seats, which is below 2/3 on their own. Reaching 2/3 of for+against needs ECR, Left or PfE to support or abstain, and EPP free-trade defections (German and Swedish MEPs) kept low. Committee votes on comparable industrial files (NZIA, CRMA, Chips) were lopsided because abstentions are excluded. Against that, this file is unusually polarised (trade versus European preference, plus Paris and ILO criteria that ECR and PfE may reject). ESN and probably most of PfE will vote no. I put P(>=2/3 | held) at about 0.55, so P(YES) is about 0.5.",
+        "searches": 6,
+        "at": "2026-12-12T21:30:19+01:00",
         "inputs": [
          "own-research",
          "dossier",
-         "signals"
+         "signals",
+         "union-of-facts"
         ],
-        "p": 0.45,
-        "reason": "The vote is confirmed on the EP agenda for 19:15 Monday, and the EPP–S&D–Renew–Greens compromise (~62.6% of seats, ~116 of a 185-seat joint committee) was closed on 8 Dec. Holding the vote is likely, though it already slipped once, from 1 Dec. The dossier's arithmetic shows two thirds is reached only if ECR (or The Left) largely abstains. If nearly all non-coalition members vote no, the share falls to ~63–65%, and each coalition defector costs ~0.5 points. Against YES: MLex reported center-right lawmakers seeking rejection of the act, the EPP is split (Spanish/German members, Dutch EPP sceptical of European preference), and no ECR position is known. For YES: rapporteur Grudler is 'confident', and ECR often abstains on industrial files. ~0.45."
+        "p": 0.55,
+        "reason": "The union adds no fact I did not already weigh, so I keep 0.55. P(held) is about 0.93: the deal is closed and the vote is on the EP and ECR agendas; the residual risk is the earlier 1 Dec to 14 Dec slip. With the coalition at about 116 of 185, two thirds holds if ECR or The Left abstains or splits, or if The Left votes yes. It fails if ECR, PfE, ESN and The Left all vote no, or if Warborn and Ehler's EPP wing defects in numbers; Warborn's 10 Dec no is the main downside signal. ECR's 11 Dec stance stays conditional with no voting line, and lopsided precedents (NZIA, CRMA) argue the other way. That puts P(>=2/3 | held) at about 0.6.",
+        "rounds": [
+         {
+          "p": 0.45,
+          "at": "2026-12-12T19:09:35+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier",
+          "p_blind": 0.5
+         },
+         {
+          "p": 0.55,
+          "at": "2026-12-12T21:24:06+01:00",
+          "reason": "evening check, after the vendors’ facts were added, before the union of facts (Our earlier figures in this case: none exist, so I have no prior figure to anchor to or stay consistent with. P(held) is about 0.93. The four-group deal is closed. The EP agenda of 11 Dec and ECR's Week Ahead both list the 19:15 vote, and the mandate's plenary challenge window ties the slot down; th)"
+         }
+        ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-12T19:05:32+01:00",
+        "at_blind": "2026-12-12T21:19:27+01:00",
         "inputs_blind": [
-         "dossier",
-         "reference-data"
+         "data/dossiers/2026-12-15/eu-iaa-committee-vote-15.md (full, incl. Case record and the section added after the vendors' search)",
+         "node scripts/refdata/slip.mjs ep-plenary-vote (rate 0.100, prior 0.04, own 1/4)",
+         "pipeline/reference-classes.json (ep-committee-adopts-report-final-vote own record 2/0; no base rate)"
         ],
-        "p_blind": 0.5,
-        "reason_blind": "The four compromise groups hold about 116 of 185 seats (62.6%), below two thirds on their own, so YES needs part of the rest to abstain or vote in favour and the coalition to hold. Case for NO: the vote already slipped once (1 Dec to 14 Dec) and the slip class is 0.10; the EPP has a reported free-trade wing (Dutch, Nordic, some German members, 'centre-right lawmakers seek rejection' in October), and each defector costs about 0.6 points; if ECR, PfE, ESN and The Left all vote no the share is about 65% even with a fully loyal coalition. Case for YES: European preference appeals to parts of ECR (Fratelli d'Italia) and PfE (the French delegation) and to The Left, so a united no from all outsiders is unlikely, and abstentions do not count; the rapporteur says he is confident. I put P(held and adopted) at 0.90 and P(two thirds given held) at 0.56, giving 0.50.",
+        "p_blind": 0.62,
+        "reason_blind": "Case for NO. (1) Postponement: slip class 0.10; the vote already slipped once (1 Dec -> 14 Dec); only a 15-minute slot for a file with 5,000+ amendments; EPP coordinators in ITRE (Ehler) and INTA (Warborn) tabled a rejection amendment on 7 Oct and Warborn said on 10 Dec 'As it stands, I cannot support the proposal', so an EPP request to delay is conceivable. Against that: compromise closed 8 Dec by four groups, EP agenda of 11 Dec and ECR week-ahead of 11 Dec both list the vote, mandate announcement is tied to this plenary week; I put p_held at 0.92. (2) Margin: the four signatory groups hold only ~62.6% of seats (~116 of 185), below two thirds on their own, so the claim needs abstention or support from outside AND limited EPP leakage. The EPP rebel wing (Ehler, Niebler, Warborn, Doherty, Maydell; Dutch/Nordic free-traders) could cost 5-10 votes, each ~0.55 points. ESN will vote no; ECR (11 Dec) warns of red tape and prices and gives no line; Borderlex 11 Dec says the far right could vote against; PfE and The Left both wanted a stricter text than the compromise, which opens to GPA/FTA partners. If ECR+PfE+ESN vote no (~51) and 6+ EPP defect, the share falls to about 110/167 = 66% or lower: right at the line. Case for YES: in Oct The Left backed the rapporteurs and PfE/ECR did not seek rejection; flank groups that want more European preference more plausibly abstain than vote against a Made-in-EU text (French RN in PfE, Fratelli d'Italia in ECR); precedents NZIA ITRE 2023 78%, CRMA 98%; rapporteur Grudler 'confident' on 11 Dec; attendance/substitutes are whipped more tightly by signatory groups. If The Left votes yes or any one of ECR/PfE mostly abstains, two thirds is met even with ~8 EPP defections. I judge that at about 0.68 given no flank group has announced a line. 0.92 x 0.68 = 0.62.",
         "base_rate": {
-         "class": "ep-plenary-vote (slip); no class for committee margins",
+         "class": "ep-plenary-vote (schedule slip; closest class, no margin class with n>=10 exists)",
          "rate": 0.1,
          "n": 4,
-         "source": "node scripts/refdata/slip.mjs ep-plenary-vote"
+         "source": "node scripts/refdata/slip.mjs ep-plenary-vote, run 2026-12-12 (prior 0.04, own 1/4)"
         },
-        "at": "2026-12-12T19:10:29+01:00",
+        "at": "2026-12-12T21:30:37+01:00",
         "inputs": [
          "dossier",
          "reference-data",
-         "signals"
+         "signals",
+         "union-of-facts"
         ],
-        "p": 0.5,
-        "reason": "The four compromise groups hold about 116 of 185 seats (62.6%), below two thirds on their own, so YES needs part of the rest to abstain or vote in favour and the coalition to hold. Case for NO: the vote already slipped once (1 Dec to 14 Dec) and the slip class is 0.10; the EPP has a reported free-trade wing (Dutch, Nordic, some German members, 'centre-right lawmakers seek rejection' in October), and each defector costs about 0.6 points; if ECR, PfE, ESN and The Left all vote no the share is about 65% even with a fully loyal coalition. Case for YES: European preference appeals to parts of ECR (Fratelli d'Italia) and PfE (the French delegation) and to The Left, so a united no from all outsiders is unlikely, and abstentions do not count; the rapporteur says he is confident. I put P(held and adopted) at 0.90 and P(two thirds given held) at 0.56, giving 0.50. From the signals: the market search could not be completed and no outside estimate exists beyond the rapporteur's stated confidence, already counted; no earlier claim in this case; unchanged.",
-        "p_held": 0.9,
-        "p_if_held": 0.56
+        "p": 0.62,
+        "reason": "Kept. The union contains no fact I did not already have from the dossier (compromise of 7-8 Dec by EPP/S&D/Renew/Greens; four groups at 62.6% of seats, about 116 of 185; Warborn 10 Dec 'I cannot support the proposal'; Ehler/Niebler/Warborn rejection amendment 7 Oct; ECR Week Ahead 11 Dec critical without a voting line; Borderlex 11 Dec that the far right could vote against; October stances with The Left backing the rapporteurs and PfE/ECR not seeking rejection; NZIA 43-12 and CRMA 53-1; vote moved once from 1 Dec; Coreper failure 9 Dec, which does not bind the committee). Held: slip class 0.10 and one earlier move against a closed compromise, a confirmed agenda slot and the mandate tied to this plenary week -> 0.92. Margin: the coalition alone is below two thirds, so it needs The Left to vote yes or one of ECR/PfE to mostly abstain, with EPP leakage limited to under roughly 8-10 votes; flank groups want more European preference rather than less and did not seek rejection, so abstention or split is more likely than a solid no, but no flank group has announced a line and two EPP coordinators are openly hostile -> 0.68. 0.92 x 0.68 = 0.62.",
+        "p_held": 0.92,
+        "p_if_held": 0.68,
+        "rounds": [
+         {
+          "p": 0.5,
+          "at": "2026-12-12T19:10:29+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier",
+          "p_blind": 0.5
+         },
+         {
+          "p": 0.62,
+          "at": "2026-12-12T21:24:24+01:00",
+          "reason": "evening check, after the vendors’ facts were added, before the union of facts (Unchanged from blind. The signals file adds nothing that moves the estimate: no market or platform question was found (search incomplete, script out of memory), no published estimate by others, only rapporteur Grudler's 'confident' statement, already in the dossier; from 'Our earlier figures in this)"
+         }
+        ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
-        "anchor": "Seat-share model (compromise groups ~63% of seats vs 66.7% threshold on votes cast) times ep-plenary-vote hold rate 0.90",
-        "at": "2026-12-12T19:06:12+01:00",
+        "anchor": "No market exists (markets.mjs search rerun 2026-12-12T20:18Z: only unrelated Polymarket IPO items); anchor = models.mjs leadabove on yes-share of for+against, mean 0.69 sd 0.055 vs 0.667 -> 0.664, times hold rate 0.93 (ep-plenary-vote slip 0.10, trimmed) -> 0.62",
+        "at": "2026-12-12T21:30:44+01:00",
         "inputs": [
          "signals",
-         "reference-data"
+         "reference-data",
+         "dossier",
+         "union-of-facts"
         ],
-        "p": 0.52,
-        "reason": "No market, and no reference class of EP committee margins exists, so the anchor is a seat-share model: the four-group compromise holds about 63% of the 185 joint-committee seats, below the two-thirds needed if every other member votes against. YES therefore needs some defections from outside groups or abstentions (which are not counted), which is common on final committee votes for industrial files. I put P(two-thirds | vote held) at about 0.58. The ep-plenary-vote slip rate is 0.10 and this vote was already postponed once (1 Dec to 14 Dec), although the compromise is reported finalised and the slot is tied to the mandate challenge window, so P(held) is about 0.9. 0.9 x 0.58 is about 0.52. The rapporteur's stated confidence concerns adoption, not a two-thirds margin."
+        "p": 0.61,
+        "reason": "I keep 0.61. The union of facts holds nothing I did not already use: the compromise of the four groups (about 62.6%, below two thirds on their own), Warborn's 10 Dec opposition and the Ehler/Niebler/Warborn rejection amendment, ECR's conditional line with no voting instruction, ESN for rejection, The Left generally backing the rapporteurs, the earlier postponement, and the NZIA (78%) and CRMA committee comparators. The new item, Coreper failing on 9 Dec, is Council-side and does not change the committee vote. My anchor stays the share model: mean yes-share 0.69, sd 0.055 against 0.667, gives 0.66, times about 0.93 that the vote is held.",
+        "rounds": [
+         {
+          "p": 0.52,
+          "at": "2026-12-12T19:06:12+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier"
+         },
+         {
+          "p": 0.61,
+          "at": "2026-12-12T21:18:23+01:00",
+          "reason": "evening check, after the vendors’ facts were added, before the union of facts"
+         }
+        ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-12T19:10:00+01:00",
+        "at_blind": "2026-12-12T21:19:20+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.6,
-        "reason_blind": "MLex says the Act still divides lawmakers but a December vote is scheduled in a joint committee. Joint-committee reports of this kind usually pass with broad centre support plus compromise; two thirds of for+against is plausible but contested (S&D/Greens/right splits). ep-plenary-vote slip 0.10.",
-        "searches_agent_total": 6,
-        "at": "2026-12-12T19:25:00+01:00",
+        "p_blind": 0.72,
+        "reason_blind": "Journal de l'Automobile (9-10 Dec 2026) reports EPP, S&D, Renew and Greens struck a deal on the IAA on the night of 7-8 Dec and the three committees are expected to vote on 14 Dec. Those four groups hold roughly 70-75% of seats in the joint committee, so 2/3 of votes for+against is likely but not safe: S&D/Greens/EPP defections or ECR/PfE support would move the margin, and MLex (11 Nov) described lawmakers as still divided. Slip class ep-plenary-vote: postponement rate about 0.10 (prior 0.04, own 1/4). Need both the vote being held and at least 2/3, and the count must be published; roughly 0.9 x 0.8 = 0.72.",
+        "searches": 2,
+        "at": "2026-12-12T21:30:56+01:00",
         "inputs": [
          "own-research",
          "reference-data",
-         "signals"
+         "signals",
+         "union-of-facts"
         ],
-        "p": 0.65,
-        "reason": "Rapporteur Grudler told Agence Europe on 9 Dec he is confident about the outcome; vote is scheduled. Two-thirds of for+against is still uncertain given the divisions MLex described; slip about 0.10."
+        "p": 0.45,
+        "reason": "The four compromise groups hold only about 62.6% of seats, short of two thirds, so passage needs The Left, or part of ECR or PfE, to vote yes or abstain. The Left generally backs the rapporteurs, which would put the total near 69%, but EPP defections (Warborn, the Spanish and German split) and ESN opposition could erode that. Past ITRE industrial files passed by wide margins, but this one is more contested. Postponement risk is about 12%, since the vote already moved once.",
+        "p_held": 0.88,
+        "p_if_held": 0.51,
+        "rounds": [
+         {
+          "p": 0.65,
+          "at": "2026-12-12T19:25:00+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier",
+          "p_blind": 0.6
+         },
+         {
+          "p": 0.73,
+          "at": "2026-12-12T21:24:36+01:00",
+          "reason": "evening check, after the vendors’ facts were added, before the union of facts (No earlier figures exist in this case, and the signals add only rapporteur Grudler's 'confident' statement (9 Dec) and no market odds, so I keep the blind view: four-group deal of 7-8 Dec likely clears two thirds, with about 10% postponement risk.)"
+         }
+        ]
        }
       ],
-      "combined": 0.5067,
+      "combined": 0.5387,
       "combination": {
        "method": "calibrated",
        "weights": {
@@ -2236,12 +2762,15 @@
        },
        "version": "2026-12-12"
       },
-      "calibrated": 0.5829,
-      "spread": 0.24,
-      "disagreement": null,
+      "calibrated": 0.6256,
+      "spread": 0.17,
+      "disagreement": {
+       "cause": "inputs",
+       "note": "The five forecasters spread over 27 points after the facts were added because they used different seat arithmetic (the outsider assumed the four compromise groups hold 70-75% of seats; the dossier count is 62.6%); cause inputs: all five were given the union of the dated facts, numbers removed, and reran once (first numbers in rounds). Final spread 0.17."
+      },
       "decomposition": {
-       "p_held": 0.9,
-       "p_if_held": 0.6444,
+       "p_held": 0.8965,
+       "p_if_held": 0.7027,
        "p_if_not_held": 0
       },
       "research": {
@@ -2317,9 +2846,56 @@
          "trace": "data/dossiers/2026-12-15/eu-iaa-committee-vote-15.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-12T21:33:10+01:00",
+       "providers": [
+        "openai",
+        "google",
+        "xai"
+       ],
+       "facts_listed": 15,
+       "facts_confirmed": 5,
+       "added": [
+        "https://borderlex.net/2026/12/11/eu-lawmakers-back-made-in-europe-with-a-door-open-to-allies/",
+        "https://ecrgroup.eu/week-ahead-14-18-december/",
+        "https://the-gazette.eu/article/industrial-accelerator-act-joint-committee-vote-14-december-strasbourg",
+        "https://euperspectives.eu/2026/10/industrial-accelerator-act-rejection-epp-backlash/",
+        "https://ecomento.de/2026/12/07/acea-und-e-mobility-europe-warnen-vor-ausgeweiteten-eu-lokalisierungszielen/"
+       ],
+       "reforecast": true,
+       "before": 0.5067,
+       "material": [
+        "On 10 December 2026 Swedish EPP MEP Jörgen Warborn (EPP coordinator in INTA) told Borderlex 'As it stands, I cannot support the proposal'; Borderlex (11 Dec) also reported that the far right could vote against and that the ECR warned of red tape, complexity and higher prices.",
+        "On 11 December 2026 the ECR Group's 'Week Ahead' confirmed the joint ITRE/INTA/IMCO vote on the Industrial Accelerator Act on Monday 14 December at 19:15 (CHURCHILL 200) and set out a conditional stance: it supports the aims but wants proportionate 'Made in Europe' requirements and 'solid guarantees' against distortion of the internal market, without announcing a voting line."
+       ],
+       "already_in_dossier": 10,
+       "dropped": [
+        {
+         "fact": "Around two dozen EPP members previously backed the amendment to reject the legislation outright (Google reasoning).",
+         "url": "",
+         "why": "no source cited and not found on any page read (EU Perspectives names only three authors)"
+        },
+        {
+         "fact": "Joint ITRE–BUDG committee adopted the STEP report on 9 October 2023 with a broad majority (OpenAI reasoning).",
+         "url": "https://www.europarl.europa.eu/legislative-train/theme-industry-research-and-energy-itre/file-strategic-technologies-for-europe-platform-%28%E2%80%98step%E2%80%99%29",
+         "why": "not read; old precedent on a different file in a different Parliament, background only; dossier already has comparable 2023 committee votes"
+        },
+        {
+         "fact": "Share of the four groups in a February 2026 ITRE roll call (A-10-2026-0029) (OpenAI reasoning).",
+         "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0029_EN.pdf#page=9",
+         "why": "not read; unrelated file, model's own illustration rather than a fact about this vote"
+        }
+       ],
+       "checked_by": "claude-opus-5-5",
+       "published_before": 0.58,
+       "after": 0.5387,
+       "published_after": 0.63,
+       "union_of_facts": "The five forecasters spread over 27 points after the facts were added because they used different seat arithmetic (the outsider assumed the four compromise groups hold 70-75% of seats; the dossier count is 62.6%); cause inputs: all five were given the union of the dated facts, numbers removed, and reran once (first numbers in rounds).",
+       "spread_note": "final spread above 15 points; the research question (how ECR, PfE, ESN and The Left vote) was already researched by the evening desk (forecast.research); the ECR Week Ahead of 11 Dec confirmed this evening gives no voting line, so the spread stands and the evidence is mixed."
       }
      },
-     "probability": 0.58
+     "probability": 0.63
     }
    ],
    "rank": 6,
@@ -2646,150 +3222,176 @@
        {
         "role": "base-rate",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-12T19:11:04+01:00",
+        "at_blind": "2026-12-12T21:17:23+01:00",
         "inputs_blind": [
-         "dossier",
-         "reference-data"
+         "data/dossiers/2026-12-15/cz-d35-concession-signed-15.md (full, incl. Case record and vendors' additions)",
+         "node scripts/refdata/slip.mjs other-scheduled (13/191 = 0.068)"
         ],
-        "p_blind": 0.77,
-        "reason_blind": "Class other-scheduled: slip 0.068 (13/191), so ~0.93 held for an announced date. Adjust down about one log-odds unit: the Monday date rests on a single regional report (Orlický.net, attributing it to minister Bednárik), zdopravy says only 'next week', no ministry release was readable, and a signing ceremony can move a day at no cost (e.g. joined to the 16 Dec D35 opening) in a busy pre-Christmas week with a cabinet meeting on Monday. No legal obstacle: government and Chamber approvals done, no bidder objection. p_held 0.78, p_if_held 0.99 -> 0.77.",
+        "p_blind": 0.89,
+        "reason_blind": "Start: other-scheduled slip 13/191 = 0.068 -> held 0.932 (log-odds +2.62). Adjustments: date announced by the minister himself on 8 Dec (Frekvence 1 Press klub: 'v pondeli odpoledne', signing personally with consortium reps), repeated in a ministry release quoted 9 Dec (Hanacka Drbna, Orlicky.net) and by Pragoprojekt (Svitavsky Denik 11 Dec); zdopravy 11 Dec 'next week'; Budimex 8 Dec expects December; all approvals done (government 26 Oct, Chamber 26 Nov 94-0), no bidder objection, financial close is after signing so no CP blocks it: +0.3. Against: ceremony with foreign signatories two days out, can move for diary reasons at no cost in the busy pre-Christmas week; no ÚOHS or political blocker reported: -0.1. Net ~+2.8 -> p_held 0.94. p_if_held 0.95: the criterion sources (ministry, CTK, zdopravy) will very likely report it the same day naming the ministry/state and ViAlliance35; small risk of wording (SFDI as party) or signing slipping past midnight/being reported vaguely. 0.94*0.95 = 0.89.",
         "base_rate": {
-         "class": "other-scheduled",
+         "class": "other-scheduled (announced scheduled events, held on the announced day)",
          "rate": 0.932,
          "n": 191,
-         "source": "node scripts/refdata/slip.mjs other-scheduled (slip 0.068, own 13/191, prior 0.07)"
+         "source": "pipeline/reference-data/schedule-slip.json via node scripts/refdata/slip.mjs other-scheduled (13/191 slipped, estimate); n=1 hint D4 PPP signed 15 Feb 2021 not used for rate"
         },
-        "at": "2026-12-12T19:19:27+01:00",
+        "at": "2026-12-12T21:24:50+01:00",
         "inputs": [
          "dossier",
          "reference-data",
-         "signals",
-         "union-of-facts"
+         "signals"
         ],
-        "p": 0.88,
-        "reason": "Class other-scheduled: slip 0.068 (13/191), so about 0.93 held for an announced date. My earlier cut of about one log-odds unit rested on the date coming from a single regional paraphrase. The research step now shows a direct, dated quote of minister Bednárik in a ministry announcement ('V pondělí 14. prosince podepíšeme smlouvu', Hanácká Drbna 9 Dec), a second independent source (Pragoprojekt, via Svitavský Deník 11 Dec), and an apparent ministry press release with the same wording. So I move most of the way back to the class rate. A small discount remains because the hour, place and signatories are unknown, the press release could not be read, and a ceremony can move a day in a busy pre-Christmas week. No legal obstacle: approvals are done and there is no bidder objection. p_held 0.89 x p_if_held 0.99 = 0.88.",
-        "p_held": 0.89,
-        "p_if_held": 0.99,
+        "p": 0.89,
+        "reason": "Signals add nothing new: no market or outside estimate exists, and 'Our earlier figures in this case' is empty (no earlier claim in case cz-d35-ppp), so there is no prior figure of ours to anchor to or stay consistent with. Blind reasoning stands: other-scheduled slip 13/191 (held 0.932), raised slightly because the minister himself announced Monday afternoon (Frekvence 1, 8 Dec), a ministry release and Pragoprojekt repeated it (9 and 11 Dec), and all approvals are done (government 26 Oct, Chamber 26 Nov). Lowered slightly because a ceremony with foreign signatories can be moved at no cost. p_held 0.94 x p_if_held 0.95 (reporting/wording risk) = 0.89.",
+        "p_held": 0.94,
+        "p_if_held": 0.95,
         "rounds": [
          {
           "p": 0.77,
           "at": "2026-12-12T19:13:30+01:00",
           "reason": "round one (after the signals file), before the rerun on the facts added by the research step: Class other-scheduled: slip 0.068 (13/191), so ~0.93 held for an announced date. Adjust down about one log-odds unit: the Monday date rests on a single regional report (Orlický.net, attributing it to minister Bednárik), zdopravy says only 'next week', no ministry release was readable, and a signing ceremony can move a day at no cost (e.g. joined to the 16 Dec D35 opening) in a busy pre-Christmas w"
+         },
+         {
+          "p": 0.88,
+          "at": "2026-12-12T19:19:27+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier",
+          "p_blind": 0.77
          }
         ]
        },
        {
         "role": "evidence",
         "model": "claude-opus-5-5",
-        "at_blind": "2026-12-12T19:12:30+01:00",
+        "at_blind": "2026-12-12T21:17:45+01:00",
         "inputs_blind": [
          "own-research"
         ],
         "p_blind": 0.88,
-        "reason_blind": "Transport Minister Bednárik announced (Hanácká Drbna, 9 Dec): 'On Monday 14 December we will sign the contract for the D35 between Opatovec and Mohelnice', with the site handover notice given at the signing. Deník (11 Dec) confirms the date from both Pragoprojekt and the minister. The approvals are done: the government on 26 Oct and the Chamber on 26 Nov. A dated, publicly announced signing ceremony with all approvals in place usually goes ahead. The residual risk is a last-minute slip (consortium documents, scheduling) of a day or more.",
-        "searches_agent_total": 6,
-        "at": "2026-12-12T19:19:50+01:00",
+        "reason_blind": "Every approval step is done: the government approved the concession contract with ViAlliance35 on 26 Oct 2026 (ČTK). No objections were filed in the tender. The Chamber of Deputies gave final consent on 26 Nov 2026; zdopravy.cz headlined it 'Už jen podpis smlouvy' (only the signature is left), and a motion to delay to 15 Dec failed. Deník (11 Dec 2026) reports the signing is scheduled for Monday 14 December, announced by Pragoprojekt and by Transport Minister Bednárik, who wants a site handover at signing so that works start before Christmas. A signing ceremony between a ministry and a consortium is a controlled event, and the other-scheduled slip base rate is about 7%. Residual risks: a last-minute postponement for documents or a ceremony move, the small chance it was signed earlier, and a nonzero chance the qualifying outlets do not report the date clearly (though MD, ČTK and zdopravy are near-certain to cover it). I found no reports of a postponement as of 12 Dec.",
+        "searches": 3,
+        "at": "2026-12-12T21:25:05+01:00",
         "inputs": [
          "own-research",
          "dossier",
-         "signals",
-         "union-of-facts"
+         "signals"
         ],
-        "p": 0.87,
-        "reason": "The added section confirms the sources I had already used in my blind and final steps, so I learn nothing new and the estimate stays at 0.87. The minister is quoted directly ('V pondělí 14. prosince podepíšeme smlouvu', Hanácká Drbna 9 Dec), Pragoprojekt confirms the date (Deník 11 Dec), and a ministry release titled 'Největší dálniční zakázka v historii míří do finále' exists. Orlický.net and Drbna probably echo one ministry announcement, so they are not independent. All approvals are complete (government 26 Oct, Chamber 26 Nov by 94-0, no objections), and financial close is not needed to sign. The remaining risk is that a set-piece ministerial signing slips by a day or more (consortium paperwork, the minister's diary); the hour and place are still unknown.",
+        "p": 0.9,
+        "reason": "The dossier backs up my blind 0.88 and adds firmer sourcing for the date. On 8 Dec, in Frekvence 1's Press klub, Minister Bednárik said he will personally sign 'Monday afternoon' with the consortium's Italian and Spanish representatives. Hanácká Drbna (9 Dec) quotes his 'V pondělí 14. prosince podepíšeme' (on Monday 14 December we will sign), and Deník/Pragoprojekt (11 Dec) and zdopravy ('next week') agree. Budimex also expects to sign in December. All approvals are done: government 26 Oct, Chamber 94-0 on 26 Nov, and no bidder objected. Financial close comes after signing, so it is not a precondition. The other-scheduled slip base rate is about 7%, and there are no market signals. The remaining risk is a move for diary reasons in a busy pre-Christmas week or a resolution-wording issue. 'Our earlier figures in this case' is empty, so there is no prior house figure to anchor on.",
         "rounds": [
          {
           "p": 0.87,
           "at": "2026-12-12T19:13:50+01:00",
           "reason": "round one (after the signals file), before the rerun on the facts added by the research step: My own research is stronger than the dossier's single regional source. Hanácká Drbna (9 Dec) quotes Minister Bednárik directly: 'V pondělí 14. prosince podepíšeme smlouvu', with the site handover notice given at the signing. Deník Svitavsko (11 Dec) says both Pragoprojekt and the minister give that date, and zdopravy (11 Dec) says 'next week'. From the dossier I take that every approval is complet"
+         },
+         {
+          "p": 0.87,
+          "at": "2026-12-12T19:19:50+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier",
+          "p_blind": 0.88
          }
         ]
        },
        {
         "role": "adversarial",
         "model": "claude-fable-5-2",
-        "at_blind": "2026-12-12T19:12:00+01:00",
+        "at_blind": "2026-12-12T21:19:29+01:00",
         "inputs_blind": [
-         "dossier",
-         "reference-data"
+         "data/dossiers/2026-12-15/cz-d35-concession-signed-15.md (full, incl. Case record and vendors' section)",
+         "node scripts/refdata/slip.mjs other-scheduled (13/191 = 0.068)",
+         "https://zdopravy.cz/?s=D35 (read 2026-12-12T20:19Z: no item newer than 11 Dec, no report of a shift)"
         ],
-        "p_blind": 0.7,
-        "reason_blind": "Class other-scheduled slips 0.068 (13/191), but that rate is for events whose date is officially announced; here Monday 14 Dec rests on one regional site quoting the minister without saying where he said it, while zdopravy two days later writes only 'next week' and the ministry's pages could not be read. Strongest case for NO: a signing ceremony moves for diary reasons at no cost, Monday morning is a cabinet meeting with the first-year review, and Wednesday's opening of Sadova-Plotiste on the same motorway is a natural stage for it; signing on any other day is NO. For YES: the quote is specific (date, 35.4 km, site-takeover call handed over at the signing), all approvals are complete, no objection is pending, the ministry wants works started this year, and zdopravy's 'next week' is consistent. I put the chance that the date is right and holds at 0.71 and near-certain signature if the ceremony takes place: 0.70.",
+        "p_blind": 0.92,
+        "reason_blind": "Case for NO: slip class other-scheduled gives 6.8% postponement; this is a CZK 71bn concession whose signing needs the consortium side's documents (SPV, guarantees, powers of attorney) and foreign signatories to be physically present; no ministry release with the date could be read by us (captcha), zdopravy on 11 Dec said only 'next week', hour and place are unknown; Monday is also a government-meeting day and the minister has openings on 16 and 22 Dec with which a ceremony could be merged at no cost; a late ÚOHS petition or political move (Hřib's failed motion to adjourn until 15 Dec, 26 Nov) cannot be excluded. Against that: the minister himself named the date three ways - Frekvence 1 Press klub on 8 Dec ('podepíšu v pondělí odpoledne', personally, with named-nationality counterpart signatories), a ministry statement quoted 9 Dec by Hanácká Drbna and Orlický.net ('V pondělí 14. prosince podepíšeme smlouvu'), and Pragoprojekt independently per Svitavský Deník 11 Dec; consistent with his 26 Nov X post ('around mid-December') and the aim of site handover and first works before Christmas, which leaves little room to slip. All approvals are done (government 26 Oct, Chamber 26 Nov 94-0), no bidder objection, financial close is after signing. No report of a change as of the evening of 12 Dec. A date personally repeated by the signatory 2-6 days ahead, with a stated time of day, is firmer than the class average, but a large contract with foreign parties keeps some tail; I put slip at ~7%, in line with the class rate, plus ~1% for the report describing the signatory/date in a way that fails the criterion.",
         "base_rate": {
          "class": "other-scheduled",
-         "rate": 0.932,
+         "rate": 0.068,
          "n": 191,
-         "source": "node scripts/refdata/slip.mjs other-scheduled"
+         "source": "pipeline/reference-data/schedule-slip.json via node scripts/refdata/slip.mjs other-scheduled (13/191 slipped, estimate)"
         },
-        "at": "2026-12-12T19:20:12+01:00",
+        "at": "2026-12-12T21:25:22+01:00",
         "inputs": [
          "dossier",
          "reference-data",
-         "signals",
-         "union-of-facts"
+         "signals"
         ],
-        "p": 0.89,
-        "reason": "The research step removes my main counter-argument, that Monday rested on one regional paraphrase. Hanacka Drbna (9 Dec) carries the minister's own words, 'V pondeli 14. prosince podepiseme smlouvu', as a ministry announcement, and Svitavsky Denik (11 Dec) gives the same date from a second party, Pragoprojekt, two days later, so the date is officially announced and was still standing on Friday. That puts the claim in the other-scheduled class proper: slip 0.068 (13/191), about 0.93 held. The remaining case for NO: the ministry release itself was not read, hour and place are unknown, Monday morning is a cabinet meeting, and a ceremony can move to the 16 Dec opening at no cost; against that the minister tied the date to works starting before Christmas, and all approvals are done. I shade the class rate slightly for the unread primary source: held 0.90, signature if the ceremony takes place 0.99, 0.89 (blind and final were 0.70).",
-        "p_held": 0.9,
+        "p": 0.92,
+        "reason": "Unchanged from blind. Signals add nothing: no market, platform question or outside estimate exists, and from 'Our earlier figures in this case' I take nothing, since there is no earlier claim of this case. Case for NO: class slip rate 6.8% (other-scheduled, 13/191); a CZK 71bn concession signing depends on consortium-side documents and foreign signatories being present; no ministry release with the date was readable (captcha), zdopravy on 11 Dec said only 'next week', hour and place unknown; Monday is a government-meeting day and the ceremony could be merged with the 16 Dec opening at no cost. Against: the minister personally named Monday 14 Dec three ways (Frekvence 1 on 8 Dec, 'Monday afternoon', signing himself with the consortium's representatives; ministry statement quoted 9 Dec; Pragoprojekt per Svitavský Deník 11 Dec), consistent with his 26 Nov 'around mid-December' and the goal of site handover and first works before Christmas; all approvals done (government 26 Oct, Chamber 26 Nov 94-0), no bidder objection, financial close comes after signing; no report of a shift as of the evening of 12 Dec. Slip ~7%, plus ~1% that the report fails the criterion on signatory or date wording.",
+        "p_held": 0.93,
         "p_if_held": 0.99,
         "rounds": [
          {
           "p": 0.7,
           "at": "2026-12-12T19:14:23+01:00",
           "reason": "round one (after the signals file), before the rerun on the facts added by the research step: Class other-scheduled slips 0.068 (13/191), but that rate is for events whose date is officially announced; here Monday 14 Dec rests on one regional site quoting the minister without saying where he said it, while zdopravy two days later writes only 'next week' and the ministry's pages could not be read. Strongest case for NO: a signing ceremony moves for diary reasons at no cost, Monday morning i"
+         },
+         {
+          "p": 0.89,
+          "at": "2026-12-12T19:20:12+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier",
+          "p_blind": 0.7
          }
         ]
        },
        {
         "role": "anchor",
         "model": "claude-opus-5-5",
-        "anchor": "other-scheduled slip rate 0.068 (n=191) -> 0.93",
-        "at": "2026-12-12T19:20:19+01:00",
+        "anchor": "No market or platform found (signals file: three searches, no results); slip-class other-scheduled rate 0.068 (13/191, estimate) -> P(on schedule) 0.93",
+        "at": "2026-12-12T21:17:25+01:00",
         "inputs": [
          "signals",
          "reference-data",
-         "union-of-facts"
+         "dossier"
         ],
-        "p": 0.88,
-        "reason": "Anchor is unchanged: the other-scheduled slip rate is 0.068 (13 of 191), so about 0.93 that a scheduled event happens on its date. My earlier 0.78 was low mainly because the Monday date came from one regional report. That discount mostly goes: Hanácká Drbna (9 Dec) quotes minister Bednárik word for word as saying they will sign on Monday 14 December and says the ministry announced it, and Svitavský deník (11 Dec) has Pragoprojekt and the minister giving the same date. A ministry press release with his wording exists, though it could not be read. So the class rate now applies almost fully. I stay a little below it because no hour or place has been published, the ceremony could move for diary reasons in the busy week before Christmas (the cabinet also meets that Monday), and the claim needs one of the named outlets to report the signing as happening that day.",
+        "p": 0.9,
+        "reason": "Anchor is the other-scheduled slip rate 0.068 (13/191), giving 0.93 on-date, since no market, platform or bookmaker line exists. Upward reasons: the date is now firmly sourced — the minister personally said on Frekvence 1 (8 Dec) he will sign 'on Monday afternoon' with the consortium's Italian and Spanish representatives, Hanácká Drbna quotes his ministry announcement 'V pondělí 14. prosince podepíšeme smlouvu', Svitavský Deník adds Pragoprojekt, and a ministry release titled for the signing exists; all approvals (government 26 Oct, Chamber 26 Nov 94-0) are done, no bidder objection, financial close comes later, and both sides (Budimex, minister) want it before Christmas. Downward reasons that keep me at or slightly under the anchor: a signing ceremony can be moved for diary reasons at no cost in a busy pre-Christmas week (government meeting Monday, openings 16 and 22 Dec), the ministry release itself could not be read, and small resolution risks (a report naming another state body as signatory, or no qualifying outlet carrying the date). Our earlier figures in this case: none exist (first claim of case cz-d35-ppp), so nothing is carried over.",
         "rounds": [
          {
           "p": 0.78,
           "at": "2026-12-12T19:12:14+01:00",
           "reason": "round one (after the signals file), before the rerun on the facts added by the research step: Anchor is the other-scheduled slip rate 0.068 (13/191), i.e. about 0.93 that a scheduled event happens on its date. But the Monday date rests on one regional report (Orlický.net, 9 Dec) citing the minister, while zdopravy.cz says only 'next week' and no ministry release was read, so there is real uncertainty that 14 Dec is the planned day at all; a ceremony can also move for diary reasons in the p"
+         },
+         {
+          "p": 0.88,
+          "at": "2026-12-12T19:20:19+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier"
          }
         ]
        },
        {
         "role": "outsider",
         "model": "claude-sonnet-5-5",
-        "at_blind": "2026-12-12T19:15:00+01:00",
+        "at_blind": "2026-12-12T21:19:27+01:00",
         "inputs_blind": [
          "own-research",
          "reference-data"
         ],
-        "p_blind": 0.72,
-        "reason_blind": "The government approved the concession contract on 26 Oct 2026 and the Chamber of Deputies was to deal with it; financial close is expected in Q1 2027. A claim naming 14 Dec suggests a planned signing date, but I found no confirmation of it. The other-scheduled slip rate is 0.068. Main risk is that the date is only reported or tentative, or that parliament's step shifts it.",
-        "searches_agent_total": 3,
-        "at": "2026-12-12T19:20:27+01:00",
+        "p_blind": 0.85,
+        "reason_blind": "Reference class other-scheduled slip rate 0.068 (13/191). Government approved the concession contract 26 Oct 2026 (ceskenoviny); economic committee of the Chamber discussed it 12 Nov; ministry aims for start of works by year-end and financial close in Q1 2027. Claim presumably rests on an announced 14 Dec signing date, but I found no page confirming that date or the Chamber consent, so I discount for unverified date, possible slip by days, and reporting risk.",
+        "searches": 3,
+        "at": "2026-12-12T21:25:34+01:00",
         "inputs": [
          "own-research",
          "reference-data",
-         "signals",
-         "union-of-facts"
+         "signals"
         ],
-        "p": 0.91,
-        "reason": "The minister's own announcement (9 Dec) gives Monday 14 Dec as the signing day, and two more outlets repeat it, so the date is firm and public. The government approved the contract on 26 Oct, so no further approval step is needed. The other-scheduled slip rate is 0.068. A small residual risk remains of a last-minute shift, or of a reporting gap that leaves the day unclear, so I raise p from 0.88 to 0.91.",
+        "p": 0.88,
+        "reason": "Minister Bednarik said on 9 Dec the signature is set for Monday 14 Dec and zdopravy.cz (11 Dec) said next week, which confirms the date; slip rate for other-scheduled is about 7%, and I leave a small allowance for a date shift or reporting gap. No earlier figures exist in this case, so nothing to take from them.",
         "rounds": [
          {
           "p": 0.88,
           "at": "2026-12-12T19:30:00+01:00",
           "reason": "round one (after the signals file), before the rerun on the facts added by the research step: The signals show the ministry itself expects signature on Monday 14 Dec (minister Bednarik, 9 Dec) and zdopravy.cz says 'next week'. The government approved the contract on 26 Oct. Slip rate for other-scheduled is 0.068, and there is a small risk of a reporting gap or a shift of a day."
+         },
+         {
+          "p": 0.91,
+          "at": "2026-12-12T19:20:27+01:00",
+          "reason": "evening round (evening desk), before the facts from the vendors’ search were confirmed and added to the dossier",
+          "p_blind": 0.72
          }
         ]
        }
       ],
-      "combined": 0.8868,
+      "combined": 0.8988,
       "combination": {
        "method": "calibrated",
        "weights": {
@@ -2805,14 +3407,14 @@
        },
        "version": "2026-12-12"
       },
-      "calibrated": 0.9594,
+      "calibrated": 0.9657,
       "spread": 0.04,
       "disagreement": null,
       "decomposition": {
-       "p_held": 0.9697,
+       "p_held": 0.9798,
        "p_if_held": 0.99,
        "p_if_not_held": 0,
-       "note": "the calibrated figure exceeds the forecasters' mean p_held; p_held raised so that the product equals the published figure"
+       "note": "the published figure exceeds the forecasters’ mean p_held × 0.99; p_held raised so that the product equals the published figure"
       },
       "research": {
        "at": "2026-12-12T19:17:05+01:00",
@@ -2880,9 +3482,47 @@
          "trace": "data/dossiers/2026-12-15/cz-d35-concession-signed-15.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-12T21:33:10+01:00",
+       "providers": [
+        "openai",
+        "xai",
+        "google"
+       ],
+       "facts_listed": 17,
+       "facts_confirmed": 4,
+       "added": [
+        "https://www.frekvence1.cz/clanky/press-klub-clanky/bednarik-v-press-klubu-smlouvu-na-dalnici-d35-podepisu-v-pondeli.shtml",
+        "https://x.com/BednarikIvan/status/2125946947328475608",
+        "https://www.ceskainfrastruktura.cz/zpravy/ministerstvo-dopravy-vydalo-oznameni-o-vyberu-koncesionare-pro-ppp-projekt-dostavby-dalnice-d35-vybranym-partnerem-je-konsorcium-viaalliance35/",
+        "https://biznes24.pl/budimex-liczy-na-podpisanie-umowy-dla-projektu-ppp-na-d35-w-czechach-jeszcze-w-grudniu/"
+       ],
+       "reforecast": true,
+       "before": 0.8868,
+       "material": [
+        "On 8 December 2026 (Tuesday) Transport Minister Ivan Bednárik announced in Frekvence 1's Press klub that he will sign the D35 concession contract 'on Monday afternoon' (i.e. 14 December), personally, with Italian and Spanish representatives of the consortium."
+       ],
+       "already_in_dossier": 11,
+       "dropped": [
+        {
+         "fact": "Bednárik announced on X on 8 December that he will sign on the afternoon of Monday 14 December (X part of Google's fact).",
+         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHO88Mxfkv3sHtFS3wSMOHrMGqUKCOi_A3TsQ0KXi1cASCf3U3yWJkGGSr5FBvfClcETxWjgqziQl7QtfV82sGrwb45pwviDb1WUPoI3BFoxfeul9__5Gao0vXlScCHjMwpwrEmnrZq-JnRH6oxD7LDo51GfmPh28RW2AhNKSB__MlsmzZRK-hHHxa4Nlw_IRM9e3KyOBEcQum4ldtlNUZ-VimcbDVScck=",
+         "why": "redirect leads to the Frekvence 1 article only (confirmed above); no X post of 8 December was found or read"
+        },
+        {
+         "fact": "Ministry of Transport press release of 6 October 2026 on the selection of ViAlliance35.",
+         "url": "https://md.gov.cz/Media/Media-a-tiskove-zpravy/Ministerstvo-dopravy-vydalo-oznameni-o-vyberu-konc",
+         "why": "captcha served; content confirmed instead via ceskainfrastruktura.cz (see confirmed)"
+        }
+       ],
+       "checked_by": "claude-opus-5-5",
+       "published_before": 0.96,
+       "after": 0.8988,
+       "published_after": 0.97
       }
      },
-     "probability": 0.96
+     "probability": 0.97
     }
    ],
    "rank": 8,
