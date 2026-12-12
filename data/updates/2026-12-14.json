@@ -1,0 +1,202 @@
+{
+ "edition": "2026-12-14",
+ "frozen_at": "2026-12-12T12:25:00+01:00",
+ "summary": "Afternoon: the Interior Ministry's back-end systems are back, so Portál občana is now more likely to return by Sunday night; one forecast raised, two corrections.",
+ "summary_cs": "Odpoledne: systémy ministerstva vnitra jsou zpět, návrat Portálu občana do neděle večer je tak pravděpodobnější; jedna předpověď zvýšena, dvě opravy.",
+ "revisions": [
+  {
+   "claim": "cz-mvcr-outage-14",
+   "probability": 0.66,
+   "kind": "forecast",
+   "reason": "On Saturday morning Interior Minister Metnar announced that the population register and the ID card, passport and driving licence systems were safely restored, two days ahead of his Monday target, and the government's cyber commissioner said the ministry is working on Portál občana over the weekend, although it was still down at midday with no time given (forecasters 0.57, 0.55, 0.58, 0.52, 0.62).",
+   "reason_cs": "Ministr vnitra Metnar v sobotu dopoledne oznámil, že systémy evidence obyvatel, občanských průkazů, pasů a řidičských průkazů jsou bezpečně obnoveny, o dva dny dříve, než sám čekal, a vládní zmocněnec pro kybernetickou bezpečnost řekl, že ministerstvo přes víkend pracuje na zprovoznění Portálu občana; ten však v poledne stále nefungoval a termín nikdo neuvedl (odhady 0,57; 0,55; 0,58; 0,52; 0,62).",
+   "sources": [
+    {
+     "title": "Novinky: Vnitro hlásí obnovený plný provoz dokladů (12 Dec 2026, 10:41)",
+     "url": "https://www.novinky.cz/clanek/domaci-metnar-systemy-vnitra-vcetne-obcanek-pasu-a-ridicaku-jsou-plne-obnoveny-40613523"
+    },
+    {
+     "title": "ČT24: Vnitro po kyberútoku obnovilo systémy evidence obyvatel a vydávání dokladů (12 Dec 2026, 10:48)",
+     "url": "https://ct24.ceskatelevize.cz/clanek/domaci/vnitro-po-kyberutoku-obnovilo-systemy-evidence-obyvatel-a-vydavani-dokladu-380419"
+    },
+    {
+     "title": "Newstream: Po kyberútoku funguje systém evidence obyvatel či vydávání dokladů, Portál občana zatím ne (12 Dec 2026, 11:34)",
+     "url": "https://www.newstream.cz/politika/po-kyberutoku-funguje-system-evidence-obyvatel-ci-vydavani-dokladu-portal-obcana-zatim-ne"
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "claim": "cz-mvcr-outage-14",
+   "at": "2026-12-12T12:23:40+01:00",
+   "agents": [
+    {
+     "role": "base-rate",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-12T12:23:10+01:00",
+     "inputs_blind": [
+      "dossier",
+      "overnight-facts",
+      "reference-data"
+     ],
+     "p_blind": 0.56,
+     "reason_blind": "The agenda back-ends came back on Saturday morning, about two days ahead of the Monday target, removing the blocker DIA named; in the 29 Nov precedent the portal returned about a day after the services were technically ready, which from Saturday morning lands on Sunday; main risk a Monday-morning switch-on.",
+     "base_rate": {
+      "class": "Outages of Czech state web services after attacks or failures, 2022-2026, restored within about 78 h (wide; narrow class n=1: precautionary shutdown after the 29 Nov intrusion, restored in about 48 h)",
+      "rate": 1.0,
+      "n": 9,
+      "source": "data/dossiers/2026-12-14/cz-mvcr-outage-14.md, Base rate"
+     },
+     "at": "2026-12-12T12:23:14+01:00",
+     "inputs": [
+      "dossier",
+      "overnight-facts",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.57,
+     "reason": "No market or outside figure in the signals; our two earlier claims in this case came true, a slight nudge up on n=2, offset by the Monday-morning restart risk and the security-first approach (p_held about 0.58, p_if_held about 0.98).",
+     "searches": 0
+    },
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-12T12:23:16+01:00",
+     "inputs_blind": [
+      "own-research"
+     ],
+     "p_blind": 0.55,
+     "reason_blind": "Own searches found no 12 Dec report that Portál občana is back; the 29 Nov case shows a return about 48 h after a precautionary shutdown, a day later than first expected; about 36 h remain and the ministry works through the weekend.",
+     "at": "2026-12-12T12:23:28+01:00",
+     "inputs": [
+      "own-research",
+      "dossier",
+      "overnight-facts",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.55,
+     "reason": "The systems behind the portal were restored on Saturday morning ahead of the Monday target and the portals are the weekend task, but every restart is checked for safety first, the crisis staff meets only on Sunday late afternoon and the portal could be switched on just before offices open on Monday.",
+     "searches": 3
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-12T12:23:11+01:00",
+     "inputs_blind": [
+      "dossier",
+      "overnight-facts",
+      "reference-data"
+     ],
+     "p_blind": 0.58,
+     "reason_blind": "Against: portals last in the queue, DIA testing cost a full day on 1 Dec, a Monday-morning relaunch misses by hours, a statement naming the portal is needed. For: the ministry services the portal waited for came back Saturday morning, the weekend work targets exactly these portals, 36 h left.",
+     "at": "2026-12-12T12:23:18+01:00",
+     "inputs": [
+      "dossier",
+      "overnight-facts",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.58,
+     "reason": "Signals hold no market and nothing newer than Friday; the figure stays at the blind value, modestly above the morning 0.52.",
+     "searches": 0
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-12T12:23:10+01:00",
+     "inputs": [
+      "dossier",
+      "overnight-facts",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.52,
+     "reason": "No market (none in the morning search). Lognormal remaining time from Sat 11:40 (still down, about 42 h into the outage), median 30 h (Sun about 17:40, around the crisis-staff meeting), sigma 0.9: P(back within 36 h) about 0.58; times 0.92 for a naming statement and no new shutdown gives about 0.53, trimmed to 0.52 for mass at a Monday-morning switch-on.",
+     "searches": 0
+    },
+    {
+     "role": "outsider",
+     "model": "claude-sonnet-5-5",
+     "at_blind": "2026-12-12T12:23:10+01:00",
+     "inputs_blind": [
+      "union-of-facts"
+     ],
+     "p_blind": 0.6,
+     "reason_blind": "Core agenda systems back Saturday morning ahead of the Monday target and the portal is the named weekend task; against: still down at 11:40 with no date and security checks first.",
+     "at": "2026-12-12T12:23:10+01:00",
+     "inputs": [
+      "union-of-facts",
+      "overnight-facts"
+     ],
+     "p": 0.62,
+     "reason": "The morning panel figure predates the Saturday restoration news, so a modest move up from the blind estimate; risks are the security caution and a slip to Monday.",
+     "searches": 0
+    }
+   ],
+   "combined": 0.5683,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "base-rate": 1,
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1,
+     "outsider": 1
+    },
+    "platt": {
+     "a": 0.2972,
+     "b": 1.3921
+    },
+    "version": "2026-12-12"
+   },
+   "calibrated": 0.6637,
+   "spread": 0.1,
+   "morning": 0.52,
+   "market": null,
+   "market_note": "No market or platform question on the outage (morning market search found none); nothing new.",
+   "disagreement": {
+    "cause": "genuine",
+    "note": "Spread 0.10; all five read the same Saturday reports (Novinky, ČT24, Newstream), so their agreement on direction is partly one reading of one fact. No market involved."
+   },
+   "red_team": {
+    "model": "claude-opus-5-5",
+    "at": "2026-12-12T12:23:52+01:00",
+    "for_morning": "The new fact concerns the back-end systems, not the portal, which was still down at about 11:40 with no time named; Klučka insists on security verification; the same portal was itself breached on 29 Nov, and then DIA called it technically ready on Monday morning but reopened it only on Tuesday after overnight testing. The same pattern points to a working-day release on Monday 14 Dec around 08:00-09:00, just after the deadline, and the crisis staff meets only on Sunday late afternoon. These facts were already in the morning dossier.",
+    "further": "DIA tied the portal's outage to the ministry services, which were declared safely restored on Saturday morning, two days ahead of the Monday target; the commissioner named the three portals as the weekend priority; political pressure favours announcing the visible citizen portal at the Sunday crisis staff; this time the portal sits downstream of the ministry and may need less re-hardening. On this view 0.70 or more.",
+    "verdict": "The direction of the revision is right, its size somewhat large: the likeliest release slots sit at the edge of the window (Sunday evening or Monday morning), and the Platt stretch (b 1.39) of a raw 0.568 to 0.664 does not model a hard deadline cliff with five correlated forecasters. Recommended about 0.62. No fact the forecasters had not weighed; DIA's page still shows only the 11 Dec outage notice (read 12:23) and no report newer than 11:54 says the portal is back. Under EDITOR step 5 the red team does not set the figure, so the combined calibrated 0.66 stands; both figures cross the display threshold."
+   },
+   "decomposition": {
+    "morning": {
+     "p_held": 0.52,
+     "p_if_held": 1
+    },
+    "afternoon": {
+     "p_held": 0.66,
+     "p_if_held": 1
+    }
+   },
+   "decomposition_note": "slip_class none; the claim is itself a timing question (restoration announced within the window). The new fact (back-ends restored early) moves only p_held; the portal's still being down at midday was not counted as silence (about 18 of 78 hours of the window gone since the freeze, under half).",
+   "note": "Revision published: 0.52 to 0.66 (14 points)."
+  }
+ ],
+ "added": [],
+ "factcheck": {
+  "flags": 2,
+  "checked": 2,
+  "wrong": 2,
+  "right": 0,
+  "open": 0,
+  "notes": [
+   "us-china-xi-miami: tariff statement wrong (USTR proposed, not imposed; up to 20% for China, up to 25% for India); invited countries wrong (16, not 14 or 15). Corrections in data/corrections/2026-12-14.json."
+  ]
+ },
+ "meta": {
+  "unreachable": [
+   "otozabalto.cz (HTTP 403)"
+  ],
+  "findings": "work/2026-12-14/afternoon.md",
+  "no_new_facts": "Other six claims: no material fact published after 05:22 (Xi trip 13-16 Dec unchanged; Écologistes vote closes Sun 09:00; no R9 report; no new petition count; no new Transnistria early-vote total; no HDE release). No nightly air-attack or Gulf shipping stories considered. No new events for 13 Dec found that merit an added story."
+ }
+}
