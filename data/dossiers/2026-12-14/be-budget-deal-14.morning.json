@@ -1,0 +1,310 @@
+{
+ "kind": "binary",
+ "id": "be-budget-deal-14",
+ "main": true,
+ "label": "Belgian coalition announces a budget agreement by Sunday night",
+ "text": "By 23:59 on Sunday 13 December 2026 Belgium's federal coalition announces an agreement on the multi-year federal budget.",
+ "criterion": "YES if between 19:00 CET on Friday 11 December 2026 and 23:59 CET on Sunday 13 December 2026 the Prime Minister or the coalition parties (the conclave of the Prime Minister and the five party presidents, or the core cabinet) announce that they have reached an agreement on the federal multi-year budget, as reported by Belga, VRT, RTBF, Le Soir, La Libre or De Standaard. A framework agreement of the party presidents covering the whole consolidation effort counts, even if the vice-premiers still have to work out the details. \"Progress\", or an agreement on only a part of the budget with the rest still open, does not count. NO if no agreement is announced in that window (including when it is announced on Monday 14 December or later, and when the talks are adjourned, suspended or break down). If no source can yet be read, the claim stays pending, not NO.",
+ "resolution_source": "https://www.vrt.be/vrtnws/nl/rubrieken/politiek/",
+ "schedule": "reported",
+ "slip_class": "negotiation-round",
+ "publishes": "VRT NWS (politics section and its Wetstraat live blog), RTBF and La Libre/Belga report the outcome of each session within the hour; an agreement would be announced by the Prime Minister at a press conference or by the party presidents on leaving the Lambermont. Monday-morning articles of 14 December will state whether and when a deal was reached.",
+ "tz": "Europe/Brussels",
+ "event_window": {
+  "start": "2026-12-11T19:00:00+01:00",
+  "end": "2026-12-13T23:59:00+01:00"
+ },
+ "evidence_at": "2026-12-14T12:00:00+01:00",
+ "resolves_by": "2026-12-15T05:00:00+01:00",
+ "dossier": "data/dossiers/2026-12-14/be-budget-deal-14.md",
+ "signals": "data/dossiers/2026-12-14/be-budget-deal-14.signals.md",
+ "forecast": {
+  "missing": [],
+  "disagreement": null,
+  "base_rate": {
+   "class": "Rounds of Belgian federal budget talks 2021-2026 that were dated or billed as decisive (8 rounds of the 2026 negotiation plus 5 weekend rounds of Oct 2021, Oct 2022, Oct 2023, autumn 2025 and Nov 2025): agreement announced by 23:59 on the last day of the round as billed (weekend rounds: by Sunday 23:59)",
+   "rate": 0,
+   "n": 13,
+   "source": "own count from VRT, Bruzz, Brussels Times and the dossier of 10 Dec (data/dossiers/2026-12-14/be-budget-deal-14.md, Base rate); note that 4 of the 5 weekend rounds of 2021-2025 produced a deal on the following Monday or Tuesday",
+   "hint": {
+    "class": "Dated rounds/deadlines of the 2026 Arizona budget negotiation ending with an announced agreement",
+    "rate": 0,
+    "n": 8
+   }
+  },
+  "agents": [
+   {
+    "role": "base-rate",
+    "model": "claude-opus-5-5",
+    "at_blind": "2026-12-12T05:10:00+01:00",
+    "p_blind": 0.08,
+    "inputs_blind": [
+     "dossier",
+     "reference-data",
+     "overnight-facts"
+    ],
+    "reason_blind": "Wider class (dossier): Belgian federal budget rounds 2021-2026 billed as decisive, deal announced by the last day of the round as billed: 0/13 (Laplace about 0.07); hint 0/8 for this 2026 negotiation; case record has no earlier deal claim resolved YES. Overnight the fourth session ended at about 02:00 Sat with no deal, nothing scheduled for Saturday, only one-to-one talks and 'no signals of a breakthrough' (VRT); against that, 'some expect the final phase this weekend' (Le Soir/Belga), and a presidents' framework deal is a lower bar, so +0.2 log-odds; but past marathons in this class ended Monday/Tuesday mornings, after the window. p_held = a further plenary session (Sat or Sun) is held in the window, below the negotiation-round slip complement (0.83) because none is scheduled.",
+    "at": "2026-12-12T05:17:00+01:00",
+    "p": 0.09,
+    "inputs": [
+     "dossier",
+     "reference-data",
+     "signals",
+     "overnight-facts"
+    ],
+    "reason": "Wider class 0/13 (Laplace about 0.07), hint 0/8 for this negotiation; overnight session ended at 02:00 Sat with no deal and nothing scheduled, partly offset by 'final phase this weekend' expectations. Signals: thin Kalshi 0.24 for a deal before Mon 15 Dec 05:59 CET, read before the overnight failure and covering Monday, the day on which this class's marathons have usually concluded, so it is an upper bound and moves me only +0.1 log-odds. Case record: 5 of 5 right at an average 87%, no bias, but no earlier claim about a deal itself, so it does not shift the level.",
+    "p_held": 0.55,
+    "p_if_held": 0.16,
+    "rounds": [
+     {
+      "p": 0.18,
+      "at": "2026-12-11T21:18:22+01:00",
+      "reason": "evening round of 11 Dec, before the overnight facts"
+     }
+    ]
+   },
+   {
+    "role": "evidence",
+    "model": "claude-opus-5-5",
+    "at_blind": "2026-12-12T05:17:00+01:00",
+    "p_blind": 0.25,
+    "inputs_blind": [
+     "own-research"
+    ],
+    "reason_blind": "VRT live blog (modified 12 Dec 03:16, https://www.vrt.be/vrtnws/nl/liveblog/overleg-tussen-partijvoorzitters-en-premier-afgelopen-vierde-da~1796023339820/): the 4th conclave day ended just before 02:00 after 10+ hours with no deal, nothing scheduled for Saturday 'uit goede bron', De Wever switched to bilaterals and 'nog geen signalen dat we richting een doorbraak gaan'; core blockage unchanged (Vooruit wants a shift left on indexation, MR refuses), and trust damaged by the Bouchez/Verlinden vote. A weekend breakthrough remains possible given the stated 'this weekend' horizon and real will to conclude, but after seven months of failed rounds and with no session even set, under-a-third is my estimate.",
+    "at": "2026-12-12T05:22:00+01:00",
+    "p": 0.2,
+    "inputs": [
+     "own-research",
+     "dossier",
+     "signals",
+     "overnight-facts"
+    ],
+    "reason": "Overnight VRT: fourth day ended ~02:00 Sat with no deal, nothing planned Saturday, no signs of a breakthrough; Vooruit-MR split on indexation unchanged. Dossier base rate 0/8 dated 2026 rounds and 0/13 billed rounds closed by the last day (weekend rounds 2021-25 closed Mon/Tue), and Kalshi's thin 0.24 covers Monday too, so Sunday-night is below it; Le Soir/Belga 'phase finale ce week-end' keeps it from going lower.",
+    "rounds": [
+     {
+      "p": 0.23,
+      "at": "2026-12-11T21:18:35+01:00",
+      "reason": "evening round of 11 Dec, before the overnight facts"
+     }
+    ]
+   },
+   {
+    "role": "adversarial",
+    "model": "claude-fable-5-2",
+    "at_blind": "2026-12-12T05:09:39+01:00",
+    "p_blind": 0.09,
+    "inputs_blind": [
+     "dossier",
+     "reference-data",
+     "overnight-facts"
+    ],
+    "reason_blind": "Strongest case for a deal: only about 1 bn of the 10 bn is still open, De Wever has moved to one-to-one talks (the usual prelude to a final table), Le Soir/Belga says some expect the final phase this weekend, and a presidents' framework agreement is a low bar. Against it: the fourth session ended at 02:00 Saturday with no session planned, VRT sees no sign of a breakthrough, the Vooruit-MR split is unchanged, 0 of 13 comparable rounds closed by the billed day and the weekend rounds that did succeed closed on Monday or Tuesday, with no hard date before 1 January to force Sunday night. p_held is the chance that a full decisive session of the presidents takes place by Sunday (negotiation-round slip 0.169, raised because nothing is scheduled); even then an after-midnight or Monday finish is the usual pattern.",
+    "at": "2026-12-12T05:12:29+01:00",
+    "p": 0.09,
+    "inputs": [
+     "dossier",
+     "reference-data",
+     "signals",
+     "overnight-facts"
+    ],
+    "reason": "Unchanged from blind. The only matching market (Kalshi, deal before 15 Dec, 0.24, very thin, read before the session ended without a deal) also covers Monday, the day on which Belgian weekend rounds have actually closed, so it is an upper bound and is consistent with roughly 0.10 for Sunday night; the overnight facts (no session planned, no sign of a breakthrough, unchanged Vooruit-MR split) pull below it, the one-to-one talks and 'final phase this weekend' keep it off the floor. Case record: 5 of 5 on the right side at 87% average with no bias, so I take no correction from it, only that every earlier low figure on a breakthrough or rupture in this crisis was right to be low.",
+    "p_held": 0.6,
+    "p_if_held": 0.15,
+    "rounds": [
+     {
+      "p": 0.13,
+      "at": "2026-12-11T21:18:48+01:00",
+      "reason": "evening round of 11 Dec, before the overnight facts"
+     }
+    ]
+   },
+   {
+    "role": "anchor",
+    "model": "claude-opus-5-5",
+    "at": "2026-12-12T05:11:00+01:00",
+    "p": 0.12,
+    "inputs": [
+     "dossier",
+     "signals",
+     "reference-data",
+     "overnight-facts"
+    ],
+    "reason": "Anchor: Kalshi 'Belgium 2027 federal budget deal before Dec 15, 2026' (https://kalshi.com/markets/kxbelgiumbudget, read 2026-12-12T04:09Z): last trade 0.24, unchanged since 10 Dec, volume 186, so stale and very thin; the current book is bid 0.27 / ask 0.37, a wide spread with no trades behind it, and settlement rules (does a framework deal count?) not read. Adjustments: the contract also covers all of Monday 14 Dec, and 4 of the 5 weekend rounds of 2021-2025 that produced a deal produced it on Monday or Tuesday, so the Sunday-only window keeps only about 0.55-0.6 of it (about 0.14-0.18); then the fourth day ended about 02:00 Saturday with no deal, no Saturday session scheduled, De Wever moving to one-to-one talks and VRT seeing 'nog geen signalen ... richting een doorbraak' (Vooruit still wants a move left, MR still refuses), which moves it down again, in line with the 0/13 class of rounds billed as decisive. Case record: 5 of 5 right at an average 87%, but none of those was a deal claim, so I take no adjustment from it.",
+    "rounds": [
+     {
+      "p": 0.2,
+      "at": "2026-12-11T21:17:22+01:00",
+      "reason": "evening round of 11 Dec, before the overnight facts"
+     }
+    ]
+   },
+   {
+    "role": "outsider",
+    "model": "claude-sonnet-5-5",
+    "at_blind": "2026-12-12T05:30:00+01:00",
+    "p_blind": 0.33,
+    "inputs_blind": [
+     "own-research"
+    ],
+    "reason_blind": "The Arizona budget talks have dragged since October with repeated 'stuck' episodes, and a fourth day of talks ended around 02:00 Saturday with no deal and nothing scheduled. Pressure is real (the Chamber must vote before 31 Dec, and a deal is needed within days), and De Wever's one-to-one rounds could produce a framework deal on Sunday. But the track record of missed deadlines and the sizeable chance that the next session slips to Monday or later keep this below even.",
+    "at": "2026-12-12T05:20:00+01:00",
+    "p": 0.2,
+    "inputs": [
+     "own-research",
+     "reference-data",
+     "signals"
+    ],
+    "reason": "Signals show Bouchez's move wrecked trust, Vooruit says the proposals are insufficient, nothing is scheduled for Sunday, and Kalshi at 0.24 for a window that also includes Monday. Pressure and a lenient framework-deal criterion keep it from being lower. Case record: our past hits were on process events (meetings held), not on the deal itself, so it is little help here.",
+    "rounds": [
+     {
+      "p": 0.18,
+      "at": "2026-12-11T21:19:01+01:00",
+      "reason": "evening round of 11 Dec, before the overnight facts"
+     }
+    ]
+   }
+  ],
+  "combined": 0.1326,
+  "combination": {
+   "method": "calibrated",
+   "weights": {
+    "base-rate": 1,
+    "evidence": 1,
+    "adversarial": 1,
+    "anchor": 1,
+    "outsider": 1
+   },
+   "platt": {
+    "a": 0.2972,
+    "b": 1.3921
+   },
+   "version": "2026-12-12"
+  },
+  "calibrated": 0.0897,
+  "spread": 0.11,
+  "baseline": {
+   "status_quo": "no"
+  },
+  "market": {
+   "source": "kalshi",
+   "kind": "exchange",
+   "url": "https://kalshi.com/markets/kxbelgiumbudget",
+   "p": 0.24,
+   "read_at": "2026-12-12T04:09Z"
+  },
+  "market_search": {
+   "at": "2026-12-11T17:54:42Z",
+   "checked": [
+    "markets.mjs search Belgium federal budget deal",
+    "markets.mjs search kxbelgiumbudget",
+    "markets.mjs search Belgian government",
+    "markets.mjs search Belgium budget",
+    "markets.mjs search De Wever resign"
+   ],
+   "note": "One near match on an exchange: a contract on a 2027 federal budget deal before 15 Dec 2026 (deadline one day later than the claim, very thin volume, settlement rules not read). Related but different: contracts on the government falling and on a snap election. Details in the signals file. Nearest question, not a match and so not recorded as the claim's market: kalshi at 0.24 (read 2026-12-11T17:54:26Z), mismatch: 'Will Belgium reach a 2027 federal budget deal before Dec 15, 2026?' — window runs one day longer (covers Monday 14 Dec), volume 186, settlement rules not read; an upper bound at best"
+  },
+  "dossier": "data/dossiers/2026-12-14/be-budget-deal-14.md",
+  "signals": "data/dossiers/2026-12-14/be-budget-deal-14.signals.md",
+  "decomposition": {
+   "p_held": 0.575,
+   "p_if_held": 0.1565,
+   "p_if_not_held": 0
+  },
+  "shadow": {
+   "external": [
+    {
+     "provider": "google",
+     "model": "gemini-4-argon",
+     "at": "2026-12-11T19:09:30Z",
+     "p_blind": 0.22,
+     "p": 0.16,
+     "inputs": [
+      "dossier",
+      "signals"
+     ]
+    }
+   ],
+   "research": [
+    {
+     "provider": "openai",
+     "model": "gpt-6.2-sol",
+     "at": "2026-12-11T19:15:11Z",
+     "p": 0.32,
+     "searches": 5,
+     "sources": 25,
+     "trace": "data/dossiers/2026-12-14/be-budget-deal-14.research.json"
+    },
+    {
+     "provider": "google",
+     "model": "gemini-4-argon",
+     "at": "2026-12-11T19:15:53Z",
+     "p": 0.28,
+     "searches": 6,
+     "sources": 11,
+     "trace": "data/dossiers/2026-12-14/be-budget-deal-14.research.json"
+    },
+    {
+     "provider": "xai",
+     "model": "grok-4.7",
+     "at": "2026-12-11T19:17:04Z",
+     "p": 0.32,
+     "searches": 14,
+     "sources": 25,
+     "trace": "data/dossiers/2026-12-14/be-budget-deal-14.research.json"
+    }
+   ]
+  },
+  "external_check": {
+   "at": "2026-12-11T21:24:00+01:00",
+   "providers": [
+    "openai",
+    "google",
+    "xai"
+   ],
+   "facts_listed": 16,
+   "facts_confirmed": 5,
+   "added": [
+    "https://www.vrt.be/vrtnws/nl/liveblog/pieterjan-de-smedt-hoe-kwaad-men-ook-is-op-elkaar-men-wil-die~1796023339820/",
+    "https://www.lesoir.be/787847/article/2026-12-10/laches-par-pedro-sanchez-les-europeens-forces-de-reporter-leur-sommet-sur-le",
+    "https://www.21news.be/nl/federale-begroting-de-wever-wil-vrijdag-akkoord-bereiken-vooruit-verzet-zich-tegen-besparingen-op-pensioenen/",
+    "https://belconlawblog.com/2026/12/08/provisional-twelfths-belgium-budget-article-174-constitution/"
+   ],
+   "reforecast": true,
+   "before": 0.1363,
+   "material": [
+    "VRT live blog update of Friday 11 Dec evening (page modified 20:32 CET): the conclave that began at 15:00 was still under way; political reporter Pieterjan De Smedt (Terzake) said the table had been put back on the table with changes since Wednesday, that the index remains the recurring problem, and that other parties doubt Vooruit's real intentions while Vooruit says it wants a deal if a good balance is found. No agreement, breakdown or end of session was reported; page summary still says the talks are 'in het slop'.",
+    "Same VRT update (11 Dec evening): during the first hour the session dealt with the Verlinden affair and Bouchez's attitude, but then moved quickly to the budget substance because the parties want to find the budget 'however angry they are with each other'.",
+    "On 10 Dec 2026 Le Soir reported that the European Council summit planned for the following week was postponed to the second half of January."
+   ],
+   "already_in_dossier": 12,
+   "dropped": [
+    {
+     "fact": "Nieuwsblad: some parties think a deal is not far off but Vooruit does not; whether broad lines are agreed this weekend remains to be seen; EU summit cancellation gives De Wever more time.",
+     "url": "https://www.nieuwsblad.be/politiek/cdv-speelt-het-hard-mahdi-dreigt-regering-te-laten-vallen-als-verlinden-niet-gesteund-wordt/165961141.html",
+     "why": "Site refused scripted reading (403); only the summit postponement was confirmed via Le Soir; the 'more time' reading is interpretation."
+    },
+    {
+     "fact": "De Tijd: a framework on the 10 bn effort is aimed at by the end of the following week.",
+     "url": "https://www.tijd.be/politiek-economie/belgie/federaal/conclaaf-gaat-vrijdag-op-slot-de-wever-wil-tot-de-finish-gaan/10708934.html",
+     "why": "Paywalled; readable lead only confirms 'tot de finish' from Friday (already in dossier), not the end-of-next-week target."
+    },
+    {
+     "fact": "A wealth-tax consensus is forming; Rousseau warned against 'false hope' (xai reasoning).",
+     "url": "",
+     "why": "No cited page for these statements was read that contains them; unconfirmed."
+    }
+   ],
+   "checked_by": "claude-opus-5-5",
+   "published_before": 0.09,
+   "after": 0.1816,
+   "published_after": 0.14
+  },
+  "overnight": {
+   "at": "2026-12-12T05:10:00+01:00",
+   "material": true,
+   "note": "VRT live blog 12 Dec 03:16: fourth conclave day ended about 02:00 Saturday without agreement, nothing scheduled for Saturday; De Wever in one-to-one talks."
+  }
+ },
+ "probability": 0.09
+}

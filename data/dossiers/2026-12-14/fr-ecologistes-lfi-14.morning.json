@@ -1,0 +1,105 @@
+{
+ "base-rate": {
+  "model": "claude-opus-5-5",
+  "at": "2026-12-12T05:14:00+01:00",
+  "fr-ecologistes-approve-14": {
+   "p_blind": 0.85,
+   "p_held": 0.93,
+   "p_if_held": 0.91,
+   "reason": "Wider class (dossier): leadership-backed strategic votes of French green/socialist members or party parliaments 10/10 passed, all at 62% or more (Laplace 0.92, +2.4 log-odds); insiders' pre-vote range 60-70% sits well above 50%. Adjust about -0.5 for the overnight defections (Cormand, Mamere, Voynet, Balage El Mariky) and 'ce ne sera pas une formalite'; a rejection would need a swing of 10+ points off the range named by both camps. p_held 0.93 from slip class other-scheduled (0.068)."
+  },
+  "fr-ecologistes-lfi-14": {
+   "p_if": 0.47,
+   "p_if_not": 0
+  }
+ },
+ "evidence": {
+  "model": "claude-opus-5-5",
+  "at": "2026-12-12T05:22:00+01:00",
+  "fr-ecologistes-approve-14": {
+   "p_blind": 0.75,
+   "reason": "Pre-scandal every named expectation was a yes (60-70%, 'petit oui', federal council 77%); Mediapart revelations and Mamère/Voynet/Cormand opposition cut the margin and leadership says it is no formality, but a rejection would mean disavowing the leadership with no fallback plan. Announcement Sunday 10:00 is near-certain."
+  },
+  "fr-ecologistes-lfi-14": {
+   "p_if": 0.5,
+   "p_if_not": 0.0
+  }
+ },
+ "adversarial": {
+  "model": "claude-fable-5-2",
+  "at": "2026-12-12T05:12:14+01:00",
+  "fr-ecologistes-approve-14": {
+   "p_blind": 0.74,
+   "p_held": 0.92,
+   "p_if_held": 0.8,
+   "reason": "Case for rejection or no result: three days of voting under the Mediapart story, Cormand, Mamère, Voynet and Balage El Mariky against, an official with 'no certainty left', a leadership that 'excludes no scenario' (a suspension counts as NO), and Tondelier's own supporters the most divided. Still, both camps forecast 60-70% yes two days ago, the hardest opponents had already left, part of the votes were cast early and a no leaves the party with no candidate and no plan, so a yes above 50% remains the likely result; my median yes share is about 56-57% with a wide spread."
+  },
+  "fr-ecologistes-lfi-14": {
+   "p_if": 0.39,
+   "p_if_not": 0
+  }
+ },
+ "outsider": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-12T05:40:00+01:00",
+  "fr-ecologistes-approve-14": {
+   "p_blind": 0.72,
+   "reason": "Leadership-negotiated accord with a popular national secretary; notable opponents but membership ballots usually back the leadership. Some risk of rejection or a late announcement."
+  },
+  "fr-ecologistes-lfi-14": {
+   "p_blind": 0.52,
+   "p_if": 0.72,
+   "p_if_not": 0.0
+  }
+ },
+ "finals": {
+  "base-rate": {
+   "p": 0.85,
+   "p_held": 0.93,
+   "p_if_held": 0.91,
+   "reason": "Wider class 10/10 leadership-backed votes passed, all at 62% or more; both camps' range of 60-70% leaves a margin of 10+ points above 50%; -0.5 log-odds for the overnight defections and the leadership dropping the 'formality' framing; p_held 0.93 from other-scheduled slip (0.068). Signals: no market, and the statements ('guere de doute', 'cela fait une majorite') predate the overnight news, so unchanged. Case record: none for this case."
+  },
+  "evidence": {
+   "p": 0.79,
+   "reason": "Every named forecast (pros and antis, leadership after Mediapart) is a majority yes; federal council 77%; strongest opponents (Jadot group, Verts Populaires) already left; result Sunday 10:00 with low slip risk. The risk is a Mediapart-driven swing among Tondelier's divided supporters with no fallback plan on offer.",
+   "case_record": "No earlier figures in this case."
+  },
+  "adversarial": {
+   "p": 0.74,
+   "p_held": 0.92,
+   "p_if_held": 0.8,
+   "reason": "Unchanged from blind: the signals file has no market and only the pre-shift expectations (60-65%, 60-70%, 'formality'), which the overnight Ouest-France report (Cormand, Mamère, Voynet against; 'no certainty left'; 'excludes no scenario') has overtaken. A yes above 50% is still the likely result because the hardest opponents left the party, part of the votes were cast early and a no leaves no fallback, but rejection or a suspended vote is a real 1-in-4 risk. Case record: none for this case, so nothing to correct by."
+  },
+  "outsider": {
+   "p": 0.93,
+   "reason": "AFP says validation is hardly in doubt, and supporters and opponents alike expect 60 to 70% yes, so the main risks are a surprise rejection or a late count (slip rate about 7%)."
+  }
+ },
+ "anchor": {
+  "model": "claude-opus-5-5",
+  "at": "2026-12-12T05:13:00+01:00",
+  "fr-ecologistes-approve-14": {
+   "p": 0.93,
+   "reason": "No market on the members' vote: 'Ecologistes', 'Melenchon' and 'Tondelier' returned only Polymarket 2027-winner and Mexican PVEM markets (read 2026-12-12T04:09Z). So I use the same leadabove vote-share model as for fr-ecologistes-lfi-14, after the overnight news (Mamère, Voynet and Cormand against, per Ouest-France 11 Dec 19:28; 'ce ne sera pas une formalité'): centre 60.5%, sd 5.5, threshold 50, which gives P = 0.972. Less about 3% for no result announced by Sunday 23:59 gives 0.943. I trim to 0.93 because a normal curve has thin tails and every insider figure is a statement, not a poll. The wider class is 10 of 10 leadership lines passing, all of them at 62% or more.",
+   "market": null,
+   "searches": [
+    "Ecologistes",
+    "Melenchon",
+    "Tondelier"
+   ],
+   "model": {
+    "name": "leadabove",
+    "centre": 60.5,
+    "sd": 5.5,
+    "threshold": 50,
+    "p": 0.972,
+    "no_result_risk": 0.03
+   }
+  },
+  "fr-ecologistes-lfi-14": {
+   "p_if": 0.55,
+   "p_if_not": 0,
+   "note": "p_if = P(at least 60% | more than 50%) = 0.536 / 0.972 = 0.55, from the same model. Check: 0.93 x 0.55 = 0.51, consistent with my 0.50 for fr-ecologistes-lfi-14."
+  }
+ }
+}
