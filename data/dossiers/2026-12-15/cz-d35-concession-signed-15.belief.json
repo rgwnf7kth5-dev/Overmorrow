@@ -1,0 +1,67 @@
+{
+  "claim": "cz-d35-concession-signed-15",
+  "model": "claude-opus-5-5",
+  "started_at": "2026-12-12T19:16:26+01:00",
+  "finished_at": "2026-12-12T19:17:30+01:00",
+  "steps": [
+    {
+      "n": 1,
+      "action": "prior",
+      "target": "scripts/refdata/slip.mjs other-scheduled",
+      "found": "Slip class other-scheduled gives a 0.07 slip rate (13/191, estimate), but it is not yet known whether 14 Dec is an officially announced date.",
+      "belief": {"p": 0.6, "confidence": "low", "for": ["other-scheduled slip rate 0.07 if the date is officially set — slip.mjs"], "against": ["no evidence yet that 14 Dec is an announced signing date; PPP concessions need parliamentary approval first"], "open": ["has the ministry announced 14 Dec?", "has the Chamber approved the financial commitment?"]}
+    },
+    {
+      "n": 2,
+      "action": "search",
+      "target": "D35 PPP koncesní smlouva podpis 14. prosince 2026",
+      "found": "Results show the government approved the concession contract and that ViAlliance35 won; nothing dated about a 14 Dec signing.",
+      "belief": {"p": 0.6, "confidence": "low", "for": ["ViAlliance35 chosen as concessionaire, no objections filed — search results"], "against": ["no snippet confirms a 14 Dec signing"], "open": ["ministry press release on the final stage", "Chamber vote status"]}
+    },
+    {
+      "n": 3,
+      "action": "read",
+      "target": "https://md.gov.cz/Media/Media-a-tiskove-zpravy/Nejvetsi-dalnicni-zakazka-v-historii-miri-do-final?lang=en-GB",
+      "found": "Blocked by a captcha, so no content.",
+      "belief": {"p": 0.6, "confidence": "low", "for": ["ViAlliance35 chosen, no objections — search results"], "against": ["no confirmation of a date"], "open": ["Chamber vote status", "any announced signing date"]}
+    },
+    {
+      "n": 4,
+      "action": "read",
+      "target": "https://ekonomickydenik.cz/vlada-schvalila-dostavbu-d35/",
+      "found": "On 26 Oct 2026 the government approved the contract; the Chamber must still approve it; the ministry aims to start preparatory works in 2026, with financial close in Q1 2027.",
+      "belief": {"p": 0.6, "confidence": "low", "for": ["26 Oct 2026: government approved the concession contract; goal of starting works in 2026 implies a December signing — https://ekonomickydenik.cz/vlada-schvalila-dostavbu-d35/"], "against": ["Chamber approval still required as of 26 Oct — same URL"], "open": ["did the Chamber plenary approve?", "announced signing date"]}
+    },
+    {
+      "n": 5,
+      "action": "search",
+      "target": "D35 ViAlliance35 podpis koncesní smlouvy sněmovna schválila prosinec",
+      "found": "Found a 5 Nov ekonomickydenik article on the committee stage; no December items.",
+      "belief": {"p": 0.6, "confidence": "low", "for": ["government approval 26 Oct — ekonomickydenik"], "against": ["no December reporting found"], "open": ["Chamber plenary vote", "announced date"]}
+    },
+    {
+      "n": 6,
+      "action": "read",
+      "target": "https://ekonomickydenik.cz/dalnice-d35-ppp-2033-alternativa-d1/",
+      "found": "On 5 Nov 2026 the transport subcommittee recommended approval; the plenary vote was expected in the second half of November; RSD says the site is fully prepared.",
+      "belief": {"p": 0.62, "confidence": "low", "for": ["5 Nov 2026: subcommittee recommended approval, plenary expected late Nov — https://ekonomickydenik.cz/dalnice-d35-ppp-2033-alternativa-d1/", "26 Oct: government approval"], "against": ["plenary approval not confirmed", "no announced 14 Dec date found"], "open": ["plenary vote outcome", "announced signing date"]}
+    },
+    {
+      "n": 7,
+      "action": "search",
+      "target": "Sněmovna schválila závazek PPP D35 podpis smlouvy Bednárik pondělí",
+      "found": "Turned up a 12 Nov ekonomickydenik article on the economic committee; nothing on the plenary vote or the signing date.",
+      "belief": {"p": 0.62, "confidence": "low", "for": ["committee recommendations in Nov 2026 — ekonomickydenik"], "against": ["no confirmation of a plenary vote or signing date"], "open": ["plenary vote", "announced date"]}
+    },
+    {
+      "n": 8,
+      "action": "read",
+      "target": "https://ekonomickydenik.cz/d35-ppp-cenovy-rozdil-nabidky/",
+      "found": "On 11–12 Nov 2026 the budget and economic committees recommended approval; the minister expects construction to start in 2026. The step limit was reached, so this step forced the submit.",
+      "belief": {"p": 0.62, "confidence": "low", "for": ["12 Nov 2026: economic and budget committees recommended approval; minister expects start in 2026 — https://ekonomickydenik.cz/d35-ppp-cenovy-rozdil-nabidky/", "26 Oct 2026: government approved contract — https://ekonomickydenik.cz/vlada-schvalila-dostavbu-d35/"], "against": ["Chamber plenary approval not confirmed in sources read", "no source found announcing 14 Dec specifically"], "open": ["whether the ministry announced a 14 Dec signing", "plenary vote outcome"]}
+    }
+  ],
+  "p_blind": 0.62,
+  "p": 0.85,
+  "searches": 3
+}

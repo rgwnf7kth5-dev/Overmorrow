@@ -1,0 +1,67 @@
+{
+  "claim": "eu-iaa-committee-vote-15",
+  "model": "claude-opus-5-5",
+  "started_at": "2026-12-12T19:16:26+01:00",
+  "finished_at": "2026-12-12T19:17:30+01:00",
+  "steps": [
+    {
+      "n": 1,
+      "action": "prior",
+      "target": "node scripts/refdata/slip.mjs ep-plenary-vote",
+      "found": "Slip class ep-plenary-vote gives P(slip) 0.04 class prior, 0.10 estimate; big industrial files (NZIA, CRMA, Chips Act) historically cleared ITRE with well over two thirds, but the threshold is demanding for a contested file.",
+      "belief": {"p": 0.55, "confidence": "low", "for": ["EP committee votes rarely slip once scheduled (slip class rate ~0.04-0.10) — scripts/refdata/slip.mjs", "Comparable industrial-policy files (NZIA, CRMA, Chips Act) passed committee by large margins (background knowledge)"], "against": ["Two-thirds of for+against is a high bar if one large group splits"], "open": ["Is there a cross-group compromise deal?", "Is the EPP split / is there a rejection amendment?", "Positions of ECR, PfE, Left"]}
+    },
+    {
+      "n": 2,
+      "action": "search",
+      "target": "Industrial Accelerator Act ITRE IMCO INTA committee vote December 2026",
+      "found": "Headlines: MLex 11 Nov 'still dividing lawmakers ahead of December vote' and 'Center-right lawmakers seek rejection of EU's Industrial Accelerator Act'.",
+      "belief": {"p": 0.45, "confidence": "low", "for": ["Vote scheduled in December — https://www.mlex.com/mlex/articles/2548982"], "against": ["Center-right lawmakers sought rejection of the act — https://www.mlex.com/mlex/articles/2534938", "File still dividing lawmakers as of 11 Nov 2026 — https://www.mlex.com/mlex/articles/2548982"], "open": ["Extent of EPP split and whether a deal followed", "Right-wing group positions"]}
+    },
+    {
+      "n": 3,
+      "action": "read",
+      "target": "https://www.mlex.com/mlex/articles/2548982",
+      "found": "Paywalled; only the headline (published 11 Nov, modified 25 Nov 2026) is visible.",
+      "belief": {"p": 0.45, "confidence": "low", "for": ["Vote scheduled in December — https://www.mlex.com/mlex/articles/2548982"], "against": ["Center-right lawmakers sought rejection — https://www.mlex.com/mlex/articles/2534938", "Still dividing lawmakers 11 Nov 2026 — https://www.mlex.com/mlex/articles/2548982"], "open": ["Whether EPP-S&D-Renew-Greens closed a compromise", "Size of EPP rebellion"]}
+    },
+    {
+      "n": 4,
+      "action": "search",
+      "target": "Industrial Accelerator Act committee vote compromise EPP rejection \"Made in Europe\" Parliament December",
+      "found": "EU Perspectives (8 Oct) on EPP rejection bid backlash; nothing yet dated December on a deal.",
+      "belief": {"p": 0.45, "confidence": "low", "for": ["Vote scheduled in December — https://www.mlex.com/mlex/articles/2548982"], "against": ["EPP rejection amendment tabled Oct 2026 — https://euperspectives.eu/2026/10/industrial-accelerator-act-rejection-epp-backlash/"], "open": ["Content of the EPP rejection bid and whether it is the group line", "December compromise"]}
+    },
+    {
+      "n": 5,
+      "action": "read",
+      "target": "https://euperspectives.eu/2026/10/industrial-accelerator-act-rejection-epp-backlash/",
+      "found": "On 7 Oct 2026 EPP coordinators Ehler (ITRE) and Warborn (INTA) plus Niebler tabled a rejection amendment; Grudler called it a personal initiative not the group line, EPP 'strongly divided'; EPP negotiators de la Hoz and Sokol kept negotiating.",
+      "belief": {"p": 0.42, "confidence": "low", "for": ["EPP negotiators (de la Hoz, Sokol) stayed in talks; rejection bid not the group line per rapporteur — https://euperspectives.eu/2026/10/industrial-accelerator-act-rejection-epp-backlash/", "S&D, Renew strongly back the file — same URL"], "against": ["EPP ITRE and INTA coordinators themselves tabled rejection, 7 Oct 2026 — https://euperspectives.eu/2026/10/industrial-accelerator-act-rejection-epp-backlash/", "Still divided 11 Nov — https://www.mlex.com/mlex/articles/2548982"], "open": ["Has a four-group compromise been struck before the vote?", "Will EPP rebels vote against or abstain?"]}
+    },
+    {
+      "n": 6,
+      "action": "search",
+      "target": "Industrial Accelerator Act compromise amendments agreement EPP S&D Renew committee vote 14 December",
+      "found": "Democrata (9 Dec) reports Parliament 'unblocks Made in Europe' with a deal on rules of origin.",
+      "belief": {"p": 0.52, "confidence": "low", "for": ["Reported deal unblocking the file, 9 Dec 2026 — https://www.democrata.es/en/europe/the-european-parliament-unblocks-made-in-europe-with-different-rules-of-origin-for-each-industry/"], "against": ["EPP coordinators tabled rejection Oct 2026 — https://euperspectives.eu/2026/10/industrial-accelerator-act-rejection-epp-backlash/"], "open": ["Which groups are in the deal", "Committee arithmetic vs two-thirds"]}
+    },
+    {
+      "n": 7,
+      "action": "read",
+      "target": "https://www.democrata.es/en/europe/the-european-parliament-unblocks-made-in-europe-with-different-rules-of-origin-for-each-industry/",
+      "found": "EPP, S&D, Renew and Greens rapporteurs closed a joint text after 12+ hours of talks (night of 8-9 Dec 2026), aiming to adopt it in committee 'next Monday'; scope EU27+EFTA with opt-in/fast track for trusted partners; 5,000+ amendments tabled.",
+      "belief": {"p": 0.55, "confidence": "low", "for": ["EPP+S&D+Renew+Greens compromise reached 9 Dec 2026 for Monday committee vote — https://www.democrata.es/en/europe/the-european-parliament-unblocks-made-in-europe-with-different-rules-of-origin-for-each-industry/", "Four groups hold ~63% of seats; with Left support ~69%, and abstentions excluded from the base — seat arithmetic", "Low slip risk for scheduled committee votes — scripts/refdata/slip.mjs"], "against": ["EPP ITRE/INTA coordinators tabled rejection in Oct; German EPP rebels could vote against — https://euperspectives.eu/2026/10/industrial-accelerator-act-rejection-epp-backlash/", "ECR, PfE, ESN likely against: a ~5-point EPP defection drops the yes share to ~64%"], "open": ["EPP rebel count and whether they vote against or abstain", "Whether Left, ECR (e.g. FdI) or PfE abstain rather than vote against"]}
+    },
+    {
+      "n": 8,
+      "action": "submit",
+      "target": "submit",
+      "found": "Submitted p_blind 0.55; four-group deal makes a pass near-certain, but two thirds hinges on EPP rebels and how right-wing groups split between against and abstain.",
+      "belief": {"p": 0.55, "confidence": "low", "for": ["EPP+S&D+Renew+Greens compromise 9 Dec 2026 — https://www.democrata.es/en/europe/the-european-parliament-unblocks-made-in-europe-with-different-rules-of-origin-for-each-industry/", "Industrial files historically clear committee by wide margins", "Low slip risk — scripts/refdata/slip.mjs"], "against": ["EPP coordinators' rejection bid Oct 2026 — https://euperspectives.eu/2026/10/industrial-accelerator-act-rejection-epp-backlash/", "Right-wing groups likely opposed; threshold tight under plausible arithmetic"], "open": ["EPP rebel voting behaviour", "Abstention vs against among ECR/PfE/Left"]}
+    }
+  ],
+  "p_blind": 0.55,
+  "p": 0.57,
+  "searches": 3
+}
