@@ -1,0 +1,132 @@
+{
+  "edition": "2026-12-13",
+  "meta": {
+    "unreachable": [],
+    "pending": [
+      "us-funding-signed-13",
+      "us-funding-friday-13"
+    ],
+    "pending_note": "Run of 13 Dec 05:00: all 7 claims due today resolved. us-funding-signed-13 and us-funding-friday-13 are not yet due (14 Dec 05:00; the validator refuses results before the deadline); the White House statement already says H.R. 1520 was signed on Saturday 12 December 2026 (https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/), which would make signed-13 YES and friday-13 NO."
+  },
+  "results": [
+    {
+      "claim": "es-puigdemont-return-13",
+      "outcome": "yes",
+      "evidence": "https://www.catalannews.com/politics/item/carles-puigdemont-returns-to-catalonia-december-12-2026",
+      "note": "Catalan News (ACN) reports that Puigdemont entered the Parliament of Catalonia at about 12:05 on Saturday 12 December, was received there by Speaker Josep Rull and spoke in the Lluís Companys Auditorium inside the building.",
+      "resolved_at": "2026-12-13T05:15:00+01:00",
+      "held": true,
+      "ambiguous": false,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both cite the same Catalan News reports of his entry at about 12:05 and his speech in the Auditorium."
+      }
+    },
+    {
+      "claim": "es-puigdemont-crowd-13",
+      "outcome": "no",
+      "evidence": "https://www.lavanguardia.com/politica/20261212/11706936/tilos-retama-primaveral.html",
+      "note": "La Vanguardia's report from the Parliament (a signed chronicle by Olga Merino, 12 Dec 19:43) says the Guàrdia Urbana put the crowd at 8,000, below 10,000; Catalan News gives the same 8,000 but attributes it to the Mossos d'Esquadra, so the attribution is disputed, but no published police figure reaches 10,000.",
+      "resolved_at": "2026-12-13T05:15:00+01:00",
+      "held": true,
+      "ambiguous": true,
+      "second_opinion": {
+        "agree": [
+          "google"
+        ],
+        "disagree": [],
+        "note": "I had left the claim pending because the only figure I had found (Catalan News, 8,000) was the Mossos' figure; the La Vanguardia page one model cited does attribute 8,000 to the Guàrdia Urbana, which settles the criterion as NO; the other model answered not_yet for the same reason I had."
+      }
+    },
+    {
+      "claim": "de-afd-protest-13",
+      "outcome": "no",
+      "evidence": "https://www.rbb24.de/politik/beitrag/2026/12/berlin-brandenburg-demonstration-gegen-afd.html",
+      "note": "rbb24 reports that the rally at the Brandenburg Gate took place on Saturday 12 December and that the police told rbb they estimated 8,000 participants (organisers: 30,000), below 10,000.",
+      "resolved_at": "2026-12-13T05:15:00+01:00",
+      "held": true,
+      "ambiguous": false,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both give the police figure of 8,000 (rbb24 and Tagesspiegel), the same figure ČTK quotes from dpa."
+      }
+    },
+    {
+      "claim": "cz-mvcr-outage-13",
+      "outcome": "yes",
+      "evidence": "https://ct24.ceskatelevize.cz/clanek/domaci/vnitro-po-kyberutoku-obnovilo-systemy-evidence-obyvatel-a-vydavani-dokladu-380419",
+      "note": "ČT24 and ČTK quote the Digital and Information Agency on Saturday evening 12 December: 'Portál občana, Portál veřejné správy a eDoklady opět postupně zpřístupňujeme uživatelům' (ČTK: 'v podvečer začalo zpřístupňování portálů'), and no new shutdown was announced; read as the portal being available to the public again, although the statement describes a gradual reopening rather than full availability.",
+      "resolved_at": "2026-12-13T05:15:00+01:00",
+      "ambiguous": true,
+      "second_opinion": {
+        "agree": [
+          "google"
+        ],
+        "disagree": [
+          "openai"
+        ],
+        "note": "Read the ČTK report again: it quotes the same DIA statement of a gradual reopening on Saturday evening and nothing that keeps the portal closed (the portal answered normally at 05:00 on 13 Dec); the difference is whether 'gradually making available again' counts as 'again available', a question of reading, so the claim is marked ambiguous."
+      }
+    },
+    {
+      "claim": "cz-stardance-dyk-13",
+      "outcome": "yes",
+      "evidence": "https://ct24.ceskatelevize.cz/clanek/domaci/ve-stardance-zvitezil-dyk-ve-finale-porazil-herecke-kolegy-psenicku-a-tomasovou-380432",
+      "note": "ČT24 reports that Vojtěch Dyk and Catharina Málek won the 14th season of StarDance in Czech Television's live final on Saturday 12 December.",
+      "resolved_at": "2026-12-13T05:15:00+01:00",
+      "held": true,
+      "ambiguous": false,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both report Dyk and Málek as winners of the 12 December final."
+      }
+    },
+    {
+      "claim": "cz-stardance-psenicka-13",
+      "outcome": "no",
+      "evidence": "https://ct24.ceskatelevize.cz/clanek/domaci/ve-stardance-zvitezil-dyk-ve-finale-porazil-herecke-kolegy-psenicku-a-tomasovou-380432",
+      "note": "ČT24 reports that Tomas Sean Pšenička and Natálie Otáhalová finished second behind Vojtěch Dyk and Catharina Málek in the final on 12 December.",
+      "resolved_at": "2026-12-13T05:15:00+01:00",
+      "held": true,
+      "ambiguous": false,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both report Pšenička and Otáhalová second behind Dyk."
+      }
+    },
+    {
+      "claim": "cz-stardance-tomasova-13",
+      "outcome": "no",
+      "evidence": "https://ct24.ceskatelevize.cz/clanek/domaci/ve-stardance-zvitezil-dyk-ve-finale-porazil-herecke-kolegy-psenicku-a-tomasovou-380432",
+      "note": "ČT24 reports that Luciana Tomášová and Robin Ondráček finished third in the final on 12 December, which Vojtěch Dyk and Catharina Málek won.",
+      "resolved_at": "2026-12-13T05:15:00+01:00",
+      "held": true,
+      "ambiguous": false,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both report Tomášová and Ondráček third."
+      }
+    }
+  ],
+  "corrections": []
+}

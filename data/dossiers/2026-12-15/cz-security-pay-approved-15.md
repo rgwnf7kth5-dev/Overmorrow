@@ -57,6 +57,6 @@ No earlier claim of this case in our editions.
 - https://vlada.gov.cz/cz/media-centrum/aktualne/vysledky-jednani-vlady-30--listopadu-2026-230359/
 - https://ct24.ceskatelevize.cz/rubrika/domaci-5 (nothing on the item)
 - https://www.blesk.cz/clanek/852292 (9 Nov cabinet, not relevant)
-- zpravy.kurzy.cz / kurzy.cz (HTTP 403, unreachable; a Google News item "13. prosince 2026: Schůze vlády ČR - Zprávy Kurzy.cz" exists but could not be opened)
+- a Czech financial-news portal (HTTP 403, unreachable; a Google News item titled "13. prosince 2026: Schůze vlády ČR" from that portal exists but could not be opened)
 - Google News RSS queries (cs-CZ): "platy bezpečnostních sborů vláda", "vláda pondělí kratom HPV", "Babiš tisková konference rok vlády", "odbory policie platy 2027"
 - 3 WebSearch queries (no relevant results)
