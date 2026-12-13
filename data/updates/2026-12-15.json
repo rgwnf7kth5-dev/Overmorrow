@@ -1,0 +1,202 @@
+{
+ "edition": "2026-12-15",
+ "frozen_at": "2026-12-13T12:29:00+01:00",
+ "summary": "Afternoon: the Prime Minister said the Interior Ministry's website is still down, gave no date and called it of no impact on the state; its return by Monday night is now less likely than not.",
+ "summary_cs": "Odpoledne: premiér uvedl, že web ministerstva vnitra stále nefunguje, termín neřekl a označil to za věc bez dopadu na chod státu; jeho návrat do pondělní noci je teď spíše nepravděpodobný.",
+ "revisions": [
+  {
+   "claim": "cz-mvcr-web-15",
+   "probability": 0.47,
+   "kind": "forecast",
+   "reason": "In a Sunday video Prime Minister Babiš said the Interior Ministry's and fire service's websites were still not running but had no impact on the functioning of the state, gave no date and said about 1,000 branch-office computers still had to be reinstalled; mv.gov.cz still answered HTTP 503 at 12:27 (forecasters 0.40, 0.47, 0.40, 0.40, 0.50).",
+   "reason_cs": "Premiér Babiš v nedělním videu řekl, že weby ministerstva vnitra a hasičů zatím nejedou, ale nemá to žádný dopad na fungování státu; termín neuvedl a dodal, že zbývá přeinstalovat zhruba tisíc počítačů na pobočkách; mv.gov.cz ve 12.27 stále hlásil chybu HTTP 503 (odhady 0,40; 0,47; 0,40; 0,40; 0,50).",
+   "sources": [
+    {
+     "title": "ČTK: Kybernetický útok na ministerstvo vnitra projedná v pondělí vláda (13 Dec 2026, 10:25)",
+     "url": "https://www.ceskenoviny.cz/zpravy/kyberneticky-utok-na-ministerstvo-vnitra-projedna-v-pondeli-vlada/2914890"
+    },
+    {
+     "title": "Novinky: Babiš po kybernetickém útoku tepe šéfa NÚKIB (13 Dec 2026, 11:21)",
+     "url": "https://www.novinky.cz/clanek/domaci-babis-po-kybernetickem-utoku-tepe-sefa-nukib-40613581"
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "claim": "cz-mvcr-web-15",
+   "at": "2026-12-13T12:27:40+01:00",
+   "agents": [
+    {
+     "role": "base-rate",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-13T12:25:20+01:00",
+     "inputs_blind": [
+      "dossier",
+      "overnight-facts",
+      "reference-data"
+     ],
+     "p_blind": 0.37,
+     "reason_blind": "The site has been down about 67 h, longer than every case in the Czech class; intrusion cases abroad run long once past three days; Babiš's remark reads as low priority, with about 1,000 PCs still to reinstall and one working day left.",
+     "base_rate": {
+      "class": "Czech state web outages 2022–2026 restored within about 102 h of the start, conditional on still being down at about 67 h after a precautionary intrusion shutdown",
+      "rate": 0.35,
+      "n": 11,
+      "source": "data/dossiers/2026-12-15/cz-mvcr-web-15.md (Base rate, 11/11 unconditional, longest about 48 h) with a tail adjustment from foreign intrusion cases"
+     },
+     "at": "2026-12-13T12:25:34+01:00",
+     "inputs": [
+      "dossier",
+      "overnight-facts",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.4,
+     "reason": "Signals add no market; our case record (n=2, both yes) nudges up slightly. Babiš's words are content, not silence: the website ranks below the agendas, but a Monday cabinet item and a working day push the other way (p_held about 0.40).",
+     "searches": 0
+    },
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-13T12:25:40+01:00",
+     "inputs_blind": [
+      "own-research"
+     ],
+     "p_blind": 0.55,
+     "reason_blind": "mv.gov.cz still HTTP 503 at 12:25 Sunday, about 66 h after the shutdown; agendas came back on Saturday morning and portals on Saturday evening, so recovery is moving; no date for the website, which may be the entry point of the attack.",
+     "at": "2026-12-13T12:26:0+01:00",
+     "inputs": [
+      "own-research",
+      "dossier",
+      "overnight-facts",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.47,
+     "reason": "Babiš (ČTK, Novinky) says the ministry and fire-service websites are still down with no impact on the state and gives no date, with about 1,000 PCs still to reinstall: low priority. Web servers are the suspected entry point; the wide base rate and the Monday push keep it near even.",
+     "searches": 3
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-13T12:25:25+01:00",
+     "inputs_blind": [
+      "dossier",
+      "overnight-facts",
+      "reference-data"
+     ],
+     "p_blind": 0.4,
+     "reason_blind": "Against: 67 h down, 503 at 12:25 Sunday, the PM calls the websites of no impact, no date, 1,000 PCs to reinstall, web server a possible entry point, a slimmed site may not count. For: portals back, Monday target, cabinet meeting, 36 h left.",
+     "at": "2026-12-13T12:25:45+01:00",
+     "inputs": [
+      "dossier",
+      "overnight-facts",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.4,
+     "reason": "Signals add no market and no dated expectation; the base-rate class is already exceeded. The PM's downplaying is the only new fact and points to low priority; Monday reopening pressure keeps it near even.",
+     "searches": 0
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-13T12:25:30+01:00",
+     "inputs": [
+      "dossier",
+      "overnight-facts",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.4,
+     "reason": "No market (none in the morning search). Lindy anchor: down about 66 h (since Thursday 18:00), window ends at about 102 h, so 1 − 66/102 ≈ 0.35; nudged up because portals and eDoklady keep returning and Monday is a working day; held down by Babiš's no-impact, no-date remark and 503 at 12:21.",
+     "searches": 0
+    },
+    {
+     "role": "outsider",
+     "model": "claude-sonnet-5-5",
+     "at_blind": "2026-12-13T12:25:10+01:00",
+     "inputs_blind": [
+      "union-of-facts"
+     ],
+     "p_blind": 0.55,
+     "reason_blind": "Core systems restored Saturday; site already down over 48 h, longer than any reference outage, but public portals reopened and about 36 h remain; the site is low priority and branch PCs lag.",
+     "at": "2026-12-13T12:25:12+01:00",
+     "inputs": [
+      "union-of-facts",
+      "overnight-facts"
+     ],
+     "p": 0.5,
+     "reason": "Babiš's Sunday remark gives no date and the site is still down, but restoration momentum and a 36 h window remain; the Monday cabinet adds pressure to restore a visible public site.",
+     "searches": 0
+    }
+   ],
+   "combined": 0.4336,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "base-rate": 1,
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1,
+     "outsider": 1
+    },
+    "platt": {
+     "a": 0.2515,
+     "b": 1.3745
+    },
+    "version": "2026-12-13"
+   },
+   "calibrated": 0.4711,
+   "spread": 0.1,
+   "morning": 0.6,
+   "market": null,
+   "market_note": "No market or platform question on the ministry website (morning search found none); nothing new.",
+   "disagreement": {
+    "cause": "genuine",
+    "note": "Spread 0.10; four of five read the same ČTK/Novinky report of Babiš's video, so their agreement on direction is largely one reading of one fact. No market involved."
+   },
+   "red_team": {
+    "model": "claude-opus-5-5",
+    "at": "2026-12-13T12:28:30+01:00",
+    "for_morning": "Babiš only confirmed what the morning already knew: the site is down and no date has been given. About 7 of 66.6 h since the freeze have passed, mostly Sunday morning, so silence does not count under rule 1; at P(down at 12:27 | YES) ≈ 0.8, 0.60 drops only to about 0.55. Monday is the first working day and the portals keep coming back.",
+    "further": "This is content, not silence: the head of government publicly downgraded the websites ('no impact on the functioning of the state'), about 1,000 PCs are still to reinstall and no date was given. Monday's priorities are counters, the cabinet item and forensics; web servers are the suspected entry point and may need rebuilding. Lindy gives about 0.35, and a static notice page does not count; fair value about 0.40.",
+    "verdict": "The case for going further is stronger: a head of government ranking the websites as low priority with work outstanding is outcome-relevant content, not mere silence. A working Monday and steadily returning portals argue against going below about 0.45, so 0.47 is defensible. No facts behind the morning case were left unweighed. Re-checked at 12:27: mv.gov.cz HTTP 503."
+   },
+   "decomposition": {
+    "morning": {
+     "p_held": 0.6,
+     "p_if_held": 1
+    },
+    "afternoon": {
+     "p_held": 0.47,
+     "p_if_held": 1
+    }
+   },
+   "decomposition_note": "slip_class none; the claim is itself a timing question. The new fact (the PM's statement that the websites are low priority, with reinstallation work outstanding) moves only p_held. The site's being down at midday was not counted as silence (about 7 of 67 hours since the freeze gone).",
+   "note": "Revision published: 0.60 to 0.47 (13 points)."
+  }
+ ],
+ "added": [],
+ "factcheck": {
+  "flags": 5,
+  "checked": 5,
+  "wrong": 0,
+  "right": 5,
+  "open": 0,
+  "notes": [
+   "eu-fac-22nd-sanctions (annual renewal: right for the economic regime, renewed for 12 months to 31 July 2027), us-g20-miami-opening (no bilateral meeting since Ankara; 22 Sept was a multilateral Iran meeting), eu-industrial-accelerator-vote x3 (car scope, materials quotas, €70m threshold: as reported by Agence Europe; imprecise or incomplete, not false). No corrections."
+  ]
+ },
+ "meta": {
+  "unreachable": [
+   "mv.gov.cz (HTTP 503)",
+   "odok.gov.cz (blocked)",
+   "idnes.cz (cookie wall)",
+   "lemonde.fr (HTTP 402)",
+   "globalsecurity.org (HTTP 402)"
+  ],
+  "findings": "work/2026-12-15/afternoon.md",
+  "no_new_facts": "Other ten claims: no material fact published after 05:22 (cabinet takes the cyberattack as first item on Monday, timing only; To Lam arrived in Miami for G20 and bilateral talks, already assumed; Écologistes back Mélenchon, no effect on motion arithmetic; no news on the 22nd sanctions package, the IAA committee vote, the ECB banknote reveal, Oracle, D35 or fuel caps). No nightly air-attack or Gulf shipping stories considered. No newly announced first-rank event for 14 Dec found that merits an added story."
+ }
+}
