@@ -1,0 +1,248 @@
+{
+ "edition": "2026-12-16",
+ "frozen_at": "2026-12-14T12:33:00+01:00",
+ "summary": "Afternoon: a Telegram channel close to Ukraine's presidential office chief says the large prisoner exchange starts on Tuesday in several stages; two background corrections.",
+ "summary_cs": "Odpoledne: telegramový kanál blízký šéfovi ukrajinské prezidentské kanceláře uvádí, že velká výměna zajatců začne v úterý v několika etapách; dvě opravy faktů v pozadí zpráv.",
+ "revisions": [
+  {
+   "claim": "ua-pow-exchange-16",
+   "probability": 0.72,
+   "kind": "forecast",
+   "reason": "At 12:38 Kyiv time the Telegram channel Ukraine context, seen as close to presidential office chief Kyrylo Budanov, said the exchange will take place on Tuesday in several stages with practically all lists agreed (UNIAN; unconfirmed officially as of 12:30 CET); forecasters 0.78, 0.76, 0.71, 0.80, 0.72, published at the figure the new fact supports without the market (blind ensemble 0.72), since the report rests on one channel.",
+   "reason_cs": "Ve 12.38 kyjevského času telegramový kanál Ukraine context, považovaný za blízký šéfovi prezidentské kanceláře Kyrylu Budanovovi, napsal, že výměna proběhne v úterý v několika etapách a téměř všechny seznamy jsou dohodnuté (UNIAN; oficiálně do 12.30 SEČ nepotvrzeno); odhady 0,78; 0,76; 0,71; 0,80; 0,72, zveřejněno na úrovni, kterou nový fakt podporuje bez trhu (slepý odhad souboru 0,72), protože zpráva stojí na jediném kanálu.",
+   "sources": [
+    {
+     "title": "UNIAN: Наймасштабніший обмін військовополоненими: ЗМІ назвали дату (14 Dec 2026, 12:38 Kyiv)",
+     "url": "https://www.unian.ua/war/naymasshtabnishiy-obmin-viyskovopolonenimi-zmi-diznalisya-pro-datu-13590672.html"
+    },
+    {
+     "title": "Vesti.az: На завтра намечен крупнейший обмен пленными между Россией и Украиной (14 Dec 2026, 14:19 Baku)",
+     "url": "https://vesti.az/v-mire/na-zavtra-namecen-krupneisii-obmen-plennymi-mezdu-rossiei-i-ukrainoi-635150"
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "claim": "ua-pow-exchange-16",
+   "at": "2026-12-14T12:30:00+01:00",
+   "agents": [
+    {
+     "role": "base-rate",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-14T12:26:16+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.67,
+     "reason_blind": "Unconditional class 6.9% irrelevant once announced; Kremlin-named 15–16 Dec put morning near even. New Budanov-linked channel says 'tomorrow', staged, lists agreed: +0.6 log-odds. Unofficial, Kyiv/Minsk silent, slip risk (prior 'this week' slipped) remains. Any stage counts.",
+     "at": "2026-12-14T12:27:23+01:00",
+     "inputs": [
+      "dossier",
+      "overnight-facts",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.78,
+     "reason": "Blind 0.67 raised to 0.78, the rise resting mainly on the market: Polymarket 'any by 15 Dec' 0.935, though its window runs ~7h longer, rules unread, likely reacting to the same unofficial channel; 'major' only 0.645. Earlier low figures were correct but had no announced date, so they don't apply.",
+     "p_held": 0.8,
+     "p_if_held": 0.98,
+     "base_rate": {
+      "class": "ua-ru-pow-exchange-two-day-window",
+      "rate": 0.069,
+      "n": 304,
+      "source": "pipeline/reference-classes.json (21 of 304 two-day windows in 2026; own 0/3); slip class negotiation-round 0.169 (own 4/23)"
+     },
+     "searches": 0
+    },
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-14T12:26:14+01:00",
+     "inputs_blind": [
+      "own-research"
+     ],
+     "p_blind": 0.68,
+     "reason_blind": "Ushakov (Interfax-Ukraine, RBC) named 15-16 Dec; KGB's Tertel said 'next week' in Belarus; UNIAN today cites Budanov-linked Ukraine context: exchange 'tomorrow', multi-stage, lists agreed. No official 14 Dec confirmation; Budanov's earlier timeline already slipped, 16 Dec risk.",
+     "searches": 5,
+     "sources": [
+      "https://ua.news/en/war-vs-rf/ukrayina-ta-rf-gotuiut-obmin-polonenimi-u-formati-1702-na-1702-tramp",
+      "https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/",
+      "https://www.unian.ua/war/naymasshtabnishiy-obmin-viyskovopolonenimi-zmi-diznalisya-pro-datu-13590672.html",
+      "https://racurs.ua/ua/n218115-kreml-kaje-scho-putin-proponuie-obmin-polonenymy-15-16-grudnya.html",
+      "https://interfax.com.ua/news/general/1251250.html",
+      "https://informator.ua/uk/obmin-polonenimi-stane-naybilshim-za-chas-viyni-vitkoff-nazvav-datu",
+      "https://nikvesti.com/news/public/326356-ukraina-ochikuie-naibilshyi-pochatku-viiny-obmin-polonenymy",
+      "https://www.rbc.ua/rus/news/ukrayina-pidgotuvala-spisok-viyskovopolonenih-1797032841.html",
+      "https://www.kommersant.ru/doc/9182847"
+     ],
+     "at": "2026-12-14T12:27:48+01:00",
+     "inputs": [
+      "own-research",
+      "dossier",
+      "overnight-facts",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.76,
+     "reason": "Kremlin-named 15-16 Dec, Belarus 'next week', Budanov-linked channel says 'tomorrow', lists agreed. Polymarket's jump to 0.935 likely just reacts to that same report, and its window runs 7h longer; I take it as partial confirmation only. Reason does not rest mainly on market; slip to 16 Dec remains main risk. Our earlier low figures (5-20%, all NO) were for swaps with no named date, so they do not bear on this scheduled one."
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-14T12:26:25+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "overnight-facts"
+     ],
+     "p_blind": 0.56,
+     "reason_blind": "Only an unconfirmed Telegram channel names the 15th; Kyiv, Moscow and Minsk are silent, lists are 'practically' agreed, Budanov's earlier timing slipped, and Ushakov's 15-16 leaves the 16th open. Still, the Kremlin window plus a Budanov-linked leak favour a first stage tomorrow.",
+     "p_held_blind": 0.57,
+     "p_if_held_blind": 0.985,
+     "at": "2026-12-14T12:28:20+01:00",
+     "inputs": [
+      "dossier",
+      "overnight-facts",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.71,
+     "reason": "Rise rests mainly on the market: Polymarket any-exchange-by-15-Dec jumped 0.555 to 0.935 (window 7 hours wider, thin volume, likely the same unconfirmed leak). No official date, lists unfinished; our six earlier swap figures were low and all NO, so I discount the market.",
+     "p_held": 0.72,
+     "p_if_held": 0.985,
+     "searches": 0
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-14T12:26:19+01:00",
+     "inputs": [
+      "dossier",
+      "overnight-facts",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.8,
+     "reason": "Anchor: Polymarket 'any exchange by 15 Dec' 0.935 (morning 0.555). Market window ends ~06:59 Kyiv 16 Dec; extra 7 night hours worth ~2 pts. The jump rests mainly on one unconfirmed Budanov-linked Telegram report (UC: 'tomorrow', in stages); no official date, and Budanov's earlier 'this week' slipped. Thin market; shade ~11 pts. Rests mainly on market.",
+     "market_rules_note": "Market: any exchange from listing to 23:59 ET 15 Dec (~06:59 Kyiv 16 Dec), any earlier date counts (none 11-14 Dec); ours 00:00-23:59 Kyiv 15 Dec, handover date, named sources. Market settlement rules not read.",
+     "market": {
+      "source": "polymarket",
+      "kind": "exchange",
+      "url": "https://polymarket.com/event/russia-x-ukraine-prisoner-exchange-byptptpt",
+      "p": 0.935,
+      "read_at": "2026-12-14T11:26:19.128Z"
+     },
+     "searches": 0
+    },
+    {
+     "role": "outsider",
+     "model": "claude-sonnet-5-5",
+     "at_blind": "2026-12-14T12:26:14+01:00",
+     "inputs_blind": [
+      "own-research",
+      "reference-data"
+     ],
+     "p_blind": 0.58,
+     "reason_blind": "Ushakov said Putin proposed the large swap for 15-16 December and Trump agreed; Witkoff says 'next week'. Stages likely span both days, so 15th is plausible but slippage to 16th or later is a real risk. Base rate ~7%.",
+     "searches": [
+      "Russia Ukraine prisoner exchange 1,702 December 15",
+      "обмін полоненими 1702 Координаційний штаб",
+      "prisoner exchange Ukraine Russia Tuesday Peskov Kremlin dates exchange December 14"
+     ],
+     "sources": [
+      "https://tass.com/world/2233943/amp",
+      "https://ua.news/en/war-vs-rf/ukrayina-ta-rf-gotuiut-obmin-polonenimi-u-formati-1702-na-1702-tramp"
+     ],
+     "at": "2026-12-14T12:28:37+01:00",
+     "inputs": [
+      "own-research",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.72,
+     "reason": "Own basis: Putin proposed 15-16 Dec, Trump agreed. Market jump 0.555 to 0.935 is only a signal, wider window (to 06:59 Kyiv 16 Dec), rules unread; I discount it. Earlier figures: our 5-20% misses were pre-announcement, not informative. Stage on 16th remains risk."
+    }
+   ],
+   "combined": 0.7556,
+   "calibrated": 0.8587,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "base-rate": 1,
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1,
+     "outsider": 1
+    },
+    "platt": {
+     "a": 0.2491,
+     "b": 1.3778
+    },
+    "version": "2026-12-14"
+   },
+   "blind_calibrated": 0.7205,
+   "published": 0.72,
+   "adjustment": "Published 0.72, not the calibrated 0.86: three of five final estimates (base-rate, adversarial, anchor) say their rise from the blind figure rests mainly on the Polymarket move, and the only new fact is one Telegram channel relayed by UNIAN and Vesti.az, not two independent outlets or a primary source (UPDATE.md 2a.2b), so the market may not set the size; the calibrated blind ensemble, which includes the fact but no market, is 0.72.",
+   "disagreement": {
+    "cause": "genuine",
+    "note": "Spread 0.71–0.80. Base-rate, adversarial and anchor rest mainly on the same market (Polymarket any exchange by 15 Dec, 0.555 → 0.935), which most likely reacts to the same Telegram report: on that part the five are one opinion, not five."
+   },
+   "decomposition": {
+    "morning": {
+     "p_held": 0.5354,
+     "p_if_held": 0.99
+    },
+    "afternoon": {
+     "p_held": 0.7273,
+     "p_if_held": 0.99
+    },
+    "moved": "p_held",
+    "note": "The new fact is about timing (the exchange starting on the 15th rather than the 16th or later); if held, YES is near certain because any stage counts."
+   },
+   "market": {
+    "p": 0.935,
+    "read_at": "2026-12-14T11:26:19Z",
+    "url": "https://polymarket.com/event/russia-x-ukraine-prisoner-exchange-byptptpt",
+    "note": "Window to 23:59 ET 15 Dec (≈06:59 Kyiv 16 Dec), any earlier date counts; settlement rules not read. Major-exchange market 0.645."
+   },
+   "red_team": {
+    "at": "2026-12-14T12:29:57+01:00",
+    "model": "claude-opus-5-5",
+    "case_for_morning": "The only new fact is one anonymous Telegram channel; \"practically\" agreed lists are not final; the swap announced on 12 November has slipped for a month and Budanov's earlier \"this week\" slipped too; Ushakov's 15–16 December leaves the 16th open; the market likely repriced on the same leak with thin volume and a wider window.",
+    "case_for_more": "The channel is close to Budanov, who runs the exchange machinery, and matches the Kremlin's 15–16 window, Witkoff's 14–20 and the Belarusian KGB's \"next week\"; a staged swap puts stage one on the first day; the Coordination HQ usually confirms only on the day; the market sits at 0.935 and its extra seven night hours are worth about 2 points.",
+    "stronger": "revision",
+    "why": "The morning view ignores a specific, date-naming insider report consistent with Ushakov's window; going higher would rest on a market reacting to that single channel, and the major-exchange market at 0.645 shows doubt. No official statement of 14 December found either way."
+   },
+   "inputs_note": "New facts: work/2026-12-16/afternoon-facts-ua-pow.md; signals: work/2026-12-16/afternoon-signals-ua-pow.md"
+  }
+ ],
+ "added": [],
+ "factcheck": {
+  "flags": 6,
+  "checked": 6,
+  "wrong": 2,
+  "right": 4,
+  "open": 0
+ },
+ "meta": {
+  "run": {
+   "started_at": "2026-12-14T12:20:00+01:00",
+   "finished_at": "2026-12-14T12:36:00+01:00",
+   "agents": 7,
+   "searches": 14
+  },
+  "unreachable": [
+   "usnews.com (curl HTTP/2 error)",
+   "scmp.com (HTTP 403)"
+  ],
+  "corrections": [
+   "cz-constitutional-court-poze: Lenzing Biocel Paskov makes dissolving pulp, not fibres",
+   "cz-brno-budget: Vozovna Komín is a trolleybus depot"
+  ],
+  "no_change": "Other claims checked: EP plenary agenda for 15 Dec unchanged before the opening sitting; G20 summit opened on schedule, Trump–Xi dinner still set for 15 Dec, no truce news (Putin to join remotely per Kremlin, not material); Chamber sitting at 14:15 on 15 Dec with print 265 unchanged; MF sets the diesel cap for 16 Dec on 15 Dec at 14:00, today's notice (for 15 Dec) comes after this freeze; no new facts on Aer Lingus, Brno, the Constitutional Court, ZEW or China retail.",
+  "findings": "work/2026-12-16/afternoon.md"
+ }
+}
