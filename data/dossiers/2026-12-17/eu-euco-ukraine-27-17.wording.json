@@ -1,0 +1,32 @@
+{
+ "claim": "At its meeting on Wednesday 16 December 2026 the European Council adopts conclusions on Ukraine in the name of all 27 member states, by 23:59 on 16 December.",
+ "runs": [
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-14T20:38:22Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The European Council meeting in Brussels on 16 December 2026 must adopt conclusions on Ukraine agreed by all 27 member states, with the adoption timestamped by 23:59 (Europe/Brussels) via a Council press release, António Costa's announcement, or agency reports, and the text published on consilium.europa.eu without any note indicating support by fewer than 27 states.",
+   "decided_by": "Official texts published on consilium.europa.eu, alongside timestamps from Council press releases, European Council President António Costa's announcements, or news agency reports."
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-14T20:38:24Z",
+   "ambiguous": true,
+   "scenario": "If adoption and its first announcement both occur at 23:59:30 Brussels time, one reader could count them as occurring by 23:59 because they fall within the last minute of 16 December. Another could resolve NO because the explicit event window ends at 23:59:00.",
+   "yes_requires": "At its 16 December 2026 meeting in Brussels, the European Council must adopt conclusions on Ukraine agreed by all 27 member states by 23:59 Brussels time. The official text must be published on consilium.europa.eu as European Council conclusions, not as a statement by the President or a subset of members or as a text supported by fewer than 27. A qualifying source must establish that the adoption ",
+   "decided_by": "The European Council adopts the conclusions. The official text on consilium.europa.eu establishes their status and whether they represent all 27; a timestamped Council press release, announcement by A"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-14T20:39:41Z",
+   "ambiguous": true,
+   "scenario": "The Ukraine text later appears on consilium.europa.eu as ordinary European Council conclusions with no 'firmly supported by' note, while the Council press release and Costa's post are first issued after 00:00 on 17 December and agency reports disagree, one timing adoption at 23:40 on 16 December and another after midnight. One reader treats the pre-midnight agency timing plus the unqualified text as YES; another applies the rule that an adoption first announced after 23:59 is NO.",
+   "yes_requires": "By 23:59 Europe/Brussels on 16 December 2026, the European Council meeting in Brussels adopts conclusions on Ukraine as European Council conclusions agreed by all 27 member states, shown by the text on consilium.europa.eu with no 'firmly supported by' fewer-than-27 note, together with a timestamp of that adoption by 23:59 from a Council press release, António Costa's post or remarks, or an agency ",
+   "decided_by": "The text published on consilium.europa.eu, together with timing in a Council press release, António Costa's post or remarks, or agency reports."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "claim": "In a Security Council straw poll held on Wednesday 16 December 2026, Rebeca Grynspan receives more 'encourage' votes than any other candidate.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-14T20:39:52Z",
+   "ambiguous": true,
+   "scenario": "If the Council holds two straw polls that day and qualifying reports show that Grynspan leads outright in the first but ties for first in the second, one reader could resolve YES because a qualifying poll gave her an outright lead, while another could resolve NO because the later poll is treated as decisive. The criterion does not specify which poll controls.",
+   "yes_requires": "A Security Council straw poll takes place within the stated December 16, 2026 window in New York time, and qualifying reports show that Rebeca Grynspan is a candidate and receives strictly more 'encourage' votes than every other candidate. A tie for first does not qualify. Unreported results leave the claim pending.",
+   "decided_by": "Results reported by Security Council Report, PassBlue, or 1 for 8 Billion, or by at least two of Reuters, AP, and AFP."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-14T20:39:56Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "A UN Security Council straw poll is held on 16 December 2026 (New York time) and the reported results show Rebeca Grynspan receiving strictly more 'encourage' votes than every other candidate.",
+   "decided_by": "Reports from Security Council Report, PassBlue, 1 for 8 Billion, or at least two of Reuters, AP, and AFP."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-14T20:40:39Z",
+   "ambiguous": true,
+   "scenario": "Those sources disagree, with one reporting Grynspan strictly ahead and another reporting a tie or a different leader, or two straw polls are held that day and she leads in only one.",
+   "yes_requires": "A Security Council straw poll is held on 16 December 2026 (America/New_York) and, in that poll, Rebeca Grynspan receives strictly more encourage votes than every other candidate.",
+   "decided_by": "The results as reported by Security Council Report, PassBlue, or 1 for 8 Billion, or by at least two of Reuters, AP, and AFP."
+  }
+ ]
+}

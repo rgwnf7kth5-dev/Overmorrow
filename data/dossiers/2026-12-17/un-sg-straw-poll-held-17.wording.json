@@ -1,0 +1,32 @@
+{
+ "claim": "On Wednesday 16 December 2026 the UN Security Council holds its eleventh straw poll on the selection of the next Secretary-General.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-14T20:39:41Z",
+   "ambiguous": true,
+   "scenario": "If a qualifying source reports that a straw poll took place in the window but identifies it as the tenth or twelfth, one reader could resolve YES because the criterion requires any straw poll, while another could resolve NO because the claim specifies the eleventh.",
+   "yes_requires": "UN Security Council members actually hold an informal ballot on Secretary-General candidates on 16 December 2026 between 00:00 and 23:59 New York time, and the ballot is reported by a qualifying source or combination of sources.",
+   "decided_by": "A report from the Council presidency, Security Council Report, PassBlue, or 1 for 8 Billion, or reports from at least two of Reuters, AP, and AFP. If no source has yet reported on the day, the claim r"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-14T20:39:47Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The members of the UN Security Council must hold a straw poll (informal ballot) on the candidates for Secretary-General on Wednesday, 16 December 2026 (00:00–23:59 America/New_York).",
+   "decided_by": "Reports by the UN Security Council's presidency, Security Council Report, PassBlue, 1 for 8 Billion, or by at least two of Reuters, AP, and AFP."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-14T20:41:40Z",
+   "ambiguous": true,
+   "scenario": "The Council presidency reports that a candidate straw poll was held on 16 December, while Security Council Report reports it was postponed and no ballot occurred that day. One reader treats the presidency report as enough for YES; another treats the postponement report as NO, because both sources are named and the criterion gives no conflict rule.",
+   "yes_requires": "UN Security Council members hold a straw poll (an informal ballot) on Secretary-General candidates on 16 December 2026 between 00:00 and 23:59 America/New_York, and that occurrence is reported by the Council presidency, Security Council Report, PassBlue, or 1 for 8 Billion, or by at least two of Reuters, AP, and AFP.",
+   "decided_by": "The named reporters: any one of the Council presidency, Security Council Report, PassBlue, and 1 for 8 Billion, or any two of Reuters, AP, and AFP. If none has reported, the claim stays pending rather"
+  }
+ ]
+}

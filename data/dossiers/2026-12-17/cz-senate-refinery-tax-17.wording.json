@@ -1,0 +1,32 @@
+{
+ "claim": "On Wednesday 16 December 2026 the Senate does not approve the extraordinary tax on refineries as passed by the Chamber of Deputies: it rejects the bill or returns it with amendments.",
+ "runs": [
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-14T20:40:05Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "On Wednesday 16 December 2026 (Europe/Prague), the Senate must vote to either reject Chamber print 311 (the bill introducing the extraordinary tax on refineries) or return it to the Chamber of Deputies with amendments.",
+   "decided_by": "The official record of the Senate or the Czech News Agency (ČTK)."
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-14T20:40:05Z",
+   "ambiguous": true,
+   "scenario": "If the Senate votes to reject or return the bill at 23:59:30 Prague time, a reader treating the criterion's '00:00–23:59' as including the whole final minute would resolve YES. A reader applying the event window's exact cutoff of 23:59:00 would resolve NO.",
+   "yes_requires": "On 16 December 2026, Prague time, the Senate votes to reject Chamber print 311, the bill introducing the extraordinary tax on refineries, or to return it to the Chamber of Deputies with amendments.",
+   "decided_by": "The Senate's vote, as documented in the official Senate record or reported by ČTK. An unpublished result remains pending."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-14T20:41:16Z",
+   "ambiguous": true,
+   "scenario": "If the Senate record and ČTK disagree—for example the record shows approval, a decision not to deal with print 311, or no vote that day, while ČTK reports rejection or a return with amendments—one reader can treat either source as enough for YES and the other can treat the official record as controlling and resolve NO.",
+   "yes_requires": "On 16 December 2026, from 00:00 through 23:59 Europe/Prague, the Senate adopts a vote rejecting Chamber print 311 (the bill introducing the extraordinary tax on refineries) or returning that bill to the Chamber with amendments.",
+   "decided_by": "The Senate's record or ČTK."
+  }
+ ]
+}

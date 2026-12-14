@@ -1,0 +1,32 @@
+{
+ "claim": "On Wednesday 16 December 2026, in Brussels, representatives of the European Union and India sign the EU–India free trade agreement.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-14T20:38:22Z",
+   "ambiguous": true,
+   "scenario": "If qualifying sources confirm that the agreement was signed in New Delhi within the stated Brussels-time window, one reader could resolve YES under the criterion, while another could resolve NO because the claim explicitly says the signing takes place in Brussels.",
+   "yes_requires": "EU and Indian representatives must formally sign the EU–India free trade agreement on 16 December 2026 within the stated Europe/Brussels time window. Initialling the agreement or issuing a joint statement does not count. The claim also specifies Brussels as the venue, but the criterion does not.",
+   "decided_by": "A report from the Council of the EU, the European Commission, or the Indian government (PIB or MEA), or reports from at least two of Reuters, AP, AFP, Bloomberg, and PTI. A lack of reporting alone lea"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-14T20:38:24Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Representatives of the European Union and India must formally sign the EU–India free trade agreement on Wednesday, 16 December 2026 (Europe/Brussels time), rather than merely issuing a joint statement or initialling the text.",
+   "decided_by": "Official reports from the Council of the EU, the European Commission, or the Indian government (PIB, MEA), or reports from at least two of the following news agencies: Reuters, AP, AFP, Bloomberg, PTI"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-14T20:40:00Z",
+   "ambiguous": true,
+   "scenario": "A listed official source says the parties “signed the EU–India FTA” that day, but the same facts describe an interim or early-harvest deal, a text under another title, or only initialling or a joint announcement. One reader treats the source’s “signed” wording as YES; the other treats it as a partial substitute or initialling only and resolves NO.",
+   "yes_requires": "On 16 December 2026, between 00:00 and 23:59 Europe/Brussels, representatives of both the EU and India sign the EU–India free trade agreement itself—not a postponement, a joint statement, or initialling only—and that signing is reported by the Council of the EU, the European Commission, or the Indian government (PIB or MEA), or by at least two of Reuters, AP, AFP, Bloomberg, and PTI.",
+   "decided_by": "The Council of the EU, the European Commission, or the Indian government (PIB, MEA), or otherwise two of Reuters, AP, AFP, Bloomberg, and PTI."
+  }
+ ]
+}

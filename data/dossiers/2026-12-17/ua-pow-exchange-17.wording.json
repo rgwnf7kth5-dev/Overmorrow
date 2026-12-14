@@ -1,0 +1,32 @@
+{
+ "claim": "By the end of Wednesday 16 December 2026, Russia and Ukraine have carried out, on 15 or 16 December, prisoner exchanges returning at least 300 people to each side.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-14T20:39:32Z",
+   "ambiguous": true,
+   "scenario": "If an exchange begins late on December 16 and 300 people are handed over to Ukraine before the cutoff but the reciprocal handover of 300 to Russia finishes just after it, one reader could count the entire exchange as a December 16 event. Another could count only the people actually handed over within the window.",
+   "yes_requires": "One or more prisoner exchanges carried out within the stated December 15–16, 2026 window in Europe/Kyiv must return at least 300 people to Ukraine and at least 300 to Russia. Returns may be added across qualifying exchanges, but each side must meet the threshold separately.",
+   "decided_by": "Reports from both (1) Ukraine’s Coordination Headquarters for the Treatment of Prisoners of War or President Zelensky and (2) the Russian Defence Ministry, or reports from at least two of Reuters, AP,"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-14T20:39:38Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Prisoner exchanges between Russia and Ukraine carried out on 15 or 16 December 2026 (Europe/Kyiv time) must return a combined total of at least 300 people to Ukraine and at least 300 people to Russia.",
+   "decided_by": "Reports from both a specified Ukrainian official source (Coordination Headquarters for the Treatment of Prisoners of War or President Zelensky) and the Russian Defence Ministry, or reports from at lea"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-14T20:41:03Z",
+   "ambiguous": true,
+   "scenario": "An exchange on 16 December is reported by the Coordination Headquarters and Zelensky as 320 people to each side, by the Russian Defence Ministry as 270 to each side, and by Reuters and AP only by quoting both figures. One reader treats the Ukrainian total, echoed by two wires, as enough for YES; another treats the ministry’s lower figure as fewer than 300 per side and resolves NO; a third finds the threshold not established by the required sources and leaves it unresolved.",
+   "yes_requires": "Prisoner exchanges carried out on 15 and/or 16 December 2026 (Europe/Kyiv, through 23:59 on 16 December) must, across those two days combined, return at least 300 people to Ukraine and at least 300 to Russia, and that result must be reported either by Ukraine’s Coordination Headquarters for the Treatment of Prisoners of War or President Zelensky and also by the Russian Defence Ministry, or by at l",
+   "decided_by": "The named reports: a Ukrainian official source (Coordination Headquarters or Zelensky) together with the Russian Defence Ministry, or any two of Reuters, AP, AFP and BBC. If none has reported, the cla"
+  }
+ ]
+}

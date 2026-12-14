@@ -1,0 +1,32 @@
+{
+ "claim": "On Wednesday 16 December 2026 the European Council appoints Pablo Hernández de Cos President of the European Central Bank.",
+ "runs": [
+  {
+   "provider": "google",
+   "model": "gemini-4-argon",
+   "at": "2026-12-14T20:38:26Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The European Council must formally appoint Pablo Hernández de Cos as President of the ECB on 16 December 2026 (Europe/Brussels time), as published by the European Council or the ECB.",
+   "decided_by": "Official publications by the European Council or the European Central Bank."
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-14T20:38:29Z",
+   "ambiguous": true,
+   "scenario": "If the European Council publishes its conclusions for the day without mentioning an appointment, one reader may treat that silence as enough to resolve NO after the window closes. Another may keep the claim pending because neither official source has explicitly confirmed that no decision was taken. The criterion does not specify what evidence is sufficient for NO.",
+   "yes_requires": "The European Council must formally adopt a decision appointing Pablo Hernández de Cos as ECB President on 16 December 2026, Brussels time. The European Council or the ECB must publish confirmation of the decision, but publication need not occur that day.",
+   "decided_by": "The European Council makes the appointment; official publication by the European Council or the ECB provides the evidence for resolution."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-14T20:39:31Z",
+   "ambiguous": true,
+   "scenario": "On 16 December the European Council publishes conclusions or a press release saying it has appointed him, while the formal legal appointment decision is adopted or dated on another day, or the text only records a political agreement. One reader treats that 16 December publication as the formal appointment (YES); another treats only a legal appointment decision taken inside the window as sufficient (NO). They can also split if the European Council and the ECB give different decision dates.",
+   "yes_requires": "The European Council must formally take an appointment decision making Pablo Hernández de Cos President of the ECB on Wednesday 16 December 2026 between 00:00 and 23:59 Europe/Brussels, as shown by a publication of the European Council or the ECB. A recommendation, political endorsement, or decision taken on another day does not count; if that outcome is not yet published, the claim stays pending ",
+   "decided_by": "A publication by the European Council or the ECB that the formal appointment decision was taken on that day."
+  }
+ ]
+}
