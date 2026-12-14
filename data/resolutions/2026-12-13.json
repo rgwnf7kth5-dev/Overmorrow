@@ -2,11 +2,8 @@
   "edition": "2026-12-13",
   "meta": {
     "unreachable": [],
-    "pending": [
-      "us-funding-signed-13",
-      "us-funding-friday-13"
-    ],
-    "pending_note": "Run of 13 Dec 05:00: all 7 claims due today resolved. us-funding-signed-13 and us-funding-friday-13 are not yet due (14 Dec 05:00; the validator refuses results before the deadline); the White House statement already says H.R. 1520 was signed on Saturday 12 December 2026 (https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/), which would make signed-13 YES and friday-13 NO."
+    "pending": [],
+    "pending_note": "Run of 13 Dec 05:00: all 7 claims due today resolved. us-funding-signed-13 and us-funding-friday-13 are not yet due (14 Dec 05:00; the validator refuses results before the deadline); the White House statement already says H.R. 1520 was signed on Saturday 12 December 2026 (https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/), which would make signed-13 YES and friday-13 NO. Run of 14 Dec 05:05: both resolved from the White House statement (signed-13 YES, friday-13 NO)."
   },
   "results": [
     {
@@ -125,6 +122,40 @@
         ],
         "disagree": [],
         "note": "Both report Tomášová and Ondráček third."
+      }
+    },
+    {
+      "claim": "us-funding-signed-13",
+      "outcome": "yes",
+      "evidence": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+      "note": "The White House statement (posted 12 Dec 17:51 UTC) says that on Saturday 12 December 2026 the President signed H.R. 1520, giving full-year FY2027 funding for three acts and continuing appropriations to the other federal agencies through 19 March 2027, i.e. all twelve acts, inside the window.",
+      "resolved_at": "2026-12-14T05:05:00+01:00",
+      "held": true,
+      "ambiguous": false,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both cite the same White House statement; on a second look it is the source the criterion names and it dates the signing to Saturday 12 December."
+      }
+    },
+    {
+      "claim": "us-funding-friday-13",
+      "outcome": "no",
+      "evidence": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+      "note": "The White House statement gives Saturday 12 December 2026, not Friday 11 December, as the day the President signed H.R. 1520, so the bill was not signed before funding lapsed at midnight on Friday.",
+      "resolved_at": "2026-12-14T05:05:00+01:00",
+      "held": true,
+      "ambiguous": false,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both read the same White House statement giving Saturday 12 December as the signing day."
       }
     }
   ],

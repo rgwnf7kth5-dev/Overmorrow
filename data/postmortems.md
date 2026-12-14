@@ -347,3 +347,9 @@ The cabinet approved joining the second round of the EU's SAFE defence loans on 
 - Pending · us-funding-signed-13 and us-funding-friday-13 (deadline 14 Dec 05:00): the White House says H.R. 1520 was signed on Saturday 12 Dec; the next run should record signed yes, Friday no.
 - Coverage · edition 2026-12-12: see data/coverage/2026-12-12.json; 10 significant events, 2 covered, 1 dropped, 7 missed, none announced in advance. Edition 2026-12-13: see data/coverage/2026-12-13.json; 9 events, 4 covered, 2 dropped, 3 missed. Sweep gap: the Slovak parliament's fast-tracked vote on the Fico government's criminal-law changes (12 Dec); the National Council's session schedule was added to pipeline/sources.json.
 - Audit · five results audited (eu-cages-adopted-10, eu-diversifyeu-readi-10, us-cpi-nov-11, de-mpk-second-11, cz-cpi-nov-confirmed-11); data/audits/2026-12-10.json and 2026-12-11.json.
+
+### 2026-12-14 run
+- Resolved · us-funding-signed-13 (94%, came true) and us-funding-friday-13 (38%, failed) of edition 2026-12-13, both from the White House statement that H.R. 1520 was signed on Saturday 12 Dec. No miss at 70% or more, nothing ambiguous or void. New reference classes us-president-signs-stopgap-by-stated-day (1/0) and us-stopgap-signed-before-lapse (0/1).
+- Pending · none. Claims of edition 2026-12-14 fall due on 15 Dec 05:00.
+- Coverage · edition 2026-12-14: see data/coverage/2026-12-14.json; 13 significant events, 5 covered, 2 dropped (Eisenkot government's first steps, Lisnard's campaign launch), 6 missed, none announced in advance (Barič mourning, Ningxia earthquake, Colombian and Indonesian military deaths, the ČT/Kantar poll, Babiš's Sunday interview and the maternity-ward dispute). No source added.
+- Audit · `node scripts/audit.mjs sample` lists no unaudited results; nothing to audit.
