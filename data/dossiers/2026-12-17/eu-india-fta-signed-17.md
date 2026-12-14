@@ -1,0 +1,75 @@
+# eu-india-fta-signed-17
+
+- **Claim:** On Wednesday 16 December 2026, in Brussels, representatives of the European Union and India sign the EU–India free trade agreement.
+- **Criterion:** YES if on Wednesday 16 December 2026 (Europe/Brussels, 00:00–23:59) representatives of the EU and of India sign the EU–India free trade agreement, as reported by the Council of the EU, the European Commission or the Indian government (PIB, MEA), or by two of Reuters, AP, AFP, Bloomberg, PTI. NO if no signing of the agreement takes place on that day (postponed, or replaced by a joint statement or an initialling only). If no source has reported on the day yet, the claim stays pending, not NO.
+- **Event window:** 2026-12-16T00:00+01:00 to 2026-12-16T23:59+01:00 (Europe/Brussels).
+- **Evidence time:** expected 2026-12-16 afternoon/evening (Council/Commission press release, PIB/MEA, agencies); hour of signing not published.
+- **Resolves by:** 2026-12-18T05:00+01:00.
+- **Written:** 2026-12-14T18:05Z. Read times in UTC.
+- **Case key used:** eu-india-fta-2026 (no better existing key in `case-ledger.mjs --list`).
+
+## Schedule
+- Council authorisation and date: Swarajya — https://swarajyamag.com/world/european-union-council-clears-india-eu-free-trade-agreement-for-signing-on-16-december-ahead-of-pm-modis-brussels-visit (published 2026-12-10T07:58+04:00, read 2026-12-14T17:57:38Z): "The Council of the European Union (EU) on Wednesday (9 December) authorised the signing and provisional application of the India-EU Free Trade Agreement … will be formally signed on 16 December on the sidelines of the India-EU leaders' meeting in Brussels, the EU Council said in a statement." (Council website itself refused scripted reading, HTTP 403; the Council statement is known here only through these reports and the quoted @EUCouncil post of 9 Dec.)
+- Business Today — https://www.businesstoday.in/world/story/brussels-greenlights-historic-eu-india-trade-pact-sets-december-16-signing-ceremony-572249-2026-12-10 (published 2026-12-10T07:43+05:30, read 2026-12-14T17:57:42Z): "The FTA is expected to be signed on December 16 in Brussels during Prime Minister Narendra Modi's visit on the margins of the EU-India leaders' meeting, followed by European Parliament consent, Council conclusion, and mutual notification for provisional application."
+- Von der Leyen (Politico interview, 11 Dec), via The Federal — https://thefederal.com/category/business/india-eu-fta-to-be-signed-during-pm-modis-brussels-visit-on-december-16-eu-chief-265950 (published 2026-12-12T14:13+05:30, read 2026-12-14T17:57:38Z): "As far as I understand, next week there will be no summit. We will meet with Prime Minister Modi to sign the free trade agreement. This is fantastic!"
+- European Parliament, week agenda 51-2026 (PDF) — https://www.europarl.europa.eu/pdfs/news/expert/agenda_week_by_day/51-2026/51-2026_en.pdf (dated week of 14 Dec, read 2026-12-14T17:58Z): Wednesday, "Brussels, Belgium … 15:00 President Metsola meets the President of the European Council António Costa / 17:15 President Metsola receives the Prime Minister of India Narendra Modi / President Metsola participates in the European Council".
+- EUbusiness week ahead — https://www.eubusiness.com/politics/eucalendar/ (published 2026-12-13T12:05Z, read 2026-12-14T17:58:28Z): EU leaders' meeting "limited to 16 December, when they will hold a dinner with Indian Prime Minister Narendra Modi."
+- Business Upturn (All India Radio bulletin) — https://businessupturn.com/nation/pm-modi-to-reach-brussels-for-india-eu-fta-signing-on-final-leg-of-tour (published 2026-12-14T15:53Z, read 2026-12-14T17:58:03Z): "Prime Minister Narendra Modi will arrive in Brussels, Belgium, on Wednesday … the India–EU Free Trade Agreement is to be signed on Wednesday"; "The Hindu BusinessLine says he is expected to sign the FTA with von der Leyen and European Council President António Costa."
+- **Not confirmed:** the hour of the signing and the signatories. No official programme (Council/Commission/MEA) with a time for the signing was read; the Council site refused access. The EP agenda places Modi in Brussels by 17:15 on 16 Dec; the leaders' dinner follows in the evening.
+
+## Facts
+- Indian side: MEA Secretary (West) Sibi George (special briefing, ~8 Dec), quoted in The Federal (URL above): "There is a strong political commitment on both sides to sign the agreement before the end of 2026, and I can confirm that things are going in the right direction and we hope that it will be signed during the visit". Same quote in Archyde (below). Note the hedged "we hope".
+- Programme of the visit, ANI via Asianet Newsable — https://newsable.asianetnews.com/world/eu-council-formally-authorizes-landmark-india-eu-free-trade-agreement-articleshow-lg9i7xc (published 2026-12-10T04:00+05:30, read 2026-12-14T17:57:44Z): "On December 16, he will hold a joint meeting with European Council President António Costa and European Commission President Ursula von der Leyen to sign the landmark FTA and review the India–EU Strategic Partnership, alongside engaging with European Parliament President Roberta Metsola, leaders of the 27 EU Member States, and the India–EU Business Roundtable. During the two-day visit, PM Modi will also call on King Philippe and hold bilateral talks with Belgian Prime Minister Bart De Wever."
+- MEA tour announcement, Deccan Herald — https://www.deccanherald.com/india/pm-modi-to-visit-czech-republic-canada-us-and-belgium-from-december-10-17-4245321 (published 2026-12-07T19:25+05:30, read 2026-12-14T17:57:42Z): Prague 10–11 Dec, Canada 11–12 Dec, G20 Miami 14–15 Dec, "His final stop will be in Belgium on December 16-17, where he will hold a joint-meeting with … Costa and … von der Leyen to review India-EU ties." (MEA statement itself does not mention the signing in this report.)
+- Business Standard — https://www.business-standard.com/economy/news/india-eu-trade-deal-to-be-signed-on-dec-16-during-pm-modi-s-brussels-visit-126120701332_1.html (published 2026-12-07T20:48+05:30, read 2026-12-14T17:58:28Z): headline "India-EU trade deal to be signed on Dec 16 during PM Modi's Brussels visit" (body not readable).
+- Language/legal procedure — Archyde — https://www.archyde.com/modi-to-travel-to-brussels-to-sign-eu-india-fta-in-december/ (published 2026-12-09T21:57Z, read 2026-12-14T17:58:16Z), citing Agence Europe: "EU Member States' ambassadors met in Coreper … agreed to sign the English version of the text so that both sides can conclude the accord before the end of the year, with revised translations in other official EU languages to follow". So legal scrubbing of all language versions is not a precondition for the 16 Dec signature.
+- GMF (Garima Mohan) — https://www.gmfus.org/news/europe-india-briefing-december-2026 (published 2026-12-09, read 2026-12-14T17:58:15Z): "Signing the recently concluded EU-India free trade agreement (FTA) is the main reason for the trip"; "Signing the FTA is undoubtedly the visit's most important outcome. It follows the conclusion of negotiations in January and the publication of the legal text over the summer." Modi and von der Leyen "expected to meet with a dozen CEOs". "European officials will push for an investment protection agreement, which is being negotiated." TTC restructuring and India's association to Horizon Europe "will become official".
+- Irritants (GMF, same URL): "The FTA does not exempt Indian steel from the CBAM. The deal, however, includes a two-year, €500 million package … Earlier this year, France and others had threatened to block the funds unless the EU took a more 'strategic and transactional approach'"; "next week will see the launch an 'EU-India Partnership Platform on Climate Support' with this €500 million"; "Officials on both sides want nothing to overshadow the FTA, and are currently in talks to resolve other hiccups like Indian access to steel scrap and ship recycling". Industrial Accelerator Act "Made in Europe" rules flagged as a second irritant. None of these is reported as a condition for signing.
+- Irish Presidency (Business Today, URL above): Helen McEntee, "The Irish Presidency has worked and will continue to work with member states and the Commission to ensure that businesses … can avail of the benefits of this deal as quickly as possible." The Council decision of 9 Dec covers signature and provisional application, i.e. member-state objections were settled at that vote (no vote breakdown seen).
+- Belgian bilateral: NationPress — https://www.nationpress.com/international/india-belgium-push-for-early-india-eu-fta (published 2026-12-08T23:03+05:30, read 2026-12-14T17:58:17Z): India and Belgium "agreed to work together for the early signing and implementation of the India-EU Free Trade Agreement". A headline on the Business Upturn page (read 2026-12-14T17:58Z) reads "Belgian PM Bart De Wever resigns after coalition fails to agree on budget" — article not opened, date not seen; affects at most the Belgian bilateral leg, not the EU signature.
+- Other possible signings/announcements on 16 Dec: investment protection agreement still "being negotiated" (GMF) — not ready to sign; GI agreement negotiated in parallel since June 2022 (The Federal; Commission trade page lists "Investment Protection Agreement | Geographical Indications Agreement", https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india_en, modified 2026-05-04, read 2026-12-14T17:57:54Z) — no report that it will be signed; EU–India Security and Defence Partnership was already signed in January 2026 (News On AIR, https://www.newsonair.gov.in/india-india-eu-security-defence-partnership-to-be-signed-today/, 2026-01-27 08:42 IST, read 2026-12-14T17:58:07Z: "Kaja Kallas, has said that the EU-India Security and Defence Partnership will be signed today"); climate support platform, TTC changes and Horizon Europe association expected (GMF).
+- Modi's travel: at the G20 in Miami 14–15 Dec (Deccan Herald); Brussels arrival Wednesday per AIR (Business Upturn). Overnight transatlantic travel; afternoon/evening Brussels programme (EP agenda 17:15).
+- Trade facts: talks began 2007, suspended 2013, resumed June 2022, concluded 27 Jan 2026; ~EUR 180bn annual trade; after signing needs EP consent and Council conclusion (Swarajya, Business Today).
+
+## Base rate
+- Wider class (slip): summit-or-visit — `node scripts/refdata/slip.mjs summit-or-visit` (run 2026-12-14T17:59Z): prior 0.04, own 0/59, slip rate 0.005 [estimate], n = 59. Differs: the claim needs a signature of a specific treaty, not just the meeting; a visit can take place while a signature is deferred.
+- hint (n = 2): summit-announces-concluded-agreement, own record yes 2 / no 0 (pipeline/reference-classes.json). hint (n = 2): visit-day-documents-signed-count, yes 2 / no 0. hint (n = 1): summit-or-visit-held yes 1 / no 0.
+- Record of EU trade-agreement signatures on the announced day (no full table available in pipeline/reference-data; examples read):
+  - CETA (EU–Canada): opposition from Wallonia "shortly before the planned signature"; signed Sunday 30 October 2016 after the intra-Belgian deal of 28 October (Wikipedia, https://en.wikipedia.org/wiki/Comprehensive_Economic_and_Trade_Agreement, read 2026-12-14T17:59Z). Mixed agreement; the blockage came before Council authorisation — here the Council decision is already adopted (9 Dec).
+  - EU–Mercosur: "Agreement signed 17 January 2026" (Wikipedia, https://en.wikipedia.org/wiki/EU%E2%80%93Mercosur_Association_Agreement, read 2026-12-14T17:59:13Z). The originally planned December 2025 signing date and its postponement could not be confirmed from a page read today.
+  - No wider class of ten EU FTA signings with announced dates exists in our reference data.
+
+## Case record
+## Case record: eu-india-fta-2026
+No earlier claim of this case in our editions.
+
+## Schedule slip
+- Slip class summit-or-visit: 0.005 (own 0/59) [estimate], `node scripts/refdata/slip.mjs summit-or-visit`.
+- Signs of movement: none found. Council authorised signature 9 Dec; Coreper chose an English-only signature text to keep the date; von der Leyen said on 11 Dec "We will meet with Prime Minister Modi to sign"; AIR on 14 Dec says signing "on Wednesday". Only hedge: MEA's "we hope that it will be signed during the visit" (~8 Dec). The European Council was cut to one evening (16 Dec) and the Modi dinner kept.
+
+## Risks
+- Late Indian internal procedure (Cabinet approval of signature) not reported either way; MEA language hedged.
+- Modi's travel from Miami delayed (G20 ends 15 Dec) — would push the programme, possibly to 17 Dec (he stays to 17 Dec): a signing on 17 Dec resolves NO.
+- Ceremony format: leaders could witness while ministers (e.g. trade commissioner/commerce minister) sign — still YES; but an "initialling" or exchange of a joint statement only would be NO.
+- Brussels security/disruption on summit day; Belgian government crisis (headline only) — marginal for the EU-level signature.
+- CBAM / €500m climate package dispute, steel scrap, IAA: flagged as irritants, not reported as conditions.
+- Reporting: Council site blocks scripted reading; resolution may rely on Commission/PIB or agencies.
+
+## Sources
+- https://swarajyamag.com/world/european-union-council-clears-india-eu-free-trade-agreement-for-signing-on-16-december-ahead-of-pm-modis-brussels-visit
+- https://thefederal.com/category/business/india-eu-fta-to-be-signed-during-pm-modis-brussels-visit-on-december-16-eu-chief-265950
+- https://www.businesstoday.in/world/story/brussels-greenlights-historic-eu-india-trade-pact-sets-december-16-signing-ceremony-572249-2026-12-10
+- https://www.deccanherald.com/india/pm-modi-to-visit-czech-republic-canada-us-and-belgium-from-december-10-17-4245321
+- https://newsable.asianetnews.com/world/eu-council-formally-authorizes-landmark-india-eu-free-trade-agreement-articleshow-lg9i7xc
+- https://businessupturn.com/nation/pm-modi-to-reach-brussels-for-india-eu-fta-signing-on-final-leg-of-tour
+- https://www.newsonair.gov.in/india-india-eu-security-defence-partnership-to-be-signed-today/
+- https://www.gmfus.org/news/europe-india-briefing-december-2026
+- https://www.archyde.com/modi-to-travel-to-brussels-to-sign-eu-india-fta-in-december/
+- https://www.nationpress.com/international/india-belgium-push-for-early-india-eu-fta
+- https://www.europarl.europa.eu/pdfs/news/expert/agenda_week_by_day/51-2026/51-2026_en.pdf
+- https://www.eubusiness.com/politics/eucalendar/
+- https://www.business-standard.com/economy/news/india-eu-trade-deal-to-be-signed-on-dec-16-during-pm-modi-s-brussels-visit-126120701332_1.html
+- https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india_en
+- https://en.wikipedia.org/wiki/Comprehensive_Economic_and_Trade_Agreement
+- https://en.wikipedia.org/wiki/EU%E2%80%93Mercosur_Association_Agreement
+- Refused/empty: consilium.europa.eu (403), aninews.in (403), indiastrategic.in (406), mea.gov.in and pib.gov.in list pages (no items returned), en.wikipedia.org Japan–EU and EU–Vietnam pages (429).
