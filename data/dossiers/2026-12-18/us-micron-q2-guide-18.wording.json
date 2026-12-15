@@ -1,0 +1,32 @@
+{
+ "claim": "In its results published on Thursday 17 December 2026, Micron Technology guides revenue for its fiscal second quarter of 2027 with a midpoint of at least $67.0 billion.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-15T19:26:46Z",
+   "ambiguous": true,
+   "scenario": "If a qualifying release is posted at 23:59:30 ET, one reader could count it because the criterion’s 00:00–23:59 wording can include the entire final minute. Another could resolve it NO because the explicit event window ends at 23:59:00 ET.",
+   "yes_requires": "Micron must publish its fiscal Q1 2027 results release on investors.micron.com within the specified December 17, 2026 Eastern Time window, and the release’s Business Outlook table must give fiscal Q2 2027 revenue guidance with a midpoint of at least $67.0 billion.",
+   "decided_by": "The publication time and Business Outlook table of Micron’s official investor-relations release, with copies on GlobeNewswire and SEC.gov as corroboration. If the release was published in time but the"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-15T19:26:55Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Micron Technology must publish its Q1 FY2027 earnings press release on 17 December 2026 (00:00–23:59 America/New_York) and include in its 'Business Outlook' table numerical Q2 FY2027 revenue guidance whose midpoint is $67.0 billion or greater.",
+   "decided_by": "Micron Technology's Q1 FY2027 results press release published on investors.micron.com (with copies on GlobeNewswire and sec.gov)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-15T19:29:04Z",
+   "ambiguous": true,
+   "scenario": "On 17 December the investors.micron.com release first shows a fiscal Q2 2027 revenue midpoint of $68.0 billion and later the same day shows $64.0 billion, while the GlobeNewswire copy and the sec.gov exhibit do not all match one figure. One careful reader treats the first IR posting as decisive and resolves YES; another treats the corrected IR text or the SEC copy as decisive and resolves NO.",
+   "yes_requires": "Micron's Q1 fiscal 2027 results press release must be published on investors.micron.com on 17 December 2026 between 00:00 and 23:59 America/New_York, and its Business Outlook table must give numerical revenue guidance for fiscal Q2 2027 whose midpoint—the central figure of an \"$X billion ± $Y\" guide, or the centre of a stated range—is $67.0 billion or more.",
+   "decided_by": "The Business Outlook table in that Micron press release on investors.micron.com (the criterion also cites copies on GlobeNewswire and sec.gov)."
+  }
+ ]
+}

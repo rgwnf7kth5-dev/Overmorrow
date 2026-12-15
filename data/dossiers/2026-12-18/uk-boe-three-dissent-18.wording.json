@@ -1,0 +1,32 @@
+{
+ "claim": "At least three of the nine members of the Bank of England's Monetary Policy Committee vote against the Bank Rate decision published on Thursday 17 December 2026 (a majority of 6–3 or narrower).",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-15T19:23:57Z",
+   "ambiguous": true,
+   "scenario": "If one member does not vote and the decision passes 5–3, one reader could resolve YES because three members dissented, while another could resolve NO because the wording assumes nine voters and lists only 6–3 and 5–4 as qualifying splits.",
+   "yes_requires": "The Bank of England must publish its Bank Rate decision on 17 December 2026, London time, and the official voting record must show at least three members voting against the adopted Bank Rate in favor of a higher or lower rate.",
+   "decided_by": "The Bank of England’s publication date and the Bank Rate vote recorded in its official Monetary Policy Summary and minutes. If publication that day is confirmed but the page cannot yet be read, the cl"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-15T19:24:15Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Bank of England must publish its Monetary Policy Summary and minutes on 17 December 2026 (London time) recording that three or more Monetary Policy Committee members voted against the carried Bank Rate proposition, preferring a higher or lower rate.",
+   "decided_by": "The Monetary Policy Summary and minutes published by the Bank of England."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-15T19:26:11Z",
+   "ambiguous": true,
+   "scenario": "One member is absent or a seat is vacant and the minutes record a 5–3 (or 4–3) Bank Rate vote, so three or more members preferred a different rate, but the majority is not 6–3 or 5–4. One reader treats 'three or more' as decisive and resolves YES; another treats the parenthetical '6–3 or 5–4' and 'of the nine members' as exhaustive, so the specified majority did not occur, and does not resolve YES (or resolves NO).",
+   "yes_requires": "The Bank of England's Monetary Policy Summary and minutes published on Thursday 17 December 2026 (00:00–23:59 London time) record that three or more MPC members voted against the Bank Rate proposition that was carried, preferring a Bank Rate different from the one set, higher or lower (a majority of 6–3 or 5–4).",
+   "decided_by": "The Monetary Policy Summary and minutes published by the Bank of England that day"
+  }
+ ]
+}

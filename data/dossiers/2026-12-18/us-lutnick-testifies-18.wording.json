@@ -1,0 +1,32 @@
+{
+ "claim": "On Thursday 17 December 2026 Commerce Secretary Howard Lutnick testifies in person at a public hearing of the US Senate Banking Committee.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-15T19:25:24Z",
+   "ambiguous": true,
+   "scenario": "Lutnick testifies in person at a hearing open to the public, but the live stream fails and the committee later posts the full video. One reader could count the online recording as a webcast; another could require a live broadcast.",
+   "yes_requires": "On December 17, 2026, within the specified America/New_York window, Howard Lutnick must appear in person as Commerce Secretary and as a witness, and answer senators’ questions at an open, public, webcast hearing of the Senate Committee on Banking, Housing, and Urban Affairs.",
+   "decided_by": "Evidence on the committee’s website or in its video, or reports from at least two of CBS News, NPR, Bloomberg, NBC News, CNBC, Reuters, and AP. A lack of reporting on the day leaves the claim pending,"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-15T19:25:35Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Howard Lutnick, serving as Commerce Secretary, must physically appear as a witness and answer senators' questions during an open, webcast hearing of the US Senate Committee on Banking, Housing, and Urban Affairs on 17 December 2026 (Eastern Time).",
+   "decided_by": "Official website or video of the Senate Banking Committee (banking.senate.gov), or reporting from at least two of CBS News, NPR, Bloomberg, NBC News, CNBC, Reuters, and AP."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-15T19:26:50Z",
+   "ambiguous": true,
+   "scenario": "The hearing is moved from morning to later the same day and described as postponed, but Lutnick still appears in person that afternoon, answers questions at a public webcast Banking Committee hearing, and the committee site plus two listed outlets report it. One reader applies the explicit NO-if-postponed rule; the other treats a same-day delay as YES because the required testimony occurred inside the window.",
+   "yes_requires": "On 17 December 2026 from 00:00 through 23:59 America/New_York, Howard Lutnick, as Commerce Secretary, physically appears as a witness and answers senators' questions at an open public webcast hearing of the Senate Committee on Banking, Housing, and Urban Affairs, and that is shown by banking.senate.gov (website or video) or reported by at least two of CBS News, NPR, Bloomberg, NBC News, CNBC, Reut",
+   "decided_by": "The Senate Banking Committee website or video at banking.senate.gov, or any two of CBS News, NPR, Bloomberg, NBC News, CNBC, Reuters, and AP."
+  }
+ ]
+}

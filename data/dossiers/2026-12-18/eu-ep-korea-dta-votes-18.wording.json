@@ -1,0 +1,32 @@
+{
+ "claim": "On Thursday 17 December 2026 the European Parliament gives its consent to the EU–South Korea Digital Trade Agreement with at least 450 votes in favour.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-15T19:27:07Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "On Thursday 17 December 2026, Europe/Paris time, the European Parliament's plenary must give consent to the conclusion of the EU–South Korea Digital Trade Agreement (2025/0273(NLE), report A10-0319/2026) with at least 450 votes in favour. The separate vote on the accompanying resolution does not count.",
+   "decided_by": "The European Parliament's published voting results or official press release. If the consent vote has taken place but its results have not yet been published, the claim remains pending."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-15T19:27:29Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "On 17 December 2026 (Europe/Paris time), the European Parliament plenary must vote to give consent to the EU–South Korea Digital Trade Agreement (procedure 2025/0273(NLE), report A10-0319/2026) with 450 or more votes in favour, excluding any separate vote on the accompanying non-legislative resolution (2025/0273M(NLE)).",
+   "decided_by": "The European Parliament's published results of votes or official press release."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-15T19:27:54Z",
+   "ambiguous": true,
+   "scenario": "The roll-call results and the press release disagree across the threshold (for example results show 449 in favour and the press release says 451), or a later corrigendum changes the first published figure from 449 to 450 or more. The criterion accepts either source and does not say whether a correction supersedes the original publication, so two careful readers can resolve YES and NO from the same documents.",
+   "yes_requires": "On 17 December 2026 (Europe/Paris, 00:00–23:59) the European Parliament plenary votes to give consent to the conclusion of the EU–Korea Digital Trade Agreement (2025/0273(NLE), report A10-0319/2026) and that consent vote has 450 or more votes in favour in the Parliament’s published results of votes or press release. The accompanying resolution vote does not count.",
+   "decided_by": "The European Parliament’s published results of votes or its press release"
+  }
+ ]
+}

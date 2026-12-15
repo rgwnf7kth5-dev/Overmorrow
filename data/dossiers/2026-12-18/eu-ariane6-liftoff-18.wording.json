@@ -1,0 +1,32 @@
+{
+ "claim": "Ariane 6 flight VA272 carrying the Metop-SGB1 weather satellite lifts off from Europe's Spaceport in Kourou on Thursday 17 December 2026, Kourou time (by 23:59 in French Guiana, which is 03:59 CET on Friday 18 December).",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-15T19:26:54Z",
+   "ambiguous": true,
+   "scenario": "If lift-off is reported at 23:59:30 Kourou time on 17 December, one reader could count it as YES because the wording 'by 23:59' can include the entire 23:59 minute. Another could count it as NO because the explicit event window ends at 23:59:00.",
+   "yes_requires": "Ariane 6 flight VA272 carrying Metop-SGB1 must lift off from the Guiana Space Centre in Kourou on 17 December 2026 within the specified Kourou-time window (UTC−3). Later mission failure or failure to separate the satellite does not change a YES.",
+   "decided_by": "The reported lift-off time from Arianespace, ESA, EUMETSAT, CNES, or an established outlet reporting it. If no source has yet reported whether lift-off occurred, the claim remains pending."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-15T19:27:03Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Ariane 6 flight VA272 carrying the Metop-SGB1 satellite must lift off from the Guiana Space Centre in Kourou between 00:00 and 23:59 local time (UTC−3) on 17 December 2026, regardless of whether the mission subsequently succeeds or fails.",
+   "decided_by": "The official lift-off time reported by Arianespace, ESA, EUMETSAT, CNES, or established news outlets reporting their figures."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-15T19:28:30Z",
+   "ambiguous": true,
+   "scenario": "Every source timestamps liftoff at 23:59:30 America/Cayenne. One reader treats the window as ending at 23:59:00 and resolves NO; another reads “by 23:59” and “on Thursday 17 December” as including that whole minute and resolves YES.",
+   "yes_requires": "Ariane 6 flight VA272 carrying Metop-SGB1 must lift off from the Guiana Space Centre in Kourou at a reported time within 00:00–23:59 America/Cayenne on 17 December 2026 (event window ending 23:59:00). Later failure or non-separation still counts.",
+   "decided_by": "The lift-off time given by Arianespace, ESA, EUMETSAT or CNES, or an established outlet reporting it."
+  }
+ ]
+}

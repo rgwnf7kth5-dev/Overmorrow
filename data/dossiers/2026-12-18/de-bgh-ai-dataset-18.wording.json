@@ -1,0 +1,32 @@
+{
+ "claim": "On Thursday 17 December 2026 Germany's Federal Court of Justice refers questions on the text-and-data-mining exceptions to the Court of Justice of the EU in photographer Robert Kneschke's case against LAION, instead of deciding the appeal itself.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-15T19:26:14Z",
+   "ambiguous": true,
+   "scenario": "If the court allows part of the appeal but stays the remaining proceedings and refers a question to the CJEU, one reader could apply the YES rule for a stay and referral, while another could apply the express NO rule for allowing the appeal in part. The criterion does not say which rule takes precedence.",
+   "yes_requires": "On 17 December 2026, within the stated Europe/Berlin window, the I. Zivilsenat of Germany’s Federal Court of Justice must pronounce an order in case I ZR 281/25 that stays proceedings and refers at least one question of its own to the Court of Justice of the EU for a preliminary ruling.",
+   "decided_by": "What the I. Zivilsenat pronounces that day, as stated in a BGH press release or reported by dpa. If a decision was pronounced but its content has not yet been reported, the claim stays pending."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-15T19:26:48Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "On 17 December 2026 (Europe/Berlin time), the I. Zivilsenat of the Bundesgerichtshof must pronounce an order in case I ZR 281/25 staying the proceedings and referring one or more questions to the Court of Justice of the EU for a preliminary ruling.",
+   "decided_by": "The Bundesgerichtshof's press release or reporting by dpa."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-15T19:27:57Z",
+   "ambiguous": true,
+   "scenario": "The senate pronounces an order in I ZR 281/25 on 17 December 2026, but by 23:59 Europe/Berlin neither the BGH press release nor dpa has reported whether it stayed the case and referred questions or instead decided the appeal. One reader applies the event-window rule that an event not shown to occur in the window is NO; the other applies the criterion’s rule that a pronounced but still unreported decision stays pending, not NO.",
+   "yes_requires": "On 17 December 2026, from 00:00 through 23:59 Europe/Berlin, the I. Zivilsenat of the Bundesgerichtshof pronounces in case I ZR 281/25 an order that stays the proceedings and refers one or more questions to the CJEU for a preliminary ruling, and that outcome is stated in a BGH press release or reported by dpa.",
+   "decided_by": "The I. Zivilsenat’s pronouncement in I ZR 281/25, as stated in the BGH press release or reported by dpa."
+  }
+ ]
+}

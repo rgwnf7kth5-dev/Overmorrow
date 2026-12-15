@@ -1,0 +1,32 @@
+{
+ "claim": "The maximum retail price of diesel that the Czech Finance Ministry sets on Thursday 17 December 2026 for Friday 18 December 2026 is lower than CZK 40.62 per litre.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-15T19:27:33Z",
+   "ambiguous": true,
+   "scenario": "If the ministry publishes a price of CZK 40.61 per litre and then issues a correction to CZK 40.62 per litre within the same window, one reader could use the original notice and resolve YES, while another could use the corrected price and resolve NO. The criterion does not say which notice controls.",
+   "yes_requires": "The Czech Finance Ministry must issue a notice in Cenový věstník within the stated 17 December 2026 Prague-time window that sets the maximum retail diesel price for 18 December 2026 at CZK 40.61 per litre or less. A timely notice that is not yet readable leaves the claim pending.",
+   "decided_by": "The Czech Finance Ministry’s official Cenový věstník notice establishes the price, and its issuance time determines whether it falls within the window."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-15T19:28:02Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Czech Ministry of Finance must issue a notice in the Cenový věstník on 17 December 2026 (by 23:59 Europe/Prague) setting the maximum retail price of diesel for 18 December 2026 at 40.61 CZK/l or lower.",
+   "decided_by": "The Cenový věstník (Price Bulletin) issued by the Czech Ministry of Finance."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-15T19:29:32Z",
+   "ambiguous": true,
+   "scenario": "A Cenový věstník dated 17 December 2026 sets the 18 December diesel maximum at 40.50 CZK/l but is first posted or readable after 23:59 that day. One reader treats the printed issue date as issuance inside the window and resolves YES; another treats actual publication as outside the window and resolves NO.",
+   "yes_requires": "The Cenový věstník issued on 17 December 2026 states a maximum diesel price for 18 December 2026 of 40.61 CZK per litre or lower, and that notice is issued by 23:59 Europe/Prague on 17 December 2026.",
+   "decided_by": "The diesel maximum price in the Czech Finance Ministry’s Cenový věstník issued on 17 December 2026 for 18 December 2026."
+  }
+ ]
+}
