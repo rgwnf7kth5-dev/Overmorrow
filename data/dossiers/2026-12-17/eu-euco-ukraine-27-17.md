@@ -84,3 +84,11 @@ Earlier claims of this running story in our editions, oldest first (1; 0 still p
 - https://www.noviny.sk/zahranicie/1148029-nocny-samit-priniesol-dohodu-eu-schvalila-pozicku-pre-ukrajinu-vo-vyske-90-miliard
 - https://www.ceskenoviny.cz/ (front page) and https://www.ceskenoviny.cz/zpravy/moskva-oznamila-ze-pristoupi-na-primeri-s-ukrajinou-od-24-do-26-prosince/2914370
 - Refused/unreadable: consilium.europa.eu (403), data.consilium.europa.eu PDFs (reader cannot parse PDF), euronews.com (406), censor.net (403).
+
+
+## Overnight facts (morning of 15 December 2026, about 05:00 CET)
+
+- European Council President António Costa's invitation letter (14 Dec, about 21:00 CET; read through Ukrinform, https://www.ukrinform.net/rubric-polytics/4195235-eu-leaders-to-reaffirm-support-for-ukraine-agree-on-tougher-pressure-on-russia-at-dec-16-summit.html, because consilium.europa.eu refuses the reader): "It is important that we confirm, during this meeting, the European Union's continued firm and unwavering support for Ukraine and increasing pressure on Russia at this crucial juncture. I would therefore like us to approve conclusions to that effect."
+- Order of the evening: leaders' dinner with Modi at 20:00, before the European Council meeting begins; then the exchange with Metsola, the Irish Presidency and "One Europe, One Market", the ECB appointments and Ukraine. "The summit is expected to conclude on Wednesday evening." Ukraine is therefore not the only item.
+- Not resolved: no exact start after the dinner; nothing says that all 27 back the text; no new statement by Fico, Babiš or Magyar on this text was found.
+- Ministers agreed politically on the 22nd sanctions package on 14 Dec, with economic sanctions extended by three years instead of six months (https://www.eunews.it/en/2026/12/14/kallas-secures-the-22nd-package-of-sanctions-moscow-is-trying-to-divide-us-but-europe-remains-united-in-support-of-kyiv/); formal adoption is expected on Thursday 17 Dec. No state is reported as blocking it.

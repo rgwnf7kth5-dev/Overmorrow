@@ -77,3 +77,11 @@ Earlier claims of this running story in our editions, oldest first (1; 0 still p
 - https://aljazeera.com/news/2026/12/8/un-security-council-plans-record-11th-poll-to-agree-on-new-un-chief (AP/Reuters, read 2026-12-14T17:58Z)
 - https://www.un.org/securitycouncil/events/calendar (returned empty)
 - Earlier dossier: data/dossiers/2026-12-01/un-sg-poll-1.md
+
+
+## Overnight facts (morning of 15 December 2026, about 05:00 CET)
+
+- Reuters (14 Dec, via Al-Monitor, https://www.al-monitor.com/originals/2026/12/uk-said-oppose-uae-diplomat-top-un-job-says-it-will-push-stance-g20): "Another straw poll is expected on Wednesday."
+- Fox News Digital (14 Dec, https://www.foxnews.com/world/exclusive-inside-push-win-trumps-backing-next-un-chief): the 11th poll was postponed until Wednesday 16 Dec to allow for diplomatic discussions during the summit, from sources with knowledge of the matter.
+- BBC (15 Dec, https://www.bbc.com/news/articles/c615e85zzq7lo): ten rounds of inconclusive voting; an 11th is planned for Wednesday. The date no longer rests on PassBlue alone.
+- Security Council Report's What's in Blue index (read 04:59 CET) still carries no preview of an eleventh poll; no hour is published. No further postponement is reported.
