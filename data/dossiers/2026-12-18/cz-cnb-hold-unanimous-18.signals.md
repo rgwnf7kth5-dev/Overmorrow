@@ -25,3 +25,6 @@ On average the outcome was 6 points more often no than our figures.
 
 ## Forecast board
 - Board question `cz-cnb-rate-4pct-dec` (data/watchlist.json) asks whether the repo rate stands at 4.00% or higher after the 17 December meeting: a different outcome (level, not the vote), so no `watch` link; its figure is not a signal for the vote ratio.
+
+## Added in the evening check (2026-12-15)
+- Correction: Kalshi does list the decision, https://kalshi.com/markets/kxcbdczech (`markets.mjs search KXCBDCZECH`, read 2026-12-15T20:19:19Z): "Will the Czech National Bank maintain the current rate at the December Bank Board monetary policy meeting?" Yes 0.99; "hike 1-25bps" Yes 0.01. It prices the rate decision only, not the vote ratio, so it does not match the claim; it bears on the first leg (the hold).
