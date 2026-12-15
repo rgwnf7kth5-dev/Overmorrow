@@ -983,6 +983,51 @@
      "market": null,
      "note": "Weekly re-forecast. The repo rate has stood at 4.00% since the November hike, so the question now asks only whether the Bank Board avoids a cut on 17 December; the flash estimate put November inflation at 2.4%, no board member has floated a cut, and Prime Minister Babiš's criticism of the bank over mortgage rates on 8 December has no bearing on the board's vote.",
      "note_cs": "Týdenní přepočet. Repo sazba je od listopadového zvýšení na 4,00 %, takže otázka už zní jen tak, zda bankovní rada 17. prosince sazby nesníží; předběžný odhad listopadové inflace vyšel na 2,4 %, žádný člen rady o snížení nemluví a kritika ČNB kvůli hypotékám, kterou 8. prosince pronesl premiér Babiš, na hlasování rady vliv nemá."
+    },
+    {
+     "at": "2026-12-15T19:22:58+01:00",
+     "p": 0.97,
+     "combined": 0.978,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.98,
+       "reason": "Reference class: central banks almost never move against a unanimous analyst consensus two days out; a move the opposite way (a cut) is rarer still. The repo rate is 4.00% since the November hike, ČTK's 13 Dec poll unanimously expects a hold and nobody mentions a cut, so only a cut would make this NO.",
+       "at": "2026-12-15T19:06:18+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.98,
+       "reason": "The repo rate has stood at 4.00% since the 5 November rise, so only a cut on 17 December makes this NO; every analyst ČTK polled on 13 December expects a hold, and no board member is on record favouring a cut (Seidler and Frait said on 9 December they lean to holding). A hike would also count as YES.",
+       "at": "2026-12-15T19:06:26+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.98,
+       "reason": "The other outcome needs a cut two days from now, and nothing supports it: the rate is 4.00% since 5 Nov, ČTK's analysts on 13 Dec unanimously expect a hold, none mentions a cut and early-2027 risks are described as tilted to a hike. Only an unforeseeable shock is left.",
+       "at": "2026-12-15T19:06:13+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.98,
+       "reason": "Anchor: Kalshi KXCBDCZECH-26DEC17 'maintain current rate' trades at 0.99, and a hike would also resolve YES, so the market-implied probability is about 0.99. ČTK's 13 Dec poll finds analysts unanimous for a hold at 4.00%, with nobody mentioning a cut. I shade slightly below the market only for publication or wording risk.",
+       "at": "2026-12-15T19:07:25+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.97,
+       "reason": "The repo rate is already 4.00% and the question only fails on a cut. Analysts polled by CTK on 13 Dec unanimously expect a hold, board members' comments point the same way and nobody mentions a cut. The residual is a surprise cut two days out.",
+       "at": "2026-12-15T19:05:53+01:00"
+      }
+     ],
+     "market": null,
+     "note": "Weekly re-forecast two days before the decision. The repo rate has stood at 4.00% since the rise of 5 November, so only a cut on 17 December would make this a no; every analyst in ČTK's survey of 13 December expects a hold and no board member has argued for a cut. (Forecasters at 0.97–0.98; the board's ceiling is 0.97.)",
+     "note_cs": "Týdenní přepočet dva dny před rozhodnutím. Repo sazba je od zvýšení z 5. listopadu na 4,00 %, takže odpověď „ne“ by znamenalo jen snížení 17. prosince; všichni analytici v anketě ČTK z 13. prosince čekají ponechání sazeb a žádný člen bankovní rady se pro snížení nevyslovil. (Odhady 0,97–0,98; strop nástěnky je 0,97.)"
     }
    ],
    "result": null
@@ -9021,6 +9066,57 @@
      "note": "Weekly re-forecast. Nothing in the past week has changed the picture ahead of the 17 December meeting: no new guidance from the Governing Council was found, and money markets still price a quarter-point increase almost fully. The risk remains a surprise hold if the December projections lower the inflation path.",
      "note_cs": "Týdenní přepočet. Před zasedáním 17. prosince se za poslední týden nic nezměnilo: Rada guvernérů nedala žádný nový signál a peněžní trhy dál téměř plně počítají se zvýšením o čtvrt procentního bodu. Rizikem zůstává překvapivé ponechání sazeb, pokud prosincová prognóza sníží výhled inflace.",
      "market_note": "Close match (25bp increase at the December 2026 meeting; our question counts any hike, so slightly broader). Volume about 55k USD, liquidity about 21k USD."
+    },
+    {
+     "at": "2026-12-15T19:22:58+01:00",
+     "p": 0.96,
+     "combined": 0.962,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.96,
+       "reason": "When all of a Reuters poll's economists (73 of 73 here) expect a move and markets fully price it, the ECB has very rarely surprised; the residual is the historical surprise rate of a few percent. The hike was signalled after the October meeting and no Governing Council member argues for a hold.",
+       "at": "2026-12-15T19:06:18+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.95,
+       "reason": "All 73 economists in the 7–9 December Reuters poll expect a 25 bp rise to 2.75%. MUFG and Danske say the move is fully priced, Nagel said a hike 'should be no surprise', and nobody on the Governing Council has argued for a hold. The remaining risk is a surprise hold after the soft November inflation reading (3.7%, core 2.4%) and the new staff projections.",
+       "at": "2026-12-15T19:06:26+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.95,
+       "reason": "The case for NO is a surprise hold if the December projections lower the inflation path, but all 73 economists in the Reuters poll expect +25 bp and the ECB rarely defies a unanimous, fully priced consensus two days out. I leave about 5% for a split Council choosing to wait.",
+       "at": "2026-12-15T19:06:13+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.98,
+       "reason": "Anchor: Polymarket 'ECB Interest Rates: December 2026' prices a 25 bp increase at 0.9985 and no change at 0.0015 (volume about 117k/182k), so any hike is about 0.999. All 73 economists in the Reuters poll (7–9 Dec) expect +25 bp, and MUFG and ING call it fully telegraphed and priced. I cap at 0.98 for the residual surprise-hold risk.",
+       "at": "2026-12-15T19:07:25+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.96,
+       "reason": "All 73 Reuters economists expect +25 bp on 17 Dec, MUFG calls it fully priced and AFP/Berenberg agree. No Governing Council member was found arguing for a hold. The remaining risk is a surprise hold after softer November inflation (3.7%) and lower energy prices.",
+       "at": "2026-12-15T19:05:53+01:00"
+      }
+     ],
+     "market": {
+      "source": "polymarket",
+      "kind": "exchange",
+      "p": 0.9985,
+      "read_at": "2026-12-15T18:00:00Z",
+      "note": "price of a 25 bp rise, as recorded in data/dossiers/2026-12-18/eu-ecb-hike-18.signals.md"
+     },
+     "note": "Weekly re-forecast two days before the decision. All 73 economists in the Reuters poll of 7–9 December expect a rise of 25 basis points to a 2.75% deposit rate, and no Governing Council member has argued publicly for a hold.",
+     "note_cs": "Týdenní přepočet dva dny před rozhodnutím. Všech 73 ekonomů v anketě agentury Reuters ze 7.–9. prosince čeká zvýšení depozitní sazby o 25 bazických bodů na 2,75 % a žádný člen Rady guvernérů se veřejně nevyslovil pro ponechání sazeb."
     }
    ],
    "result": null
@@ -19774,6 +19870,51 @@
      "note": "Trump and Zelensky announced on 11 December a finalised exchange of 1,702 for 1,702; Belarus says it will host it \"next week\" and the Kremlin names 15–16 December, which Kyiv has not confirmed. An exchange in two stages would be completed after the deadline of 23:59 CET on 15 December, and a single day reaches 1,000 a side only if it is front-loaded.",
      "note_cs": "Trump a Zelenskyj 11. prosince oznámili dojednanou výměnu 1702 za 1702 zajatců; Bělorusko uvádí, že ji bude hostit „příští týden“, a Kreml jmenuje 15.–16. prosinec, což Kyjev nepotvrdil. Výměna ve dvou etapách by skončila až po termínu 15. prosince 23:59 SEČ a během jediného dne by se hranice 1000 lidí na každé straně dosáhlo jen při nerovnoměrném rozložení.",
      "market_note": "The market asks about a \"major\" exchange by 23:59 Eastern time on 15 December: six hours more than our deadline and possibly a lower threshold than 1,000 a side, so its price is an upper bound for this question."
+    },
+    {
+     "at": "2026-12-15T19:22:58+01:00",
+     "p": 0.03,
+     "combined": 0.014,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.03,
+       "reason": "Only 500 per side had been returned on 15 Dec and the second day of the agreed exchange is 16 Dec, after the 23:59 CET deadline; the criterion needs a completed exchange of 1,000 per side within the window. The small residue covers an unannounced second batch tonight or a lenient reading of the two-day swap.",
+       "at": "2026-12-15T19:06:18+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.01,
+       "reason": "As of 18:42 CET on 15 December, Zelensky and the Russian defence ministry both report exactly 500 returned to each side. Every source (Lantratova, BelTA, BBC, DW) puts the second day on 16 December, after the 23:59 CET deadline. Only an unannounced second batch before midnight could make this YES.",
+       "at": "2026-12-15T19:06:26+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.01,
+       "reason": "Only 500 were returned to each side on 15 Dec and every source (Zelensky, the Russian ministry, BelTA, Lantratova) puts the second handover on 16 Dec, after the 23:59 CET deadline. YES would need an unannounced second batch of 500 each within hours, for which there is no sign.",
+       "at": "2026-12-15T19:06:13+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.01,
+       "reason": "Both sides report exactly 500 returned each on 15 Dec. BelTA, Lantratova and the BBC place the remainder on Wednesday 16 Dec, after the 23:59 CET 15 Dec deadline, so the agreed swap is completed only after the window closes. The only YES route would be an unreported second batch tonight, and nothing points to one.",
+       "at": "2026-12-15T19:07:25+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.02,
+       "reason": "Exactly 500 were returned to each side on 15 Dec, the first day. The second day is 16 Dec, after the 23:59 CET 15 Dec deadline, and the criterion window ends tonight. Only an unannounced second batch before midnight, or a lenient reading of a two-day exchange as one swap completed by the deadline, could produce YES.",
+       "at": "2026-12-15T19:05:53+01:00"
+      }
+     ],
+     "market": null,
+     "note": "On 15 December 500 prisoners were returned to each side in Belarus; the second day of the exchange is 16 December, after this question's deadline (15 December 23:59). The threshold of 1,000 each by the deadline is not met unless an unannounced batch arrives tonight; the question will be resolved by the next desk. (Forecasters at 0.01–0.03; the board's floor is 0.03.)",
+     "note_cs": "Dne 15. prosince se v Bělorusku vrátilo 500 zajatců na každou stranu; druhý den výměny připadá na 16. prosince, tedy po termínu této otázky (15. prosince 23:59). Hranice 1000 osob na každé straně do termínu není splněna, pokud dnes v noci nedorazí neohlášená skupina; otázku uzavře příští večerní směna. (Odhady 0,01–0,03; spodní mez nástěnky je 0,03.)"
     }
    ]
   },
@@ -22457,6 +22598,161 @@
      "market": null,
      "note": "New question. The Senate is expected to return the bill without the CZK 2,000 payment on 16 December; the coalition has 108 seats against the 101 needed to restore its text, but the Chamber votes only in mid-January and the third reading drew 96 votes. Promulgation by 31 January then depends on a quick signature by the President, who has 15 days.",
      "note_cs": "Nová otázka. Senát má 16. prosince novelu vrátit bez příspěvku 2000 korun; koalice má 108 hlasů proti 101 potřebnému k prosazení sněmovní verze, sněmovna ale bude hlasovat až v polovině ledna a ve třetím čtení pro novelu hlasovalo 96 poslanců. Vyhlášení do 31. ledna pak závisí na rychlém podpisu prezidenta, který má 15 dnů."
+    }
+   ]
+  },
+  {
+   "id": "eu-ukraine-clusters-opened-2026",
+   "scope": "europe",
+   "topic": "Ukraine's EU accession talks",
+   "question": "Will the EU formally open the last two negotiating clusters of the accession talks with Ukraine by 31 December 2026?",
+   "question_cs": "Otevře EU do 31. prosince 2026 formálně poslední dva klastry přístupových jednání s Ukrajinou?",
+   "criterion": "Yes if an intergovernmental conference with Ukraine formally opening the last two outstanding negotiating clusters is held, or the Council of the EU announces their formal opening, by 23:59 CET on 31 December 2026, according to consilium.europa.eu, the European Commission or two major outlets. A political agreement of the member states without the formal opening does not count. Otherwise no.",
+   "criterion_cs": "Ano, pokud se do 31. prosince 2026 23:59 SEČ uskuteční mezivládní konference s Ukrajinou, která formálně otevře poslední dva dosud neotevřené klastry jednání, nebo jejich formální otevření oznámí Rada EU, a to podle webu consilium.europa.eu, Evropské komise nebo dvou velkých médií. Politická shoda členských států bez formálního otevření se nepočítá. Jinak ne.",
+   "resolution_source": "https://www.consilium.europa.eu/en/press/press-releases/",
+   "opened": "2026-12-15",
+   "resolves_by": "2026-12-31T23:59:00+01:00",
+   "background": "The EU's enlargement working party (COELA) failed on 15 December to agree on opening the last two negotiating clusters with Ukraine: Hungary and Slovakia kept reservations, Slovakia linking its consent to the tracks of Serbia and Montenegro; seven states had been blocking on 11 December. Hungary has said it will not veto. The working party meets again on 17 December; an EU diplomat names the ambassadors' meeting of 21 December and an intergovernmental conference on 22 December, and European Pravda reports that without a green light by Friday 18 December the decision will almost certainly slip to 2027. Facts in data/dossiers/2026-12-18/eu-ukraine-clusters-agreed-18.md.",
+   "sources": [
+    {
+     "title": "Kyiv Independent: Ukraine, Moldova EU bids held up as Slovakia seeks to link accession to Serbia, Montenegro disputes",
+     "url": "https://kyivindependent.com/ukraine-moldova-eu-bids-held-up-as-slovakia-seeks-to-link-accession-to-serbia-montenegro-disputes/"
+    },
+    {
+     "title": "European Pravda, 15 Dec 2026",
+     "url": "https://www.eurointegration.com.ua/eng/news/2026/12/15/7252183/"
+    },
+    {
+     "title": "European Pravda, 15 Dec 2026",
+     "url": "https://www.eurointegration.com.ua/eng/news/2026/12/15/7252155/"
+    }
+   ],
+   "base_rate": null,
+   "history": [
+    {
+     "at": "2026-12-15T19:22:58+01:00",
+     "p": 0.3,
+     "combined": 0.298,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.22,
+       "reason": "In this file 0 of 2 planned steps were delivered on the day in December, and Hungary has blocked Ukraine's cluster openings repeatedly since 2024; here two holdouts (Hungary and Slovakia, the latter linking it to Serbia and Montenegro) must lift reservations on 17 Dec, then Coreper (~21 Dec) and an IGC (~22 Dec) must follow before the holidays. Hungary's promise not to veto and the Presidency's 'this week or early next' keep it plausible, but Hungary also floated late January and European Pravda says a miss by Friday means 2027.",
+       "at": "2026-12-15T19:06:18+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.25,
+       "reason": "Hungary and Slovakia kept their reservations at COELA on 15 December, after a planned opening on the same day had already failed. Slovakia ties its consent to Serbia and Montenegro, and Hungary has proposed waiting until the end of January. Even if the 17 December meeting agrees, Coreper (21 December), a ministers' written procedure and an intergovernmental conference (22 December, one diplomat's suggestion) must all follow before Christmas; European Pravda says that without a green light by Friday the decision will almost certainly slip to 2027. Hungary's promise not to veto and the Irish Presidency's 'this week or early next week' keep the chance real.",
+       "at": "2026-12-15T19:06:26+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.3,
+       "reason": "The YES case: Poland and France have dropped their demands, Hungary has a prime-ministerial decision not to veto, the working party meets again on 17 Dec and a diplomat sketches ambassadors on 21 Dec and the conference on 22 Dec. But Hungary and Slovakia still held reservations on 15 Dec, Slovakia has tied its consent to Serbia and Montenegro, Hungary proposes late January, both planned steps so far have failed, and the chain (COELA, Coreper, written procedure, conference) leaves no room for one more slip before the holidays.",
+       "at": "2026-12-15T19:06:13+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.22,
+       "reason": "No market exists, so this is a chain model. COELA failed on 15 Dec with Hungary and Slovakia holding reservations (0 of 2 planned steps delivered this month). I put P(agreement at COELA or the EUCO by about 18–21 Dec) at about 0.35, then Coreper on about 21 Dec, a written procedure and an IGC on about 22 Dec or at least before 31 Dec at about 0.65. European Pravda says that without a green light by Friday it slips to 2027, and Hungary proposes the end of January. ≈ 0.22.",
+       "at": "2026-12-15T19:07:25+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.55,
+       "reason": "COELA failed on 15 Dec over Hungary and Slovakia but meets again on 17 Dec. A diplomat names ambassadors on 21 Dec and an intergovernmental conference on 22 Dec, and Hungary promised not to veto. A formal opening is needed rather than a political deal, and Slovakia's stance plus the tight calendar leave real slippage risk.",
+       "at": "2026-12-15T19:05:53+01:00"
+      }
+     ],
+     "market": null,
+     "note": "New question. The member states' working party failed on 15 December to agree on opening Ukraine's last two negotiating clusters (reservations of Hungary and Slovakia) and returns to it on 17 December; a path exists (ambassadors on 21 December, a conference on 22 December, Hungary's promise not to veto) but it has no slack before the holidays. The forecasters range from 0.22 to 0.55 (the outsider highest).",
+     "note_cs": "Nová otázka. Pracovní skupina členských států se 15. prosince na otevření posledních dvou klastrů jednání s Ukrajinou neshodla (výhrady Maďarska a Slovenska) a vrací se k němu 17. prosince; cesta existuje (velvyslanci 21. prosince, konference 22. prosince, slib Maďarska nevetovat), ale před svátky nemá žádnou rezervu. Odhady se pohybují od 0,22 do 0,55 (nejvýše outsider)."
+    }
+   ]
+  },
+  {
+   "id": "un-sg-appointed-2026",
+   "scope": "world",
+   "topic": "UN Secretary-General selection",
+   "question": "Will the UN General Assembly appoint the next Secretary-General by 31 December 2026?",
+   "question_cs": "Jmenuje Valné shromáždění OSN do 31. prosince 2026 příštího generálního tajemníka?",
+   "criterion": "Yes if the UN General Assembly adopts a resolution appointing the successor to António Guterres, whose term ends on 31 December 2026, by 23:59 New York time on 31 December 2026, according to press.un.org. A recommendation of the Security Council without the Assembly's appointment does not count. Otherwise no.",
+   "criterion_cs": "Ano, pokud Valné shromáždění OSN do 31. prosince 2026 23:59 newyorského času přijme rezoluci, kterou jmenuje nástupce Antónia Guterrese, jehož mandát končí 31. prosince 2026, a to podle webu press.un.org. Doporučení Rady bezpečnosti bez jmenování Valným shromážděním se nepočítá. Jinak ne.",
+   "resolution_source": "https://press.un.org/en",
+   "opened": "2026-12-15",
+   "resolves_by": "2026-12-31T23:59:00-05:00",
+   "background": "António Guterres's term ends on 31 December 2026. Ten straw polls in the Security Council have produced no recommendation: each leading candidate is discouraged by at least one permanent member (the United States opposes Rebeca Grynspan, the United Kingdom Lana Nusseibeh). An eleventh poll is planned for 16 December at 13:30 New York time after contacts among the big powers at the G20; no formal vote or General Assembly meeting is dated, diplomats call a choice by 31 December increasingly unlikely and the US secretary of state has spoken of a caretaker period. Facts in data/dossiers/2026-12-17/un-sg-straw-poll-held-17.md.",
+   "sources": [
+    {
+     "title": "PassBlue: Big Powers Take the UN Secretary-General Race to the G20 Summit (11 Dec 2026)",
+     "url": "https://passblue.com/2026/12/11/big-powers-take-the-un-secretary-general-race-to-the-g20-summit/"
+    },
+    {
+     "title": "Security Council Report: Closed Consultations on the Selection Process of the next UN Secretary-General (4 Dec 2026)",
+     "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/closed-consultations-on-the-selection-process-of-the-next-un-secretary-general.php"
+    },
+    {
+     "title": "AP: UN still hasn't agreed on its next secretary-general as Dec. 31 deadline nears (4 Dec 2026)",
+     "url": "https://abcnews.com/US/wireStory/agreed-secretary-general-dec-31-deadline-nears-138656632"
+    }
+   ],
+   "base_rate": {
+    "class": "Secretary-General successions since 1961 in which the successor was appointed before the incumbent's term ended",
+    "rate": 1,
+    "n": 8,
+    "source": "base-rate forecaster's count, 15 Dec 2026 (a hint: fewer than ten cases, and none after ten deadlocked straw polls)"
+   },
+   "history": [
+    {
+     "at": "2026-12-15T19:22:58+01:00",
+     "p": 0.2,
+     "combined": 0.202,
+     "agents": [
+      {
+       "role": "base-rate",
+       "model": "claude-opus-5-5",
+       "p": 0.3,
+       "reason": "The historical base rate is high: every successor since 1961 was appointed before the incumbent's term ended, including late December recommendations (Waldheim 21 Dec 1971; Annan recommended 13 Dec and appointed 17 Dec 1996). I adjust strongly down because ten polls produced no recommendation, the leader Grynspan faces US opposition and Nusseibeh UK opposition, diplomats call a decision by 31 Dec increasingly unlikely and Rubio raised a caretaker period; the 16 Dec poll after the P5 talks at the G20 is the main path to YES.",
+       "at": "2026-12-15T19:06:18+01:00"
+      },
+      {
+       "role": "evidence",
+       "model": "claude-opus-5-5",
+       "p": 0.12,
+       "reason": "After ten straw polls no candidate is clear of a permanent-member 'discourage': Grynspan has two, including the US, and Nusseibeh one, the UK. PassBlue says diplomats admit a choice by 31 December is 'growing more unlikely', and Rubio has warned of a caretaker period. A YES needs the 16 December poll to produce a clean candidate, a formal Council resolution and a General Assembly appointment within about two weeks. Precedents (Annan, recommended 13 December 1996) show that late appointments are possible, and all 15 members say they want a resolution this year.",
+       "at": "2026-12-15T19:06:26+01:00"
+      },
+      {
+       "role": "adversarial",
+       "model": "claude-fable-5-2",
+       "p": 0.22,
+       "reason": "The YES case is deadline pressure: Nusseibeh faces only one permanent-member 'discourage' (believed to be the UK), the US has threatened a formal vote to force London's hand, the P5 could talk at the G20, and once the Council recommends, the Assembly can appoint within days (Annan: 13 and 17 Dec 1996). Against it stand ten polls without a recommendation, two postponements of the eleventh, Grynspan's two permanent-member objections, Nusseibeh's eight 'encourage' votes against nine needed, and diplomats already discussing a caretaker, with barely two working weeks left.",
+       "at": "2026-12-15T19:06:13+01:00"
+      },
+      {
+       "role": "anchor",
+       "model": "claude-opus-5-5",
+       "p": 0.2,
+       "reason": "Anchor: thin markets price a Security Council formal recommendation by 24 Dec at about 0.27 (Polymarket; Kalshi 26 Dec 0.27) and by 31 Dec at about 0.50–0.55, with volumes under 2k. Converting that to a General Assembly appointment by 31 Dec (about 0.8 if the SC acts by 24 Dec, about 0.35 if it acts in the last week) gives about 0.3. I shade down because ten polls produced no candidate without a P5 discourage (US against Grynspan, UK against Nusseibeh) and diplomats call a pick by 31 Dec 'growing more unlikely' and talk of a caretaker. ≈ 0.20.",
+       "at": "2026-12-15T19:07:25+01:00"
+      },
+      {
+       "role": "outsider",
+       "model": "claude-sonnet-5-5",
+       "p": 0.2,
+       "reason": "Ten straw polls have produced no recommendation, and leading candidates carry P5 discourage votes (two for Grynspan, one for Nusseibeh). The 11th poll is on 16 Dec, but a formal Council resolution and a General Assembly appointment still have to happen by 31 Dec, and none is dated. Past appointments needed weeks after the decisive poll, and a gap or interim arrangement past 31 Dec is plausible.",
+       "at": "2026-12-15T19:05:53+01:00"
+      }
+     ],
+     "market": null,
+     "note": "New question. Guterres's term ends on 31 December and ten Security Council straw polls have produced no recommendation; an eleventh is planned for 16 December. Every earlier succession was settled in time, but each leading candidate still faces a permanent member's objection and diplomats speak of a caretaker period.",
+     "note_cs": "Nová otázka. Mandát Antónia Guterrese končí 31. prosince a deset zkušebních hlasování Rady bezpečnosti nepřineslo doporučení; jedenácté se chystá na 16. prosince. Všechna dřívější nástupnictví se stihla včas, ale proti každému z předních kandidátů má dosud námitky některý stálý člen a diplomaté mluví o prozatímním vedení."
     }
    ]
   }
