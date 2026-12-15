@@ -1,0 +1,246 @@
+{
+  "edition": "2026-12-17",
+  "frozen_at": "2026-12-15T12:28:34+01:00",
+  "summary": "Afternoon: the large prisoner exchange is under way in Belarus and Kyiv has confirmed the dates; one background correction.",
+  "summary_cs": "Odpoledne: v Bělorusku probíhá velká výměna zajatců a Kyjev potvrdil termín; jedna oprava v pozadí zprávy.",
+  "factcheck": {
+    "flags": 2,
+    "checked": 2,
+    "wrong": 1,
+    "right": 1,
+    "open": 0
+  },
+  "revisions": [
+    {
+      "claim": "ua-pow-exchange-17",
+      "probability": 0.98,
+      "kind": "forecast",
+      "reason": "Sources in Ukraine's presidential office confirmed the exchange in Belarus on 15 and 16 December, and CNN saw buses with Russian prisoners arriving at the border; Reuters cites the Russian broadcaster RT as saying 501 people from each side are to be exchanged on Tuesday. No completed handover or official count had been reported at the freeze. Forecasters 0.95, 0.97, 0.85, 0.96, 0.93.",
+      "reason_cs": "Zdroje z kanceláře ukrajinského prezidenta potvrdily výměnu v Bělorusku 15. a 16. prosince a štáb CNN viděl na hranici přijíždět autobusy s ruskými zajatci; podle ruské televize RT, kterou cituje Reuters, se má v úterý vyměnit 501 lidí z každé strany. Dokončené předání ani oficiální počet do uzávěrky nikdo neohlásil. Odhady 0,95; 0,97; 0,85; 0,96; 0,93.",
+      "sources": [
+        {
+          "title": "Reuters via KFGO: Ukraine, Russia to hold largest-ever prisoner swap over next two days (15 Dec 2026)",
+          "url": "https://kfgo.com/2026/12/15/ukraine-russia-to-hold-largest-ever-prisoner-swap-over-next-two-days/"
+        },
+        {
+          "title": "Ukrinform: Ukraine-Russia prisoner swap to take place on Belarusian border on Dec 15-16 (15 Dec 2026)",
+          "url": "https://www.ukrinform.net/rubric-polytics/4195364-ukrainerussia-prisoner-swap-to-take-place-on-belarusian-border-on-dec-1516.html"
+        },
+        {
+          "title": "CNN via KEYT: Russia and Ukraine to conduct the biggest prisoner swap of the war (15 Dec 2026)",
+          "url": "https://keyt.com/news/national-world/cnn-world/2026/12/15/russia-and-ukraine-to-conduct-the-biggest-prisoner-swap-of-the-war/"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "claim": "ua-pow-exchange-17",
+      "at": "2026-12-15T12:27:25+01:00",
+      "agents": [
+        {
+          "role": "base-rate",
+          "model": "claude-opus-5-5",
+          "at_blind": "2026-12-15T12:24:07+01:00",
+          "p_blind": 0.92,
+          "p_held_blind": 0.98,
+          "p_if_held_blind": 0.94,
+          "base_rate": {
+            "class": "ua-ru-pow-exchange-two-day-window",
+            "rate": 0.069,
+            "n": 304,
+            "source": "pipeline/reference-classes.json (21 of 304 two-day windows in 2026; own record 0/3)"
+          },
+          "reason_blind": "Unconditional class 7% (n=304) is overwhelmed: prisoners from both sides are at the Belarus border, Kyiv sources confirm. Size: staged precedents gave 697 per side in two days (May 2025) but 205 (May 2026). Reported 501 first stage, unconfirmed, and 1,702 planned over two days clear 300. Residual risk: smaller stages or breakdown.",
+          "inputs_blind": [
+            "dossier",
+            "reference-data",
+            "overnight-facts"
+          ],
+          "at": "2026-12-15T12:25:28+01:00",
+          "p": 0.95,
+          "p_held": 0.99,
+          "p_if_held": 0.96,
+          "reason": "Moved up mainly on facts: handover procedures reported under way at Novaya Guta, AP carries 3,404 over two days. The 'major' market rising to 0.90 agrees, but its threshold is unread. Our earlier figures in this case ran 24 points too high, so I stay below 0.97. Not mainly market-based.",
+          "inputs": [
+            "dossier",
+            "reference-data",
+            "overnight-facts",
+            "signals"
+          ]
+        },
+        {
+          "role": "evidence",
+          "model": "claude-opus-5-5",
+          "at_blind": "2026-12-15T12:24:34+01:00",
+          "p_blind": 0.97,
+          "reason_blind": "Exchange physically under way on 15 December: three planes of Ukrainian POWs landed at Homel, convoy left for the border, CNN saw Russian prisoners' buses arriving. Agreed size 1,702 per side over two days, so 300 each is a low bar. No official count yet; residual risk is small tranches, delay or late disruption.",
+          "searches": 6,
+          "sources": [
+            "https://www.clickondetroit.com/news/world/2026/12/15/russian-delegation-arrives-in-belarus-for-pow-exchange-with-ukraine/",
+            "https://kvia.com/news/us-world/cnn-world/2026/12/15/russia-and-ukraine-to-conduct-the-biggest-prisoner-swap-of-the-war/",
+            "https://www.unian.ua/war/ukrajinskih-viyskovopolonenih-dostavili-do-aeroportu-gomelya-dlya-chergovogo-obminu-zmi-13591773.html",
+            "https://eng.belta.by/",
+            "https://vn.20minut.ua/Podii/tri-litaki-z-ukrayinskimi-polonenimi-pribuli-do-gomelya-dodomu-mozhut--12015409.html",
+            "https://officelife.by/news/77025-v-gomele-rossiya-i-ukraina-provodyat-krupnyy-obmen-voennoplennymi/"
+          ],
+          "inputs_blind": [
+            "own-research"
+          ],
+          "at": "2026-12-15T12:25:40+01:00",
+          "p": 0.97,
+          "reason": "Unchanged from blind 0.97: the reported first tranche of 501 per side today (RT via Reuters, unconfirmed) and Kyiv's presidential office confirming the dates offset the 205-person first stage of May 2026. Our earlier figures ran 24 points too high, but prisoners are already at the border. Rests on reporting, not mainly on the market.",
+          "inputs": [
+            "own-research",
+            "dossier",
+            "overnight-facts",
+            "signals"
+          ]
+        },
+        {
+          "role": "adversarial",
+          "model": "claude-fable-5-2",
+          "at_blind": "2026-12-15T12:24:08+01:00",
+          "p_blind": 0.82,
+          "p_held_blind": 0.95,
+          "p_if_held_blind": 0.86,
+          "reason_blind": "NO case: handover not yet completed at 13:25 Kyiv; 501 figure is RT-only, unconfirmed by Kyiv or MoD; 2026 stages ran 160-205; last-minute list disputes at the border could shrink or stall day one, and day two could slip. But buses from both sides are at the border and Kyiv's office confirms, so YES is likely.",
+          "inputs_blind": [
+            "dossier",
+            "reference-data",
+            "overnight-facts"
+          ],
+          "at": "2026-12-15T12:25:54+01:00",
+          "p": 0.85,
+          "p_held": 0.97,
+          "p_if_held": 0.88,
+          "reason": "Up 3 points: procedures reported under way at Novaya Guta and AP carries the two-day plan; the 'major' market at 0.90 fits but its threshold is unread. Stage size still unconfirmed (501 is RT-only; 2026 stages were 160-205). Our earlier figures in this case ran 24 points too high, so I stay below 0.90. Rests mainly on facts, not the market.",
+          "inputs": [
+            "dossier",
+            "reference-data",
+            "overnight-facts",
+            "signals"
+          ]
+        },
+        {
+          "role": "anchor",
+          "model": "claude-opus-5-5",
+          "at": "2026-12-15T12:24:10+01:00",
+          "p": 0.96,
+          "reason": "Rests mainly on the market: 'major' exchange by 15 December trades at 0.90. Adjusted up because our window adds nearly all of 16 December, and buses and planes have reached the border, with 501 per side reported (via RT, unconfirmed) for day one. The remaining risk is a last-minute halt, stages below 300 per side in total, or unequal counts.",
+          "market_rules_note": "Polymarket 'major prisoner exchange by 15 Dec' (0.90, read 11:24Z): settlement rules not read, so the 'major' threshold, its per-side or total basis and accepted sources are unknown. It closes 04:59Z on 16 Dec (06:59 Kyiv), about 17 hours before our deadline of 23:59 Kyiv on 16 Dec. The claim needs at least 300 to each side, summed over 15-16 Dec. The 20 Dec 'major' market (0.9865) runs longer than our window. The any-size market (0.9925) has no size test. None matches exactly.",
+          "inputs": [
+            "dossier",
+            "overnight-facts",
+            "reference-data",
+            "signals"
+          ],
+          "searches": 0
+        },
+        {
+          "role": "outsider",
+          "model": "claude-sonnet-5-5",
+          "at_blind": "2026-12-15T12:24:20+01:00",
+          "p_blind": 0.33,
+          "reason_blind": "Largest swap (1,702 each) announced 11 Dec; Belarus says exchanges 'next week' (14-20 Dec), likely staged. No handover reported as of midday 15 Dec. Window covers only 15-16 Dec; first stage could be 300+ per side but could start later in week or be smaller. Base rate low (6.9%) but strongly updated.",
+          "searches": [
+            "prisoner exchange Ukraine Russia 15 December 2026",
+            "Coordination Headquarters prisoners of war exchange December 2026 Zelensky",
+            "Ukraine Russia prisoner exchange Belarus begins first stage returned home",
+            "обмін полоненими 15 грудня Координаційний штаб"
+          ],
+          "sources": [
+            "https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/",
+            "https://www.khaleejtimes.com/trump-putin-holiday-ceasefire-russia-ukraine-prisoner-exchange"
+          ],
+          "inputs_blind": [
+            "own-research",
+            "reference-data"
+          ],
+          "at": "2026-12-15T12:26:05+01:00",
+          "p": 0.93,
+          "reason": "Moved from 0.33 on facts: BelTA, Reuters, AP and Ukrinform say the 3,404-person swap runs 15-16 Dec, first 501 per side Tuesday, planes landed in Gomel and buses are at the border. Remaining risk is a collapse or thin official reporting. Our earlier figures lean over-yes by 24 points; this rests on facts, not the market.",
+          "inputs": [
+            "own-research",
+            "reference-data",
+            "union-of-facts",
+            "signals"
+          ]
+        }
+      ],
+      "combined": 0.9418,
+      "calibrated": 0.9838,
+      "combination": {
+        "method": "calibrated",
+        "weights": {
+          "base-rate": 1,
+          "evidence": 1,
+          "adversarial": 1,
+          "anchor": 1,
+          "outsider": 1
+        },
+        "platt": {
+          "a": 0.2619,
+          "b": 1.3814
+        },
+        "version": "2026-12-15"
+      },
+      "published": 0.98,
+      "disagreement": {
+        "cause": "inputs",
+        "note": "Blind estimates ran from 0.33 to 0.97 because the outsider's own search missed the reports of 15 December; it then received the union of facts. Final estimates 0.85–0.97. Only the anchor rests mainly on the market."
+      },
+      "decomposition": {
+        "morning": {
+          "p_held": 0.8599,
+          "p_if_held": 0.7094
+        },
+        "afternoon": {
+          "p_held": 0.98,
+          "p_if_held": 0.99
+        },
+        "moved": "both",
+        "note": "Mainly timing: the exchange is in progress on the 15th. Size moves on RT's unconfirmed 501 per side. The base-rate and adversarial forecasters gave p_held 0.99 and 0.97, p_if_held 0.96 and 0.88; scaled here to the calibrated figure."
+      },
+      "market": {
+        "p": 0.9,
+        "read_at": "2026-12-15T11:22:39Z",
+        "url": "https://polymarket.com/event/russia-x-ukraine-major-prisoner-exchange-byptptpt",
+        "note": "'Major' exchange by 15 Dec (0.345 in the morning); threshold and settlement rules not read, 16 Dec not covered. Any-size exchange by 15 Dec 0.9925."
+      },
+      "red_team": {
+        "model": "claude-opus-5-5",
+        "at": "2026-12-15T12:27:25+01:00",
+        "case_morning": "No completed handover and no official count exist. The 501 per side for Tuesday comes only from RT; Reuters and RTE merely repeat it. Kyiv speaks of 'one of the stages', and the 2026 stages brought 205, 185 and 160 per side. Two such stages would only just clear 300. Ukrainian reports count planes, not people, and an exchange can stop at the border.",
+        "case_further": "The exchange is physically under way: three planes landed, buses left for the border, CNN saw Russian prisoners arrive, and BelTA describes a prisoner phoning home 'during the exchange'. The president's office confirms the dates. The plan is 1,702 per side over two days, so 300 is under a fifth of it. Each day of the May 2025 swap alone exceeded 300.",
+        "verdict": "The case for going further is stronger: the main doubt, whether the exchange would happen on these dates, is nearly gone. Stage size stays unconfirmed, but the forecasters weighed it. The revision is right. About 97% is the upper limit of what the facts support, since the plain pool gives 94%. Do not go higher before an official count.",
+        "note": "The red team found the case for going further stronger, but called 94–96% easier to defend on the facts alone; it took 0.97 for the cap, while the method version 3 cap is 0.99. The calibrated figure is published under the standing rule."
+      },
+      "inputs_note": "New facts: work/2026-12-17/afternoon-facts.md; signals: work/2026-12-17/afternoon-signals.md. The outsider wrote a rounded time into its blind file; at_blind here is the time the file was saved."
+    }
+  ],
+  "added": [],
+  "meta": {
+    "run": {
+      "started_at": "2026-12-15T12:20:00+01:00",
+      "finished_at": "2026-12-15T12:28:34+01:00",
+      "agents": 6,
+      "searches": 36
+    },
+    "unreachable": [
+      "pravda.com.ua (HTTP 403)",
+      "consilium.europa.eu (HTTP 403)",
+      "politico.eu (HTTP 403)",
+      "theguardian.com (HTTP 403)",
+      "irozhlas.cz (HTTP 403)",
+      "cesky.radio.cz (HTTP 403)",
+      "ceskenoviny.cz (connection reset)",
+      "senat.cz (request rejected)"
+    ],
+    "corrections": [
+      "cz-senate-refinery-tax: the president's signature is not a condition for a bill to become law"
+    ],
+    "no_change": "Nothing material found after the morning freeze on the other claims: the Saxony-Anhalt vote is still set for Wednesday with BSW support, the EU-India signing is confirmed again, and no new text or objection on the Ukraine conclusions was found. The Senate's own site could not be read. The diesel cap for 16 Dec is published at 14:00, after this freeze.",
+    "findings": "work/2026-12-17/afternoon.md"
+  }
+}
