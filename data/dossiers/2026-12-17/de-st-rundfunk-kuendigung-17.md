@@ -83,3 +83,12 @@ Earlier claims of this running story in our editions, oldest first (11; 0 still 
 - https://www.volksstimme.de/panorama/afd-und-bsw-positionieren-sich-medienpolitisch-gemeinsam-4355391
 - https://www.zdfheute.de/politik/deutschland/afd-medien-staatsvertraege-sachsen-anhalt-kuendigung-100.html (redirected from medien-staatsvertrag-rechtliche-vorgaben-sachsen-anhalt-mdr-100.html)
 - data/resolutions (de-lsa-siegmund-9); data/dossiers/2026-12-10/de-lsa-premier-elected-10.md
+
+
+## Overnight facts (morning of 15 December 2026, about 05:00 CET)
+
+- tagesschau (14 Dec, https://www.tagesschau.de/inland/innenpolitik/bsw-medienstaatsvertraege-104.html), under "Geplante Abstimmung": a first motion is to be voted on Wednesday and the BSW's members want to agree. The motion is a request ("Aufforderung") to the government; for formal reasons the Landtag can decide the termination itself only next year.
+- MDR (14 Dec, 20:05, https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/zukunft-oeffentlich-rechtlicher-rundfunk-kuendigung-bsw,antrag-landtag-abstimmung-100.html): the BSW announced it will approve the motion on Wednesday; its conditions do not block the vote (the end-2029 date is in the motion; its own commission motion comes in January). Claudia Wittig, sceptical on 10 Dec, now speaks for the plan.
+- Landtag timetable (as of 10 Dec, https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Zeitplan/9WP_zp005sp_20261210.pdf): TOP 11a (Drs. 9/184) on Wednesday at 13:20, end of the sitting expected at 18:15.
+- AfD 39 and BSW 5 seats make 44 of 83; a majority of the votes cast is enough. The CDU is against termination and offered the BSW reform talks instead.
+- No referral motion and no amendment to Drs. 9/184 was found; nothing rules one out.

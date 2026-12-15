@@ -40,3 +40,7 @@ Searches with `node scripts/markets.mjs search …` (METACULUS_TOKEN set in shel
 - 2026-12-16 ua-pow-exchange-16: 53% — pending (pending)
 Resolved yes/no claims: 19. We stated 69% on average for the side we favoured and were right 14 of 19 times (Brier 0.153; a coin scores 0.250).
 On average the outcome was 24 points more often no than our figures.
+
+## Morning update, read 2026-12-15T04:09:37Z
+- Polymarket "Russia x Ukraine prisoner exchange by December 15, 2026" (any size, closes 23:59 ET on 15 Dec): 0.925 (volume about 101k); "by December 20": see the evening; "by December 31": 0.9845.
+- Polymarket "major prisoner exchange by December 15, 2026": 0.345 (volume about 105k; was 0.30 in the evening); "major by December 20": 0.9265 (was 0.9645); "major by December 31": 0.9755. "Major" is not defined in what was read; 16 December is not covered by the 15 December markets.

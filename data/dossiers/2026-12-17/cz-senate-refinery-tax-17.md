@@ -68,3 +68,10 @@ Earlier claims of this running story in our editions, oldest first (3; 0 still p
 - https://sledovna.cz/tisk/10/311/
 - desk sweep scratchpad/sweep/cz.json; board scratchpad/board/check-1.json (cz-refinery-tax-in-force)
 - WebSearch: see the pension dossier (4 searches shared between the two stories). "senátní výbor daň rafinerie doporučil prosinec 2026" found no Senate committee resolution.
+
+
+## Overnight facts (morning of 15 December 2026, about 05:28 CET)
+
+- Ekonomický deník, 14 Dec 2026 (https://ekonomickydenik.cz/inspirace-cesko-litevci-kompromis-orlenem-rafinerii/, opened 05:27 CET), under the heading "Lex Orlen míří do senátu": "Senát bude o tomto kontroverzním návrhu hlasovat ve středu 16. prosince." This is a second, recent and unhedged report of the date beside ČT24 of 30 Nov ("mohli rozhodovat 16. prosince"). It is a press report, not the official agenda; senat.cz still refuses the reader.
+- The Senate's sitting opens at 10:00 on Wednesday (Senate account, 14 Dec). No sign of a second sitting day was found, and none was ruled out.
+- No committee resolution and no statement by a senator on this bill since 30 Nov was found. The Chamber's final vote was 89 for, 41 against, 10 abstaining.

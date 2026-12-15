@@ -353,3 +353,11 @@ The cabinet approved joining the second round of the EU's SAFE defence loans on 
 - Pending · none. Claims of edition 2026-12-14 fall due on 15 Dec 05:00.
 - Coverage · edition 2026-12-14: see data/coverage/2026-12-14.json; 13 significant events, 5 covered, 2 dropped (Eisenkot government's first steps, Lisnard's campaign launch), 6 missed, none announced in advance (Barič mourning, Ningxia earthquake, Colombian and Indonesian military deaths, the ČT/Kantar poll, Babiš's Sunday interview and the maternity-ward dispute). No source added.
 - Audit · `node scripts/audit.mjs sample` lists no unaudited results; nothing to audit.
+
+### 2026-12-15 run
+- Resolved · six of the seven claims of edition 2026-12-14, all came true: us-china-xi-arrival-14 (95%), de-hde-advent-retail-14 (93%), md-transnistria-turnout-14 (83%), cz-rail-timetable-change-14 (73%), cz-mvcr-outage-14 (52%), fr-ecologistes-lfi-14 (52%). No miss at 70% or more, nothing ambiguous or void. Six new reference classes.
+- Pending · cz-klempir-petition-14 (73%): no readable source gives a dated count for the end of 13 December; the last one is over 91,000 on 11 December (ČTK) and the petition page refuses scripted reading. To be resolved from the best available evidence by 18 December 05:00.
+- Claim design · cz-klempir-petition-14: tied to a live counter the runs cannot read. A claim on a counter needs a page that can be read, or an archived copy at the freeze.
+- Coverage · edition 2026-12-15: see data/coverage/2026-12-15.json; 12 significant events, 4 covered, 2 dropped, 6 missed. Sweep gap: the US–India trade announcement at the G20, which US officials had called possible beforehand without naming a day (agenda.json carried the report only from 14 December). Correction to the line of 14 December: the file for edition 2026-12-14 records 4 covered, 2 dropped and 7 missed, not 5, 2 and 6.
+- Easy main claims · after the overnight rerun four stories of edition 2026-12-17 would have led with 90% or more; the lead was turned to the open question of the evening (Ukraine conclusions by all 27) and the UN story to who leads the straw poll.
+- Audit · `node scripts/audit.mjs sample` lists no unaudited results.

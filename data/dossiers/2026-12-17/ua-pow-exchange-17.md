@@ -100,3 +100,13 @@ Earlier claims of this running story in our editions, oldest first (22; 1 still 
 - suspilne.media/en — refused (403)
 - Desk board: /tmp/claude-0/-home-claude-overmorrow/d167db2a-b770-5dbe-873f-35d79a95e1d4/scratchpad/board/check-4.json
 - data/dossiers/2026-12-16/ua-pow-exchange-16.md
+
+
+## Overnight facts (morning of 15 December 2026, about 05:00 CET)
+
+- No exchange had been reported by 05:02 CET on 15 Dec (exchanges are normally announced from late morning).
+- Zelensky, evening address of 14 Dec (https://interfax.com.ua/news/general/1252127.html): several stages of the exchange are being prepared and it is expected "in the near future"; no date and no size per stage.
+- UNIAN (14 Dec, https://www.unian.ua/war/naymasshtabnishiy-obmin-viyskovopolonenimi-zmi-diznalisya-pro-datu-13590672.html), citing a Telegram channel it describes as close to Budanov: the exchange takes place "tomorrow" (15 Dec), in several stages, and practically all lists are agreed. Unofficial, anonymous.
+- LIGA.net (14 Dec, https://news.liga.net/ua/war/news/tramp-na-g20-zghadav-pro-obmin-polonenymy-mizh-rf-ta-ukrainoiu-vin-proyde-pid-chas-peremyria): Trump told the G20 plenary that the exchange of about 1,700 soldiers per side will take place during a ceasefire; LIGA links this to the holiday truces, the first of which runs 24–26 Dec. The quoted sentence itself does not name the holiday truce. The same page recalls Budanov saying the first stage would come before New Year.
+- Yusov (Coordination HQ), 9 Dec: the first stage is to start as soon as possible, no date; Kushner hoped for it before 25 Dec (https://war.obozrevatel.com/ukr/section-war/news-perehovorna-hrupa-vzhe-pratsyuye-nad-pershym-etapom-yusov-rozpoviv-pro-pidhotovku-obminu-polonenymy-z-rosiyeyu-09-12-2026.html).
+- Ushakov's "tentatively 15–16 December" was still repeated on 14 Dec and has not been withdrawn; no new statement from Moscow or Minsk since 11 Dec.
