@@ -648,7 +648,22 @@
        "method": "derived",
        "note": "from the interval claim's two-piece normal distribution (lib.mjs derivedProb)"
       },
-      "calibrated": null
+      "calibrated": null,
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-16T19:10:43Z",
+         "p_blind": 0.25,
+         "p": 0.32,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      },
      "probability": 0.41
     },
@@ -865,7 +880,27 @@
         "steps": 8,
         "searches": 3,
         "trace": "data/dossiers/2026-12-19/fr-budgets-adopted-19.belief.json"
-       }
+       },
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-16T19:22:29Z",
+         "p": 0.93,
+         "searches": 7,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-19/fr-budgets-adopted-19.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-16T19:23:16Z",
+         "p": 0.81,
+         "searches": 13,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-19/fr-budgets-adopted-19.research.json"
+        }
+       ]
       }
      },
      "probability": 0.88
@@ -1165,7 +1200,49 @@
         "steps": 8,
         "searches": 3,
         "trace": "data/dossiers/2026-12-19/de-fuel-brake-consent-19.belief.json"
-       }
+       },
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-16T19:10:02Z",
+         "p_blind": 0.77,
+         "p": 0.78,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-16T19:20:02Z",
+         "p": 0.61,
+         "searches": 5,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-19/de-fuel-brake-consent-19.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-16T19:24:43Z",
+         "p": 0.78,
+         "searches": 24,
+         "sources": 22,
+         "trace": "data/dossiers/2026-12-19/de-fuel-brake-consent-19.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-16T19:21:50Z",
+         "p": 0.38,
+         "searches": 14,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-19/de-fuel-brake-consent-19.research.json"
+        }
+       ]
       }
      },
      "probability": 0.85
@@ -1419,6 +1496,21 @@
        "p_held": 0.9505,
        "p_if_held": 0.9995,
        "p_if_not_held": 0
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-16T19:09:34Z",
+         "p_blind": 0.92,
+         "p": 0.93,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
       }
      },
      "probability": 0.95
@@ -1656,6 +1748,21 @@
        "p_held": 0.8905,
        "p_if_held": 0.9994,
        "p_if_not_held": 0
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-16T19:09:30Z",
+         "p_blind": 0.88,
+         "p": 0.87,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
       }
      },
      "probability": 0.89
@@ -1822,7 +1929,51 @@
        "note": "main figure (published, calibrated) × geometric mean of the forecasters' p_if + (1 − main) × geometric mean of their p_if_not (0: three bills cannot pass if none does)"
       },
       "calibrated": null,
-      "disagreement": null
+      "disagreement": null,
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-16T19:10:43Z",
+         "p_blind": 0.58,
+         "p": 0.6,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-16T19:23:51Z",
+         "p": 0.9,
+         "searches": 7,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-19/cz-chamber-three-bills-19.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-16T19:26:42Z",
+         "p": 0.76,
+         "searches": 23,
+         "sources": 15,
+         "trace": "data/dossiers/2026-12-19/cz-chamber-three-bills-19.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-16T19:27:28Z",
+         "p": 0.74,
+         "searches": 18,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-19/cz-chamber-three-bills-19.research.json"
+        }
+       ]
+      }
      },
      "depends": {
       "on": "cz-chamber-one-bill-19",
@@ -2083,6 +2234,50 @@
        "p_held": 0.99,
        "p_if_held": 0.8182,
        "p_if_not_held": 0
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-16T19:10:33Z",
+         "p_blind": 0.81,
+         "p": 0.81,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-16T19:29:43Z",
+         "p": 0.92,
+         "searches": 7,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-19/jp-boj-dissent-19.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-16T19:32:34Z",
+         "p": 0.76,
+         "searches": 20,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-19/jp-boj-dissent-19.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-16T19:33:51Z",
+         "p": 0.64,
+         "searches": 15,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-19/jp-boj-dissent-19.research.json"
+        }
+       ]
       }
      },
      "probability": 0.81
@@ -2336,7 +2531,49 @@
         "steps": 8,
         "searches": 2,
         "trace": "data/dossiers/2026-12-19/cz-slav-epic-approved-19.belief.json"
-       }
+       },
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-16T19:10:45Z",
+         "p_blind": 0.44,
+         "p": 0.52,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-16T19:19:29Z",
+         "p": 0.77,
+         "searches": 3,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-19/cz-slav-epic-approved-19.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-16T19:22:25Z",
+         "p": 0.71,
+         "searches": 23,
+         "sources": 8,
+         "trace": "data/dossiers/2026-12-19/cz-slav-epic-approved-19.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-16T19:20:09Z",
+         "p": 0.54,
+         "searches": 11,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-19/cz-slav-epic-approved-19.research.json"
+        }
+       ]
       }
      },
      "probability": 0.51
@@ -2645,6 +2882,50 @@
        "p_held": 0.8005,
        "p_if_held": 0.9994,
        "p_if_not_held": 0
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-16T19:10:38Z",
+         "p_blind": 0.72,
+         "p": 0.85,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-16T19:27:16Z",
+         "p": 0.92,
+         "searches": 7,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-19/us-farm-bill-senate-19.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-16T19:31:30Z",
+         "p": 0.84,
+         "searches": 23,
+         "sources": 16,
+         "trace": "data/dossiers/2026-12-19/us-farm-bill-senate-19.research.json"
+        },
+        {
+         "provider": "xai",
+         "model": "grok-4.7",
+         "at": "2026-12-16T19:29:03Z",
+         "p": 0.71,
+         "searches": 15,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-19/us-farm-bill-senate-19.research.json"
+        }
+       ]
       }
      },
      "probability": 0.8
@@ -2981,7 +3262,22 @@
        "method": "derived",
        "note": "from the interval claim's two-piece normal distribution (lib.mjs derivedProb)"
       },
-      "calibrated": null
+      "calibrated": null,
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-16T19:11:29Z",
+         "p_blind": 0.53,
+         "p": 0.59,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      },
      "probability": 0.59
     }
@@ -3212,6 +3508,21 @@
        "p_held": 0.9653,
        "p_if_held": 0.953,
        "p_if_not_held": 0
+      },
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-16T19:11:45Z",
+         "p_blind": 0.88,
+         "p": 0.88,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
       }
      },
      "probability": 0.92
@@ -3512,7 +3823,22 @@
        "method": "derived",
        "note": "from the interval claim's two-piece normal distribution (lib.mjs derivedProb)"
       },
-      "calibrated": null
+      "calibrated": null,
+      "shadow": {
+       "external": [
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-16T19:11:47Z",
+         "p_blind": 0.86,
+         "p": 0.67,
+         "inputs": [
+          "dossier",
+          "signals"
+         ]
+        }
+       ]
+      }
      },
      "probability": 0.64
     }
@@ -4108,6 +4434,68 @@
   ],
   "resolved": [
    "ru-ua-prisoner-swap-1000 no"
+  ]
+ },
+ "external_run": {
+  "at": "2026-12-16T20:07:53Z",
+  "providers": [
+   "openai gpt-6.2-sol",
+   "google gemini-4-argon",
+   "xai grok-4.7"
+  ],
+  "binary_claims": 12,
+  "forecasts": 0,
+  "contested": [
+   "cz-slav-epic-approved-19",
+   "de-fuel-brake-consent-19",
+   "fr-budgets-adopted-19",
+   "cz-chamber-three-bills-19",
+   "us-farm-bill-senate-19",
+   "jp-boj-dissent-19"
+  ],
+  "research": 0,
+  "wording_flags": [
+   {
+    "claim": "fr-budgets-adopted-19",
+    "flagged_by": [
+     "openai",
+     "google",
+     "xai"
+    ],
+    "file": "data/dossiers/2026-12-19/fr-budgets-adopted-19.wording.json"
+   },
+   {
+    "claim": "cz-slav-epic-approved-19",
+    "flagged_by": [
+     "openai",
+     "google",
+     "xai"
+    ],
+    "file": "data/dossiers/2026-12-19/cz-slav-epic-approved-19.wording.json"
+   },
+   {
+    "claim": "us-farm-bill-senate-19",
+    "flagged_by": [
+     "openai",
+     "google",
+     "xai"
+    ],
+    "file": "data/dossiers/2026-12-19/us-farm-bill-senate-19.wording.json"
+   }
+  ],
+  "failed": [
+   {
+    "claim": "fr-budgets-adopted-19",
+    "provider": "google",
+    "step": "forecast",
+    "error": "google: curl: (28) Operation timed out after 300002 milliseconds with 0 bytes received "
+   },
+   {
+    "claim": "fr-budgets-adopted-19",
+    "provider": "google",
+    "step": "research",
+    "error": "google: upstream request failed "
+   }
   ]
  }
 }

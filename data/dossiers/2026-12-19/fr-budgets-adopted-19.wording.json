@@ -1,0 +1,32 @@
+{
+ "claim": "By 23:59 Paris time on Friday 18 December 2026 both the 2027 state budget (PLF) and the 2027 social-security budget (PLFSS) are definitively adopted by the French Parliament.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-16T19:33:57Z",
+   "ambiguous": true,
+   "scenario": "If both texts are definitively adopted on 17 December, one reader could resolve YES because both were adopted by the deadline, while another could resolve NO because neither adoption occurred in the stated 18 December window. Separately, if both texts pass by ordinary final-reading votes on 18 December, one reader could apply the explicit vote route to YES, while another could treat the NO clause's listing of 'no 49.3 used on the final reading' as disqualifying.",
+   "yes_requires": "Both the 2027 state budget (PLF) and the 2027 social-security budget (PLFSS) must be definitively adopted at final reading in the Assemblée nationale by 23:59 Paris time on 18 December 2026. The YES clause allows adoption by vote or, after use of Article 49.3, expiration of the filing period with no censure motion or rejection of every filed censure motion with the results announced in the chamber",
+   "decided_by": "The Assemblée nationale's final-reading proceedings, as recorded on its two bill dossier pages or reported by LCP or AFP. If adoption occurred in the window but is not yet readable in those sources, r"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-16T19:34:23Z",
+   "ambiguous": true,
+   "scenario": "First, the claim and criterion specify adoption 'by' 23:59 on 18 December, whereas the event window runs only from 00:00 to 23:59 on 18 December and specifies NO if the event does not happen in that window; readers would resolve the claim differently if final adoption of both bills is completed on 16 or 17 December, or if one bill (typically the PLFSS) is adopted before 18 December and the second on 18 December. Second, if either budget is definitively adopted by Parliament through a final conforming vote in the Senate (for example, on an agreed joint-committee/CMP text after Assemblée nationa",
+   "yes_requires": "Both the 2027 state budget (PLF) and the 2027 social-security budget (PLFSS) must be definitively adopted at final reading in the Assemblée nationale—either by vote, by expiry of the deadline to file an Article 49.3 censure motion, or by rejection of every such censure motion announced in the chamber—by 23:59 Paris time on 18 December 2026.",
+   "decided_by": "The Assemblée nationale's official dossier pages for the two bills, or reporting by LCP or AFP."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-16T19:36:14Z",
+   "ambiguous": true,
+   "scenario": "Both texts are definitively adopted on 17 December 2026 and that fact is already on the Assembly dossier pages and reported by LCP and AFP. One reader treats the criterion’s “by 23:59 on 18 December they are adopted” status test as met and resolves YES; the other applies the event-window rule that the adopting event must occur on 18 December itself and resolves NO.",
+   "yes_requires": "By 23:59 Paris time on 18 December 2026, both the 2027 PLF and the 2027 PLFSS are definitively adopted at final reading in the Assemblée nationale: for each text, every censure motion against Article 49.3 on that final reading has been rejected and the result announced in the chamber by 23:59, or no such motion was filed within the time allowed, or the text was adopted by a vote, as shown on the A",
+   "decided_by": "Assemblée nationale dossier pages for the two bills, or LCP, or AFP"
+  }
+ ]
+}

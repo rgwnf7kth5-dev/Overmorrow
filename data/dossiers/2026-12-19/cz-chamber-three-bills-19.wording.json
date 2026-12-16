@@ -1,0 +1,32 @@
+{
+ "claim": "On Friday 18 December 2026 the Chamber of Deputies approves in third reading at least three of the five government bills fixed for that day: prints 98 (international cooperation in tax administration), 143 (capital markets), 218 (VAT), 279 (accounting and auditors) and 114 (carbon border adjustment mechanism).",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-16T19:34:43Z",
+   "ambiguous": true,
+   "scenario": "If psp.cz is inaccessible and ČTK clearly reports that three qualifying votes passed, one reader could settle YES using the permitted fallback while another could leave the claim pending. The criterion says the claim 'stays pending' but also 'may be settled' from a fallback source, without specifying when that fallback should be used.",
+   "yes_requires": "At least three of prints 98, 143, 218, 279 and 114 must pass the Chamber of Deputies’ final third-reading vote on the bill as a whole within the stated 18 December 2026 window, Europe/Prague time.",
+   "decided_by": "The Chamber’s final votes, as recorded in the psp.cz voting index for that day or in each print’s history. If psp.cz cannot be read, ČTK or ČT24 may be used as fallback sources."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-16T19:34:51Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Czech Chamber of Deputies holds and passes the final third-reading vote ('návrh zákona jako celek') on at least three of the five specified parliamentary prints (98, 143, 218, 279, and 114) on 18 December 2026 (Europe/Prague).",
+   "decided_by": "Official voting records and print histories on psp.cz (or ČTK or ČT24 if psp.cz cannot be read)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-16T19:36:54Z",
+   "ambiguous": true,
+   "scenario": "The Friday sitting runs past midnight and three bills pass just after 00:00 on 19 December. The voting index timestamps those successful \"návrh zákona jako celek\" votes on 19 December, outside the window, but each print's history page dates third-reading approval to 18 December as the sitting day. One reader excludes them on clock time; the other counts them because the criterion allows the history page. They disagree on YES versus NO.",
+   "yes_requires": "At least three of prints 98, 143, 218, 279 and 114 have a third-reading vote on the bill as a whole (\"návrh zákona jako celek\") that is held and succeeds on 18 December 2026 in Europe/Prague, as recorded on psp.cz.",
+   "decided_by": "psp.cz (that day's voting index or the print's history page); ČTK or ČT24 only if psp.cz cannot be read."
+  }
+ ]
+}

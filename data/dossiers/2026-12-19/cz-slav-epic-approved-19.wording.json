@@ -1,0 +1,32 @@
+{
+ "claim": "At the hearing on Friday 18 December 2026 the Prague 1 District Court approves the settlement between the City of Prague and Jarmila Mucha Plocková in the dispute over ownership of Alfons Mucha's Slav Epic, or ends the proceedings on the basis of that settlement.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-16T19:35:53Z",
+   "ambiguous": true,
+   "scenario": "If the hearing is adjourned without a ruling but the court issues a written discontinuance order later the same day after an agreed withdrawal, one reader could count the same-day order as YES while another could apply the express NO rule for a hearing adjourned without a qualifying decision.",
+   "yes_requires": "On 18 December 2026, Prague 1 District Court must pronounce a resolution approving the settlement under § 99 of the Code of Civil Procedure, or discontinue the Slav Epic ownership proceedings after Jarmila Mucha Plocková withdraws her action under her agreement with the City of Prague. A decision made that day whose content is not yet known stays pending.",
+   "decided_by": "The Prague 1 District Court’s procedural decision, as reported by ČTK or ČT24 or shown in the court record."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-16T19:36:09Z",
+   "ambiguous": true,
+   "scenario": "If Plocková withdraws the action under an out-of-court settlement before the hearing, so the judge cancels Friday's hearing and issues a written resolution discontinuing the proceedings in chambers (without a hearing) on 18 December 2026, the YES condition ('on Friday 18 December 2026 ... discontinues the proceedings after she withdraws the action') directly conflicts with the claim text ('At the hearing...') and the NO condition ('NO if the hearing ... is not held that day').",
+   "yes_requires": "On Friday 18 December 2026 (Europe/Prague), Obvodní soud pro Prahu 1 either pronounces a resolution approving a court settlement (§ 99 OSŘ) between Jarmila Mucha Plocková and the City of Prague in her Slav Epic ownership lawsuit, or discontinues the proceedings following her withdrawal of the action under their settlement agreement, as reported by ČTK or ČT24 or recorded by the court.",
+   "decided_by": "Obvodní soud pro Prahu 1, as evidenced by reports from ČTK or ČT24 or by the court's official record."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-16T19:37:24Z",
+   "ambiguous": true,
+   "scenario": "ČTK reports that the judge approved the settlement at the 18 December hearing, but the court record shows the decision was reserved or that the written resolution is dated 19 December. One reader treats the disjunctive source rule as making ČTK enough for YES; the other treats the record as controlling and resolves NO.",
+   "yes_requires": "On 18 December 2026 (Europe/Prague, 00:00–23:59), Obvodní soud pro Prahu 1, in Jarmila Mucha Plocková's action for a declaration of ownership of the Slav Epic, pronounces a § 99 resolution approving a court settlement with the City of Prague, or discontinues the proceedings after she withdraws the action under an agreement with the city, as reported by ČTK or ČT24 or shown in the court record.",
+   "decided_by": "ČTK, ČT24, or the record of Obvodní soud pro Prahu 1"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "claim": "The maximum retail price of diesel that the Czech Finance Ministry sets on Friday 18 December 2026 for Saturday 19 to Monday 21 December 2026 is lower than CZK 40.27 per litre, the cap valid on Thursday 17 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-16T19:37:35Z",
+   "ambiguous": true,
+   "scenario": "If the ministry publishes a cap of CZK 40.26 per litre and then publishes a corrected cap of CZK 40.27 per litre later the same day, one reader could resolve YES using the original publication while another could resolve NO using the corrected cap. The criterion does not specify which version controls.",
+   "yes_requires": "The Czech Finance Ministry must issue a notice in the Cenový věstník within the specified 18 December 2026 window (Europe/Prague), and the notice must show a maximum retail diesel price of CZK 40.26 per litre or less for 19 December, covering 19–21 December. If the notice is issued on time but is not yet readable, the claim remains pending.",
+   "decided_by": "The Czech Finance Ministry’s official Cenový věstník notice, specifically its issuance time and the diesel cap it lists for 19 December 2026."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-16T19:37:58Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Czech Ministry of Finance must issue a Cenový věstník by 23:59 (Europe/Prague) on 18 December 2026 setting the maximum retail price of diesel for 19 December 2026 (covering 19–21 December 2026) at 40.26 CZK per litre or lower.",
+   "decided_by": "The Cenový věstník issued by the Czech Ministry of Finance on 18 December 2026."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-16T19:40:03Z",
+   "ambiguous": true,
+   "scenario": "The bulletin is dated 18 December 2026 and sets the diesel cap for 19–21 December at 40.00 CZK/l, but it is first published and readable only on 19 December. One reader treats the imprint date as issuance, applies the pending rule, and resolves YES; another treats “issued by 23:59” as public release in Europe/Prague and resolves NO.",
+   "yes_requires": "The Cenový věstník issued on 18 December 2026 states a diesel maximum price for 19 December 2026 (the 19–21 December 2026 period) of 40.26 CZK per litre or lower.",
+   "decided_by": "The Czech Finance Ministry, by the diesel maximum price in the Cenový věstník issued on 18 December 2026."
+  }
+ ]
+}

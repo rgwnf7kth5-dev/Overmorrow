@@ -1,0 +1,32 @@
+{
+ "claim": "The US Senate passes the farm bill (H.R. 11270) on Thursday 17 or Friday 18 December 2026, by 23:59 Eastern time on 18 December.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-16T19:36:24Z",
+   "ambiguous": true,
+   "scenario": "If the official roll-call list timestamps a passage vote inside the window but the presiding officer announces the result after the cutoff, one reader could use the listed vote time while another could use the time the Senate formally declares the bill passed. The criterion does not say which timestamp controls if they differ.",
+   "yes_requires": "The U.S. Senate must pass H.R. 11270, with or without amendment, by roll-call vote, voice vote, or unanimous consent between 00:00 Eastern on December 17 and 23:59 Eastern on December 18, 2026. Cloture, a scheduling agreement, or a vote scheduled for later does not count.",
+   "decided_by": "The Senate’s official roll-call vote list or Senate floor wrap-up. The timing of passage, not when it is reported, controls."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-16T19:36:54Z",
+   "ambiguous": true,
+   "scenario": "A roll-call vote on final passage begins at 23:45 ET on 18 December—so the Senate roll-call vote list records a 18 December start timestamp—but concludes and is gaveled passed after midnight on 19 December (or a post-midnight voice vote/unanimous consent agreement is recorded without a timestamp under the 18 December legislative day wrap-up); or the Farm, Food, and National Security Act of 2026 is passed as a division of a year-end omnibus package under a different bill number while H.R. 11270 itself is not voted on.",
+   "yes_requires": "The US Senate passes H.R. 11270 (the Farm, Food, and National Security Act of 2026), with or without amendment, by roll-call vote, voice vote, or unanimous consent between 00:00 on 17 December 2026 and 23:59 on 18 December 2026 Eastern time.",
+   "decided_by": "The US Senate's roll-call vote list or the Senate floor wrap-up."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-16T19:39:22Z",
+   "ambiguous": true,
+   "scenario": "The roll-call list records passage at 11:59 p.m. Eastern on 18 December, with no seconds. One reader counts that as inside the criterion’s 'by 23:59' deadline; the other treats the event window as closing at 23:59:00, so a minute-level 11:59 p.m. timestamp is not shown to fall inside the window.",
+   "yes_requires": "The US Senate passes H.R. 11270, the Farm, Food, and National Security Act of 2026, with or without amendment, by roll-call, voice vote, or unanimous consent, and the vote itself occurs from 17 December 2026 00:00 through 18 December 2026 23:59 America/New_York, as shown on the Senate roll-call vote list or the Senate floor wrap-up. Cloture alone, a time agreement, or a vote only set for later doe",
+   "decided_by": "The Senate roll-call vote list or the Senate floor wrap-up, using the time of the vote in America/New_York."
+  }
+ ]
+}

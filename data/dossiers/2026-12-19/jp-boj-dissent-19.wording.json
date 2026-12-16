@@ -1,0 +1,32 @@
+{
+ "claim": "On Friday 18 December 2026 the Bank of Japan's Policy Board raises the short-term policy interest rate to 1.50% by a majority vote, with at least one member voting against.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-16T19:35:28Z",
+   "ambiguous": true,
+   "scenario": "If the rate is already 1.5% and the Board votes by majority to keep it there, the stated criterion gives YES, but a reader following the headline’s word ‘raises’ would give NO.",
+   "yes_requires": "The Bank of Japan must release a readable decision announcement on 18 December 2026 Tokyo time stating that the Policy Board approved a guideline targeting an uncollateralized overnight call rate of around 1.5% by majority vote, with at least one member voting against that guideline.",
+   "decided_by": "The Bank of Japan’s official decision announcement, specifically the target and vote on the guideline for money market operations. Dissents on other items and absences do not count."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-16T19:35:39Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Bank of Japan must release an official monetary policy decision announcement on 18 December 2026 (Asia/Tokyo time) stating that the Policy Board decided by a majority vote (with at least one member voting against the guideline itself) to set the guideline for money market operations so that the uncollateralized overnight call rate remains at around 1.5 percent.",
+   "decided_by": "The Bank of Japan's official policy decision announcement (titled 'Change in the Guideline for Money Market Operations' or 'Statement on Monetary Policy')."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-16T19:39:32Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "On Friday 18 December 2026, between 00:00 and 23:59 Asia/Tokyo, the Bank of Japan releases the specified announcement (titled \"Change in the Guideline for Money Market Operations\" if the policy rate changes that day, otherwise \"Statement on Monetary Policy\") stating that the Policy Board decided by a majority vote to set the guideline for money market operations so the uncollateralized overnight c",
+   "decided_by": "The wording of that Bank of Japan announcement."
+  }
+ ]
+}

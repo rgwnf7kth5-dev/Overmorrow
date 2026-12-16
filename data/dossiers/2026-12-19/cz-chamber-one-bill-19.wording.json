@@ -1,0 +1,32 @@
+{
+ "claim": "On Friday 18 December 2026 the Chamber of Deputies approves in third reading at least one of the five government bills fixed for that day: prints 98 (international cooperation in tax administration), 143 (capital markets), 218 (VAT), 279 (accounting and auditors) and 114 (carbon border adjustment mechanism).",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-16T19:34:28Z",
+   "ambiguous": true,
+   "scenario": "If psp.cz is temporarily unavailable and ČTK clearly reports that a qualifying vote passed, one reader could resolve YES from that report while another could leave the claim pending. The criterion permits fallback reporting but does not say when to use it rather than wait for the official record.",
+   "yes_requires": "Within the stated Europe/Prague window on 18 December 2026, the Chamber of Deputies holds and passes the final third-reading vote ('návrh zákona jako celek') on at least one of prints 98, 143, 218, 279 or 114.",
+   "decided_by": "The Chamber's official voting index for the day or the relevant print's history page on psp.cz. If psp.cz cannot be read, ČTK or ČT24 may be used as a fallback."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-16T19:34:35Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Czech Chamber of Deputies must hold and pass a final third-reading approval vote ('návrh zákona jako celek') on at least one of prints 98, 143, 218, 279, or 114 on 18 December 2026 (Europe/Prague).",
+   "decided_by": "Official voting and print history records on psp.cz (with ČTK or ČT24 as fallbacks if psp.cz is unavailable)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-16T19:35:45Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "At least one of prints 98, 143, 218, 279 and 114 has its third-reading vote on the bill as a whole (\"návrh zákona jako celek\") held and passed on 18 December 2026 (Europe/Prague), as recorded on psp.cz.",
+   "decided_by": "psp.cz (the day's voting index or the print's history page); if psp.cz cannot be read, ČTK or ČT24."
+  }
+ ]
+}
