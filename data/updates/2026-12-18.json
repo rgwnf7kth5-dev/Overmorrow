@@ -1,0 +1,678 @@
+{
+  "edition": "2026-12-18",
+  "frozen_at": "2026-12-16T12:30:33+01:00",
+  "summary": "Afternoon: softer UK inflation and business surveys make a Bank of England rate rise less certain and a split vote more likely; two background corrections.",
+  "summary_cs": "Odpoledne: nižší než čekaná britská inflace a slabší podnikové průzkumy snižují jistotu, že Bank of England zvýší sazby, a zvyšují šanci na rozdělené hlasování; dvě opravy v pozadí zpráv.",
+  "factcheck": {
+    "flags": 3,
+    "checked": 3,
+    "wrong": 2,
+    "right": 0,
+    "open": 1
+  },
+  "revisions": [
+    {
+      "claim": "uk-boe-hike-18",
+      "probability": 0.78,
+      "kind": "forecast",
+      "reason": "UK inflation stayed at 3.6% in November, below the 3.7% economists expected and the 3.84% the Bank of England projected, and the flash composite PMI for December fell to 50.5 from 53.4; ING and Nomura still expect a rise, but Nomura calls the risk of no change very high. Forecasters 0.68, 0.70, 0.62, 0.76, 0.62.",
+      "reason_cs": "Britská inflace v listopadu zůstala na 3,6 %, pod 3,7 % čekanými ekonomy i pod 3,84 %, s nimiž počítala Bank of England, a předběžný souhrnný index nákupních manažerů v prosinci klesl na 50,5 z 53,4 bodu. ING a Nomura zvýšení sazeb dál čekají, Nomura ale označuje riziko, že se sazba nezmění, za velmi vysoké. Odhady 0,68; 0,70; 0,62; 0,76; 0,62.",
+      "sources": [
+        {
+          "title": "ONS: Consumer price inflation, UK: November 2026 (16 Dec 2026)",
+          "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026"
+        },
+        {
+          "title": "investingLive: UK December flash services PMI 50.5 vs 52.9 expected (16 Dec 2026)",
+          "url": "https://investinglive.com/news/uk-december-flash-services-pmi-50-5-vs-52-9-expected/"
+        },
+        {
+          "title": "The Independent via Yahoo Finance: UK inflation rate surprisingly unchanged at 3.6% as petrol prices ease (16 Dec 2026)",
+          "url": "https://uk.finance.yahoo.com/news/inflation-unexpectedly-holds-3-6-071512724.html"
+        },
+        {
+          "title": "FXStreet via TMGM: Nomura retains BoE hike forecast as risk of a pause increases (16 Dec 2026)",
+          "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/british-pound-boe-hike-call-holds-but-pause-risk-rises-nomura-202612161005"
+        },
+        {
+          "title": "ING: Benign UK inflation data suggests December hike will be the last (16 Dec 2026)",
+          "url": "https://think.ing.com/snaps/benign-uk-inflation-data-suggests-december-hike-will-be-the-last/"
+        }
+      ]
+    },
+    {
+      "claim": "uk-boe-three-dissent-18",
+      "probability": 0.81,
+      "kind": "forecast",
+      "reason": "After the softer inflation figures Nomura now sees a 5–4 vote as more likely than 6–3, and either would meet the claim; weaker data also make a near-unanimous rise less likely. Forecasters' chance of three or more votes against if the rate is raised: 0.86, 0.82, 0.90, 0.80, 0.58; if it is not: 0.77, 0.85, 0.86, 0.86, 0.60.",
+      "reason_cs": "Po zveřejnění nižší než čekané inflace považuje Nomura výsledek 5:4 za pravděpodobnější než 6:3 a oba by předpověď naplnily; slabší data také snižují šanci na téměř jednomyslné zvýšení. Odhady, že budou proti nejméně tři členové, pokud se sazba zvýší: 0,86; 0,82; 0,90; 0,80; 0,58; pokud ne: 0,77; 0,85; 0,86; 0,86; 0,60.",
+      "sources": [
+        {
+          "title": "FXStreet via TMGM: Nomura retains BoE hike forecast as risk of a pause increases (16 Dec 2026)",
+          "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/british-pound-boe-hike-call-holds-but-pause-risk-rises-nomura-202612161005"
+        },
+        {
+          "title": "ONS: Consumer price inflation, UK: November 2026 (16 Dec 2026)",
+          "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026"
+        },
+        {
+          "title": "investingLive: UK December flash services PMI 50.5 vs 52.9 expected (16 Dec 2026)",
+          "url": "https://investinglive.com/news/uk-december-flash-services-pmi-50-5-vs-52-9-expected/"
+        },
+        {
+          "title": "MUFG Research: European macro, Bank of England preview (14 Dec 2026)",
+          "url": "https://www.mufgresearch.com/macro/european-macro-14-december-2026-boe/"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "claim": "uk-boe-hike-18",
+      "at": "2026-12-16T12:29:23+01:00",
+      "agents": [
+        {
+          "role": "base-rate",
+          "model": "claude-opus-5-5",
+          "at_blind": "2026-12-16T12:25:02+01:00",
+          "inputs_blind": [
+            "dossier",
+            "reference-data",
+            "overnight-facts"
+          ],
+          "p_blind": 0.52,
+          "p_held_blind": 0.996,
+          "p_if_held_blind": 0.522,
+          "base_rate": {
+            "class": "Central bank delivers the decision economists expect (holds and moves pooled)",
+            "rate": 0.857,
+            "n": 14,
+            "source": "pipeline/reference-classes.json: central-bank-holds-as-expected 8/9 + central-bank-moves-as-priced 4/5"
+          },
+          "log_odds": {
+            "start": 1.79,
+            "slim 34/60 majority that flipped in a day": -1.25,
+            "soft jobs data 15 Dec": -0.2,
+            "CPI 3.6% under poll and Bank projection": -0.35,
+            "flash PMI 50.5": -0.25,
+            "no forecaster found switching; Bailey and four others leaned to a rise": 0.35,
+            "end": 0.09
+          },
+          "reason_blind": "Expected decisions came in 12 of 14 cases, but the Reuters majority is only 34 of 60. CPI at 3.6%, below the Bank's 3.84%, soft pay and a 50.5 PMI help the case to wait. ING, Nomura and J.P. Morgan still expect a rise; four members wanted more soon, so Bailey probably decides.",
+          "at": "2026-12-16T12:25:36+01:00",
+          "inputs": [
+            "dossier",
+            "reference-data",
+            "overnight-facts",
+            "signals"
+          ],
+          "p": 0.68,
+          "p_held": 0.996,
+          "p_if_held": 0.683,
+          "reason": "Two markets read after the data still put a rise near 76%, and most named forecasters kept it. Soft CPI, pay and PMI data and a slim 34-of-60 poll hold me lower. Our November rise call was right at 96%, but consensus was clearer then. The move up from my blind figure rests mainly on the market.",
+          "searches_agent_total": 0
+        },
+        {
+          "role": "evidence",
+          "model": "claude-opus-5-5",
+          "at_blind": "2026-12-16T12:25:05+01:00",
+          "inputs_blind": [
+            "own-research"
+          ],
+          "p_blind": 0.45,
+          "reason_blind": "Economists were split before the data (30 of 56 for a hold; ING and MUFG for a narrow hike). November inflation then stayed at 3.6% against 3.9% expected, and the flash PMI fell to 50.5 from 53.4. That weakens the urgency, but Bailey spoke of two hikes, energy bills rise in January, and no member pushed back.",
+          "at": "2026-12-16T12:25:54+01:00",
+          "inputs": [
+            "own-research",
+            "dossier",
+            "overnight-facts",
+            "signals"
+          ],
+          "p": 0.7,
+          "reason": "The inflation miss was smaller than I assumed blind (3.6% against 3.7%, not 3.9%), and 34 of 60 economists expected a rise; ING and Nomura kept that call after the data. Soft pay, inflation and PMI keep me below the 0.76 market price. Our earlier rate call was right but easier. The figure rests mainly on the market, trimmed.",
+          "searches_agent_total": 14,
+          "sources": [
+            "https://www.globalbankingandfinance.com/boe-hold-rates-4-00-december-17-narrow-majority-economists/",
+            "https://www.mufgresearch.com/macro/european-macro-14-december-2026-boe/",
+            "https://global.morningstar.com/en-gb/economy/will-bank-england-raise-interest-rates-425-this-week",
+            "https://portfolio-adviser.com/uk-inflation-data-throws-a-curveball-ahead-of-monetary-policy-meeting/",
+            "https://edgeconsultancykw.com/flash-pmi-december-2026/",
+            "https://whtc.com/2026/12/16/german-business-activity-growth-slows-in-december-pmi-shows/",
+            "https://www.fxstreet.com/news/germanys-ifo-business-climate-index-improves-more-than-expected-to-906-in-november-202611240902"
+          ]
+        },
+        {
+          "role": "adversarial",
+          "model": "claude-fable-5-2",
+          "at_blind": "2026-12-16T12:24:56+01:00",
+          "inputs_blind": [
+            "dossier",
+            "reference-data",
+            "overnight-facts"
+          ],
+          "p_blind": 0.43,
+          "p_held_blind": 0.996,
+          "p_if_held_blind": 0.43,
+          "reason_blind": "Case for a hold: CPI 3.6% against 3.7% expected and the Bank's 3.84%, services flat, private pay 3.0%, unemployment 4.7%, PMI 50.5. Bailey and Lombardelli tied a rise to no softer news; only Pill, Greene, Mann are firm. Against: no forecaster switched; ING, Nomura, JPM keep rise calls, but Nomura sees 5-4.",
+          "at": "2026-12-16T12:26:20+01:00",
+          "inputs": [
+            "dossier",
+            "reference-data",
+            "overnight-facts",
+            "signals"
+          ],
+          "p": 0.62,
+          "p_held": 0.996,
+          "p_if_held": 0.62,
+          "reason": "Facts alone say near even: CPI 3.6% under the 3.7% consensus and the Bank 3.84%, soft pay, PMI 50.5, Bailey conditional. But markets still price 0.76 after the data and no bank switched. Our November 96% was right; two cases teach little. A blend, moved up mainly by the market, kept below it for thin liquidity.",
+          "searches_agent_total": 0
+        },
+        {
+          "role": "anchor",
+          "model": "claude-opus-5-5",
+          "at": "2026-12-16T12:24:54+01:00",
+          "inputs": [
+            "signals",
+            "reference-data",
+            "overnight-facts"
+          ],
+          "p": 0.76,
+          "reason": "Rests mainly on the market: Polymarket 0.76 and Kalshi 0.75–0.78, read after CPI at 3.6% (3.7% expected) and the weak flash PMI, down from 0.84–0.85. ING and Nomura still expect a rise; Aberdeen expects a hold. From our earlier figures (one hike call, 96%, right) I take no correction.",
+          "market_rules_note": "Written before using the price. Polymarket: YES on '+25 bps' needs exactly a 25 bp rise; the claim also counts larger rises, so add '50+' (0.0005). It closes 17 Dec 23:59Z, the same as the claim's 23:59 London time (GMT). Kalshi: '1-25bps' plus 'more than 25bps'; trading closes 11:55Z, five minutes before the 12:00 GMT announcement, which does not change the question. A postponed decision is NO for the claim; the market rules for that case are not in our files. Only the summary of the rules was available, not the full rule text. Net adjustment: about zero.",
+          "anchor": {
+            "kind": "market",
+            "detail": "Polymarket +25 bps 0.76 plus 50+ 0.0005; Kalshi hike 1-25bps bid 0.75, ask 0.78; read 16 Dec 11:23Z"
+          },
+          "searches_agent_total": 0
+        },
+        {
+          "role": "outsider",
+          "model": "claude-sonnet-5-5",
+          "at_blind": "2026-12-16T12:25:01+01:00",
+          "inputs_blind": [
+            "own-research",
+            "reference-data"
+          ],
+          "p_blind": 0.68,
+          "reason_blind": "Reuters poll 8-10 Dec: 30 of 56 economists say hold, 26 hike, sharply shifting from 1 in November; Breeden said hike 'in play', Bailey fears higher inflation (3.6%, CPI due 16 Dec). Market odds excluded. Nov hike was 8-1. Slight lean to hike.",
+          "at": "2026-12-16T12:26:42+01:00",
+          "inputs": [
+            "own-research",
+            "reference-data",
+            "union-of-facts",
+            "signals"
+          ],
+          "p": 0.62,
+          "reason": "UK CPI 3.6% undershot 3.7% expected and the Bank's 3.84%, core services fell, jobs data soft, flash PMI 50.5 vs 52.7 expected; Nomura and others call it closer, though ING, JPM and Omnis still expect a hike. Our earlier hike call (96%) was right, but that consensus was clear; this is not. Rests on facts, with the 0.76 market as a check.",
+          "searches_agent_total": 8,
+          "sources": [
+            "https://whtc.com/2026/12/10/boe-to-hold-rates-at-4-00-on-december-17-says-narrow-majority-of-economists-reuters-poll/",
+            "https://admiralmarkets.com/education/articles/fundamental-analysys/bank-of-england-decision-17-december-2026-preview",
+            "https://aktiencheck.de/artikel/ifo-geschaeftsklima-dezember-2026-nach-dem-zew-daempfer"
+          ]
+        }
+      ],
+      "combined": 0.6784,
+      "calibrated": 0.7842,
+      "combination": {
+        "method": "calibrated",
+        "weights": {
+          "base-rate": 1,
+          "evidence": 1,
+          "adversarial": 1,
+          "anchor": 1,
+          "outsider": 1
+        },
+        "platt": {
+          "a": 0.2555,
+          "b": 1.3857
+        },
+        "version": "2026-12-16"
+      },
+      "published": 0.78,
+      "spread": 0.14,
+      "market": {
+        "p": 0.76,
+        "read_at": "2026-12-16T11:23:28Z",
+        "url": "https://polymarket.com/event/bank-of-england-decision-in-december-2026",
+        "note": "'+25 bps' 0.76 (0.84 on 15 Dec), '50+ bps' 0.0005, liquidity $5.1k; Kalshi 'Hike 1-25bps' bid 0.75, ask 0.78."
+      },
+      "disagreement": {
+        "cause": null,
+        "note": "Final estimates 0.62–0.76. Four of the five (base-rate, evidence, adversarial, anchor) say their final figure rests mainly on the same market price, so they are not fully independent; before seeing prices the four blind figures were 0.52, 0.45, 0.43 and 0.68. The cut itself rests on the inflation and PMI releases."
+      },
+      "decomposition": {
+        "morning": {
+          "p_held": 0.996,
+          "p_if_held": 0.9036
+        },
+        "afternoon": {
+          "p_held": 0.996,
+          "p_if_held": 0.7831
+        },
+        "moved": "p_if_held",
+        "note": "Outcome, not timing: the decision date is unchanged."
+      },
+      "red_team": {
+        "model": "claude-opus-5-5",
+        "at": "2026-12-16T12:29:23+01:00",
+        "case_morning": "No forecaster was found to have switched to a hold after the data. Core and services inflation did not fall; they stood at 2.8% and 3.7%. The headline missed the consensus by only 0.1 point. Input costs rose faster in the PMI, and energy bills rise in January. Bailey saw the argument for a further rise, and Pill, Greene, Mann and Lombardelli leaned that way.",
+        "case_further": "0.78 is above all five final figures (0.62 to 0.76); only the calibration map lifts it there. Before seeing prices, four forecasters gave 0.43 to 0.68. Inflation was well under the Bank's 3.84%, private pay growth is 3.0% and the PMI fell to 50.5. Nomura calls the risk of a hold very high. MUFG gave a rise only 60% even before the inflation figures.",
+        "verdict": "The case for going further is stronger; about 0.70 would fit the evidence better. The cut is right. It rests on new facts (ONS and PMI, both confirmed), not only on a market move, though prices held the finals up. The facts move the outcome, not the timing. A Bank survey showing lower 2027 pay settlements was not weighed, but is not decisive: no return to the forecasters."
+      },
+      "inputs_note": "The evidence forecaster's blind step met pre-inflation market odds quoted in two articles (near 90% and near 86%) and says it left them out; its blind figure also used 3.9% as the expected inflation rate, corrected to 3.7% in the final. The outsider's own search missed the 16 December data; it then received the union of facts."
+    },
+    {
+      "claim": "uk-boe-three-dissent-18",
+      "at": "2026-12-16T12:29:23+01:00",
+      "agents": [
+        {
+          "role": "base-rate",
+          "model": "claude-opus-5-5",
+          "at_blind": "2026-12-16T12:25:02+01:00",
+          "inputs_blind": [
+            "dossier",
+            "reference-data",
+            "overnight-facts"
+          ],
+          "p_if_blind": 0.88,
+          "p_if_not_blind": 0.78,
+          "p_blind": 0.832,
+          "p_held_blind": 0.996,
+          "p_if_held_blind": 0.835,
+          "base_rate": {
+            "class": "Bank of England meetings, Feb 2025-Nov 2026, with three or more votes against",
+            "rate": 0.533,
+            "n": 15,
+            "source": "data/dossiers/2026-12-18/uk-boe-three-dissent-18.md, counted from the Bank's own summaries"
+          },
+          "log_odds": {
+            "start": 0.13,
+            "if raised": 1.86,
+            "if not raised": 1.14
+          },
+          "reason_blind": "Eight of 15 recent meetings had three or more votes against. Forecasters see 6-3 or 5-4 either way, and softer data makes a near-unanimous rise unlikely. After a hold, Pill, Greene and Mann would probably dissent, perhaps Lombardelli; but soft data could leave only two, as in June.",
+          "at": "2026-12-16T12:25:36+01:00",
+          "inputs": [
+            "dossier",
+            "reference-data",
+            "overnight-facts",
+            "signals"
+          ],
+          "p": 0.831,
+          "p_if": 0.86,
+          "p_if_not": 0.77,
+          "p_held": 0.996,
+          "p_if_held": 0.834,
+          "reason": "Forecasters see 6-3 or 5-4 whichever way it goes, and eight of 15 recent meetings had three or more votes against. Our November vote call, 77%, was wrong because the committee proved more united, so I trim both figures slightly. This rests mainly on facts; no market covers the vote split.",
+          "searches_agent_total": 0
+        },
+        {
+          "role": "evidence",
+          "model": "claude-opus-5-5",
+          "at_blind": "2026-12-16T12:25:05+01:00",
+          "inputs_blind": [
+            "own-research"
+          ],
+          "p_if_blind": 0.88,
+          "p_if_not_blind": 0.86,
+          "p_blind": 0.869,
+          "reason_blind": "Every vote split found is close: ING 6-3 for a hike, MUFG 5-4 for a hike, Barclays 5-4 for a hold. A hike probably loses Dhingra, Taylor and Breeden or Ramsden; a hold probably loses Mann, Pill and Greene. Soft data could bring one waverer to the majority, which leaves some room for 7-2.",
+          "at": "2026-12-16T12:25:54+01:00",
+          "inputs": [
+            "own-research",
+            "dossier",
+            "overnight-facts",
+            "signals"
+          ],
+          "p": 0.829,
+          "p_if": 0.82,
+          "p_if_not": 0.85,
+          "reason": "Forecasters expect 6–3 or 5–4 for a rise; a hold would probably leave Pill, Greene, Mann and perhaps Lombardelli against. Our earlier figure overstated November's split, when doubters joined the rise and the vote was 8–1, so I trim the figure for a rise. No market exists; this rests on facts.",
+          "searches_agent_total": 14,
+          "sources": [
+            "https://www.globalbankingandfinance.com/boe-hold-rates-4-00-december-17-narrow-majority-economists/",
+            "https://www.mufgresearch.com/macro/european-macro-14-december-2026-boe/",
+            "https://global.morningstar.com/en-gb/economy/will-bank-england-raise-interest-rates-425-this-week",
+            "https://portfolio-adviser.com/uk-inflation-data-throws-a-curveball-ahead-of-monetary-policy-meeting/",
+            "https://edgeconsultancykw.com/flash-pmi-december-2026/",
+            "https://whtc.com/2026/12/16/german-business-activity-growth-slows-in-december-pmi-shows/",
+            "https://www.fxstreet.com/news/germanys-ifo-business-climate-index-improves-more-than-expected-to-906-in-november-202611240902"
+          ]
+        },
+        {
+          "role": "adversarial",
+          "model": "claude-fable-5-2",
+          "at_blind": "2026-12-16T12:24:56+01:00",
+          "inputs_blind": [
+            "dossier",
+            "reference-data",
+            "overnight-facts"
+          ],
+          "p_if_blind": 0.92,
+          "p_if_not_blind": 0.87,
+          "p_blind": 0.89,
+          "p_held_blind": 0.996,
+          "p_if_held_blind": 0.89,
+          "reason_blind": "Case for unity: November came 8-1 when 7-2 was expected. But after soft CPI, pay and PMI a rise would pass 5-4 or 6-3 with Taylor and Dhingra against (Nomura 5-4); a hold leaves Pill, Greene and Mann, who voted for rises in July and September, with Lombardelli possible. Risk: Mann joins a hold.",
+          "at": "2026-12-16T12:26:20+01:00",
+          "inputs": [
+            "dossier",
+            "reference-data",
+            "overnight-facts",
+            "signals"
+          ],
+          "p": 0.88,
+          "p_if": 0.9,
+          "p_if_not": 0.86,
+          "p_held": 0.996,
+          "p_if_held": 0.88,
+          "reason": "Rests on facts; no market exists. A rise after soft data leaves Taylor and Dhingra against, plus one more likely (Nomura, MUFG 5-4); a hold leaves Pill, Greene, Mann. Our November 77% for dissent failed when the committee closed ranks at 8-1, so both conditionals are shaded down slightly. Mann joining a hold is the main risk.",
+          "searches_agent_total": 0
+        },
+        {
+          "role": "anchor",
+          "model": "claude-opus-5-5",
+          "at": "2026-12-16T12:24:54+01:00",
+          "inputs": [
+            "signals",
+            "reference-data",
+            "overnight-facts"
+          ],
+          "p": 0.814,
+          "p_if": 0.8,
+          "p_if_not": 0.86,
+          "reason": "Does not rest on the market, except for the hike weight of 0.76. Base rate 8 of 15 meetings, raised because the decision is close: Nomura sees 5–4 or 6–3, and ING 6–3. A hold would probably leave Greene, Mann and Pill opposed. Our earlier vote miss (77%, then 8–1) keeps me below 0.9.",
+          "anchor": {
+            "kind": "base-rate",
+            "detail": "8 of 15 MPC meetings since February 2025 had three or more votes against (0.533); adjusted up for a contested meeting"
+          },
+          "searches_agent_total": 0
+        },
+        {
+          "role": "outsider",
+          "model": "claude-sonnet-5-5",
+          "at_blind": "2026-12-16T12:25:01+01:00",
+          "inputs_blind": [
+            "own-research",
+            "reference-data"
+          ],
+          "p_if_blind": 0.35,
+          "p_if_not_blind": 0.7,
+          "p_blind": 0.46,
+          "reason_blind": "ING expects 6-3 for a hike, possibly 5-4; Barclays sees 5-4 for hold. Close votes mean three or more dissenters is likely if the MPC holds, as hawks would vote hike. A hike probably draws 1-3 dovish dissents. Nov was 8-1.",
+          "at": "2026-12-16T12:26:42+01:00",
+          "inputs": [
+            "own-research",
+            "reference-data",
+            "union-of-facts",
+            "signals"
+          ],
+          "p": 0.59,
+          "p_if": 0.58,
+          "p_if_not": 0.6,
+          "reason": "Nomura now sees a 5-4 hike vote as likelier than 6-3, and both count as yes; a hold would leave hawks dissenting. Our earlier vote call (77% yes) missed because November closed ranks at 8-1 after 7-2 was expected, so I keep the figures near 0.6. Based on facts and economists, not on markets.",
+          "searches_agent_total": 8,
+          "sources": [
+            "https://whtc.com/2026/12/10/boe-to-hold-rates-at-4-00-on-december-17-says-narrow-majority-of-economists-reuters-poll/",
+            "https://admiralmarkets.com/education/articles/fundamental-analysys/bank-of-england-decision-17-december-2026-preview",
+            "https://aktiencheck.de/artikel/ifo-geschaeftsklima-dezember-2026-nach-dem-zew-daempfer"
+          ]
+        }
+      ],
+      "combined": 0.8023,
+      "combination": {
+        "method": "geo-odds"
+      },
+      "calibrated": null,
+      "published": 0.81,
+      "spread": 0.29,
+      "market": null,
+      "market_search": {
+        "at": "2026-12-16T12:23:28+01:00",
+        "checked": [
+          "markets.mjs search Bank of England decision in December"
+        ],
+        "note": "No market on the vote split."
+      },
+      "depends": {
+        "on": "uk-boe-hike-18",
+        "p_if": 0.8096,
+        "p_if_not": 0.8015
+      },
+      "published_rule": "main 0.78 (displayed) x p_if 0.8096 + 0.22 x p_if_not 0.8015 = 0.8078; rounded 0.81",
+      "disagreement": {
+        "cause": "genuine",
+        "note": "Four forecasters 0.81–0.88, the outsider 0.59. All had the union of facts; the outsider gives more weight to November, when the committee voted 8–1 and was more united than expected. Kept as a difference of judgement."
+      },
+      "research": {
+        "at": "2026-12-16T12:28:00+01:00",
+        "question": "Which fact would settle whether three or more members vote against: expected splits after the inflation release, members’ statements, or the record of expected splits?",
+        "finding": "No new decisive fact. Every explicit split found for December is 6–3 or 5–4. In November 7–2 was expected, already below three votes against, and 8–1 came; in September 6–3 was expected and came; in February 7–2 was expected and 5–4 came. No new statement by a member was found.",
+        "sources": [
+          "https://www.mufgresearch.com/macro/european-macro-14-december-2026-boe/",
+          "https://www.newsquawk.com/headlines/preview-boe-announcement-on-thursday-17th-september-2026-at-1200-bst0700-edt-repost",
+          "https://investinglive.com/centralbank/boe-leaves-bank-rate-unchanged-at-375-in-february-meeting-decision-20260205/",
+          "https://investinglive.com/central-banks/bank-of-england-raises-the-bank-rate-to-4-00-as-expected-in-a-9-0-vote/",
+          "https://features.financialjuice.com/2026/12/15/boe-interest-rate-prep-23/"
+        ]
+      },
+      "decomposition": {
+        "morning": {
+          "p_held": 0.996,
+          "p_if_held": 0.6225
+        },
+        "afternoon": {
+          "p_held": 0.996,
+          "p_if_held": 0.8133
+        },
+        "moved": "p_if_held",
+        "note": "Outcome, not timing."
+      },
+      "red_team": {
+        "model": "claude-opus-5-5",
+        "at": "2026-12-16T12:29:23+01:00",
+        "case_morning": "Most 6-3 and 5-4 calls came before the data. Only Taylor and Dhingra look like sure votes against a rise; a third needs Breeden, Ramsden, or Mann asking for more. In November 7-2 was expected and 8-1 came. Soft data could also pull Mann or Greene into a hold, leaving two dissenters, as in June. A jump of 19 points is large.",
+        "case_further": "Every explicit split found for December is 6-3 or 5-4, so each counts as yes. After the inflation figures Nomura moved from 6-3 towards 5-4. MUFG names four members against a rise: Dhingra, Taylor, Breeden and Ramsden. After a hold, Pill, Greene and Mann would probably object, as in July and September. Four of five forecasters are at 0.81 or above.",
+        "verdict": "The revision is stronger than the morning figure, but going beyond 0.81 is not justified: a committee that closes ranks defeats all these calls at once, as in November. Softer data make a near-unanimous rise less likely, a real reason to move. No market covers the split. The facts move the outcome, not the timing. No decisive fact was missed: no return to the forecasters."
+      }
+    },
+    {
+      "claim": "de-ifo-dec-18",
+      "at": "2026-12-16T12:29:23+01:00",
+      "agents": [
+        {
+          "role": "base-rate",
+          "model": "claude-opus-5-5",
+          "at_blind": "2026-12-16T12:25:02+01:00",
+          "inputs_blind": [
+            "dossier",
+            "reference-data",
+            "overnight-facts"
+          ],
+          "q10_blind": 88.45,
+          "q50_blind": 90.15,
+          "q90_blind": 91.75,
+          "base_rate": {
+            "class": "ifo headline first release within 1.0 point of the Econoday consensus (RMS surprise 0.79, mean +0.16)",
+            "rate": 0.818,
+            "n": 11,
+            "source": "data/dossiers/2026-12-18/de-ifo-dec-18.md, Consensus and surprise size"
+          },
+          "reason_blind": "Past surprises average 0.79 points around consensus, here 90.5. That consensus predates the ZEW drop to 24.0 against 31.1 and the composite PMI at 53.1 against 55.4, so the centre moves down 0.35. Seven straight rises, recent upside surprises and better PMI business expectations limit the cut.",
+          "at": "2026-12-16T12:25:36+01:00",
+          "inputs": [
+            "dossier",
+            "reference-data",
+            "overnight-facts",
+            "signals"
+          ],
+          "q10": 88.45,
+          "q50": 90.15,
+          "q90": 91.75,
+          "reason": "The 90.5 consensus has not moved since the ZEW and PMI misses, so I stay 0.35 below it. Seven straight rises and stronger PMI business expectations limit the cut. Our November range held the result almost at its centre, which supports staying near consensus. This rests on facts; no market exists.",
+          "searches_agent_total": 0
+        },
+        {
+          "role": "evidence",
+          "model": "claude-opus-5-5",
+          "at_blind": "2026-12-16T12:25:05+01:00",
+          "inputs_blind": [
+            "own-research"
+          ],
+          "q10_blind": 88.6,
+          "q50_blind": 90.3,
+          "q90_blind": 91.9,
+          "reason_blind": "November was 90.6 after seven rises and the consensus is 90.5. The German flash composite PMI fell to 53.1 from 55.9, against 55.4 expected, and factory orders shrank. But firms' expectations were the highest in ten months, so only a small shift below consensus is justified.",
+          "at": "2026-12-16T12:25:54+01:00",
+          "inputs": [
+            "own-research",
+            "dossier",
+            "overnight-facts",
+            "signals"
+          ],
+          "q10": 88.5,
+          "q50": 90.2,
+          "q90": 91.8,
+          "reason": "The 90.5 consensus was formed before two large misses: the ZEW (24.0 against 31.1) and the flash PMI (53.1 against 55.4). Firms' year-ahead expectations rose, and ifo has mostly met or beaten consensus since May, so I shift only 0.3. Our one earlier range held the result, so I keep a similar width. It rests on facts; no market exists.",
+          "searches_agent_total": 14,
+          "sources": [
+            "https://www.globalbankingandfinance.com/boe-hold-rates-4-00-december-17-narrow-majority-economists/",
+            "https://www.mufgresearch.com/macro/european-macro-14-december-2026-boe/",
+            "https://global.morningstar.com/en-gb/economy/will-bank-england-raise-interest-rates-425-this-week",
+            "https://portfolio-adviser.com/uk-inflation-data-throws-a-curveball-ahead-of-monetary-policy-meeting/",
+            "https://edgeconsultancykw.com/flash-pmi-december-2026/",
+            "https://whtc.com/2026/12/16/german-business-activity-growth-slows-in-december-pmi-shows/",
+            "https://www.fxstreet.com/news/germanys-ifo-business-climate-index-improves-more-than-expected-to-906-in-november-202611240902"
+          ]
+        },
+        {
+          "role": "adversarial",
+          "model": "claude-fable-5-2",
+          "at_blind": "2026-12-16T12:24:56+01:00",
+          "inputs_blind": [
+            "dossier",
+            "reference-data",
+            "overnight-facts"
+          ],
+          "q10_blind": 88.4,
+          "q50_blind": 90.2,
+          "q90_blind": 91.7,
+          "reason_blind": "Consensus 90.5 predates ZEW (24.0 against 31.1) and flash PMI (composite 53.1 against 55.4, manufacturing orders falling); ifo manufacturing already turned in November; December 2025 missed by 0.6. Upside case: seven rises running, 7 of 8 releases at or above consensus, PMI year-ahead expectations at a ten-month high. Median 0.3 below, skewed down.",
+          "at": "2026-12-16T12:26:20+01:00",
+          "inputs": [
+            "dossier",
+            "reference-data",
+            "overnight-facts",
+            "signals"
+          ],
+          "q10": 88.4,
+          "q50": 90.2,
+          "q90": 91.7,
+          "reason": "Rests on facts; no market. Consensus 90.5 was not revised after ZEW 24.0 and flash PMI 53.1 against 55.4, so the median sits 0.3 below, skewed down. Upside: seven rises running, PMI expectations at a ten-month high. Our November range held the outcome near its centre, so the width stays close to the minimum.",
+          "searches_agent_total": 0
+        },
+        {
+          "role": "anchor",
+          "model": "claude-opus-5-5",
+          "at": "2026-12-16T12:24:54+01:00",
+          "inputs": [
+            "signals",
+            "reference-data",
+            "overnight-facts"
+          ],
+          "q10": 88.65,
+          "q50": 90.3,
+          "q90": 91.95,
+          "reason": "No market exists. Consensus is 90.5, but it predates the German flash PMI, which fell to 53.1 from 55.9 (55.4 expected), so I shift the centre down 0.2; rising business expectations limit the move. Our one earlier ifo range contained the result near its centre, so I make no bias correction.",
+          "anchor": {
+            "kind": "model",
+            "detail": "models.mjs quantiles 90.3 0.79 1.6 gives 88.68 / 90.3 / 91.92, rounded outwards to meet the 3.24 minimum width; centred on 90.5 it gives 88.88 / 90.5 / 92.12"
+          },
+          "searches_agent_total": 0
+        },
+        {
+          "role": "outsider",
+          "model": "claude-sonnet-5-5",
+          "at_blind": "2026-12-16T12:25:01+01:00",
+          "inputs_blind": [
+            "own-research",
+            "reference-data"
+          ],
+          "q10_blind": 88.6,
+          "q50_blind": 90.3,
+          "q90_blind": 91.9,
+          "reason_blind": "Consensus 90.5, November 90.6 (seven straight rises, highest since 2023). ZEW expectations fell to 24.0 from 35.6, situation worse, and ECB hike expected; Fed hiked. Slight downward tilt of 0.2 against consensus; width follows the minimum 3.24 rule.",
+          "at": "2026-12-16T12:26:42+01:00",
+          "inputs": [
+            "own-research",
+            "reference-data",
+            "union-of-facts",
+            "signals"
+          ],
+          "q10": 88.5,
+          "q50": 90.2,
+          "q90": 91.8,
+          "reason": "German flash PMI 53.1 vs 55.4 expected with manufacturing orders falling, plus the weak ZEW, point below the 90.5 consensus, though PMI expectations rose and consensus is unrevised. Our November range held (90.6 measured). Median 0.3 below consensus, within the 0.395 limit; width 3.3. Rests on facts.",
+          "searches_agent_total": 8,
+          "sources": [
+            "https://whtc.com/2026/12/10/boe-to-hold-rates-at-4-00-on-december-17-says-narrow-majority-of-economists-reuters-poll/",
+            "https://admiralmarkets.com/education/articles/fundamental-analysys/bank-of-england-decision-17-december-2026-preview",
+            "https://aktiencheck.de/artikel/ifo-geschaeftsklima-dezember-2026-nach-dem-zew-daempfer"
+          ]
+        }
+      ],
+      "quantiles": {
+        "q10": 88.5,
+        "q50": 90.21,
+        "q90": 91.8
+      },
+      "quantiles_mean": "mean of the five forecasters' quantiles",
+      "published": null,
+      "market": null,
+      "market_search": {
+        "at": "2026-12-15T17:55:16Z",
+        "checked": [
+          "markets.mjs search ifo (evening)"
+        ],
+        "note": "No market on the index; not searched again."
+      },
+      "consensus": {
+        "value": 90.5,
+        "source": "Econoday, re-read 2026-12-16T11:23Z, unchanged after the ZEW and the PMI: https://us.econoday.com/byevent?fid=674459&cust=global&year=2026&lid=0"
+      },
+      "note": "New fact: the German flash composite PMI fell to 53.1 from 55.9 (55.4 expected), while firms' year-ahead expectations rose to a ten-month high. The centre moves from 90.27 to 90.21, too little to publish; the morning range stands.",
+      "red_team": {
+        "model": "claude-opus-5-5",
+        "at": "2026-12-16T12:29:23+01:00",
+        "note": "Leaving this range unrevised is right. The centre moves only 0.06, to 90.21, and the limits by about 0.1 to 0.2. The weak German PMI (composite 53.1 against 55.4 expected) supports a centre below the 90.5 consensus, but firms' expectations rose and no forecast was found revised. The PMI figures were taken from the facts file, not re-read here."
+      }
+    }
+  ],
+  "added": [],
+  "meta": {
+    "run": {
+      "started_at": "2026-12-16T12:20:00+01:00",
+      "finished_at": "2026-12-16T12:30:33+01:00",
+      "agents": 7,
+      "searches": 39,
+      "searches_note": "web searches reported; page reads and any searches by the red team not counted"
+    },
+    "unreachable": [
+      "ceskenoviny.cz (connection reset)",
+      "irozhlas.cz (HTTP 403)",
+      "pravda.com.ua (HTTP 403)",
+      "euronews.com (HTTP 406)",
+      "thehill.com (HTTP 403)",
+      "forbes.com (HTTP 403)",
+      "mlq.ai (HTTP 403)"
+    ],
+    "corrections": [
+      "eu-korea-digital-trade-consent: the source-code ban has exceptions for regulators and courts",
+      "cz-fuel-caps: Brent closed 6% lower on 11 December, not almost 5%"
+    ],
+    "factcheck_open": "de-ifo-december: the report gives April's low as 84.4, the first published figure; a revised 84.8 named in the flag could not be confirmed on a page we could read.",
+    "no_change": "Nothing material found after the morning freeze on the other claims. Agence Europe again gives Thursday for Zelensky's visit to Brussels; no adoption of the 22nd sanctions package and no change in the Hungarian or Slovak position was found; the Senate committee still lists Lutnick for its open hearing; Arianespace still gives 17 December. The diesel cap for 17 December is published at 14:00, after this freeze.",
+    "findings": "work/2026-12-18/afternoon.md"
+  }
+}
