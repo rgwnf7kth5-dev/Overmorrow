@@ -1,0 +1,183 @@
+{
+ "claim": "de-fuel-brake-consent-19",
+ "model": "claude-opus-5-5",
+ "started_at": "2026-12-16T20:02:51+01:00",
+ "finished_at": "2026-12-16T20:04:01+01:00",
+ "steps": [
+  {
+   "n": 1,
+   "action": "data",
+   "target": "node scripts/refdata/slip.mjs (cz-senate-item, other-scheduled); pipeline/reference-data/schedule-slip.json",
+   "found": "No Bundesrat class; nearest classes slip 4-7%, plus substantive risk of a mediation call or failed majority on a Zustimmungsgesetz.",
+   "belief": {
+    "p": 0.78,
+    "confidence": "low",
+    "for": [
+     "Bundesrat consent laws on a published agenda are usually approved; agenda slip ~4-7% (cz-senate-item 0.040, other-scheduled 0.072, slip.mjs)"
+    ],
+    "against": [
+     "Not a reference class with data: Bundesrat consent votes have no slip class; nearest cz-senate-item 0.04 slip, other-scheduled 0.072",
+     "Tax-related omnibus acts can trigger Länder objections / mediation calls"
+    ],
+    "open": [
+     "Have the Bundesrat committees recommended consent or mediation?",
+     "Is there a Länder dispute over the fuel cap?"
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "action": "search",
+   "target": "Bundesrat 18. Dezember 2026 Spritpreisbremse Vermittlungsausschuss Länder",
+   "found": "Bundestag adopted the cap; the Bundesrat decides on 18 Dec; a May 2026 Bundesrat block of a related fuel relief bonus surfaced.",
+   "belief": {
+    "p": 0.78,
+    "confidence": "low",
+    "for": [
+     "Bundestag passed the fuel price cap; Bundesrat to decide 18 Dec — WebSearch snippets (t-online topic page, bundesregierung.de)"
+    ],
+    "against": [
+     "Headline 'Bundesrat kassiert Sprit-Preis-Entlastungsprämie' (WebSearch snippet, web.de) — Bundesrat has blocked a fuel measure this year"
+    ],
+    "open": [
+     "Committee recommendations 726/1/26",
+     "Länder positions this week"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "action": "read",
+   "target": "https://www.t-online.de/themen/spritpreisdeckel/",
+   "found": "t-online confirms the Bundestag adopted the cap for January 2027 and the Bundesrat decides on 18 December; no Länder risk named.",
+   "belief": {
+    "p": 0.79,
+    "confidence": "low",
+    "for": [
+     "Bundestag passed the fuel price cap in Dec 2026; Bundesrat decides 18 Dec — https://www.t-online.de/themen/spritpreisdeckel/"
+    ],
+    "against": [
+     "Bundesrat blocked a fuel relief bonus in May 2026 (WebSearch snippet, web.de)"
+    ],
+    "open": [
+     "Committee recommendations 726/1/26",
+     "Länder positions this week"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "action": "search",
+   "target": "Bundesrat Drucksache 726/26 Empfehlungen der Ausschüsse Kassenaufzeichnungen",
+   "found": "Found the dserver URL pattern for Bundesrat printed papers (brd/2026/NNNN-1-26.pdf), not the 726 paper itself.",
+   "belief": {
+    "p": 0.79,
+    "confidence": "low",
+    "for": [
+     "Bundestag passed the fuel price cap in Dec 2026; Bundesrat decides 18 Dec — https://www.t-online.de/themen/spritpreisdeckel/"
+    ],
+    "against": [
+     "Bundesrat blocked a fuel relief bonus in May 2026 (WebSearch snippet, web.de)"
+    ],
+    "open": [
+     "Read https://dserver.bundestag.de/brd/2026/0726-1-26.pdf"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "action": "read",
+   "target": "https://dserver.bundestag.de/brd/2026/0726-1-26.pdf",
+   "found": "Lead Finance Committee recommends consent; the Economic Committee alone recommends a mediation call over the Länder opening clause, plus a resolution.",
+   "belief": {
+    "p": 0.83,
+    "confidence": "medium",
+    "for": [
+     "Bundestag passed the fuel price cap in Dec 2026; Bundesrat decides 18 Dec — https://www.t-online.de/themen/spritpreisdeckel/",
+     "Lead Finance Committee recommends consent under Art. 108(5) GG (BR-Drs. 726/1/26, 11 Dec 2026, item 49 of 1071st sitting) — https://dserver.bundestag.de/brd/2026/0726-1-26.pdf",
+     "Act costs Länder no tax revenue (price cap + anti-evasion cash-register rules), unlike the May bonus that was blocked over revenue sharing — inference from 726/1/26 and May article"
+    ],
+    "against": [
+     "Only the Economic Committee recommends calling the mediation committee (to strike the Länder opening clause § 2 KHPG and Länder enforcement), with a fallback resolution text if consent is given — https://dserver.bundestag.de/brd/2026/0726-1-26.pdf",
+     "Bundesrat blocked a fuel relief bonus in May 2026 (WebSearch snippet, web.de)"
+    ],
+    "open": [
+     "Are Union-led or other Länder backing the mediation call in plenary?",
+     "Why did the May bonus fail — same dynamic?"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "action": "search",
+   "target": "Spritpreisdeckel Bundesrat Freitag Länder Zustimmung Öffnungsklausel Vermittlungsausschuss droht",
+   "found": "No report this week of Länder planning to block; results are older (May bonus, spring fuel measures approved).",
+   "belief": {
+    "p": 0.83,
+    "confidence": "medium",
+    "for": [
+     "Bundestag passed the fuel price cap in Dec 2026; Bundesrat decides 18 Dec — https://www.t-online.de/themen/spritpreisdeckel/",
+     "Lead Finance Committee recommends consent under Art. 108(5) GG (BR-Drs. 726/1/26, 11 Dec 2026, item 49 of 1071st sitting) — https://dserver.bundestag.de/brd/2026/0726-1-26.pdf",
+     "Act costs Länder no tax revenue (price cap + anti-evasion cash-register rules), unlike the May bonus that was blocked over revenue sharing — inference from 726/1/26 and May article",
+     "No news found of a Länder plan to call mediation (search 16 Dec, snippets only)"
+    ],
+    "against": [
+     "Only the Economic Committee recommends calling the mediation committee (to strike the Länder opening clause § 2 KHPG and Länder enforcement), with a fallback resolution text if consent is given — https://dserver.bundestag.de/brd/2026/0726-1-26.pdf",
+     "Bundesrat blocked a fuel relief bonus in May 2026 (WebSearch snippet)"
+    ],
+    "open": [
+     "Reason for the May block"
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "action": "read",
+   "target": "https://www.auto-motor-und-sport.de/verkehr/schlappe-fuer-schwarz-rot-bundesrat-kassiert-sprit-preis-entlastungspraemie/",
+   "found": "The May 2026 bonus failed over Länder/municipal tax-revenue losses (2/3 of 2.8 bn EUR), a dynamic absent from this act.",
+   "belief": {
+    "p": 0.83,
+    "confidence": "medium",
+    "for": [
+     "Bundestag passed the fuel price cap in Dec 2026; Bundesrat decides 18 Dec — https://www.t-online.de/themen/spritpreisdeckel/",
+     "Lead Finance Committee recommends consent under Art. 108(5) GG (BR-Drs. 726/1/26, 11 Dec 2026, item 49 of 1071st sitting) — https://dserver.bundestag.de/brd/2026/0726-1-26.pdf",
+     "Act costs Länder no tax revenue (price cap + anti-evasion cash-register rules), unlike the May bonus that was blocked over revenue sharing — inference from 726/1/26 and May article",
+     "No news found of a Länder plan to call mediation (search 16 Dec, snippets only)"
+    ],
+    "against": [
+     "Only the Economic Committee recommends calling the mediation committee (to strike the Länder opening clause § 2 KHPG and Länder enforcement), with a fallback resolution text if consent is given — https://dserver.bundestag.de/brd/2026/0726-1-26.pdf",
+     "Bundesrat refused consent to the coalition's fuel-price relief bonus on 8 May 2026 (Union-led Länder Hessen, Bayern voted against) — https://www.auto-motor-und-sport.de/verkehr/schlappe-fuer-schwarz-rot-bundesrat-kassiert-sprit-preis-entlastungspraemie/",
+     "Economic-committee mediation motion could attract Union-led Länder hostile to the opening clause"
+    ],
+    "open": [
+     "Plenary counting of Länder votes on the mediation motion (not available)"
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "action": "submit",
+   "target": "",
+   "found": "Submitted p_blind 0.83.",
+   "belief": {
+    "p": 0.83,
+    "confidence": "medium",
+    "for": [
+     "Bundestag passed the fuel price cap in Dec 2026; Bundesrat decides 18 Dec — https://www.t-online.de/themen/spritpreisdeckel/",
+     "Lead Finance Committee recommends consent under Art. 108(5) GG (BR-Drs. 726/1/26, 11 Dec 2026, item 49 of 1071st sitting) — https://dserver.bundestag.de/brd/2026/0726-1-26.pdf",
+     "Act costs Länder no tax revenue (price cap + anti-evasion cash-register rules), unlike the May bonus that was blocked over revenue sharing — inference from 726/1/26 and May article",
+     "No news found of a Länder plan to call mediation"
+    ],
+    "against": [
+     "Only the Economic Committee recommends calling the mediation committee (to strike the Länder opening clause § 2 KHPG and Länder enforcement), with a fallback resolution text if consent is given — https://dserver.bundestag.de/brd/2026/0726-1-26.pdf",
+     "Bundesrat refused consent to the coalition's fuel-price relief bonus on 8 May 2026 (Union-led Länder Hessen, Bayern voted against) — https://www.auto-motor-und-sport.de/verkehr/schlappe-fuer-schwarz-rot-bundesrat-kassiert-sprit-preis-entlastungspraemie/"
+    ],
+    "open": []
+   }
+  }
+ ],
+ "p_blind": 0.83,
+ "p": 0.83,
+ "signals_note": "Signals file: no market, no published estimates; boerse-global notes committees recommend different routes (already known). No change.",
+ "searches": 4
+}
