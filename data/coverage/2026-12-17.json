@@ -1,0 +1,74 @@
+{
+  "edition": "2026-12-17",
+  "checked_at": "2026-12-17T05:08:00+01:00",
+  "procedure": "coverage-1",
+  "lists_read": [
+    "wikipedia (Portal:Current events/2026 December 16, read 17 Dec 03:59 UTC)",
+    "aljazeera + dw (front pages, items of 16 Dec, read 17 Dec 03:59 UTC), together one list as the substitute for list (b)",
+    "ct24 (ČT24 front page and its 'Právě se děje' items, Wednesday items, read 17 Dec 03:59 UTC)"
+  ],
+  "unreachable": [
+    "Reuters World and AP refuse scripted reading (AP: HTTP 403 on 17 Dec; Reuters was refused in earlier runs and not retried) and were not read; list (b) is replaced by Al Jazeera and DW, counted as one list; a deviation from coverage-1, recorded here.",
+    "ČTK (ceskenoviny.cz) was unreachable from this environment (connection reset, two tries), so list (c) is ČT24 alone; under step 2 a Czech event then needs ČT24 plus Wikipedia or (b), and no Czech event of the day qualified on that basis. The ČT24 'Zásadní události' summary of the day was not yet published at the time of reading. Only front pages were read (time limit of the run); the count is probably too low.",
+    "Planning file and edition were read: data/planning/2026-12-17.json has 11 running items and a dropped list."
+  ],
+  "not_qualified": [
+    "Czech, ČT24 only (ČTK unreachable): Senate returns the pension bill and the refinery tax bill (covered by the edition: cz-senate-pension-amendment, cz-senate-refinery-tax); Chamber passes penalties for drink spiking; Cyril Svoboda leaves KDU-ČSL (the expulsion vote on 26 Jan was in the previous coverage file); Rutte's letter says Czechia will be worst in NATO on defence spending; Chamber may open the criminal-procedure debate on Thursday.",
+    "DW only: Russia and Ukraine begin the major POW swap (covered by the edition: ru-ua-prisoner-exchange); Saxony-Anhalt AfD broadcasting motion (covered: de-saxony-anhalt-broadcasting); US Supreme Court to hear Trump's appeal in the E. Jean Carroll case; Berlin squat eviction; Ukraine mobilization plans.",
+    "Wikipedia only: Dominica election, Skerrit wins a seventh term (in the planning file's dropped list as 'Dominica snap general election', reason: does not pass the world bar); Republika Srpska elects Igor Dodik prime minister; four tankers hit mines in the Strait of Hormuz; tanker sunk off Djibouti (Houthis); Balochistan attack; Kenya anthrax; Zimbabwe mine collapse.",
+    "Not an event of the day: Asansol coal mine explosion (Sunday); Gansu earthquake (planning file: disaster the paper does not forecast).",
+    "Excluded as sport: PSG win the FIFA Intercontinental Cup (Wikipedia).",
+    "Al Jazeera only: Pentagon approves first conscientious-objector discharge of the Iran war; Philippines' Sara Duterte verdict (date not confirmed); Iran says it has begun to break the US naval blockade. Iran war attacks in the Gulf are an excluded subject in the planning file.",
+    "Al Jazeera and DW only (one list): Security Council deadlock over the next UN chief (covered by the edition: un-sg-straw-poll).",
+    "Al Jazeera and DW only (one list): France's top court rejects Marine Le Pen's challenge in the embezzlement case; not in the planning file or edition (missed). A cassation hearing was reported on 10 Dec as set for 4 March 2027; whether a 16 Dec decision was announced was not established."
+  ],
+  "events": [
+    {
+      "title": "EU and India sign their free trade agreement in Brussels",
+      "scope": "world",
+      "lists": [
+        "wikipedia",
+        "b-substitute"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16",
+      "status": "covered",
+      "story": "eu-european-council",
+      "note": "Covered in the lead as the signing on the day of the summit; planned as eu-india-fta in the planning file."
+    },
+    {
+      "title": "European Council in Brussels: leaders back Ukraine text, name Hernández de Cos ECB President, budget talks postponed to January",
+      "scope": "europe",
+      "lists": [
+        "b-substitute",
+        "ct24"
+      ],
+      "source": "https://ct24.ceskatelevize.cz/clanek/svet/summit-eu-skoncil-kratkym-jednanim-se-zelenskym-lidri-jmenovali-i-noveho-sefa-ecb-380547",
+      "status": "covered",
+      "story": "eu-european-council",
+      "note": "Covered by the lead story."
+    },
+    {
+      "title": "Israeli artillery shell strikes a UN post in southern Syria, killing four Nepalese peacekeepers",
+      "scope": "world",
+      "lists": [
+        "wikipedia",
+        "b-substitute",
+        "ct24"
+      ],
+      "source": "https://ct24.ceskatelevize.cz/clanek/svet/izrael-tvrdi-ze-nedopatrenim-zasahl-vojaky-osn-na-jihu-syrie-380535",
+      "status": "missed",
+      "note": "Not in the planning file or the edition (the planning file only holds Israel's inquiry into 7 October and the Iran war). An unscheduled incident, not announced in advance; no sweep gap."
+    },
+    {
+      "title": "UK government announces the TV licence fee will be replaced by a universal £150 'National Media Licence' from 2028",
+      "scope": "europe",
+      "lists": [
+        "wikipedia",
+        "b-substitute"
+      ],
+      "source": "https://www.aljazeera.com/",
+      "status": "missed",
+      "note": "Not in the planning file. Announcement date and any pre-briefing were not checked; no sweep gap established."
+    }
+  ]
+}

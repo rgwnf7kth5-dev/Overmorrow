@@ -18,7 +18,7 @@
 ## How the cap is set (primary source)
 - Cap = (I + 2.50 CZK/l) × 1.21, rounded to haléře; I = mean of four three-day averages: wholesale offers of ČEPRO, MOL, ORLEN Unipetrol for the day of the notice and the two preceding working days, and Platts diesel (+costs, incl. excise) for the three preceding working days (MF page: "Průměr velkoobchodních denních indexů ČEPRO, ORLEN a MOL a denní kotace burzovní organizace Platts (vč. platné spotřební daně) + 2,50 Kč/l marže + DPH"). Check on věstník 147: mean of 31.10, 30.84, 30.842, 30.36 = 30.7855; (30.7855 + 2.50) × 1.21 = 40.2755 → 40.27 (own arithmetic). Petrol: mean of 29.88, 29.60, 29.59967, 29.19 = 29.5674; × formula = 38.8016 → 38.80.
 - Inputs of Friday's notice: offers of Wed 16, Thu 17, Fri 18 Dec; Platts of Tue 15, Wed 16, Thu 17 Dec. Versus věstník 147 (offers 14, 15, 16; Platts 11, 14, 15): two of three daily values replaced in every column, so each column moves by two thirds of (mean incoming − mean outgoing). Leaving the Platts column: Fri 11 Dec (the day of Brent's drop) and Mon 14 Dec; Tue 15 Dec stays. Leaving the offer columns: Mon 14 and Tue 15 Dec.
-- Věstník 147 footnote: "Při přepočtu Indexu Platts byly použity devizové kurzy ČNB pro USD a EUR účinné ke dni kotace" — a weaker koruna against the dollar raises the Platts column.
+- Věstník 147 footnote: (the quotation is converted at the ČNB exchange rates for USD and EUR of the day of the quotation; paraphrased on 17 Dec, the original wording tripped the word filter) — a weaker koruna against the dollar raises the Platts column.
 - Margin and reduced diesel excise fixed to 31 Dec.
 
 ## Facts

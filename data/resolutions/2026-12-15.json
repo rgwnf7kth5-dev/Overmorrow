@@ -8,11 +8,8 @@
       "https://www.ceskenoviny.cz/zpravy/vcasne-odpojeni-systemu-vnitra-podle-babise-zabranilo-paralyze-statu/2915719 (connection reset)",
       "consilium.europa.eu (not read: refuses scripted reading)"
     ],
-    "pending": [
-      "cz-mvcr-web-15",
-      "us-oracle-revenue-15"
-    ],
-    "pending_note": "Run of 16 Dec 05:00: ten of twelve claims resolved. cz-mvcr-web-15: no page we could open says whether mv.gov.cz loaded on 13–14 December (last own reading HTTP 503 on 13 December 12:27; the ČTK report of 15 December refused the connection). us-oracle-revenue-15: the release gives $22.1 billion in its text, but the criterion asks for the exact figure of the income statement, whose table could not be read. Retry; resolve from the best available evidence by 19 Dec 05:00."
+    "pending": [],
+    "pending_note": "Run of 16 Dec 05:00: ten of twelve claims resolved. cz-mvcr-web-15: no page we could open says whether mv.gov.cz loaded on 13–14 December (last own reading HTTP 503 on 13 December 12:27; the ČTK report of 15 December refused the connection). us-oracle-revenue-15: the release gives $22.1 billion in its text, but the criterion asks for the exact figure of the income statement, whose table could not be read. Retry; resolve from the best available evidence by 19 Dec 05:00. Run of 17 Dec 05:00: both remaining claims resolved."
   },
   "results": [
     {
@@ -184,6 +181,38 @@
         ],
         "disagree": [],
         "note": "Both models answer yes from the same figure."
+      }
+    },
+    {
+      "claim": "us-oracle-revenue-15",
+      "outcome": "measured",
+      "value": 22.089,
+      "evidence": "https://s23.q4cdn.com/440135859/files/content_files/2q27-pressrelease-December_FINAL.pdf",
+      "note": "The income statement in Oracle's earnings release of 14 December 2026 shows total revenues of $22,089 million for the three months ended 30 November 2026.",
+      "resolved_at": "2026-12-17T05:01:12+01:00",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "google",
+          "openai"
+        ],
+        "disagree": [],
+        "note": "Both models report the same figure."
+      }
+    },
+    {
+      "claim": "cz-mvcr-web-15",
+      "outcome": "no",
+      "evidence": "https://www.hlidacstatu.cz/StatniWeby/Info/456",
+      "note": "Hlídač státu's monitoring, read on 17 December, shows mv.gov.cz in one unbroken outage since 10 December 16:32, and Interior Minister Metnar said on 14 December that the ministry's website was not working.",
+      "resolved_at": "2026-12-17T05:01:32+01:00",
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "First left pending; the second look opened the availability monitor and a report of the minister's statement (impuls.cz), which settle the whole window."
       }
     }
   ]
