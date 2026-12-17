@@ -1,9 +1,9 @@
 {
  "_about": "Built by scripts/refdata/series.mjs. Put hand-entered history under extra.<key>.records, each with its source.",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "pooled": {
-  "n": 103,
-  "rms_in_scales": 1.279,
+  "n": 107,
+  "rms_in_scales": 1.288,
   "note": "Size of actual surprises in units of the scale we assumed. Above 1 means our scales were too small."
  },
  "series": {
@@ -256,10 +256,19 @@
      "centre": 41.138,
      "scale_used": 0.5036,
      "source": "No analyst forecast of the daily cap exists. Reference value = last cap known at the freeze (Cenový věstník 144/2026 of 11 Dec, valid 12-14 Dec), https://mf.gov.cz/assets/attachments/2026-12-11_Cenovy-vestnik-144-2026.pdf"
+    },
+    {
+     "edition": "2026-12-16",
+     "claim": "cz-fuel-diesel-16",
+     "consensus": 40.8,
+     "first": 40.62,
+     "centre": 40.77,
+     "scale_used": 0.6,
+     "source": "No consensus exists; own reference = last known cap 41.37 (věstník 144, valid 12–14 Dec) minus two steps of recent drift (~−0.28 each), given Brent's ~5% drop on 11 Dec feeding the inputs"
     }
    ],
-   "n": 12,
-   "rms_surprise": 0.4948
+   "n": 13,
+   "rms_surprise": 0.478
   },
   "us-core-pce-price-index-12-month-change-september-2026-first": {
    "unit": "%",
@@ -897,10 +906,19 @@
      "centre": 0.74,
      "scale_used": 0.98,
      "source": "Newsquawk week ahead consensus, 13 Nov 2026, https://www.newsquawk.com/headlines/week-in-focus--16-20th-november-2026-highlights-include-us-retail-sales-fomc-minutes-chinese-activity-data-pboc-lpr-rba-minutes-uk-inflation-and-uk-jobs ; Lundgreen's 0.8 https://www.lundgreensinvestorinsights.com/next-week-in-china-16-20-november-2026/ ; ING 0.7 https://think.ing.com/articles/asia-week-ahead-131126/"
+    },
+    {
+     "edition": "2026-12-16",
+     "claim": "cn-retail-nov-16",
+     "consensus": 1.2,
+     "first": 0.5,
+     "centre": 1.15,
+     "scale_used": 1,
+     "source": "Median of published forecasts: ING 1.2 (Asia week ahead, 11 Dec, https://think.ing.com/articles/asia-week-ahead-111226/), Lundgreen's 1.0 (11 Dec), Standard Chartered 1.8 (2 Dec, via Mitrade). No Reuters/Bloomberg poll found."
     }
    ],
-   "n": 1,
-   "rms_surprise": 0.4
+   "n": 2,
+   "rms_surprise": 0.5701
   },
   "japan-real-gdp-q-q-saar-first-preliminary": {
    "unit": "%",
@@ -1575,6 +1593,38 @@
    ],
    "n": 1,
    "rms_surprise": 0.1
+  },
+  "oracle-total-revenues-gaap-fiscal-q2-2027-quarter-ended-30-n": {
+   "unit": "US$ bn",
+   "records": [
+    {
+     "edition": "2026-12-15",
+     "claim": "us-oracle-revenue-15",
+     "consensus": 21.3,
+     "first": 22.089,
+     "centre": 21.276,
+     "scale_used": 0.31,
+     "source": "https://site.financialmodelingprep.com/market-news/oracle-q2-2027-earnings-report-analyst-estimates-stock-decline"
+    }
+   ],
+   "n": 1,
+   "rms_surprise": 0.789
+  },
+  "de-zew-economic-sentiment": {
+   "unit": "points",
+   "records": [
+    {
+     "edition": "2026-12-16",
+     "claim": "de-zew-dec-16",
+     "consensus": 35.6,
+     "first": 24,
+     "centre": 34.62,
+     "scale_used": 8.3,
+     "source": "No published consensus for the headline found (Econoday page 674471 has only current conditions, −36.3); centre = November value 35.6 (no-change benchmark). Replace with a consensus if one appears."
+    }
+   ],
+   "n": 1,
+   "rms_surprise": 11.6
   }
  },
  "extra": {}
