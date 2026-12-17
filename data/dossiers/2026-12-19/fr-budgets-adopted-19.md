@@ -149,3 +149,35 @@ Question: When were the motions of censure against the two final-reading 49.3s f
 - The final-reading censure vote on the 2024 state budget, on 21 December 2023, was one motion in a sitting that opened at 15:30 and closed at 17:35. — https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/seance/session-ordinaire-de-2023-2024/seance-du-jeudi-21-decembre-2023.pdf (published sitting of 2023-12-21, read 2026-12-16T20:31:57Z): "La séance est levée à dix-sept heures trente-cinq."
 - The final-reading censure vote on the 2023 state budget, on Saturday 17 December 2022, was one motion in a sitting that opened at 15:30; the result was announced at 18:00. — https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/seance/session-ordinaire-de-2022-2023/seance-du-samedi-17-decembre-2022.pdf (published sitting of 2022-12-17, read 2026-12-16T20:31:57Z): "La séance, suspendue à dix-sept heures trente, est reprise à dix-huit heures."
 - Summary: Neither hour was found: no page read by about 21:34 Paris reports the final-reading motions as filed, by whom or when, and none gives a clock time for Friday's debate or votes. The final readings were scheduled for 19:45 on Wednesday and both 49.3s were reported by 20:15, so motions filed in reply could not be voted before roughly 20:00 on Friday (inference from the 48-hour rule, exact hour unknown); AFP via Le Figaro (21:32) and franceinfo (20:30) say only 'vendredi soir'. The Friday agenda file (stamped 20:25 Paris) still shows only the housing bill at 9:00, 15:00 and 21:30, and Saturday's file is empty. Precedents: a pair of motions took 45-50 minutes from the opening of the first vote to the last result (2 Feb 2026; 16 Dec 2026), and a one-motion evening sitting opened at 21:30 on 18 Dec 2023 gave its result at 23:38; no evening with two pairs was found. Looked at without an answer: Assembly 49.3 news pages, sitting page, dossier pages (social-security page returned HTTP 500), LCP, BFMTV, franceinfo, Ouest-France, Le Parisien list, Public Sénat list; Europe 1 and Bourse Direct refused the reader; no sitting record for 16 December is online.
+
+
+## Added in the morning of 17 December (overnight check, read 04:59-05:02 CET)
+
+### Facts for all three French claims (all NEW unless marked)
+1. FRIDAY'S HOUR IS SET: next sitting Friday 18 December at 16:00, for the four censure motions only.
+   https://www2.assemblee-nationale.fr/static/17/seance/fin-seance.pdf (PDF created 2026-12-16 22:28, modified 22:34 Paris; the dossier had read the earlier version, on the morning sitting)
+   "PROCHAINE SÉANCE, VENDREDI 18 DÉCEMBRE 2026 À 16 heures – Discussion commune de deux motions de censure … (lecture définitive du projet de loi de financement de la sécurité sociale pour 2027) ; – Discussion commune de deux motions de censure … (lecture définitive du projet de loi de finances pour 2027) ; – Votes sur les quatre motions de censure."
+2. FOUR MOTIONS FILED, two per text, INCLUDING THE SOCIALISTS on both.
+   https://www.assemblee-nationale.fr/dyn/static/seance/feuille-verte.pdf (order paper "RECTIFIÉE", created 2026-12-16 20:49 Paris)
+   PLFSS: "Mme Panot, Mme Chatelain, M. Peu et 114 députés" ; "M. Vallaud et 60 députés".
+   PLF: "Mme Panot, Mme Chatelain, M. Peu et 113 députés" ; "M. Vallaud et 60 députés".
+   So 117 / 61 and 116 / 61 signatories (on 14 Dec: 118 / 61 on both texts). The February 2026 precedent (no PS motion at final reading) does not recur.
+3. ORDER: both joint debates first, then all four votes: PLFSS 1st motion, PLFSS 2nd, PLF 1st, PLF 2nd. Same order paper: "Les votes, d'une durée de 20 minutes, auront lieu dans les salons voisins de la salle des séances."
+   It lists nothing for Friday morning or evening.
+4. 49.3 HOUR: both were used before 20:10 on Wed 16 Dec. fin-seance.pdf: "DEUXIÈME SÉANCE DU MERCREDI 16 DÉCEMBRE 2026 Heure de levée de séance : 20 h 10", listing both "engagement de la responsabilité". (Dossier had "by 20:15".) Press posts came later: BFMTV live 20:17, Ouest-France 20:19.
+5. The minute at which the motions were filed is NOT published. INFERENCE, not reported: filing at about 20:05–20:20 puts the first vote at about 20:05–20:20 on Friday at the earliest (48 hours). At the dossier's pace of 45–50 min per pair of votes, the four results would be in at about 21:40–22:00. The 16:00 start leaves roughly four hours for the debates before the 48-hour mark.
+6. The agenda ICS is stale: stamped 2026-12-17T02:27Z, it still shows the housing bill at 09:00/15:00/21:30 on Friday. That bill was adopted on 16 Dec (239–54, BFMTV https://www.bfmtv.com/immobilier/il-assouplit-l-interdiction-de-louer-les-passoires-energetiques-le-projet-de-loi-sur-le-logement-adopte-par-l-assemblee-nationale_AD-202612160749.html ; adoption already in dossier). Use the two PDFs.
+7. Already in dossier, unchanged: AFP via Le Figaro (updated 16 Dec 21:32) "définitivement adoptés vendredi soir, si les nouvelles motions de censure annoncées par la gauche sont rejetées"; RN and UDR will not vote censure.
+   https://www.lefigaro.fr/politique/budget-lecornu-active-les-deux-derniers-49-3-pour-son-adoption-avant-2027-20261216
+
+### fr-budgets-adopted-19 — MATERIAL
+Facts 1–5: the timetable gap in the dossier is closed. Nothing found pointing to a postponement or to a change in the RN's position.
+
+### fr-censure-votes-19 — MATERIAL
+Facts 1–3: two Socialist motions will be voted on Friday; the first vote on them is second in order (PLFSS). No statement found on how many Socialists or others will vote.
+Minor: BFMTV live (closed 17 Dec 00:02) says François Hollande has voted for none of the motions, "contrairement à la majorité des députés" PS.
+https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html
+
+### fr-censure-170-19 — MATERIAL
+Same facts: the Socialist motions are confirmed filed on both texts. No new vote count.
+

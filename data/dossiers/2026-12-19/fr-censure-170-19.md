@@ -121,3 +121,35 @@ Earlier claims of this running story in our editions, oldest first (12; 1 still 
 - Hours of the 49.3s of Fri 11 Dec: social-security part 2 announced at 12:03, state budget part 1 at 16:37 — https://www.jeanmarcmorandini.com/article-659792-urgent-budget-sebastien-lecornu-declenche-un-nouveau-493-pour-adopter-le-budget-de-l-etat-2027-apres-la-motion-de-lfi-la-deuxieme-motion-de-censure-deposee-par-le-ps-contre-le-gouvernement-lecornu-est-egalement-rejetee.html (published 2026-12-11T11:36+01:00, updated 16:40, read 18:52Z) "16h37: Sébastien Lecornu déclenche un nouveau 49.3 pour adopter le budget de l'État 2027"; "12h03: Le Premier ministre … engage à nouveau sa responsabilité par un 49.3 sur la partie recettes du budget de la Sécurité sociale".
 - AFP via Sud Radio (updated 17:30Z): "Les textes doivent désormais être rapidement rejetés par le Sénat puis revenir dès mercredi soir à l'Assemblée pour deux nouveaux recours à l'article 49 alinéa 3. Ce sprint parlementaire doit permettre leur adoption définitive vendredi soir" — https://www.sudradio.fr/societe/budgets-2027-journee-marathon-au-parlement-avant-ladoption-definitive-prevue-vendredi (published 2026-12-16T12:15Z, updated 17:30Z, read 18:52Z).
 - ICI (France Bleu): "De nouvelles motions de censure seront déposées par la gauche. Elles devraient être examinées vendredi en fin de journée." — https://www.ici.fr/infos/politique/budgets-2027-une-premiere-motion-de-censure-lfi-rejetee-par-les-deputes-vote-en-cours-sur-la-motion-socialiste-3927090 (published 2026-12-16T12:19+01:00, updated 15:45, read 18:52Z).
+
+
+## Added in the morning of 17 December (overnight check, read 04:59-05:02 CET)
+
+### Facts for all three French claims (all NEW unless marked)
+1. FRIDAY'S HOUR IS SET: next sitting Friday 18 December at 16:00, for the four censure motions only.
+   https://www2.assemblee-nationale.fr/static/17/seance/fin-seance.pdf (PDF created 2026-12-16 22:28, modified 22:34 Paris; the dossier had read the earlier version, on the morning sitting)
+   "PROCHAINE SÉANCE, VENDREDI 18 DÉCEMBRE 2026 À 16 heures – Discussion commune de deux motions de censure … (lecture définitive du projet de loi de financement de la sécurité sociale pour 2027) ; – Discussion commune de deux motions de censure … (lecture définitive du projet de loi de finances pour 2027) ; – Votes sur les quatre motions de censure."
+2. FOUR MOTIONS FILED, two per text, INCLUDING THE SOCIALISTS on both.
+   https://www.assemblee-nationale.fr/dyn/static/seance/feuille-verte.pdf (order paper "RECTIFIÉE", created 2026-12-16 20:49 Paris)
+   PLFSS: "Mme Panot, Mme Chatelain, M. Peu et 114 députés" ; "M. Vallaud et 60 députés".
+   PLF: "Mme Panot, Mme Chatelain, M. Peu et 113 députés" ; "M. Vallaud et 60 députés".
+   So 117 / 61 and 116 / 61 signatories (on 14 Dec: 118 / 61 on both texts). The February 2026 precedent (no PS motion at final reading) does not recur.
+3. ORDER: both joint debates first, then all four votes: PLFSS 1st motion, PLFSS 2nd, PLF 1st, PLF 2nd. Same order paper: "Les votes, d'une durée de 20 minutes, auront lieu dans les salons voisins de la salle des séances."
+   It lists nothing for Friday morning or evening.
+4. 49.3 HOUR: both were used before 20:10 on Wed 16 Dec. fin-seance.pdf: "DEUXIÈME SÉANCE DU MERCREDI 16 DÉCEMBRE 2026 Heure de levée de séance : 20 h 10", listing both "engagement de la responsabilité". (Dossier had "by 20:15".) Press posts came later: BFMTV live 20:17, Ouest-France 20:19.
+5. The minute at which the motions were filed is NOT published. INFERENCE, not reported: filing at about 20:05–20:20 puts the first vote at about 20:05–20:20 on Friday at the earliest (48 hours). At the dossier's pace of 45–50 min per pair of votes, the four results would be in at about 21:40–22:00. The 16:00 start leaves roughly four hours for the debates before the 48-hour mark.
+6. The agenda ICS is stale: stamped 2026-12-17T02:27Z, it still shows the housing bill at 09:00/15:00/21:30 on Friday. That bill was adopted on 16 Dec (239–54, BFMTV https://www.bfmtv.com/immobilier/il-assouplit-l-interdiction-de-louer-les-passoires-energetiques-le-projet-de-loi-sur-le-logement-adopte-par-l-assemblee-nationale_AD-202612160749.html ; adoption already in dossier). Use the two PDFs.
+7. Already in dossier, unchanged: AFP via Le Figaro (updated 16 Dec 21:32) "définitivement adoptés vendredi soir, si les nouvelles motions de censure annoncées par la gauche sont rejetées"; RN and UDR will not vote censure.
+   https://www.lefigaro.fr/politique/budget-lecornu-active-les-deux-derniers-49-3-pour-son-adoption-avant-2027-20261216
+
+### fr-budgets-adopted-19 — MATERIAL
+Facts 1–5: the timetable gap in the dossier is closed. Nothing found pointing to a postponement or to a change in the RN's position.
+
+### fr-censure-votes-19 — MATERIAL
+Facts 1–3: two Socialist motions will be voted on Friday; the first vote on them is second in order (PLFSS). No statement found on how many Socialists or others will vote.
+Minor: BFMTV live (closed 17 Dec 00:02) says François Hollande has voted for none of the motions, "contrairement à la majorité des députés" PS.
+https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html
+
+### fr-censure-170-19 — MATERIAL
+Same facts: the Socialist motions are confirmed filed on both texts. No new vote count.
+
