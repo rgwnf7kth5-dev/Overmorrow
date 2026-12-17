@@ -1030,7 +1030,13 @@
           "note_cs": "Týdenní přepočet dva dny před rozhodnutím. Repo sazba je od zvýšení z 5. listopadu na 4,00 %, takže odpověď „ne“ by znamenalo jen snížení 17. prosince; všichni analytici v anketě ČTK z 13. prosince čekají ponechání sazeb a žádný člen bankovní rady se pro snížení nevyslovil. (Odhady 0,97–0,98; strop nástěnky je 0,97.)"
         }
       ],
-      "result": null
+      "result": {
+        "outcome": "yes",
+        "evidence": "https://www.cnb.cz/cs/",
+        "note": "The ČNB Bank Board left the two-week repo rate at 4.00% at its meeting on 17 December 2026; the decision was unanimous (seven votes).",
+        "note_cs": "Bankovní rada ČNB na zasedání 17. prosince 2026 ponechala dvoutýdenní repo sazbu na 4,00 %; rozhodla jednomyslně, sedmi hlasy.",
+        "resolved_at": "2026-12-17T20:20:00+01:00"
+      }
     },
     {
       "id": "cz-cpi-oct-above-sept",
@@ -2773,6 +2779,57 @@
           "market": null,
           "note": "Finance Minister Schillerová said on 10 Dec, after meeting Babiš, that the \"solidarity package\" (which includes variants for taxing banks) will go to the coalition council only after New Year and to the cabinet after that; she could not say whether the coalition will agree. A cabinet approval by 31 Jan now needs everything to go right in four weeks.",
           "note_cs": "Ministryně financí Schillerová 10. prosince po schůzce s Babišem řekla, že „solidární balíček“ (jehož varianty počítají i se zdaněním bank) půjde na koaliční radu až po Novém roce a teprve potom na vládu; zda se koalice shodne, říci nedokázala. Schválení vládou do 31. ledna by teď vyžadovalo, aby se během čtyř týdnů vše podařilo."
+        },
+        {
+          "at": "2026-12-17T20:20:00+01:00",
+          "p": 0.04,
+          "combined": 0.037,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.03,
+              "reason": "Base rate 0 of 5 Babiš-government years with a bank-levy bill. The solidarity package goes to the coalition council only after New Year and the cabinet later, coalition partners resist new taxes, and attention has turned to a state-bank plan, which would not count.",
+              "at": "2026-12-17T19:49:52+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.04,
+              "reason": "Nothing new on a levy since Schillerová's 10 Dec timetable (coalition council after New Year, cabinet later, agreement uncertain); Babiš's attention has moved to a state bank, which does not count. Base rate for Babiš cabinets is zero.",
+              "at": "2026-12-17T19:49:52+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.03,
+              "reason": "Obvious: No. Case for Yes: the 2027 budget needs revenue and the solidarity package with bank-tax variants goes to the coalition council after New Year. But SPD and the Motorists resist new taxes, a bill needs drafting and comment procedure before cabinet, and Babiš has shifted to a state-bank plan that does not count.",
+              "at": "2026-12-17T19:49:48+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.04,
+              "reason": "No market; base rate 0 of 5 Babiš-government years. Schillerová's timetable puts the package to the coalition council only after New Year and the cabinet later, SPD and the Motorists resist new taxes, and attention has shifted to a state bank, which would not count.",
+              "at": "2026-12-17T19:51:42+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.05,
+              "reason": "Sector-tax package goes to the coalition council only after New Year and to cabinet later; the state-bank idea does not count. SPD and Motorists resist new taxes.",
+              "at": "2026-12-17T20:02:23+01:00",
+              "rounds": [
+                {
+                  "p": 0.07,
+                  "at": "2026-12-17T19:49:23+01:00",
+                  "reason": "first round without the desk's dated news (question and background only); rerun once with the union of facts"
+                }
+              ]
+            }
+          ],
+          "note": "Weekly re-forecast; nothing new on a bank levy. Babiš's plan for a state bank would not meet the criterion.",
+          "note_cs": "Týdenní přepočet; k bankovní dani nic nového. Babišův záměr státní banky by kritérium nesplnil."
         }
       ],
       "result": null
@@ -7897,6 +7954,57 @@
           "note": "A fifth round of US-backed talks began on 10 Dec, again without Machado and González, and Al Jazeera headlines \"no elections in sight\"; on 9 Dec Rubio set out a sequence (a new Supreme Court and electoral council, then a declared vacancy, then six months to an election) and declined to back elections in 2027. That order makes a date set by 31 Jan unlikely.",
           "note_cs": "Páté kolo rozhovorů zprostředkovaných USA začalo 10. prosince opět bez Maríe Coriny Machado a Gonzáleze a Al-Džazíra píše, že volby jsou v nedohlednu; Rubio 9. prosince popsal pořadí kroků (nový nejvyšší soud a volební rada, poté vyhlášení uprázdnění úřadu a šest měsíců do voleb) a volby v roce 2027 odmítl podpořit. Při takovém pořadí je stanovení termínu do 31. ledna nepravděpodobné.",
           "market_note": "Not a matching market (recorded for reference only): polymarket 0.06: 'Venezuela election scheduled by December 31, 2026?' earlier deadline than ours (31 Jan); liq ~$12k. 'By March 31, 2027' 0.245 (vol $13k); linear interpolation to 31 Jan ~0.12. Kalshi 'hold election before Jun 1, 2027' 0.074."
+        },
+        {
+          "at": "2026-12-17T20:20:00+01:00",
+          "p": 0.04,
+          "combined": 0.039,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.03,
+              "reason": "Transitional regimes without a set electoral authority rarely fix a date quickly; Rubio's sequence (new court, new CNE, declared vacancy, then six months) has not begun. No date reported as of 17 Dec, so six weeks left makes Yes unlikely.",
+              "at": "2026-12-17T19:49:52+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.04,
+              "reason": "No CNE or decree date reported; foreign visitors are still demanding one (12 Dec) and Rubio's sequence puts a new court and CNE first. Nothing points to a date by 31 Jan.",
+              "at": "2026-12-17T19:49:52+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.03,
+              "reason": "Obvious: No. Case for Yes: a surprise announcement from the US-backed talks or a decree naming a date under pressure after González's return. But the sequence set out by Rubio (new court and electoral council, vacancy, then six months) has not even started and nothing is scheduled.",
+              "at": "2026-12-17T19:49:48+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.06,
+              "reason": "Anchor: Polymarket 'election scheduled by' ladder at 0.035 for 31 Dec and 0.205 for 31 Mar, which interpolates to roughly 0.08 for 31 Jan (deadline mismatch, context). Nothing new since 10 Dec and Rubio's sequence (new court and CNE first) points against a date this soon, so I shade below the interpolation.",
+              "at": "2026-12-17T19:51:42+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.04,
+              "reason": "Rubio's sequence puts a new court and CNE first and nothing is scheduled. A formal date by 31 Jan is very unlikely.",
+              "at": "2026-12-17T20:02:23+01:00",
+              "rounds": [
+                {
+                  "p": 0.1,
+                  "at": "2026-12-17T19:49:23+01:00",
+                  "reason": "first round without the desk's dated news (question and background only); rerun once with the union of facts"
+                }
+              ]
+            }
+          ],
+          "note": "Weekly re-forecast; the electoral authority has set no date and no step towards one was reported.",
+          "note_cs": "Týdenní přepočet; volební úřad žádný termín nestanovil a žádný krok k němu nebyl hlášen."
         }
       ],
       "result": null
@@ -9174,7 +9282,13 @@
           "note_cs": "Týdenní přepočet dva dny před rozhodnutím. Všech 73 ekonomů v anketě agentury Reuters ze 7.–9. prosince čeká zvýšení depozitní sazby o 25 bazických bodů na 2,75 % a žádný člen Rady guvernérů se veřejně nevyslovil pro ponechání sazeb."
         }
       ],
-      "result": null
+      "result": {
+        "outcome": "yes",
+        "evidence": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+        "note": "The ECB Governing Council raised its three key rates by 25 basis points on 17 December 2026; the deposit facility rate rises from 2.50% to 2.75% with effect from 23 December.",
+        "note_cs": "Rada guvernérů ECB 17. prosince 2026 zvýšila všechny tři základní sazby o 25 bazických bodů; depozitní sazba stoupne z 2,50 na 2,75 % s účinností od 23. prosince.",
+        "resolved_at": "2026-12-17T20:20:00+01:00"
+      }
     },
     {
       "id": "rs-sns-majority",
@@ -11672,7 +11786,13 @@
           "market_note": "The platform price is a thin play-money figure that has not moved since before the ambassadors' agreement of 11 December; the forecast rests on the agreed text and the ministers' vote set for 14 December."
         }
       ],
-      "result": null
+      "result": {
+        "outcome": "yes",
+        "evidence": "https://www.eurointegration.com.ua/eng/news/2026/12/17/7252352/",
+        "note": "The Council approved the 22nd package of sanctions against Russia by written procedure on 17 December 2026 and extended the economic sanctions by three years (European Pravda, citing the Council's press release; consilium.europa.eu refuses scripted reading, so the Council page itself was not opened).",
+        "note_cs": "Rada EU 17. prosince 2026 písemným postupem schválila 22. balík sankcí proti Rusku a prodloužila hospodářské sankce o tři roky (Evropská pravda s odkazem na tiskovou zprávu Rady; stránku Rady se nepodařilo strojově otevřít).",
+        "resolved_at": "2026-12-17T20:20:00+01:00"
+      }
     },
     {
       "id": "eu-mff-deal-2026",
@@ -12605,6 +12725,57 @@
           "market": null,
           "note": "Weekly re-forecast: the Chamber's media committee adjourned the bill on 10 Dec without a date, the coalition's rewrite will not be ready before Christmas and the committee chair expects to meet by 28 Jan at the latest, which leaves almost no room for a third reading by 31 Jan. The outsider, working without these facts, stood far from the other four (0.40 against 0.02).",
           "note_cs": "Týdenní přepočet: sněmovní mediální výbor 10. prosince projednávání zákona přerušil bez termínu, koaliční komplexní pozměňovací návrh nebude hotov před Vánoci a předseda výboru počítá s jednáním nejpozději 28. ledna, takže na třetí čtení do 31. ledna nezbývá téměř žádný prostor. Outsider, který tato fakta neměl, se od ostatních čtyř výrazně lišil (0,40 proti 0,02)."
+        },
+        {
+          "at": "2026-12-17T20:20:00+01:00",
+          "p": 0.06,
+          "combined": 0.058,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.05,
+              "reason": "Contested government bills with opposition obstruction rarely clear committee, second and third reading inside six weeks (cz-chamber.json). Babiš's own estimate puts second reading around 15 Jan with the rewrite only published around 4 Jan, and the committee has no date, leaving at most about two weeks for third reading under obstruction.",
+              "at": "2026-12-17T19:49:52+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.06,
+              "reason": "Babiš now plans to publish the rewrite around 4 Jan with second reading 'around 15 Jan' (his estimate), slightly earlier than the committee-by-28-Jan path. Print 231 is still in committee and the opposition promises obstruction, so a third reading by 31 Jan needs everything to go right in two weeks of sittings.",
+              "at": "2026-12-17T19:49:52+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.06,
+              "reason": "Obvious: No. Case for Yes: Babiš now personally owns the bill and dates second reading around 15 January, and the coalition has the votes. Against it the rewrite is not public, the committee has not finished, the gap between second and third reading can be cut only to about a week, and announced obstruction needs just a few days of slippage to push the vote into February.",
+              "at": "2026-12-17T19:49:48+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.05,
+              "reason": "No market. Even on Babiš's own estimate (rewrite published around 4 Jan, second reading from about 15 Jan) the committee has to finish first and the third reading normally waits a further period after the second, against promised opposition obstruction, so a third-reading vote by 31 Jan needs everything to go right. Slightly above the 0.04 prior because of the dated plan.",
+              "at": "2026-12-17T19:51:42+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.07,
+              "reason": "Bill is still in committee, rewrite not public until about 4 Jan, second reading around 15 Jan at best, committee sitting up to 28 Jan. Third reading by 31 Jan with obstruction is very unlikely.",
+              "at": "2026-12-17T20:02:23+01:00",
+              "rounds": [
+                {
+                  "p": 0.5,
+                  "at": "2026-12-17T19:49:23+01:00",
+                  "reason": "first round without the desk's dated news (question and background only); rerun once with the union of facts"
+                }
+              ]
+            }
+          ],
+          "note": "Weekly re-forecast. Babiš said on 13 December that the coalition's rewrite would be published around 4 January and second reading would start around 15 January; the bill is still in committee, so a third reading by 31 January remains unlikely.",
+          "note_cs": "Týdenní přepočet. Babiš 13. prosince řekl, že koaliční přepracování zákona bude zveřejněno kolem 4. ledna a druhé čtení začne kolem 15. ledna; tisk je stále ve výboru, třetí čtení do 31. ledna zůstává nepravděpodobné."
         }
       ]
     },
@@ -13517,6 +13688,65 @@
           "note": "The Student List has still not put a prime minister-designate to the Assembly: MP Sanja Fric said on 14 December that she accepted the students' nomination, that Gašić was never confirmed and that a designate should come by the end of December, while Baucal sees no need to hurry before the 15 February deadline. The Barič blast now occupies the caretaker government. A vote by 31 January remains more likely than not, but the timetable has slipped.",
           "note_cs": "Studentská kandidátka stále nenavrhla parlamentu designovaného premiéra: poslankyně Sanja Fricová 14. prosince řekla, že nominaci studentů přijala, že Gašić nikdy potvrzen nebyl a že designovaný premiér má být znám do konce prosince, zatímco Baucal nevidí důvod spěchat před lhůtou 15. února. Úřadující vládu teď zaměstnává výbuch v Bariči. Hlasování do 31. ledna zůstává pravděpodobnější než ne, časový plán se ale posunul.",
           "market_note": "The market asks whether a new government is sworn in by 31 January, whoever leads it, and is thin (about $3,400); our question also needs the prime minister to come from or be nominated by the Student List."
+        },
+        {
+          "at": "2026-12-17T20:20:00+01:00",
+          "p": 0.64,
+          "combined": 0.643,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.6,
+              "reason": "Parties with a clear majority usually elect a government within the legal window, but often near its end; here the deadline is 15 Feb. The nomination procedure is now running, with a designate expected on 23 Dec, but ministers still have to be chosen by an inexperienced, leaderless list, so 31 Jan is roughly a coin flip tilted to Yes.",
+              "at": "2026-12-17T19:49:52+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.66,
+              "reason": "A selection model is adopted, plenums are voting (Šoškić leads) and Speaker Čupić expects the nominee on 23 Dec, which removes the nominee bottleneck. Ministers still must be chosen and the legal deadline is 15 Feb, but with a ~140-seat majority an Assembly vote by 31 Jan is more likely than not.",
+              "at": "2026-12-17T19:49:52+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.57,
+              "reason": "Obvious: Yes, with about 140 seats, a selection model and a designate expected on 23 December. Case for No: the list has already missed its own dates twice, ministers must still be chosen by plenums, the Speaker's mandate window closes on 27 December and then passes to a newly elected president, and the legal deadline of 15 February removes any pressure to finish by 31 January. I keep it slightly above even.",
+              "at": "2026-12-17T19:49:48+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.7,
+              "reason": "Anchor: Kalshi 'National Assembly approves a new government before Feb 1' at 0.65 and Polymarket 'new government sworn in by 31 Jan' at 0.785; in Serbia the PM is elected with the government, so these match closely. The nomination vote is under way and the Speaker expects a name on 23 Dec, but ministers still have to be chosen and the legal deadline is 15 Feb; I sit between the two markets.",
+              "at": "2026-12-17T19:51:42+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.68,
+              "reason": "Nomination process is moving with a name expected 23 Dec, and the Speaker can name the designate by 27 Dec. Ministers must be chosen first and the legal deadline is 15 Feb, so slippage past 31 Jan remains a real risk.",
+              "at": "2026-12-17T20:02:23+01:00",
+              "rounds": [
+                {
+                  "p": 0.5,
+                  "at": "2026-12-17T19:49:23+01:00",
+                  "reason": "first round without the desk's dated news (question and background only); rerun once with the union of facts"
+                }
+              ]
+            }
+          ],
+          "note": "The Student List has adopted a procedure for choosing its nominee and voting is under way (former central bank governor Dejan Šoškić leads); the Speaker expects the name of the prime minister-designate on 23 December.",
+          "note_cs": "Studentská listina přijala postup výběru svého kandidáta a hlasování běží (vede bývalý guvernér centrální banky Dejan Šoškić); předsedkyně parlamentu čeká jméno designovaného premiéra 23. prosince.",
+          "market": {
+            "source": "kalshi",
+            "kind": "exchange",
+            "url": "https://kalshi.com/markets/kxgovformserbia",
+            "p": 0.65,
+            "read_at": "2026-12-17T18:50:00Z"
+          },
+          "disagreement": null
         }
       ]
     },
@@ -22488,6 +22718,57 @@
           "note": "Opened to keep a third of the board Czech after the November question resolved. The forecasters first ran from 0.42 to 0.92 because they had different facts; on the pooled facts they run from 0.66 to 0.91: the ČNB and the banks expect inflation near 4% at the start of 2027 as the POZE effect of January 2026 drops out, while the plain arithmetic needs an unusually strong December and January and the last two prints came in below forecasts.",
           "note_cs": "Otázka otevřena, aby po vyhodnocení listopadové inflace zůstala třetina tabule česká. Prognostici se nejprve lišili od 0,42 do 0,92, protože měli různá fakta; nad společným souborem faktů se pohybují od 0,66 do 0,91: ČNB i banky čekají na začátku roku 2027 inflaci poblíž čtyř procent, protože ze srovnání vypadne lednový vliv zrušení poplatku za POZE, zatímco prostý výpočet vyžaduje nezvykle silný prosinec a leden a poslední dva údaje skončily pod prognózami.",
           "market_note": "No market found (markets.mjs searches \"Czech inflation\", \"Czech CPI\")."
+        },
+        {
+          "at": "2026-12-17T20:20:00+01:00",
+          "p": 0.76,
+          "combined": 0.758,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.72,
+              "reason": "Typical non-shock Czech January m/m CPI is about 1.3-1.5% and December about 0%, against roughly 1.15 pp needed (2.95% rounds to 3.0%), with the POZE base effect already in the arithmetic. That gives a modest margin with about 0.4 pp of noise; falling fuel and the recent undershoots pull below the banks' near-4% forecasts.",
+              "at": "2026-12-17T19:49:52+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.79,
+              "reason": "No new price data; the January 2026 POZE base effect (about 0.4 pp) drops out and the ČNB on 17 Dec said inflation risks are tilted upward, consistent with its near-4% early-2027 forecast. The arithmetic still needs strong December and January prints after two undershoots.",
+              "at": "2026-12-17T19:49:52+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.7,
+              "reason": "Obvious: Yes, since the ČNB and banks expect inflation well above 3% as the January 2026 electricity cut drops out. Case for No: the plain arithmetic needs December plus January to add about 1.2 points, a typical December fall and a January rise of about 1.3% give only around 2.9-3.0%, the last two prints undershot and fuel is at its lowest since August. The threshold is closer than the consensus suggests, so I sit below the last board number.",
+              "at": "2026-12-17T19:49:48+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.79,
+              "reason": "No market. models.mjs release with a consensus of 3.3% for the January flash, threshold 2.95% and surprise sd 0.4 gives 0.81 (0.71 with 3.2%/0.45): the POZE base effect of January 2026 drops out and the ČNB expects inflation near 4%, while the last two prints undershot and the arithmetic needs December plus January to add about 1.2 pp.",
+              "at": "2026-12-17T19:51:42+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.78,
+              "reason": "Base effect from the January 2026 POZE cut and the ČNB forecast near 4% support Yes. Earlier undershoots and falling fuel leave some risk.",
+              "at": "2026-12-17T20:02:23+01:00",
+              "rounds": [
+                {
+                  "p": 0.6,
+                  "at": "2026-12-17T19:49:23+01:00",
+                  "reason": "first round without the desk's dated news (question and background only); rerun once with the union of facts"
+                }
+              ]
+            }
+          ],
+          "note": "Weekly re-forecast. No new price data; the ČNB held its rate at 4.00% on 17 December and Governor Michl said the risks point towards higher inflation. The forecasters put slightly more weight on the spread of the January repricing.",
+          "note_cs": "Týdenní přepočet. Nová cenová data nejsou; ČNB 17. prosince ponechala sazbu na 4,00 % a guvernér Michl řekl, že rizika směřují k vyšší inflaci. Prognostici dali o něco větší váhu rozptylu lednového přecenění."
         }
       ],
       "result": null
@@ -22660,6 +22941,57 @@
           "market": null,
           "note": "Dissolution has lost its majority for now: on 13 December De Wever said he wants to carry on with four of his five coalition parties, N-VA and MR say they will vote against dissolving the Chamber, and only the prime minister can table the motion; Vooruit still refuses to return. No royal consultations have been announced and a relaunched government is being negotiated. Early elections by 31 January now need those talks to fail quickly.",
           "note_cs": "Rozpuštění sněmovny teď nemá většinu: De Wever 13. prosince řekl, že chce pokračovat se čtyřmi z pěti koaličních stran, N-VA a MR oznámily, že budou hlasovat proti rozpuštění, a návrh může podat jen premiér; Vooruit návrat dál odmítá. Král žádné konzultace neohlásil a jedná se o obnovené vládě. K předčasným volbám do 31. ledna by tato jednání musela rychle ztroskotat."
+        },
+        {
+          "at": "2026-12-17T20:20:00+01:00",
+          "p": 0.38,
+          "combined": 0.375,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.4,
+              "reason": "Base class (about 5 of 7 outright accepted resignations far from a regular election ended in dissolution within weeks) is a hint pointing to Yes. De Wever now pursues the Article 195 declaration, but the Christmas recess, committee work and the mid-March election talk put dissolution around late January or early February, right at the deadline, and MR still resists; the criterion's wording on Art. 195 adds some resolution risk.",
+              "at": "2026-12-17T19:49:52+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.38,
+              "reason": "De Wever on 17 Dec started consultations on a declaration of revision of the Constitution and says 'the sooner the better', and CD&V and Vooruit now point to elections; only MR resists. But the two-week recess and Constitution committee come first, and the corridor talk of elections by mid-March implies dissolution around early February, right at or past the deadline; the criterion also may not literally cover an Art. 195 declaration.",
+              "at": "2026-12-17T19:49:52+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.3,
+              "reason": "Obvious after De Wever's turn: dissolution is coming. Case for No by 31 January: the Chamber is in recess for two weeks, the committee must agree a list of articles, majorities in both houses are not yet assembled, MR still resists, and corridor talk of elections by mid-March with the 40-day rule puts publication of the declaration in early February; the criterion's wording on the Article 195 route is also unsettled. A faster run as in 2010 (eleven days) remains possible.",
+              "at": "2026-12-17T19:49:48+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.4,
+              "reason": "Anchor: Polymarket 0.18 / Kalshi 0.21 for a snap election called by 31 Dec (earlier deadline, so context only). De Wever now steers toward an Article 195 declaration and only MR resists, which raises the chance well above the Dec markets, but the two-week recess, committee work and the corridor talk of a mid-March vote (dissolution at most 40 days before) place dissolution around the end of January or early February, right at the deadline; whether adoption of the declaration counts under the criterion wording is also a small risk.",
+              "at": "2026-12-17T19:51:42+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.4,
+              "reason": "De Wever now steers to an Article 195 revision declaration, but recess and committee work push the vote to late January at best, with only MR resisting. Mid-March elections imply dissolution right around the deadline, and the criterion wording on a declaration is slightly uncertain.",
+              "at": "2026-12-17T20:02:23+01:00",
+              "rounds": [
+                {
+                  "p": 0.3,
+                  "at": "2026-12-17T19:49:23+01:00",
+                  "reason": "first round without the desk's dated news (question and background only); rerun once with the union of facts"
+                }
+              ]
+            }
+          ],
+          "note": "On 17 December Bart De Wever spoke of early elections for the first time and opened talks on a declaration of revision of the Constitution, which dissolves the Chambers when published; parliament first takes a two-week recess and elections around mid-March are discussed, which puts dissolution close to the 31 January deadline. The criterion speaks of a vote on dissolution or a royal decree; a dissolution through the declaration of revision is read as meeting it.",
+          "note_cs": "Bart De Wever 17. prosince poprvé mluvil o předčasných volbách a zahájil jednání o prohlášení o revizi ústavy, jehož zveřejněním se komory rozpouštějí; parlament má nejdřív dvoutýdenní přestávku a mluví se o volbách kolem poloviny března, rozpuštění tak vychází těsně kolem termínu 31. ledna. Kritérium mluví o hlasování o rozpuštění nebo královském dekretu; rozpuštění cestou prohlášení o revizi čteme jako jeho splnění."
         }
       ]
     },
@@ -22881,6 +23213,57 @@
           "market": null,
           "note": "New question. The member states' working party failed on 15 December to agree on opening Ukraine's last two negotiating clusters (reservations of Hungary and Slovakia) and returns to it on 17 December; a path exists (ambassadors on 21 December, a conference on 22 December, Hungary's promise not to veto) but it has no slack before the holidays. The forecasters range from 0.22 to 0.55 (the outsider highest).",
           "note_cs": "Nová otázka. Pracovní skupina členských států se 15. prosince na otevření posledních dvou klastrů jednání s Ukrajinou neshodla (výhrady Maďarska a Slovenska) a vrací se k němu 17. prosince; cesta existuje (velvyslanci 21. prosince, konference 22. prosince, slib Maďarska nevetovat), ale před svátky nemá žádnou rezervu. Odhady se pohybují od 0,22 do 0,55 (nejvýše outsider)."
+        },
+        {
+          "at": "2026-12-17T20:20:00+01:00",
+          "p": 0.95,
+          "combined": 0.949,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.93,
+              "reason": "Once all 27 have formally agreed, intergovernmental conferences almost always follow within days. Byrne says all member states agreed on 17 Dec and the conference is expected on 18 Dec, with two weeks of slack; the residual risk is a last-minute slip or a late reservation.",
+              "at": "2026-12-17T19:49:52+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.95,
+              "reason": "Hungary and Slovakia lifted reservations at the 16 Dec summit and all 27 formally agreed on 17 Dec; Irish minister Byrne says he will chair the intergovernmental conference opening clusters 4 and 5 on Friday 18 Dec. Only a last-minute hitch over the conference itself could stop it, with two weeks of slack.",
+              "at": "2026-12-17T19:49:52+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.95,
+              "reason": "Obvious: Yes, all 27 formally agreed on 17 December and the intergovernmental conference is sought for 18 December. Case for No: the conference is not held yet, its hour was still to be fixed, and a last-minute reservation or a logistics slip into the holidays would leave only political agreement, which does not count. Thirteen days of slack and a Council announcement route make that remote.",
+              "at": "2026-12-17T19:49:48+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.95,
+              "reason": "No matching market (only accession-treaty markets). All 27 formally agreed on 17 Dec after Hungary and Slovakia lifted reservations, and the intergovernmental conference is expected on 18 Dec, with two weeks of slack before the deadline; the residual is a last-minute procedural slip or a new reservation.",
+              "at": "2026-12-17T19:51:42+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.96,
+              "reason": "All 27 agreed on 17 Dec and the intergovernmental conference is set for 18 Dec. Only holding the conference remains.",
+              "at": "2026-12-17T20:02:23+01:00",
+              "rounds": [
+                {
+                  "p": 0.3,
+                  "at": "2026-12-17T19:49:23+01:00",
+                  "reason": "first round without the desk's dated news (question and background only); rerun once with the union of facts"
+                }
+              ]
+            }
+          ],
+          "note": "Hungary and Slovakia dropped their objections at the 16 December summit; on 17 December the Irish Presidency said all 27 member states had formally agreed and that the intergovernmental conference opening the last two clusters would be held on Friday 18 December.",
+          "note_cs": "Maďarsko a Slovensko na summitu 16. prosince stáhly námitky; irské předsednictví 17. prosince oznámilo, že všech 27 států formálně souhlasí a mezivládní konference, která otevře poslední dva klastry, se sejde v pátek 18. prosince."
         }
       ]
     },
@@ -22961,6 +23344,57 @@
           "market": null,
           "note": "New question. Guterres's term ends on 31 December and ten Security Council straw polls have produced no recommendation; an eleventh is planned for 16 December. Every earlier succession was settled in time, but each leading candidate still faces a permanent member's objection and diplomats speak of a caretaker period.",
           "note_cs": "Nová otázka. Mandát Antónia Guterrese končí 31. prosince a deset zkušebních hlasování Rady bezpečnosti nepřineslo doporučení; jedenácté se chystá na 16. prosince. Všechna dřívější nástupnictví se stihla včas, ale proti každému z předních kandidátů má dosud námitky některý stálý člen a diplomaté mluví o prozatímním vedení."
+        },
+        {
+          "at": "2026-12-17T20:20:00+01:00",
+          "p": 0.07,
+          "combined": 0.074,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.07,
+              "reason": "Every succession since 1961 (8 of 8) was settled before the term ended, but none was deadlocked after eleven straw polls two weeks before the deadline. The leader still has two P5 discourages, no further poll or formal vote is dated, and a Council recommendation plus Assembly appointment in 14 days with holidays is unlikely.",
+              "at": "2026-12-17T19:49:52+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.07,
+              "reason": "The eleventh straw poll on 16 Dec stayed deadlocked: the leader Grynspan lost a vote and still has two P5 discourages, and no further poll or formal Council vote is dated. A Council resolution plus an Assembly appointment within 14 days, over the holidays, is unlikely.",
+              "at": "2026-12-17T19:49:52+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.06,
+              "reason": "Obvious: No after an eleventh deadlocked straw poll and no further poll dated. Case for Yes: every succession since 1961 was settled in time, year-end deals among the permanent members come suddenly, and a Council vote and Assembly acclamation can be done within days. But the leader still has two permanent-member discourages, one state can block acclamation, and a caretaker arrangement is already being discussed.",
+              "at": "2026-12-17T19:49:48+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.12,
+              "reason": "No market on timing (Polymarket only on candidates). The base rate (8 of 8 successions in time) is weakened because 1981 and 1996 were settled in mid-December only after a breakthrough, whereas the eleventh poll on 16 Dec stayed deadlocked with no further poll dated and a Council resolution plus a General Assembly vote are needed in 14 holiday days.",
+              "at": "2026-12-17T19:51:42+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.06,
+              "reason": "Eleventh poll deadlocked with the leader losing a vote and two P5 discourages. No further poll or vote is dated and 14 days remain.",
+              "at": "2026-12-17T20:02:23+01:00",
+              "rounds": [
+                {
+                  "p": 0.15,
+                  "at": "2026-12-17T19:49:23+01:00",
+                  "reason": "first round without the desk's dated news (question and background only); rerun once with the union of facts"
+                }
+              ]
+            }
+          ],
+          "note": "The eleventh straw poll in the Security Council on 16 December ended in deadlock again: Rebeca Grynspan leads with ten votes, one fewer than before, and still faces two negative votes from permanent members; no twelfth poll or formal vote is dated, with two weeks left.",
+          "note_cs": "Jedenácté orientační hlasování v Radě bezpečnosti 16. prosince opět skončilo patem: Rebeca Grynspan vede s deseti hlasy, o jeden méně než dřív, a stále má proti sobě dva stálé členy; další hlasování ani formální volba nemají termín a zbývají dva týdny."
         }
       ]
     },
@@ -23040,6 +23474,93 @@
             "markets.mjs search \"Czech refinery tax\"",
             "markets.mjs search \"windfall tax Czech\""
           ]
+        }
+      ],
+      "result": null
+    },
+    {
+      "id": "eu-ukraine-45bn-jan",
+      "scope": "europe",
+      "topic": "EU financing for Ukraine",
+      "question": "Will the European Council agree to provide Ukraine with at least €45bn of EU-borrowed financing for 2027 by 31 January 2027?",
+      "question_cs": "Dohodne se Evropská rada do 31. ledna 2027 na poskytnutí nejméně 45 miliard eur Ukrajině na rok 2027 z peněz, které si EU vypůjčí?",
+      "criterion": "YES if, by 23:59 CET on 31 January 2027, European Council conclusions or another European Council text on consilium.europa.eu (including one supported by fewer than 27 leaders), or António Costa's statement at a summit press conference, records agreement to provide Ukraine with financing for 2027 of at least €45bn based on EU borrowing (the Commission's proposal of 18 Nov 2026, or a changed structure leaders say is that financing). Progress statements, referrals to ministers or agreement on principles only do not count. NO otherwise.",
+      "criterion_cs": "ANO, pokud do 31. ledna 2027 23:59 SEČ závěry Evropské rady nebo jiný text Evropské rady na consilium.europa.eu (i takový, který podporuje méně než 27 lídrů), případně prohlášení Antónia Costy na tiskové konferenci po summitu, zaznamenají dohodu poskytnout Ukrajině na rok 2027 financování nejméně 45 miliard eur založené na výpůjčkách EU (návrh Komise z 18. listopadu 2026 nebo jiná struktura, kterou lídři za toto financování označí). Konstatování pokroku, postoupení věci ministrům nebo dohoda jen o principech se nepočítá. Jinak NE.",
+      "resolution_source": "https://www.consilium.europa.eu/en/european-council/conclusions/",
+      "opened": "2026-12-17",
+      "resolves_by": "2027-01-31T23:59:00+01:00",
+      "background": "Carries forward eu-ukraine-45bn-2026. The Commission proposed EUR 45bn of EU-borrowed financing for Ukraine in 2027 on 18 Nov 2026; it needs a unanimous amendment of the MFF regulation or a structure among fewer member states. Czechia, Slovakia and Hungary refuse to take part. The European Council of 16 December 2026 adopted Ukraine conclusions without money; António Costa moved the decision, together with the 2028-34 budget, to a summit in the second half of January 2027 whose date is not yet set. In December 2025 leaders agreed a EUR 90bn loan at one summit through enhanced cooperation.",
+      "sources": [
+        {
+          "title": "European Pravda: Costa moves the decision on financing for Ukraine to a January summit (10 Dec 2026)",
+          "url": "https://www.eurointegration.com.ua/eng/news/2026/12/10/7251848/"
+        },
+        {
+          "title": "Eunews: the December summit closes without money for Ukraine (17 Dec 2026)",
+          "url": "https://www.eunews.it/en/2026/12/17/unconditional-support-for-kyiv-including-eu-accession-eu-leaders-stand-by-ukraine-but-make-no-mention-of-funding/"
+        },
+        {
+          "title": "Euronews: Von der Leyen proposes €45bn loan to Ukraine backed by joint debt (18 Nov 2026)",
+          "url": "https://euronews.com/2026/11/18/von-der-leyen-proposes-45bn-loan-to-ukraine-backed-by-joint-debt"
+        }
+      ],
+      "base_rate": {
+        "class": "hint (n = 4): European Council decisions on large Ukraine financing packages reached at the first summit set for them (Dec 2023 no, Feb 2024 yes, Dec 2025 yes, Dec 2026 no)",
+        "rate": 0.5,
+        "n": 4,
+        "source": "own count from the board's record of eu-ukraine-45bn-2026"
+      },
+      "history": [
+        {
+          "at": "2026-12-17T20:20:00+01:00",
+          "p": 0.35,
+          "combined": 0.347,
+          "agents": [
+            {
+              "role": "base-rate",
+              "model": "claude-opus-5-5",
+              "p": 0.3,
+              "reason": "Class of contested Ukraine-financing files at a European Council: about half agreed at that meeting (n=4, a hint). This one is tied to the MFF package moved to a summit in the second half of January whose date is not set, needs a unanimous MFF amendment opposed by CZ, SK and HU with Merz's all-27 condition, and a date slipping into February would mean No.",
+              "at": "2026-12-17T19:49:52+01:00"
+            },
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-5",
+              "p": 0.33,
+              "reason": "The 16 Dec conclusions omitted funding and the €45bn decision moved to a European Council 'in the second half of January' tied to the 2028-34 MFF, with the date still unannounced. MFF deals rarely close at the first summit and Merz links Germany's yes to all 27 sharing costs, but the criterion allows a sub-27 text and leaders decoupled the €90bn loan in Dec 2025; a summit slipping into February is also a risk.",
+              "at": "2026-12-17T19:49:52+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.27,
+              "reason": "Obvious view: leaders settle it at the January summit. Case for No: the summit has no date and may land at the very end of January or slip, as it already did once over Spain's handover with a new Spanish government only just invested; the loan is tied to the 2028-34 budget, which rarely closes at the first attempt, Merz wants all 27 while Czechia, Hungary and Slovakia refuse, and a progress or principles text would not count. Yes needs leaders to decouple the loan with opt-outs as in December 2025, which the growing urgency of Ukraine's 2027 needs makes plausible but not likely within this window.",
+              "at": "2026-12-17T19:49:48+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-5",
+              "p": 0.35,
+              "reason": "No market; anchor is the base rate of 0.5 (n=4) for European Councils agreeing a contested Ukraine-financing file at that meeting. I go lower because the summit in 'the second half of January' is not dated and could slip past 31 Jan, the €45bn is bundled with the MFF where Merz links Germany's yes to all 27 sharing costs and CZ, SK and HU refuse, and MFF talks rarely close at the first try; the December 2025 enhanced-cooperation template and Ukraine's 2027 funding gap keep it well above a long shot.",
+              "at": "2026-12-17T19:51:42+01:00"
+            },
+            {
+              "role": "outsider",
+              "model": "claude-sonnet-5-5",
+              "p": 0.5,
+              "reason": "The December summit deferred the EUR 45bn to a January European Council in the second half of the month. The Spanish handover dispute sank the December attempt, yet leaders want it settled and a text backed by fewer than 27 counts. Risks are summit slippage and agreement only on principles.",
+              "at": "2026-12-17T20:02:23+01:00",
+              "rounds": [
+                {
+                  "p": 0.4,
+                  "at": "2026-12-17T19:49:23+01:00",
+                  "reason": "first round without the desk's dated news (question and background only); rerun once with the union of facts"
+                }
+              ]
+            }
+          ],
+          "note": "New question, opened after the December summit left the financing undecided: the January summit has no date yet, three member states refuse to take part and Germany ties the matter to the long-term budget, but Ukraine's 2027 financing gap sets a real deadline.",
+          "note_cs": "Nová otázka, otevřená poté, co prosincový summit nechal financování nerozhodnuté: lednový summit ještě nemá datum, tři státy se odmítají účastnit a Německo věc spojuje s dlouhodobým rozpočtem, ukrajinská mezera ve financování na rok 2027 ale dává skutečný termín."
         }
       ],
       "result": null
