@@ -1,0 +1,32 @@
+{
+ "claim": "By 23:59 on Saturday 19 December 2026 the Budget Committee of the Italian Chamber of Deputies concludes its examination of the 2027 budget bill (A.C. 3174-bis) and gives the rapporteurs the mandate to report to the floor.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-17T19:15:22Z",
+   "ambiguous": true,
+   "scenario": "If ANSA publishes a story at 00:05 on Sunday saying the committee voted at 23:55 on Saturday, one reader could use the reported vote time and resolve YES, while another could take 'by the time stamps' to mean the story's publication timestamp and resolve NO.",
+   "yes_requires": "The Budget Committee of the Italian Chamber of Deputies must vote to give the rapporteurs the mandate to report A.C. 3174-bis to the floor between 05:30 CET on Friday 18 December and 23:59 CET on Saturday 19 December 2026, inclusive. Finishing examination or sending the bill to the floor without that vote is not enough.",
+   "decided_by": "The committee's mandate vote, as evidenced by ANSA, another major Italian outlet, or the official committee bulletin on camera.it."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-17T19:15:48Z",
+   "ambiguous": true,
+   "scenario": "The committee holds the vote at 23:56 CET on Saturday 19 December (and the camera.it bulletin later records the sitting as ending at 23:58), but ANSA and other major outlets publish their wire reports with timestamps of 00:02 on Sunday 20 December; readers would disagree over whether the media publication timestamp itself must be before 23:59 and how to resolve the conflict between the news timestamps and the camera.it bulletin.",
+   "yes_requires": "The Budget Committee of the Italian Chamber of Deputies must hold and pass the vote granting the rapporteurs the mandate to report to the floor (mandato ai relatori) on bill A.C. 3174-bis between 05:30 CET on 18 December 2026 and 23:59 CET on 19 December 2026.",
+   "decided_by": "The Budget Committee of the Italian Chamber of Deputies, as verified via timestamps from ANSA or another major Italian news outlet, or the official committee bulletin on camera.it."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-17T19:16:35Z",
+   "ambiguous": true,
+   "scenario": "A sitting runs across midnight. ANSA publishes at 00:08 Sunday a report that the mandate was voted at 23:40 Saturday, while the camera.it bulletin is dated 19 December, records the mandato ai relatori, and gives no minute-level time (or notes the sitting ended Sunday). One reader treats the reported 23:40 event time as an in-window YES; the other reads 'by the time stamps' as the outlet's own publication stamp, which falls outside the window, and resolves NO. They can also split if one named source places the vote before 23:59 and another after midnight, because the criterion lists those sourc",
+   "yes_requires": "The Budget Committee of the Italian Chamber of Deputies must vote to confer the mandato ai relatori on A.C. 3174-bis between 05:30 CET on Friday 18 December 2026 and 23:59 CET on Saturday 19 December 2026. A later vote, work continuing into Sunday, or sending the text to the floor without that mandate vote is NO.",
+   "decided_by": "Timestamps of ANSA or another major Italian outlet, or the committee bulletin on camera.it."
+  }
+ ]
+}

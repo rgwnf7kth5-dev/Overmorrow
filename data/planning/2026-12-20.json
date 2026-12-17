@@ -737,6 +737,50 @@
               "p_held": 0.957,
               "p_if_held": 0.261,
               "p_if_not_held": 0
+            },
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-carbon",
+                  "at": "2026-12-17T19:10:00Z",
+                  "p_blind": 0.32,
+                  "p": 0.27,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ],
+              "research": [
+                {
+                  "provider": "openai",
+                  "model": "gpt-6.2-sol",
+                  "at": "2026-12-17T19:10:38Z",
+                  "p": 0.46,
+                  "searches": 6,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-20/fr-act-x-turnout-20.research.json"
+                },
+                {
+                  "provider": "google",
+                  "model": "gemini-4-carbon",
+                  "at": "2026-12-17T19:13:28Z",
+                  "p": 0.28,
+                  "searches": 24,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-20/fr-act-x-turnout-20.research.json"
+                },
+                {
+                  "provider": "xai",
+                  "model": "grok-4.7",
+                  "at": "2026-12-17T19:11:38Z",
+                  "p": 0.18,
+                  "searches": 11,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-20/fr-act-x-turnout-20.research.json"
+                }
+              ]
             }
           },
           "probability": 0.25
@@ -947,6 +991,50 @@
               "p_if_held": 0.999,
               "p_if_not_held": 0,
               "note": "the two forecasters' p_held (0.6) lies below the calibrated figure, because for this claim holding the event in the window is the outcome; p_held is set to the published figure"
+            },
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-carbon",
+                  "at": "2026-12-17T19:10:03Z",
+                  "p_blind": 0.66,
+                  "p": 0.71,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ],
+              "research": [
+                {
+                  "provider": "openai",
+                  "model": "gpt-6.2-sol",
+                  "at": "2026-12-17T19:11:14Z",
+                  "p": 0.72,
+                  "searches": 6,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-20/it-budget-committee-mandate-20.research.json"
+                },
+                {
+                  "provider": "google",
+                  "model": "gemini-4-carbon",
+                  "at": "2026-12-17T19:13:49Z",
+                  "p": 0.62,
+                  "searches": 6,
+                  "sources": 18,
+                  "trace": "data/dossiers/2026-12-20/it-budget-committee-mandate-20.research.json"
+                },
+                {
+                  "provider": "xai",
+                  "model": "grok-4.7",
+                  "at": "2026-12-17T19:12:57Z",
+                  "p": 0.71,
+                  "searches": 11,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-20/it-budget-committee-mandate-20.research.json"
+                }
+              ]
             }
           },
           "probability": 0.66
@@ -1157,6 +1245,50 @@
               "p_if_held": 0.999,
               "p_if_not_held": 0,
               "note": "the two forecasters' p_held (0.795) lies below the calibrated figure, because for this claim holding the event in the window is the outcome; p_held is set to the published figure"
+            },
+            "shadow": {
+              "external": [
+                {
+                  "provider": "google",
+                  "model": "gemini-4-carbon",
+                  "at": "2026-12-17T19:09:46Z",
+                  "p_blind": 0.78,
+                  "p": 0.77,
+                  "inputs": [
+                    "dossier",
+                    "signals"
+                  ]
+                }
+              ],
+              "research": [
+                {
+                  "provider": "openai",
+                  "model": "gpt-6.2-sol",
+                  "at": "2026-12-17T19:13:25Z",
+                  "p": 0.95,
+                  "searches": 4,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-20/it-firefighters-strike-held-20.research.json"
+                },
+                {
+                  "provider": "google",
+                  "model": "gemini-4-carbon",
+                  "at": "2026-12-17T19:15:18Z",
+                  "p": 0.91,
+                  "searches": 24,
+                  "sources": 13,
+                  "trace": "data/dossiers/2026-12-20/it-firefighters-strike-held-20.research.json"
+                },
+                {
+                  "provider": "xai",
+                  "model": "grok-4.7",
+                  "at": "2026-12-17T19:14:22Z",
+                  "p": 0.86,
+                  "searches": 14,
+                  "sources": 25,
+                  "trace": "data/dossiers/2026-12-20/it-firefighters-strike-held-20.research.json"
+                }
+              ]
             }
           },
           "probability": 0.89
@@ -2549,5 +2681,51 @@
         "to": 0.11
       }
     ]
+  },
+  "external_run": {
+    "at": "2026-12-17T19:16:35Z",
+    "providers": [
+      "openai gpt-6.2-sol",
+      "google gemini-4-argon",
+      "xai grok-4.7"
+    ],
+    "binary_claims": 3,
+    "forecasts": 3,
+    "contested": [
+      "fr-act-x-turnout-20",
+      "it-budget-committee-mandate-20",
+      "it-firefighters-strike-held-20"
+    ],
+    "research": 9,
+    "wording_flags": [
+      {
+        "claim": "fr-act-x-turnout-20",
+        "flagged_by": [
+          "openai",
+          "google",
+          "xai"
+        ],
+        "file": "data/dossiers/2026-12-20/fr-act-x-turnout-20.wording.json"
+      },
+      {
+        "claim": "it-budget-committee-mandate-20",
+        "flagged_by": [
+          "openai",
+          "google",
+          "xai"
+        ],
+        "file": "data/dossiers/2026-12-20/it-budget-committee-mandate-20.wording.json"
+      },
+      {
+        "claim": "it-firefighters-strike-held-20",
+        "flagged_by": [
+          "openai",
+          "google",
+          "xai"
+        ],
+        "file": "data/dossiers/2026-12-20/it-firefighters-strike-held-20.wording.json"
+      }
+    ],
+    "failed": []
   }
 }

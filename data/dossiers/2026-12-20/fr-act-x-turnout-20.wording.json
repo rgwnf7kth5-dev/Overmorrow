@@ -1,0 +1,32 @@
+{
+ "claim": "On Saturday 19 December 2026 the French Interior Ministry counts at least 100,000 demonstrators nationwide on the tenth national day of cost-of-living protests.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-17T19:15:25Z",
+   "ambiguous": true,
+   "scenario": "If the ministry gives no figure on Saturday but issues its first nationwide count for Saturday at 09:00 Sunday, reporting 105,000 demonstrators, one reader could treat the Saturday cutoff as excluding it while another could read the Sunday noon rule as a grace period. The criterion does not explicitly resolve that gap.",
+   "yes_requires": "The protests must take place on Saturday 19 December 2026, and the French Interior Ministry's last nationwide count of demonstrators for that Saturday issued by 23:59 Paris time must be at least 100,000. The figure must be reported by AFP, franceinfo or Le Monde. Paris-only counts, counts of actions, and combined Saturday–Sunday totals do not qualify.",
+   "decided_by": "The French Interior Ministry's nationwide demonstrator count, as reported by AFP, franceinfo or Le Monde."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-17T19:15:29Z",
+   "ambiguous": true,
+   "scenario": "The deadlines conflict: the criterion and event window specify the last figure the ministry gives by 23:59 on Saturday 19 December (and NO if outside the Saturday window), yet the criterion also sets the cutoff for having given no figure at 12:00 on Sunday 20 December. If the ministry gives no figure on Saturday (or a preliminary afternoon figure below 100,000) and releases a final Saturday total of 105,000 on Sunday morning before 12:00—or gives 105,000 late Saturday night that AFP/Le Monde/franceinfo only publish Sunday morning—careful readers would disagree on YES vs. NO.",
+   "yes_requires": "The French Interior Ministry's national demonstrator (manifestants) count solely for the cost-of-living protests held on Saturday, 19 December 2026, as reported by AFP, franceinfo, or Le Monde, must be at least 100,000.",
+   "decided_by": "The French Interior Ministry's national count, as reported by AFP, franceinfo, or Le Monde."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-17T19:16:18Z",
+   "ambiguous": true,
+   "scenario": "The only national figure of at least 100,000 is issued or first reported after 23:59 Saturday but before 12:00 Sunday: one reader applies the 23:59 event-window cutoff and resolves NO, while another treats the Sunday-noon clause as extending the deadline and resolves YES. They could also split if those outlets report different ministry totals, because none is ranked.",
+   "yes_requires": "AFP, franceinfo, or Le Monde reports that the last nationwide demonstrators (manifestants) figure the French Interior Ministry gives by 23:59 Europe/Paris on Saturday 19 December 2026 is 100,000 or more. A Paris-only figure, a count of 'actions', or a Saturday-and-Sunday combined total does not qualify.",
+   "decided_by": "AFP, franceinfo, or Le Monde, reporting the Interior Ministry's national figure"
+  }
+ ]
+}

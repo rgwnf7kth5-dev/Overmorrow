@@ -1,0 +1,32 @@
+{
+ "claim": "On Saturday 19 December 2026 Italy's firefighters hold their national strike from 10:00 to 14:00 as called by Conapo, FNS CISL and Confsal VVF.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-17T19:15:25Z",
+   "ambiguous": true,
+   "scenario": "If the strike starts at 10:00 but ends at noon, one reader could resolve YES because it took place within the window, while another could resolve NO because it did not run until 14:00 as stated in the claim.",
+   "yes_requires": "The national firefighters’ strike called by Conapo, FNS CISL and Confsal VVF must actually take place on 19 December 2026 in the 10:00–14:00 Europe/Rome window. A withdrawal by one or two unions does not prevent YES if the strike goes ahead; a prior revocation, suspension or postponement by all three means NO.",
+   "decided_by": "Statements from the calling unions, the strike register of the Commissione di garanzia or Funzione Pubblica, or ANSA reporting."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-17T19:15:59Z",
+   "ambiguous": true,
+   "scenario": "If a last-minute government injunction (precettazione) or union modification shortens the strike (e.g., reducing it to 10:00–12:00) or shifts its hours so it only partially overlaps 10:00–14:00, readers could disagree on whether YES requires the full 10:00–14:00 span named in the claim or merely that the strike takes place during the event window under the criterion.",
+   "yes_requires": "The national strike of Italy's fire service called by Conapo, FNS CISL, and Confsal VVF actually takes place on 19 December 2026 from 10:00 to 14:00 Europe/Rome, with at least one of the three unions maintaining and holding the strike rather than all three revoking, suspending, or postponing it beforehand.",
+   "decided_by": "Statements from the calling unions, the official strike registers of the Commissione di garanzia or the Dipartimento della Funzione Pubblica, or reporting by ANSA."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-17T19:16:19Z",
+   "ambiguous": true,
+   "scenario": "The strike stays on the Commissione di garanzia register and one or two unions say it went ahead, while ANSA reports it was emptied by requisition or that the third union treated it as suspended, with little or no walkout in 10:00-14:00. One reader counts an unrevoked call shown by any listed source as held; the other treats the lack of an actual stoppage, or the conflicting source, as NO.",
+   "yes_requires": "The national fire-service strike called by Conapo, FNS CISL and Confsal VVF takes place on 19 December 2026 during 10:00-14:00 Europe/Rome, as shown by the unions' statements, the Commissione di garanzia or Funzione Pubblica strike register, or ANSA, and was not revoked, suspended or postponed beforehand by all three calling unions. Withdrawal by only one or two of them still counts as held.",
+   "decided_by": "The unions' statements, the strike register of the Commissione di garanzia or the Funzione Pubblica, or ANSA."
+  }
+ ]
+}
