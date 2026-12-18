@@ -476,6 +476,24 @@
          "trace": "data/dossiers/2026-12-21/it-budget-floor-debate-21.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-18T21:15:43+01:00",
+       "providers": [
+        "openai",
+        "google"
+       ],
+       "facts_listed": 10,
+       "facts_confirmed": 4,
+       "added": [
+        "https://tg.la7.it/politica/manovra-governo-aula-idroelettrico-exit-tax-nodo-sanita-18-12-2026-267572",
+        "https://www.fanpage.it/live/manovra-2027-diretta-esame-emendamenti-commissione-bilancio-18-dicembre/",
+        "https://www.gazzettadiparma.it/italia-mondo/2026/12/18/news/blitz-sul-condono-fallisce-protesta-delle-opposizioni-in-parlamento-988608/",
+        "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0763/stenografico.htm"
+       ],
+       "reforecast": false,
+       "before": 0.7274,
+       "note": "confirmed facts added to the dossier; none decisive (no cancellation, move out of the window or settled outcome), so under PLANNER 12.4 (check.rerun: decisive) the evening figure stands for the morning run"
       }
      },
      "probability": 0.84
@@ -491,7 +509,7 @@
      },
      "label": "Government poses the question of confidence on Sunday",
      "text": "The Italian government poses the question of confidence on the 2027 budget bill in the Chamber of Deputies on Sunday 20 December 2026.",
-     "criterion": "A member of the government poses the question of confidence (questione di fiducia) on the approval of A.C. 3174-bis or of its articles in the plenary of the Chamber between 00:00 and 23:59 CET on Sunday 20 December 2026, as shown in the Chamber's report of the sitting or reported by ANSA or another major Italian outlet. NO if it is posed on Monday or later, or not at all.",
+     "criterion": "A member of the government poses the question of confidence (questione di fiducia) in the plenary of the Chamber between 00:00 and 23:59 CET on Sunday 20 December 2026 on the approval of A.C. 3174-bis, of one or more of its articles (with or without amendments), or of an amendment to it, including a government amendment that replaces its text (maxi-amendment), as shown in the Chamber's report of the sitting or reported by ANSA or another major Italian outlet. The hour at which the question is posed decides; the confidence vote itself may come later. NO if it is posed on Monday or later, or not at all.",
      "resolution_source": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0764/stenografico.htm ; https://www.ansa.it/sito/notizie/politica/politica.shtml",
      "schedule": "official",
      "slip_class": "other-scheduled",
@@ -506,7 +524,7 @@
      "cs": {
       "label": "Vláda spojí rozpočet s důvěrou už v neděli",
       "text": "Italská vláda v neděli 20. prosince 2026 spojí v Poslanecké sněmovně hlasování o návrhu rozpočtu na rok 2027 s otázkou důvěry.",
-      "criterion": "Člen vlády položí v plénu Poslanecké sněmovny mezi 00:00 a 23:59 SEČ v neděli 20. prosince 2026 otázku důvěry (questione di fiducia) ke schválení tisku A.C. 3174-bis nebo jeho článků, jak ukáže zápis ze schůze nebo jak uvede agentura ANSA či jiné velké italské médium. NE, pokud ji položí až v pondělí nebo později, nebo vůbec."
+      "criterion": "Člen vlády položí v plénu Poslanecké sněmovny mezi 00:00 a 23:59 SEČ v neděli 20. prosince 2026 otázku důvěry (questione di fiducia) ke schválení tisku A.C. 3174-bis, jednoho nebo více jeho článků (s pozměňovacími návrhy či bez nich) nebo pozměňovacího návrhu k němu, včetně vládního návrhu, který nahrazuje jeho text (maxi-emendamento), jak ukáže zápis ze schůze nebo jak uvede agentura ANSA či jiné velké italské médium. Rozhoduje hodina položení otázky; samotné hlasování o důvěře může přijít později. NE, pokud ji položí až v pondělí nebo později, nebo vůbec."
      },
      "dossier": "data/dossiers/2026-12-21/it-budget-fiducia-posed-21.md",
      "signals": "data/dossiers/2026-12-21/it-budget-fiducia-posed-21.signals.md",
@@ -668,9 +686,37 @@
          "trace": "data/dossiers/2026-12-21/it-budget-fiducia-posed-21.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-18T21:15:43+01:00",
+       "providers": [
+        "openai",
+        "google"
+       ],
+       "facts_listed": 12,
+       "facts_confirmed": 4,
+       "added": [
+        "https://www.rainews.it/amp/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html",
+        "https://www.ilfattoquotidiano.it/2026/12/18/manovra-idroelettrico-regioni-nord-consulta-ricorso/8607108/",
+        "https://www.fanpage.it/live/manovra-2026-diretta-esame-camera-live-28-dicembre/"
+       ],
+       "reforecast": false,
+       "before": 0.5771,
+       "note": "confirmed facts added to the dossier; none decisive (no cancellation, move out of the window or settled outcome), so under PLANNER 12.4 (check.rerun: decisive) the evening figure stands for the morning run"
       }
      },
-     "probability": 0.58
+     "probability": 0.58,
+     "wording_check": {
+      "at": "2026-12-18T21:16:02+01:00",
+      "flagged_by": [
+       "openai",
+       "google",
+       "xai"
+      ],
+      "changed": true,
+      "was": "A member of the government poses the question of confidence (questione di fiducia) on the approval of A.C. 3174-bis or of its articles in the plenary of the Chamber between 00:00 and 23:59 CET on Sunday 20 December 2026, as shown in the Chamber's report of the sitting or reported by ANSA or another major Italian outlet. NO if it is posed on Monday or later, or not at all.",
+      "why": "All three models saw the same real scenario: the government ties confidence to a maxi-amendment replacing the bill's text rather than to the bill or an article, which the old wording did not say how to judge. Confidence on such an amendment is confidence on the budget bill, which is what the claim text says, so the criterion now counts it explicitly and states that the hour of posing decides, not the hour of the vote. What is forecast is unchanged."
+     }
     }
    ]
   },
@@ -897,6 +943,23 @@
          "trace": "data/dossiers/2026-12-21/us-starship-liftoff-21.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-18T21:15:43+01:00",
+       "providers": [
+        "openai",
+        "google"
+       ],
+       "facts_listed": 11,
+       "facts_confirmed": 3,
+       "added": [
+        "https://www.fly.faa.gov/adv/adv_spt",
+        "https://starshipdesk.com/",
+        "https://gizmodo.com/spacex-plans-to-retry-the-starship-double-catch-this-weekend-heres-how-to-watch-2000854162"
+       ],
+       "reforecast": false,
+       "before": 0.5033,
+       "note": "confirmed facts added to the dossier; none decisive (no cancellation, move out of the window or settled outcome), so under PLANNER 12.4 (check.rerun: decisive) the evening figure stands for the morning run"
       }
      },
      "probability": 0.57
@@ -912,7 +975,7 @@
      },
      "label": "Tower catches the Super Heavy booster on Sunday",
      "text": "The Super Heavy booster of Starship's 16th flight is caught by the launch tower at Starbase on Sunday 20 December 2026 (local time).",
-     "criterion": "After a liftoff on Sunday 20 December 2026 (CST) the Super Heavy booster returns to Starbase and is caught by the launch tower's arms, as shown by SpaceX or reported by Spaceflight Now, NASASpaceflight, SpaceNews, AP or Reuters. NO if there is no liftoff that day, if the booster is diverted to a splashdown, lost, or the catch is aborted or fails.",
+     "criterion": "After the liftoff of Starship Flight 16 on Sunday 20 December 2026 (CST) its Super Heavy booster returns to Starbase and is caught by the launch tower's arms: the booster comes to rest held by the arms after its engines shut down, as shown by SpaceX or reported by Spaceflight Now, NASASpaceflight, SpaceNews, AP or Reuters. Damage, a fire or an explosion after the booster is held does not undo the catch. NO if Flight 16 does not lift off that day, if the booster is diverted to a splashdown, is lost before it is held, slips from or falls off the arms before coming to rest, or the catch is aborted or fails.",
      "resolution_source": "https://www.spacex.com/launches/starship-flight-16 ; https://arstechnica.com/space/ ; https://www.teslarati.com/",
      "schedule": "reported",
      "slip_class": "launch",
@@ -927,7 +990,7 @@
      "cs": {
       "label": "Věž v neděli zachytí první stupeň Super Heavy",
       "text": "První stupeň Super Heavy 16. letu rakety Starship zachytí v neděli 20. prosince 2026 (místního času) startovní věž na základně Starbase.",
-      "criterion": "Po startu v neděli 20. prosince 2026 (CST) se stupeň Super Heavy vrátí na základnu Starbase a zachytí ho ramena startovní věže, jak ukáže SpaceX nebo jak uvedou Spaceflight Now, NASASpaceflight, SpaceNews, AP či Reuters. NE, pokud ten den raketa neodstartuje, pokud stupeň přistane do moře, bude ztracen nebo se zachycení zruší či nezdaří."
+      "criterion": "Po startu 16. letu Starship v neděli 20. prosince 2026 (CST) se jeho stupeň Super Heavy vrátí na základnu Starbase a zachytí ho ramena startovní věže: po vypnutí motorů stupeň zůstane spočívat v ramenech, jak ukáže SpaceX nebo jak uvedou Spaceflight Now, NASASpaceflight, SpaceNews, AP či Reuters. Poškození, požár nebo výbuch poté, co ramena stupeň drží, na zachycení nic nemění. NE, pokud 16. let ten den neodstartuje, pokud stupeň přistane do moře, bude ztracen dřív, než ho ramena drží, vyklouzne nebo spadne z ramen dřív, než v nich spočine, nebo se zachycení zruší či nezdaří."
      },
      "dossier": "data/dossiers/2026-12-21/us-starship-booster-catch-21.md",
      "signals": "data/dossiers/2026-12-21/us-starship-booster-catch-21.signals.md",
@@ -1062,9 +1125,35 @@
          "trace": "data/dossiers/2026-12-21/us-starship-booster-catch-21.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-18T21:15:43+01:00",
+       "providers": [
+        "openai",
+        "google"
+       ],
+       "facts_listed": 11,
+       "facts_confirmed": 1,
+       "added": [
+        "https://www.trtworld.com/article/1f8fe93cd8ca"
+       ],
+       "reforecast": false,
+       "before": 0.3255,
+       "note": "confirmed facts added to the dossier; none decisive (no cancellation, move out of the window or settled outcome), so under PLANNER 12.4 (check.rerun: decisive) the evening figure stands for the morning run"
       }
      },
-     "probability": 0.33
+     "probability": 0.33,
+     "wording_check": {
+      "at": "2026-12-18T21:16:02+01:00",
+      "flagged_by": [
+       "openai",
+       "google",
+       "xai"
+      ],
+      "changed": true,
+      "was": "After a liftoff on Sunday 20 December 2026 (CST) the Super Heavy booster returns to Starbase and is caught by the launch tower's arms, as shown by SpaceX or reported by Spaceflight Now, NASASpaceflight, SpaceNews, AP or Reuters. NO if there is no liftoff that day, if the booster is diverted to a splashdown, lost, or the catch is aborted or fails.",
+      "why": "Real scenarios: the arms grasp the booster only momentarily before it slips or falls, or the booster is held and then damaged or explodes on the arms; the old wording ('caught' vs 'lost') did not say how either is judged, nor that the liftoff must be Flight 16's. The criterion now defines a catch as the booster coming to rest held by the arms after engine shutdown, says later damage does not undo it, and names Flight 16. What is forecast is unchanged."
+     }
     }
    ]
   },
@@ -1273,9 +1362,36 @@
          "trace": "data/dossiers/2026-12-21/sk-orlen-reopen-21.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-18T21:15:43+01:00",
+       "providers": [
+        "openai",
+        "google"
+       ],
+       "facts_listed": 12,
+       "facts_confirmed": 3,
+       "added": [
+        "https://spravy.stvr.sk/2026/12/cerpacie-stanice-orlen-ostavaju-zatvorene-doplacaju-na-to-niektore-firmy-kyberneticke-nebezpecenstvo-pocas-sviatkov-stupa/",
+        "https://www.autoviny.sk/novinky/2819499/utok-zavreli-100-slovenskych-pump",
+        "https://polskieradio24.pl/polska/orlen-dzien-po-cyberataku-sprawdzilismy-jak-dzialaja-stacje-paliw"
+       ],
+       "reforecast": false,
+       "before": 0.6254,
+       "note": "confirmed facts added to the dossier; none decisive (no cancellation, move out of the window or settled outcome), so under PLANNER 12.4 (check.rerun: decisive) the evening figure stands for the morning run"
       }
      },
-     "probability": 0.73
+     "probability": 0.73,
+     "wording_check": {
+      "at": "2026-12-18T21:16:02+01:00",
+      "flagged_by": [
+       "openai",
+       "google",
+       "xai"
+      ],
+      "changed": false,
+      "why": "Google and xAI flag a real conflict: a station reopening on Friday 18 December or before 06:00 on Saturday 19 December satisfies the criterion ('at some time up to 23:59 Sunday') but falls before the event window (19 Dec 06:00 – 20 Dec 23:59). The window cannot open earlier (the edition reports events from 19 December on), and declaring such an early reopening YES or void would change what is being forecast, so the criterion is left as it is. On Friday evening (STVR 18:15Z, autoviny.sk 19:15 CET) all Slovak stations were still closed; if one reopens before 06:00 on Saturday, the morning run must reframe or drop the claim (EDITOR 4d). OpenAI's scenario (a regional outlet as the only source) is not judged real: the criterion's 'another major outlet' and Orlen's own statement cover a reopening of a 100-station network."
+     }
     }
    ]
   },

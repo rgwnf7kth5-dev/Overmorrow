@@ -88,3 +88,11 @@ Refused or unreachable:
 - https://en.wikipedia.org/wiki/Starship_flight_test_1, _9, _16 — HTTP 429 (exit 2)
 - https://www.spacex.com/launches/starship-flight-16 — title only (JS-rendered)
 - https://spacenews.com/spacex-outlines-plans-for-next-starship-flight/ — body behind registration
+
+## Added after the vendors' search (evening of 2026-12-18)
+
+Facts named by other vendors' models in their own search (11 listed) and confirmed by our own agent on the page it read. Facts already in this dossier, facts that could not be confirmed on a read page, undated pages, forecasts, prices and opinions were left out.
+
+- On the evening of Tuesday 15 December 2026 a small fire broke out at SpaceX's Massey's test site at Starbase; SpaceX said it was unrelated to the Starship vehicle or the test under way, was quickly extinguished, and caused no injuries (the vehicle on the stand, Ship 45 per Türkiye Today, remained on the stand; SpaceX did not say whether anything was damaged). — https://www.trtworld.com/article/1f8fe93cd8ca (published 2026-12-16T06:08:41Z, read 2026-12-18T20:13:47Z) "'This evening we had a small fire at the Massey's test site at Starbase that was unrelated to the Starship vehicle or the test being conducted,' SpaceX said on X. ... 'There were no injuries and no danger to the public,'"
+
+Not added because the page shows no publication date: https://www.livequote.org/author?bsky_handle=nasaspaceflight.com.

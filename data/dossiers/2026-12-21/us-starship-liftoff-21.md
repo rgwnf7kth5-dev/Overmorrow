@@ -110,3 +110,13 @@ Refused or unreachable:
 - https://api.weather.gov/gridpoints/BRO/78,38/forecast — read, but wrong grid cell (inland), not used
 
 Monday-morning resolution reading (tested 18 Dec): readable by read.mjs — Teslarati, driveteslacanada.ca, teslanorth.com, Ars Technica, Space.com articles, Next Spaceflight, Space Launch Schedule, Wikipedia list page (updated within hours of past flights), SpaceNews section listing (headlines). Not readable — Spaceflight Now (403), NASASpaceflight articles (403), spacex.com (JS), SpaceNews article bodies (paywall).
+
+## Added after the vendors' search (evening of 2026-12-18)
+
+Facts named by other vendors' models in their own search (11 listed) and confirmed by our own agent on the page it read. Facts already in this dossier, facts that could not be confirmed on a read page, undated pages, forecasts, prices and opinions were left out.
+
+- FAA ATCSCC operations plan advisory of 18 Dec 2026 lists SpaceX Starship Flight 16 from Starbase with a primary launch airspace period of 20 Dec 21:00-22:55 UTC (15:00-16:55 CST Sunday), backup 21 Dec same hours, and reentry primary 21 Dec 19:11-22:29 UTC. — https://www.fly.faa.gov/adv/adv_spt (published 2026-12-18T19:00:00Z, read 2026-12-18T20:13:28.935Z) "SPACEX STARSHIP FLIGHT-16, STARBASE, TX PRIMARY: 12/20/26 2100Z-2255Z BACKUP: 12/21/26 2100Z-2255Z"
+- Booster 23 was lifted by the Pad 2 chopsticks and lowered onto the Pad 2 launch mount at Starbase on the morning of Fri 18 Dec 2026 (base on the mount by about 04:52 CST), per NSF Starbase Live footage as logged by the Starship Desk tracker. — https://starshipdesk.com/ (published 2026-12-18T17:19:00+00:00, read 2026-12-18T20:13:29.391Z) "Booster 23 was lifted by the chopsticks at Starbase Pad 2 and lowered onto the Pad 2 launch mount on the morning of 18 Dec."
+- Gizmodo reported on Fri 18 Dec 2026 that SpaceX still plans to launch Flight 16 on Sunday 20 Dec in a 75-minute window opening 4:00 p.m. ET (15:00 CST), with backups 21-22 Dec and a stand-down to 4 Jan. — https://gizmodo.com/spacex-plans-to-retry-the-starship-double-catch-this-weekend-heres-how-to-watch-2000854162 (published 2026-12-18T17:05:45+00:00, read 2026-12-18T20:13:44.863Z) "Starship Flight 16 will aim to lift off during a 75-minute launch window that opens at 4:00 p.m. ET on December 20."
+
+Not added because the page shows no publication date: https://www.starbaseevents.com/flights/16.
