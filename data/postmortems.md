@@ -383,7 +383,7 @@ The cabinet approved joining the second round of the EU's SAFE defence loans on 
 
 ### 2026-12-18 run
 
-- Results · 15 claims resolved (13 yes/no, 2 numbers); no miss at 70% or more against the outcome. Closest: fr-censure-170-17 (64%, no): the best of four motions drew 169 votes, one short of the threshold.
+- Results · 15 claims resolved (12 yes/no, 3 numbers, all three inside their 80% ranges); one miss at 70% or more: cz-klempir-petition-14 (73%, no), resolved from the best available count (over 97,000 on 17 December); the petition slowed well below the pace the forecast assumed. Closest: fr-censure-170-17 (64%, no): the best of four motions drew 169 votes, one short of the threshold.
 - Claim design · eu-euco-ukraine-27-17 needed a time stamp from a Council press release, a Costa post or agency reports; the Council site refuses scripted reading, so the conclusions PDF's own creation time (23:23 CET) was used and the result is marked ambiguous. Name a source the runs can read for any time condition.
 - Pending · cz-us-poze-16 (93%): still no readable source on III. ÚS 1959/25; best-evidence result due by 20 December 05:00. eu-ecb-decos-appointed-17 (96%): only one outlet reports the appointment and the Council page cannot be read; find a second outlet or the Official Journal notice.
 - Coverage · edition 2026-12-18 (events of 17 December): Congress's override of the Epstein-files veto was missed by the edition; the Senate roll call had been reported as coming that week (House override on 16 December), so the US floor schedules should be in the evening sweep. Burnham's elected-senate plan and Nigeria's blackout were not foreseeable from the sources read. ČTK unreachable again.
