@@ -91,7 +91,7 @@ Vzájemně se vylučující tvrzení, která dohromady pokrývají všechny výs
 
 ### 3.1 Číselné predikce
 
-Když je výsledkem číslo zveřejněné oficiálním zdrojem (rychlý odhad inflace, HDP, nezaměstnanost, počet hlasů, účast), binární práh zahazuje informaci. Taková zpráva může místo něj nést **intervalové tvrzení** (`kind: "interval"`): střední hodnotu a 80% rozpětí, zadané jako 10., 50. a 90. percentil, s jednotkou a obvyklou velikostí překvapení u daného ukazatele (`scale`, se zdrojem). Každý prognostik dá tři percentily; zprůměrují se. Konsenzus analytiků, kde existuje, se zapíše jako měřítko. Nejvýš tři intervalová tvrzení na vydání; hodnotí se zvlášť (oddíl 7). Když se binární tvrzení týká téže veličiny (kdo vyhraje, zda bude rozdíl pod čtyři body), odvozuje se ze stejného rozdělení (oddíl 4.6) a odpolední aktualizace, která posune jedno, posune i druhé.
+Když je výsledkem číslo zveřejněné oficiálním zdrojem (rychlý odhad inflace, HDP, nezaměstnanost, počet hlasů, účast), binární práh zahazuje informaci. Taková zpráva může místo něj nést **intervalové tvrzení** (`kind: "interval"`): střední hodnotu a 80% rozpětí, zadané jako 10., 50. a 90. percentil, s jednotkou a obvyklou velikostí překvapení u daného ukazatele (`scale`, se zdrojem). Každý prognostik dá tři percentily; zprůměrují se. Konsenzus analytiků, kde existuje, se zapíše jako měřítko. Nejvýš tři intervalová tvrzení na vydání do vydání č. 59, od vydání č. 60 pět (oddíl 23); hodnotí se zvlášť (oddíl 7). Když se binární tvrzení týká téže veličiny (kdo vyhraje, zda bude rozdíl pod čtyři body), odvozuje se ze stejného rozdělení (oddíl 4.6) a odpolední aktualizace, která posune jedno, posune i druhé.
 
 ## 4. Odhad pravděpodobnosti
 
@@ -239,6 +239,7 @@ Každé vydání nese verzi metody, podle které vzniklo (`method_version`; u st
 | 4 | č. 6 | 25. října 2026 | Výběr podle zpravodajské hodnoty; hlavní kauzy dne pokryté predikcí jejich dalšího kroku; ekonomická rubrika nejméně se třemi zprávami; ilustrační fotografie v každém vydání. |
 | 5 | č. 13 | 1. listopadu 2026 | Poučení z prvních 132 vyhodnocených tvrzení (oddíl 13). |
 | 6 | č. 15 | 2. listopadu 2026 | Poctivé měření: zapsaný stav zdrojů, potvrzení mimo skóre předpovědí, klíče událostí a kauz, základní model u každého tvrzení, nezávislý audit výsledků, historie překvapení, společná simulace propojených soubojů (oddíl 14) |
+| 7 | č. 60 | 18. prosince 2026 | Vyhodnocení po 57 vydáních (oddíl 23): žádný nový odhad kvůli faktům od jiných výrobců, pokud nejsou rozhodující, konec odhadů xAI z vlastního hledání a Googlu z podkladu, až pět číselných předpovědí a počty vedené rozpětím, opakovaná otázka nejvýš dvakrát týdně, datovaná vyhodnocení hlídaná validátorem |
 
 ## 13. Co nás naučilo prvních 132 výsledků
 
@@ -316,6 +317,7 @@ Vyhodnocení je stanoveno předem, aby se nerozhodovalo podle dojmu z několika 
 - **Co se srovnává.** Kde potvrzená fakta od ostatních modelů vedla k novému odhadu našich prognostiků, je u tvrzení zaznamenáno číslo před a po (`forecast.external_check`). Obě se hodnotí na stejných tvrzeních. To je hlavní zkouška, protože srovnání jednoho měsíce s druhým v sobě nese i to, jak těžké byly otázky.
 - **Pravidlo.** Role zůstanou, pokud je číslo po novém odhadu aspoň o 0,01 lepší než číslo před ním a Brierovo skóre všech tvrzení v období není vyšší než 0,17. Pokud bylo nově odhadnuto méně než 40 tvrzení, zkouška se o týden prodlouží a nerozhoduje se.
 - **Co se uvádí navíc.** Brierovo skóre vedle toho, které odpovídá našim vlastním pravděpodobnostem, a ztráta podle kauz, protože několik tvrzení k jednomu běžícímu příběhu znamená jednu chybu udělanou několikrát (COP31 tři dny po sobě).
+- **Provedeno 18. prosince 2026**, o osm dní později, v rámci vyhodnocení z oddílu 23: nový odhad kvůli faktům od jiných výrobců pravidlem neprošel a končí, kromě rozhodujících faktů.
 - **Do té doby.** Metoda předpovídání se nemění, kromě oprav závad a pravidel z oddílů 19 (malé referenční třídy) a 20 (průběžné kauzy), která vydavatel nařídil 24. listopadu. Ta pravidla působí na podklad dřív, než se ptáme modelů jiných výrobců, takže obě výše srovnávaná čísla, před i po, vznikají už podle nich. Rozhodnutí po vyhodnocení je na vydavateli.
 
 ## 18. Posudek zvenčí, ověřený na našem záznamu (24. listopadu 2026)
@@ -369,3 +371,52 @@ Co udělat nešlo: omyl u COP31 z 20. listopadu byl znám až 22., den po uzáv�
 ## 22. Nejdřív Evropa (od vydání č. 46, rozhodnutí vydavatele ze 4. prosince 2026)
 
 Noviny se čtou v Česku a příliš mnoho zpráv bylo o drobnostech ze světa: volby v Gambii, běžná data z Kanady nebo Turecka a od začátku listopadu téměř v každém vydání incident obchodní lodi v Perském zálivu. Od vydání č. 46 má přednost Česko a EU, potom ostatní evropské země; zbytek světa jen u zpráv prvního řádu: zpráva vede nebo je mezi prvními třemi aspoň na dvou z titulních stran Reuters World, AP, BBC a FT, nebo jde o rozhodnutí, které Evropu přímo zasáhne. Vydání nese nejvýš čtyři světové zprávy a aspoň 65 % zpráv je českých nebo evropských; o institucích EU jich smí být až pět. Dvě témata se nepíšou vůbec: incidenty a útoky na obchodní lodě v Perském zálivu, Hormuzském průlivu a Rudém moři a noční vzdušné útoky na Ukrajinu (rozhodnutí z 25. listopadu 2026). Válka s Íránem, její diplomacie a rozhodnutí zprávou zůstávají. Počty i vyloučená témata hlídá validátor. Když je v Evropě slabý den, vydání je kratší, ne vycpané.
+
+## 23. Vyhodnocení po 57 vydáních (18. prosince 2026)
+
+Vydavatel 18. prosince 2026 požádal o celkové vyhodnocení předpovědí i novin. Při něm proběhlo, o osm dní později, i vyhodnocení šesti rolí stanovené v oddílu 17: 10. prosince ho žádný běh neměl v zadání. Úplné tabulky jsou v [`data/reviews/2026-12-18.md`](data/reviews/2026-12-18.md); všechna čísla jsou ranní čísla u vyhodnocených tvrzení ano/ne, vydání č. 1 až č. 59.
+
+**Jak dobré jsou předpovědi**
+
+- **Všechna tvrzení:** 852 výsledků k 331 běžícím kauzám, Brierovo skóre 0,153 (90% interval 0,142–0,164), 78 % odhadů na správné straně, chyba kalibrace 0,002.
+- **Otevřené otázky** (20–80 %), skóre, které rozhoduje (oddíl 15): 0,216 na 507 tvrzeních proti 0,250 u hodu mincí a 0,261 u základního modelu „nic se nemění“ z oddílu 14. Noviny přidávají informaci: asi o 17 % proti základnímu modelu.
+- **U těžkých otázek žádný viditelný pokrok.** Skóre otevřených otázek bylo 0,216 ve vydáních č. 1–21 a 0,208 ve vydáních č. 46–59 (102 tvrzení), rozdíl hluboko v mezích šumu. Lepší celková čísla z prosince (0,146 od vydání č. 46) pocházejí hlavně ze snazších otázek: výsledek je teď „ano“ ve třech případech ze čtyř (v říjnu ve dvou z pěti) a podíl nejistoty v otázkách klesl z 0,25 na 0,16–0,20. Schopnost našich čísel oddělit, co se stane, od toho, co ne (rozlišení), klesla na polovinu, z 0,11 na 0,06.
+- **Mírně příliš opatrné.** Odhady 60–70 % se od vydání č. 34 splnily v 75 % případů a odhady 80–90 % v 94 %. Kalibrace z oddílu 4.6, znovu zapnutá od vydání č. 39, část toho opravuje: na 237 tvrzeních od vydání č. 34 dosáhla 0,153 proti 0,162 u prostého průměru pěti prognostiků. Zůstává.
+- **Kde je ztráta.** Průběžné kauzy, na které se ptáme den co den (lodní doprava v Zálivu, volba premiéra Saska-Anhaltska, francouzský rozpočet: pětina ztráty od vydání č. 34), počty s hranicí hned vedle očekávaného čísla (návrhy na vyslovení nedůvěry se 169–172 hlasy proti hranici 170–175, policejní počty demonstrantů) a výchozí četnosti ze špatné třídy, které rozbory chyb uvádějí asi u dvou třetin sebejistých omylů. Události, které se ten den nekonaly, stály 6 % ztráty.
+
+**Vyhodnocení šesti rolí (oddíl 17)**
+
+- **Fakta do podkladu a nové odhady.** Na 89 tvrzeních, kde potvrzená fakta od modelů jiných výrobců vedla naše prognostiky k novému odhadu, mělo číslo před ním skóre 0,211 a číslo po něm 0,219 (rozdíl +0,008, 90% interval −0,009 až +0,027; bez jednoho tvrzení s nesouhlasným záznamem 0,210 a 0,212). Pravidlo žádalo zlepšení aspoň o 0,01. Brierovo skóre vydání č. 34–48 bylo 0,155, pod hranicí 0,17. **Nový odhad zkouškou neprošel.** Od vydání č. 60 se fakta dál ověřují a přidávají do podkladu, ale prognostici odhadují znovu jen kvůli rozhodujícímu faktu: událost je zrušena, přesunuta nebo už rozhodnuta, nebo fakt sám rozhoduje výsledek (PLANNER krok 12).
+- **Odhady z vlastního hledání** (stínově, 122 tvrzení): Google 0,206, OpenAI 0,215, xAI 0,244, naše zveřejněné číslo 0,209. Odhady xAI z vlastního hledání končí; xAI dál sestavuje program dne a čte kritéria. Končí i odhady Googlu z našeho podkladu (274 tvrzení, 0,163 proti našim 0,155), čímž se uzavírá zkouška podkladu z oddílu 16.
+- **Program dne.** 54 událostí potvrzeno za 24 večerů a 26 přidáno mezi kandidáty: zhruba jedna denně. Zůstává.
+- **Druhý názor na výsledky.** 5 nesouhlasů na 364 výsledků. Levná pojistka; zůstává.
+- **Kontrola faktů po vydání.** 116 upozornění, 49 potvrzených chyb ve vydaných zprávách a 48 oprav. Je to nejužitečnější ze šesti rolí a ukazuje, že kontrola faktů před vydáním (EDITOR krok 6c) přehlédne asi dvě chyby na vydání.
+- **Znění.** Podíl sporných výsledků klesl z 12–16 % před vydáním č. 34 na 6 % po něm. Ve stejné době se měnila i jiná pravidla, takže to role nemůže připsat celé sobě; zůstává.
+- **Protiargumenty pro červený tým.** Samostatně měřit nejdou; zůstávají, dokud vlastní hledání modelů jiných výrobců stejně běží.
+
+**Co dál ukazuje záznam**
+
+- **Pět prognostiků se pořád chová jako jeden**: jejich chyby spolu korelují na 0,96–0,99 a čtyři bez outsidera dosahují stejně jako pět (0,160 a 0,160 od vydání č. 34). Samotný kotvící prognostik měl na všech tvrzeních 0,154. Zveřejněné číslo je lepší než každý z nich díky kalibraci, ne díky počtu prognostiků.
+- **Odpolední aktualizace pomáhá**: u 51 revizí předpovědí kleslo skóre z 0,182 na 0,135 (od vydání č. 34 u 18 revizí z 0,224 na 0,194).
+- **Číselné předpovědi jsou poctivé**: 84 % ze 116 výsledků uvnitř 80% rozpětí (od vydání č. 34 88 %) a náš střed byl blíž než konsenzus analytiků (0,83 proti 0,93 obvyklého překvapení). Rozpětí mohou být mírně široká; viz pravidla příštího vyhodnocení.
+- **Trhy** odpovídaly jen 65 tvrzením; tam měl trh 0,126, my 0,131 a směs 0,125. Příliš málo na jakoukoli změnu.
+- **Tabule předpovědí** měla na 38 rozhodnutých otázkách 0,148 (časový průměr).
+- **Noviny jsou tenké.** Od vydání č. 46 mělo vydání v mediánu 10,5 zprávy proti cíli 12–18 a zhruba tři české zprávy proti cíli šesti; vydání č. 59 (sobota 19. prosince) mělo tři, žádnou českou. Český cenový strop nafty vyšel v šesti vydáních po sobě. Z významných událostí, které resolver pro dny předpovědí zapsal, noviny pokryly 28 % (české události 29 %), většinou proto, že většina z nich nebyla předem ohlášena.
+- **Redakce na přání**: dvě otázky za tři týdny.
+
+**Co se mění (verze metody 7, od vydání č. 60)**
+
+1. Žádný nový odhad kvůli faktům od jiných výrobců, pokud fakt není rozhodující (viz výše).
+2. Končí odhady xAI z vlastního hledání a odhady Googlu z podkladu (`config.shadow.external`).
+3. Až pět číselných předpovědí ve vydání (dříve tři). Zpráva, jejíž otázkou je počet (hlasy, úřední počet demonstrantů, podpisy, mandáty), vede rozpětím; hranice ano/ne na tentýž počet zůstává povolena, odvozená z něj. Počet nikdy není neudálost, takže to dává zprávy i slabým dnům.
+4. Opakovaná otázka (stejné první tvrzení jako dříve v tomtéž kalendářním týdnu) vychází nejvýš dvakrát týdně, pokud se na ní něco nezmění (`config.recurring`); validátor upozorní.
+5. Vyhodnocení mají datum v `config.reviews`, každé se souborem, který ho zaznamená; validátor upozorní, když datum uplynulo a záznam chybí, aby se vyhodnocení znovu nezapomnělo.
+
+**Příští vyhodnocení: 15. ledna 2027**, na vydáních od č. 60, podle pravidel stanovených už teď:
+
+- **Nové odhady.** Konec nových odhadů platí dál, pokud skóre otevřených otázek nových vydání není o víc než 0,01 horší než u vydání č. 34–59 (0,213 na 185 tvrzeních). Pokud je horší víc, nové odhady se vrátí.
+- **Číselná rozpětí.** Pokud přijde aspoň 40 výsledků a víc než 88 % padne do 80% rozpětí, nejmenší šířka klesne z 1,6 na 1,4násobek obvyklého překvapení; pokud méně než 72 %, stoupne na 1,8.
+- **Noviny.** Vydání ve všední den má mít aspoň 10 zpráv a 4 české; vyhodnocení uvede, kolik jich to splnilo a proč ne.
+- **Kalibrace** zůstává pod automatickou chronologickou zkouškou z oddílu 4.6.
+
+Návrhy, které mění samotné noviny, jsou na vydavateli: víkendové vydání pro sobotu i neděli, ukázat čtenáři otevřenou otázku každé zprávy přímo ve zprávě, méně prognostiků a budoucnost redakce na přání.

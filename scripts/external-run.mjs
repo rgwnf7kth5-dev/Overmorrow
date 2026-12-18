@@ -49,7 +49,9 @@ if (args.includes('--need-today')) {
 }
 
 const providers = (ext.providers || []).filter((p) => p.model);
-const researchers = noResearch || !RES.enabled ? [] : providers.filter((p) => p.research?.api);
+// research_claims: false keeps a provider for the agenda, wording, results and fact-check but not for own-search forecasts
+// (METHODOLOGY 23: xAI's own-search figures scored 0.244 against our 0.209 on the same 122 claims).
+const researchers = noResearch || !RES.enabled ? [] : providers.filter((p) => p.research?.api && p.research_claims !== false);
 const claims = (plan.stories || []).flatMap((s) => s.claims || []).filter((c) => c.kind !== 'interval' && c.text && c.criterion);
 const ok = (p) => typeof p === 'number' && p > 0 && p < 1;
 

@@ -1,6 +1,6 @@
 // Checks every edition and resolution file against the rules in METHODOLOGY.md.
 // Exits with code 1 on any error. Run: node scripts/validate.mjs
-import { auditRows, auditSample, loadAudits, resultsFor, loadEditions, loadResolution, loadCorrections, loadConfig, claimsOf, loadUpdate, mergeUpdate, loadWatchlist, geoMeanOdds, combine, isInterval, loadSlip, loadCalibration, loadPublisher, oddsToProbs, methodVersion, zonedTime, isZone, derivedProb, logit, loadCoverage, normCdf, overdueClaims, loadRequests } from './lib.mjs';
+import { auditRows, auditSample, loadAudits, resultsFor, loadEditions, loadResolution, loadCorrections, loadConfig, claimsOf, loadUpdate, mergeUpdate, loadWatchlist, geoMeanOdds, combine, isInterval, loadSlip, loadCalibration, loadPublisher, oddsToProbs, methodVersion, zonedTime, isZone, derivedProb, logit, loadCoverage, normCdf, overdueClaims, loadRequests, ROOT } from './lib.mjs';
 import { dueRequests } from './requests-core.mjs';
 import fsv from 'node:fs';
 import pathv from 'node:path';
@@ -834,6 +834,33 @@ for (const o of overdueClaims(loadEditions(), V5.due_hours ?? 72)) (STRICT_DUE ?
 // to a reader can never stop an edition. The readers' desk uses the strict check: node scripts/requests.mjs check.
 for (const r of loadRequests({ faults: true })) for (const f of r.faults || []) warn(`requests/${r.file}`, f);
 for (const r of dueRequests(loadRequests())) if (Date.now() > Date.parse(r.claim.resolves_by)) warn(`requests/${r.file}`, 'past its deadline without a result (REQUESTS step 4)');
+
+// Recurring questions (METHODOLOGY 23, from method version 7): the same running story asked in more than
+// recurring.max_per_week editions of one calendar week (by events date) is filler, not news. The question is read from
+// the first claim's id, which the desk keeps from day to day for the same question. A warning only.
+{ const max = cfg.recurring?.max_per_week;
+  if (max) {
+    const isoWeek = (d) => { const t = new Date(`${d}T12:00:00Z`); const day = (t.getUTCDay() + 6) % 7; t.setUTCDate(t.getUTCDate() - day + 3); const y = t.getUTCFullYear(); const first = new Date(Date.UTC(y, 0, 4)); return `${y}-${Math.round(((t - first) / 86400e3 - 3 + ((first.getUTCDay() + 6) % 7)) / 7) + 1}`; };
+    const seen = new Map();
+    for (const ed of editions) {
+      if (methodVersion(ed, cfg) < 7) continue;
+      for (const st of ed.stories || []) {
+        // The question is the story's first claim, by its id without the day suffix (cz-fuel-diesel-15 -> cz-fuel-diesel).
+        const q = String(st.claims?.[0]?.id || '').replace(/-\d{1,2}$/, '');
+        if (!q) continue;
+        const k = `${isoWeek(ed.events_date)}:${q}`;
+        const list = [...(seen.get(k) || []), ed.id];
+        seen.set(k, list);
+        if (list.length > max) warn(`editions/${ed.id}.json story ${st.id}`, `question ${q} already ran in ${list.length - 1} editions this week (${list.slice(0, -1).join(', ')}); at most ${max} unless the rationale says why (METHODOLOGY 23)`);
+      }
+    }
+  } }
+
+// Dated reviews (METHODOLOGY 23): a review in config.reviews whose date has passed must have its record file.
+for (const r of cfg.reviews || []) {
+  if (!r.due || !r.record || Date.now() < Date.parse(`${r.due}T23:59:59+01:00`)) continue;
+  if (!fsv.existsSync(pathv.join(ROOT, r.record))) warn('pipeline/config.json', `review ${r.id} (${r.what}) was due on ${r.due} and ${r.record} does not exist`);
+}
 
 for (const x of warnings) console.warn(`warning  ${x}`);
 for (const x of errors) console.error(`error    ${x}`);

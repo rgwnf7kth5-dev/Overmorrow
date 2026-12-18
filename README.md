@@ -24,6 +24,7 @@ A newspaper written two days ahead, in English (default) and Czech (/cs/), with 
 | `data/dossiers/YYYY-MM-DD/` | Research dossiers behind each claim of that edition. |
 | `data/postmortems.md` | Reviews of confident misses and of badly designed claims. |
 | `data/publisher/YYYY-MM-DD.json` | The publisher's own probabilities on that edition's claims, scored separately (METHODOLOGY 11). |
+| `data/reviews/YYYY-MM-DD.md` | Dated evaluations of the method and the paper (`config.reviews`), with their full tables. |
 | `data/audits/YYYY-MM-DD.json` | Independent re-resolution of a fixed sample of results (RESOLVER 3a). Append-only. |
 | `data/requests/<id>.json` | Readers' questions and the paper's answers (METHODOLOGY 21), one file per question; scored apart from the paper. |
 | `netlify/functions/` | The site's functions for readers' questions: `/api/ask` (takes a topic), `/api/ask/status`, `/api/ask/queue` (read by the readers' desk), `/api/ask/quick` (the quick forecast, in the background). |
@@ -79,6 +80,10 @@ After an outside review the rules changed; see METHODOLOGY section 12. In short:
 ## Method version 4 (from edition No. 6, adopted 25 October 2026)
 
 Stories are chosen by news value; the biggest running stories of the day (`meta.running`, from the reference front pages in `config.v4.running_lists`) are covered with a claim on their next development; every story has a `topic` and at least three are `economy`; every edition carries 3–6 illustrative Commons photographs added with `node scripts/photos.mjs` (credits in `data/images/<edition>.json`).
+
+## Method version 7 (from edition No. 60, adopted 18 December 2026)
+
+After the evaluation of 57 editions (METHODOLOGY section 23, tables in `data/reviews/2026-12-18.md`): the evening check no longer reruns the five forecasters on other vendors' facts unless a fact is decisive (`config.shadow.external.check.rerun`); xAI's own-search forecasts (`research_claims: false`) and Google's dossier forecasts (`dossier: false`) have ended; up to five interval claims per edition, and a story whose question is a count leads with the range; a recurring question runs at most twice a calendar week (`config.recurring`, a validator warning); reviews are dated in `config.reviews` and the validator warns when one is overdue without its record in `data/reviews/`. The next review is on 15 January 2027.
 
 ## Search: the Spider
 

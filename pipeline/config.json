@@ -41,7 +41,7 @@
     0.3,
     0.7
   ],
-  "interval_claims_max": 3,
+  "interval_claims_max": 5,
   "new_rules_from": 4,
   "method_versions": [
     {
@@ -79,6 +79,12 @@
       "from": 15,
       "date": "2026-11-02",
       "label": "Honest measurement: a recorded state of the sources behind each edition, revisions that only confirm reported news kept out of the forecast score, event and case keys, a pre-stated baseline on every claim, an independent audit of a fixed sample of results, a history of surprises for number forecasts, and a joint simulation of linked races"
+    },
+    {
+      "version": 7,
+      "from": 60,
+      "date": "2026-12-18",
+      "label": "Evaluation after 57 editions: no forecaster rerun on other vendors' facts unless a fact is decisive, Google's dossier trial and xAI's own-search forecasts ended, up to five number forecasts with counts led by a range, a recurring question at most twice a week, dated reviews checked by the validator"
     }
   ],
   "v3": {
@@ -274,7 +280,8 @@
                 "type": "google_search"
               }
             ]
-          }
+          },
+          "dossier": false
         },
         {
           "id": "xai",
@@ -293,7 +300,8 @@
               }
             ]
           },
-          "dossier": false
+          "dossier": false,
+          "research_claims": false
         }
       ],
       "research": {
@@ -312,7 +320,9 @@
         "adopted": "2026-11-23",
         "gap": 0.15,
         "claims_max": 3,
-        "claims_max_evening": 6
+        "claims_max_evening": 6,
+        "rerun": "decisive",
+        "rerun_note": "From 18 December 2026 (METHODOLOGY 23): confirmed vendor facts go into the dossier; the five forecasters rerun only for a decisive fact (the event cancelled, moved or already settled, or a fact that by itself settles the outcome). The pre-registered test of section 17 found no gain from material-fact reruns (89 claims: before 0.211, after 0.219)."
       },
       "wording": {
         "enabled": true,
@@ -391,5 +401,23 @@
         "pattern": "(drone|missile|dron|raket).{0,60}(overnight|nightly|night|noc|v noci)|(overnight|nightly|v noci).{0,60}(drone|missile|dron|raket)"
       }
     ]
-  }
+  },
+  "recurring": {
+    "_note": "METHODOLOGY 23: a story that asks the same question as a story in an earlier edition of the same week (the daily fuel price cap, a weekly index) runs at most max_per_week times in a calendar week, unless the figure is expected to cross a level that matters to readers or the rules behind it change.",
+    "max_per_week": 2
+  },
+  "reviews": [
+    {
+      "id": "2026-12-18",
+      "due": "2026-12-18",
+      "what": "Evaluation after 57 editions and the overdue review of the six roles (METHODOLOGY 17, 23)",
+      "record": "data/reviews/2026-12-18.md"
+    },
+    {
+      "id": "2027-01-15",
+      "due": "2027-01-15",
+      "what": "Review of method version 7 by the rules fixed in METHODOLOGY 23",
+      "record": "data/reviews/2027-01-15.md"
+    }
+  ]
 }

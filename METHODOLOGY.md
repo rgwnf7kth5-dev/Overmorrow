@@ -91,7 +91,7 @@ Where several claims are mutually exclusive and together cover every outcome (fo
 
 ### 3.1 Number forecasts
 
-Where the outcome is a number published by an official source (an inflation flash estimate, GDP, unemployment, a vote count, turnout), a yes/no threshold throws information away. Such a report may instead carry an **interval claim** (`kind: "interval"`): a central figure and an 80% range, given as the 10th, 50th and 90th percentiles, with the unit and the usual size of a surprise for that indicator (`scale`, with its source). Each forecaster gives the three percentiles; they are averaged. The analysts' consensus, where one exists, is recorded as a benchmark. At most three interval claims per edition; they are scored separately (section 7). When a binary claim is about the same quantity (who wins, whether the margin is under four points), it is derived from the same distribution (section 4.6), and an afternoon update that moves one moves the other.
+Where the outcome is a number published by an official source (an inflation flash estimate, GDP, unemployment, a vote count, turnout), a yes/no threshold throws information away. Such a report may instead carry an **interval claim** (`kind: "interval"`): a central figure and an 80% range, given as the 10th, 50th and 90th percentiles, with the unit and the usual size of a surprise for that indicator (`scale`, with its source). Each forecaster gives the three percentiles; they are averaged. The analysts' consensus, where one exists, is recorded as a benchmark. At most three interval claims per edition until edition No. 59, five from No. 60 (section 23); they are scored separately (section 7). When a binary claim is about the same quantity (who wins, whether the margin is under four points), it is derived from the same distribution (section 4.6), and an afternoon update that moves one moves the other.
 
 ## 4. Estimating the probability
 
@@ -238,6 +238,7 @@ Each edition records the version of the method it was made under (`method_versio
 | 4 | No. 6 | 25 October 2026 | Stories chosen by news value; the biggest running stories of the day covered with a forecast of their next step; an economy desk of at least three reports; illustrative photographs in every edition. |
 | 5 | No. 13 | 1 November 2026 | Lessons from the first 132 resolved claims (section 13). |
 | 6 | No. 15 | 2 November 2026 | Honest measurement: recorded state of sources, confirmations kept out of the forecast score, event and case keys, a baseline on every claim, an independent audit of results, a history of surprises, joint simulation of linked races (section 14) |
+| 7 | No. 60 | 18 December 2026 | Evaluation after 57 editions (section 23): no rerun on other vendors' facts unless decisive, xAI's own-search and Google's dossier forecasts ended, up to five number forecasts with counts led by a range, a recurring question at most twice a week, dated reviews checked by the validator |
 
 ## 13. What the first 132 results taught us
 
@@ -315,6 +316,7 @@ The review is fixed in advance so that it is not decided on the impression of a 
 - **What is compared.** Where confirmed facts from the other models made our forecasters rerun, each claim records the figure before and after (`forecast.external_check`). The two are scored on the same claims. This is the main test, because a comparison of one month with another mixes in how hard the questions were.
 - **The rule.** The roles stay if the figure after the rerun beats the figure before it by at least 0.01 and the Brier score of all claims in the period is no higher than 0.17. If fewer than 40 claims were rerun, the test is extended by a week and nothing is decided.
 - **Also reported.** The Brier score next to the one our own probabilities imply, and the loss by case, since several claims on one running story count as one error made several times (COP31 on three days in a row).
+- **Carried out on 18 December 2026**, eight days late, as part of the evaluation of section 23: the rerun on vendors' facts failed the rule and ends, except for decisive facts.
 - **Until then.** The forecasting method is not changed, apart from repairs of faults and the rules of sections 19 (small reference classes) and 20 (running stories), which the publisher ordered on 24 November. Those rules work on the dossier before any model of another vendor is asked, so the figures before and after compared above are both made under them. The decision after the review is the publisher's.
 
 ## 18. An outside review, tested on our record (24 November 2026)
@@ -368,3 +370,52 @@ A reader can name a subject on the [Readers' desk](/ask/) page and get the paper
 ## 22. Europe first (from edition No. 46, publisher's decision of 4 December 2026)
 
 The paper is read in the Czech Republic, and too many of its stories were minor world items: an election in Gambia, routine data from Canada or Turkey, and an incident with a merchant ship in the Gulf in almost every edition since early November. From edition No. 46 the Czech Republic and the EU come first, other European countries next, and the rest of the world runs only for first-rank news: a story that leads or sits in the top three of at least two of Reuters World, AP, BBC and the FT, or a decision that directly affects Europe. An edition carries at most four world stories, and at least 65% of its stories are Czech or European; up to five may concern EU institutions. Two subjects are not written at all: incidents with or attacks on merchant ships in the Gulf, the Strait of Hormuz or the Red Sea, and the nightly air attacks on Ukraine (decision of 25 November 2026). The war with Iran, its diplomacy and decisions remain news. The validator enforces the counts and the excluded subjects. When a day is thin in Europe the edition is shorter rather than padded.
+
+## 23. Evaluation after 57 editions (18 December 2026)
+
+On 18 December 2026 the publisher asked for a full evaluation of the forecasts and of the paper. It also carried out, eight days late, the review of the six roles fixed in section 17: no run had been given the task on 10 December. The full tables are in [`data/reviews/2026-12-18.md`](data/reviews/2026-12-18.md); all figures are morning figures on resolved yes/no claims, editions No. 1 to No. 59.
+
+**How good the forecasts are**
+
+- **All claims:** 852 results on 331 running stories, Brier score 0.153 (90% interval 0.142–0.164), 78% of calls on the right side, calibration error 0.002.
+- **Open questions** (20–80%), the score that counts (section 15): 0.216 on 507 claims, against 0.250 for a coin and 0.261 for the status-quo baseline of section 14. The paper adds information: about 17% over the baseline.
+- **No visible progress on hard questions.** The open-question score was 0.216 in editions No. 1–21 and 0.208 in No. 46–59 (102 claims), a difference well inside the noise. The better overall figures of December (0.146 since No. 46) come mostly from easier questions: outcomes are now yes three times in four (two in five in October), and the share of uncertainty in the questions fell from 0.25 to 0.16–0.20. How well our figures separate what happens from what does not (resolution) halved, from 0.11 to 0.06.
+- **Slightly too timid.** Calls stated at 60–70% came true 75% of the time since No. 34, and calls at 80–90% 94%. The calibration of section 4.6, live again since No. 39, corrects part of this: on 237 claims since No. 34 it scored 0.153 against 0.162 for the plain mean of the five forecasters. It stays.
+- **Where the loss is.** Running stories asked day after day (Gulf shipping, the Saxony-Anhalt election of a Minister-President, the French budget: a fifth of the loss since No. 34), counts with the threshold next to the expected figure (censure motions at 169–172 against 170–175, crowd counts by the police), and base rates from the wrong class, which post-mortems name in about two thirds of confident misses. Events that did not take place on the day cost 6% of the loss.
+
+**The review of the six roles (section 17)**
+
+- **Facts for the dossier and reruns.** On the 89 claims where confirmed facts from other vendors' models made our forecasters rerun, the figure before scored 0.211 and the figure after 0.219 (difference +0.008, 90% interval −0.009 to +0.027; without the one claim whose record is inconsistent, 0.210 and 0.212). The rule asked for a gain of at least 0.01. The Brier score of editions No. 34–48 was 0.155, under the limit of 0.17. **The rerun fails the test.** From edition No. 60 the facts are still confirmed and added to the dossier, but the forecasters rerun only for a decisive fact: the event cancelled, moved or already settled, or a fact that settles the outcome by itself (PLANNER step 12).
+- **Own-search forecasts** (shadow, 122 claims): Google 0.206, OpenAI 0.215, xAI 0.244, our published figure 0.209. xAI's own-search forecasts end; xAI keeps the agenda and the reading of criteria. Google's forecasts from our dossier (274 claims, 0.163 against our 0.155) end too, which closes the dossier trial of section 16.
+- **The agenda.** 54 events confirmed in 24 evenings and 26 added to the candidates: about one a day. It stays.
+- **A second opinion on results.** 5 disagreements in 364 results. Cheap insurance; it stays.
+- **Fact-check after publication.** 116 flags, 49 confirmed errors in published stories and 48 corrections. It is the most useful of the six, and it shows that the fact-check before publication (EDITOR step 6c) misses about two errors per edition.
+- **The wording.** Ambiguous results fell from 12–16% of results before No. 34 to 6% after. Other rules changed at the same time, so the role cannot take all the credit; it stays.
+- **Counter-arguments for the red team.** Not measurable on its own; it stays while the vendors' own search runs anyway.
+
+**What else the record shows**
+
+- **Five forecasters still behave as one**: their errors correlate at 0.96–0.99, and the four without the outsider score as the five (0.160 and 0.160 since No. 34). The anchor forecaster alone scored 0.154 on all claims. The calibration, not the number of forecasters, makes the published figure better than each of them.
+- **The afternoon update helps**: on 51 forecast revisions the figure fell from 0.182 to 0.135 (since No. 34, on 18 revisions, from 0.224 to 0.194).
+- **Number forecasts are honest**: 84% of 116 results inside the 80% range (88% since No. 34), and our central figure was closer than the analysts' consensus (0.83 against 0.93 usual surprises). Ranges may be slightly wide; see the review rules below.
+- **Markets** matched only 65 claims; there the market scored 0.126, we 0.131 and the blend 0.125. Too few to change anything.
+- **The forecast board** scored 0.148 (time-averaged) on 38 resolved questions.
+- **The paper is thin.** Since No. 46 an edition has had a median of 10.5 stories against the target of 12–18, and about three Czech stories against the aim of six; No. 59 (Saturday 19 December) had three, none Czech. The Czech fuel price cap ran in six editions in a row. Of the significant events the resolver listed for the forecast days, the paper covered 28% (Czech events 29%), mostly because most of them were not announced in advance.
+- **Readers' desk**: two questions in three weeks.
+
+**What changes (method version 7, from edition No. 60)**
+
+1. No rerun on other vendors' facts unless a fact is decisive (above).
+2. xAI's own-search forecasts and Google's dossier forecasts end (`config.shadow.external`).
+3. Up to five number forecasts an edition (three before). A story whose question is a count (votes, an official crowd figure, signatures, seats) leads with the range; a yes/no threshold on the same count stays allowed, derived from it. A count is never a non-event, so this also gives thin days reportable stories.
+4. A recurring question (the same first claim as earlier in the same calendar week) runs at most twice a week unless something about it changes (`config.recurring`); the validator warns.
+5. Reviews are dated in `config.reviews`, each with the file that records it; the validator warns when the date has passed and the record is missing, so a review is not forgotten again.
+
+**The next review: 15 January 2027**, on editions No. 60 onwards, by rules fixed now:
+
+- **Reruns.** The end of reruns stays if the open-question score of the new editions is no more than 0.01 worse than that of No. 34–59 (0.213 on 185 claims). If it is worse by more, the rerun returns.
+- **Number ranges.** If at least 40 results have come in and more than 88% fall inside the 80% range, the minimum width falls from 1.6 to 1.4 times the usual surprise; if fewer than 72%, it rises to 1.8.
+- **The paper.** A weekday edition should carry at least 10 stories and 4 Czech ones; the review reports how many did and why not.
+- **Calibration** stays under the automatic chronological test of section 4.6.
+
+Proposals that change the paper itself are left to the publisher: a weekend edition covering Saturday and Sunday, showing the open question of each story to readers in the report itself, fewer forecasters, and the future of the readers' desk.
