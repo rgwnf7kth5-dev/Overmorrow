@@ -1,0 +1,71 @@
+{
+  "edition": "2026-12-18",
+  "checked_at": "2026-12-18T05:20:00+01:00",
+  "procedure": "coverage-1",
+  "lists_read": [
+    "wikipedia (Portal:Current events/2026 December 17, read 18 Dec 04:13 UTC)",
+    "aljazeera + dw (front pages, items of 17 Dec, read 18 Dec 04:13 UTC), together one list as the substitute for list (b)",
+    "ct24 (ČT24 front page and its 'Právě se děje' items, read 18 Dec 04:13 UTC)"
+  ],
+  "unreachable": [
+    "Reuters World and AP were not read (they refuse scripted reading, as in earlier runs); list (b) is replaced by Al Jazeera and DW, counted as one list; a deviation from coverage-1, recorded here.",
+    "ČTK (ceskenoviny.cz) was unreachable (connection reset, four tries on the front page, /zpravy/ and /zpravy/domaci/), so list (c) is ČT24 alone; under step 2 a Czech event then needs ČT24 plus Wikipedia or (b), and no Czech event of the day qualified on that basis. The ČT24 daily summary of 17 Dec was not found on the front page. Only front pages were read (8-minute limit, no web search used); the count is probably too low.",
+    "The Wikipedia page was read in full as returned but carries no entry for the ECB, BoE, CNB decisions or the Zelensky visit; those were not in two lists as read (see not_qualified)."
+  ],
+  "events": [
+    {
+      "title": "US Senate and House vote to override Trump's veto of the Epstein Files Transparency Act II; the Justice Department must publish further Epstein files",
+      "scope": "world",
+      "lists": ["wikipedia", "b-substitute", "ct24"],
+      "source": "https://ct24.ceskatelevize.cz/",
+      "status": "missed",
+      "note": "Not in the planning file (stories, dropped) or the edition. Override votes in both chambers were not checked for a prior schedule: not verified whether announced in advance; the place to look is the House and Senate floor schedules (Majority Leader weekly schedule). The planning file's dropped list carries only the NDAA/FISA House floor item. No sweep gap established."
+    },
+    {
+      "title": "US Senate Banking Committee hearing: Commerce Secretary Lutnick grilled over the Nvidia chip-smuggling scandal (Megaspeed)",
+      "scope": "world",
+      "lists": ["b-substitute", "ct24"],
+      "source": "https://www.aljazeera.com/",
+      "status": "covered",
+      "story": "us-lutnick-senate-banking",
+      "note": "Planned story."
+    },
+    {
+      "title": "UK Prime Minister Andy Burnham announces a proposal to replace the House of Lords with an elected senate",
+      "scope": "europe",
+      "lists": ["wikipedia", "b-substitute", "ct24"],
+      "source": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
+      "status": "missed",
+      "note": "Not in the planning file or the edition. Whether it was pre-briefed or scheduled was not checked (DW lists it as breaking news of 17 Dec); not verified as announced in advance, so no sweep gap established."
+    },
+    {
+      "title": "Nigeria: nationwide blackout after the national grid fails (twice in 24 hours)",
+      "scope": "world",
+      "lists": ["wikipedia", "b-substitute"],
+      "source": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
+      "status": "missed",
+      "note": "Not in the planning file. An unscheduled failure, not announced in advance; no sweep gap."
+    },
+    {
+      "title": "Iran attacks at least eight tankers in 24 hours, the most in a day since the Iran war began",
+      "scope": "world",
+      "lists": ["wikipedia", "b-substitute"],
+      "source": "https://www.aljazeera.com/",
+      "status": "dropped",
+      "note": "Iran-war attacks in the Gulf are an excluded subject in the planning file; the war item in the dropped list reads 'nothing dated for Thursday' (decision tied to the Trump-Eisenkot meeting next week). Unscheduled, no sweep gap."
+    }
+  ],
+  "not_qualified": [
+    "ECB, Bank of England and Czech National Bank decisions of 17 Dec (covered: ecb-december-decision, uk-boe-december-decision, cz-cnb-december-decision): they happened on the day, but the central-bank decisions were not on the front pages or the Wikipedia entry as read, so in two lists as read they do not qualify; recorded here so that they are not counted as missed.",
+    "Zelensky in Brussels with Costa and von der Leyen (DW 'EU leaders embrace Zelenskyy'; Wikipedia and ČT24 front pages not showing it): b-substitute only as read. Covered as a secondary claim of eu-sanctions-22-adoption; the planning file's dropped list records it as merged.",
+    "Orlen closes petrol stations in Slovakia after a cyberattack (ČT24 only as read; not Czech by location): no story, unscheduled.",
+    "Philippine Senate convicts Vice President Sara Duterte, 15-4-1 (Wikipedia only as read, AFP/Rappler; Al Jazeera listed the pending verdict in the 17 Dec coverage file but it was not on the front page read now): probably qualifies if Al Jazeera or DW carried it; a scheduled impeachment verdict, so a probable miss to check: https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
+    "Czech, ČT24 only (ČTK unreachable): Chamber interrupts the opening debate on narrowing the powers of appeal courts (planning dropped list: Chamber Thursday sitting); PM Babiš says Mlsna ranked first among candidates for ÚOHS president; 15th anniversary of Václav Havel's death; Median poll (ANO ahead, down on October); Babiš's KOBRA 26 press conference (in the planning dropped list).",
+    "Wikipedia only: Poundland rescued by Blackburn businessman Mohmed Salim Ismail Patel; Asiana merges into Korean Air; Gibraltar's Gemma Arias-Vasquez becomes chief minister; 15 more bodies found in the Asansol mine (not an event of the day: Sunday explosion); Peru landslide (13 dead); Gaza flooding (18 dead); Djibouti tanker Lilac, seven missing; Mali rescues 18 Chinese workers; Iraqi counter-terrorism seizure of 181 drones; Woolwich sentences for two Iranians spying on Iran International; Yemen Taiz protests; Colombia drone attack.",
+    "Al Jazeera only: Egypt and Board of Peace police-training agreement; Canadian spy chief links Iran to Toronto shootings; Tunisians rally against Saied; Maduro seeks dismissal of US charges; Cuba defences; Romania foils Russian-linked sabotage; Houthi trenches at Bab al-Mandeb; Kataib Hezbollah fighters leave Iraq stronghold (Wikipedia has the related drone seizure, but a different event).",
+    "DW only: $200 million of Nvidia chips found in stolen trucks in California (related to the Lutnick story, covered); cyberattacks hit Australia's largest supermarket; Texas petrochemical plant fire; ECB shows new euro banknote designs.",
+    "Not an event of 16/17 Dec: Israeli fire on UN peacekeepers in Syria (16 Dec, in the previous coverage file; the Security Council envoys' demand on 17 Dec is Al Jazeera only).",
+    "Planned stories not seen in two lists as read (not a coverage question): eu-ariane6-metop-sgb1, de-bgh-ai-training-dataset, de-scheuer-verdict, eu-korea-digital-trade-consent, cz-seznam-babis-judgment, cz-echr-bevan-adoption, de-ifo-december, cz-fuel-caps, us-micron-q1-results (front pages did not carry them; markets and scheduled rulings).",
+    "Excluded as sport or markets: Imane Khelif pro debut, MLS Final, Netflix FIFA rights, Olympic programme items."
+  ]
+}

@@ -380,3 +380,11 @@ The cabinet approved joining the second round of the EU's SAFE defence loans on 
 - Audit · one result is in the sample (cz-d35-concession-signed-15); not audited in this run because the limit on web calls had been passed.
 - Web calls · the run made about 194 web calls against its limit of 100, most of them before 05:10 in eight parallel agents without a shared count. Give each agent a share of the limit in its prompt and count page reads, not only searches.
 - Chamber claim · the evening's main claim of cz-chamber-friday-third-readings had no blind estimates, which the validator requires; the evening should run the blind step again when it reframes a claim.
+
+### 2026-12-18 run
+
+- Results · 15 claims resolved (13 yes/no, 2 numbers); no miss at 70% or more against the outcome. Closest: fr-censure-170-17 (64%, no): the best of four motions drew 169 votes, one short of the threshold.
+- Claim design · eu-euco-ukraine-27-17 needed a time stamp from a Council press release, a Costa post or agency reports; the Council site refuses scripted reading, so the conclusions PDF's own creation time (23:23 CET) was used and the result is marked ambiguous. Name a source the runs can read for any time condition.
+- Pending · cz-us-poze-16 (93%): still no readable source on III. ÚS 1959/25; best-evidence result due by 20 December 05:00. eu-ecb-decos-appointed-17 (96%): only one outlet reports the appointment and the Council page cannot be read; find a second outlet or the Official Journal notice.
+- Coverage · edition 2026-12-18 (events of 17 December): Congress's override of the Epstein-files veto was missed by the edition; the Senate roll call had been reported as coming that week (House override on 16 December), so the US floor schedules should be in the evening sweep. Burnham's elected-senate plan and Nigeria's blackout were not foreseeable from the sources read. ČTK unreachable again.
+- Audit · both sample results (cz-d35-concession-signed-15, ie-aer-lingus-ballot-16) audited; the auditor agrees with the record.
