@@ -1,0 +1,32 @@
+{
+ "claim": "By 23:59 on Sunday 20 December 2026 Orlen reopens at least some of its filling stations in Slovakia, closed since the cyberattack of 17 December.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-18T19:15:01Z",
+   "ambiguous": true,
+   "scenario": "If a widely read Slovak regional newspaper is the only outlet to report a qualifying reopening, one reader might count it as a major Slovak outlet based on its readership, while another might interpret 'major' to require national reach.",
+   "yes_requires": "At least one Orlen filling station in Slovakia that closed after the 17 December 2026 cyberattack must resume selling fuel to customers between 06:00 CET on 19 December and 23:59 CET on 20 December 2026. The reopening must occur within that window, but it may be reported later.",
+   "decided_by": "A statement from Orlen or its Slovak unit, or a report from TASR, SITA, ČTK, or another major Slovak, Czech, or Polish outlet."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-18T19:15:13Z",
+   "ambiguous": true,
+   "scenario": "Orlen reopens its stations on 18 December or before 06:00 CET on 19 December 2026. The criterion states that 'The time of the reopening decides' and requires reopening 'at some time up to 23:59 CET on Sunday 20 December' (pointing to YES), whereas the event window rule states the claim is NO if the event does not happen after 2026-12-19T06:00:00+01:00 (pointing to NO).",
+   "yes_requires": "At least one Orlen filling station in Slovakia that closed following the 17 December 2026 cyberattack resumes selling fuel to customers by 23:59 CET on 20 December 2026, as confirmed by Orlen or a major Slovak, Czech, or Polish news outlet.",
+   "decided_by": "Official statements from Orlen (its Slovak unit or the group) or reports from TASR, SITA, ČTK, or another major Slovak, Czech, or Polish media outlet."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-18T19:15:55Z",
+   "ambiguous": true,
+   "scenario": "A station resumes selling fuel on Friday 18 December or before 06:00 CET on Saturday 19 December, and Orlen or a named outlet reports that. One reader applies the criterion’s “at some time up to 23:59 Sunday” and resolves YES; another applies the event-window rule that the reopening must fall inside 19 Dec 06:00–20 Dec 23:59 and resolves NO.",
+   "yes_requires": "At least one Orlen filling station in Slovakia that had been closed after the 17 December 2026 cyberattack resumes selling fuel to customers at or before 23:59 CET on Sunday 20 December 2026, as stated by Orlen (its Slovak unit or the group) or reported by TASR, SITA, ČTK, or another major Slovak, Czech, or Polish outlet. The clock time of that resumption controls, not the time of the statement or",
+   "decided_by": "A statement by Orlen (Slovak unit or group), or a report by TASR, SITA, ČTK, or another major Slovak, Czech, or Polish outlet, showing that fuel sales to customers had already resumed by the deadline."
+  }
+ ]
+}

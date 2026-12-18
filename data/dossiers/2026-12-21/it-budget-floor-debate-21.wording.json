@@ -1,0 +1,32 @@
+{
+ "claim": "The Italian Chamber of Deputies begins the general debate on the 2027 budget bill (A.C. 3174-bis) on the floor on Sunday 20 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-18T19:14:28Z",
+   "ambiguous": true,
+   "scenario": "If the debate opens at 23:59:30 CET, one reader could treat '23:59' in the criterion as including the entire final minute and resolve YES, while another could apply the exact event-window cutoff of 23:59:00 and resolve NO.",
+   "yes_requires": "The general debate on A.C. 3174-bis must actually open in the plenary of the Italian Chamber of Deputies on Sunday, 20 December 2026, within the stated CET window. A scheduled debate, committee proceedings, or the opening of the sitting alone does not count.",
+   "decided_by": "The actual opening time, as documented in the Chamber's sitting report on camera.it or reported by ANSA or another major Italian outlet. The report's publication time does not count."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-18T19:14:36Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The general debate (discussione generale or discussione sulle linee generali) on the 2027 budget bill (A.C. 3174-bis) must open on the floor (plenary) of the Italian Chamber of Deputies between 00:00 and 23:59 CET on Sunday, 20 December 2026.",
+   "decided_by": "The Chamber of Deputies' official sitting report on camera.it, or reporting by ANSA or another major Italian news outlet."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-18T19:15:00Z",
+   "ambiguous": true,
+   "scenario": "The official resoconto shows only that the bill was called and preliminary or procedural business occurred before midnight, while ANSA or another outlet says the general debate opened on Sunday; the criterion treats those sources as equal alternatives, sets no priority if they conflict, and does not define whether calling the item or a non-technical press account counts as the general debate opening.",
+   "yes_requires": "The general debate (discussione generale or discussione sulle linee generali) on A.C. 3174-bis must open in the plenary of the Chamber of Deputies at some moment from 00:00 through 23:59 CET on Sunday 20 December 2026.",
+   "decided_by": "The Chamber's report of the sitting on camera.it, or a report by ANSA or another major Italian outlet, using the time the debate opened rather than the time of the report."
+  }
+ ]
+}

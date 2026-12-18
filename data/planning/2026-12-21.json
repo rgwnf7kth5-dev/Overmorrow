@@ -455,7 +455,27 @@
         "searches": 4,
         "trace": "data/dossiers/2026-12-21/it-budget-floor-debate-21.belief.json",
         "note": "the eighth step was a page read, so the submit was forced there; two of the eight actions went to pages of the 2025 budget"
-       }
+       },
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-18T19:10:20Z",
+         "p": 0.82,
+         "searches": 7,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-21/it-budget-floor-debate-21.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-18T19:13:42Z",
+         "p": 0.78,
+         "searches": 18,
+         "sources": 19,
+         "trace": "data/dossiers/2026-12-21/it-budget-floor-debate-21.research.json"
+        }
+       ]
       }
      },
      "probability": 0.84
@@ -626,6 +646,28 @@
        ],
        "decisive": false,
        "note": "The three p_if span 0.18 (0.57–0.75), above the research threshold of 0.15. The step found one new fact (the Monday 19:00 confidence vote fits a posing at about 19:00 on Sunday, as in 2025) but nothing that settles the outcome; the forecasters did not rerun and the spread stands: the evidence is mixed. The new facts are added to the dossier."
+      },
+      "shadow": {
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-18T19:11:07Z",
+         "p": 0.89,
+         "searches": 5,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-21/it-budget-fiducia-posed-21.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-18T19:14:23Z",
+         "p": 0.76,
+         "searches": 18,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-21/it-budget-fiducia-posed-21.research.json"
+        }
+       ]
       }
      },
      "probability": 0.58
@@ -834,7 +876,27 @@
         "searches": 4,
         "trace": "data/dossiers/2026-12-21/us-starship-liftoff-21.belief.json",
         "note": "the agent took two actions after the eight-step limit (a fourth search and a read of the weather forecast), logged apart in the trace; p_blind is the belief at step 8"
-       }
+       },
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-18T19:09:42Z",
+         "p": 0.7,
+         "searches": 7,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-21/us-starship-liftoff-21.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-18T19:10:37Z",
+         "p": 0.58,
+         "searches": 6,
+         "sources": 12,
+         "trace": "data/dossiers/2026-12-21/us-starship-liftoff-21.research.json"
+        }
+       ]
       }
      },
      "probability": 0.57
@@ -978,7 +1040,29 @@
        "method": "depends",
        "note": "main figure (published, calibrated) × geometric mean of the forecasters' odds of p_if + (1 − main figure) × p_if_not (geometric mean of odds; plain mean where a forecaster gives 0)"
       },
-      "calibrated": null
+      "calibrated": null,
+      "shadow": {
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-18T19:12:15Z",
+         "p": 0.48,
+         "searches": 7,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-21/us-starship-booster-catch-21.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-18T19:13:48Z",
+         "p": 0.35,
+         "searches": 24,
+         "sources": 20,
+         "trace": "data/dossiers/2026-12-21/us-starship-booster-catch-21.research.json"
+        }
+       ]
+      }
      },
      "probability": 0.33
     }
@@ -1168,7 +1252,27 @@
         "searches": 3,
         "trace": "data/dossiers/2026-12-21/sk-orlen-reopen-21.belief.json",
         "note": "the submit was forced at step 8"
-       }
+       },
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-18T19:09:31Z",
+         "p": 0.64,
+         "searches": 4,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-21/sk-orlen-reopen-21.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-18T19:11:42Z",
+         "p": 0.68,
+         "searches": 18,
+         "sources": 13,
+         "trace": "data/dossiers/2026-12-21/sk-orlen-reopen-21.research.json"
+        }
+       ]
       }
      },
      "probability": 0.73
@@ -2049,5 +2153,53 @@
     "tonight": 0.3588
    }
   ]
+ },
+ "external_run": {
+  "at": "2026-12-18T19:16:11Z",
+  "providers": [
+   "openai gpt-6.2-sol",
+   "google gemini-4-argon",
+   "xai grok-4.7"
+  ],
+  "binary_claims": 5,
+  "forecasts": 0,
+  "contested": [
+   "us-starship-liftoff-21",
+   "sk-orlen-reopen-21",
+   "it-budget-floor-debate-21",
+   "it-budget-fiducia-posed-21",
+   "us-starship-booster-catch-21"
+  ],
+  "research": 10,
+  "wording_flags": [
+   {
+    "claim": "it-budget-fiducia-posed-21",
+    "flagged_by": [
+     "openai",
+     "google",
+     "xai"
+    ],
+    "file": "data/dossiers/2026-12-21/it-budget-fiducia-posed-21.wording.json"
+   },
+   {
+    "claim": "us-starship-booster-catch-21",
+    "flagged_by": [
+     "openai",
+     "google",
+     "xai"
+    ],
+    "file": "data/dossiers/2026-12-21/us-starship-booster-catch-21.wording.json"
+   },
+   {
+    "claim": "sk-orlen-reopen-21",
+    "flagged_by": [
+     "openai",
+     "google",
+     "xai"
+    ],
+    "file": "data/dossiers/2026-12-21/sk-orlen-reopen-21.wording.json"
+   }
+  ],
+  "failed": []
  }
 }

@@ -1,0 +1,32 @@
+{
+ "claim": "The Super Heavy booster of Starship's 16th flight is caught by the launch tower at Starbase on Sunday 20 December 2026 (local time).",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-18T19:14:41Z",
+   "ambiguous": true,
+   "scenario": "If the tower arms stop the booster’s descent and briefly support its full weight, but the booster slips free before it is secured, one reader could count the initial capture as a catch while another could count it as a failed catch. The criterion does not say how long the arms must hold the booster.",
+   "yes_requires": "Starship’s 16th flight must lift off on December 20, 2026, CST, and its Super Heavy booster must return to Starbase and be caught by the launch tower’s arms within the specified event window.",
+   "decided_by": "SpaceX showing the catch or Spaceflight Now, NASASpaceflight, SpaceNews, AP, or Reuters reporting it."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-18T19:14:56Z",
+   "ambiguous": true,
+   "scenario": "The booster is captured by and comes to rest on the tower's arms, but shortly afterward suffers a structural failure, drops, or explodes while still on the arms; readers would disagree over whether it was successfully caught or whether the booster was 'lost' and the catch failed.",
+   "yes_requires": "Starship's 16th flight lifts off on 20 December 2026 (CST) and its Super Heavy booster returns to Starbase and is caught by the launch tower's arms within the event window, without the catch failing or the booster being lost.",
+   "decided_by": "SpaceX broadcasts or statements, or reporting by Spaceflight Now, NASASpaceflight, SpaceNews, AP, or Reuters."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-18T19:15:33Z",
+   "ambiguous": true,
+   "scenario": "The booster that lifts off and is caught that day is not identified as Starship's 16th flight: the claim requires the 16th flight, but the criterion counts any that-day liftoff whose booster is caught. Readers can also split if the listed sources disagree, or describe only a partial or momentary grasp, on whether the catch succeeded or failed.",
+   "yes_requires": "A liftoff on 20 December 2026 (America/Chicago) after which the Super Heavy booster returns to Starbase and is caught by the launch tower's arms inside the event window, as shown by SpaceX or reported by Spaceflight Now, NASASpaceflight, SpaceNews, AP, or Reuters. No liftoff that day, a splashdown, a loss, or an aborted or failed catch is NO.",
+   "decided_by": "SpaceX's own showing of the catch, or a report by Spaceflight Now, NASASpaceflight, SpaceNews, AP, or Reuters, applied under the written criterion."
+  }
+ ]
+}
