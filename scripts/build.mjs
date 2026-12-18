@@ -21,6 +21,7 @@ const T = {
     forecastPaper: 'Forecast newspaper',
     pilot: 'Pilot',
     reporting: (d) => `Reporting the events of ${d}`,
+    weekend: 'Weekend edition', both: (a, b) => `${a} and ${b}`,
     writtenAhead: 'Forecasts written two days ahead',
     latest: 'Latest',
     notice: (d, resolved) => `<b>Every report in this edition is a forecast.</b> Each describes an event scheduled or expected for ${d} and states the outcome we consider most likely, with its probability. The basis line under each report names what it rests on${resolved ? '. Stamps show how each forecast turned out' : ''}.`,
@@ -60,11 +61,11 @@ const T = {
       small: (n, ev, lo, hi) => `<b>Small sample.</b> ${n} resolved claims from ${ev} running stories. Several claims on one election, or a week of claims on one negotiation, are not independent tests, so the 90% interval of the Brier score, which resamples whole stories, is ${lo}–${hi}. Differences of a few hundredths mean nothing yet.`,
       hardH: 'What the headline figure hides', hardNote: 'We choose our own questions, and an easy question flatters any score. The open questions are those we put between 20 and 80%. The baseline is fixed in advance and needs no research: it expects things to continue as announced, at the rate at which they have done so up to that morning. The single analyst is one forecaster on their own, the role named in advance in the settings. Each row compares us on the same claims.', hardCols: ['Test', 'Claims', 'Our Brier', 'Benchmark', 'Skill'], hardRows: { hard: 'Open questions (20–80%) against a coin toss', base: 'All claims with a clear status quo against the baseline', analyst: (r) => `All full records against one analyst (${r})`, v6: 'The same, method version 6 and later only' },
       auditH: 'Independent audit of results', auditNote: 'Our system writes its forecasts and also records their results. So a fixed tenth of the results, picked by a hash and not by anyone’s choice, is settled again by a separate agent that cannot see the recorded outcome. Where the two differ, the result is reviewed and any correction is shown.', auditCols: ['', 'Results'], auditRows: ['In the sample', 'Audited', 'Audit agrees', 'Audit differs', 'Audit could not settle it'], auditEmpty: 'The first audit is still to come.',
-      runH: 'What a run costs', runNote: 'Recorded by each morning run from method version 6. Five forecasters earn their place only if they beat the single analyst and the baseline above by more than these runs cost.', runCols: ['', 'Average'], runRows: ['Editions recorded', 'Minutes per run', 'Agent runs', 'Web searches'], runEmpty: 'Recorded from method version 6.',
+      runH: 'What a run costs', runNote: 'Recorded by each morning run from method version 6. The forecasters earn their place only if they beat the single analyst and the baseline above by more than these runs cost.', runCols: ['', 'Average'], runRows: ['Editions recorded', 'Minutes per run', 'Agent runs', 'Web searches'], runEmpty: 'Recorded from method version 6.',
       verH: 'By version of the method', verNote: 'The method changes as we learn; each edition records the version it was made under, and old editions are never rescored under new rules. Only the latest version measures the method as it now stands.', verCols: ['Version', 'Editions', 'Claims', 'Events', 'Brier (90% interval)', 'Full forecaster record'],
       ver: { 1: 'Pilot and early editions (no recorded ensemble)', 2: 'Five recorded forecasters', 3: 'Event window, full record, derived numbers', 4: 'Selection by news value, economy desk', 5: 'Lessons from the first 132 results', 6: 'Honest measurement' },
       shadowH: 'Trials in the shadow', shadowNote: (gain, n, since) => `Methods we are testing. Each is computed or recorded beside the published figure and scored on exactly the same claims; none of them changes what we publish. A method goes live only after it beats the published figure by at least ${gain} on at least ${n} later claims. Until then a difference here proves nothing. The blend and the number ranges can be computed from stored data, so they also cover older claims; only claims frozen after the trial began (${since}) count towards the test.`,
-      shadowCols: ['Method', 'Claims', 'Since the trial began', 'Running stories', 'Brier', 'Published, same claims', 'Gain'], shadowRows: { blend: (w) => `Blend with the market (weight ${w})`, seq: 'Sequential researcher alone', seqPlus: 'Five forecasters plus the sequential researcher', ext: 'Other vendors’ models alone', extPlus: 'Five forecasters plus other vendors’ models', res: 'Other vendors’ models with their own search, alone', resPlus: 'Five forecasters plus other vendors’ models with their own search', noOutsider: 'Four forecasters, without the outsider', smallClass: 'Reference class under 10 cases: figure kept between 15% and 85%', caseDrift: 'Figure moved by the running story’s earlier surprises' },
+      shadowCols: ['Method', 'Claims', 'Since the trial began', 'Running stories', 'Brier', 'Published, same claims', 'Gain'], shadowRows: { blend: (w) => `Blend with the market (weight ${w})`, seq: 'Sequential researcher alone', seqPlus: 'Our forecasters plus the sequential researcher', ext: 'Other vendors’ models alone', extPlus: 'Our forecasters plus other vendors’ models', res: 'Other vendors’ models with their own search, alone', resPlus: 'Our forecasters plus other vendors’ models with their own search', noOutsider: 'Four forecasters, without the outsider', smallClass: 'Reference class under 10 cases: figure kept between 15% and 85%', caseDrift: 'Figure moved by the running story’s earlier surprises' },
       shadowExplain: 'Blend: where a prediction market matches the claim, our figure and the market price are averaged in log-odds with a weight fixed in advance. Sequential researcher: one more forecaster who works without the shared dossier, searches step by step and rewrites a short statement of belief after every step. Other vendors’ models: forecasters on models from other companies, because models of one family tend to make the same mistakes. With their own search: the same models given only the claim, for at most three contested claims an edition, each searching with its vendor’s own tool, so that they differ in what they find as well as in how they judge.', shadowExtOff: 'Other vendors’ models are not switched on yet.',
       shadowIvH: 'Number ranges', shadowIvNote: 'The empirical range is the analysts’ consensus plus or minus the size of surprise that covered 80% of our earlier number forecasts, using only results known before the freeze.', shadowIvCols: ['Range', 'Results', 'Inside the 80% range', 'Interval score'], shadowIvRows: ['Published range', 'Empirical range'], shadowNone: '–',
       comboH: 'Combination rules compared', comboNote: 'All morning figures, frozen at the same time. Each rule is set against our published morning figure on exactly the same claims, so read across a row, not down the table. The blind ensemble is the estimate made before the signals file, which holds other people’s models and consensus as well as markets, so a gain over it does not show that markets helped.', comboCols: ['Rule', 'Claims', 'Brier', 'Our Brier, same claims', 'Skill vs coin'], comboRows: { pub: 'Published morning figure', geo: 'Geometric mean of odds', mean: 'Plain mean', median: 'Median', blind: 'Blind ensemble (before the signals file)', market: 'Market or bookmaker', base: 'Base rate' }, comboEmpty: 'No resolved claim has a full forecaster record yet.',
@@ -114,7 +115,7 @@ const T = {
       quick: 'Quick estimate', desk: 'Desk answer', asked: (t) => `asked ${t}`, day: (d) => `Event of ${d}`,
       how: 'How it is checked', checked: 'Result expected',
       howH: 'How this works',
-      howP: (m) => `There are two kinds of answer. The <b>quick estimate</b> comes within minutes: one checkable claim about one day, dated facts from pages actually read, and three independent forecasters whose figures are combined. The <b>desk answer</b> is made the same way by the paper’s own run, within about an hour during the day, and is given whenever the quick estimate is off or fails. Subjects readers ask about also go to the evening desk, which may give them the full method and a story in the next edition. Every answer is checked against its named source and scored, apart from the paper’s own record. To search what the paper has already printed, use the spider in the navigation. <a href="${m}">The method, section 21</a>.`,
+      howP: (m) => `There are two kinds of answer. The <b>quick estimate</b> comes within minutes: one checkable claim about one day, dated facts from pages actually read, and three independent forecasters whose figures are combined. The <b>desk answer</b> is made the same way by the paper’s own run, twice a day (at about 09:30 and 17:30 CET), and is given whenever the quick estimate is off or fails. Subjects readers ask about also go to the evening desk, which may give them the full method and a story in the next edition. Every answer is checked against its named source and scored, apart from the paper’s own record. To search what the paper has already printed, use the spider in the navigation. <a href="${m}">The method, section 21</a>.`,
       scoreH: 'How the answers turned out', figs: ['answers checked', 'Brier score (0.250 = coin toss)', 'went our way'],
       accH: 'Readers’ desk', accNote: 'Forecasts made on demand for readers, by a lighter method, are scored here and nowhere else on this page. They never enter the paper’s own figures.', accCols: ['Answers', 'Checked', 'Brier', 'Went our way'], accRows: ['All', 'Quick estimate', 'Desk answer'], accEmpty: 'No answer to a reader has been checked yet.',
     },
@@ -130,6 +131,7 @@ const T = {
     forecastPaper: 'Noviny z pozítří',
     pilot: 'Pilotní',
     reporting: (d) => `Zprávy o událostech: ${d}`,
+    weekend: 'Víkendové vydání', both: (a, b) => `${a} a ${b}`,
     writtenAhead: 'Predikce psané dva dny dopředu',
     latest: 'Nejnovější',
     notice: (d, resolved) => `<b>Všechny zprávy v tomto vydání jsou predikce.</b> Každá popisuje událost naplánovanou nebo očekávanou na ${d} a uvádí výsledek, který považujeme za nejpravděpodobnější, s jeho pravděpodobností. Řádek „Podklad“ pod zprávou říká, z čeho vychází${resolved ? '. Razítka ukazují, jak predikce dopadly' : ''}.`,
@@ -169,11 +171,11 @@ const T = {
       small: (n, ev, lo, hi) => `<b>Malý vzorek.</b> ${n} vyhodnocených tvrzení z ${ev} průběžných kauz. Několik tvrzení k jedněm volbám ani týden tvrzení o jednom vyjednávání nejsou nezávislé zkoušky, a 90% interval Brierova skóre, který převzorkovává celé kauzy, je proto ${lo}–${hi}. Rozdíly o pár setin zatím nic neznamenají.`,
       hardH: 'Co souhrnné číslo skrývá', hardNote: 'Otázky si vybíráme sami a snadná otázka zlepší každé skóre. Otevřené otázky jsou ty, kterým dáváme 20 až 80 %. Základní model je stanovený předem a nepotřebuje žádnou rešerši: čeká, že věci půjdou dál podle ohlášení, a to s četností, s jakou se tak do onoho rána dělo. Jeden analytik je jediný prognostik sám za sebe, role určená předem v nastavení. Každý řádek nás srovnává na stejných tvrzeních.', hardCols: ['Test', 'Tvrzení', 'Náš Brier', 'Srovnání', 'Dovednost'], hardRows: { hard: 'Otevřené otázky (20–80 %) proti hodu mincí', base: 'Tvrzení s jasným stavem věcí proti základnímu modelu', analyst: (r) => `Úplné záznamy proti jednomu analytikovi (${r})`, v6: 'Totéž, jen metoda verze 6 a novější' },
       auditH: 'Nezávislý audit výsledků', auditNote: 'Náš systém píše předpovědi a sám zapisuje jejich výsledky. Pevnou desetinu výsledků, vybranou hashem a ne něčím rozhodnutím, proto znovu vyhodnocuje samostatný agent, který zapsaný výsledek nevidí. Když se oba liší, výsledek se přezkoumá a případná oprava se zobrazí.', auditCols: ['', 'Výsledky'], auditRows: ['Ve vzorku', 'Prověřeno', 'Audit souhlasí', 'Audit se liší', 'Audit nerozhodl'], auditEmpty: 'První audit teprve proběhne.',
-      runH: 'Co běh stojí', runNote: 'Zapisuje každý ranní běh od metody verze 6. Pět prognostiků se vyplatí, jen když porazí jednoho analytika a základní model výše o víc, než tyto běhy stojí.', runCols: ['', 'Průměr'], runRows: ['Zapsaná vydání', 'Minut na běh', 'Spuštění agentů', 'Webových hledání'], runEmpty: 'Zapisuje se od metody verze 6.',
+      runH: 'Co běh stojí', runNote: 'Zapisuje každý ranní běh od metody verze 6. Prognostici se vyplatí, jen když porazí jednoho analytika a základní model výše o víc, než tyto běhy stojí.', runCols: ['', 'Průměr'], runRows: ['Zapsaná vydání', 'Minut na běh', 'Spuštění agentů', 'Webových hledání'], runEmpty: 'Zapisuje se od metody verze 6.',
       verH: 'Podle verze metody', verNote: 'Metoda se mění podle toho, co se učíme; každé vydání nese verzi, podle které vzniklo, a stará vydání se podle nových pravidel nepřehodnocují. Metodu v dnešní podobě měří jen poslední verze.', verCols: ['Verze', 'Vydání', 'Tvrzení', 'Události', 'Brier (90% interval)', 'Úplný záznam prognostiků'],
       ver: { 1: 'Pilot a první vydání (bez zaznamenaného týmu)', 2: 'Pět zaznamenaných prognostiků', 3: 'Okno události, úplný záznam, odvozená čísla', 4: 'Výběr podle zpravodajské hodnoty, ekonomika', 5: 'Poučení z prvních 132 výsledků', 6: 'Poctivé měření' },
       shadowH: 'Zkoušky ve stínu', shadowNote: (gain, n, since) => `Metody, které zkoušíme. Každá se počítá nebo zaznamenává vedle zveřejněného čísla a hodnotí se na přesně stejných tvrzeních; žádná nemění to, co vychází. Metoda se nasadí, až když zveřejněné číslo překoná aspoň o ${gain} na nejméně ${n} pozdějších tvrzeních. Do té doby rozdíl v této tabulce nic nedokazuje. Směs a číselná rozpětí lze spočítat z uložených dat, proto zahrnují i starší tvrzení; do zkoušky se počítají jen tvrzení uzavřená po jejím začátku (${since}).`,
-      shadowCols: ['Metoda', 'Tvrzení', 'Od začátku zkoušky', 'Běžící příběhy', 'Brier', 'Zveřejněno, stejná tvrzení', 'Zisk'], shadowRows: { blend: (w) => `Směs s trhem (váha ${w})`, seq: 'Postupný rešeršér sám', seqPlus: 'Pět prognostiků a postupný rešeršér', ext: 'Modely jiných výrobců samy', extPlus: 'Pět prognostiků a modely jiných výrobců', res: 'Modely jiných výrobců s vlastním hledáním samy', resPlus: 'Pět prognostiků a modely jiných výrobců s vlastním hledáním', noOutsider: 'Čtyři prognostici, bez outsidera', smallClass: 'Referenční třída pod 10 případů: číslo držené mezi 15 % a 85 %', caseDrift: 'Číslo posunuté o dřívější překvapení v téže kauze' },
+      shadowCols: ['Metoda', 'Tvrzení', 'Od začátku zkoušky', 'Běžící příběhy', 'Brier', 'Zveřejněno, stejná tvrzení', 'Zisk'], shadowRows: { blend: (w) => `Směs s trhem (váha ${w})`, seq: 'Postupný rešeršér sám', seqPlus: 'Naši prognostici a postupný rešeršér', ext: 'Modely jiných výrobců samy', extPlus: 'Naši prognostici a modely jiných výrobců', res: 'Modely jiných výrobců s vlastním hledáním samy', resPlus: 'Naši prognostici a modely jiných výrobců s vlastním hledáním', noOutsider: 'Čtyři prognostici, bez outsidera', smallClass: 'Referenční třída pod 10 případů: číslo držené mezi 15 % a 85 %', caseDrift: 'Číslo posunuté o dřívější překvapení v téže kauze' },
       shadowExplain: 'Směs: kde tvrzení odpovídá predikční trh, průměrujeme naše číslo a cenu trhu v logaritmu šancí s vahou stanovenou předem. Postupný rešeršér: další prognostik, který pracuje bez společného dossieru, hledá krok za krokem a po každém kroku přepíše krátký zápis svého úsudku. Modely jiných výrobců: prognostici na modelech jiných firem, protože modely jedné rodiny dělají stejné chyby. S vlastním hledáním: tytéž modely dostanou jen tvrzení, nejvýš u tří sporných tvrzení vydání, a každý hledá nástrojem svého výrobce, takže se liší i v tom, co najdou, nejen v úsudku.', shadowExtOff: 'Modely jiných výrobců zatím nejsou zapnuté.',
       shadowIvH: 'Číselná rozpětí', shadowIvNote: 'Empirické rozpětí je konsenzus analytiků plus minus překvapení, které pokrylo 80 % našich dřívějších číselných předpovědí; počítá se jen z výsledků známých před uzávěrkou.', shadowIvCols: ['Rozpětí', 'Výsledky', 'Uvnitř 80% rozpětí', 'Intervalové skóre'], shadowIvRows: ['Zveřejněné rozpětí', 'Empirické rozpětí'], shadowNone: '–',
       comboH: 'Srovnání pravidel spojování', comboNote: 'Všechno jsou ranní čísla zamčená ve stejný čas. Každé pravidlo stojí proti našemu zveřejněnému rannímu číslu na přesně stejných tvrzeních, takže se čte po řádcích, ne po sloupci. Slepý tým je odhad před souborem signálů, v němž jsou kromě trhů i cizí modely a konsenzus; zlepšení oproti němu proto neukazuje, že pomohly trhy.', comboCols: ['Pravidlo', 'Tvrzení', 'Brier', 'Náš Brier, stejná tvrzení', 'Dovednost proti minci'], comboRows: { pub: 'Zveřejněné ranní číslo', geo: 'Geometrický průměr šancí', mean: 'Prostý průměr', median: 'Medián', blind: 'Slepý tým (před souborem signálů)', market: 'Trh nebo sázková kancelář', base: 'Základní četnost' }, comboEmpty: 'Zatím není vyhodnocené žádné tvrzení s úplným záznamem prognostiků.',
@@ -223,7 +225,7 @@ const T = {
       quick: 'Rychlý odhad', desk: 'Odpověď redakce', asked: (t) => `dotaz ${t}`, day: (d) => `Událost: ${d}`,
       how: 'Jak se to ověří', checked: 'Výsledek se čeká',
       howH: 'Jak to funguje',
-      howP: (m) => `Odpověď je dvojí. <b>Rychlý odhad</b> přijde během několika minut: jedno ověřitelné tvrzení o jednom dni, datovaná fakta ze skutečně přečtených stránek a tři nezávislí prognostici, jejichž čísla se spojí. <b>Odpověď redakce</b> vzniká stejným postupem ve vlastním běhu novin, přes den zhruba do hodiny, a přijde vždy, když je rychlý odhad vypnutý nebo selže. Témata, na která se čtenáři ptají, dostane i večerní redakce, která jim může dát plnou metodu a článek v příštím vydání. Každá odpověď se ověří podle předem určeného zdroje a hodnotí se odděleně od záznamu novin. Co už noviny napsaly, hledá pavouk v navigaci. <a href="${m}">Metoda, oddíl 21</a>.`,
+      howP: (m) => `Odpověď je dvojí. <b>Rychlý odhad</b> přijde během několika minut: jedno ověřitelné tvrzení o jednom dni, datovaná fakta ze skutečně přečtených stránek a tři nezávislí prognostici, jejichž čísla se spojí. <b>Odpověď redakce</b> vzniká stejným postupem ve vlastním běhu novin, dvakrát denně (kolem 9.30 a 17.30), a přijde vždy, když je rychlý odhad vypnutý nebo selže. Témata, na která se čtenáři ptají, dostane i večerní redakce, která jim může dát plnou metodu a článek v příštím vydání. Každá odpověď se ověří podle předem určeného zdroje a hodnotí se odděleně od záznamu novin. Co už noviny napsaly, hledá pavouk v navigaci. <a href="${m}">Metoda, oddíl 21</a>.`,
       scoreH: 'Jak odpovědi dopadly', figs: ['ověřených odpovědí', 'Brierovo skóre (0,250 = hod mincí)', 'vyšlo'],
       accH: 'Redakce na přání', accNote: 'Predikce na přání čtenářů, dělané lehčí metodou, se hodnotí tady a nikde jinde na této stránce. Do čísel novin se nikdy nezapočítávají.', accCols: ['Odpovědi', 'Ověřeno', 'Brier', 'Vyšlo'], accRows: ['Všechny', 'Rychlý odhad', 'Odpověď redakce'], accEmpty: 'Zatím nebyla ověřena žádná odpověď čtenáři.',
     },
@@ -258,6 +260,10 @@ const LONG = { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }
 const DAY = { weekday: 'long', day: 'numeric', month: 'long' };
 const fmtDay = (d, L) => new Intl.DateTimeFormat(L.locale, { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(`${d}T12:00:00Z`));
 const fmtDate = (d, L, opts = LONG) => new Intl.DateTimeFormat(L.locale, { ...opts, timeZone: 'UTC' }).format(new Date(`${d}T12:00:00Z`));
+/** The day or days an edition reports: one day, or Saturday and Sunday for a weekend edition (METHODOLOGY 24). */
+const fmtEvents = (ed, L) => (ed.weekend && ed.events_end ? L.both(fmtDate(ed.events_date, L, DAY), fmtDate(ed.events_end, L, DAY)) : fmtDate(ed.events_date, L, DAY));
+/** The edition's date line, with "Weekend edition" in front when it is one. */
+const fmtEdition = (ed, L) => `${ed.weekend ? `${L.weekend} · ` : ''}${fmtDate(ed.edition_date, L)}`;
 const fmtStamp = (s, L) => {
   const m = s.match(/^(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2}).*([+-]\d{2}:\d{2}|Z)$/);
   if (!m) return s;
@@ -329,7 +335,7 @@ function mailHtml(original, L, editions) {
   };
   const claimsList = (st) => `<ul>${st.claims.map((c) => fig(c)).filter(Boolean).map((x) => `<li>${x}</li>`).join('')}</ul>`;
   const lead = byId.get(ed.front.lead);
-  let h = `<p><i>${esc(L.feed.notice(fmtDate(ed.events_date, L, DAY)))}</i></p>`;
+  let h = `<p><i>${esc(L.feed.notice(fmtEvents(ed, L)))}</i></p>`;
   const dayD = (original.frozen_at || '').slice(0, 10);
   const scored = editions.find((e) => e.edition_date === dayD);
   if (scored) { const sm = summarise(scoredClaims([scored])); if (sm) h += `<p>${esc(L.feed.results(fmtDate(scored.edition_date, L, { day: 'numeric', month: 'long' }), sm.hits, sm.n, num3(sm.brier, L)))} <a href="${SITE}${link(L, `/edition/${scored.id}/`)}">→</a></p>`; }
@@ -403,7 +409,7 @@ ${signupBox(L)}
 function masthead(L, ed, latestDate, printHref) {
   const top = ed ? L.forecastEdition(fmtStamp(ed.frozen_at, L)) + (ed.update ? L.upd.at(hhmm(ed.update.frozen_at)) : '') : L.forecastPaper;
   const line = ed
-    ? `<span>${fmtDate(ed.edition_date, L)}</span><span>No. ${ed.number}${ed.pilot ? ` · ${L.pilot}` : ''}${printHref ? ` · <a href="${printHref}">${L.print}</a>` : ''}</span><span>${L.reporting(fmtDate(ed.events_date, L, DAY))}</span>`
+    ? `<span>${fmtEdition(ed, L)}</span><span>No. ${ed.number}${ed.pilot ? ` · ${L.pilot}` : ''}${printHref ? ` · <a href="${printHref}">${L.print}</a>` : ''}</span><span>${L.reporting(fmtEvents(ed, L))}</span>`
     : `<span>${L.writtenAhead}</span><span>${L.latest}: <a href="${link(L, '/')}">${fmtDate(latestDate, L, DAY)}</a></span>`;
   return `<header>
   <div class="topline"><span>${esc(top)}</span><span>${L.places}</span></div>
@@ -681,7 +687,7 @@ function editionMain(original, L, isLatest = false) {
     // When the domestic desk is still the shorter one, the diary moves into it instead of running across the page.
     const homeShort = est(home, w ? 600 : 0, 1 - best.sh, best.kh) < est(foreign, 0, best.sh, best.kf) * 0.8;
     const diaryBox = ed.diary?.length ? `<div class="box diarybox"><h4>${L.comingUp}</h4><ul class="diary">${ed.diary.map((d) => `<li><time>${esc(d.date)}</time>${esc(d.text)}</li>`).join('')}</ul></div>` : '';
-    return `<p class="method">${L.notice(fmtDate(ed.events_date, L, DAY), show)}</p>
+    return `<p class="method">${L.notice(fmtEvents(ed, L), show)}</p>
 ${limitedBanner}${updBanner}
 ${scorebar}
 <input type="radio" name="desk" id="tab-foreign" class="tabin" checked><input type="radio" name="desk" id="tab-home" class="tabin">
@@ -716,7 +722,7 @@ ${scorebar}
 })();
 </script>`;
   }
-  return `<p class="method">${L.notice(fmtDate(ed.events_date, L, DAY), show)}</p>
+  return `<p class="method">${L.notice(fmtEvents(ed, L), show)}</p>
 ${limitedBanner}${updBanner}
 ${scorebar}
 <main class="grid">
@@ -814,8 +820,8 @@ td{border-bottom:.2mm solid var(--hair);padding:.3mm 0}td+td{text-align:right}
 <div class="tools"><button type="button" onclick="window.print()">${L.printBtn}</button><span>${L.printNote}</span><a href="${site}">← ${esc(L.nav[0])}</a></div>
 <div class="paper"><div class="sheet" id="sheet">
   <div class="mh"><img src="/logo.svg" alt=""><div><div class="t">The Overmorrow</div><div class="m">${esc(L.motto)}</div></div><div class="r">${L.places}<br>No. ${ed.number}${ed.pilot ? ` · ${L.pilot}` : ''}</div></div>
-  <div class="dl"><span>${fmtDate(ed.edition_date, L)}</span><span>${L.reporting(fmtDate(ed.events_date, L, DAY))}</span></div>
-  <p class="note">${L.notice(fmtDate(ed.events_date, L, DAY), scored)}</p>
+  <div class="dl"><span>${fmtEdition(ed, L)}</span><span>${L.reporting(fmtEvents(ed, L))}</span></div>
+  <p class="note">${L.notice(fmtEvents(ed, L), scored)}</p>
   <div class="body" id="body">${story(byId.get(ed.front.lead), true)}${flow}${extras}</div>
   <div class="foot" id="foot"><span>${L.printFoot} <span id="addr">${site}</span></span><span>${L.forecastEdition(fmtStamp(ed.frozen_at, L))}</span></div>
 </div></div>
@@ -964,7 +970,7 @@ function archivePage(editions, L) {
     const total = claimsOf(orig).length;
     const res = resultsFor(orig.id);
     const status = !res.size ? A.awaiting : sum ? `${L.wentOurWay(sum.hits, sum.n)} · Brier ${num3(sum.brier, L)}${res.size < total ? ` · ${total - res.size} ${A.pending}` : ''}` : A.partly;
-    return `<tr><td><a href="${link(L, `/edition/${ed.id}/`)}">${fmtDate(ed.edition_date, L, { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })}</a></td><td class="n">${ed.number}${ed.pilot ? ` (${A.pilot})` : ''}</td><td>${esc(ed.stories.find((s) => s.id === ed.front.lead).headline)}</td><td class="n">${total}</td><td>${status}</td></tr>`;
+    return `<tr><td><a href="${link(L, `/edition/${ed.id}/`)}">${fmtDate(ed.edition_date, L, { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })}</a>${ed.weekend ? ` · ${L.weekend}` : ''}</td><td class="n">${ed.number}${ed.pilot ? ` (${A.pilot})` : ''}</td><td>${esc(ed.stories.find((s) => s.id === ed.front.lead).headline)}</td><td class="n">${total}</td><td>${status}</td></tr>`;
   }).join('');
   return `<div class="prose" style="max-width:1000px"><h1>${A.h}</h1><p class="lede">${A.lede}</p>
 <div class="tbl"><table><thead><tr><th>${A.cols[0]}</th><th class="n">${A.cols[1]}</th><th>${A.cols[2]}</th><th class="n">${A.cols[3]}</th><th>${A.cols[4]}</th></tr></thead><tbody>${rows}</tbody></table></div></div>`;

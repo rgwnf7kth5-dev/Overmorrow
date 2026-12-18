@@ -22,6 +22,8 @@ An evening desk the day before does the slow work: it keeps a 14-day agenda, sel
 | Events forecast | Day D+1 |
 | That edition's claims resolved | In the 06:00 run of day D+2, once the day's results are known |
 
+From the edition dated 27 December 2026 the Sunday-dated edition is a weekend edition for Saturday and Sunday, published on Friday, and no edition is dated Monday (section 24).
+
 So an edition is on the front page for one day, goes to the archive the next morning, and receives its results the morning after that, on the date it bears.
 
 Nothing learned after `frozen_at` may be used in the edition. If a decisive fact emerges between freezing and publication, the edition is re-frozen and the new time recorded.
@@ -117,7 +119,7 @@ Where they exist, use independent aggregates: prediction markets (Polymarket, Ka
 
 Each claim starts from two files. The research **dossier** holds the confirmed schedule, dated facts with their sources, the base rate and the risks. Each fact carries its source, the time it was published, the time we read it and a short supporting excerpt; agency copy republished by several outlets counts once; polls are taken from the pollster's own tables and say whether they report valid votes, all votes, decided respondents or likely voters; economic figures say whether they are a first release or a revision. The separate **signals** file holds everything that is itself a probability in another form: market prices, bookmakers' odds, forecasting platforms and other people's models, each with its read time and, where known, its liquidity. A market price is a probability anchor, so it stays out of the dossier.
 
-Five forecasters then work without seeing each other's numbers, in two steps. First, a **blind estimate** (`p_blind`) without the signals file; then the signals are shown and each gives its final estimate (`p`). Both are stored, so we can measure whether markets improve or merely anchor us.
+Five forecasters (three from edition No. 60, section 24) then work without seeing each other's numbers, in two steps. First, a **blind estimate** (`p_blind`) without the signals file; then the signals are shown and each gives its final estimate (`p`). Both are stored, so we can measure whether markets improve or merely anchor us.
 
 - **Base rate first**: starts from the reference class and adjusts conservatively;
 - **Evidence first**: does its own research before reading the shared dossier, so that at least one forecaster is not bound to the dossier's choice of facts;
@@ -238,7 +240,7 @@ Each edition records the version of the method it was made under (`method_versio
 | 4 | No. 6 | 25 October 2026 | Stories chosen by news value; the biggest running stories of the day covered with a forecast of their next step; an economy desk of at least three reports; illustrative photographs in every edition. |
 | 5 | No. 13 | 1 November 2026 | Lessons from the first 132 resolved claims (section 13). |
 | 6 | No. 15 | 2 November 2026 | Honest measurement: recorded state of sources, confirmations kept out of the forecast score, event and case keys, a baseline on every claim, an independent audit of results, a history of surprises, joint simulation of linked races (section 14) |
-| 7 | No. 60 | 18 December 2026 | Evaluation after 57 editions (section 23): no rerun on other vendors' facts unless decisive, xAI's own-search and Google's dossier forecasts ended, up to five number forecasts with counts led by a range, a recurring question at most twice a week, dated reviews checked by the validator |
+| 7 | No. 60 | 18 December 2026 | Evaluation after 57 editions and the publisher's decisions (sections 23, 24): three forecasters instead of five, a weekend edition from 27 December, no rerun on other vendors' facts unless decisive, xAI's own-search and Google's dossier forecasts ended, up to five number forecasts with counts led by a range, a recurring question at most twice a week, dated reviews checked by the validator |
 
 ## 13. What the first 132 results taught us
 
@@ -359,7 +361,7 @@ A reader can name a subject on the [Readers' desk](/ask/) page and get the paper
 
 **How it is made.** A lighter version of sections 3 and 4. The claim is worded by the desk, never by the reader: one yes/no claim on the open question, about tomorrow or the nearest day within a week when something checkable is due, with a criterion in which a postponed event counts as "no" and a named source for the result. Dated facts come only from pages actually opened. Three forecasters who never see each other's numbers (base rate first, evidence first with its own search, an outsider on another model) give their estimates, and the figure is the geometric mean of their odds, kept between 3% and 97%. There is no signals file, no red team and no afternoon update.
 
-**Two speeds.** Where the quick estimate is switched on, the site itself runs these steps on the models' own web search and answers in a few minutes; it is marked "Quick estimate". Otherwise, and whenever the quick estimate fails, the readers' desk ([`pipeline/REQUESTS.md`](pipeline/REQUESTS.md)) answers in a run about once an hour during the day; it is marked "Desk answer". The evening desk sees what readers asked and may make a subject a candidate for the next edition, where it gets the full method; being asked for adds nothing to a subject's news value, and the figure given to the reader is never shown to the paper's forecasters.
+**Two speeds.** Where the quick estimate is switched on, the site itself runs these steps on the models' own web search and answers in a few minutes; it is marked "Quick estimate". Otherwise, and whenever the quick estimate fails, the readers' desk ([`pipeline/REQUESTS.md`](pipeline/REQUESTS.md)) answers in a run twice a day, at about 09:30 and 17:30 (hourly until 18 December 2026); it is marked "Desk answer". The evening desk sees what readers asked and may make a subject a candidate for the next edition, where it gets the full method; being asked for adds nothing to a subject's news value, and the figure given to the reader is never shown to the paper's forecasters.
 
 **What the paper does not answer.** Sport and market prices, as in the paper; private persons and accusations against named people; the health or death of a named person; the nightly air attacks in Ukraine (the publisher's decision of 25 November 2026); anything that could help harm people; and subjects in which nothing checkable is due within a week.
 
@@ -419,3 +421,13 @@ On 18 December 2026 the publisher asked for a full evaluation of the forecasts a
 - **Calibration** stays under the automatic chronological test of section 4.6.
 
 Proposals that change the paper itself are left to the publisher: a weekend edition covering Saturday and Sunday, showing the open question of each story to readers in the report itself, fewer forecasters, and the future of the readers' desk.
+
+## 24. The publisher's decisions after the evaluation (18 December 2026)
+
+Of the four proposals left open in section 23, the publisher took three on 18 December 2026 and declined one: reports stay written as news, without the open question in the text (the rule of edition No. 7 stands).
+
+**Three forecasters instead of five** (from edition No. 60). The ensemble is now the evidence forecaster, the adversarial forecaster and the anchor (`config.ensemble_roles`). The choice was made on the record, before the change: every subset of the five was scored on the 642 claims that could be tested chronologically, with the calibration refitted for each edition only on results known before its freeze. Evidence, adversarial and anchor scored 0.1559, all five 0.1577; on the 283 claims since No. 34, 0.1495 against 0.1497. The base-rate forecaster and the outsider are no longer run. The reference class stays in every dossier, and where no market or model fits the anchor starts from it, with the rules of section 19 on small classes; the timing split (`p_held`, `p_if_held`) now comes from the adversarial forecaster and the anchor. The calibration is refitted on the mean of the same three roles over the whole record (on 18 December: a = 0.253, b = 1.42; chronological test 0.1500 against 0.1552 for the plain mean). The shadow row "four forecasters, without the outsider" ends with it. The readers' desk keeps its own three roles (section 21).
+
+**A weekend edition** (from the edition dated 27 December 2026; `config.weekend`). Saturdays and Sundays had been the thinnest days: No. 59 (Saturday 19 December) carried three stories. From the edition dated Sunday 27 December, the Sunday-dated edition reports the events of both Saturday and Sunday (`weekend: true`, `events_end`). It is planned on Thursday evening and published on Friday at 06:00, with its afternoon update on Friday; its Sunday claims are therefore forecast two days ahead. No edition is dated Monday: on Friday evening the desk keeps only the agenda and the forecast board, on Saturday morning the run only resolves results, and on Saturday afternoon there is no update. The edition dated Tuesday, about Monday, appears on Sunday morning as before. Saturday claims are resolved on Monday morning and Sunday claims on Tuesday morning. Weekend claims are scored with all others; the review of 15 January 2027 reports them apart, so that the longer horizon can be seen.
+
+**The readers' desk twice a day.** With two questions in three weeks, the hourly run (sixteen a day) answered nothing almost every time. From 18 December it runs at about 09:30 and 17:30.

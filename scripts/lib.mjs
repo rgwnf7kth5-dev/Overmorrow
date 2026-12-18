@@ -367,6 +367,11 @@ export function tzOffset(tz, t) {
   const p = Object.fromEntries(f.formatToParts(new Date(t)).map((x) => [x.type, x.value]));
   return Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour, +p.minute, +p.second) - Math.floor(t / 1000) * 1000;
 }
+/**
+ * Weekend edition (method version 7, METHODOLOGY 24): the edition dated Sunday reports the events of Saturday
+ * (events_date) and Sunday (events_end, equal to the edition date). Every other edition reports one day.
+ */
+export const lastEventsDay = (ed) => (ed.weekend && ed.events_end ? ed.events_end : ed.events_date);
 /** Instant of a local wall-clock time (YYYY-MM-DD, hh, mm, ss) in an IANA zone. */
 export function zonedTime(date, tz, h = 0, m = 0, s = 0) {
   const [y, mo, d] = date.split('-').map(Number);

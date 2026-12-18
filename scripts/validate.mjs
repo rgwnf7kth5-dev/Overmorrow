@@ -1,6 +1,6 @@
 // Checks every edition and resolution file against the rules in METHODOLOGY.md.
 // Exits with code 1 on any error. Run: node scripts/validate.mjs
-import { auditRows, auditSample, loadAudits, resultsFor, loadEditions, loadResolution, loadCorrections, loadConfig, claimsOf, loadUpdate, mergeUpdate, loadWatchlist, geoMeanOdds, combine, isInterval, loadSlip, loadCalibration, loadPublisher, oddsToProbs, methodVersion, zonedTime, isZone, derivedProb, logit, loadCoverage, normCdf, overdueClaims, loadRequests, ROOT } from './lib.mjs';
+import { auditRows, auditSample, loadAudits, resultsFor, loadEditions, loadResolution, loadCorrections, loadConfig, claimsOf, loadUpdate, mergeUpdate, loadWatchlist, geoMeanOdds, combine, isInterval, loadSlip, loadCalibration, loadPublisher, oddsToProbs, methodVersion, zonedTime, isZone, derivedProb, logit, loadCoverage, normCdf, overdueClaims, loadRequests, ROOT, lastEventsDay } from './lib.mjs';
 import { dueRequests } from './requests-core.mjs';
 import fsv from 'node:fs';
 import pathv from 'node:path';
@@ -152,10 +152,11 @@ function checkWindow(c, cw, frozen) {
   if (!w || !isStamp(w.start) || !isStamp(w.end)) return err(cw, 'event_window {start, end}: ISO times with offset of the period in which the event must happen');
   const s = Date.parse(w.start), e = Date.parse(w.end);
   if (!(s < e)) err(cw, 'event_window.start must be before event_window.end');
-  const dayEnd = zonedTime(ed.events_date, c.tz, 23, 59, 59) + 999;
+  const lastDay = lastEventsDay(ed);
+  const dayEnd = zonedTime(lastDay, c.tz, 23, 59, 59) + 999;
   const dayD = addDays(ed.events_date, -1);
   const dStart = zonedTime(dayD, c.tz, 0, 0, 0);
-  if (e > dayEnd) err(cw, `event_window ends after ${ed.events_date} 23:59 ${c.tz}: the edition reports the events of ${ed.events_date}; move a later event to the next edition (evidence may come later, the event may not)`);
+  if (e > dayEnd) err(cw, `event_window ends after ${lastDay} 23:59 ${c.tz}: the edition reports the events of ${ed.weekend ? `${ed.events_date} and ${lastDay}` : lastDay}; move a later event to the next edition (evidence may come later, the event may not)`);
   if (s < dStart) err(cw, `event_window starts before ${dayD} in ${c.tz}: an event that already happened is not a forecast`);
   if (isStamp(frozen) && e <= Date.parse(frozen)) err(cw, 'event_window ends before the freeze');
   if (!isStamp(c.evidence_at)) err(cw, 'evidence_at: ISO time when the deciding source is expected to publish (see publishes)');
@@ -477,6 +478,17 @@ for (const ed of editions) {
   if (ed.id !== ed.file.replace('.json', '')) err(w, 'id must match file name');
   if (ed.edition_date !== ed.id) err(w, 'edition_date must equal id');
   if (!isDate(ed.events_date) || addDays(ed.events_date, 1) !== ed.edition_date) err(w, 'events_date must be the day before edition_date');
+  // Weekend edition (METHODOLOGY 24, from method version 7): dated Sunday, events of Saturday and Sunday.
+  if (ed.weekend || ed.events_end !== undefined) {
+    if (!ed.weekend || ed.events_end !== ed.edition_date) err(w, 'a weekend edition has weekend: true and events_end equal to edition_date (the Sunday)');
+    if (isDate(ed.events_date) && new Date(`${ed.events_date}T12:00:00Z`).getUTCDay() !== 6) err(w, 'a weekend edition reports Saturday and Sunday: events_date must be a Saturday');
+    if (methodVersion(ed, cfg) < 7) err(w, 'weekend editions start with method version 7');
+  }
+  if (cfg.weekend?.from && isDate(ed.edition_date) && ed.edition_date >= cfg.weekend.from) {
+    const wd = new Date(`${ed.edition_date}T12:00:00Z`).getUTCDay();
+    if (wd === 0 && !ed.weekend) err(w, `from ${cfg.weekend.from} the edition dated Sunday is the weekend edition: set weekend: true and events_end (METHODOLOGY 24)`);
+    if (wd === 1) err(w, `from ${cfg.weekend.from} no edition is dated Monday: Sunday's events belong to the weekend edition (METHODOLOGY 24)`);
+  }
   if (!isStamp(ed.frozen_at)) err(w, 'frozen_at must be an ISO timestamp with offset');
   else {
     const offset = ed.frozen_at.match(/([+-]\d{2}:\d{2}|Z)$/)[1];

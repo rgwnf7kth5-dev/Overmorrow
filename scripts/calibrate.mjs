@@ -35,8 +35,11 @@ function fitWeights(list) {
   const lam = list.length / (list.length + cfg.weighting_shrink);
   return Object.fromEntries(roles.map((r, i) => [r, +(1 - lam + lam * inv[i] / meanInv).toFixed(3)]));
 }
-const xWith = (r, w) => { let sw = 0, sx = 0; for (const a of r.forecast.agents) { const wi = w[a.role] ?? 1; sw += wi; sx += wi * logit(a.p); } return sx / sw; };
-const plainP = (r) => combine(r.forecast.agents);
+// Only the roles in config.ensemble_roles count (from method version 7 three of the earlier five), so that the map
+// fitted on older claims, which recorded all five, applies to the same mean of the same roles on new claims.
+const team = (r) => { const ag = r.forecast.agents.filter((a) => roles.includes(a.role)); return ag.length >= 2 ? ag : r.forecast.agents; };
+const xWith = (r, w) => { let sw = 0, sx = 0; for (const a of team(r)) { const wi = w[a.role] ?? 1; sw += wi; sx += wi * logit(a.p); } return sx / sw; };
+const plainP = (r) => combine(team(r));
 // Version 6: a stage goes live only if it beats the plain ensemble chronologically, with every parameter of every
 // stage refitted on results known before each edition's freeze.
 const minTrain = cfg.v6?.backtest_min_train ?? 50;
@@ -65,7 +68,7 @@ function fitPlatt(pts, tau) {
 // Diagnostics. A stage is switched on only when it has enough claims AND improves the score on later editions.
 const score = (f) => { if (!n) return null; let b = 0, l = 0; rows.forEach((r, i) => { const p = Math.min(0.99, Math.max(0.01, f(r, i))); b += brier(p, r.outcome); l += logLoss(p, r.outcome); }); return { brier: +(b / n).toFixed(4), log: +(l / n).toFixed(4) }; };
 const clamp = (b) => Math.min(cfg.extremize_max, Math.max(1 / cfg.extremize_max, b));
-const raw = score((r) => combine(r.forecast.agents));
+const raw = score((r) => combine(team(r)));
 const published = score((r) => r.probability);
 const plattEligible = n >= cfg.calibration_min_resolved;
 const loo = plattEligible ? score((r, i) => { const pl = fitPlatt(data.filter((_, j) => j !== i), cfg.calibration_prior_strength); return sigmoid(pl.a + clamp(pl.b) * data[i].x); }) : null;
@@ -77,7 +80,7 @@ const fmt = (t) => (t ? `${t.brier.toFixed(4)} against ${t.reference.toFixed(4)}
 const gate = { weights: `${weightsOn ? 'on' : 'off'}: chronological test ${fmt(weightsTest)}`, platt: !plattEligible ? `needs ${cfg.calibration_min_resolved} resolved claims` : `${plattOn ? 'on' : 'off'}: chronological test ${fmt(fullTest)}` };
 
 const out = {
-  _about: 'Fitted by scripts/calibrate.mjs on resolved morning claims with five-forecaster records. Copy `params` into forecast.combination of every new claim while method is "calibrated"; the validator recomputes the probability from it. Do not edit by hand.',
+  _about: 'Fitted by scripts/calibrate.mjs on resolved morning claims, using the forecasters of config.ensemble_roles. Copy `params` into forecast.combination of every new claim while method is "calibrated"; the validator recomputes the probability from it. Do not edit by hand.',
   fitted_at: new Date().toISOString().replace(/\.\d+Z$/, 'Z'),
   version: new Date().toISOString().slice(0, 10),
   resolved: n,

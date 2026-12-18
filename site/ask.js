@@ -10,13 +10,13 @@
   var T = CS ? {
     sending: 'Odesílám…', sent: 'Přijato.', same: 'Na totéž se už někdo ptal, tady je odpověď.',
     err: { short: 'Napište prosím téma aspoň několika slovy.', long: 'Téma je příliš dlouhé.', link: 'Téma prosím bez odkazů a adres.', characters: 'Téma prosím jen slovy, bez zvláštních znaků.', full: 'Dnes už je dotazů příliš mnoho. Zkuste to prosím zítra.', rate: 'Příliš mnoho dotazů najednou. Zkuste to za minutu.', down: 'Dotaz se nepodařilo odeslat. Zkuste to prosím později.' },
-    st: { queued: 'Ve frontě. Redakce odpovídá přes den zhruba do hodiny.', working: 'Rychlý odhad se počítá, obvykle minutu až tři.', gone: 'Dotaz už ve frontě není.' },
+    st: { queued: 'Ve frontě. Redakce odpovídá dvakrát denně, kolem 9.30 a 17.30.', working: 'Rychlý odhad se počítá, obvykle minutu až tři.', gone: 'Dotaz už ve frontě není.' },
     yes: 'Spíše ano', no: 'Spíše ne', even: 'Vyrovnané šance', day: 'Událost', declined: 'Na tohle noviny neodpovídají', inPaper: 'Tohle už noviny mají', read: 'Přečíst', how: 'Jak se to ověří', quick: 'Rychlý odhad', desk: 'Odpověď redakce',
     forget: 'Skrýt', pct: function (p) { return Math.round(p * 100) + ' %'; }, loc: 'cs-CZ'
   } : {
     sending: 'Sending…', sent: 'Received.', same: 'Someone has asked the same; here is the answer.',
     err: { short: 'Please name the subject in a few words.', long: 'The subject is too long.', link: 'Please name the subject without links or addresses.', characters: 'Please use words only, without special characters.', full: 'Too many questions today. Please try again tomorrow.', rate: 'Too many questions at once. Please try again in a minute.', down: 'The question could not be sent. Please try again later.' },
-    st: { queued: 'In the queue. The desk answers within about an hour during the day.', working: 'The quick estimate is being worked out, usually one to three minutes.', gone: 'The question is no longer in the queue.' },
+    st: { queued: 'In the queue. The desk answers twice a day, at about 09:30 and 17:30 CET.', working: 'The quick estimate is being worked out, usually one to three minutes.', gone: 'The question is no longer in the queue.' },
     yes: 'Probably yes', no: 'Probably not', even: 'Even chances', day: 'Event of', declined: 'The paper does not answer this', inPaper: 'The paper already has this', read: 'Read it', how: 'How it is checked', quick: 'Quick estimate', desk: 'Desk answer',
     forget: 'Hide', pct: function (p) { return Math.round(p * 100) + '%'; }, loc: 'en-GB'
   };

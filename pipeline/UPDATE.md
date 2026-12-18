@@ -7,6 +7,10 @@ The morning file in `data/editions/` is never changed. Everything this run produ
 
 **Reading web pages: never use the WebFetch tool** (decision of the publisher, 3 November 2026: WebFetch stops the run for a per-site approval that keeps expiring). Read pages from the shell with `node scripts/read.mjs <url>` (`--links` lists a front page's article links, `--grep "word|other"` keeps matching paragraphs, `--max` sets the length); it prints the title, the publication time and the text. If a site refuses (exit 2: Reuters, AP, FT, Politico, iROZHLAS) or is unreachable (exit 3: some Czech government sites), use WebSearch results or another outlet for the same fact, and record the site in `meta.unreachable`. Tell every agent you start the same thing, in its prompt. Use the script only to read; never submit forms or send data.
 
+## Weekend *(from 26 December 2026, METHODOLOGY 24)*
+
+On Friday the update works on the weekend edition (dated Sunday, events of Saturday and Sunday) like on any edition; its `frozen_at` must still be before Saturday begins. On Saturday there is no edition to update (none is dated Monday): make no commit and report "Víkend: bez aktualizace".
+
 ## 0. Setup
 
 1. Fetch `main`. If today's edition (dated D+2) is in `main`, branch `update/<D>` from `main`. If it is not there yet because the morning pull request is still awaiting approval, branch from `daily/<D>` instead, so the update sits on top of it.
@@ -24,7 +28,7 @@ Write the findings to `work/<D+2>/afternoon.md`, each with time of publication a
 
 For each morning claim with a material new fact:
 
-1. Run the full ensemble again (EDITOR.md, steps 4 and 5): the five independent forecasters on their models from `config.ensemble_models`, combined as in step 4 (including `pipeline/calibration.json` when active), and the red team, each given the new fact with its link. Record every agent as in EDITOR.md step 4 (model, time, inputs). *(v5)* The revised figure follows EDITOR.md step 4b like a morning one: poll model for elections, market search on record, research when the forecasters span more than 15 points.
+1. Run the full ensemble again (EDITOR.md, steps 4 and 5): the independent forecasters of `config.ensemble_roles` (three from edition No. 60) on their models from `config.ensemble_models`, combined as in step 4 (including `pipeline/calibration.json` when active), and the red team, each given the new fact with its link. Record every agent as in EDITOR.md step 4 (model, time, inputs). *(v5)* The revised figure follows EDITOR.md step 4b like a morning one: poll model for elections, market search on record, research when the forecasters span more than 15 points.
 2. *(v3)* **Store every recomputation** in `checks` (claim, `at`, `agents`, `combined`, and the market price read at the same time if one exists), whatever its size.
 3. Publish a revision only if the new combined probability differs from the morning figure by at least `v3.revision_min_pp` (5 points) **or** `v3.revision_min_logit` (0.5 in log-odds; 96% → 99% qualifies). Below that the morning figure stands for readers, but the check is on record.
 4. *(v3)* Interval claims may be revised (`quantiles` instead of `probability`); revise the binary claims derived from them in the same update so they stay consistent.
@@ -77,7 +81,7 @@ If the file is missing, go on. A commit that holds only corrections is published
     { "claim": "interval-claim-id", "quantiles": {"q10": 47.5, "q50": 49.3, "q90": 51.0}, "reason": "…", "reason_cs": "…", "sources": [ … ] }
   ],
   "checks": [
-    { "claim": "claim-id", "at": "2026-10-25T12:55:00+01:00", "agents": [ …five entries as in EDITOR.md step 4… ], "combined": 0.71,
+    { "claim": "claim-id", "at": "2026-10-25T12:55:00+01:00", "agents": [ …one entry per forecaster as in EDITOR.md step 4… ], "combined": 0.71,
       "market": {"p": 0.70, "read_at": "…", "url": "…"} }
   ],
   "added": [ { …story in the same format as the morning edition, including cs… } ]

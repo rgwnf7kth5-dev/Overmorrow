@@ -62,7 +62,7 @@ Also run `node scripts/refdata/series.mjs` to add the new number results to the 
 
 ## 3b. Coverage: what the paper missed
 
-For the edition whose claims you just resolved (events of the previous day), write `data/coverage/<edition id>.json` by this fixed procedure, version `coverage-1`, so that the choice cannot be bent after the fact:
+For the edition whose claims you just resolved (events of the previous day; for a weekend edition, METHODOLOGY 24, both its days, written once in the run that resolves its Sunday claims, with every event recording its `date`), write `data/coverage/<edition id>.json` by this fixed procedure, version `coverage-1`, so that the choice cannot be bent after the fact:
 
 1. Take the reference lists for that day, in this order: (a) Wikipedia "Portal:Current events" entry for the day; (b) the top stories of Reuters World and AP for the day; (c) for Czech events, the main stories of ČT24 and ČTK for the day.
 2. An event is **significant** if it happened on that day and appears in at least two of the lists (for Czech events: in both (c) lists, or in one of them and in (a) or (b)). Sport and financial market prices are excluded, as in the paper.

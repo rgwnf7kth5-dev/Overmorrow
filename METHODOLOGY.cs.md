@@ -22,6 +22,8 @@ Večerní redakce den předem odvede pomalou práci: vede výhled na 14 dní, vy
 | Predikované události | Den D+1 |
 | Vyhodnocení tvrzení tohoto vydání | V běhu v 6:00 dne D+2, kdy jsou výsledky dne známé |
 
+Od vydání s datem 27. prosince 2026 je vydání s nedělním datem víkendové, pro sobotu i neděli, vychází v pátek a žádné vydání nemá datum pondělí (oddíl 24).
+
 Vydání je tedy jeden den na titulní straně, druhý den ráno jde do archivu a třetí den ráno, v den, kterým je datováno, dostane výsledky.
 
 Nic, co vyjde najevo po `frozen_at`, se ve vydání nesmí použít. Když se mezi uzávěrkou a zveřejněním objeví rozhodující fakt, vydání se uzavře znovu a zapíše se nový čas.
@@ -117,7 +119,7 @@ Kde existují, použít nezávislé agregáty: predikční trhy (Polymarket, Kal
 
 Každé tvrzení začíná dvěma soubory. **Podklad** (dossier) obsahuje potvrzený termín, datovaná fakta se zdroji, základní četnost a rizika. Každý fakt nese zdroj, čas zveřejnění, čas, kdy jsme ho četli, a krátký podpůrný výňatek; agenturní zpráva převzatá několika médii se počítá jednou; průzkumy se berou z tabulek agentury a uvádějí, zda jde o platné hlasy, všechny hlasy, rozhodnuté respondenty, nebo pravděpodobné voliče; ekonomická čísla uvádějí, zda jde o první zveřejnění, nebo revizi. Samostatný soubor **signálů** obsahuje vše, co je samo pravděpodobností v jiném zápisu: ceny na trzích, kurzy sázkových kanceláří, predikční platformy a cizí modely, každý s časem odečtu a pokud možno s likviditou. Tržní cena je kotva pravděpodobnosti, proto do podkladu nepatří.
 
-Pak pracuje pět prognostiků, kteří nevidí čísla ostatních, ve dvou krocích. Nejdřív **slepý odhad** (`p_blind`) bez souboru signálů; pak se signály ukážou a každý dá konečný odhad (`p`). Ukládají se oba, takže lze měřit, zda nám trhy pomáhají, nebo nás jen kotví.
+Pak pracuje pět prognostiků (od vydání č. 60 tři, oddíl 24), kteří nevidí čísla ostatních, ve dvou krocích. Nejdřív **slepý odhad** (`p_blind`) bez souboru signálů; pak se signály ukážou a každý dá konečný odhad (`p`). Ukládají se oba, takže lze měřit, zda nám trhy pomáhají, nebo nás jen kotví.
 
 - **Od základní četnosti**: začne referenční třídou a upravuje opatrně;
 - **Od důkazů**: nejdřív si udělá vlastní rešerši a teprve pak čte společný podklad, aby aspoň jeden prognostik nebyl vázán výběrem faktů v podkladu;
@@ -239,7 +241,7 @@ Každé vydání nese verzi metody, podle které vzniklo (`method_version`; u st
 | 4 | č. 6 | 25. října 2026 | Výběr podle zpravodajské hodnoty; hlavní kauzy dne pokryté predikcí jejich dalšího kroku; ekonomická rubrika nejméně se třemi zprávami; ilustrační fotografie v každém vydání. |
 | 5 | č. 13 | 1. listopadu 2026 | Poučení z prvních 132 vyhodnocených tvrzení (oddíl 13). |
 | 6 | č. 15 | 2. listopadu 2026 | Poctivé měření: zapsaný stav zdrojů, potvrzení mimo skóre předpovědí, klíče událostí a kauz, základní model u každého tvrzení, nezávislý audit výsledků, historie překvapení, společná simulace propojených soubojů (oddíl 14) |
-| 7 | č. 60 | 18. prosince 2026 | Vyhodnocení po 57 vydáních (oddíl 23): žádný nový odhad kvůli faktům od jiných výrobců, pokud nejsou rozhodující, konec odhadů xAI z vlastního hledání a Googlu z podkladu, až pět číselných předpovědí a počty vedené rozpětím, opakovaná otázka nejvýš dvakrát týdně, datovaná vyhodnocení hlídaná validátorem |
+| 7 | č. 60 | 18. prosince 2026 | Vyhodnocení po 57 vydáních a rozhodnutí vydavatele (oddíly 23, 24): tři prognostici místo pěti, víkendové vydání od 27. prosince, žádný nový odhad kvůli faktům od jiných výrobců, pokud nejsou rozhodující, konec odhadů xAI z vlastního hledání a Googlu z podkladu, až pět číselných předpovědí a počty vedené rozpětím, opakovaná otázka nejvýš dvakrát týdně, datovaná vyhodnocení hlídaná validátorem |
 
 ## 13. Co nás naučilo prvních 132 výsledků
 
@@ -360,7 +362,7 @@ Co udělat nešlo: omyl u COP31 z 20. listopadu byl znám až 22., den po uzáv�
 
 **Jak vzniká.** Lehčí verzí oddílů 3 a 4. Tvrzení formuluje redakce, nikdy čtenář: jedno tvrzení ano/ne k otevřené otázce, o zítřku nebo o nejbližším dni do týdne, kdy se má stát něco ověřitelného, s kritériem, v němž odložená událost znamená „ne“, a s určeným zdrojem výsledku. Datovaná fakta pocházejí jen ze stránek, které byly skutečně otevřeny. Tři prognostici, kteří navzájem nevidí svá čísla (od základní míry, od nejnovějších zpráv s vlastním hledáním a nezávislý na jiném modelu), dají své odhady a výsledné číslo je geometrický průměr jejich šancí, držený mezi 3 % a 97 %. Není tu soubor signálů, oponentura ani odpolední aktualizace.
 
-**Dvě rychlosti.** Kde je zapnutý rychlý odhad, provede tyto kroky sám web s vlastním webovým hledáním modelů a odpoví během několika minut; odpověď je označena „Rychlý odhad“. Jinak, a také kdykoli rychlý odhad selže, odpoví redakce na přání ([`pipeline/REQUESTS.md`](pipeline/REQUESTS.md)) v běhu zhruba jednou za hodinu během dne; odpověď je označena „Odpověď redakce“. Večerní redakce vidí, na co se čtenáři ptali, a může téma zařadit mezi kandidáty příštího vydání, kde dostane plnou metodu; to, že se na téma někdo ptal, mu zpravodajskou hodnotu nepřidává a číslo sdělené čtenáři prognostici novin nikdy nevidí.
+**Dvě rychlosti.** Kde je zapnutý rychlý odhad, provede tyto kroky sám web s vlastním webovým hledáním modelů a odpoví během několika minut; odpověď je označena „Rychlý odhad“. Jinak, a také kdykoli rychlý odhad selže, odpoví redakce na přání ([`pipeline/REQUESTS.md`](pipeline/REQUESTS.md)) v běhu dvakrát denně, kolem 9.30 a 17.30 (do 18. prosince 2026 každou hodinu); odpověď je označena „Odpověď redakce“. Večerní redakce vidí, na co se čtenáři ptali, a může téma zařadit mezi kandidáty příštího vydání, kde dostane plnou metodu; to, že se na téma někdo ptal, mu zpravodajskou hodnotu nepřidává a číslo sdělené čtenáři prognostici novin nikdy nevidí.
 
 **Na co noviny neodpovídají.** Sport a ceny na trzích, stejně jako ve vydání; soukromé osoby a obvinění jmenovaných lidí; zdraví nebo smrt jmenované osoby; noční vzdušné útoky na Ukrajině (rozhodnutí vydavatele z 25. listopadu 2026); cokoli, co by mohlo pomoci někomu ublížit; a témata, v nichž se do týdne nemá stát nic ověřitelného.
 
@@ -420,3 +422,13 @@ Vydavatel 18. prosince 2026 požádal o celkové vyhodnocení předpovědí i no
 - **Kalibrace** zůstává pod automatickou chronologickou zkouškou z oddílu 4.6.
 
 Návrhy, které mění samotné noviny, jsou na vydavateli: víkendové vydání pro sobotu i neděli, ukázat čtenáři otevřenou otázku každé zprávy přímo ve zprávě, méně prognostiků a budoucnost redakce na přání.
+
+## 24. Rozhodnutí vydavatele po vyhodnocení (18. prosince 2026)
+
+Ze čtyř návrhů, které oddíl 23 nechal otevřené, vydavatel 18. prosince 2026 tři přijal a jeden odmítl: zprávy zůstávají psané jako zpravodajství, bez otevřené otázky v textu (pravidlo z vydání č. 7 platí dál).
+
+**Tři prognostici místo pěti** (od vydání č. 60). Tým tvoří prognostik od nejnovějších zpráv, ďáblův advokát a kotva (`config.ensemble_roles`). Volba vzešla ze záznamu, ještě před změnou: každá podmnožina pěti prognostiků byla ohodnocena na 642 tvrzeních, která šlo zkoušet chronologicky, s kalibrací pro každé vydání odhadnutou jen z výsledků známých před jeho uzávěrkou. Zprávy, ďáblův advokát a kotva dosáhli 0,1559, všech pět 0,1577; na 283 tvrzeních od vydání č. 34 0,1495 proti 0,1497. Prognostik od základní míry a outsider se už nespouštějí. Referenční třída zůstává v každém podkladu, a kde nesedí žádný trh ani model, kotva z ní vychází, včetně pravidel z oddílu 19 o malých třídách; rozdělení na načasování a výsledek (`p_held`, `p_if_held`) teď dává ďáblův advokát a kotva. Kalibrace se odhaduje na průměru týchž tří rolí za celý záznam (18. prosince: a = 0,253, b = 1,42; chronologická zkouška 0,1500 proti 0,1552 u prostého průměru). Stínový řádek „čtyři prognostici bez outsidera“ tím končí. Redakce na přání má dál vlastní tři role (oddíl 21).
+
+**Víkendové vydání** (od vydání s datem 27. prosince 2026; `config.weekend`). Soboty a neděle byly nejslabší dny: vydání č. 59 (sobota 19. prosince) mělo tři zprávy. Od vydání s datem neděle 27. prosince přináší vydání s nedělním datem události soboty i neděle (`weekend: true`, `events_end`). Připravuje se ve čtvrtek večer a vychází v pátek v 6.00, s odpolední aktualizací v pátek; nedělní tvrzení se tedy předpovídají dva dny dopředu. Žádné vydání nemá datum pondělí: v pátek večer redakce udržuje jen program a tabuli předpovědí, v sobotu ráno běh jen vyhodnocuje výsledky a v sobotu odpoledne aktualizace není. Vydání s datem úterý o pondělních událostech vychází v neděli ráno jako dosud. Sobotní tvrzení se vyhodnocují v pondělí ráno, nedělní v úterý ráno. Víkendová tvrzení se hodnotí spolu se všemi ostatními; vyhodnocení 15. ledna 2027 je uvede zvlášť, aby byl vidět delší výhled.
+
+**Redakce na přání dvakrát denně.** Při dvou otázkách za tři týdny hodinový běh (šestnáct denně) skoro pokaždé nic neodpovídal. Od 18. prosince běží kolem 9.30 a 17.30.

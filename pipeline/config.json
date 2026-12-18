@@ -16,11 +16,9 @@
   ],
   "cz_stories_min": 6,
   "ensemble_roles": [
-    "base-rate",
     "evidence",
     "adversarial",
-    "anchor",
-    "outsider"
+    "anchor"
   ],
   "extreme_share_max": 0.25,
   "extreme_below": 0.1,
@@ -30,11 +28,9 @@
   "calibration_prior_strength": 4,
   "extremize_max": 2.5,
   "ensemble_models": {
-    "base-rate": "opus",
     "evidence": "opus",
     "adversarial": "fable",
-    "anchor": "opus",
-    "outsider": "sonnet"
+    "anchor": "opus"
   },
   "contested_min": 3,
   "contested_band": [
@@ -84,7 +80,7 @@
       "version": 7,
       "from": 60,
       "date": "2026-12-18",
-      "label": "Evaluation after 57 editions: no forecaster rerun on other vendors' facts unless a fact is decisive, Google's dossier trial and xAI's own-search forecasts ended, up to five number forecasts with counts led by a range, a recurring question at most twice a week, dated reviews checked by the validator"
+      "label": "Evaluation after 57 editions: three forecasters (evidence, adversarial, anchor) instead of five, a weekend edition for Saturday and Sunday, no forecaster rerun on other vendors' facts unless a fact is decisive, Google's dossier trial and xAI's own-search forecasts ended, up to five number forecasts with counts led by a range, a recurring question at most twice a week, dated reviews checked by the validator"
     }
   ],
   "v3": {
@@ -416,8 +412,13 @@
     {
       "id": "2027-01-15",
       "due": "2027-01-15",
-      "what": "Review of method version 7 by the rules fixed in METHODOLOGY 23",
+      "what": "Review of method version 7 by the rules fixed in METHODOLOGY 23, with the three-forecaster ensemble against the record of five and weekend claims reported apart (section 24)",
       "record": "data/reviews/2027-01-15.md"
     }
-  ]
+  ],
+  "ensemble_roles_note": "From edition No. 60 (method version 7, publisher's decision of 18 December 2026): three forecasters. On 642 claims scored chronologically, evidence + adversarial + anchor with the calibration scored 0.1559 against 0.1577 for all five; base-rate and outsider are no longer run. Their roles live on in the dossier (the reference class) and in the anchor, which starts from the reference class where no market or model exists.",
+  "weekend": {
+    "_note": "METHODOLOGY 24, publisher's decision of 18 December 2026: from the edition dated `from`, the Sunday-dated edition is a weekend edition (weekend: true, events_end = its date) reporting the events of Saturday and Sunday; it is planned on Thursday evening and published on Friday at 06:00. No edition is dated Monday: on Friday evening the desk keeps only the agenda and the forecast board, and on Saturday the morning run only resolves and the afternoon run does nothing.",
+    "from": "2026-12-27"
+  }
 }
