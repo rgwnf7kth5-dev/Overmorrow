@@ -116,3 +116,10 @@ Opened 2026-12-19 (read times above):
 - Searches: 3 WebSearch queries (group composition; openpolis/Futuro Nazionale; budget confidence Monday) — result lists only, used to find the Il Post, L'Espresso, Open pages and camera.it/Leg19/1351.
 
 Refused or unreachable: none refused; the camera.it composition pages give no head counts through the script.
+
+## Added after the vendors' search (evening of 2026-12-19)
+
+Facts named by other vendors' models in their own search (15 listed across the claims using this dossier) and confirmed by our own agent on the page it read. Facts already in this dossier, facts that could not be confirmed on a read page, undated pages, forecasts, prices and opinions were left out.
+
+- Fanpage's live report of 6 October 2026 said the 226 yes votes on article 1 of the electoral law were 6 fewer than the 232 deputies the majority could count on in the Chamber, not counting President Fontana and Prime Minister Meloni; 4 centre-right deputies were on mission and 5 others did not vote. — https://www.fanpage.it/live/legge-elettorale-camera-voto-diretta-live-6-ottobre/ (published 2026-10-06T08:12:50+02:00 (live page, modified 2026-10-07T13:21:01+02:00), read 2026-12-19T21:12:33+01:00) "I voti favorevoli alla fiducia sono 226, 6 in meno rispetto ai numeri su cui la maggioranza può contare alla Camera (232, non contando il presidente Fontana e la presidente del Consiglio Meloni)."
+- In December 2022 the Assembly sent the 2023 budget bill back to the Budget Committee, and the confidence vote of 23 December 2022 was held on the committee's new text (A.C. 643-bis-A/R). — https://www.dottrinalavoro.it/notizie-c/camera-approvata-la-legge-di-bilancio-per-lanno-2023 (published 2022-12-24T11:41:06+00:00, read 2026-12-19T21:12:37+01:00) "nel nuovo testo predisposto dalla Commissione a seguito del rinvio deliberato dall’Assemblea (A.C. 643-bis-A/R )"
