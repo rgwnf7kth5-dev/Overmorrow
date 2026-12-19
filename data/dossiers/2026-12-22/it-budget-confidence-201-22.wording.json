@@ -1,0 +1,32 @@
+{
+ "claim": "In the Chamber's confidence vote on the 2027 budget bill on Monday 21 December 2026 at least 201 deputies, an absolute majority of the 400 seats, vote for the government.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-19T19:20:10Z",
+   "ambiguous": true,
+   "scenario": "If the only qualifying result is announced at 23:59:30 CET and records at least 201 votes in favour, a reader who treats '23:59' as including the full final minute would resolve YES, while a reader who follows the explicit 23:59:00 cutoff would resolve NO.",
+   "yes_requires": "The first result announced in the Chamber of Deputies during the Monday, 21 December 2026 CET window for a roll-call confidence vote on A.C. 3174-bis must record at least 201 votes in favour.",
+   "decided_by": "The Chamber's report or ANSA supplies the vote count. A count of 200 or fewer, or no qualifying result announced in the window, means NO. An announced result whose count is not yet readable remains pe"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-19T19:20:15Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The first roll-call vote on a question of confidence on bill A.C. 3174-bis whose result is announced in the Italian Chamber of Deputies on 21 December 2026 (00:00–23:59 CET) must record at least 201 votes in favour.",
+   "decided_by": "The official report of the Italian Chamber of Deputies or ANSA."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-19T19:20:53Z",
+   "ambiguous": true,
+   "scenario": "The Chamber's report and ANSA disagree on the number of votes in favour (for example 200 versus 201) or on which result was announced first, and the criterion gives no precedence between those sources.",
+   "yes_requires": "The first roll-call vote on the question of confidence on A.C. 3174-bis whose result is announced in the Chamber of Deputies between 00:00 and 23:59 CET on 21 December 2026 records 201 or more votes in favour.",
+   "decided_by": "The Chamber of Deputies' report or ANSA."
+  }
+ ]
+}

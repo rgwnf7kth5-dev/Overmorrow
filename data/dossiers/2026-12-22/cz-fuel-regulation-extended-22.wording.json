@@ -1,0 +1,32 @@
+{
+ "claim": "The Czech government decides by 23:59 on Monday 21 December 2026 to extend the regulation of maximum fuel prices beyond 31 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-19T19:21:46Z",
+   "ambiguous": true,
+   "scenario": "If the cabinet extends the diesel price cap but lets the petrol price cap expire, one reader could count that as extending the fuel-price regulation, while another could read 'petrol and diesel' as requiring both caps to continue.",
+   "yes_requires": "The Czech cabinet must approve, between 19:00 CET on 19 December and 23:59 CET on 21 December 2026, a regulation or resolution that keeps maximum fuel prices in force after 31 December 2026 under regulation 231/2026 Sb. or its successor. Postponing the decision or extending only the reduced diesel excise duty does not qualify.",
+   "decided_by": "The Czech cabinet's approval, as reported by vlada.gov.cz, the Czech Finance Ministry, or ČTK."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-19T19:22:03Z",
+   "ambiguous": true,
+   "scenario": "The cabinet extends the maximum price cap beyond 31 December 2026 for diesel only while letting the cap on petrol expire (or switches from a retail price cap to a maximum margin cap). Readers would differ on whether 'maximum prices of petrol and diesel (government regulation 231/2026 Sb. or its successor)' strictly requires retail price caps on both fuels to continue, or merely describes the existing regulation being extended in modified form.",
+   "yes_requires": "Between 19:00 CET on 19 December 2026 and 23:59 CET on 21 December 2026, the Czech cabinet approves a regulation or resolution under which maximum price regulation of petrol and diesel (regulation 231/2026 Sb. or a successor) applies after 31 December 2026, as stated by vlada.gov.cz, the Finance Ministry, or ČTK.",
+   "decided_by": "Official statements or reports by vlada.gov.cz, the Czech Finance Ministry, or ČTK regarding a Czech cabinet decision."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-19T19:32:17Z",
+   "ambiguous": true,
+   "scenario": "ČTK states that the cabinet approved that extension before the deadline, while vlada.gov.cz states that the cabinet only extended the reduced diesel excise duty or deferred the price-cap decision. One reader treats ČTK alone as enough under the 'or' source rule; another treats the official contradiction as no qualifying approval.",
+   "yes_requires": "Between 19:00 CET on 19 December 2026 and 23:59 CET on 21 December 2026, the Czech cabinet approves a regulation or resolution under which maximum prices for petrol and diesel (government regulation 231/2026 Sb. or its successor) apply after 31 December 2026, and that approval is stated by vlada.gov.cz, the Finance Ministry, or ČTK.",
+   "decided_by": "vlada.gov.cz, the Czech Finance Ministry, or ČTK"
+  }
+ ]
+}

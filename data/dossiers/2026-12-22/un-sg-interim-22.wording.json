@@ -1,0 +1,32 @@
+{
+ "claim": "The UN Security Council formally adopts on Monday 21 December 2026 a decision or recommendation naming a person to lead the United Nations as acting or interim Secretary-General after António Guterres’s term ends on 31 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-19T19:20:30Z",
+   "ambiguous": true,
+   "scenario": "If the Council formally adopts an oral decision naming an interim leader and a communiqué confirms it, but the Council adopts no written text, one reader could count it as an adopted decision while another could resolve NO because the criterion says that a text must be adopted.",
+   "yes_requires": "At a formal public or private meeting on 21 December 2026, the Security Council must adopt, within the specified New York time window, a resolution, decision, or recommendation to the General Assembly naming a person to serve as acting, interim, or caretaker Secretary-General, or as officer-in-charge exercising the Secretary-General’s functions after António Guterres’s term ends. Consultations or ",
+   "decided_by": "The Security Council’s formal adoption, as reported in a Council communiqué, a UN press release on press.un.org, UN News, AP, or Reuters."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-19T19:20:54Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "At a formal public or private meeting held between 00:00 and 23:59 New York time on 21 December 2026, the UN Security Council adopts a resolution, decision, or recommendation to the General Assembly naming a person as acting, interim, or caretaker Secretary-General, or as officer-in-charge exercising the Secretary-General's functions after António Guterres's term ends.",
+   "decided_by": "A Security Council communiqué, a UN press release (press.un.org), UN News, the Associated Press (AP), or Reuters."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-19T19:23:59Z",
+   "ambiguous": true,
+   "scenario": "Every listed source reports the same fact: at a formal meeting on 21 December 2026 the Council adopted a decision that a named person shall be officer-in-charge exercising the Secretary-General's functions from 1 January 2027, and the text is not addressed to the General Assembly. One reader treats 'to the General Assembly' as modifying only 'recommendation' and resolves YES; the other requires the adopted text to be directed to the General Assembly and resolves NO.",
+   "yes_requires": "At a formal Security Council meeting, public or private, held between 00:00 and 23:59 New York time on Monday 21 December 2026, the Council adopts a resolution, decision, or recommendation to the General Assembly naming a person as acting, interim, or caretaker Secretary-General, or as officer-in-charge exercising the Secretary-General's functions after António Guterres's term ends, and that adopt",
+   "decided_by": "A Council communiqué, a UN press release on press.un.org, UN News, AP, or Reuters, as the record of what the Security Council adopted at that meeting."
+  }
+ ]
+}

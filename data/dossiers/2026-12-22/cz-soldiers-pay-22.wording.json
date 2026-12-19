@@ -1,0 +1,32 @@
+{
+ "claim": "The Czech government approves on Monday 21 December 2026 an increase in the service pay of professional soldiers.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-19T19:22:08Z",
+   "ambiguous": true,
+   "scenario": "If the cabinet approves a bill to raise soldiers’ pay and sends it to Parliament, one reader could count the approved bill as an ‘other measure,’ while another could require cabinet approval of a measure that raises pay without further legislative approval.",
+   "yes_requires": "At a cabinet meeting on Monday 21 December 2026, within the stated CET window, the Czech cabinet must approve a regulation or other measure that raises professional soldiers’ pay scales or pay allowances. A proposal that is only discussed, withdrawn, interrupted, or postponed does not count.",
+   "decided_by": "The cabinet’s approval, as reported in the meeting results or a press release on vlada.gov.cz, at the cabinet press conference, by the Defence Ministry, or by ČTK."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-19T19:22:16Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Czech cabinet must approve a government regulation or other measure raising the pay scales or pay allowances of professional soldiers at a meeting held between 00:00 and 23:59 CET on Monday, 21 December 2026.",
+   "decided_by": "The Czech cabinet, as confirmed via vlada.gov.cz meeting results or press releases, the cabinet press conference, the Ministry of Defence, or ČTK."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-19T19:23:05Z",
+   "ambiguous": true,
+   "scenario": "vlada.gov.cz meeting results say the pay item was postponed or that ministers were only tasked to draft a later regulation, while ČTK or the Defence Ministry states the cabinet approved a pay rise that day. One reader treats any listed statement of approval as YES; another treats the official results, or the lack of an actual pay-raising measure, as NO.",
+   "yes_requires": "The Czech cabinet, at a meeting held between 00:00 and 23:59 CET on 21 December 2026, approves a government regulation or other measure that raises professional soldiers’ pay scales or pay allowances, and that approval is stated in the meeting results or a press release on vlada.gov.cz, at the press conference, by the Defence Ministry, or by ČTK.",
+   "decided_by": "Those co-equal public statements (vlada.gov.cz meeting results or press release, the press conference, the Defence Ministry, or ČTK); the criterion names no single deciding source or hierarchy."
+  }
+ ]
+}

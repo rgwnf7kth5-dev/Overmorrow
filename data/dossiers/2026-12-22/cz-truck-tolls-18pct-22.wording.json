@@ -1,0 +1,32 @@
+{
+ "claim": "The Czech government approves on Monday 21 December 2026 a regulation that raises the motorway toll rate for the most common category of lorries over 12 tonnes by at least 18%.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-19T19:20:14Z",
+   "ambiguous": true,
+   "scenario": "If an accepted source reports an approved rate of exactly CZK 7.03 per km but no percentage, one reader could resolve YES using the stated rate cutoff, while another could resolve NO because the increase from CZK 5.96 is about 17.95%, below 18%.",
+   "yes_requires": "The Czech cabinet must approve a government regulation during the specified 21 December 2026 CET window that raises the per-kilometre motorway toll for lorries over 12 tonnes with five or more axles and a Euro VI classification from CZK 5.96 by at least 18%, stated in the criterion as a new rate of at least CZK 7.03 per km.",
+   "decided_by": "The cabinet's approval and the approved rate or percentage increase, as reported by the Czech Transport Ministry, the Czech government, or ČTK. If a regulation is approved but neither figure is publis"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-19T19:20:24Z",
+   "ambiguous": true,
+   "scenario": "From the stated baseline of CZK 5.96/km, an 18% increase equals CZK 7.0328/km, so a new rate of exactly CZK 7.03/km is only a 17.95% increase. If the cabinet trims the proposed CZK 7.07/km rate to CZK 7.03/km (or if an unrounded current rate means the published percentage and the CZK 7.03 threshold diverge), one reader would resolve YES under 'to at least CZK 7.03 per km' while another would resolve NO because the increase is under 18%.",
+   "yes_requires": "At a cabinet meeting on Monday 21 December 2026 (00:00–23:59 CET), the Czech government must approve a regulation raising the per-kilometre motorway toll rate for lorries over 12 tonnes with five or more axles and Euro VI emissions (currently CZK 5.96/km) by at least 18% (stated as at least CZK 7.03/km), as reported by the Czech government, the Transport Ministry, or ČTK.",
+   "decided_by": "Official reporting by the Czech government, the Czech Transport Ministry, or the Czech News Agency (ČTK) regarding the cabinet's decision on 21 December 2026."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-19T19:22:08Z",
+   "ambiguous": true,
+   "scenario": "The named sources report approval of a new rate of exactly CZK 7.03/km for that category, described as an 18% rise. One reader treats CZK 7.03 as meeting the criterion’s stated floor and resolves YES; the other calculates 7.03/5.96 − 1 ≈ 17.95%, so not 18% or more, and resolves NO.",
+   "yes_requires": "The Czech cabinet, at a meeting held between 00:00 and 23:59 CET on Monday 21 December 2026, approves a government regulation that raises the per-kilometre motorway rate for lorries over 12 tonnes with five or more axles and Euro VI (now CZK 5.96/km) by 18% or more, to at least CZK 7.03/km, as reported by the Transport Ministry, the government, or ČTK.",
+   "decided_by": "Reports by the Czech Transport Ministry, the Czech government, or ČTK of what the cabinet approved at that meeting."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "claim": "The Czech government approves on Monday 21 December 2026 the deployment of soldiers of the Czech Army to help deal with the consequences of the cyberattack on the state's information systems.",
+ "runs": [
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-19T19:20:09Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Czech cabinet must approve a government regulation or resolution at a meeting held between 00:00 and 23:59 CET on 21 December 2026 allowing Czech Army soldiers to be deployed to help address the consequences of the cyberattack on state information systems.",
+   "decided_by": "Official press releases or meeting results on vlada.gov.cz, statements at the post-meeting press conference, or reporting by ČTK or ČT24."
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-19T19:20:11Z",
+   "ambiguous": true,
+   "scenario": "The cabinet approves a resolution permitting deployment only after a formal request from the affected authority, and no request is made that day. One reader counts the resolution as an authorization subject to a condition; another reads 'allowing soldiers to be deployed' as requiring permission that can be acted on immediately.",
+   "yes_requires": "The Czech cabinet must approve, at a meeting on Monday 21 December 2026 and within the stated 00:00–23:59 CET window, a government regulation or resolution authorizing Czech Army soldiers to help deal with the consequences of the cyberattack on state information systems. Soldiers need not actually deploy that day.",
+   "decided_by": "The cabinet's approval, as reported in a government press release or meeting results on vlada.gov.cz, at the post-meeting press conference, or by ČTK or ČT24."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-19T19:21:43Z",
+   "ambiguous": true,
+   "scenario": "The cabinet adopts a related measure, such as assigning army cyber specialists or military IT support to restore state systems, and the listed sources describe it differently—one as approval to deploy soldiers to deal with the cyberattack's consequences, another as expert assistance or a postponed or narrower item. Careful readers could disagree on whether that measure meets the criterion and on which source controls if they conflict.",
+   "yes_requires": "The Czech cabinet, at a meeting held between 00:00 and 23:59 CET on Monday 21 December 2026, approves a government regulation or resolution allowing soldiers of the Czech Army to be deployed to help deal with the consequences of the cyberattack on the state's information systems, and that approval is stated in a government press release or meeting results on vlada.gov.cz, at the post-meeting press",
+   "decided_by": "The Czech cabinet, as stated by vlada.gov.cz (press release or meeting results), the post-meeting press conference, ČTK, or ČT24."
+  }
+ ]
+}

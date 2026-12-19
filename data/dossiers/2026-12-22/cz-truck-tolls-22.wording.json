@@ -1,0 +1,32 @@
+{
+ "claim": "The Czech government approves on Monday 21 December 2026 a regulation raising toll rates for lorries on motorways and class-I roads.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-19T19:20:17Z",
+   "ambiguous": true,
+   "scenario": "If the cabinet approves an increase for motorways but leaves class-I road rates unchanged, one reader could resolve YES because the criterion requires a per-kilometre increase without specifying both road classes. Another could resolve NO because the claim explicitly says rates rise on motorways and class-I roads.",
+   "yes_requires": "At a cabinet meeting on 21 December 2026 between 00:00 and 23:59 CET, the Czech government must approve a regulation or amendment that raises per-kilometre toll rates for lorries over 3.5 tonnes. A smaller increase than proposed counts; withdrawal, interruption, or postponement without approval in the window does not.",
+   "decided_by": "The cabinet's approval, as reported in meeting results or a press release on vlada.gov.cz, at the cabinet press conference, by the Transport Ministry, or by ČTK."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-19T19:20:34Z",
+   "ambiguous": true,
+   "scenario": "The cabinet approves a compromise that raises toll rates only on motorways while leaving class-I road rates unchanged—satisfying the criterion as written, which omits road categories and allows a smaller rise, while contradicting the claim's requirement of 'motorways and class-I roads'—or approves a restructuring that raises per-kilometre rates for some lorry emission or weight classes while lowering them for others.",
+   "yes_requires": "At a meeting held on 21 December 2026 (00:00–23:59 CET), the Czech cabinet approves a government regulation or amendment raising per-kilometre toll rates for lorries (vehicles over 3.5 tonnes).",
+   "decided_by": "Official meeting results or press releases on vlada.gov.cz, statements at the cabinet press conference, the Transport Ministry, or the Czech News Agency (ČTK)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-19T19:32:19Z",
+   "ambiguous": true,
+   "scenario": "The approved text, as described by those sources, raises only some lorry per-kilometre rates (for example certain emission classes or axle categories, or motorways but not class-I roads) while others are unchanged or reduced, or the sources disagree on whether the item was approved or only adjusted. One reader treats any stated rise reported by any listed source as YES; another requires a general rise for lorries on both road classes, or treats a contradicted or merely selective change as NO.",
+   "yes_requires": "The Czech cabinet, at a meeting held on Monday 21 December 2026 between 00:00 and 23:59 CET, approves a government regulation (including an amendment to the toll-rate regulation for vehicles over 3.5 tonnes) that raises per-kilometre toll rates for lorries, and that approval is stated in the meeting results or a press release on vlada.gov.cz, at the press conference, by the Transport Ministry, or ",
+   "decided_by": "Statements in the cabinet meeting results or press release on vlada.gov.cz, the government press conference, the Transport Ministry, or ČTK."
+  }
+ ]
+}
