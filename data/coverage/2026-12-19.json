@@ -1,0 +1,58 @@
+{
+  "edition": "2026-12-19",
+  "checked_at": "2026-12-19T05:06:00+01:00",
+  "procedure": "coverage-1",
+  "note": "Deviation from coverage-1, as in the 2026-12-18 run: Reuters World and AP refuse scripted reading, so list (b) is replaced by the Al Jazeera and DW front pages (items of 18 Dec), counted together as one list ('b-substitute'). ČTK (ceskenoviny.cz) was unreachable (connection reset) and one web search did not yield its main stories of the day, so list (c) is ČT24 alone (front page plus its 'SOUHRN: Zásadní události pátku 18. prosince'); a Czech event then needs ČT24 plus Wikipedia or (b), and none qualified. Only front pages and the summary were read; the count is probably too low.",
+  "lists_read": [
+    "wikipedia (Portal:Current events/2026 December 18, read 19 Dec 04:01 UTC; only the 'Armed conflicts and attacks' section was present)",
+    "aljazeera + dw (front pages, items of 18 Dec, read 19 Dec 04:01 UTC), together one list as the substitute for list (b)",
+    "ct24 (front page, 'Právě se děje' and https://ct24.ceskatelevize.cz/clanek/media/souhrn-zasadni-udalosti-patku-18-prosince-380593, read 19 Dec 04:01 UTC)"
+  ],
+  "unreachable": [
+    "https://www.reuters.com/world and https://apnews.com: refuse scripted reading (not tried again; planning file records HTTP 401/403).",
+    "https://www.ceskenoviny.cz/: curl (35) connection reset; WebSearch returned no ČTK items of 18 Dec."
+  ],
+  "events": [
+    {
+      "title": "Luigi Mangione sentenced to more than 35 years in US federal prison for the stalking and killing of UnitedHealthcare chief Brian Thompson",
+      "scope": "world",
+      "lists": ["wikipedia", "b-substitute", "ct24"],
+      "source": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
+      "status": "dropped",
+      "note": "In the planning file's dropped list: 'fails the world bar (a US criminal sentencing; no effect on Europe) and the hour is unknown'."
+    },
+    {
+      "title": "UN Security Council adopts a resolution on the phased drawdown of UNIFIL in Lebanon during 2027, letting the peacekeepers keep assisting the Lebanese army",
+      "scope": "world",
+      "lists": ["wikipedia", "b-substitute"],
+      "source": "https://www.securitycouncilreport.org/whatsinblue/2026/12/un-interim-force-in-lebanon-unifil-vote-on-a-draft-resolution-on-the-missions-drawdown.php",
+      "status": "missed",
+      "note": "Nowhere in the planning file (only the MONUSCO renewal is in dropped). Announced in advance: UNIFIL's mandate ends 31 Dec 2026 (res. 2790) and France, the penholder, sought adoption of a drawdown resolution before the year's end; Security Council Report's What's In Blue gave the vote for 18 Dec at 12:00 EST (posted 18 Dec 09:43 EST, draft put in blue earlier). The world sweep read Security Council Report (the MONUSCO page) and the Council's December programme of work should have shown it. Sweep gap."
+    },
+    {
+      "title": "Migrant boat from Libya hits rocks off Lampedusa: at least 15 dead, including seven children",
+      "scope": "europe",
+      "lists": ["wikipedia", "b-substitute"],
+      "source": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
+      "status": "missed",
+      "note": "Not in the planning file. An unscheduled disaster, not announced in advance; no sweep gap."
+    },
+    {
+      "title": "US jury convicts a US soldier of wire fraud over Polymarket bets placed on inside knowledge of the planned capture of Nicolás Maduro",
+      "scope": "world",
+      "lists": ["b-substitute", "ct24"],
+      "source": "https://www.dw.com/en/top-stories/s-9097",
+      "status": "missed",
+      "note": "Not in the planning file. DW dates its item 19 Dec (UTC), ČT24 carried it at 01:51 on 19 Dec; taken as a Friday verdict US time, not verified. Whether the trial or verdict date was announced was not checked (a jury verdict has no fixed day); no sweep gap established."
+    }
+  ],
+  "not_qualified": [
+    "Covered stories not seen in two lists as read (not a coverage question): fr-budget-2027-final, eu-ukraine-clusters-approval, de-bundesrat-fuel-brake, de-bundesrat-afd-working-group (DW only), cz-slav-epic-settlement, cz-chamber-friday-third-readings, cz-fuel-caps, uk-retail-sales-november, jp-boj-december-decision. The morning dropped us-congress-last-day (US farm bill; DW only: 'Congress votes to ban Chinese cars') and folded de-bundesrat-care-reform into the fuel-brake story.",
+    "Czech, ČT24 only (ČTK unread): Interior Minister Metnar at the Chamber's security committee says full restoration after the cyberattack will take weeks to months (planning dropped list: 'no dated step on Friday'); 15th anniversary of Václav Havel's death; Senate's 30th-anniversary ceremonial assembly; Vystrčil's advent address; Orlen Unipetrol considers moving petrochemical production out of Czechia.",
+    "ČT24 only: attack on the Crimean bridge, traffic halted; Orlen stations in Slovakia stay closed after the cyberattack; Zaluzhnyi reported to resign as ambassador to the UK; US court bars use of Guantánamo for detaining migrants.",
+    "Not an event of 18 Dec: Congress's override of Trump's Epstein veto (Thursday 17 Dec, in the previous coverage file); Peru landslide (17 Dec, death toll rising to 19-21 in AJ, DW, ČT24).",
+    "Wikipedia only: Houthi attack on a power station in Jazan; six more bodies in the Asansol (Kulti) mine, toll 42 (Sunday explosion); US designates the Maniac Murder Cult a foreign terrorist organisation; mass shooting near a mosque in Zirkuh County, Iran (four dead).",
+    "b-substitute only: UN to appoint a caretaker after failing to pick a new secretary-general (planning dropped list: no vote dated for Friday); drones hit three ships off Romania; Eisenkot says Israeli troops stay in Gaza; US adds 47 entities to the trade blacklist; Sara Duterte accepts removal; Canada Supreme Court on random traffic stops; Kosovo protests after former PM detained; Trump calls Taiwan-made chips 'made in China'.",
+    "Excluded as sport or markets: none found among the items read."
+  ]
+}
