@@ -1,0 +1,28 @@
+{
+  "claim": "un-sg-interim-22",
+  "model": "claude-opus-5-5",
+  "started_at": "2026-12-19T19:19:48+01:00",
+  "finished_at": "2026-12-19T19:21:30+01:00",
+  "steps": [
+    {"n": 1, "action": "data", "target": "node scripts/refdata/slip.mjs un-security-council", "found": "UNSC slip rate 0.035 (0/6 own), but that applies only to a scheduled meeting; no evidence yet that a Monday 21 Dec meeting exists, and an interim SG appointment has almost no precedent (U Thant 1961).",
+     "belief": {"p": 0.35, "confidence": "low", "for": ["UNSC scheduled items rarely slip (3.5%) — schedule-slip.json"], "against": ["Interim-SG naming is unprecedented in modern practice and must survive P5 disagreement", "Exact-day window (Mon 21 Dec) is narrow"], "open": ["Is a formal Council meeting on 21 Dec scheduled?", "Is there a consensus caretaker candidate?", "Is the Council in holiday recess after 18 Dec?"]}},
+    {"n": 2, "action": "search", "target": "Security Council interim acting Secretary-General December 2026", "found": "Many 16-17 Dec reports of the 11th failed straw poll; interim leader described as likeliest outcome.",
+     "belief": {"p": 0.3, "confidence": "low", "for": ["Interim leader widely reported as likeliest fallback (search snippets, 16-17 Dec)"], "against": ["11th straw poll 16 Dec failed, P5 split (snippets)", "Exact-day window narrow"], "open": ["Is a meeting set for 21 Dec?", "Caretaker candidate consensus?"]}},
+    {"n": 3, "action": "read", "target": "https://www.latintimes.com/un-security-council-guterres-successor-interim-leader-602930", "found": "17 Dec (pub 15:22Z): Guterres says a caretaker probably installed on 1 Jan by Council and GA; Council's last working day before holiday break is Fri 18 Dec, final scheduled meeting.",
+     "belief": {"p": 0.22, "confidence": "low", "for": ["Guterres: Council and GA would probably install a caretaker on New Year's Day absent a deal — latintimes 2026-12-17"], "against": ["Council's last scheduled meeting before holidays is Fri 18 Dec — latintimes 2026-12-17", "Caretaker choice could be dogged by same P5 disagreement — latintimes/Reuters"], "open": ["Did 18 Dec meeting set a Monday 21 Dec date?", "Named caretaker candidate?"]}},
+    {"n": 4, "action": "read", "target": "https://www.latintimes.com/un-security-council-guterres-successor-interim-leader-602930 (--grep second pass)", "found": "Caretaker would not conduct diplomacy or appointments; diplomats said members would weigh next steps on 18 Dec.",
+     "belief": {"p": 0.22, "confidence": "low", "for": ["Guterres expects caretaker installed ~1 Jan — latintimes 2026-12-17"], "against": ["Last scheduled meeting 18 Dec before holiday — latintimes 2026-12-17", "No Monday date reported"], "open": ["Outcome of 18 Dec meeting", "Caretaker name"]}},
+    {"n": 5, "action": "search", "target": "Security Council Monday meeting interim Secretary-General Guterres successor December 18", "found": "No 18-19 Dec report found; only 16-17 Dec coverage.",
+     "belief": {"p": 0.2, "confidence": "low", "for": ["Caretaker expected by 1 Jan — latintimes 2026-12-17"], "against": ["Holiday break after 18 Dec", "No report of a 21 Dec meeting (search, snippets)"], "open": ["18 Dec outcome", "Caretaker name"]}},
+    {"n": 6, "action": "read", "target": "https://al-monitor.com/originals/2026/12/un-security-council-meets-last-ditch-effort-break-deadlock-over-un-chief", "found": "Redirected to Reuters 16 Dec (21:27Z): P5 to meet Thu 17 Dec on the crisis; UN Charter gives no guidance on a temporary chief; caretaker choice may face same disagreements.",
+     "belief": {"p": 0.2, "confidence": "low", "for": ["P5 met 17 Dec on leadership crisis — Reuters via al-monitor 2026-12-16"], "against": ["No Charter procedure for temporary chief; same disagreements possible — Reuters 2026-12-16", "Holiday break after 18 Dec — latintimes"], "open": ["Any 21 Dec meeting?", "Caretaker name"]}},
+    {"n": 7, "action": "search", "target": "UN Security Council interim secretary-general vote Monday December 21", "found": "Nothing newer than 17 Dec; no mention of a Monday 21 Dec meeting.",
+     "belief": {"p": 0.2, "confidence": "low", "for": ["Caretaker expected ~1 Jan — latintimes 2026-12-17", "P5 talks 17 Dec — Reuters 2026-12-16"], "against": ["No report of a 21 Dec meeting", "Holiday break after 18 Dec", "Possible GA route or letter-only route instead of Council meeting"], "open": ["18 Dec outcome", "Caretaker name"]}},
+    {"n": 8, "action": "submit", "target": "(also read https://jpost.com/international/article-918460 — duplicate of Reuters 16 Dec, nothing new)", "found": "Submitted: caretaker likely before 1 Jan, but nothing places a formal adoption on Mon 21 Dec specifically.",
+     "belief": {"p": 0.2, "confidence": "low", "for": ["Caretaker expected ~1 Jan — latintimes 2026-12-17", "P5 met 17 Dec — Reuters 2026-12-16"], "against": ["Council holiday break after 18 Dec — latintimes 2026-12-17", "No report of a 21 Dec meeting", "Caretaker choice may stall like the main race — Reuters 2026-12-16"], "open": ["Whether a formal meeting is set for 21 Dec", "Whether a caretaker name has consensus"]}}
+  ],
+  "p_blind": 0.2,
+  "p": 0.3,
+  "final_note": "Signals file: Kalshi kxunnextcare 'Catherine Pollard next UN caretaker before 1 Feb 2027' Yes 0.88 — indicates a consensus caretaker name exists, raising odds a formal act comes soon; but it is satisfied by any route/date up to 1 Feb and says nothing about Mon 21 Dec, a formal meeting, or Council (vs GA) adoption. Raised 0.20 -> 0.30.",
+  "searches": 3
+}

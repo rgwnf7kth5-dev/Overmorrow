@@ -1,0 +1,27 @@
+{
+  "claim": "cz-truck-tolls-18pct-22",
+  "model": "claude-opus-5-5",
+  "started_at": "2026-12-19T19:19:49+01:00",
+  "finished_at": "2026-12-19T19:20:40+01:00",
+  "steps": [
+    {"n": 1, "action": "data", "target": "node scripts/refdata/slip.mjs (cz-government-item)", "found": "Czech government agenda item slip rate 0.177 (prior 0.12, own 3/15, estimate); additional risk the approved rise is cut below 18%.",
+     "belief": {"p": 0.74, "confidence": "low", "for": ["Slip class cz-government-item: ~82% of agenda items approved on the day — pipeline/reference-data/schedule-slip.json"], "against": ["Items often withdrawn or deferred; rate could be trimmed in cabinet"], "open": ["Is the regulation on Monday 21 Dec agenda?", "Any coalition/industry pushback to reduce 18.5%?"]}},
+    {"n": 2, "action": "search", "target": "mýtné nákladní auta zvýšení 18,5 % vláda prosinec 2026", "found": "Coverage from Oct 2026 of the ministry proposal (18.5% motorway, 26.6% class I roads, from July 2027); hauliers object; no December agenda news in snippets.",
+     "belief": {"p": 0.73, "confidence": "low", "for": ["Ministry proposal 18.5% to CZK 7.07 sent to interministerial review — search snippets (ČTK, ČT24, Aktuálně, Oct 2026)"], "against": ["Hauliers (Česmad) oppose — snippet ČTK"], "open": ["Monday agenda confirmation", "Changes after interministerial review"]}},
+    {"n": 3, "action": "search", "target": "vláda pondělí 21. prosince mýtné nařízení schůze program", "found": "Only old unrelated results; no confirmation of Monday agenda.",
+     "belief": {"p": 0.72, "confidence": "low", "for": ["Proposal of 18.5% exists — ČTK 27 Oct 2026"], "against": ["No independent confirmation of the Monday agenda item"], "open": ["Monday agenda confirmation", "Rate changes after review"]}},
+    {"n": 4, "action": "read", "target": "https://www.ceskenoviny.cz/zpravy/ministerstvo-chce-od-pulky-pristiho-roku-zdrazit-mytne-o-185-procenta-/2893624", "found": "ČTK 27 Oct 2026: 5-axle Euro 6 >12 t from CZK 5.96 to 7.07/km (+18.5%), from mid-2027; minister Bednárik (SPD) strongly backs it citing low Czech tolls; revenue +1.6bn in 2027.",
+     "belief": {"p": 0.73, "confidence": "low", "for": ["Minister Bednárik (SPD, coalition) publicly committed; budget revenue counted (+CZK 1.6bn 2027) — ČTK 2026-10-27, read 2026-12-19T18:20Z"], "against": ["Česmad opposition; margin above threshold only 0.5 pp (7.07 vs 7.03) so any trim fails", "Agenda unconfirmed"], "open": ["Monday agenda confirmation", "Any trimming in review"]}},
+    {"n": 5, "action": "search", "target": "vláda projedná mýtné kamiony 7,07 Kč pondělí", "found": "No new December news; a 2014 result says the cabinet once interrupted a toll-rise debate.",
+     "belief": {"p": 0.72, "confidence": "low", "for": ["Proposal unchanged in all coverage found — ČTK 2026-10-27"], "against": ["Precedent: cabinet interrupted toll rise debate Oct 2014 (finance.cz snippet)"], "open": ["Monday agenda confirmation"]}},
+    {"n": 6, "action": "read", "target": "https://www.finance.cz/clanky/430211-vlada-prerusila-jednani-o-zvyseni-mytneho", "found": "2014-10-20: Sobotka cabinet interrupted toll-rise item over a side issue (Friday surcharge), postponed a week — illustrates deferral risk.",
+     "belief": {"p": 0.71, "confidence": "low", "for": ["Strong ministerial backing — ČTK 2026-10-27"], "against": ["2014 precedent of interruption over side issue — finance.cz 2014-10-20, read 2026-12-19T18:20Z", "Thin margin above 18% threshold"], "open": ["Monday agenda confirmation"]}},
+    {"n": 7, "action": "search", "target": "mýtné nařízení vlády zvýšení schválí vláda prosinec Bednárik kamiony 2027", "found": "No December-dated reports; nothing indicating changes to the rate or withdrawal.",
+     "belief": {"p": 0.72, "confidence": "low", "for": ["Proposal 18.5% stable since Oct; coalition minister driving it — ČTK 2026-10-27", "Slip base rate ~18% — schedule-slip.json"], "against": ["Agenda placement not independently verified", "Thin margin 7.07 vs 7.03", "Haulier opposition"], "open": ["Monday agenda confirmation"]}},
+    {"n": 8, "action": "submit", "target": "", "found": "Submit p_blind 0.72; signals file shows no markets, no outside models, no earlier figures, so final p unchanged.",
+     "belief": {"p": 0.72, "confidence": "low", "for": ["Proposal 18.5% to CZK 7.07 — ČTK 2026-10-27", "Slip base rate ~18% — schedule-slip.json"], "against": ["Agenda unverified; thin margin; haulier opposition; 2014 interruption precedent"], "open": ["Monday agenda confirmation"]}}
+  ],
+  "p_blind": 0.72,
+  "p": 0.72,
+  "searches": 4
+}
