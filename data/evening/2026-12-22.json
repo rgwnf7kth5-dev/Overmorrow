@@ -1,0 +1,248 @@
+{
+  "edition": "2026-12-22",
+  "frozen_at": "2026-12-20T21:45:00+01:00",
+  "summary": "The Italian government posed the confidence question on the 2027 budget on Sunday evening and the Chamber fixed the roll call for Monday at 20:00, so the chance of at least 201 votes being counted on Monday rises from 58% to 66%; the other stories had no material new fact.",
+  "summary_cs": "Italská vláda položila otázku důvěry k rozpočtu na rok 2027 už v neděli večer a Poslanecká sněmovna stanovila jmenovité hlasování na pondělí na 20:00, takže šance, že v pondělí bude sečteno nejméně 201 hlasů, stoupá z 58 % na 66 %; u ostatních zpráv se nic podstatného nezměnilo.",
+  "revisions": [
+    {
+      "claim": "it-budget-confidence-201-22",
+      "probability": 0.66,
+      "kind": "forecast",
+      "reason": "On Sunday evening Minister Ciriani posed the confidence question in the Chamber and the President fixed the roll call for Monday 21 December from 20:00, so the vote is now very likely to be counted on Monday (timing factor 83% → 94%); the expected count is unchanged.",
+      "reason_cs": "Ministr Ciriani v neděli večer ve Sněmovně položil otázku důvěry a předseda stanovil jmenovité hlasování na pondělí 21. prosince od 20:00, takže hlasování téměř jistě proběhne v pondělí (časový faktor 83 % → 94 %); očekávaný počet hlasů se nemění.",
+      "sources": [
+        {
+          "title": "Camera dei deputati, resoconto stenografico, seduta n. 764 (20 Dec 2026): posizione della questione di fiducia; votazione per appello nominale lunedì 21 dicembre alle ore 20",
+          "url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0764/stenografico.htm"
+        },
+        {
+          "title": "AGI, 20 Dec 2026: the budget goes back to committee to fix coverage; Tuesday calendar",
+          "url": "https://www.agi.it/politica/news/2026-12-20/manovra-copertura-bilancio-40522432/"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "claim": "it-budget-confidence-201-22",
+      "at": "2026-12-20T21:45:00+01:00",
+      "agents": [
+        {
+          "role": "evidence",
+          "model": "claude-opus-5-5",
+          "at_blind": "2026-12-20T21:40:58+01:00",
+          "inputs_blind": [
+            "own-research",
+            "new-facts",
+            "dossier"
+          ],
+          "q10_blind": 194,
+          "q50_blind": 207,
+          "q90_blind": 218,
+          "p_published_blind": 0.95,
+          "p_blind": 0.684,
+          "reason_blind": "Timing: the Chamber's report of sitting 764 shows Ciriani posed the confidence question at ~20:50 Sunday and the roll call is fixed for Monday 20:00 (declarations from 18:15), so the result should come ~21:00-21:45 Monday; the main pre-vote risk (posing slipping to Monday) is gone, leaving only a disrupted or suspended sitting that runs past midnight (p_published 0.95). Count: whipped, well-attended votes are the right reference: the three budget confidence votes in this legislature gave 221, 211 and 219 yes (Chamber reports), and the October 2026 electoral-law confidence votes gave 226-228 even with Futuro Nazionale's nine voting no (L'Espresso 6 Oct; dossier table). Since then four more deputies have left the majority (Sbardella, Sala, Patriarca, Pisano; their stance is unknown), and FNV voted no on 10 Dec and attacked the budget, so the ceiling at full attendance is about 222-226, and the budget turnout of 90-95% points to about 203-213. The left tail is fatter because the last two decree confidence votes drew only 178-180 yes on low attendance before Christmas, but budget votes have historically been whipped (333-377 present); QuiFinanza (17 Dec) confirms the Monday confidence / Tuesday final-vote calendar.",
+          "sources_blind": [
+            "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0764/stenografico.htm",
+            "https://www.agi.it/politica/news/2026-12-20/manovra-copertura-bilancio-40522432/",
+            "https://lespresso.it/c/politica/2026/10/6/legge-elettorale-camera-deputati-voto-fiducia/65154",
+            "https://quifinanza.it/politica/legge-di-bilancio-2027-calendario-date/1028399/",
+            "https://www.ilpost.it/2026/03/31/deputati-futuro-nazionale-roberto-vannacci-non-votato-fiducia-governo-meloni-decreto-bollette/",
+            "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0589/stenografico.htm",
+            "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0759/stenografico.htm"
+          ],
+          "at": "2026-12-20T21:41:32+01:00",
+          "inputs": [
+            "own-research",
+            "new-facts",
+            "dossier",
+            "signals"
+          ],
+          "q10": 194,
+          "q50": 207,
+          "q90": 218,
+          "p_published": 0.95,
+          "p_if_held": 0.72,
+          "p": 0.684,
+          "reason": "Unchanged from blind. The signals file has no matching market or outside forecast; the only Polymarket item found (Meloni out by 31 Dec, 0.017) supports a won vote but says nothing about the 201 threshold. From 'Our earlier figures in this case' I take only that our morning figures for the prerequisites (mandate 64%, confidence posed on Sunday 69%, floor debate 91%) are now overtaken by events: all three happened, per the sed0764 report and ANSA, so they add nothing beyond the higher p_published I already gave. Timing: confidence was posed at ~20:50 Sunday and the roll call is fixed for Monday 20:00, so the result should come ~21:00-21:45 (p_published 0.95). Count: anchored on whipped votes. The budget confidence votes in this legislature gave 221, 211 and 219 yes, and the October electoral-law votes gave 226-228 with FNV voting no. Taking off the four later departures from the majority (stance unknown) and FNV's continuing no puts the median near 207. The left tail is fatter because of December's low-attendance decree votes (178-180).",
+          "searches_agent_total": 6
+        },
+        {
+          "role": "adversarial",
+          "model": "claude-fable-5-2",
+          "at_blind": "2026-12-20T21:40:50+01:00",
+          "inputs_blind": [
+            "new-facts",
+            "dossier",
+            "reference-data"
+          ],
+          "q10_blind": 196,
+          "q50_blind": 207,
+          "q90_blind": 218,
+          "p_held_blind": 0.93,
+          "p_blind": 0.651,
+          "reason_blind": "The question was posed Sunday ~20:50 and the roll call is fixed for Monday 20:00, so the 24-hour rule is met and a result around 21:15-21:45 is the base case; what remains is a late start, a further coverage/technical hitch like Sunday's referral back to committee, or obstruction pushing the announcement past midnight (class slip rate 0.067, here slightly lower because the posing risk is gone but the start is an hour later than planned). The obvious answer is 'budget votes are whipped, 3 of 3 cleared 201 (211-221)'. The case against: those votes came from a majority of about 237; it is now roughly 228-232 on paper after Futuro Nazionale's nine went to 'no' and four more deputies left majority groups since October (stance unknown), so the same 89-93% majority turnout gives only about 203-214, and 201 needs about 87-88% turnout. The last two confidence votes gave 178 and 180, Sunday's procedural vote passed by only 29, and a 20:00 Monday roll call in Christmas week with the final vote not until Tuesday night invites absences and missions; the 2024 budget vote (211 of ~238, 333 present) shows budget turnout can be mediocre. I still put the median at 207 because the government has every reason to show an absolute majority on its last full budget and managed 226-228 when it whipped in October, but the margin over 201 is thin, so P(>=201 | held) is about 0.70 rather than near-certain.",
+          "at": "2026-12-20T21:41:55+01:00",
+          "inputs": [
+            "new-facts",
+            "dossier",
+            "reference-data",
+            "signals"
+          ],
+          "q10": 196,
+          "q50": 207,
+          "q90": 218,
+          "p_held": 0.93,
+          "p_if_held": 0.7,
+          "p": 0.651,
+          "reason": "Unchanged from blind: the signals file has no matching market or outside probability, and from 'Our earlier figures in this case' I take only that our three prerequisite claims (mandate 64%, posing 69%, floor debate 91%) all came true on schedule, which says nothing about the count and at most mildly supports the calendar holding. The question was posed Sunday ~20:50 and the roll call is fixed for Monday 20:00, so a result around 21:15-21:45 is the base case; the residual 7% is a late start, another coverage hitch like Sunday's referral back to committee, or obstruction past midnight. The obvious answer is 'budget votes are whipped, 3 of 3 cleared 201 (211-221)', but those came from a majority of about 237; it is now roughly 228-232 on paper (my inference from conflicting press counts) after Futuro Nazionale's nine went to 'no' and four more deputies left majority groups, so the same 89-93% turnout gives about 203-214 and 201 needs about 87-88%. The last two confidence votes gave 178 and 180, Sunday's procedural vote passed by only 29, and a 20:00 Monday roll call in Christmas week with the final vote not until Tuesday night invites absences. I keep the median at 207 because the government wants to show an absolute majority and reached 226-228 when it whipped in October, but the margin over 201 is thin."
+        },
+        {
+          "role": "anchor",
+          "model": "claude-opus-5-5",
+          "at": "2026-12-20T21:40:52+01:00",
+          "inputs": [
+            "signals",
+            "dossier",
+            "reference-data",
+            "new-facts"
+          ],
+          "q10": 195,
+          "q50": 208,
+          "q90": 220,
+          "p_held": 0.95,
+          "p_if_held": 0.77,
+          "p": 0.7315,
+          "reason": "Timing: the general slip rate (other-scheduled 0.067) was mostly about the posing sliding to Monday; with the question posed Sunday ~20:50 and the roll call fixed for Monday from 20:00 (result expected ~21:15-21:45, two hours before the window closes), I lift p_held from 0.826 to 0.95, leaving ~5% for a further referral, procedural hold-up or political shock. For the count I start from the wider class (22/73 at 201+, 2026 8/17, mean ~193) but weight the n=3 budget hint (221, 211, 219) and the whipped electoral-law votes (226-228 of a 232-seat majority per Fanpage, Oct 2026) much more, since budget votes draw 333-377 present; I then subtract for FNV's nine now voting no (already outside the 232) and four further departures since October (Sbardella, Sala, Patriarca, Pisano, stance unknown), giving a head count of roughly 228-232 and, at the 89-98% turnout seen on budget/whipped votes, a median near 208 with a wide low tail for pre-Christmas absences (the Nov-Dec decree votes were 178-180). The case record holds only pending process claims (mandate, posing, debate), all of which have now happened on schedule per the Sunday report, so it adds confidence in timing but nothing on the count; no market or published model exists. P(>=201 | held) = 0.77 from a two-piece normal through 195/208/220, so the 201+ claim is about 0.95 x 0.77 = 0.73."
+        }
+      ],
+      "combined": 0.6638,
+      "combination": {
+        "method": "derived probability × p_held, as in the morning (EDITOR 6a)",
+        "p_if_held": 0.7056,
+        "p_if_held_note": "kept at the morning derived figure: the new fact is about timing only (UPDATE 2a.4); the ensemble's mean quantiles would give 0.7607",
+        "p_held": 0.9408,
+        "p_held_note": "geometric mean of the odds of the adversarial (0.93) and anchor (0.95) forecasters",
+        "calibrated_for_comparison": 0.8005,
+        "platt": {
+          "a": 0.2704,
+          "b": 1.3997
+        },
+        "version": "2026-12-20"
+      },
+      "decomposition": {
+        "morning": {
+          "p_held": 0.8264,
+          "p_if_held": 0.7018
+        },
+        "evening": {
+          "p_held": 0.9408,
+          "p_if_held": 0.7056
+        },
+        "moved": "p_held",
+        "note": "The confidence question was posed on Sunday evening (expected on Monday morning) and the roll call fixed for Monday 20:00: a fact about when the vote happens, not how it comes out."
+      },
+      "market": null,
+      "market_note": "No matching market (signals file, searches of 19 Dec).",
+      "disagreement": {
+        "note": "Forecasters agree on timing (0.93–0.95) and on the count (P(≥201 | held) 0.70–0.77); no market involved."
+      },
+      "new_fact": {
+        "source": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0764/stenografico.htm",
+        "published": "2026-12-20 (sitting 764 ended at 20:52)",
+        "read_at": "2026-12-20T20:39:00Z"
+      },
+      "red_team": {
+        "at": "2026-12-20T21:43:00+01:00",
+        "model": "claude-opus-5-5",
+        "for_earlier": "Posing on Sunday removes one hurdle but the roll call now starts at 20:00, an hour later than planned; with two calls (1.5–2 h) and declarations from 18:15 that may overrun, the slack before midnight is under two hours, and the referral back over coverage shows a disorderly process. Weak: the 2025 precedent (posed on Sunday evening, vote on Monday from 20:20, result the same evening) fits almost exactly, so 0.83 for timing now looks too low.",
+        "for_larger": "Using the ensemble's own conditional (0.70–0.77, about 0.73) gives about 69%, the anchor alone 72%. Weak: the count medians (207–208) barely differ from the morning 206.7 and rest on no new count evidence, so moving p_if_held would break the timing-only guard.",
+        "verdict": "The revision to 66% is the stronger case; keep the interval. The 29-vote margin of Sunday's unnamed procedural vote is the only count-relevant signal tonight and is weak evidence that the count could come in lower; not a reason to send the claim back."
+      }
+    },
+    {
+      "claim": "it-budget-confidence-yes-22",
+      "at": "2026-12-20T21:45:00+01:00",
+      "agents": [
+        {
+          "role": "evidence",
+          "model": "claude-opus-5-5",
+          "at": "2026-12-20T21:41:32+01:00",
+          "inputs": [
+            "own-research",
+            "new-facts",
+            "dossier",
+            "signals"
+          ],
+          "q10": 194,
+          "q50": 207,
+          "q90": 218,
+          "at_blind": "2026-12-20T21:40:58+01:00",
+          "inputs_blind": [
+            "own-research",
+            "new-facts",
+            "dossier"
+          ],
+          "q10_blind": 194,
+          "q50_blind": 207,
+          "q90_blind": 218
+        },
+        {
+          "role": "adversarial",
+          "model": "claude-fable-5-2",
+          "at": "2026-12-20T21:41:55+01:00",
+          "inputs": [
+            "new-facts",
+            "dossier",
+            "reference-data",
+            "signals"
+          ],
+          "q10": 196,
+          "q50": 207,
+          "q90": 218,
+          "at_blind": "2026-12-20T21:40:50+01:00",
+          "inputs_blind": [
+            "new-facts",
+            "dossier",
+            "reference-data"
+          ],
+          "q10_blind": 196,
+          "q50_blind": 207,
+          "q90_blind": 218
+        },
+        {
+          "role": "anchor",
+          "model": "claude-opus-5-5",
+          "at": "2026-12-20T21:40:52+01:00",
+          "inputs": [
+            "signals",
+            "dossier",
+            "reference-data",
+            "new-facts"
+          ],
+          "q10": 195,
+          "q50": 208,
+          "q90": 220
+        }
+      ],
+      "quantiles": {
+        "q10": 195,
+        "q50": 207.3,
+        "q90": 218.7
+      },
+      "note": "Recomputed with the same ensemble; mean quantiles 195/207.3/218.7 against the morning 192/206.7/220.3. Not revised: the new fact (posing on Sunday, vote fixed for Monday 20:00) bears on timing, not on the count, and the medians barely moved."
+    }
+  ],
+  "meta": {
+    "afternoon_frozen_at": "2026-12-20T12:28:00+01:00",
+    "searched": "About 55 searches and page reads in all (Czech cabinet agent about 20, UN and data agent about 18, Italian story, forecasters and red team about 15).",
+    "not_revised": "No material new fact after the 12:28 freeze for: cz-cabinet-cyber-soldiers, cz-truck-tolls, cz-soldiers-pay (vlada.gov.cz notice of 18 Dec 12:02 unchanged; ČT24, ČTK, Seznam Zprávy, novinky, e15, zdopravy nothing new; Babiš said the cabinet might also adopt a resolution on a new Prague hospital, not one of our claims); cz-fuel-caps (no Sunday statement on extending regulation beyond 31 Dec; mf.gov.cz nothing new; Orlen news only about Slovakia); un-sg (reports of 20 Dec only repeat that the Council meets on Monday to try to formalise Catherine Pollard, with P5 backing as reported before; no draft or objection reported); ea-consumer-confidence and pl-industrial-output (no date change, no new consensus).",
+    "unreachable": [
+      "irozhlas.cz (HTTP 403)",
+      "odok.gov.cz (request blocked)",
+      "idnes.cz (consent wall)",
+      "journal.un.org and the un.org Security Council calendar (JavaScript only)",
+      "capitalfm.africa (HTTP 403)"
+    ]
+  }
+}
