@@ -1,0 +1,32 @@
+{
+ "claim": "The Diputación Permanente of Spain's outgoing Congress validates (convalida) on Tuesday 22 December 2026 Real Decreto-ley 43/2026, the caretaker government's decree extending the tax on banks' interest and commission margins to 2027.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-20T19:15:58Z",
+   "ambiguous": true,
+   "scenario": "If an eligible news outlet reports that the decree passed but the official session record shows that it failed, one reader could accept the news report as sufficient for YES while another could treat the official tally as controlling. The criterion gives no rule for resolving conflicting sources.",
+   "yes_requires": "The Diputación Permanente of Spain’s Congreso de los Diputados must vote on Real Decreto-ley 43/2026 of 24 November within the specified CET window on 22 December 2026, and the decisive vote must have more votes in favour than against. A defeat, a tie that persists after a repeat vote, or no vote within the window resolves NO. The claim stays pending only if the vote was held but its result has no",
+   "decided_by": "The tally in the Congreso’s tramit_DP_20261222_13 session record under Votaciones, or the result reported by Europa Press, EFE, or RTVE."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-20T19:16:00Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Diputación Permanente of Spain's Congreso de los Diputados must hold a vote between 00:00 and 23:59 CET on 22 December 2026 in which Real Decreto-ley 43/2026 of 24 November receives more votes in favour than against, resulting in its validation (convalidación).",
+   "decided_by": "Official voting records of the Congreso de los Diputados on congreso.es, or reports from Europa Press, EFE, or RTVE."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-20T19:18:42Z",
+   "ambiguous": true,
+   "scenario": "Those sources disagree: congreso.es shows the decree was rejected or records a passing vote only under a different session identifier, while one of Europa Press, EFE, or RTVE reports validation and another reports it was voted down or not voted. With no source hierarchy, and no rule on whether any single affirmative report is enough, one reader resolves YES and another NO.",
+   "yes_requires": "A vote held between 00:00 and 23:59 CET on 22 December 2026 in which the Diputación Permanente of the Congreso de los Diputados gives Real Decreto-ley 43/2026 of 24 November more votes in favour than against.",
+   "decided_by": "The congreso.es record tramit_DP_20261222_13 / Votaciones, or a report by Europa Press, EFE, or RTVE."
+  }
+ ]
+}

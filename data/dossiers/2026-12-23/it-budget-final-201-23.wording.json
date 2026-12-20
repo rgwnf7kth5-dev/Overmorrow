@@ -1,0 +1,32 @@
+{
+ "claim": "In the final vote on the 2027 budget bill (A.C. 3174-bis) in the Italian Chamber of Deputies on Tuesday 22 December 2026, at least 201 deputies, an absolute majority of the 400 seats, vote in favour.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-20T19:15:45Z",
+   "ambiguous": true,
+   "scenario": "If a qualifying tally is announced at 23:59:30 CET, one reader could include it because the criterion says 'between 00:00 and 23:59,' treating 23:59 as the entire last minute. Another could exclude it because the explicit event window ends at 23:59:00.",
+   "yes_requires": "The presiding officer must announce at least 201 votes in favour on the final vote on A.C. 3174-bis in the Italian Chamber of Deputies within the specified window on 22 December 2026 (CET).",
+   "decided_by": "The presiding officer’s announced tally, as recorded in the Chamber’s sitting report or reported by ANSA, AGI, or another major Italian outlet."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-20T19:15:47Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The presiding officer of the Italian Chamber of Deputies must announce, between 00:00 and 23:59 CET on Tuesday 22 December 2026, that 201 or more deputies voted in favour during the final vote (votazione finale) on the 2027 budget bill (A.C. 3174-bis).",
+   "decided_by": "The announcement of the presiding officer of the Chamber of Deputies, as recorded in the Chamber's official sitting report or reported by ANSA, AGI, or another major Italian news outlet."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-20T19:18:34Z",
+   "ambiguous": true,
+   "scenario": "The Chamber resoconto records 200 votes in favour for that announced votazione finale while ANSA reports 201; the criterion accepts either source with 'or' and no precedence, so one careful reader resolves NO from the official report and another resolves YES from ANSA.",
+   "yes_requires": "The presiding officer announces, in the Chamber of Deputies between 00:00 and 23:59 CET on 22 December 2026, the result of the votazione finale on A.C. 3174-bis, and the votes in favour in that announcement are 201 or more as stated in the Chamber's report of the sitting or as reported by ANSA, AGI, or another major Italian outlet.",
+   "decided_by": "The favourable-vote total announced by the presiding officer, as given in the Chamber's sitting report or reported by ANSA, AGI, or another major Italian outlet."
+  }
+ ]
+}

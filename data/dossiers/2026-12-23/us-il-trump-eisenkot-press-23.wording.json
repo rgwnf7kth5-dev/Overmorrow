@@ -1,0 +1,32 @@
+{
+ "claim": "Donald Trump and Israeli Prime Minister Gadi Eisenkot meet in person at Mar-a-Lago in Palm Beach, Florida, on Tuesday 22 December 2026 and appear together before reporters, each of them making remarks or answering questions on the record.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-20T19:15:49Z",
+   "ambiguous": true,
+   "scenario": "If they meet and both speak on the record before reporters at a different Palm Beach venue within the window, a reader applying the criterion literally could resolve YES because it does not specify a location. A reader treating Mar-a-Lago as a requirement of the claim could resolve NO.",
+   "yes_requires": "On Tuesday, December 22, 2026, between 00:00 and 23:59 EST, Trump and Eisenkot must meet in person and appear before reporters with both present and each speaking on the record. The claim specifies Mar-a-Lago in Palm Beach, Florida, as the meeting location.",
+   "decided_by": "Video evidence or reporting from the White House, the Israeli Prime Minister’s Office, AP, Reuters, the Times of Israel, the American Presidency Project pool reports, or another major outlet. If evide"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-20T19:15:53Z",
+   "ambiguous": true,
+   "scenario": "The claim explicitly requires the meeting to take place at Mar-a-Lago in Palm Beach, Florida, whereas the resolution criterion omits any location requirement; if the venue is moved to the White House or to Trump's nearby West Palm Beach golf club and all other conditions are met, readers would disagree on whether it resolves YES or NO. Additionally, if during an arrival photo opportunity one leader gives substantive remarks while the other only utters a brief pleasantry like 'Thank you' within earshot of the pool, readers could disagree on whether that satisfies 'speaks on the record' or falls",
+   "yes_requires": "Between 00:00 and 23:59 EST on 22 December 2026, Donald Trump and Israeli Prime Minister Gadi Eisenkot must meet in person (stated in the claim as taking place at Mar-a-Lago in Palm Beach, Florida) and appear together before reporters, with both men speaking on the record in any language during the joint press appearance.",
+   "decided_by": "Video evidence or reporting from the White House, the Israeli Prime Minister's Office, AP, Reuters, the Times of Israel, American Presidency Project pool reports, or another major news outlet."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-20T19:17:20Z",
+   "ambiguous": true,
+   "scenario": "They meet and both speak on the record to the press that day, but not at Mar-a-Lago. A reader applying only the criterion, which never requires that location, resolves YES; a reader treating the claim's Mar-a-Lago requirement as binding resolves NO. The same split can occur if Eisenkot only offers a brief greeting at a photo opportunity, because 'speaks' and 'remarks' have no minimum, or if the only record is a social-media video, which the criterion both accepts as 'video' and lists among insufficient social-media posts.",
+   "yes_requires": "Between 00:00 and 23:59 Eastern (EST) on 22 December 2026, Trump and Eisenkot meet in person and, with both present, appear before the press (joint press conference, meeting-room pool spray, or arrival/departure press-pool remarks or questions) and each speaks on the record, in any language.",
+   "decided_by": "Video, or reports from the White House, the Israeli Prime Minister's Office, AP, Reuters, the Times of Israel, American Presidency Project pool reports, or another major outlet."
+  }
+ ]
+}

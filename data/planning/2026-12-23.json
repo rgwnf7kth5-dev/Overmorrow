@@ -536,7 +536,29 @@
        "method": "derived",
        "note": "computed from the interval claim of the same story (derivedProb in scripts/lib.mjs); no separate forecast"
       },
-      "calibrated": null
+      "calibrated": null,
+      "shadow": {
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-20T19:11:58Z",
+         "p": 0.58,
+         "searches": 6,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-23/it-budget-final-201-23.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-20T19:13:28Z",
+         "p": 0.42,
+         "searches": 24,
+         "sources": 24,
+         "trace": "data/dossiers/2026-12-23/it-budget-final-201-23.research.json"
+        }
+       ]
+      }
      }
     }
    ],
@@ -748,6 +770,26 @@
          "p_blind": null,
          "p": 0.62
         }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-20T19:10:01Z",
+         "p": 0.77,
+         "searches": 4,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-23/us-il-trump-eisenkot-press-23.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-20T19:11:22Z",
+         "p": 0.76,
+         "searches": 6,
+         "sources": 13,
+         "trace": "data/dossiers/2026-12-23/us-il-trump-eisenkot-press-23.research.json"
+        }
        ]
       }
      }
@@ -823,7 +865,7 @@
        "source": "node scripts/refdata/slip.mjs other-scheduled (rate 0.067, own 15/223, estimate), 2026-12-20",
        "hint": {
         "class": "IMF Board dates for Ukraine reported in advance as an exact day (Dec 2024, Mar 2025, Jun 2025, Jul 2026): Board met that day and approved",
-        "rate": 1.0,
+        "rate": 1,
         "n": 4
        }
       },
@@ -939,7 +981,29 @@
        "p_if_held": 0.99,
        "p_if_not_held": 0
       },
-      "decomposition_note": "The adversarial forecaster and the anchor put the chance that the event takes place in the window at 0.85 and 0.86 (geometric mean 0.8551); the calibration lifts the published figure (0.91) above that, so p_held is recorded as the published figure divided by 0.99. For the morning run to settle with its own round."
+      "decomposition_note": "The adversarial forecaster and the anchor put the chance that the event takes place in the window at 0.85 and 0.86 (geometric mean 0.8551); the calibration lifts the published figure (0.91) above that, so p_held is recorded as the published figure divided by 0.99. For the morning run to settle with its own round.",
+      "shadow": {
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-20T19:13:09Z",
+         "p": 0.88,
+         "searches": 7,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-23/imf-ukraine-tranche-23.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-20T19:14:40Z",
+         "p": 0.89,
+         "searches": 18,
+         "sources": 12,
+         "trace": "data/dossiers/2026-12-23/imf-ukraine-tranche-23.research.json"
+        }
+       ]
+      }
      }
     }
    ],
@@ -1167,6 +1231,26 @@
          "p_blind": null,
          "p": 0.56
         }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-20T19:09:40Z",
+         "p": 0.46,
+         "searches": 7,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-23/es-bank-tax-decree-23.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-20T19:13:02Z",
+         "p": 0.63,
+         "searches": 24,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-23/es-bank-tax-decree-23.research.json"
+        }
        ]
       }
      }
@@ -1206,7 +1290,7 @@
        "source": "pipeline/reference-classes.json, own record 4 yes / 18 no",
        "hint": {
         "class": "PP–Vox regional Bureau deals announced before the constitutive session, 2026 (Castilla y León: day before)",
-        "rate": 1.0,
+        "rate": 1,
         "n": 1
        }
       },
@@ -1335,6 +1419,26 @@
          "at": "2026-12-20T19:20:00+01:00",
          "p_blind": null,
          "p": 0.5
+        }
+       ],
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-20T19:09:37Z",
+         "p": 0.24,
+         "searches": 4,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-23/es-pp-vox-mesa-23.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-20T19:12:36Z",
+         "p": 0.46,
+         "searches": 16,
+         "sources": 19,
+         "trace": "data/dossiers/2026-12-23/es-pp-vox-mesa-23.research.json"
         }
        ]
       }
@@ -1526,7 +1630,29 @@
        "p_if_held": 0.99,
        "p_if_not_held": 0
       },
-      "decomposition_note": "The adversarial forecaster and the anchor put the chance that the event takes place in the window at 0.93 and 0.93 (geometric mean 0.9300); the calibration lifts the published figure (0.96) above that, so p_held is recorded as the published figure divided by 0.99. For the morning run to settle with its own round."
+      "decomposition_note": "The adversarial forecaster and the anchor put the chance that the event takes place in the window at 0.93 and 0.93 (geometric mean 0.9300); the calibration lifts the published figure (0.96) above that, so p_held is recorded as the published figure divided by 0.99. For the morning run to settle with its own round.",
+      "shadow": {
+       "research": [
+        {
+         "provider": "openai",
+         "model": "gpt-6.2-sol",
+         "at": "2026-12-20T19:13:32Z",
+         "p": 0.93,
+         "searches": 5,
+         "sources": 25,
+         "trace": "data/dossiers/2026-12-23/cz-d35-litomysl-open-23.research.json"
+        },
+        {
+         "provider": "google",
+         "model": "gemini-4-carbon",
+         "at": "2026-12-20T19:15:42Z",
+         "p": 0.86,
+         "searches": 24,
+         "sources": 12,
+         "trace": "data/dossiers/2026-12-23/cz-d35-litomysl-open-23.research.json"
+        }
+       ]
+      }
      }
     }
    ],
@@ -1643,7 +1769,7 @@
         ],
         "q10_blind": 39.5,
         "q50_blind": 40.25,
-        "q90_blind": 41.0,
+        "q90_blind": 41,
         "p_published_blind": 0.95,
         "reason_blind": "MF Cenový věstník diesel caps: 42.28 (9 Dec), 41.87 (10 Dec), 41.37 (12-14 Dec), 40.62 (16 Dec), 40.27 (17 Dec), 40.13 (18 Dec), 40.30 (19-21 Dec, bulletin 149 of 18 Dec; 3-day average index 30.81 CZK/l, Unipetrol index frozen after a cyberattack). The downtrend has flattened; two more daily steps (21 Dec and 22 Dec bulletins) with typical moves of 0.1-0.5 CZK give a median near the last value. Publication on Tue 22 Dec is routine; small risk the pre-Christmas notice is issued on another day or covers a multi-day period issued earlier.",
         "sources_blind": [
@@ -1706,7 +1832,7 @@
          "what": "models.mjs quantiles 39.84 0.633 1.6 (reference = last cap 40.30 + mean two-step change -0.465; scale = series scale 0.4475 x sqrt2) -> q10 38.54, q50 39.84, q90 41.14",
          "value": 39.84
         },
-        "q10": 39.0,
+        "q10": 39,
         "q50": 40.3,
         "q90": 41.64,
         "p_published": 0.98,
@@ -1788,7 +1914,7 @@
      "quantiles": {
       "q10": 90.9,
       "q50": 102.933,
-      "q90": 115.0
+      "q90": 115
      },
      "scale": 5.82,
      "forecast": {
@@ -1825,7 +1951,7 @@
          "own-research"
         ],
         "q10_blind": 92.5,
-        "q50_blind": 101.0,
+        "q50_blind": 101,
         "q90_blind": 109.5,
         "p_published_blind": 0.96,
         "reason_blind": "November 2026 index jumped 11.4 points to 103.3 (released 24 Nov), far above the ~92 consensus, after October 91.9; the rise was attributed to lower post-midterm uncertainty. I found no December consensus; I place the median slightly below 103.3 for partial mean reversion after an outsized beat and amid persistent inflation and Fed rate hikes (AP, 29 Nov). The band is wide because recent surprises have been 10+ points. Release on Tue 22 Dec 10:00 ET is the normal last-Tuesday-adjusted schedule.",
@@ -1856,9 +1982,9 @@
          "dossier",
          "reference-data"
         ],
-        "q10_blind": 91.0,
-        "q50_blind": 103.0,
-        "q90_blind": 115.0,
+        "q10_blind": 91,
+        "q50_blind": 103,
+        "q90_blind": 115,
         "p_published_blind": 0.99,
         "reason_blind": "Consensus is 101.5 (Econoday, range 98.0-105.0) after 103.3; I set the median 1.5 above it, inside half a scale of 5.82. Reasons for the upside: the last two first prints beat consensus by 11.3 and 11.2 points, Michigan December rose to 55.7 then 56.4 (both above consensus, 4 and 18 Dec), AAA petrol fell to USD 3.34 from 3.69 a month earlier, claims are very low and there is no shutdown. The other side: the Fed raised rates on 9 Dec, November payrolls were flat (-6,000), world stocks are down over 2% on the month, and after May 2025's +10.7 surprise the next print missed by -6.0, so a fall into the low 90s is the tail I keep. The actual fell outside Econoday's range in 8 of the last 10 releases, hence the 24-point width; from our record (both earlier interval outcomes about 11 points above the consensus we built on) I take that width matters more than the centre here.",
         "at": "2026-12-20T19:18:22+01:00",
@@ -2228,7 +2354,7 @@
          "reference-data"
         ],
         "q10_blind": 2.4,
-        "q50_blind": 5.0,
+        "q50_blind": 5,
         "q90_blind": 7.6,
         "p_published_blind": 0.99,
         "reason_blind": "No polled consensus; the dossier's derived centre is 4.5. I lean higher: the base is weak (November 2025 +3.1 with one trading day fewer, when the unadjusted figure ran 2.4 points below the seasonally adjusted one), November 2026 has one trading day more, seasonally adjusted growth was 3.9% in October, and registrations of new cars were up 14.35% y/y (Samar, 3 Dec). The case for a low figure: November sentiment 4.3 points worse than a year earlier, ING sees consumption slowing through 2026, GUS's car category was only +1.1% in October, and the m/m route with last year's -3.3% gives 3.5. Median 5.0 is 0.5 from the reference, inside half a scale (1.26); misses of 1.7 points happened twice in ten months even with a consensus. GUS calendar confirms 22 Dec 09:30; slip rate 0/121.",
@@ -2239,7 +2365,7 @@
          "signals"
         ],
         "q10": 2.4,
-        "q50": 5.0,
+        "q50": 5,
         "q90": 7.6,
         "p_published": 0.99,
         "reason": "No market and no polled consensus; ING gives direction only. I sit 0.5 above the derived 4.5 centre (inside half a scale of 1.26): the base is weak (November 2025 +3.1 with one trading day fewer, unadjusted 2.4 points below seasonally adjusted), November 2026 has one trading day more, seasonally adjusted growth was 3.9% in October, and new-car registrations rose 14.35% y/y (Samar, 3 Dec). Downside: November sentiment 4.3 points worse than a year earlier, GUS's car category only +1.1% in October, and the month-on-month route gives 3.5. ING's own forecasts in the signals missed by up to 1.5 points (January, April), which supports the width. From our earlier figures I take nothing for the range (no earlier claim in this case; the too-timid note concerns yes/no calls), only that the release date deserves full confidence: GUS calendar confirms 22 Dec 09:30, slip 0/121."
@@ -3101,6 +3227,53 @@
     "moved": false,
     "recorded": false,
     "note": "Not recorded. The forecasters' figures (0.20, 0.10, 0.10) are almost wholly the chance that a caretaker resolution would be ruled to count. The desk's ruling, as on 19 December: the criterion asks for a resolution appointing the successor to António Guterres; a caretaker named for about two months while the selection goes on is not the successor, so the General Assembly's expected act on Catherine Pollard does not resolve the question YES. On that reading the forecasters put a regular appointment by 31 December at 0.01–0.045, within 5 points of the board's 0.07."
+   }
+  ]
+ },
+ "external_run": {
+  "at": "2026-12-20T19:30:02Z",
+  "providers": [
+   "openai gpt-6.2-sol",
+   "google gemini-4-argon",
+   "xai grok-4.7"
+  ],
+  "binary_claims": 6,
+  "forecasts": 0,
+  "contested": [
+   "es-pp-vox-mesa-23",
+   "es-bank-tax-decree-23",
+   "us-il-trump-eisenkot-press-23",
+   "it-budget-final-201-23",
+   "imf-ukraine-tranche-23",
+   "cz-d35-litomysl-open-23"
+  ],
+  "research": 0,
+  "wording_flags": [
+   {
+    "claim": "us-il-trump-eisenkot-press-23",
+    "flagged_by": [
+     "openai",
+     "google",
+     "xai"
+    ],
+    "file": "data/dossiers/2026-12-23/us-il-trump-eisenkot-press-23.wording.json"
+   },
+   {
+    "claim": "es-pp-vox-mesa-23",
+    "flagged_by": [
+     "openai",
+     "google",
+     "xai"
+    ],
+    "file": "data/dossiers/2026-12-23/es-pp-vox-mesa-23.wording.json"
+   }
+  ],
+  "failed": [
+   {
+    "claim": "imf-ukraine-tranche-23",
+    "provider": "xai",
+    "step": "wording",
+    "error": "xai: curl: (56) Recv failure: Connection reset by peer "
    }
   ]
  }
