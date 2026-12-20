@@ -87,3 +87,19 @@ If the file is missing, go on. A commit that holds only corrections is published
   "added": [ { …story in the same format as the morning edition, including cs… } ]
 }
 ```
+
+## Evening update *(from 21 December 2026, METHODOLOGY 25; a run of its own, "Overmorrow evening update", about 21:35)*
+
+The most expensive misses came from news published after the morning freeze and after the afternoon update (Costa's MFF box cancelled on the evening before; a strike called off overnight). The evening update is a last look on the eve of the events, with the same rules as the afternoon, and is scored with everything else.
+
+1. **Which edition.** Day D's evening updates the edition published that morning (dated D+2, events of D+1), like the afternoon. On Friday that is the weekend edition. On Saturday evening the weekend edition's Sunday claims (event window opening on Sunday) get a second evening look; Saturday's claims are out (their window has opened). On other days there is nothing extra.
+2. **What is new.** Only facts published after the afternoon update's `frozen_at` (or after the morning freeze if there was no afternoon update). Read the overnight sources of each story again (the dossier's primary sources, the reference front pages, ČT24, ČTK, Seznam Zprávy, the institution's own page) and the evening check's added facts.
+3. **Re-forecast** a claim with the full ensemble (the forecasters of `config.ensemble_roles`, EDITOR step 4, blind then with signals) only when a material new fact appears; store every recomputation in `checks`. The four guards of section 2a hold: the absence of news is not news, a market move alone is not a reason, the red team argues both ways, and every revision says whether the fact changes when the event happens or how it comes out. An outcome already reported is `kind: "confirmation"` and does not count as a forecast.
+4. **Write** `data/evening/<D+2>.json`, never the edition and never `data/updates/`:
+   ```json
+   { "edition": "2026-12-22", "frozen_at": "2026-12-20T21:50:00+01:00", "summary": "…", "summary_cs": "…",
+     "revisions": [ { "claim": "…", "probability": 0.31, "kind": "forecast", "reason": "…", "reason_cs": "…", "sources": [{"title": "…", "url": "https://…"}] } ],
+     "checks": [ { "claim": "…", "at": "…", "agents": [ … ], "combined": 0.44 } ] }
+   ```
+   Interval claims may be revised with `quantiles`, together with the binary claims derived from them. A revision must move the figure by at least 5 points or 0.5 in log-odds against the figure in force after the afternoon; smaller changes go into `checks`. Every revision is frozen before its own claim's event window opens (the validator checks it). On Saturday add the Sunday revisions to the existing file, each with its own `frozen_at`, and change nothing already in it. No stories are added in the evening.
+5. Validate and build; commit "Evening update <D> for edition <D+2>" to `main` and push. If nothing was recomputed, make no commit. Report in Czech, at most 4 lines: which figures moved (stated for the favourite, earlier → evening, and the fact), how many recomputations stayed below the threshold, or "Beze změn".

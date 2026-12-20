@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { pendingClaims, overdueClaims } from './lib.mjs';
-import { ROOT, loadEditions, correctionsFor, resultsFor, claimsOf, scoredClaims, summarise, brier, loadWatchlist, watchScore, watchProbAt, isInterval, intervalCloseness, intervalHit, intervalScore, scaledError, measuredClaims, allResults, slipTable, murphy, skill, loadCalibration, loadPublisher, loadConfig, methodVersion, brierInterval, eventKey, altCombos, loadCoverage, caseKey, baselineMap, statusQuoOf, auditRows, auditSample, marketBlend, shadowP, withVoices, empiricalRanges, geoMeanOdds, loadRequests } from './lib.mjs';
+import { ROOT, loadEditions, correctionsFor, resultsFor, claimsOf, scoredClaims, summarise, brier, loadWatchlist, watchScore, watchProbAt, isInterval, intervalCloseness, intervalHit, intervalScore, scaledError, measuredClaims, allResults, slipTable, murphy, skill, loadCalibration, loadPublisher, loadConfig, methodVersion, brierInterval, eventKey, altCombos, loadCoverage, caseKey, baselineMap, statusQuoOf, auditRows, auditSample, marketBlend, combine, shadowP, withVoices, empiricalRanges, geoMeanOdds, loadRequests } from './lib.mjs';
 import { REQ, scoredRequests } from './requests-core.mjs';
 
 const DIST = path.join(ROOT, 'dist');
@@ -35,7 +35,7 @@ const T = {
     stamp: { yes: 'Came true', no: 'Did not happen', void: 'Void', pending: 'Awaiting result', corrected: 'corrected', measured: 'Measured' },
     iv: { range: '80% range', actual: 'actual', inside: 'inside our range', outside: 'outside our range' },
     limited: (a, b, c, d) => `<b>Limited sources.</b> This edition was made with restricted access to its sources: ${a} of ${b} reference front pages read, ${c} of ${d} cited pages opened at the final check. The others rely on dated excerpts.`,
-    upd: { at: (t) => ` · updated ${t}`, banner: (t, r, a) => `<b>Afternoon update, ${t}.</b> ${r} forecast${r === 1 ? '' : 's'} revised, ${a} stor${a === 1 ? 'y' : 'ies'} added. Morning figures stay on record and are scored separately.`, morning: 'morning', afternoon: 'afternoon', why: 'Why it changed', added: 'Added in the afternoon update' },
+    upd: { at: (t) => ` · updated ${t}`, banner: (t, r, a) => `<b>Afternoon update, ${t}.</b> ${r} forecast${r === 1 ? '' : 's'} revised, ${a} stor${a === 1 ? 'y' : 'ies'} added. Morning figures stay on record and are scored separately.`, morning: 'morning', afternoon: 'afternoon', evening: 'evening', eveningBanner: (t, r) => `<b>Evening update, ${t}.</b> ${r} forecast${r === 1 ? '' : 's'} revised on the eve of the events. Earlier figures stay on record and are scored separately.`, why: 'Why it changed', added: 'Added in the afternoon update' },
     print: 'Print edition', printBtn: 'Print or save as PDF', printNote: 'One A4 page. Use your browser’s print dialog; choose “Save as PDF” to keep a copy.', printFoot: 'All reports are forecasts written before the events. Results and sources:',
     gave: (p) => `we gave it ${p}`, scale: ['Missed completely', 'Spot on'], scaleNote: 'The figure beside each result is the probability we gave that line in advance, not a success rate. Colour shows how close the forecast came: green when we gave a high probability to what actually happened, red when we gave it a low one.',
     evidence: 'Evidence',
@@ -65,7 +65,7 @@ const T = {
       verH: 'By version of the method', verNote: 'The method changes as we learn; each edition records the version it was made under, and old editions are never rescored under new rules. Only the latest version measures the method as it now stands.', verCols: ['Version', 'Editions', 'Claims', 'Events', 'Brier (90% interval)', 'Full forecaster record'],
       ver: { 1: 'Pilot and early editions (no recorded ensemble)', 2: 'Five recorded forecasters', 3: 'Event window, full record, derived numbers', 4: 'Selection by news value, economy desk', 5: 'Lessons from the first 132 results', 6: 'Honest measurement' },
       shadowH: 'Trials in the shadow', shadowNote: (gain, n, since) => `Methods we are testing. Each is computed or recorded beside the published figure and scored on exactly the same claims; none of them changes what we publish. A method goes live only after it beats the published figure by at least ${gain} on at least ${n} later claims. Until then a difference here proves nothing. The blend and the number ranges can be computed from stored data, so they also cover older claims; only claims frozen after the trial began (${since}) count towards the test.`,
-      shadowCols: ['Method', 'Claims', 'Since the trial began', 'Running stories', 'Brier', 'Published, same claims', 'Gain'], shadowRows: { blend: (w) => `Blend with the market (weight ${w})`, seq: 'Sequential researcher alone', seqPlus: 'Our forecasters plus the sequential researcher', ext: 'Other vendors’ models alone', extPlus: 'Our forecasters plus other vendors’ models', res: 'Other vendors’ models with their own search, alone', resPlus: 'Our forecasters plus other vendors’ models with their own search', noOutsider: 'Four forecasters, without the outsider', smallClass: 'Reference class under 10 cases: figure kept between 15% and 85%', caseDrift: 'Figure moved by the running story’s earlier surprises' },
+      shadowCols: ['Method', 'Claims', 'Since the trial began', 'Running stories', 'Brier', 'Published, same claims', 'Gain'], shadowRows: { blend: (w) => `Blend with the market (weight ${w})`, seq: 'Sequential researcher alone', seqPlus: 'Our forecasters plus the sequential researcher', ext: 'Other vendors’ models alone', extPlus: 'Our forecasters plus other vendors’ models', res: 'Other vendors’ models with their own search, alone', resPlus: 'Our forecasters plus other vendors’ models with their own search', noOutsider: 'Four forecasters, without the outsider', smallClass: 'Reference class under 10 cases: figure kept between 15% and 85%', caseDrift: 'Figure moved by the running story’s earlier surprises', fable: 'Evidence and anchor forecasters on the stronger model (Fable 5.2)' },
       shadowExplain: 'Blend: where a prediction market matches the claim, our figure and the market price are averaged in log-odds with a weight fixed in advance. Sequential researcher: one more forecaster who works without the shared dossier, searches step by step and rewrites a short statement of belief after every step. Other vendors’ models: forecasters on models from other companies, because models of one family tend to make the same mistakes. With their own search: the same models given only the claim, for at most three contested claims an edition, each searching with its vendor’s own tool, so that they differ in what they find as well as in how they judge.', shadowExtOff: 'Other vendors’ models are not switched on yet.',
       shadowIvH: 'Number ranges', shadowIvNote: 'The empirical range is the analysts’ consensus plus or minus the size of surprise that covered 80% of our earlier number forecasts, using only results known before the freeze.', shadowIvCols: ['Range', 'Results', 'Inside the 80% range', 'Interval score'], shadowIvRows: ['Published range', 'Empirical range'], shadowNone: '–',
       comboH: 'Combination rules compared', comboNote: 'All morning figures, frozen at the same time. Each rule is set against our published morning figure on exactly the same claims, so read across a row, not down the table. The blind ensemble is the estimate made before the signals file, which holds other people’s models and consensus as well as markets, so a gain over it does not show that markets helped.', comboCols: ['Rule', 'Claims', 'Brier', 'Our Brier, same claims', 'Skill vs coin'], comboRows: { pub: 'Published morning figure', geo: 'Geometric mean of odds', mean: 'Plain mean', median: 'Median', blind: 'Blind ensemble (before the signals file)', market: 'Market or bookmaker', base: 'Base rate' }, comboEmpty: 'No resolved claim has a full forecaster record yet.',
@@ -145,7 +145,7 @@ const T = {
     stamp: { yes: 'Vyšlo', no: 'Nevyšlo', void: 'Neplatné', pending: 'Čeká na výsledek', corrected: 'opraveno', measured: 'Změřeno' },
     iv: { range: '80% rozpětí', actual: 'skutečnost', inside: 'v našem rozpětí', outside: 'mimo naše rozpětí' },
     limited: (a, b, c, d) => `<b>Omezené podklady.</b> Toto vydání vzniklo s omezeným přístupem ke zdrojům: přečteno ${a} z ${b} referenčních titulních stran, při závěrečné kontrole otevřeno ${c} z ${d} citovaných stránek. Zbytek stojí na datovaných výňatcích.`,
-    upd: { at: (t) => ` · aktualizováno ${t}`, banner: (t, r, a) => `<b>Odpolední aktualizace, ${t}.</b> Změněné predikce: ${r}, přidané zprávy: ${a}. Ranní čísla zůstávají v záznamu a hodnotí se zvlášť.`, morning: 'ráno', afternoon: 'odpoledne', why: 'Proč se to změnilo', added: 'Přidáno v odpolední aktualizaci' },
+    upd: { at: (t) => ` · aktualizováno ${t}`, banner: (t, r, a) => `<b>Odpolední aktualizace, ${t}.</b> Změněné predikce: ${r}, přidané zprávy: ${a}. Ranní čísla zůstávají v záznamu a hodnotí se zvlášť.`, morning: 'ráno', afternoon: 'odpoledne', evening: 'večer', eveningBanner: (t, r) => `<b>Večerní aktualizace, ${t}.</b> Změněné predikce v předvečer událostí: ${r}. Dřívější čísla zůstávají v záznamu a hodnotí se zvlášť.`, why: 'Proč se to změnilo', added: 'Přidáno v odpolední aktualizaci' },
     print: 'Tisková verze', printBtn: 'Vytisknout nebo uložit jako PDF', printNote: 'Jedna strana A4. Použijte tisk v prohlížeči; volbou „Uložit jako PDF“ si uložíte kopii.', printFoot: 'Všechny zprávy jsou predikce napsané před událostmi. Výsledky a zdroje:',
     gave: (p) => `dávali jsme tomu ${p}`, scale: ['Vůbec nevyšlo', 'Přesně vyšlo'], scaleNote: 'Číslo u výsledku je pravděpodobnost, kterou jsme tvrzení dali předem, ne úspěšnost. Barva ukazuje, jak blízko byla predikce skutečnosti: zelená, když jsme tomu, co se opravdu stalo, dávali vysokou pravděpodobnost, červená, když nízkou.',
     evidence: 'Doklad',
@@ -175,7 +175,7 @@ const T = {
       verH: 'Podle verze metody', verNote: 'Metoda se mění podle toho, co se učíme; každé vydání nese verzi, podle které vzniklo, a stará vydání se podle nových pravidel nepřehodnocují. Metodu v dnešní podobě měří jen poslední verze.', verCols: ['Verze', 'Vydání', 'Tvrzení', 'Události', 'Brier (90% interval)', 'Úplný záznam prognostiků'],
       ver: { 1: 'Pilot a první vydání (bez zaznamenaného týmu)', 2: 'Pět zaznamenaných prognostiků', 3: 'Okno události, úplný záznam, odvozená čísla', 4: 'Výběr podle zpravodajské hodnoty, ekonomika', 5: 'Poučení z prvních 132 výsledků', 6: 'Poctivé měření' },
       shadowH: 'Zkoušky ve stínu', shadowNote: (gain, n, since) => `Metody, které zkoušíme. Každá se počítá nebo zaznamenává vedle zveřejněného čísla a hodnotí se na přesně stejných tvrzeních; žádná nemění to, co vychází. Metoda se nasadí, až když zveřejněné číslo překoná aspoň o ${gain} na nejméně ${n} pozdějších tvrzeních. Do té doby rozdíl v této tabulce nic nedokazuje. Směs a číselná rozpětí lze spočítat z uložených dat, proto zahrnují i starší tvrzení; do zkoušky se počítají jen tvrzení uzavřená po jejím začátku (${since}).`,
-      shadowCols: ['Metoda', 'Tvrzení', 'Od začátku zkoušky', 'Běžící příběhy', 'Brier', 'Zveřejněno, stejná tvrzení', 'Zisk'], shadowRows: { blend: (w) => `Směs s trhem (váha ${w})`, seq: 'Postupný rešeršér sám', seqPlus: 'Naši prognostici a postupný rešeršér', ext: 'Modely jiných výrobců samy', extPlus: 'Naši prognostici a modely jiných výrobců', res: 'Modely jiných výrobců s vlastním hledáním samy', resPlus: 'Naši prognostici a modely jiných výrobců s vlastním hledáním', noOutsider: 'Čtyři prognostici, bez outsidera', smallClass: 'Referenční třída pod 10 případů: číslo držené mezi 15 % a 85 %', caseDrift: 'Číslo posunuté o dřívější překvapení v téže kauze' },
+      shadowCols: ['Metoda', 'Tvrzení', 'Od začátku zkoušky', 'Běžící příběhy', 'Brier', 'Zveřejněno, stejná tvrzení', 'Zisk'], shadowRows: { blend: (w) => `Směs s trhem (váha ${w})`, seq: 'Postupný rešeršér sám', seqPlus: 'Naši prognostici a postupný rešeršér', ext: 'Modely jiných výrobců samy', extPlus: 'Naši prognostici a modely jiných výrobců', res: 'Modely jiných výrobců s vlastním hledáním samy', resPlus: 'Naši prognostici a modely jiných výrobců s vlastním hledáním', noOutsider: 'Čtyři prognostici, bez outsidera', smallClass: 'Referenční třída pod 10 případů: číslo držené mezi 15 % a 85 %', caseDrift: 'Číslo posunuté o dřívější překvapení v téže kauze', fable: 'Prognostik od zpráv a kotva na silnějším modelu (Fable 5.2)' },
       shadowExplain: 'Směs: kde tvrzení odpovídá predikční trh, průměrujeme naše číslo a cenu trhu v logaritmu šancí s vahou stanovenou předem. Postupný rešeršér: další prognostik, který pracuje bez společného dossieru, hledá krok za krokem a po každém kroku přepíše krátký zápis svého úsudku. Modely jiných výrobců: prognostici na modelech jiných firem, protože modely jedné rodiny dělají stejné chyby. S vlastním hledáním: tytéž modely dostanou jen tvrzení, nejvýš u tří sporných tvrzení vydání, a každý hledá nástrojem svého výrobce, takže se liší i v tom, co najdou, nejen v úsudku.', shadowExtOff: 'Modely jiných výrobců zatím nejsou zapnuté.',
       shadowIvH: 'Číselná rozpětí', shadowIvNote: 'Empirické rozpětí je konsenzus analytiků plus minus překvapení, které pokrylo 80 % našich dřívějších číselných předpovědí; počítá se jen z výsledků známých před uzávěrkou.', shadowIvCols: ['Rozpětí', 'Výsledky', 'Uvnitř 80% rozpětí', 'Intervalové skóre'], shadowIvRows: ['Zveřejněné rozpětí', 'Empirické rozpětí'], shadowNone: '–',
       comboH: 'Srovnání pravidel spojování', comboNote: 'Všechno jsou ranní čísla zamčená ve stejný čas. Každé pravidlo stojí proti našemu zveřejněnému rannímu číslu na přesně stejných tvrzeních, takže se čte po řádcích, ne po sloupci. Slepý tým je odhad před souborem signálů, v němž jsou kromě trhů i cizí modely a konsenzus; zlepšení oproti němu proto neukazuje, že pomohly trhy.', comboCols: ['Pravidlo', 'Tvrzení', 'Brier', 'Náš Brier, stejná tvrzení', 'Dovednost proti minci'], comboRows: { pub: 'Zveřejněné ranní číslo', geo: 'Geometrický průměr šancí', mean: 'Prostý průměr', median: 'Medián', blind: 'Slepý tým (před souborem signálů)', market: 'Trh nebo sázková kancelář', base: 'Základní četnost' }, comboEmpty: 'Zatím není vyhodnocené žádné tvrzení s úplným záznamem prognostiků.',
@@ -407,7 +407,7 @@ ${signupBox(L)}
 }
 
 function masthead(L, ed, latestDate, printHref) {
-  const top = ed ? L.forecastEdition(fmtStamp(ed.frozen_at, L)) + (ed.update ? L.upd.at(hhmm(ed.update.frozen_at)) : '') : L.forecastPaper;
+  const top = ed ? L.forecastEdition(fmtStamp(ed.frozen_at, L)) + (ed.evening ? L.upd.at(hhmm(ed.evening.frozen_at)) : ed.update ? L.upd.at(hhmm(ed.update.frozen_at)) : '') : L.forecastPaper;
   const line = ed
     ? `<span>${fmtEdition(ed, L)}</span><span>No. ${ed.number}${ed.pilot ? ` · ${L.pilot}` : ''}${printHref ? ` · <a href="${printHref}">${L.print}</a>` : ''}</span><span>${L.reporting(fmtEvents(ed, L))}</span>`
     : `<span>${L.writtenAhead}</span><span>${L.latest}: <a href="${link(L, '/')}">${fmtDate(latestDate, L, DAY)}</a></span>`;
@@ -468,7 +468,7 @@ function likelihood(claim, results, show, L) {
   }
   const revised = claim.update && claim.morning !== null && claim.morning !== undefined && claim.morning !== claim.probability;
   const figure = revised
-    ? `<s title="${L.upd.morning}">${pctNum(claim.morning, L)}</s> → <b>${pctNum(claim.probability, L)}</b> <small>${L.upd.afternoon} ${hhmm(claim.update.frozen_at)}</small>`
+    ? `<s title="${L.upd.morning}">${pctNum(claim.morning, L)}</s> → ${claim.update.stage === 'evening' && claim.afternoon !== null && claim.afternoon !== undefined ? `<s title="${L.upd.afternoon}">${pctNum(claim.afternoon, L)}</s> → ` : ''}<b>${pctNum(claim.probability, L)}</b> <small>${claim.update.stage === 'evening' ? L.upd.evening : L.upd.afternoon} ${hhmm(claim.update.frozen_at)}</small>`
     : `<b>${pctNum(claim.probability, L)}</b>`;
   const why = revised && claim.update.reason ? `<p class="why"><b>${L.upd.why}:</b> ${esc(claim.update.reason)}${(claim.update.sources || []).filter((x) => x.url).map((x) => ` <a href="${esc(x.url)}">${esc(x.title)}</a>`).join(';')}</p>` : '';
   return `<div class="lk${revised ? ' rev' : ''}"><span class="bar" aria-hidden="true"><i style="width:${Math.round(claim.probability * 100)}%"></i></span><span>${esc(claim.label)}: ${figure}</span>${show ? stampFor(r, L, claim) : ''}</div>${why}${
@@ -660,7 +660,7 @@ function editionMain(original, L, isLatest = false) {
 
   const sa = ed.meta?.source_access;
   const limitedBanner = sa?.limited ? `<p class="updbanner">${L.limited(sa.reference?.read, sa.reference?.total, sa.factcheck?.opened, sa.factcheck?.total)}</p>` : '';
-  const updBanner = ed.update ? `<p class="updbanner">${L.upd.banner(hhmm(ed.update.frozen_at), ed.update.revisions, ed.update.added)}</p>` : '';
+  const updBanner = (ed.update ? `<p class="updbanner">${L.upd.banner(hhmm(ed.update.frozen_at), ed.update.revisions, ed.update.added)}</p>` : '') + (ed.evening ? `<p class="updbanner">${L.upd.eveningBanner(hhmm(ed.evening.frozen_at), ed.evening.revisions)}</p>` : '');
   if (L === T.cs) {
     // Czech edition: two desks side by side, foreign news left, domestic right; tabs on narrow screens.
     const enSec = new Map(); for (const sc of original.sections || []) for (const id of sc.stories) enSec.set(id, sc.name);
@@ -989,7 +989,7 @@ function calibrationSvg(bins, L) {
 }
 
 function trackBlock(editions, L) {
-  if (!editions.some((e) => e.update)) return '';
+  if (!editions.some((e) => e.update || e.evening)) return '';
   const A = L.acc;
   const morning = scoredClaims(editions, 'morning'), latest = scoredClaims(editions, 'latest'), fc = scoredClaims(editions, 'forecast');
   const isRev = (r) => r.update && r.morning !== null && r.morning !== undefined;
@@ -1155,6 +1155,17 @@ function shadowBlock(editions, L) {
   const smallClassCap = (r) => { const b = r.forecast?.base_rate, n = typeof b?.hint?.n === 'number' ? b.hint.n : b?.n; if (typeof n !== 'number' || n >= 10) return null; return Math.min(0.85, Math.max(0.15, r.probability)); };
   const mkt = (r) => (typeof r.forecast?.market?.p === 'number' && r.forecast.market.p > 0 && r.forecast.market.p < 1 ? r.forecast.market.p : null);
   const plus = (kind) => (r) => { const p = shadowP(r, kind); return p === null ? null : withVoices(r, kind === 'sequential' ? [p] : (r.forecast.shadow[kind] || []).map((e) => e.p).filter((x) => x > 0 && x < 1)); };
+  // Added 20 Dec 2026 (METHODOLOGY 25): the same recipe as the published figure, with the forecasters that also ran on
+  // the stronger model (forecast.shadow.fable: [{role, model, p}]) put in place of ours. Same claims, same combination.
+  const began25 = Date.parse('2026-12-21T00:00:00Z');
+  const fable = (r) => {
+    const fx = r.forecast?.shadow?.fable, ag = r.forecast?.agents;
+    if (!Array.isArray(fx) || !fx.length || !Array.isArray(ag)) return null;
+    const sub = ag.map((a) => { const x = fx.find((e) => e.role === a.role && e.p > 0 && e.p < 1); return x ? { ...a, p: x.p } : a; });
+    let p = combine(sub, r.forecast.combination?.method === 'calibrated' ? r.forecast.combination : null);
+    if (r.forecast.market_blend && typeof r.forecast.market?.p === 'number') p = marketBlend(p, r.forecast.market.p, r.forecast.market_blend.w);
+    return Math.min(0.99, Math.max(0.01, p));
+  };
   const R = A.shadowRows;
   const lines = [
     ...(S.market_blend?.weights || []).map((w) => line(R.blend(L.locale === 'cs-CZ' ? String(w).replace('.', ',') : String(w)), (r) => (mkt(r) === null ? null : marketBlend(r.probability, mkt(r), w)))),
@@ -1162,6 +1173,7 @@ function shadowBlock(editions, L) {
     line(R.ext, (r) => shadowP(r, 'external')), line(R.extPlus, plus('external')),
     ...(S.external?.research ? [line(R.res, (r) => shadowP(r, 'research')), line(R.resPlus, plus('research'))] : []),
     line(R.noOutsider, noOutsider, began19), line(R.smallClass, smallClassCap, began19), line(R.caseDrift, caseDrift, began19),
+    line(R.fable, fable, began25),
   ];
   const extOn = S.external?.enabled && (S.external.providers || []).some((p) => p.model);
   let out = `<h2 id="shadow">${A.shadowH}</h2><p>${A.shadowNote(num3(cfg.v6?.backtest_min_gain ?? 0.002, L), cfg.v6?.backtest_min_test ?? 100, fmtDate(S.adopted, L, { day: 'numeric', month: 'long', year: 'numeric' }))}</p><p>${A.shadowExplain}${extOn ? '' : ` ${A.shadowExtOff}`}</p>${tbl2(A.shadowCols, lines)}`;

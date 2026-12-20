@@ -80,7 +80,7 @@
       "version": 7,
       "from": 60,
       "date": "2026-12-18",
-      "label": "Evaluation after 57 editions: three forecasters (evidence, adversarial, anchor) instead of five, a weekend edition for Saturday and Sunday, no forecaster rerun on other vendors' facts unless a fact is decisive, Google's dossier trial and xAI's own-search forecasts ended, up to five number forecasts with counts led by a range, a recurring question at most twice a week, dated reviews checked by the validator"
+      "label": "Evaluation after 57 editions: three forecasters (evidence, adversarial, anchor) instead of five, a weekend edition for Saturday and Sunday, no forecaster rerun on other vendors' facts unless a fact is decisive, Google's dossier trial and xAI's own-search forecasts ended, up to five number forecasts with counts led by a range, a recurring question at most twice a week, dated reviews checked by the validator; from 20 December 2026 also an evening update on the eve of the events, our record by kind of question in every dossier, a blend with matching markets from edition No. 62 and a shadow trial of the stronger model"
     }
   ],
   "v3": {
@@ -361,6 +361,21 @@
       "external_check": "Live from edition No. 34 (morning of 23 November 2026), by the publisher's decision of 22 November: when a vendor model's own-search figure is gap or more from our figure, the morning run checks the facts and sources that model cited (scripts/external-gaps.mjs, EDITOR step 4d), adds the verified ones to the dossier and lets the five forecasters rerun on them. The vendors' numbers never reach the forecasters; only verified facts do. The backtest of 22 November on 503 resolved claims found that the same models reading our dossier add little (Brier 0.1508 published, 0.1496 with GPT and Gemini as extra voices), because everybody reads the same facts; this step uses what differs, the facts they find.",
       "external_roles": "Publisher's decision of 22 November 2026 after the backtest on 501 resolved claims (the three models reading our dossier: Brier 0.1511, the same as the published figure; Grok alone 0.168): the dossier trial ends for OpenAI and xAI (dossier: false) and goes on for Google only. The models are used where they differ from ours, in what they find and in an independent look: (1) own search for up to research.claims_max claims, whose facts the evening check verifies and adds to the dossiers before the final figures (check); (2) agenda: each evening before the desk, what is scheduled for E+2 (PLANNER step 3); (3) resolve: an independent outcome for claims falling due, before the morning resolver (RESOLVER step 2); (4) factcheck: background facts of the published stories, checked after publication, confirmed errors become corrections in the afternoon update (UPDATE); (5) wording: what each model reads the criterion to require, flagged when flag_at of them see an ambiguity; (6) the counter-argument each model gives with its search, read by the red team (EDITOR step 5). All calls are made by scripts/external-run.mjs and scripts/external-desk.mjs in scheduled tasks of the environment that holds the keys. No vendor figure ever reaches our forecasters; facts reach them only after one of our agents has confirmed them on the page.",
       "external_wording": "flag_at is 3, all three models, since the first run (22 November 2026): OpenAI and xAI called 9 and 7 of 10 criteria ambiguous and Google none, so two of three flagged 7 of 10 claims, too many to mean anything. Look at this again after a week of runs."
+    },
+    "fable": {
+      "enabled": true,
+      "adopted": "2026-12-20",
+      "model": "fable",
+      "roles": [
+        "evidence",
+        "anchor"
+      ],
+      "claims_max": 8,
+      "band": [
+        0.2,
+        0.8
+      ],
+      "_note": "METHODOLOGY 25: the evidence and anchor forecasters run a second time on Claude Fable 5.2 for up to claims_max open claims an edition, recorded in forecast.shadow.fable and scored on the accuracy page with the published recipe. Goes live only by the rule of section 16 (0.002 on 100 later claims), at the review of 15 January 2027 at the earliest."
     }
   },
   "requests": {
@@ -420,5 +435,10 @@
   "weekend": {
     "_note": "METHODOLOGY 24, publisher's decision of 18 December 2026: from the edition dated `from`, the Sunday-dated edition is a weekend edition (weekend: true, events_end = its date) reporting the events of Saturday and Sunday; it is planned on Thursday evening and published on Friday at 06:00. No edition is dated Monday: on Friday evening the desk keeps only the agenda and the forecast board, and on Saturday the morning run only resolves and the afternoon run does nothing.",
     "from": "2026-12-27"
+  },
+  "market_blend": {
+    "_note": "METHODOLOGY 25, publisher's decision of 20 December 2026: where forecast.market matches the claim (same question, deadline and settlement), the published figure averages the ensemble figure and the market price in log-odds with the weight fixed in advance on 9 November 2026 (0.5). On the 65 matched claims to 20 December: ours 0.131, market 0.126, blend 0.126; on 36 claims to 24 November the market was also ahead (0.141 against 0.148).",
+    "from_edition": 62,
+    "weight": 0.5
   }
 }

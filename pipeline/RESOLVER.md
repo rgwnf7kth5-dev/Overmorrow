@@ -54,6 +54,9 @@ Commit `pipeline/calibration.json` with the results. *(v5)* The correction switc
 
 Also run `node scripts/refdata/series.mjs` to add the new number results to the history. *(v6)* Record the first published figure, never a later revision.
 
+
+- *(From 20 December 2026, METHODOLOGY 25.)* After the results, run `node scripts/refdata/type-record.mjs --json` and commit `pipeline/reference-data/type-record.json`, so that the evening desk reads our record by kind of question as it stands.
+
 ## 3a. Audit *(v6)*
 
 `node scripts/audit.mjs sample` lists the results in the fixed sample that have not been audited, without their recorded outcome. Hand that list, and nothing else from the repository, to one separate agent on `config.v6.audit_model`. It must not open the repository or the site; it applies each criterion from the evidence, as in step 2, and answers `yes`, `no`, `measured` with `value`, `void`, or `unresolved` if the evidence does not settle it. Write its answers to `data/audits/<edition>.json` as `{"edition": "…", "entries": [{"claim", "outcome", "value", "evidence", "note", "at", "model"}]}`, without changing them.

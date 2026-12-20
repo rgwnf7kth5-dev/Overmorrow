@@ -24,6 +24,7 @@ A newspaper written two days ahead, in English (default) and Czech (/cs/), with 
 | `data/dossiers/YYYY-MM-DD/` | Research dossiers behind each claim of that edition. |
 | `data/postmortems.md` | Reviews of confident misses and of badly designed claims. |
 | `data/publisher/YYYY-MM-DD.json` | The publisher's own probabilities on that edition's claims, scored separately (METHODOLOGY 11). |
+| `data/evening/YYYY-MM-DD.json` | The evening update of that edition (METHODOLOGY 25): revisions on the eve of the events, after the afternoon update. |
 | `data/reviews/YYYY-MM-DD.md` | Dated evaluations of the method and the paper (`config.reviews`), with their full tables. |
 | `data/audits/YYYY-MM-DD.json` | Independent re-resolution of a fixed sample of results (RESOLVER 3a). Append-only. |
 | `data/requests/<id>.json` | Readers' questions and the paper's answers (METHODOLOGY 21), one file per question; scored apart from the paper. |
@@ -86,6 +87,10 @@ Stories are chosen by news value; the biggest running stories of the day (`meta.
 After the evaluation of 57 editions (METHODOLOGY section 23, tables in `data/reviews/2026-12-18.md`): the evening check no longer reruns the five forecasters on other vendors' facts unless a fact is decisive (`config.shadow.external.check.rerun`); xAI's own-search forecasts (`research_claims: false`) and Google's dossier forecasts (`dossier: false`) have ended; up to five interval claims per edition, and a story whose question is a count leads with the range; a recurring question runs at most twice a calendar week (`config.recurring`, a validator warning); reviews are dated in `config.reviews` and the validator warns when one is overdue without its record in `data/reviews/`. The next review is on 15 January 2027.
 
 Also from the publisher's decisions of the same day (METHODOLOGY section 24): three forecasters instead of five (`config.ensemble_roles`: evidence, adversarial, anchor; `scripts/calibrate.mjs` fits on the same three roles over the whole record); from the edition dated 27 December 2026 the Sunday-dated edition is a weekend edition for Saturday and Sunday (`weekend: true`, `events_end`; `config.weekend`), planned on Thursday and published on Friday, with no Monday-dated edition, which the validator enforces; the readers' desk runs twice a day.
+
+## Further steps of 20 December 2026
+
+METHODOLOGY section 25: an evening update (`data/evening/`, scheduled task "Overmorrow evening update", about 21:35; `pipeline/UPDATE.md`); our record by kind of question (`node scripts/refdata/type-record.mjs`, `pipeline/reference-data/type-record.json`, refreshed by the resolver); a blend with matching markets from edition No. 62 (`config.market_blend`, `forecast.market_blend`, recomputed by the validator); a shadow trial of the evidence and anchor forecasters on Fable 5.2 (`config.shadow.fable`, `forecast.shadow.fable`, a row on the accuracy page); and up to three claims a day named in the morning report for the publisher's own figures.
 
 ## Search: the Spider
 

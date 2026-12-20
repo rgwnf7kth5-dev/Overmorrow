@@ -1,6 +1,6 @@
 // Checks every edition and resolution file against the rules in METHODOLOGY.md.
 // Exits with code 1 on any error. Run: node scripts/validate.mjs
-import { auditRows, auditSample, loadAudits, resultsFor, loadEditions, loadResolution, loadCorrections, loadConfig, claimsOf, loadUpdate, mergeUpdate, loadWatchlist, geoMeanOdds, combine, isInterval, loadSlip, loadCalibration, loadPublisher, oddsToProbs, methodVersion, zonedTime, isZone, derivedProb, logit, loadCoverage, normCdf, overdueClaims, loadRequests, ROOT, lastEventsDay } from './lib.mjs';
+import { auditRows, auditSample, loadAudits, resultsFor, loadEditions, loadResolution, loadCorrections, loadConfig, claimsOf, loadUpdate, mergeUpdate, loadWatchlist, geoMeanOdds, combine, isInterval, loadSlip, loadCalibration, loadPublisher, oddsToProbs, methodVersion, zonedTime, isZone, derivedProb, logit, loadCoverage, normCdf, overdueClaims, loadRequests, ROOT, lastEventsDay, loadEvening, marketBlend } from './lib.mjs';
 import { dueRequests } from './requests-core.mjs';
 import fsv from 'node:fs';
 import pathv from 'node:path';
@@ -100,8 +100,17 @@ function checkForecast(c, cw) {
     if (comb && !['geo-odds', 'calibrated'].includes(comb.method)) err(cw, 'forecast.combination.method must be geo-odds or calibrated');
     const calOn = CAL && CAL.params?.method === 'calibrated' && c.edition && isStamp(c.edition.frozen_at) && Date.parse(c.edition.frozen_at) > Date.parse(CAL.fitted_at);
     if (calOn && comb?.method !== 'calibrated') err(cw, `calibration ${CAL.version} is active: copy pipeline/calibration.json params into forecast.combination`);
-    const final = comb?.method === 'calibrated' ? combine(f.agents, comb) : g;
+    let final = comb?.method === 'calibrated' ? combine(f.agents, comb) : g;
     if (comb?.method === 'calibrated' && typeof f.calibrated === 'number' && Math.abs(f.calibrated - final) > 0.006) err(cw, `forecast.calibrated must be ${final.toFixed(3)} (combination applied to the agents)`);
+    // Blend with a matching market (METHODOLOGY 25): from config.market_blend.from_edition, the published figure is the
+    // ensemble figure and the market price averaged in log-odds with the fixed weight; recorded in forecast.market_blend.
+    const mb = cfg.market_blend;
+    if (f.market_blend) {
+      if (!mb || !c.edition || c.edition.number < mb.from_edition) err(cw, 'forecast.market_blend is used only from config.market_blend.from_edition');
+      else if (typeof f.market?.p !== 'number') err(cw, 'forecast.market_blend needs forecast.market with p');
+      else if (Math.abs((f.market_blend.w ?? -1) - mb.weight) > 1e-9) err(cw, `forecast.market_blend.w must be ${mb.weight}`);
+      else { if (typeof f.market_blend.before === 'number' && Math.abs(f.market_blend.before - final) > 0.006) err(cw, `forecast.market_blend.before must be the ensemble figure ${final.toFixed(3)}`); final = marketBlend(final, f.market.p, mb.weight); }
+    } else if (mb && c.edition && c.edition.number >= mb.from_edition && typeof f.market?.p === 'number' && !c.derived && !isInterval(c)) warn(cw, 'a matching market is recorded but not blended: add forecast.market_blend {w, before} (METHODOLOGY 25), or say in forecast.market_note why the market does not match');
     const v3c = c.edition && methodVersion(c.edition, cfg) >= 3;
     const expect = Math.round(Math.min(v3c ? V3.probability_max : cfg.probability_max, Math.max(v3c ? V3.probability_min : cfg.probability_min, final)) * 100) / 100;
     if (Math.abs(c.probability - expect) > 0.005 && !nonEmpty(f.adjustment)) err(cw, `probability ${c.probability} differs from the ensemble (${expect}); explain in forecast.adjustment`);
@@ -388,7 +397,7 @@ function checkShadow(c, cw, frozen) {
   const f = c.forecast || {}, s = f.shadow;
   for (const a of f.agents || []) if (['sequential', 'external', 'research'].includes(a.role)) err(cw, `forecast.agents holds a shadow forecaster (${a.role}); record it under forecast.shadow`);
   if (s === undefined) return;
-  if (!s || typeof s !== 'object' || Array.isArray(s)) return err(cw, 'forecast.shadow must be an object {sequential?, external?, research?}');
+  if (!s || typeof s !== 'object' || Array.isArray(s)) return err(cw, 'forecast.shadow must be an object {sequential?, external?, research?, fable?}');
   const prob = (p) => typeof p === 'number' && p > 0 && p < 1;
   const late = (at) => isStamp(frozen) && Date.parse(at) > Date.parse(frozen);
   const q = s.sequential;
@@ -413,6 +422,15 @@ function checkShadow(c, cw, frozen) {
     else for (const e of s.external) {
       if (!e || !nonEmpty(e.provider) || !nonEmpty(e.model) || !isStamp(e.at) || !prob(e.p)) err(cw, 'forecast.shadow.external entries need provider, model, at and p strictly between 0 and 1');
       else if (late(e.at)) err(cw, `forecast.shadow.external ${e.provider} recorded after the freeze`);
+    }
+  }
+  // Stronger model (METHODOLOGY 25, from 20 Dec 2026): forecasters of the given roles rerun on Fable 5.2, scored in the shadow.
+  if (s.fable !== undefined) {
+    const roles = cfg.shadow?.fable?.roles || [];
+    if (!Array.isArray(s.fable)) err(cw, 'forecast.shadow.fable must be a list');
+    else for (const e of s.fable) {
+      if (!e || !roles.includes(e.role) || !nonEmpty(e.model) || !isStamp(e.at) || !prob(e.p)) err(cw, `forecast.shadow.fable entries need role (${roles.join(' or ')}), model, at and p strictly between 0 and 1`);
+      else if (late(e.at)) err(cw, `forecast.shadow.fable ${e.role} recorded after the freeze`);
     }
   }
   // The morning's check of the vendors' own search (EDITOR step 4d, from edition No. 34).
@@ -689,6 +707,45 @@ for (const ed of editions) {
       // UPDATE.md step 6: a set marked set_exhaustive: false may sum to at most 1.00 (same rule as the morning check).
       if (openSet(set)) { if (sum > 1.011) err(`${uw} set ${set}`, `after revision the open exclusive set sums to ${sum.toFixed(2)}, must be at most 1.00`); }
       else if (Math.abs(sum - 1) > 0.011) err(`${uw} set ${set}`, `after revision the exclusive set sums to ${sum.toFixed(2)}, must be 1.00`);
+    }
+  }
+
+  // Evening update (METHODOLOGY 25): revisions only, after the afternoon, each before its own claim's event window opens.
+  const ev = loadEvening(ed.id);
+  if (ev) {
+    const vw = `evening/${ev.file}`;
+    if (ev.edition !== ed.id) err(vw, 'edition must equal the file name');
+    if (ver < 7) err(vw, 'evening updates start with method version 7');
+    if (!isStamp(ev.frozen_at)) err(vw, 'frozen_at must be an ISO timestamp with offset');
+    else {
+      if (isStamp(ed.frozen_at) && Date.parse(ev.frozen_at) <= Date.parse(ed.frozen_at)) err(vw, 'frozen_at must be after the morning freeze');
+      if (up && isStamp(up.frozen_at) && Date.parse(ev.frozen_at) <= Date.parse(up.frozen_at)) err(vw, 'frozen_at must be after the afternoon update');
+    }
+    if ((ev.added || []).length) err(vw, 'the evening update revises figures only; it adds no stories');
+    const afternoon = new Map(claimsOf(mergeUpdate(ed, { evening: false })).map((c) => [c.id, c]));
+    for (const r of ev.revisions || []) {
+      const rw = `${vw} revision ${r.claim}`;
+      const mc = afternoon.get(r.claim);
+      if (!mc) { err(rw, 'unknown claim'); continue; }
+      const rAt = r.frozen_at || ev.frozen_at;
+      if (r.frozen_at && (!isStamp(r.frozen_at) || Date.parse(r.frozen_at) < Date.parse(ev.frozen_at))) err(rw, 'a revision\'s own frozen_at must be an ISO time no earlier than the file\'s');
+      if (isStamp(rAt) && mc.event_window?.start && Date.parse(rAt) >= Date.parse(mc.event_window.start)) err(rw, 'frozen after the claim\'s event window opened: the evening may revise only claims whose window is still closed');
+      if (isInterval(mc)) {
+        if (!r.quantiles || !(r.quantiles.q10 < r.quantiles.q50 && r.quantiles.q50 < r.quantiles.q90)) err(rw, 'an interval revision needs quantiles q10 < q50 < q90');
+      } else {
+        if (typeof r.probability !== 'number' || r.probability < V3.probability_min || r.probability > V3.probability_max) err(rw, 'probability out of range');
+        else if (Math.abs(r.probability - mc.probability) < (V3.revision_min_pp ?? 0.05) - 1e-9 && Math.abs(logit(r.probability) - logit(mc.probability)) < (V3.revision_min_logit ?? 0.5)) err(rw, 'change below the display threshold (5 points or 0.5 in log-odds): record it in checks, not as a revision');
+      }
+      if (!['forecast', 'confirmation'].includes(r.kind)) err(rw, 'kind required: "confirmation" if the deciding news had already been reported, otherwise "forecast"');
+      if (!nonEmpty(r.reason) || !nonEmpty(r.reason_cs)) err(rw, 'reason and reason_cs required: name the new fact');
+      if (!Array.isArray(r.sources) || !r.sources.some((x) => /^https?:\/\//.test(x.url || ''))) err(rw, 'at least one source with a URL for the new fact');
+    }
+    for (const k of ev.checks || []) {
+      const kw = `${vw} check ${k.claim}`;
+      if (!claimIds.has(k.claim)) err(kw, 'unknown claim');
+      if (!isStamp(k.at)) err(kw, 'at must be an ISO time');
+      if (!Array.isArray(k.agents) || k.agents.length < 3) err(kw, 'record the forecasters of the recomputation (at least 3)');
+      if (typeof k.combined !== 'number' && !k.quantiles) err(kw, 'combined (or quantiles) required');
     }
   }
 

@@ -62,11 +62,11 @@ export function loadUpdate(id) {
  * `probability` becomes the afternoon figure; stories added in the afternoon go into their own
  * section and their claims have `morning: null`.
  */
-export function mergeUpdate(base) {
+export function mergeUpdate(base, { evening = true } = {}) {
   const ed = structuredClone(base);
   for (const s of ed.stories) for (const c of s.claims) c.morning = c.probability;
   const up = loadUpdate(ed.id);
-  if (!up || (!(up.revisions || []).length && !(up.added || []).length)) return ed; // checks only: nothing changes for readers
+  if (!up || (!(up.revisions || []).length && !(up.added || []).length)) return evening ? applyEvening(ed) : ed; // checks only: nothing changes for readers
   ed.update = { frozen_at: up.frozen_at, summary: up.summary, summary_cs: up.summary_cs, revisions: (up.revisions || []).length, added: (up.added || []).length };
   const byClaim = new Map();
   for (const s of ed.stories) for (const c of s.claims) byClaim.set(c.id, c);
@@ -80,7 +80,7 @@ export function mergeUpdate(base) {
       continue;
     }
     const kind = r.kind || revisionClasses()[`${ed.id}:${r.claim}`]?.kind || 'forecast';
-    c.update = { probability: r.probability, reason: r.reason, reason_cs: r.reason_cs, sources: r.sources || [], frozen_at: up.frozen_at, kind };
+    c.update = { probability: r.probability, reason: r.reason, reason_cs: r.reason_cs, sources: r.sources || [], frozen_at: up.frozen_at, kind, stage: 'afternoon', prev: c.probability };
     c.probability = r.probability;
   }
   if ((up.added || []).length) {
@@ -91,6 +91,39 @@ export function mergeUpdate(base) {
     }
     ed.sections = [{ name: 'Afternoon Update', dek: up.summary || '', stories: up.added.map((s) => s.id), update: true }, ...(ed.sections || [])];
     if (ed.cs) ed.cs.sections = [{ name: 'Odpolední aktualizace', dek: up.summary_cs || '' }, ...(ed.cs.sections || [])];
+  }
+  return evening ? applyEvening(ed) : ed;
+}
+
+/**
+ * Evening update (METHODOLOGY 25, from 21 December 2026): data/evening/<edition>.json, revisions only, frozen about
+ * 21:00 on the day before the events, after the afternoon update. Applied on top of it: `afternoon` keeps the figure
+ * the afternoon left (null when it changed nothing), `update.prev` the figure the evening replaced. A revision may carry
+ * its own `frozen_at`: on Saturday evening the weekend edition's Sunday claims get a second evening look (METHODOLOGY 25).
+ */
+export const EVENING_DIR = path.join(ROOT, 'data', 'evening');
+export function loadEvening(id) {
+  const file = path.join(EVENING_DIR, `${id}.json`);
+  return fs.existsSync(file) ? { file: `${id}.json`, ...readJson(file) } : null;
+}
+function applyEvening(ed) {
+  const ev = loadEvening(ed.id);
+  if (!ev || !(ev.revisions || []).length) return ed;
+  ed.evening = { frozen_at: ev.frozen_at, summary: ev.summary, summary_cs: ev.summary_cs, revisions: ev.revisions.length };
+  const byClaim = new Map();
+  for (const s of ed.stories) for (const c of s.claims) byClaim.set(c.id, c);
+  for (const r of ev.revisions) {
+    const c = byClaim.get(r.claim);
+    if (!c) continue;
+    if (r.quantiles && isInterval(c)) {
+      if (!c.morning_quantiles) c.morning_quantiles = c.quantiles;
+      c.update = { quantiles: r.quantiles, reason: r.reason, reason_cs: r.reason_cs, sources: r.sources || [], frozen_at: r.frozen_at || ev.frozen_at, stage: 'evening' };
+      c.quantiles = r.quantiles;
+      continue;
+    }
+    c.afternoon = c.update?.stage === 'afternoon' ? c.probability : null;
+    c.update = { probability: r.probability, reason: r.reason, reason_cs: r.reason_cs, sources: r.sources || [], frozen_at: r.frozen_at || ev.frozen_at, kind: r.kind || 'forecast', stage: 'evening', prev: c.probability };
+    c.probability = r.probability;
   }
   return ed;
 }
@@ -159,7 +192,7 @@ export function scoredClaims(editions, track = 'latest') {
     for (const c of claimsOf(ed)) {
       const r = results.get(c.id);
       if (!r || (r.outcome !== 'yes' && r.outcome !== 'no')) continue;
-      const p = track === 'morning' ? c.morning : track === 'forecast' && c.update?.kind === 'confirmation' ? c.morning : c.probability;
+      const p = track === 'morning' ? c.morning : track === 'forecast' && c.update?.kind === 'confirmation' ? (c.update.prev ?? c.morning) : c.probability;
       if (p === null || p === undefined) continue;
       rows.push({ ...c, probability: p, outcome: r.outcome, result: r });
     }
