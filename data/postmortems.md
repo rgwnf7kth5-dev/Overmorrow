@@ -398,3 +398,9 @@ The cabinet approved joining the second round of the EU's SAFE defence loans on 
 - Pending · cz-us-poze-16 (93%): still no readable verdict on III. ÚS 1959/25; it falls 72 hours past its deadline at 05:00 on 20 December, when the next run must resolve it from the best available evidence.
 - Coverage · edition 2026-12-19 (events of 18 December): see data/coverage/2026-12-19.json; 4 significant events, 0 covered, 1 dropped (Mangione sentence), 3 missed. Sweep gap: the UN Security Council vote of 18 December on UNIFIL's drawdown was foreseeable (mandate ends 31 December; Security Council Report's What's In Blue gave the vote for 18 December); the world sweep should read What's In Blue and the Council's programme of work for every vote in the window. ČTK unreachable again, so no Czech event could qualify.
 - Audit · the fixed sample had no unaudited results today.
+
+### 2026-12-20 run
+
+- Results · 1 claim resolved: cz-us-poze-16 (93%) yes from the best available evidence 72 hours past its deadline (the Court's week-51 overview kept the announcement of a nález for 15 December, and two rulings on the same POZE question granted the complaints), marked ambiguous; check against the Constitutional Court's summary of judgments for week 51 (about 28 December) and add a correction if it differs.
+- Claim design · cz-us-poze-16: the criterion named a court page that publishes judgments a week or more late and refuses search; for Constitutional Court claims name a source that reports the result on the day (the Court's press release list or ČTK), or set resolves_by after the weekly summary.
+- Audit · both sample results (eu-ecb-decos-appointed-17, eu-zelensky-brussels-meeting-18) audited; the auditor agrees with the record.
