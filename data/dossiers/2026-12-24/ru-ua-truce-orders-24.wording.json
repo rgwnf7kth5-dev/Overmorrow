@@ -1,0 +1,32 @@
+{
+ "claim": "On Wednesday 23 December 2026 (Kyiv time) both Russia and Ukraine publicly confirm that the first holiday ceasefire takes effect that night: the Kremlin or Russia's Defence Ministry states that the ceasefire ordered on 14 December begins at 00:01 Moscow time on 24 December (23:01 Kyiv time on 23 December) or has begun, and Ukraine's President, Office of the President, Commander-in-Chief or General Staff states that Ukrainian forces will observe (or have been ordered to observe) the ceasefire from that night.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-21T19:23:52Z",
+   "ambiguous": true,
+   "scenario": "If Russia confirms in time and Ukraine’s qualifying statement is published at 23:59:30 Kyiv time, one reader could count it because the written criterion includes the 23:59 minute, while another could exclude it because the explicit event window ends at 23:59:00.",
+   "yes_requires": "On 23 December 2026 Kyiv time, both qualifying statements must be published: the Kremlin or Russia’s Defence Ministry must confirm that the holiday ceasefire starts at 00:01 Moscow time on 24 December (23:01 Kyiv time on 23 December) or has begun, and an authorized Ukrainian official or office must confirm that Ukrainian forces will observe, or have been ordered to observe, a ceasefire starting th",
+   "decided_by": "The statements and their publication times, as documented by official channels or the listed news outlets. The authorized issuers are Putin, Peskov, Ushakov, or Russia’s Defence Ministry on the Russia"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-21T19:24:19Z",
+   "ambiguous": true,
+   "scenario": "During the day on 23 December, Peskov or Russia's Defence Ministry confirms that the 14 December ceasefire order goes into effect 'tonight as ordered' or 'at midnight' without explicitly stating '00:01', and Russia publishes no 'has begun' announcement during the 58-minute window between 23:01 and 23:59 Kyiv time; readers would differ over whether confirming the 14 December order suffices or whether clause (a) strictly requires stating '00:01' given that only clause (b) says 'any start minute that night counts'.",
+   "yes_requires": "Between 00:00 and 23:59 Kyiv time on 23 December 2026, both (1) Putin, Peskov, Ushakov, or Russia's Defence Ministry states that the holiday ceasefire begins at 00:01 Moscow time on 24 December (23:01 Kyiv time on 23 December) or has begun, and (2) Zelensky, Ukraine's Office of the President, Commander-in-Chief, or General Staff states (including via a reciprocal formula) that Ukrainian forces wil",
+   "decided_by": "Official channels of the specified Russian and Ukrainian authorities or reports by Kyiv Independent, Ukrinform, Interfax-Ukraine, TASS, Interfax, Reuters, or the BBC."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-21T19:24:50Z",
+   "ambiguous": true,
+   "scenario": "Both confirming statements are published on 23 December and, before 23:01 Kyiv time, one side also announces that the first ceasefire is postponed: one reader applies the YES clause because both statements appeared, while the other applies the NO clause for the pre-23:01 postponement, and the criterion does not say which controls.",
+   "yes_requires": "Between 00:00 and 23:59 Kyiv time on 23 December 2026, both must be published: (a) a statement by the Kremlin (Putin, Peskov or Ushakov) or Russia's Defence Ministry that the holiday ceasefire begins at 00:01 Moscow time on 24 December (23:01 Kyiv time on 23 December) or has begun, and (b) a statement by Zelensky, the Office of the President, the Commander-in-Chief or the General Staff that Ukrain",
+   "decided_by": "Publication in Kyiv Independent, Ukrinform, Interfax-Ukraine, TASS, Interfax, Reuters, BBC, or the official channels of the named Russian and Ukrainian offices."
+  }
+ ]
+}

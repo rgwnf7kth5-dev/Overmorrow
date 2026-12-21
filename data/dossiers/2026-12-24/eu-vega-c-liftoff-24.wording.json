@@ -1,0 +1,32 @@
+{
+ "claim": "A Vega-C rocket carrying satellites of Italy's IRIDE constellation lifts off from Europe's Spaceport in Kourou on Wednesday 23 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-21T19:25:51Z",
+   "ambiguous": true,
+   "scenario": "If liftoff is reported at 23:59:30 Kourou time, one reader could count it because the prose includes the 23:59 minute, while another could resolve NO because the explicit event window ends at 23:59:00.",
+   "yes_requires": "A Vega-C rocket carrying satellites of Italy’s IRIDE constellation must lift off from Europe’s Spaceport in Kourou on 23 December 2026 within the stated local-time window (America/Cayenne, UTC−3). The mission need not succeed after liftoff.",
+   "decided_by": "The actual liftoff time, as reported by Avio, Arianespace, ESA, or spaceflightnow.com."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-21T19:26:01Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "A Vega-C rocket carrying satellites of Italy's IRIDE constellation must lift off from Europe's Spaceport in Kourou between 00:00 and 23:59 Kourou time (UTC−3) on 23 December 2026, regardless of whether the mission subsequently succeeds.",
+   "decided_by": "Reports by Avio, Arianespace, ESA, or spaceflightnow.com."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-21T19:27:08Z",
+   "ambiguous": true,
+   "scenario": "Those sources disagree: one reports that the Vega-C left the pad on 23 December Kourou time, while another reports a pre-liftoff scrub or an on-pad abort, or they place liftoff on opposite sides of 23:59:00. The criterion's 'or' does not say which report controls, and '23:59' versus a window ending at 23:59:00 does not say whether the rest of that minute counts, so careful readers can resolve YES and NO from the same reports.",
+   "yes_requires": "A Vega-C carrying satellites of Italy's IRIDE constellation must lift off from Europe's Spaceport in Kourou on 23 December 2026 between 00:00 and 23:59 America/Cayenne (UTC−3), as reported by Avio, Arianespace, ESA, or spaceflightnow.com. Mission success is not required; a scrub or postponement past that day is NO.",
+   "decided_by": "Reports from Avio, Arianespace, ESA, or spaceflightnow.com"
+  }
+ ]
+}

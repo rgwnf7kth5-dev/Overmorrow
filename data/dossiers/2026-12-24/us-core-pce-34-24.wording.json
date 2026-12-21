@@ -1,0 +1,32 @@
+{
+ "claim": "The core PCE price index (excluding food and energy) for November 2026 is up 3.4% or more from a year earlier (as printed to one decimal), in BEA's first release on 23 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-21T19:24:03Z",
+   "ambiguous": true,
+   "scenario": "If BEA’s first release prints 3.3% but a listed outlet reports 3.4% that day, one reader could resolve NO using BEA’s figure while another could resolve YES under the wording that allows either source. The criterion does not say which source takes precedence when they conflict.",
+   "yes_requires": "BEA must publish its first release of “Personal Income and Outlays, November 2026” within the specified December 23, 2026 New York time window, and the November 2026 year-over-year change in the PCE price index excluding food and energy must be 3.4% or higher as printed to one decimal. Later revisions do not count, and a published but unreadable release leaves the claim pending.",
+   "decided_by": "BEA’s first release or same-day reporting of its figure by Econoday, Reuters, AP, CNBC, or dpa-AFX."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-21T19:24:19Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Bureau of Economic Analysis (BEA) publishes the 'Personal Income and Outlays, November 2026' news release on 23 December 2026 (New York time), and the first-release year-on-year percentage change in the PCE price index excluding food and energy for November 2026 is 3.4% or higher to one decimal place.",
+   "decided_by": "BEA's 'Personal Income and Outlays, November 2026' news release, or same-day reporting of it by Econoday, Reuters, AP, CNBC, or dpa-AFX."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-21T19:25:47Z",
+   "ambiguous": true,
+   "scenario": "BEA's release states the November 2026 PCE excluding food and energy year-on-year change as 3.3%, but Reuters the same day reports 3.4%. One reader treats the BEA text as controlling and resolves NO; another treats a listed outlet's same-day report as an independent YES trigger under the criterion's or.",
+   "yes_requires": "BEA publishes its first news release titled Personal Income and Outlays, November 2026 on 23 December 2026 New York time, and the year-on-year change in the PCE price index excluding food and energy for November 2026, to one decimal, is 3.4% or higher as stated in that release or as reported the same day by Econoday, Reuters, AP, CNBC, or dpa-AFX. Later revisions do not count.",
+   "decided_by": "BEA's first Personal Income and Outlays, November 2026 news release, or same-day reports of that figure by Econoday, Reuters, AP, CNBC, or dpa-AFX."
+  }
+ ]
+}

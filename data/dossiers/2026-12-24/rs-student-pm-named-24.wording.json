@@ -1,0 +1,32 @@
+{
+ "claim": "The Student List names its candidate for Prime Minister of Serbia on Wednesday 23 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-21T19:24:27Z",
+   "ambiguous": true,
+   "scenario": "N1 reports that a Student Movement spokesperson publicly confirmed the candidate’s name in an interview on 23 December, but no formal statement or submission followed. One reader could count the spokesperson’s confirmation as an announcement by the movement; another could require an official announcement. The criterion does not specify what form an announcement must take.",
+   "yes_requires": "On 23 December 2026, within the stated Europe/Belgrade window, either the Student List or the Student Movement announces the name of the Student List’s candidate for prime minister, or the name is submitted to Aleksandar Čupić in his stated capacity as Speaker of the National Assembly and acting President.",
+   "decided_by": "A report from at least one of N1, RTS, Danas, Beta, or BIRN establishing that the announcement or submission occurred within the window. The report itself can come later."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-21T19:24:59Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Between 00:00 and 23:59 Europe/Belgrade on Wednesday 23 December 2026, either the Student List or the Student Movement announces the name of the Student List's candidate for prime minister (prime minister-designate), or that candidate's name is submitted to Speaker of the National Assembly and acting President Aleksandar Čupić, with the announcement or submission reported by N1, RTS, Danas, Beta, ",
+   "decided_by": "Reporting by N1, RTS, Danas, Beta, or BIRN confirming an announcement by the Student List or Student Movement or a submission to Aleksandar Čupić."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-21T19:26:39Z",
+   "ambiguous": true,
+   "scenario": "BIRN reports that on 23 December a coalition partner, not the Student List or Student Movement, filed with Čupić a letter naming someone as the Student List’s prime minister-designate, and that the List itself made no announcement and did not confirm the letter. One reader treats the passive “name is submitted” clause as met; the other requires the List or Movement to announce or submit its own candidate and resolves NO.",
+   "yes_requires": "Between 00:00 and 23:59 Europe/Belgrade on 23 December 2026, the Student List or the Student Movement announces the personal name of the Student List’s candidate for prime minister (prime minister-designate), or that name is submitted to Speaker of the National Assembly and acting President Aleksandar Čupić, and at least one of N1, RTS, Danas, Beta or BIRN reports that announcement or submission.",
+   "decided_by": "Reporting by N1, RTS, Danas, Beta, or BIRN"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "claim": "The Student List names Dejan Šoškić as its candidate for Prime Minister of Serbia on Wednesday 23 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-21T19:24:50Z",
+   "ambiguous": true,
+   "scenario": "If a listed outlet reports that Šoškić was named in the morning and another person replaced him that afternoon, both the YES condition for Šoškić and the NO condition for another candidate are met. The criterion does not say which takes precedence.",
+   "yes_requires": "Within the stated 23 December 2026 Europe/Belgrade window, the Student List or Student Movement must announce Dejan Šoškić as the Student List’s candidate for prime minister, or his name must be submitted in that capacity to Aleksandar Čupić. At least one of the listed outlets must report the qualifying event; the report itself need not appear that day.",
+   "decided_by": "Reports from N1, RTS, Danas, Beta, or BIRN establish whether a qualifying announcement or submission occurred within the window."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-21T19:25:17Z",
+   "ambiguous": true,
+   "scenario": "The YES and NO conditions can both be met if Šoškić and another person are both put forward on 23 December—for example, if the Student List submits a shortlist of two acceptable candidates during consultations, if the broader Student Movement announces Šoškić while the Student List submits someone else, or if Šoškić is announced and withdraws later that same day in favor of a replacement.",
+   "yes_requires": "Between 00:00 and 23:59 Europe/Belgrade on 23 December 2026, either the Student List or the Student Movement publicly announces Dejan Šoškić as the Student List's candidate for Prime Minister (prime minister-designate), or his name is submitted in that capacity to Speaker / acting President Aleksandar Čupić, with the event reported by N1, RTS, Danas, Beta, or BIRN.",
+   "decided_by": "Reporting by N1, RTS, Danas, Beta, or BIRN regarding announcements by the Student List or Student Movement or submissions to Aleksandar Čupić."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-21T19:27:35Z",
+   "ambiguous": true,
+   "scenario": "N1 reports that the Student Movement named Šoškić that day, while RTS reports that a different person was submitted to the Speaker the same day. One reader treats any listed report of Šoškić as YES; another applies the NO rule because another person was announced or submitted. The criterion does not rank the outlets or say which condition prevails when both occur.",
+   "yes_requires": "Between 00:00 and 23:59 Europe/Belgrade on 23 December 2026, the Student List or the Student Movement announces Dejan Šoškić as the Student List's candidate for prime minister (prime minister-designate), or his name is submitted as that candidate to the Speaker of the National Assembly / acting President Aleksandar Čupić, as reported by N1, RTS, Danas, Beta, or BIRN.",
+   "decided_by": "Reports by N1, RTS, Danas, Beta, or BIRN of an announcement by the Student List or Student Movement, or of a submission to the Speaker of the National Assembly / acting President Aleksandar Čupić."
+  }
+ ]
+}

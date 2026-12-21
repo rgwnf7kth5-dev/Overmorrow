@@ -1,0 +1,32 @@
+{
+ "claim": "ČSÚ's composite confidence indicator for December 2026 is higher than the November value as published in the same release.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-21T19:25:22Z",
+   "ambiguous": true,
+   "scenario": "If ČSÚ postpones the release until 24 December, one reader would record no value under the criterion, while another would record NO under the event-window rule.",
+   "yes_requires": "ČSÚ must publish “Konjunkturální průzkumy – prosinec 2026” within the specified 23 December 2026 Europe/Prague window, and the seasonally adjusted composite confidence base index for December, printed to one decimal place, must be strictly higher than the November value printed in the same release.",
+   "decided_by": "The official ČSÚ release, its publication time, and the December and November composite confidence index values printed in it."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-21T19:25:38Z",
+   "ambiguous": true,
+   "scenario": "First, if ČSÚ postpones the release past 23 December 2026, the criterion specifies 'No value' while the event-window rule specifies 'NO'. Second, due to one-decimal rounding of unrounded underlying figures, the printed December index could exceed the printed November index by 0.1 while the stated month-on-month change rounds to 0.0 (or the printed levels could be equal while the stated change rounds to +0.1), creating a conflict between 'strictly higher' printed values and 'a positive stated month-on-month change'.",
+   "yes_requires": "ČSÚ publishes its 'Konjunkturální průzkumy – prosinec 2026' release on 23 December 2026 (Europe/Prague), and in that release the December 2026 seasonally adjusted composite confidence indicator (base index, one decimal) is strictly higher than the November 2026 value printed in the same release, with a positive stated month-on-month change.",
+   "decided_by": "The Czech Statistical Office (ČSÚ) release 'Konjunkturální průzkumy – prosinec 2026'."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-21T19:26:13Z",
+   "ambiguous": true,
+   "scenario": "If the release is not published in the window, the criterion assigns no value while the event-window rule resolves the claim NO. The same split arises if it is published but not yet readable: the criterion leaves it pending, while the window rule can be read as NO once the window ends.",
+   "yes_requires": "ČSÚ's release ‘Konjunkturální průzkumy – prosinec 2026’ must be published between 00:00 and 23:59 Europe/Prague on 23 December 2026, and in that release the December 2026 composite confidence indicator (seasonally adjusted base index, one decimal) must be strictly higher than the November 2026 value printed in the same release.",
+   "decided_by": "The Czech Statistical Office (ČSÚ), through the figures and publication of that named release."
+  }
+ ]
+}

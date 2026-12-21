@@ -1,0 +1,32 @@
+{
+ "claim": "The European Commission's payment to Hungary from the Recovery and Resilience Facility (about €10 billion before clearing of pre-financing, about €9.1 billion paid out) is made by Wednesday 23 December 2026 and publicly confirmed by the end of that day.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-21T19:25:04Z",
+   "ambiguous": true,
+   "scenario": "If €9.1 billion is paid on 23 December but first officially confirmed on 24 December, one reader could mark it YES after confirmation under the pending clause, while another could mark it NO because public confirmation missed the deadline.",
+   "yes_requires": "By 23:59 CET on 23 December 2026, at least €8 billion in RRF grants and loans combined must have been paid to Hungary under Commission Implementing Decision C(2026) 9412, and an eligible official source must publicly confirm disbursement or receipt. The threshold can be met before or after clearing pre-financing. The criterion also says a timely payment confirmed after the deadline stays pending u",
+   "decided_by": "Public confirmation in the European Commission's Daily News or a press release on its Press Corner, by a Commission spokesperson, or by Hungary's prime minister, finance ministry, or kormany.hu."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-21T19:25:20Z",
+   "ambiguous": true,
+   "scenario": "The payment of €9.1 billion is executed on the afternoon of 23 December 2026, but neither the European Commission nor the Hungarian government publicly announces it until the morning of 24 December 2026. One reader resolves NO because the claim, event window, and first sentence of the criterion explicitly require public confirmation by 23:59 CET on 23 December; another reader resolves YES because the second sentence restricts NO to cases where the payment itself was not made by 23 December, and the third sentence says a payment made by 23 December but confirmed after 23:59 CET stays pending an",
+   "yes_requires": "An RRF payment of at least €8 billion (grants and loans combined, before or after pre-financing clearing) under Commission Implementing Decision C(2026) 9412 must be disbursed to or received by Hungary on or before 23 December 2026, and publicly confirmed (with conflicting rules on whether confirmation itself must occur by 23:59 CET on 23 December 2026).",
+   "decided_by": "Public confirmation from the European Commission (Daily News, ec.europa.eu/commission/presscorner press release, or a spokesperson) or the Hungarian government (PM Péter Magyar, the finance ministry, "
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-21T19:26:24Z",
+   "ambiguous": true,
+   "scenario": "The payment is made on 23 December 2026, but the first qualifying confirmation is published after 23:59 CET, for example on 24 December, and states that at least €8 billion was disbursed on 23 December. One reader follows the criterion’s pending clause and later resolves YES; another follows the event-window rule that the claim is NO unless both payment and same-day confirmation occur inside the window, and resolves NO.",
+   "yes_requires": "By 23:59 CET on 23 December 2026, the European Commission (Daily News or a press release on ec.europa.eu/commission/presscorner, or a spokesperson) or the Hungarian government (PM Péter Magyar, the finance ministry, or kormany.hu) publicly confirms that the RRF payment to Hungary under Implementing Decision C(2026) 9412 was disbursed or received on or before 23 December in an amount of at least €8",
+   "decided_by": "A public confirmation from the listed European Commission channels or spokesperson, or from PM Péter Magyar, the Hungarian finance ministry, or kormany.hu, applied under the written criterion and even"
+  }
+ ]
+}
