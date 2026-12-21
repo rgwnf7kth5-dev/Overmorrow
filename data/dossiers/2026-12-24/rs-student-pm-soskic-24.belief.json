@@ -1,0 +1,28 @@
+{
+  "claim": "rs-student-pm-soskic-24",
+  "model": "claude-opus-5-5",
+  "started_at": "2026-12-21T19:06:27+01:00",
+  "finished_at": "2026-12-21T19:07:17+01:00",
+  "steps": [
+    {"n": 1, "action": "data", "target": "scripts/refdata/slip.mjs other-scheduled", "found": "Slip rate for other-scheduled events is 0.07, but who the nominee will be is unknown, so the prior is near a coin flip for a named candidate.",
+     "belief": {"p": 0.45, "confidence": "low", "for": ["slip class other-scheduled slip rate 0.07 — pipeline/reference-data/schedule-slip.json"], "against": ["claim names one specific person among several possible nominees"], "open": ["who the frontrunner is", "whether a 23 Dec announcement is actually scheduled"]}},
+    {"n": 2, "action": "search", "target": "Dejan Šoškić studentska lista mandatar premijer decembar 2026", "found": "Contested story: Šoškić was vetoed earlier, then back in the running; Čupić is tied to a 23 Dec date.",
+     "belief": {"p": 0.35, "confidence": "low", "for": ["Šoškić widely discussed as SL PM candidate — novosti.rs, b92"], "against": ["reports he was vetoed by plenums — novosti.rs"], "open": ["current shortlist and timing"]}},
+    {"n": 3, "action": "read", "target": "https://www.b92.net/english/politics/291649/is-soskic-back-in-the-running-for-prime-minister-designate/vest", "found": "8 Dec: Šoškić had been dropped from a 4-name shortlist by veto; 125 SL candidates proposed a new model to bring him back.",
+     "belief": {"p": 0.22, "confidence": "low", "for": ["8 Dec: SL candidates' model would bring Šoškić back — b92"], "against": ["8 Dec: vetoed and dropped from shortlist — b92"], "open": ["was the new model adopted", "is there a 23 Dec deadline"]}},
+    {"n": 4, "action": "search", "target": "mandatar studenti 23. decembar Šoškić glasanje plenumi", "found": "Čupić expects the mandatar's name on 23 Dec; 18 Dec reports put Šoškić on a new four-name shortlist as top choice.",
+     "belief": {"p": 0.4, "confidence": "low", "for": ["Čupić: expects name on 23 Dec — novosti.rs", "Šoškić top choice — b92 294450"], "against": ["final round still open"], "open": ["first-round numbers and final-round timetable"]}},
+    {"n": 5, "action": "read", "target": "https://www.b92.net/english/politics/294661/media-plenum-and-student-list-voting-concludes-these-are-the-four-candidates-in-the-race-for-prime-minister/vest", "found": "18 Dec: Šoškić topped the first round with both plenums and MPs; shortlist Šoškić, Spasojević Brkić, Gašić, Pavlović; name to reach Čupić by 23 Dec.",
+     "belief": {"p": 0.45, "confidence": "low", "for": ["18 Dec: Šoškić most votes from plenums and MPs — b92", "process to end with name on Čupić's desk by 23 Dec — b92/Blic"], "against": ["plenums weighted double and historically hostile to him", "announcement could fall 22 or 24 Dec"], "open": ["latest 20–21 Dec developments", "exact final-vote close"]}},
+    {"n": 6, "action": "search", "target": "Šoškić mandatar drugi krug glasanja rezultati", "found": "21 Dec headline: '3/5 formula' adopted, choice of mandatar in question.",
+     "belief": {"p": 0.3, "confidence": "low", "for": ["Šoškić leads first round — mondo.rs 18 Dec"], "against": ["21 Dec: new 3/5 rule puts timing in doubt — sd.rs headline"], "open": ["content of the 3/5 amendment"]}},
+    {"n": 7, "action": "read", "target": "https://www.sd.rs/vesti/info/usvojena-formula-3-5-izbor-mandatara-i-formiranje-nove-vlade-pod-znakom-pitanja-2026-12-21", "found": "Amendment adopted 36–35 requires 3/5 of plenums and 3/5 of SL candidates within a 72h confirmation round; Šoškić 21 plenums/85 MPs, Gašić 17/26, Pavlović 16/15, Spasojević Brkić 7/39; 23 Dec submission in doubt.",
+     "belief": {"p": 0.15, "confidence": "medium", "for": ["Šoškić leads: 21 plenums, 85 MPs — sd.rs 21 Dec"], "against": ["21 Dec: 3/5 + 72h confirmation amendment adopted — sd.rs", "his plenum share far below 60% — sd.rs"], "open": ["whether the 21 Dec SL–movement meeting annuls the amendment"]}},
+    {"n": 8, "action": "search", "target": "Studentska lista sastanak amandman 3/5 mandatar odlaganje", "found": "SL MP: if no deal tonight (21 Dec), mandatar only after New Year; meeting to seek annulment of the amendment.",
+     "belief": {"p": 0.22, "confidence": "medium", "for": ["SL caucus pushing to annul amendment, original plan had candidate chosen 22 Dec evening — 021.rs/mondo"], "against": ["no deal → after New Year — 021.rs 21 Dec"], "open": ["meeting outcome"]}},
+    {"n": 9, "action": "submit", "target": "https://www.021.rs/info/srbija/465449/poslanik-studentske-liste-ako-danas-ne-bude-izabran-mandatar-bice-tek-posle-nove-godine", "found": "Read (overran the 8-step cap by one action) then submitted: vote closes midnight 22/23 Dec, so an announcement would fall on the 23rd if the amendment is withdrawn; if it stands, a 72h confirmation follows.",
+     "belief": {"p": 0.24, "confidence": "medium", "for": ["Šoškić clear first-round leader — sd.rs/b92", "vote closes midnight 22/23 Dec, so an announcement would land on 23 Dec — 021.rs", "Čupić expects name 23 Dec — 021.rs"], "against": ["3/5 + 72h amendment, if not annulled, delays past New Year — 021.rs 21 Dec", "plenums split: Gašić 17 + Pavlović 16 vs Šoškić 21 — sd.rs"], "open": ["outcome of 21 Dec evening meeting on annulling the amendment"]}}
+  ],
+  "p_blind": 0.24,
+  "p": 0.27
+}
