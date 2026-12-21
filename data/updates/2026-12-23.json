@@ -1,0 +1,154 @@
+{
+ "edition": "2026-12-23",
+ "frozen_at": "2026-12-21T13:00:00+01:00",
+ "revisions": [],
+ "checks": [
+  {
+   "claim": "es-pp-vox-mesa-23",
+   "at": "2026-12-21T12:31:00+01:00",
+   "agents": [
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-21T12:28:00+01:00",
+     "inputs_blind": [
+      "own-research",
+      "dossier",
+      "afternoon-facts"
+     ],
+     "p_blind": 0.57,
+     "reason_blind": "A Bureau deal almost certainly has to exist by Tuesday night (El País 20 Dec: no attending 23-D without prior agreement; Vox's García Flórez on Monday per El Independiente: 'se está abordando, pero no está cerrado', composition to be made known once agreed, expects 'pronto'), and Feijóo's Tuesday press meeting gives an on-record venue; but Vox sources told La Razón nothing would be revealed until the Cortes are constituted, and an on-record two-party confirmation is required. Not closed by 12:30 Mon: LR P(no deal by 12:30|YES)/1 ~0.85 (assuming YES announcements cluster Mon evening-Tue), so only a small downward move from 0.64 plus some weight on the discretion signal. My own 3 searches found nothing new published Monday.",
+     "at": "2026-12-21T12:30:00+01:00",
+     "inputs": [
+      "own-research",
+      "dossier",
+      "afternoon-facts",
+      "signals"
+     ],
+     "p": 0.58,
+     "reason": "Signals add no market on the Bureau or its timing, so the estimate rests on the blind reasoning: a deal must exist before Wednesday 10:00 and Vox says its composition will be made public once closed, against Vox's stated discretion until the Cortes and the strict on-record two-party test. From 'Our earlier figures' I take a slight under-statement of yes in this class (46% stated vs 52% true) and nudge up one point, ignoring the n=3 case record."
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-21T12:24:36+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "afternoon-facts"
+     ],
+     "p_blind": 0.5,
+     "reason_blind": "Case for NO: Vox sources told La Razon nothing will be revealed until the Cortes are constituted and the result 'will be seen in the votes'; the Bureau deal is admitted to be linked to a government programme whose main friction points are open; PP-Vox regional Bureau deals have often surfaced only on the morning of the session (CyL 2022, Aragon and Baleares 2023), and Congress 2023 was sealed the same morning; leaks via 'fuentes' or a PP-only naming of its candidate do not count. Against that: both sides say they will not go to the session without a deal, Vox's named spokesperson said on the record that the composition will be made known once the pact is reached, the 10 Dec joint pledge of full transparency, the CyL 2026 and 2016 day-before precedents, and Feijoo's Tuesday press meeting. 'Not closed' at 7 of 42.6 hours is timing only (LR about 0.9 at most, assuming most such deals close in the last 24 hours), so no real move on silence. Class base rate 0.30 lifted by the hard Wednesday 10:00 deadline.",
+     "at": "2026-12-21T12:24:41+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "afternoon-facts",
+      "signals"
+     ],
+     "p": 0.52,
+     "reason": "Strongest NO path: Vox prefers to let the Wednesday ballots speak, the Bureau deal is tied to a still-open government programme, and many PP-Vox Bureau pacts surfaced only on the morning of the session or via unnamed sources; but both parties rule out arriving without a deal and Vox said on the record the composition will be made known once agreed, so a Tuesday on-record announcement is about a coin flip. Our earlier figures for this kind of question ran slightly low (46% stated, 52% true), which nudges me up 2 points from the blind 0.50; signals carry no market or timing model."
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-21T12:26:00+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "afternoon-facts"
+     ],
+     "p_blind": 0.6,
+     "reason_blind": "Base coalition-deal-announced-short-window 0.30 (-0.85 log-odds); +1.3 for hard Wednesday 10:00 deadline right after window plus CyL 2026 and 2016 PSOE-Cs day-before on-record precedents; -0.3 for Vox sources saying nothing revealed until the Cortes; +0.2 Feijoo press meeting Tuesday; +0.2 Garcia Florez on record that the exact composition will be made known once reached; -0.1 for 'not closed' Monday morning (LR ~0.9, assuming YES deals usually land Monday evening/Tuesday, ~7/42.6h elapsed). Net +0.45 -> ~0.60.",
+     "at": "2026-12-21T12:28:00+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "afternoon-facts",
+      "signals"
+     ],
+     "p": 0.61,
+     "reason": "Log-odds path: base 0.30 (-0.85) +1.3 deadline/precedents -0.3 Vox discretion +0.2 Feijoo Tuesday presser +0.2 on-record pledge to publish composition -0.1 'not closed' Monday morning (LR 0.9, ~7/42.6h elapsed) = 0.60; signals add no market and no new timing evidence. Our earlier figures show mild yes-underconfidence on this class (46% stated vs 52% true) and 3/3 right in this case, so +0.05 log-odds to 0.61."
+    }
+   ],
+   "combined": 0.5704,
+   "calibrated": 0.6583,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1
+    },
+    "platt": {
+     "a": 0.2604,
+     "b": 1.3951
+    },
+    "version": "2026-12-21"
+   },
+   "spread": 0.09,
+   "market": null,
+   "market_search": {
+    "at": "2026-12-21T12:31:00+01:00",
+    "checked": [],
+    "note": "No market on the Bureau or on the timing of a PP–Vox announcement (evening search of 20 Dec, six queries); not repeated."
+   },
+   "published": 0.64,
+   "new_fact": "Vox spokesperson Ainhoa García Flórez said on Monday morning that the Bureau distribution is being addressed but not closed, and that the exact composition will be made known once agreed (El Independiente, 21 Dec 11:34 CET); ABC sources: not done, soon will be (Qué!, 21 Dec 10:04).",
+   "sources": [
+    {
+     "title": "El Independiente: Vox asegura que quedan por pactar los puntos de mayor fricción (21 Dec, 11:34)",
+     "url": "https://www.elindependiente.com/espana/2026/12/21/pp-vox-lejos-acuerdo-puntos-mayor-friccion-programa-gobierno/"
+    },
+    {
+     "title": "Qué!: Mesa del Congreso: la votación que sella el pacto de PP y Vox (21 Dec, 10:04)",
+     "url": "https://www.que.es/2026/12/21/votacion-mesa-congreso-senado/"
+    }
+   ],
+   "silence": {
+    "elapsed_h": 7.1,
+    "window_h": 42.6,
+    "lr": "0.85–0.9 (forecasters: YES announcements expected mostly on Monday evening or Tuesday)",
+    "note": "Under UPDATE 2a.1 'not closed yet' is about timing only; the forecasters moved by no more than that ratio allows."
+   },
+   "decomposition": null,
+   "disagreement": {
+    "cause": "none",
+    "note": "Spread 0.09; no market exists, so no forecaster leaned on one. The calibration takes the mean 0.570 to 0.658, within 2 points of the morning 0.64: below the display threshold, the morning figure stands."
+   },
+   "red_team": {
+    "model": "claude-opus-5-5",
+    "at": "2026-12-21T12:31:00+01:00",
+    "case_for_morning": "Nothing published Monday changes the structure. The Cortes are constituted Wednesday 23 Dec at 10:00, so a PP-Vox Bureau arrangement has to exist by Tuesday night; RTVE (20 Dec) says the Bureau names must be agreed this week, and Vox (Figaredo 11 Dec) has said a pact will come before the 23rd because of the vote. García Flórez's 'se está abordando, pero no está cerrado' (El Independiente 11:34) is a statement about timing from someone actively negotiating, not a refusal. She also says the composition will be made known once the pact is reached and expects it 'pronto'. ABC/Qué! sources say 'no está hecho' but 'pronto lo estará', and both sides keep the Bureau separate from the slower government programme, so programme friction need not hold up the Bureau. Feijóo's Christmas press meeting on Tuesday gives an obvious on-record venue inside the window. Only about 7 of 42.6 hours had passed by midday Monday, and 'not closed' at that point was already priced in the morning (Vozpópuli's 'Monday at the latest' was always optimistic). The afternoon calibrated 0.66 sits next to 0.64, so moving the figure would chase noise.",
+    "case_for_larger": "Downward: the criterion is strict. It needs an on-record announcement naming an agreement (or a confirmed vote for named candidates) by Tuesday 23:59, with no anonymous sourcing. Spanish practice is to close Bureau deals at the last minute and reveal names at parliamentary group meetings or in statements on the morning of the constitutive session. That happened in 2019 and 2023 nationally and in several regional parliaments. Wednesday-morning reveals resolve NO. Vox says the composition will be announced 'once the pact is reached' and admits the Bureau is tied to the government pact, which El Independiente calls difficult before the 23rd. That gives Vox leverage to hold the Bureau back until the last hour, and gives the PP a reason to keep discretion (RTVE: 'máxima discreción'). Feijóo on Tuesday may say only 'there will be agreement' or 'talks go well', which does not count. Raw evidence and adversarial inputs (0.58/0.52) are below the published figure. Upward: no fact today supports it. My searches found no Bureau announcement already made on Monday, and no firm statement that the announcement will come only on Wednesday.",
+    "stronger": "Holding the morning figure is the stronger case on procedure: the afternoon recomputation is within threshold, and no decisive new fact appeared (no announcement, no firm 'Wednesday only'). On substance the risk tilts down, not up. 0.64 already leans heavily on 'must exist, therefore will be announced', and today's on-record Vox line ties the reveal to the broader pact being closed. If anything the true figure is nearer 0.55-0.60. That is not enough to beat the 5-point threshold with confidence, so keep 0.64 and flag downside skew.",
+    "main_risk": "The agreement exists by Tuesday but is first made public on the record only on Wednesday morning (group meetings or candidate announcements just before the 10:00 session). Or before then it is only signalled through unnamed sources or vague 'there will be agreement' language. Either way the deal happens but the claim resolves NO on the timing and on-record requirements.",
+    "new_decisive_fact": null
+   },
+   "below_threshold": true
+  }
+ ],
+ "factcheck": {
+  "flags": 4,
+  "checked": 4,
+  "wrong": 3,
+  "right": 1,
+  "open": 0
+ },
+ "meta": {
+  "unreachable": [
+   "ceskenoviny.cz (connection reset; ČTK fuel-cap report read via search results)",
+   "imf.org (HTTP 403; FT-based reports via search)",
+   "pressdigital.es (HTTP 403)",
+   "deia.eus (HTTP 406)"
+  ],
+  "not_revised": "es-bank-tax-decree-23: the Junts executive met on Monday in Barcelona with Puigdemont and was expected to discuss the decree (Catalunya Press, 21 Dec 12:01 CET), but no decision by Junts or the PNV had been reported by 13:00 (front pages of El Nacional, Catalunya Press, Europa Press and La Vanguardia checked), so nothing to recompute. us-il-trump-eisenkot: a White House official confirmed Tuesday at Mar-a-Lago (Semafor, 21 Dec 10:11 UTC), as known in the morning; nothing on a joint press element. imf-ukraine-tranche: nothing new since the FT report of 15 Dec. it-budget-2027-final: the confidence roll call is on Monday at 20:00, after this update; timetable unchanged. cz-d35-litomysl: nothing after Budimex's 17 Dec confirmation. cz-fuel-caps: Monday's notice (cap for Tuesday) appears at about 14:00, after the update. uk-borrowing-nov, pl-retail-sales, us-consumer-confidence: no new information before the releases. No newly announced event for 22 Dec merited an added story.",
+  "factcheck_notes": "it-budget-2027-final: 'a 30% cut in personal income tax for under-30s' - ANSA: only 70% of wages up to 40,000 euros count towards taxable income: wrong (a cut in the taxable base, not the tax), corrected. cz-d35-litomysl: contract date to end of January 2027 - Zdopravy (24 Aug 2026) gives the contract deadline as end of January 2027, and 1,029 days from the 8 Apr 2024 start end about 1 Feb 2027: right. CZK 3.47bn - ŘSD fact sheet contract price CZK 3,423,662,473 excl. VAT: wrong, corrected. 'Litomyšl to Janov and the Litomyšl bypass' - one section, the Litomyšl–Janov section is the bypass: wrong, corrected. None touches a forecast premise.",
+  "afternoon_findings": "work/2026-12-23/afternoon.md",
+  "run": {
+   "started_at": "2026-12-21T12:20:00+01:00",
+   "agents": 4,
+   "searches": 22
+  }
+ }
+}
