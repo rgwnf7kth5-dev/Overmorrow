@@ -1,0 +1,32 @@
+{
+ "claim": "The premiere of Krakonoš a básník on ČT1 on 24 December 2026 is watched by more than 2.29 million viewers aged over four, more than last year's Christmas Eve premiere Záhada strašidelného zámku (first overnight figure).",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-22T19:16:29Z",
+   "ambiguous": true,
+   "scenario": "If ČTK reports only 2.3 million and MediaGuru reports 2,301 thousand from the same overnight data, one reader could use MediaGuru and resolve YES because ČTK did not provide enough precision. Another could treat ČTK’s report as blocking the fallback and leave the claim pending.",
+   "yes_requires": "The 19:00 ČT1 premiere of Krakonoš a básník must air on 24 December 2026 within the Prague-time event window. Its first official ATO overnight average audience for viewers aged 4+ must be at least 2.30 million to two decimals. The measure includes live and same-day viewing and out-of-home viewing, not reach, a 15+ audience, or later consolidated viewing. If only one decimal is reported, 2.4 millio",
+   "decided_by": "The official ATO overnight figure first published on 25 or 26 December 2026 by ČTK or in a Česká televize press release, with MediaGuru’s daily top-ten table or Lupa.cz as the fallback for the same 4+"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-22T19:16:36Z",
+   "ambiguous": true,
+   "scenario": "MediaGuru and Lupa.cz routinely report viewership in thousands (e.g., 2,294 thousand or 2,295 thousand). If the primary sources (ČTK/ČT) do not publish a two-decimal figure (or publish '2.3 million', leaving the claim pending) and the fallback sources report a number between 2,291 thousand and 2,299 thousand, one reader could resolve YES because 2,294 thousand is strictly 'above 2.29 million' (and rounds to 2.30 if rounded up, or 2,295 rounds to 2.30), while another could resolve NO because 2,294 thousand rounds to 2.29 million to two decimal places, failing the parenthetical '2.30 or more to ",
+   "yes_requires": "The average audience aged 4+ (CS 4+) for the 24 December 2026 ČT1 premiere of 'Krakonoš a básník' (scheduled for 19:00) must be 2.30 million or higher (to two decimal places), according to the official ATO overnight data first published on 25 or 26 December 2026 by ČTK or a Česká televize press release (or, failing those, MediaGuru or Lupa.cz).",
+   "decided_by": "ATO overnight viewership data as first reported on 25 or 26 December 2026 by ČTK or a Česká televize press release, or failing those, by MediaGuru or Lupa.cz."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-22T19:19:42Z",
+   "ambiguous": true,
+   "scenario": "ČTK or Česká televize publishes only a one-decimal 4+ overnight figure of 2.3 million on 25 December, while MediaGuru’s top-ten table that day lists 2347 thousand 4+ from the same ATO overnight data. One reader treats the primary source as having published, so the one-decimal rule leaves the claim pending and does not allow the fallback; the other treats 2.3 as non-settling and uses MediaGuru’s thousands figure as the required two-decimal publication, resolving YES.",
+   "yes_requires": "Krakonoš a básník must premiere on ČT1 at 19:00 on 24 December 2026, and its ATO overnight average audience of viewers aged 4+ (CS 4+; live and same-day, including out-of-home; not reach and not 15+) must be at least 2.30 million to two decimals, taken from the first ČTK report or Česká televize press release published on 25 or 26 December 2026, or if neither publishes that figure, from the 4+ fig",
+   "decided_by": "The first ČTK report or Česká televize press release of the official ATO overnight 4+ average published on 25 or 26 December 2026, or failing those, MediaGuru’s top-ten table or Lupa.cz using the same"
+  }
+ ]
+}

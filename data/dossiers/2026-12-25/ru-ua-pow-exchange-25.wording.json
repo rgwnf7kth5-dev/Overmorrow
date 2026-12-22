@@ -1,0 +1,32 @@
+{
+ "claim": "Russia and Ukraine carry out a prisoner exchange on Thursday 24 December 2026 (Kyiv time), confirmed by both sides or by one side and a mediator.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-22T19:16:11Z",
+   "ambiguous": true,
+   "scenario": "Both sides officially date a single exchange to 24 December, but the first handover occurs that evening and the reciprocal handover occurs after midnight Kyiv time. One reader could resolve YES based on the official date of the exchange; another could resolve NO because prisoners were not returned to both sides within the window.",
+   "yes_requires": "Russia and Ukraine must carry out a prisoner exchange within the stated 24 December 2026 Kyiv-time window, with prisoners returned to both sides. Any size counts. Returns of bodies, one-way releases, and civilian-only repatriations do not count. Two qualifying sources must confirm that the exchange took place on that date.",
+   "decided_by": "Confirmation must come from both a listed Ukrainian official source (Zelensky, the Office of the President, the Coordination Headquarters for the Treatment of Prisoners of War, or the ombudsman) and a"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-22T19:16:18Z",
+   "ambiguous": true,
+   "scenario": "An exchange takes place late on 24 December Kyiv time (UTC+2)—when it is already 25 December in Moscow (UTC+3)—or is announced by the second side on 25 December without specifying the exact handover date (or dating it 25 December in local time), leading readers to disagree on whether both qualifying sources stated that the exchange took place on 24 December (Kyiv time).",
+   "yes_requires": "A two-way prisoner exchange between Russia and Ukraine (not civilian-only, one-way, or bodies only) must take place on 24 December 2026 (Kyiv time) and be confirmed by qualifying official sources from both sides—or one side plus the US, UAE, or Belarus—as reported by at least one of the listed news outlets.",
+   "decided_by": "Statements from designated Ukrainian official sources, Russian official sources, and/or mediators (US, UAE, Belarus), as reported by Ukrinform, Interfax-Ukraine, the Kyiv Independent, TASS, Interfax, "
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-22T19:21:53Z",
+   "ambiguous": true,
+   "scenario": "One named outlet reports that a Ukrainian official and the Russian Defence Ministry both said living prisoners were returned each way on 24 December Kyiv time, while another reports the Russian statement covered only bodies or dated the handover 25 December Moscow time. The criterion does not say whether one qualifying report is enough or how to reconcile contradictory reports from the named outlets, so one careful reader resolves YES and another does not.",
+   "yes_requires": "Living prisoners returned to both Russia and Ukraine on 24 December 2026 (Kyiv time), any number, and that fact stated either by a listed Ukrainian official source and a listed Russian official source, or by one of those sides and a mediator (the United States, the UAE or Belarus), as reported by Ukrinform, Interfax-Ukraine, the Kyiv Independent, TASS, Interfax, Reuters or the BBC. Bodies only, on",
+   "decided_by": "Statements by the named Ukrainian, Russian or mediator sources, as carried by the named outlets"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "claim": "Imperial Brands announces an extension of the 24 December 2026 'put up or shut up' deadline for Altria (acting with Japan Tobacco).",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-22T19:16:13Z",
+   "ambiguous": true,
+   "scenario": "If Imperial Brands publishes a qualifying announcement at 18:00 London time on 24 December, one reader would resolve YES because the criterion allows publication through 23:59, while another would resolve NO because the event window closes at 17:00 and explicitly says an event outside that window does not count.",
+   "yes_requires": "Imperial Brands must publish a regulatory announcement stating that, with the Takeover Panel’s consent, the Rule 2.6 deadline for Altria (acting with Japan Tobacco) of 17:00 London time on 24 December 2026 has been extended to a later date. The publication window opens at 06:00 CET on 23 December, but the criterion and the event window specify different closing times.",
+   "decided_by": "Imperial Brands’ regulatory announcements on Investegate, which establish what was announced and when. The Takeover Panel must consent to the extension."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-22T19:16:21Z",
+   "ambiguous": true,
+   "scenario": "An extension announcement is published on Investegate between 17:00:01 and 23:59 London time on 24 December 2026 (for instance, an RNS release a few minutes after the 17:00 deadline): the criterion specifies YES up to 23:59 London time, whereas the event window cuts off at 17:00:00 London time and specifies NO if the event does not occur within that window.",
+   "yes_requires": "Imperial Brands publishes a regulatory announcement on Investegate within the specified window stating that the 17:00 London time, 24 December 2026 Rule 2.6 'put up or shut up' deadline for Altria (acting with Japan Tobacco) has been extended to a later date with the consent of the Takeover Panel.",
+   "decided_by": "Imperial Brands' regulatory announcements listed on Investegate (recording an extension consented to by the UK Takeover Panel)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-22T19:16:51Z",
+   "ambiguous": true,
+   "scenario": "At 18:30 London time on 24 December 2026, Imperial Brands’ Investegate list carries an announcement that the 17:00 London Rule 2.6 deadline has been extended to a later date with Takeover Panel consent, and Altria has published neither a Rule 2.7 offer nor a Rule 2.8 statement. One reader follows the criterion’s 23:59 London cutoff and resolves YES; the other follows the event window, which ends at 17:00 London time on 24 December and says the claim is NO if the event falls outside that window, and resolves NO.",
+   "yes_requires": "A regulatory announcement by Imperial Brands on Investegate’s Imperial Brands list, appearing after 06:00 CET on 23 December 2026 and by 23:59 London time on 24 December 2026, that states the Rule 2.6 deadline of 17:00 London time on 24 December 2026 has been extended to a later date with the consent of the Takeover Panel.",
+   "decided_by": "The wording and timing of regulatory announcements on Investegate’s Imperial Brands list, under the criterion (YES only for that Imperial Brands extension notice; NO if Altria instead publishes a Rule"
+  }
+ ]
+}

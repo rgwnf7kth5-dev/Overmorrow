@@ -1,0 +1,32 @@
+{
+ "claim": "The 24 December 2026 deadline ends with no bid for Imperial Brands: Altria (alone or with Japan Tobacco) announces that it does not intend to make an offer, or the deadline of 17:00 London time passes with neither a firm offer nor an extension.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-22T19:16:10Z",
+   "ambiguous": true,
+   "scenario": "Suppose no qualifying announcement is published by 17:00 London time on 24 December, but a Rule 2.7 firm-intention announcement appears at 18:00. A reader applying the 17:00 event-window cutoff would resolve YES because the deadline passed without a firm offer or extension. A reader applying the criterion’s 23:59 cutoff would resolve NO.",
+   "yes_requires": "Under the written criterion, either Altria, alone or jointly with Japan Tobacco, publishes a Rule 2.8 no-offer statement between 06:00 CET on 23 December and 23:59 London time on 24 December 2026, or neither a Rule 2.7 firm-intention announcement nor an extension of the 17:00 deadline has been published by 23:59 London time on 24 December. The separately stated event window instead ends at 17:00 L",
+   "decided_by": "The content and publication timestamps of regulatory announcements on Investegate’s Imperial Brands list."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-22T19:16:15Z",
+   "ambiguous": true,
+   "scenario": "The criterion sets the cutoff at 23:59 London time on 24 December, whereas the event window ends at 17:00 London time and states the claim resolves NO if the event does not happen in that window; a Rule 2.7 offer, extension, or Rule 2.8 statement published on Investegate between 17:00 and 23:59 (common for 17:00 PUSU deadlines) would yield opposite resolutions. Additionally, if Altria issues a Rule 2.8 withdrawal while Japan Tobacco simultaneously receives an extension or makes a Rule 2.7 offer alone, both the YES and NO conditions in the criterion are met.",
+   "yes_requires": "Between 06:00 CET on 23 December 2026 and the end of the evaluation window on 24 December 2026, either Altria (alone or with Japan Tobacco) publishes a UK Takeover Code Rule 2.8 no-intention-to-bid statement for Imperial Brands, or the 24 December deadline passes without any Rule 2.7 firm offer announcement or deadline extension appearing on Investegate's Imperial Brands list.",
+   "decided_by": "Regulatory announcements listed under Imperial Brands on Investegate, applying Rules 2.7 and 2.8 of the UK Takeover Code."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-22T19:17:04Z",
+   "ambiguous": true,
+   "scenario": "Nothing is on that list by 17:00 London time on 24 December 2026, but at 18:30 London time Altria publishes a Rule 2.7 firm offer or a Rule 2.8 no-intention statement, or an extension is published there. A reader using the event window, which ends at 17:00 London and says the claim is NO if the event is outside the window, can treat the 17:00 deadline as having passed with neither a firm offer nor an extension and resolve YES, ignoring the 18:30 item. A reader using the criterion, which runs to 23:59 London time and says NO if a firm offer or extension is published in that longer window, can r",
+   "yes_requires": "On Investegate's Imperial Brands regulatory-announcements list, either Altria (alone or jointly with Japan Tobacco) publishes a Takeover Code Rule 2.8 statement that it does not intend to offer for Imperial Brands, or by the cutoff neither a Rule 2.7 firm-intention announcement nor an extension of the 17:00 London deadline on 24 December 2026 has been published.",
+   "decided_by": "Regulatory announcements on Investegate's Imperial Brands list, read against Takeover Code Rules 2.7 and 2.8."
+  }
+ ]
+}

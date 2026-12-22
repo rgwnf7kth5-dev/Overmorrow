@@ -1,0 +1,32 @@
+{
+ "claim": "Kosovo's Assembly elects an Ombudsperson at its sitting on Thursday 24 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-22T19:17:01Z",
+   "ambiguous": true,
+   "scenario": "If a candidate receives 61 votes and is declared elected on 24 December, but the Assembly then continues the same sitting on another day to finish unrelated business, one reader could resolve YES because the election was completed in the window, while another could resolve NO because the criterion explicitly says NO if the sitting is continued on another day.",
+   "yes_requires": "In any secret-ballot round within the 24 December 2026 Europe/Belgrade event window, Safet Beqiri, Shqipe Ibraj-Mala or Valbona Puka-Gola must receive at least 61 votes out of 120, and the Speaker must declare that candidate elected Ombudsperson.",
+   "decided_by": "The ballot tally and the Speaker’s declaration, as reported by Kosovo’s Assembly (kuvendikosoves.org), Kallxo, Telegrafi, Koha, RTK, rks.news or Indeksonline."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-22T19:17:20Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "In a secret ballot held on 24 December 2026 between 00:00 and 23:59 (Europe/Belgrade), Safet Beqiri, Shqipe Ibraj-Mala, or Valbona Puka-Gola must receive at least 61 votes of the 120 deputies in Kosovo's Assembly and be declared elected Ombudsperson by the Speaker during that window.",
+   "decided_by": "Official reporting by the Assembly of Kosovo (kuvendikosoves.org) or reporting by Kallxo, Telegrafi, Koha, RTK, rks.news, or Indeksonline."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-22T19:18:14Z",
+   "ambiguous": true,
+   "scenario": "The secret ballot, a 61-vote majority for a named candidate, and the Speaker's declaration all occur on 24 December and are reported by a listed source, but the same sitting is then continued on a later day. One reader resolves YES because every YES condition is met; another resolves NO because the criterion says NO if the sitting is continued on another day.",
+   "yes_requires": "A secret ballot held between 00:00 and 23:59 Europe/Belgrade on 24 December 2026 in which one of Safet Beqiri, Shqipe Ibraj-Mala or Valbona Puka-Gola receives at least 61 of 120 votes and the Speaker declares that candidate elected Ombudsperson, as reported by kuvendikosoves.org or by Kallxo, Telegrafi, Koha, RTK, rks.news or Indeksonline.",
+   "decided_by": "Reports from the Assembly website (kuvendikosoves.org) or Kallxo, Telegrafi, Koha, RTK, rks.news or Indeksonline of that ballot result and the Speaker's declaration."
+  }
+ ]
+}
