@@ -122,3 +122,10 @@ No earlier claim of this case in our editions.
 - https://en.wikipedia.org/wiki/2026_Kosovan_parliamentary_election (tables not extracted)
 - https://www.theioi.org/ioi-news/current-news/new-ombudsman-elected-2
 - Unreachable: kuvendikosoves.org (403), koha.net (403), gazetaexpress.com (403), rtklive.com (403), balkaninsight.com (403), ekonomiaonline.com (timeout), kosovo-online.com (403), reporteri.net, insajderi.org, betimiperdrejtesi.com, nacionale.com (403), en.wikipedia pages on the Kurti IV cabinet and the Assembly (429), gzk.rks-gov.net (law text not extracted). WebSearch calls used: 6 of 7.
+
+## Added after the vendors' search (evening of 22 December 2026)
+
+Confirmed on the page by the evening check (agent claude-opus-5-5); leads from the other vendors' own search, no vendor figure used. Not decisive.
+
+- **Proposed order of the sitting and bill numbers.** The Presidency's proposed agenda puts the three second readings as items 4–6, right after the minutes, statements outside the agenda and parliamentary questions: 11/L-047 Vocational Education and Training, 11/L-050 Climate Change amendment, 11/L-049 Electronic Communications; first readings and the Ombudsperson election follow. This is the proposal published before the Presidency met; the Code of Ethics and the pensions debate added later are not on it. Source: https://www.dukagjini.com/en/2026/12/assembly-presidency-meets-session-scheduled-2/ (Albanian: https://www.dukagjini.com/sq/2026/12/kryesia-kuvendit-mblidhet-sot-caktohet-seana-radhes/; published 2026-12-21T06:35Z, read 2026-12-22T20:13Z): "2. Statements outside the agenda, 3. Parliamentary questions, 4. Second reading of Draft Law No.11/L-047 on Vocational Education and Training, 5. Second reading of Draft Law No.11/L-050 on amending and supplementing Law No.08/L-250 on climate change, 6. Second reading of Draft Law No.11/L-049 on Electronic Communications".
+- Not confirmed and not used (sources returned HTTP 403, no other outlet found): committee approvals of 18 and 22 Dec, the first reading of Electronic Communications on 11 Dec, the justice bills of 3 Dec, an Energy Regulator law on the 24 Dec agenda.

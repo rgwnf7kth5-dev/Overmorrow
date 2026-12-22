@@ -116,3 +116,12 @@ Earlier claims of this running story in our editions, oldest first (25; 2 still 
 - data/dossiers/2026-12-24/ru-ua-pow-exchange-24.md and its sources (read 2026-12-21); pipeline/reference-classes.json
 - WebSearch result list for "обмін полоненими до кінця року 700 …" (headlines only: texty.org.ua, istories.media 16 Dec, thepage.ua)
 - Not readable: en.wikipedia.org list pages of prisoner exchanges (404 on the titles tried); pravda.com.ua (403).
+
+## Added after the vendors' search (evening of 22 December 2026)
+
+Confirmed on the page by the evening check (agent claude-opus-5-5); leads from the other vendors' own search, no vendor figure used. Not decisive: no official source has named a date for the next exchange (searched up to 2026-12-22T20:15Z).
+
+- **Truce hours in Kyiv time.** Russia's Defence Ministry schedule for the Christmas truce runs from 23:01 on 23 Dec to 23:01 on 25 Dec Kyiv time, so all of 24 Dec falls inside it; one of three 48-hour periods agreed with US mediation. Source: https://newsukraine.rbc.ua/news/ukraine-and-russia-agree-to-three-holiday-1797935531.html (published 2026-12-22T12:32+02:00, read 2026-12-22T20:12Z): "according to Kyiv time, the schedule is as follows: Christmas (according to the Revised Julian calendar): from 11:01 p.m. on December 23 to 11:01 p.m. on December 25."
+- **Lubinets, 16 Dec evening:** under the Abu Dhabi agreements Ukraine is preparing the return of another 700 servicemen, "in the near future"; no date. Source: https://en.interfax.com.ua/news/general/1253694.html (published 2026-12-17T09:41+02:00, read 2026-12-22T20:12Z): "As part of these agreements, we are preparing for the return of another 700 of our service members – these processes should be completed in the near future".
+- **Kyiv Independent, 22 Dec:** Zelensky "confirmed that Ukraine hopes to bring back 700 more captives during the upcoming holiday truces" (the paper's paraphrase, no date). Source: https://kyivindependent.com/zelensky-plans-to-call-trump-on-dec-23-about-air-defenses/ (published 2026-12-22T11:47Z, modified 15:11Z, read 2026-12-22T20:12Z): "He confirmed that Ukraine hopes to bring back 700 more captives during the upcoming holiday truces. Three brief ceasefires are expected to take place in the coming days: Dec. 24-25 for Christmas, Dec. 31-Jan. 1 for New Year's, and Jan. 5-7".
+- Not confirmed and not used: a Lubinets statement of 19 Dec (redirect HTTP 403, no other outlet); Lukashenko's offer to assist before the New Year (not on the page the redirect led to).

@@ -58,7 +58,7 @@
   "added": [],
   "note": "node scripts/requests.mjs leads 3 listed nothing."
  },
- "note": "Method version 7: three forecasters (evidence on claude-opus-5-6, adversarial on claude-fable-5-2, anchor on claude-opus-5-6), two agents per role (five claims each); each evidence and adversarial forecaster wrote its blind estimate to a file before the same agent was shown the signals in a second, separate step (the anchor works from the signals and has none). Calibration version 2026-12-22 is applied to the three yes/no claims forecast on their own (uk-imperial-no-bid-25, xk-assembly-growth-laws-25, ru-ua-pow-exchange-25); the three dependent claims follow from their main claim and the derived claim from its range. Markets were searched before the claims were worded (eight searches by the desk, then four to six per claim by the dossier agents): no market prices any of the six questions, so nothing is blended. One research step (xk-assembly-ombudsperson-25, spread 17 points) found nothing decisive. No spread exceeds 25 points. Scale of es-king-message-audience-25: the desk chose the robust figure 1.25 over the plain sd 1.69 before the forecasters reported (see scale_source). The dossier headers carry the agents' wording of each criterion; the planning file's wording is the one to use (same test, tidied).",
+ "note": "Method version 7: three forecasters (evidence on claude-opus-5-6, adversarial on claude-fable-5-2, anchor on claude-opus-5-6), two agents per role (five claims each); each evidence and adversarial forecaster wrote its blind estimate to a file before the same agent was shown the signals in a second, separate step (the anchor works from the signals and has none). Calibration version 2026-12-22 is applied to the three yes/no claims forecast on their own (uk-imperial-no-bid-25, xk-assembly-growth-laws-25, ru-ua-pow-exchange-25); the three dependent claims follow from their main claim and the derived claim from its range. Markets were searched before the claims were worded (eight searches by the desk, then four to six per claim by the dossier agents): no market prices any of the six questions, so nothing is blended. One research step (xk-assembly-ombudsperson-25, spread 17 points) found nothing decisive. No spread exceeds 25 points. Scale of es-king-message-audience-25: the desk chose the robust figure 1.25 over the plain sd 1.69 before the forecasters reported (see scale_source). The dossier headers carry the agents' wording of each criterion; the planning file's wording is the one to use (same test, tidied). Evening check (22 Dec, about 21:10–21:45): the vendors' models named dated facts on six claims (xk-assembly-ombudsperson-25, ru-ua-pow-exchange-25, uk-imperial-no-bid-25, cz-ct-krakonos-beats-2025-25, uk-imperial-deadline-extended-25, xk-assembly-growth-laws-25); one agent per claim (claude-opus-5-5) opened the pages: 70 facts listed, 12 confirmed and added to the dossiers (the Imperial and Krakonoš additions to every dossier of the story). None is decisive (no event cancelled, moved or settled; no date named for the next prisoner exchange; no Imperial announcement as of 20:12Z), so no forecaster reran (PLANNER 12.4). Criteria tightened after all three models flagged them (wording_check): the three Imperial claims (event window now to 23:59 London, as the criterion already counted), ru-ua-pow-exchange-25 (handover start in Kyiv time decides) and cz-ct-krakonos-beats-2025-25 (fallback and rounding of a figure in thousands); nothing forecast changed. No vendor figure was shown to any agent; the trace files' probabilities were stripped before the checking agents read the leads.",
  "shadow_note": "Stronger model (shadow.fable, never published or shown): evidence (two steps) and anchor on claude-fable-5-2 for the three binary claims with a combined figure of 20–80%: uk-imperial-no-bid-25, uk-imperial-deadline-extended-25, xk-assembly-ombudsperson-25. The shadow evidence forecaster reported that its command for reading the criteria also printed the first eight lines of the signals files before its blind estimate (they hold no figure: no market matched). Sequential researcher (shadow.sequential, claude-opus-5-6): the same three claims, widest spread first; each trace has 8 steps and 4 searches and all three finished within a minute, which is quick for eight steps: the morning run should read the traces before relying on them.",
  "unreachable": [
   "General Staff Facebook/Telegram (not tried: script reads Ukrinform's relay)",
@@ -602,7 +602,7 @@
      "kind": "binary",
      "label": "Prisoner exchange on the first truce day",
      "text": "Russia and Ukraine carry out a prisoner exchange on Thursday 24 December 2026 (Kyiv time), confirmed by both sides or by one side and a mediator.",
-     "criterion": "YES if a Ukrainian official source (Zelensky, the Office of the President, the Coordination Headquarters for the Treatment of Prisoners of War or the ombudsman) and a Russian official source (the Defence Ministry, the Kremlin or the ombudsman), or one of the two sides and a mediator (the United States, the UAE or Belarus), state that an exchange of prisoners between Russia and Ukraine took place on 24 December 2026 (Kyiv time), with prisoners returned to both sides, as reported by Ukrinform, Interfax-Ukraine, the Kyiv Independent, TASS, Interfax, Reuters or the BBC. Any size counts. Returns of bodies, one-way releases and civilian-only repatriations do not count. NO if no such exchange takes place on 24 December (Kyiv time). Pending if an exchange took place but the second confirmation cannot yet be read.",
+     "criterion": "YES if a Ukrainian official source (Zelensky, the Office of the President, the Coordination Headquarters for the Treatment of Prisoners of War or the ombudsman) and a Russian official source (the Defence Ministry, the Kremlin or the ombudsman), or one of the two sides and a mediator (the United States, the UAE or Belarus), state that an exchange of prisoners between Russia and Ukraine took place on 24 December 2026 (Kyiv time), with prisoners returned to both sides, as reported by Ukrinform, Interfax-Ukraine, the Kyiv Independent, TASS, Interfax, Reuters or the BBC. Any size counts. Returns of bodies, one-way releases and civilian-only repatriations do not count. NO if no such exchange takes place on 24 December (Kyiv time). Pending if an exchange took place but the second confirmation cannot yet be read. An exchange counts as taking place on 24 December if its handover began on 24 December Kyiv time, even if it was completed after midnight; an exchange that began after 23:59 Kyiv time does not count. Times given in Moscow time are converted to Kyiv time (one hour earlier). If the qualifying statements give different dates or disagree on whether living prisoners went both ways, the time and content of the official statements themselves decide (the Ukrainian Coordination Headquarters' statement first), not the outlets' summaries.",
      "resolution_source": "https://www.ukrinform.net/rubric-society",
      "schedule": "speculative",
      "slip_class": "negotiation-round",
@@ -617,7 +617,7 @@
      "cs": {
       "label": "Výměna zajatců v první den příměří",
       "text": "Rusko a Ukrajina ve čtvrtek 24. prosince 2026 (kyjevského času) uskuteční výměnu zajatců, kterou potvrdí obě strany, nebo jedna strana a prostředník.",
-      "criterion": "ANO, pokud ukrajinský oficiální zdroj (Zelenskyj, kancelář prezidenta, Koordinační štáb pro zacházení s válečnými zajatci nebo ombudsman) a ruský oficiální zdroj (ministerstvo obrany, Kreml nebo ombudsmanka), případně jedna ze stran a prostředník (Spojené státy, SAE nebo Bělorusko), uvedou, že 24. prosince 2026 (kyjevského času) proběhla výměna zajatců mezi Ruskem a Ukrajinou, při níž se zajatci vrátili na obě strany, jak o tom informují Ukrinform, Interfax-Ukrajina, Kyiv Independent, TASS, Interfax, Reuters nebo BBC. Počítá se jakýkoli rozsah. Nepočítá se předání těl, jednostranné propuštění ani repatriace pouze civilistů. NE, pokud k takové výměně 24. prosince (kyjevského času) nedojde. Čeká se, pokud výměna proběhla, ale druhé potvrzení zatím nelze přečíst."
+      "criterion": "ANO, pokud ukrajinský oficiální zdroj (Zelenskyj, kancelář prezidenta, Koordinační štáb pro zacházení s válečnými zajatci nebo ombudsman) a ruský oficiální zdroj (ministerstvo obrany, Kreml nebo ombudsmanka), případně jedna ze stran a prostředník (Spojené státy, SAE nebo Bělorusko), uvedou, že 24. prosince 2026 (kyjevského času) proběhla výměna zajatců mezi Ruskem a Ukrajinou, při níž se zajatci vrátili na obě strany, jak o tom informují Ukrinform, Interfax-Ukrajina, Kyiv Independent, TASS, Interfax, Reuters nebo BBC. Počítá se jakýkoli rozsah. Nepočítá se předání těl, jednostranné propuštění ani repatriace pouze civilistů. NE, pokud k takové výměně 24. prosince (kyjevského času) nedojde. Čeká se, pokud výměna proběhla, ale druhé potvrzení zatím nelze přečíst. Výměna se počítá jako uskutečněná 24. prosince, pokud předávání začalo 24. prosince kyjevského času, i když skončilo po půlnoci; výměna, která začala po 23:59 kyjevského času, se nepočítá. Časy udané moskevským časem se převádějí na kyjevský (o hodinu dříve). Pokud se kvalifikovaná prohlášení liší v datu nebo v tom, zda se živí zajatci vrátili na obě strany, rozhodují čas a obsah samotných oficiálních prohlášení (především prohlášení ukrajinského Koordinačního štábu), nikoli shrnutí médií."
      },
      "dossier": "data/dossiers/2026-12-25/ru-ua-pow-exchange-25.md",
      "signals": "data/dossiers/2026-12-25/ru-ua-pow-exchange-25.signals.md",
@@ -766,7 +766,35 @@
          "trace": "data/dossiers/2026-12-25/ru-ua-pow-exchange-25.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-22T20:40:00Z",
+       "providers": [
+        "openai",
+        "google"
+       ],
+       "facts_listed": 14,
+       "facts_confirmed": 3,
+       "added": [
+        "https://newsukraine.rbc.ua/news/ukraine-and-russia-agree-to-three-holiday-1797935531.html",
+        "https://en.interfax.com.ua/news/general/1253694.html",
+        "https://kyivindependent.com/zelensky-plans-to-call-trump-on-dec-23-about-air-defenses/"
+       ],
+       "reforecast": false,
+       "before": 0.1027,
+       "note": "No confirmed fact is decisive (PLANNER 12.4, rerun only for a decisive fact); confirmed facts added to the dossier for the morning run. Checking agent claude-opus-5-5; trace probabilities stripped before it read the leads."
       }
+     },
+     "wording_check": {
+      "at": "2026-12-22T20:40:00Z",
+      "flagged_by": [
+       "openai",
+       "google",
+       "xai"
+      ],
+      "changed": true,
+      "was": "YES if a Ukrainian official source (Zelensky, the Office of the President, the Coordination Headquarters for the Treatment of Prisoners of War or the ombudsman) and a Russian official source (the Defence Ministry, the Kremlin or the ombudsman), or one of the two sides and a mediator (the United States, the UAE or Belarus), state that an exchange of prisoners between Russia and Ukraine took place on 24 December 2026 (Kyiv time), with prisoners returned to both sides, as reported by Ukrinform, Interfax-Ukraine, the Kyiv Independent, TASS, Interfax, Reuters or the BBC. Any size counts. Returns of bodies, one-way releases and civilian-only repatriations do not count. NO if no such exchange takes place on 24 December (Kyiv time). Pending if an exchange took place but the second confirmation cannot yet be read.",
+      "why": "All three models described a real case: a handover that starts late on 24 December Kyiv time and ends after midnight (or is dated 25 December in Moscow time), and contradictory outlet reports. The criterion now says the start of the handover in Kyiv time decides, Moscow times are converted, and the official statements decide over outlet summaries. What is forecast (a two-way exchange on 24 December Kyiv time) is unchanged, so the forecast was not rerun; the Czech version agrees."
      }
     }
    ]
@@ -850,7 +878,7 @@
      "kind": "binary",
      "label": "Imperial Brands deadline ends with no bid from Altria and Japan Tobacco",
      "text": "The 24 December 2026 deadline ends with no bid for Imperial Brands: Altria (alone or with Japan Tobacco) announces that it does not intend to make an offer, or the deadline of 17:00 London time passes with neither a firm offer nor an extension.",
-     "criterion": "YES if, between 06:00 CET on 23 December and 23:59 London time on 24 December 2026, Altria (alone or jointly with Japan Tobacco) publishes a statement that it does not intend to make an offer for Imperial Brands (a statement to which Rule 2.8 of the Takeover Code applies), or if by 23:59 London time on 24 December 2026 neither an announcement of a firm intention to make an offer (Rule 2.7) nor an extension of the deadline of 17:00 on 24 December has been published. NO if a firm offer or an extension is published in that window. Source: the regulatory announcements on Investegate's Imperial Brands list.",
+     "criterion": "YES if, between 06:00 CET on 23 December and 23:59 London time on 24 December 2026, Altria (alone or jointly with Japan Tobacco) publishes a statement that it does not intend to make an offer for Imperial Brands (a statement to which Rule 2.8 of the Takeover Code applies), or if by 23:59 London time on 24 December 2026 neither an announcement of a firm intention to make an offer (Rule 2.7) nor an extension of the deadline of 17:00 on 24 December has been published. NO if a firm offer or an extension is published in that window. Source: the regulatory announcements on Investegate's Imperial Brands list. An announcement published after 17:00 but by 23:59 London time on 24 December counts; the claim is judged on everything published by 23:59. If a no-bid statement and a firm offer or an extension are both published in the window, the claim is NO. A Rule 2.7 announcement also counts when it appears only on the regulatory news pages of Altria, its bid vehicle or Japan Tobacco.",
      "resolution_source": "https://www.investegate.co.uk/company/IMB",
      "schedule": "official",
      "slip_class": "company-event",
@@ -858,7 +886,7 @@
      "tz": "Europe/London",
      "event_window": {
       "start": "2026-12-23T06:00:00+01:00",
-      "end": "2026-12-24T17:00:00+00:00"
+      "end": "2026-12-24T23:59:00+00:00"
      },
      "evidence_at": "2026-12-24T18:30:00+00:00",
      "resolves_by": "2026-12-26T05:00:00+01:00",
@@ -867,7 +895,7 @@
      "cs": {
       "label": "Lhůta u Imperial Brands skončí bez nabídky Altrie a Japan Tobacco",
       "text": "Lhůta 24. prosince 2026 skončí bez nabídky na převzetí Imperial Brands: Altria (sama nebo s Japan Tobacco) oznámí, že nabídku podat nehodlá, nebo lhůta v 17:00 londýnského času uplyne bez závazné nabídky i bez prodloužení.",
-      "criterion": "ANO, pokud mezi 6:00 SEČ 23. prosince a 23:59 londýnského času 24. prosince 2026 Altria (sama nebo společně s Japan Tobacco) zveřejní prohlášení, že nehodlá podat nabídku na Imperial Brands (prohlášení podle pravidla 2.8 britského kodexu o převzetích), nebo pokud do 23:59 londýnského času 24. prosince 2026 není zveřejněno ani oznámení o pevném záměru podat nabídku (pravidlo 2.7), ani prodloužení lhůty stanovené na 24. prosince 17:00. NE, pokud je v tomto okně zveřejněna závazná nabídka nebo prodloužení. Zdroj: regulatorní oznámení v přehledu Imperial Brands na serveru Investegate."
+      "criterion": "ANO, pokud mezi 6:00 SEČ 23. prosince a 23:59 londýnského času 24. prosince 2026 Altria (sama nebo společně s Japan Tobacco) zveřejní prohlášení, že nehodlá podat nabídku na Imperial Brands (prohlášení podle pravidla 2.8 britského kodexu o převzetích), nebo pokud do 23:59 londýnského času 24. prosince 2026 není zveřejněno ani oznámení o pevném záměru podat nabídku (pravidlo 2.7), ani prodloužení lhůty stanovené na 24. prosince 17:00. NE, pokud je v tomto okně zveřejněna závazná nabídka nebo prodloužení. Zdroj: regulatorní oznámení v přehledu Imperial Brands na serveru Investegate. Počítá se i oznámení zveřejněné po 17:00, ale nejpozději ve 23:59 londýnského času 24. prosince; tvrzení se posuzuje podle všeho, co bylo zveřejněno do 23:59. Je-li v okně zveřejněno prohlášení o nepodání nabídky a zároveň závazná nabídka nebo prodloužení, platí NE. Oznámení podle pravidla 2.7 se počítá i tehdy, objeví-li se jen v regulatorních zprávách Altrie, jejího nabídkového subjektu nebo Japan Tobacco."
      },
      "dossier": "data/dossiers/2026-12-25/uk-imperial-no-bid-25.md",
      "signals": "data/dossiers/2026-12-25/uk-imperial-no-bid-25.signals.md",
@@ -1039,7 +1067,33 @@
          "trace": "data/dossiers/2026-12-25/uk-imperial-no-bid-25.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-22T20:40:00Z",
+       "providers": [
+        "openai",
+        "google"
+       ],
+       "facts_listed": 10,
+       "facts_confirmed": 1,
+       "added": [
+        "https://www.investegate.co.uk/announcement/rns/imperial-brands--imb/statement-re-possible-offer/9935081"
+       ],
+       "reforecast": false,
+       "before": 0.6148,
+       "note": "No confirmed fact is decisive (PLANNER 12.4, rerun only for a decisive fact); confirmed facts added to the dossier for the morning run. Checking agent claude-opus-5-5; trace probabilities stripped before it read the leads."
       }
+     },
+     "wording_check": {
+      "at": "2026-12-22T20:40:00Z",
+      "flagged_by": [
+       "openai",
+       "google",
+       "xai"
+      ],
+      "changed": true,
+      "was": "YES if, between 06:00 CET on 23 December and 23:59 London time on 24 December 2026, Altria (alone or jointly with Japan Tobacco) publishes a statement that it does not intend to make an offer for Imperial Brands (a statement to which Rule 2.8 of the Takeover Code applies), or if by 23:59 London time on 24 December 2026 neither an announcement of a firm intention to make an offer (Rule 2.7) nor an extension of the deadline of 17:00 on 24 December has been published. NO if a firm offer or an extension is published in that window. Source: the regulatory announcements on Investegate's Imperial Brands list.",
+      "why": "All three models described a real case: the event window ended at 17:00 London time while the criterion counts announcements to 23:59, so an announcement between 17:00 and 23:59 could be read either way. The criterion governs: the event window now runs to 23:59 London time and the criterion says so. Also settled: precedence if a no-bid statement and an offer or extension both appear, and a Rule 2.7 announcement carried only on the bidder's own regulatory news pages. What is forecast (the outcome at the 24 December deadline as judged to 23:59) is unchanged, so the forecast was not rerun; text, criterion and the Czech version agree."
      }
     },
     {
@@ -1047,7 +1101,7 @@
      "kind": "binary",
      "label": "Imperial Brands extends the deadline for Altria and Japan Tobacco",
      "text": "Imperial Brands announces an extension of the 24 December 2026 'put up or shut up' deadline for Altria (acting with Japan Tobacco).",
-     "criterion": "YES if, between 06:00 CET on 23 December and 23:59 London time on 24 December 2026, a regulatory announcement by Imperial Brands states that the deadline of 17:00 London time on 24 December 2026 under Rule 2.6 of the Takeover Code has been extended to a later date with the consent of the Takeover Panel. NO if Altria publishes a firm offer (Rule 2.7) or a no-bid statement (Rule 2.8) instead, or if no extension is published by 23:59 London time on 24 December 2026. Source: the regulatory announcements on Investegate's Imperial Brands list.",
+     "criterion": "YES if, between 06:00 CET on 23 December and 23:59 London time on 24 December 2026, a regulatory announcement by Imperial Brands states that the deadline of 17:00 London time on 24 December 2026 under Rule 2.6 of the Takeover Code has been extended to a later date with the consent of the Takeover Panel. NO if Altria publishes a firm offer (Rule 2.7) or a no-bid statement (Rule 2.8) instead, or if no extension is published by 23:59 London time on 24 December 2026. Source: the regulatory announcements on Investegate's Imperial Brands list. An extension announcement published after 17:00 but by 23:59 London time on 24 December counts; the claim is judged on everything published by 23:59.",
      "resolution_source": "https://www.investegate.co.uk/company/IMB",
      "schedule": "official",
      "slip_class": "company-event",
@@ -1055,7 +1109,7 @@
      "tz": "Europe/London",
      "event_window": {
       "start": "2026-12-23T06:00:00+01:00",
-      "end": "2026-12-24T17:00:00+00:00"
+      "end": "2026-12-24T23:59:00+00:00"
      },
      "evidence_at": "2026-12-24T18:30:00+00:00",
      "resolves_by": "2026-12-26T05:00:00+01:00",
@@ -1064,7 +1118,7 @@
      "cs": {
       "label": "Imperial Brands prodlouží lhůtu pro Altrii a Japan Tobacco",
       "text": "Imperial Brands oznámí prodloužení lhůty („put up or shut up“) stanovené na 24. prosince 2026, do níž má Altria (jednající společně s Japan Tobacco) předložit nabídku, nebo od ní odstoupit.",
-      "criterion": "ANO, pokud mezi 6:00 SEČ 23. prosince a 23:59 londýnského času 24. prosince 2026 regulatorní oznámení Imperial Brands uvede, že lhůta 24. prosince 2026 17:00 londýnského času podle pravidla 2.6 britského kodexu o převzetích byla se souhlasem Panelu pro převzetí a fúze prodloužena na pozdější datum. NE, pokud Altria místo toho zveřejní závaznou nabídku (pravidlo 2.7) nebo prohlášení, že nabídku nepodá (pravidlo 2.8), nebo pokud do 23:59 londýnského času 24. prosince 2026 není prodloužení zveřejněno. Zdroj: regulatorní oznámení v přehledu Imperial Brands na serveru Investegate."
+      "criterion": "ANO, pokud mezi 6:00 SEČ 23. prosince a 23:59 londýnského času 24. prosince 2026 regulatorní oznámení Imperial Brands uvede, že lhůta 24. prosince 2026 17:00 londýnského času podle pravidla 2.6 britského kodexu o převzetích byla se souhlasem Panelu pro převzetí a fúze prodloužena na pozdější datum. NE, pokud Altria místo toho zveřejní závaznou nabídku (pravidlo 2.7) nebo prohlášení, že nabídku nepodá (pravidlo 2.8), nebo pokud do 23:59 londýnského času 24. prosince 2026 není prodloužení zveřejněno. Zdroj: regulatorní oznámení v přehledu Imperial Brands na serveru Investegate. Počítá se i oznámení o prodloužení zveřejněné po 17:00, ale nejpozději ve 23:59 londýnského času 24. prosince; tvrzení se posuzuje podle všeho, co bylo zveřejněno do 23:59."
      },
      "dossier": "data/dossiers/2026-12-25/uk-imperial-deadline-extended-25.md",
      "signals": "data/dossiers/2026-12-25/uk-imperial-deadline-extended-25.signals.md",
@@ -1242,7 +1296,34 @@
          "trace": "data/dossiers/2026-12-25/uk-imperial-deadline-extended-25.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-22T20:40:00Z",
+       "providers": [
+        "openai",
+        "google"
+       ],
+       "facts_listed": 11,
+       "facts_confirmed": 2,
+       "added": [
+        "https://www.investegate.co.uk/announcement/rns/imperial-brands--imb/statement-re-possible-offer/9935081",
+        "https://www.angloamerican.com/media/press-releases/2024/22-05-2024"
+       ],
+       "reforecast": false,
+       "before": 0.3348,
+       "note": "No confirmed fact is decisive (PLANNER 12.4, rerun only for a decisive fact); confirmed facts added to the dossier for the morning run. Checking agent claude-opus-5-5; trace probabilities stripped before it read the leads."
       }
+     },
+     "wording_check": {
+      "at": "2026-12-22T20:40:00Z",
+      "flagged_by": [
+       "openai",
+       "google",
+       "xai"
+      ],
+      "changed": true,
+      "was": "YES if, between 06:00 CET on 23 December and 23:59 London time on 24 December 2026, a regulatory announcement by Imperial Brands states that the deadline of 17:00 London time on 24 December 2026 under Rule 2.6 of the Takeover Code has been extended to a later date with the consent of the Takeover Panel. NO if Altria publishes a firm offer (Rule 2.7) or a no-bid statement (Rule 2.8) instead, or if no extension is published by 23:59 London time on 24 December 2026. Source: the regulatory announcements on Investegate's Imperial Brands list.",
+      "why": "All three models described a real case: the event window ended at 17:00 London time while the criterion counts announcements to 23:59, so an announcement between 17:00 and 23:59 could be read either way. The criterion governs: the event window now runs to 23:59 London time and the criterion says so. Also settled: precedence if a no-bid statement and an offer or extension both appear, and a Rule 2.7 announcement carried only on the bidder's own regulatory news pages. What is forecast (the outcome at the 24 December deadline as judged to 23:59) is unchanged, so the forecast was not rerun; text, criterion and the Czech version agree."
      }
     },
     {
@@ -1250,7 +1331,7 @@
      "kind": "binary",
      "label": "Altria and Japan Tobacco announce a firm offer for Imperial Brands",
      "text": "Altria (alone or with Japan Tobacco) announces a firm intention to make an offer for Imperial Brands under Rule 2.7 of the Takeover Code by the deadline of 24 December 2026.",
-     "criterion": "YES if, between 06:00 CET on 23 December and 23:59 London time on 24 December 2026, an announcement of a firm intention to make an offer for Imperial Brands under Rule 2.7 of the Takeover Code is published by Altria, its bid vehicle or the consortium, whether or not the board recommends it. A further non-binding proposal does not count. NO if an extension or a no-bid statement is published instead, or if nothing is published by 23:59 London time on 24 December 2026. Source: the regulatory announcements on Investegate's Imperial Brands list.",
+     "criterion": "YES if, between 06:00 CET on 23 December and 23:59 London time on 24 December 2026, an announcement of a firm intention to make an offer for Imperial Brands under Rule 2.7 of the Takeover Code is published by Altria, its bid vehicle or the consortium, whether or not the board recommends it. A further non-binding proposal does not count. NO if an extension or a no-bid statement is published instead, or if nothing is published by 23:59 London time on 24 December 2026. Source: the regulatory announcements on Investegate's Imperial Brands list. An announcement published after 17:00 but by 23:59 London time on 24 December counts, including one that appears only on the regulatory news pages of Altria, its bid vehicle or Japan Tobacco; the claim is judged on everything published by 23:59.",
      "resolution_source": "https://www.investegate.co.uk/company/IMB",
      "schedule": "official",
      "slip_class": "company-event",
@@ -1258,7 +1339,7 @@
      "tz": "Europe/London",
      "event_window": {
       "start": "2026-12-23T06:00:00+01:00",
-      "end": "2026-12-24T17:00:00+00:00"
+      "end": "2026-12-24T23:59:00+00:00"
      },
      "evidence_at": "2026-12-24T18:30:00+00:00",
      "resolves_by": "2026-12-26T05:00:00+01:00",
@@ -1267,7 +1348,7 @@
      "cs": {
       "label": "Altria a Japan Tobacco oznámí závaznou nabídku na Imperial Brands",
       "text": "Altria (sama nebo s Japan Tobacco) do lhůty 24. prosince 2026 oznámí pevný záměr podat nabídku na převzetí Imperial Brands podle pravidla 2.7 britského kodexu o převzetích.",
-      "criterion": "ANO, pokud mezi 6:00 SEČ 23. prosince a 23:59 londýnského času 24. prosince 2026 Altria, její nabídkový subjekt nebo konsorcium zveřejní oznámení o pevném záměru podat nabídku na Imperial Brands podle pravidla 2.7 kodexu o převzetích, ať už ji představenstvo doporučí, nebo ne. Další nezávazný návrh se nepočítá. NE, pokud je místo toho zveřejněno prodloužení lhůty nebo prohlášení, že nabídka podána nebude, nebo pokud do 23:59 londýnského času 24. prosince 2026 není zveřejněno nic. Zdroj: regulatorní oznámení v přehledu Imperial Brands na serveru Investegate."
+      "criterion": "ANO, pokud mezi 6:00 SEČ 23. prosince a 23:59 londýnského času 24. prosince 2026 Altria, její nabídkový subjekt nebo konsorcium zveřejní oznámení o pevném záměru podat nabídku na Imperial Brands podle pravidla 2.7 kodexu o převzetích, ať už ji představenstvo doporučí, nebo ne. Další nezávazný návrh se nepočítá. NE, pokud je místo toho zveřejněno prodloužení lhůty nebo prohlášení, že nabídka podána nebude, nebo pokud do 23:59 londýnského času 24. prosince 2026 není zveřejněno nic. Zdroj: regulatorní oznámení v přehledu Imperial Brands na serveru Investegate. Počítá se i oznámení zveřejněné po 17:00, ale nejpozději ve 23:59 londýnského času 24. prosince, včetně oznámení, které se objeví jen v regulatorních zprávách Altrie, jejího nabídkového subjektu nebo Japan Tobacco; tvrzení se posuzuje podle všeho, co bylo zveřejněno do 23:59."
      },
      "dossier": "data/dossiers/2026-12-25/uk-imperial-firm-offer-25.md",
      "signals": "data/dossiers/2026-12-25/uk-imperial-firm-offer-25.signals.md",
@@ -1403,6 +1484,17 @@
        "why": "The consortium tied a firm offer to due diligence but expressly reserves the right to waive its pre-conditions, and it has raised its proposal three times in ten days; a firm (hostile or agreed) offer at the deadline is rare but in play.",
        "source": "https://www.investegate.co.uk/company/IMB"
       }
+     },
+     "wording_check": {
+      "at": "2026-12-22T20:40:00Z",
+      "flagged_by": [
+       "openai",
+       "google",
+       "xai"
+      ],
+      "changed": true,
+      "was": "YES if, between 06:00 CET on 23 December and 23:59 London time on 24 December 2026, an announcement of a firm intention to make an offer for Imperial Brands under Rule 2.7 of the Takeover Code is published by Altria, its bid vehicle or the consortium, whether or not the board recommends it. A further non-binding proposal does not count. NO if an extension or a no-bid statement is published instead, or if nothing is published by 23:59 London time on 24 December 2026. Source: the regulatory announcements on Investegate's Imperial Brands list.",
+      "why": "All three models described a real case: the event window ended at 17:00 London time while the criterion counts announcements to 23:59, so an announcement between 17:00 and 23:59 could be read either way. The criterion governs: the event window now runs to 23:59 London time and the criterion says so. Also settled: precedence if a no-bid statement and an offer or extension both appear, and a Rule 2.7 announcement carried only on the bidder's own regulatory news pages. What is forecast (the outcome at the 24 December deadline as judged to 23:59) is unchanged, so the forecast was not rerun; text, criterion and the Czech version agree."
      }
     }
    ]
@@ -1606,7 +1698,7 @@
      "kind": "binary",
      "label": "Krakonoš a básník draws more viewers than last year's premiere",
      "text": "The premiere of Krakonoš a básník on ČT1 on 24 December 2026 is watched by more than 2.29 million viewers aged over four, more than last year's Christmas Eve premiere Záhada strašidelného zámku (first overnight figure).",
-     "criterion": "YES if the figure is above 2.29 million (2.30 or more to two decimals), where the figure is the average audience of viewers aged over four (CS 4+; not the reach and not a 15+ figure) of the 19:00 ČT1 premiere of 24 December 2026, in millions to two decimals, as first published on 25 or 26 December 2026 by ČTK or a Česká televize press release from the official ATO overnight data (live and same-day viewing, including out-of-home viewing), or failing those the 4+ figure in thousands in MediaGuru's table of the day's top ten or on Lupa.cz from the same data. Later consolidated figures (with delayed viewing over further days or iVysílání) never count. NO if it is 2.29 or lower, or if the fairy tale is not broadcast on ČT1 on 24 December 2026. A one-decimal figure settles the claim only if it is 2.4 or more (YES) or 2.2 or less (NO); otherwise the claim is pending until a two-decimal figure is published.",
+     "criterion": "YES if the figure is above 2.29 million (2.30 or more to two decimals), where the figure is the average audience of viewers aged over four (CS 4+; not the reach and not a 15+ figure) of the 19:00 ČT1 premiere of 24 December 2026, in millions to two decimals, as first published on 25 or 26 December 2026 by ČTK or a Česká televize press release from the official ATO overnight data (live and same-day viewing, including out-of-home viewing), or failing those the 4+ figure in thousands in MediaGuru's table of the day's top ten or on Lupa.cz from the same data. Later consolidated figures (with delayed viewing over further days or iVysílání) never count. NO if it is 2.29 or lower, or if the fairy tale is not broadcast on ČT1 on 24 December 2026. A one-decimal figure settles the claim only if it is 2.4 or more (YES) or 2.2 or less (NO); otherwise the claim is pending until a two-decimal figure is published. If ČTK and Česká televize publish only a one-decimal figure that does not settle the claim, the 4+ figure in thousands from MediaGuru or Lupa.cz from the same overnight data decides. A figure in thousands is rounded to two decimals in millions: 2,295 thousand or more is 2.30 and YES, 2,294 thousand or less is 2.29 or lower and NO.",
      "resolution_source": "https://www.ceskenoviny.cz/ (ČTK report of 25 December 2026 from ČT data; last year: https://www.ceskenoviny.cz/zpravy/2764509); https://www.mediaguru.cz/",
      "schedule": "official",
      "slip_class": "other-scheduled",
@@ -1621,7 +1713,7 @@
      "cs": {
       "label": "Krakonoš a básník přiláká víc diváků než loňská premiéra",
       "text": "Premiéru pohádky Krakonoš a básník na ČT1 24. prosince 2026 vidí více než 2,29 milionu diváků starších čtyř let, tedy víc než loňskou štědrovečerní premiéru Záhada strašidelného zámku (první předběžný údaj).",
-      "criterion": "ANO, pokud je údaj vyšší než 2,29 milionu (2,30 a více na dvě desetinná místa), přičemž údajem je průměrná sledovanost diváků starších čtyř let (CS 4+; nikoli zásah a nikoli údaj za diváky 15+) premiéry na ČT1 24. prosince 2026 v 19:00, v milionech na dvě desetinná místa, jak ji 25. nebo 26. prosince 2026 jako první zveřejní ČTK nebo tisková zpráva České televize z oficiálních předběžných dat ATO (živé sledování a odložená sledovanost v týž den, včetně sledování mimo domov), případně údaj 4+ v tisících z tabulky deseti nejsledovanějších pořadů dne na MediaGuru nebo ze serveru Lupa.cz ze stejných dat. Pozdější konsolidované údaje (s odloženou sledovaností za další dny nebo iVysíláním) se nepočítají. NE, pokud je 2,29 nebo nižší, nebo pokud ČT1 pohádku 24. prosince 2026 neodvysílá. Údaj na jedno desetinné místo rozhodne jen tehdy, je-li 2,4 a více (ANO) nebo 2,2 a méně (NE); jinak se čeká na údaj na dvě desetinná místa."
+      "criterion": "ANO, pokud je údaj vyšší než 2,29 milionu (2,30 a více na dvě desetinná místa), přičemž údajem je průměrná sledovanost diváků starších čtyř let (CS 4+; nikoli zásah a nikoli údaj za diváky 15+) premiéry na ČT1 24. prosince 2026 v 19:00, v milionech na dvě desetinná místa, jak ji 25. nebo 26. prosince 2026 jako první zveřejní ČTK nebo tisková zpráva České televize z oficiálních předběžných dat ATO (živé sledování a odložená sledovanost v týž den, včetně sledování mimo domov), případně údaj 4+ v tisících z tabulky deseti nejsledovanějších pořadů dne na MediaGuru nebo ze serveru Lupa.cz ze stejných dat. Pozdější konsolidované údaje (s odloženou sledovaností za další dny nebo iVysíláním) se nepočítají. NE, pokud je 2,29 nebo nižší, nebo pokud ČT1 pohádku 24. prosince 2026 neodvysílá. Údaj na jedno desetinné místo rozhodne jen tehdy, je-li 2,4 a více (ANO) nebo 2,2 a méně (NE); jinak se čeká na údaj na dvě desetinná místa. Pokud ČTK a Česká televize zveřejní jen údaj na jedno desetinné místo, který tvrzení nerozhodne, rozhodne údaj 4+ v tisících z MediaGuru nebo Lupa.cz ze stejných předběžných dat. Údaj v tisících se zaokrouhlí na dvě desetinná místa v milionech: 2 295 tisíc a více je 2,30 a ANO, 2 294 tisíc a méně je 2,29 nebo méně a NE."
      },
      "dossier": "data/dossiers/2026-12-25/cz-ct-krakonos-beats-2025-25.md",
      "signals": "data/dossiers/2026-12-25/cz-ct-krakonos-beats-2025-25.signals.md",
@@ -1682,7 +1774,36 @@
          "trace": "data/dossiers/2026-12-25/cz-ct-krakonos-beats-2025-25.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-22T20:40:00Z",
+       "providers": [
+        "openai",
+        "google"
+       ],
+       "facts_listed": 13,
+       "facts_confirmed": 4,
+       "added": [
+        "https://www.ceskatelevize.cz/tv-program/22.12.2026/",
+        "https://www.tvguru.cz/letosni-stedrovecerni-pohadka-bude-jen-pro-otrle/",
+        "https://www.mediaguru.cz/vanocni-vysilani-ovladla-ceska-televize-s-45-podilem",
+        "https://www.mediaguru.cz/vanocni-vysilani-2025-pro-ct-poradem-zahada-strasidelneho-zamku"
+       ],
+       "reforecast": false,
+       "before": 0.64,
+       "note": "No confirmed fact is decisive (PLANNER 12.4, rerun only for a decisive fact); confirmed facts added to the dossier for the morning run. Checking agent claude-opus-5-5; trace probabilities stripped before it read the leads."
       }
+     },
+     "wording_check": {
+      "at": "2026-12-22T20:40:00Z",
+      "flagged_by": [
+       "openai",
+       "google",
+       "xai"
+      ],
+      "changed": true,
+      "was": "YES if the figure is above 2.29 million (2.30 or more to two decimals), where the figure is the average audience of viewers aged over four (CS 4+; not the reach and not a 15+ figure) of the 19:00 ČT1 premiere of 24 December 2026, in millions to two decimals, as first published on 25 or 26 December 2026 by ČTK or a Česká televize press release from the official ATO overnight data (live and same-day viewing, including out-of-home viewing), or failing those the 4+ figure in thousands in MediaGuru's table of the day's top ten or on Lupa.cz from the same data. Later consolidated figures (with delayed viewing over further days or iVysílání) never count. NO if it is 2.29 or lower, or if the fairy tale is not broadcast on ČT1 on 24 December 2026. A one-decimal figure settles the claim only if it is 2.4 or more (YES) or 2.2 or less (NO); otherwise the claim is pending until a two-decimal figure is published.",
+      "why": "All three models described a real case: ČTK reports only '2.3 million' while MediaGuru gives the figure in thousands (one model also asked how 2,291–2,294 thousand is judged). The criterion now says the thousands figure decides when the primary one-decimal figure does not, and how it is rounded, consistent with the existing '2.30 or more to two decimals'. What is forecast is unchanged; the claim is derived from the interval claim, so no rerun; the Czech version agrees."
      }
     }
    ]
@@ -1952,6 +2073,21 @@
          "trace": "data/dossiers/2026-12-25/xk-assembly-growth-laws-25.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-22T20:40:00Z",
+       "providers": [
+        "openai",
+        "google"
+       ],
+       "facts_listed": 12,
+       "facts_confirmed": 1,
+       "added": [
+        "https://www.dukagjini.com/en/2026/12/assembly-presidency-meets-session-scheduled-2/"
+       ],
+       "reforecast": false,
+       "before": 0.8168,
+       "note": "No confirmed fact is decisive (PLANNER 12.4, rerun only for a decisive fact); confirmed facts added to the dossier for the morning run. Checking agent claude-opus-5-5; trace probabilities stripped before it read the leads."
       }
      }
     },
@@ -2176,6 +2312,21 @@
          "trace": "data/dossiers/2026-12-25/xk-assembly-ombudsperson-25.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-22T20:40:00Z",
+       "providers": [
+        "openai",
+        "google"
+       ],
+       "facts_listed": 10,
+       "facts_confirmed": 1,
+       "added": [
+        "https://klankosova.tv/valmira-latifi-kurtishi-zgjidhet-drejtoreshe-e-agjencise-per-parandalimin-e-korrupsionit"
+       ],
+       "reforecast": false,
+       "before": 0.2868,
+       "note": "No confirmed fact is decisive (PLANNER 12.4, rerun only for a decisive fact); confirmed facts added to the dossier for the morning run. Checking agent claude-opus-5-5; trace probabilities stripped before it read the leads."
       }
      }
     }
