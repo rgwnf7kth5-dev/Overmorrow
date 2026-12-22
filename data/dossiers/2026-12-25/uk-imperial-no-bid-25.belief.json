@@ -1,0 +1,192 @@
+{
+  "claim": "uk-imperial-no-bid-25",
+  "model": "claude-opus-5-6",
+  "started_at": "2026-12-22T19:24:38+01:00",
+  "finished_at": "2026-12-22T19:25:21+01:00",
+  "steps": [
+    {
+      "n": 1,
+      "action": "prior",
+      "target": "reference class: UK put-up-or-shut-up deadlines; slip.mjs company-event",
+      "found": "Slip class company-event gives 0.003 but does not measure PUSU extensions; prior rests on an own estimate of the reference class.",
+      "belief": {
+        "p": 0.3,
+        "confidence": "low",
+        "for": [
+          "Own estimate, not a sourced count: at UK PUSU deadlines about 45% extended, 20-25% firm offer, 30% no bid"
+        ],
+        "against": [
+          "Extension is the most common result at a first deadline (own estimate)"
+        ],
+        "open": [
+          "Is this the first deadline?",
+          "Stage of talks and board's stance"
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "action": "search",
+      "target": "Altria Japan Tobacco Imperial Brands possible offer 24 December deadline extension Takeover Code",
+      "found": "Titles only: a rejected first bid, a joint Altria/JT raise to GBP38 and a Christmas Eve deadline.",
+      "belief": {
+        "p": 0.2,
+        "confidence": "low",
+        "for": [
+          "Own estimate, not a sourced count: at UK PUSU deadlines about 45% extended, 20-25% firm offer, 30% no bid",
+          "A first bid was rejected (headline) - https://virginiabusiness.com/imperial-brands-rejects-initial-altria-and-japan-tobacco-takeover-bid/"
+        ],
+        "against": [
+          "Bidders raised to GBP38 (headline) - https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/altria-japan-tobacco-raise-imperial-brands-offer-gbp38-share",
+          "Christmas Eve is the current deadline (headline) - https://kalkine.co.uk/news/retail/altrias-christmas-eve-deadline-will-it-really-bid-for-imperial-brands-lseimb"
+        ],
+        "open": [
+          "Terms and date of the GBP38 proposal",
+          "Board's response"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "action": "read",
+      "target": "https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/altria-japan-tobacco-raise-imperial-brands-offer-gbp38-share",
+      "found": "Third non-binding proposal of GBP38 on 16 December after rejections of 36.40 and 37.40; deadline 17:00 GMT on 24 December.",
+      "belief": {
+        "p": 0.12,
+        "confidence": "low",
+        "for": [
+          "Own estimate, not a sourced count: at UK PUSU deadlines about 45% extended, 20-25% firm offer, 30% no bid"
+        ],
+        "against": [
+          "Three rising proposals: GBP36.40 (12 Dec), 37.40 (15 Dec), 38.00 (16 Dec) - https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/altria-japan-tobacco-raise-imperial-brands-offer-gbp38-share",
+          "Deadline is the original 24 Dec one, 17:00 GMT; first deadlines are often extended - https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/altria-japan-tobacco-raise-imperial-brands-offer-gbp38-share"
+        ],
+        "open": [
+          "Board's response to GBP38"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "action": "search",
+      "target": "Imperial Brands board response third proposal £38 Altria Japan Tobacco 21 December 22 December 2026",
+      "found": "Titles show that Imperial rejected the third proposal.",
+      "belief": {
+        "p": 0.3,
+        "confidence": "low",
+        "for": [
+          "Own estimate, not a sourced count: at UK PUSU deadlines about 45% extended, 20-25% firm offer, 30% no bid",
+          "Third proposal of GBP38 rejected (headline) - https://www.esmmagazine.com/a-brands/imperial-brands-rejects-latest-28-8bn-takeover-bid-328650"
+        ],
+        "against": [
+          "Three rising proposals: GBP36.40 (12 Dec), 37.40 (15 Dec), 38.00 (16 Dec) - https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/altria-japan-tobacco-raise-imperial-brands-offer-gbp38-share",
+          "Deadline is the original 24 Dec one, 17:00 GMT; first deadlines are often extended - https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/altria-japan-tobacco-raise-imperial-brands-offer-gbp38-share"
+        ],
+        "open": [
+          "Tone of the rejection and whether talks are open"
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "action": "read",
+      "target": "https://www.esmmagazine.com/a-brands/imperial-brands-rejects-latest-28-8bn-takeover-bid-328650",
+      "found": "Board rejected GBP38 but stays willing to consider further proposals; a related headline mentions a later rejected GBP29.9bn bid.",
+      "belief": {
+        "p": 0.32,
+        "confidence": "low",
+        "for": [
+          "Own estimate, not a sourced count: at UK PUSU deadlines about 45% extended, 20-25% firm offer, 30% no bid",
+          "17 Dec: board rejects GBP38 as significantly undervaluing the group - https://www.esmmagazine.com/a-brands/imperial-brands-rejects-latest-28-8bn-takeover-bid-328650",
+          "A later GBP29.9bn bid was also rejected (related headline) - https://www.esmmagazine.com/a-brands/imperial-brands-rejects-latest-28-8bn-takeover-bid-328650"
+        ],
+        "against": [
+          "Three rising proposals: GBP36.40 (12 Dec), 37.40 (15 Dec), 38.00 (16 Dec) - https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/altria-japan-tobacco-raise-imperial-brands-offer-gbp38-share",
+          "17 Dec: Imperial's chair says the board 'remains willing to consider any further proposal'; some analysts expect a raise, Jefferies names a GBP40-41 corridor - https://www.esmmagazine.com/a-brands/imperial-brands-rejects-latest-28-8bn-takeover-bid-328650",
+          "Deadline is the original 24 Dec one, 17:00 GMT; first deadlines are often extended - https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/altria-japan-tobacco-raise-imperial-brands-offer-gbp38-share"
+        ],
+        "open": [
+          "Terms of the GBP29.9bn bid and whether it is final"
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "action": "search",
+      "target": "Imperial Brands rejects £29.9bn takeover bid Altria Japan Tobacco final offer fourth proposal extension deadline",
+      "found": "Titles covered only the third rejection; nothing new on the GBP29.9bn bid or an extension.",
+      "belief": {
+        "p": 0.32,
+        "confidence": "low",
+        "for": [
+          "Own estimate, not a sourced count: at UK PUSU deadlines about 45% extended, 20-25% firm offer, 30% no bid",
+          "17 Dec: board rejects GBP38 as significantly undervaluing the group - https://www.esmmagazine.com/a-brands/imperial-brands-rejects-latest-28-8bn-takeover-bid-328650",
+          "A later GBP29.9bn bid was also rejected (related headline) - https://www.esmmagazine.com/a-brands/imperial-brands-rejects-latest-28-8bn-takeover-bid-328650"
+        ],
+        "against": [
+          "Three rising proposals: GBP36.40 (12 Dec), 37.40 (15 Dec), 38.00 (16 Dec) - https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/altria-japan-tobacco-raise-imperial-brands-offer-gbp38-share",
+          "17 Dec: Imperial's chair says the board 'remains willing to consider any further proposal'; some analysts expect a raise, Jefferies names a GBP40-41 corridor - https://www.esmmagazine.com/a-brands/imperial-brands-rejects-latest-28-8bn-takeover-bid-328650",
+          "Deadline is the original 24 Dec one, 17:00 GMT; first deadlines are often extended - https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/altria-japan-tobacco-raise-imperial-brands-offer-gbp38-share"
+        ],
+        "open": [
+          "Terms of the GBP29.9bn bid and whether it is final",
+          "Any extension already announced"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "action": "search",
+      "target": "Altria Japan Tobacco £39.50 per share Imperial Brands \"final\" proposal rejected walk away or extend put up or shut up, 21 December 2026",
+      "found": "Titles show a fourth bid at GBP38.50 (GBP29.9bn) rejected; none mentions a final offer, a withdrawal or an extension. The GBP39.50 in the query was a guess and was not confirmed.",
+      "belief": {
+        "p": 0.4,
+        "confidence": "low",
+        "for": [
+          "Own estimate, not a sourced count: at UK PUSU deadlines about 45% extended, 20-25% firm offer, 30% no bid",
+          "17 Dec: board rejects GBP38 as significantly undervaluing the group - https://www.esmmagazine.com/a-brands/imperial-brands-rejects-latest-28-8bn-takeover-bid-328650",
+          "Fourth proposal, GBP38.50 (GBP29.9bn), rejected by the board (headlines only, pages not read) - https://corp-intl.com/news/imperial-brands-takeover-fourth-bid-altria-japan-tobacco ; https://tradersagency.com/blog/imperial-brands-board-rejects-fourth-pound299bn-takeover-approach-from-altria-and-japan-tobacco",
+          "An extension needs the target board's consent; repeated rejection makes it harder (Takeover Code knowledge, not looked up)"
+        ],
+        "against": [
+          "Three rising proposals: GBP36.40 (12 Dec), 37.40 (15 Dec), 38.00 (16 Dec) - https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/altria-japan-tobacco-raise-imperial-brands-offer-gbp38-share",
+          "17 Dec: Imperial's chair says the board 'remains willing to consider any further proposal'; some analysts expect a raise, Jefferies names a GBP40-41 corridor - https://www.esmmagazine.com/a-brands/imperial-brands-rejects-latest-28-8bn-takeover-bid-328650",
+          "Deadline is the original 24 Dec one, 17:00 GMT; first deadlines are often extended - https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/altria-japan-tobacco-raise-imperial-brands-offer-gbp38-share"
+        ],
+        "open": [
+          "Whether Imperial's board will engage and agree to an extension",
+          "Whether the fourth proposal was declared final",
+          "Whether a fifth proposal or hostile firm offer is coming"
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "action": "submit",
+      "target": "forced at the step limit",
+      "found": "p_blind fixed at 0.40 before the signals file was opened.",
+      "belief": {
+        "p": 0.4,
+        "confidence": "low",
+        "for": [
+          "Own estimate, not a sourced count: at UK PUSU deadlines about 45% extended, 20-25% firm offer, 30% no bid",
+          "17 Dec: board rejects GBP38 as significantly undervaluing the group - https://www.esmmagazine.com/a-brands/imperial-brands-rejects-latest-28-8bn-takeover-bid-328650",
+          "Fourth proposal, GBP38.50 (GBP29.9bn), rejected by the board (headlines only, pages not read) - https://corp-intl.com/news/imperial-brands-takeover-fourth-bid-altria-japan-tobacco ; https://tradersagency.com/blog/imperial-brands-board-rejects-fourth-pound299bn-takeover-approach-from-altria-and-japan-tobacco",
+          "An extension needs the target board's consent; repeated rejection makes it harder (Takeover Code knowledge, not looked up)"
+        ],
+        "against": [
+          "Three rising proposals: GBP36.40 (12 Dec), 37.40 (15 Dec), 38.00 (16 Dec) - https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/altria-japan-tobacco-raise-imperial-brands-offer-gbp38-share",
+          "17 Dec: Imperial's chair says the board 'remains willing to consider any further proposal'; some analysts expect a raise, Jefferies names a GBP40-41 corridor - https://www.esmmagazine.com/a-brands/imperial-brands-rejects-latest-28-8bn-takeover-bid-328650",
+          "Deadline is the original 24 Dec one, 17:00 GMT; first deadlines are often extended - https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/altria-japan-tobacco-raise-imperial-brands-offer-gbp38-share"
+        ],
+        "open": [
+          "Whether Imperial's board will engage and agree to an extension",
+          "Whether the fourth proposal was declared final",
+          "Whether a fifth proposal or hostile firm offer is coming"
+        ]
+      }
+    }
+  ],
+  "p_blind": 0.4,
+  "p": 0.45
+}

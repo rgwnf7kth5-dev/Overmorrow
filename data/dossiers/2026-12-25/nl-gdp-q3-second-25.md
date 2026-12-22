@@ -1,0 +1,107 @@
+# nl-gdp-q3-second-25
+- **Claim (interval):** Statistics Netherlands' second estimate puts Dutch GDP growth in the third quarter of 2026 at … % quarter on quarter.
+- **Criterion:** The quarter-on-quarter volume growth of GDP (seasonally adjusted) in Q3 2026, in per cent to one decimal, as stated in CBS's second estimate ("Economische groei, 2e berekening") published between 00:00 and 23:59 Europe/Amsterdam on Thursday 24 December 2026 (expected 06:30). Later revisions do not count. No value if not published in that window.
+- **Event window:** 2026-12-24T00:00+01:00 – 2026-12-24T23:59+01:00; release expected 06:30 CET.
+- **Evidence expected:** the new top entry of https://www.cbs.nl/nl-nl/reeksen/tijd/economische-groei (Dutch) and https://www.cbs.nl/en-gb/series/time/economic-growth (English; URL of the form https://www.cbs.nl/en-gb/news/2026/52/…). The headline itself carries the figure ("Economic growth of x percent in Q3 2026").
+- **Written at:** 2026-12-22T18:05Z. Read times are UTC. Case key: nl-economy-2026. Slip class: stats-release.
+
+## Schedule
+- First-estimate release: "The second estimate of economic growth will be released on Thursday 24 December." — https://www.cbs.nl/en-gb/news/2026/44/dutch-economy-grew-by-0-6-percent-in-q3-2026 (published 2026-10-30 09:30 CET, read 2026-12-22T17:56Z).
+- CBS publication calendar lists the item "Economische groei, 2e berekening — Hoe heeft de Nederlandse economie zich ontwikkeld in het 3e kwartaal van 2026?" directly between "Beschikbaar inkomen huishoudens — Kwartaalcijfers over het reëel beschikbaar inkomen van huishoudens" and "Overheidsfinanciën — Overzicht van de overheidsfinanciën eerste drie kwartalen 2026", followed by "Winsten niet-financiële bedrijven — Kwartaalcijfers over de winsten van niet-financiële bedrijven" — https://www.cbs.nl/nl-nl/publicatieplanning (read 2026-12-22T17:56Z). English calendar: "Economic growth, 2nd calculation — The latest figures on economic growth, Q3 2026." and "Government finances — Overview of government finances in the first three quarters of 2026." — https://www.cbs.nl/en-gb/publication-calendar (read 2026-12-22T17:56Z). (https://www.cbs.nl/en-gb/publication-planning returns 404; the English page is …/publication-calendar.)
+- **Date and hour are not printed in the text our reader extracts from the calendar** (the day/time labels are rendered outside the paragraphs). The date rests on the first-estimate release (above); the hour 06:30 rests on precedent: second estimates were published 24/12/2025 06:30, 26/03/2026 06:30, 01/07/2026 06:30 (Dutch; English version 07:15) and 23/09/2026 06:30 — https://www.cbs.nl/en-gb/series/time/economic-growth and https://www.cbs.nl/nl-nl/reeksen/tijd/economische-groei (read 2026-12-22T17:56–17:57Z). The claim window is the whole day.
+- Calendar note: "Elke vrijdag om circa 13.00 uur publiceert het CBS de nieuwe planning voor de volgende week. De planning voor de langere termijn is onder voorbehoud." The week of 24 December is thus the firm weekly schedule published Friday 18 December. Another item ("Bezoek religieuze bijeenkomsten en diensten") is marked "Stond eerder ingepland op 24 december", i.e. moved away from that day; the GDP item carries no such note.
+- Last year the same trio came out together on 24 December 2025 at 06:30: GDP second estimate, government finances after three quarters, household disposable income (URLs under Facts).
+
+## What else CBS publishes at the same time (what a paper would lead with)
+- **Government finances, first three quarters of 2026** (deficit in bn euros; debt in bn euros and % of GDP; deficit as % of GDP on a four-quarter basis). Latest: first half 2026 deficit 8 bn euros, "the largest first-half deficit since 2021"; debt 524 bn = 43.7% of GDP on 1 July 2026; deficit 1.9% of GDP annualised; spending 273 bn (+5%), revenue 265 bn (+4%) — https://www.cbs.nl/en-gb/news/2026/39/government-deficit-of-8-billion-euros-in-the-first-half-of-2026 (published 2026-09-23 06:30, read 2026-12-22T17:58Z) "Government borrowing amounted to 8 billion euros in the first half of 2026. Total public debt stood at 524 billion euros on 1 July 2026 … That is 43.7 percent of Dutch gross domestic product". Half-year balance table: 2025 H1 −4.578, 2025 H2 −14.317, 2026 H1 −8.194 (bn, provisional).
+- Year-ago comparison for that release: first three quarters of 2025 deficit 11 bn euros (9 bn larger than a year earlier), debt 494 bn = 42.4% of GDP, four-quarter deficit 19 bn = 1.6% of GDP — https://www.cbs.nl/nl-nl/nieuws/2025/52/overheidstekort-eerste-drie-kwartalen-2025-bedraagt-11-miljard (published 2025-12-24 06:30, read 2026-12-22T17:58Z) "In de eerste drie kwartalen van 2025 gaf de overheid 11 miljard euro meer uit dan zij ontving."
+- **Real disposable income of households, Q3 2026** (year on year; also mortgage debt). Latest: Q2 2026 +0.7% y/y, mortgage debt +12 bn to 948 bn euros — https://www.cbs.nl/nl-nl/nieuws/2026/39/beschikbaar-inkomen-huishoudens-0-7-procent-hoger-in-tweede-kwartaal (published 2026-09-23 06:30, read 2026-12-22T17:58Z) "Het reëel beschikbaar inkomen van huishoudens was in het tweede kwartaal van dit jaar 0,7 procent hoger dan een jaar eerder." Series in that release (y/y): 2025 Q3 3.2, 2025 Q4 2.5, 2026 Q1 2.2, 2026 Q2 0.7. Year-ago release: Q3 2025 +3.5% (first published) — https://www.cbs.nl/nl-nl/nieuws/2025/52/beschikbaar-inkomen-huishoudens-3-5-procent-hoger-in-derde-kwartaal (published 2025-12-24 06:30, read 2026-12-22T17:58Z).
+- Profits of non-financial corporations, Q3 2026 (calendar item, above). With the second estimate CBS also gives y/y GDP growth, revised jobs figures and revised q/q growth of earlier quarters.
+
+## Facts
+### First estimate of Q3 2026 (30 October 2026)
+- GDP +0.6% q/q; Q2 2026 revised to +0.7% (from 0.6) — https://www.cbs.nl/en-gb/news/2026/44/dutch-economy-grew-by-0-6-percent-in-q3-2026 (published 2026-10-30 09:30 CET, read 2026-12-22T17:56Z) "gross domestic product (GDP) increased by 0.6 percent in Q3 2026, relative to the previous quarter. In Q2 2026, the economy grew by 0.7 percent. The positive balance of trade and the restocking of natural gas reserves were the main drivers of growth." and "the growth figure for Q2 2026 has been adjusted from 0.6 to 0.7 percent."
+- Year on year +2.1% (same release): "GDP was up by 2.1 percent in Q3 2026, year on year". Highest y/y since 2022 Q4 (3.9) in the release's own table.
+- Expenditure, q/q (same release): exports +0.5, imports +0.3, household consumption +0.4, government consumption +0.4, fixed investment −0.1 ("because fewer aircraft were imported than in the previous quarter"). Value added: mining and quarrying +6.9, energy +3.6, manufacturing +2.7 (largest contribution; machinery), trade/transport/hospitality −0.3, construction +0.1.
+- Index levels in the first estimate (2021 = 100): Q2 108.9, Q3 109.5 → 0.55% from the rounded indices (own arithmetic; rounded index values cannot tell which side of 0.6 the unrounded figure lies).
+- CBS chief economist Peter Hein van Mulligen called it "a pleasant surprise" (to ANP) — https://nltimes.nl/2026/10/30/dutch-economy-grew-06-q3-driven-manufacturing-industry (published 2026-10-30 10:02, read 2026-12-22T17:58Z). (That article gives y/y as 1.2%; CBS's release says 2.1%.)
+- ING before the first estimate: had "pencilled in 0.5% quarter-on-quarter", saw "the range of 0.8% to 1.1%" as possible — https://think.ing.com/snaps/dutch-economy-looks-set-to-beat-expectations-in-the-third-quarter/ (published 2026-10-26, read 2026-12-22T17:58Z).
+- ABN AMRO after it: "Het bbp nam met 0,6% k/k toe en de groei in het tweede kwartaal werd opnieuw opwaarts bijgesteld"; exports, consumption and temporary stockbuilding (later gas-storage filling; precautionary stocks linked to the Iran conflict) drove growth — https://www.abnamro.com/research/nl/onze-research/nl-update-bbp-groei-verrassend-veerkrachtig (published 2026-10-30 16:10, read 2026-12-22T17:58Z).
+
+### Data published since the first estimate that bear on the revision
+- **Manufacturing output, September (published 10 Nov):** +11.1% y/y; August then 11.7, July 9.4 — https://www.cbs.nl/nl-nl/nieuws/2026/46/productie-industrie-in-september-11-1-procent-hoger-dan-jaar-eerder (published 2026-11-10 06:30, read 2026-12-22T17:58Z).
+- **Manufacturing output, October (published 10 Dec), with all three Q3 months revised up:** October +12.8% y/y ("de grootste stijging in ruim vijf jaar"); September revised 11.1 → 11.4, August 11.7 → 12.1, July 9.4 → 9.7 (comparison of the two releases' tables) — https://www.cbs.nl/nl-nl/nieuws/2026/50/productie-industrie-in-oktober-12-8-procent-hoger-dan-jaar-eerder (published 2026-12-10 06:30, read 2026-12-22T17:58Z) "In september was de stijging 11,4 procent ten opzichte van een jaar eerder."
+- **Household consumption, exports, investment: no monthly release after the first estimate.** The CBS series pages end with August data published before 30 October: consumption August +2.1% y/y (8 Oct; July +1.2%) — https://www.cbs.nl/nl-nl/nieuws/2026/41/consumptie-huishoudens-groeit-met-ruim-2-procent-in-augustus; exports August "bijna 5 procent" (12 Oct) — https://www.cbs.nl/nl-nl/nieuws/2026/42/export-groeit-met-bijna-5-procent-in-augustus (title only, from the series list); investment August "bijna 2 procent hoger" (20 Oct) — https://www.cbs.nl/nl-nl/nieuws/2026/43/investeringen-in-augustus-bijna-2-procent-hoger-dan-een-jaar-eerder (title only). Series lists: https://www.cbs.nl/nl-nl/reeksen/tijd/consumptie-huishoudens, …/export, …/investeringen (read 2026-12-22T17:57Z). The calendar also marks the "Economisch maandbericht" with "Dit bericht komt te vervallen". So September consumption, trade and investment have not been published separately and the revision cannot be read off monthly releases; they come only with the second estimate.
+- What CBS says enters the second estimate: "new information … including data on the construction sector, business services, accommodation and food services, the public sector, health and well-being and the financial services sector" — https://www.cbs.nl/en-gb/news/2026/39/economic-growth-of-0-6-percent-in-q2-2026 (published 2026-09-23 06:30, read 2026-12-22T17:57Z).
+- Reasons CBS gave for the last two upward revisions: Q2 2026 (+0.2) "mainly due to stronger growth in exports – particularly of services – and a larger increase in household consumption" (same URL); Q3 2025 (+0.1) "mainly due to upward adjustments in the export figures" — https://www.cbs.nl/en-gb/news/2025/52/economic-growth-of-0-5-percent-in-q3-2025 (published 2025-12-24 06:30, read 2026-12-22T17:57Z).
+
+### Political and budget context
+- Minority cabinet Jetten I (D66, VVD, CDA; 66 of 150 seats), in office since February 2026; first full budget presented 15 September without a majority — https://www.abnamro.com/research/en/our-research/prinsjesdag-2026-a-budget-in-search-of-a-majority (published 2026-09-15 18:05, read 2026-12-22T17:58Z) "With only 66 seats in the Tweede Kamer, well short of the 76 required for a majority"; commitment to raise defence spending to 3.5% by 2035.
+- November coalition crisis over the 2027 tax plan: VVD voted against its own cabinet's plan in the lower house (passed 76 of 150 with Pro and Volt), four days of talks, coalition agreed to carry on on 16 Nov — https://www.dutchnews.nl/2026/11/jetten-cabinet-survives-crisis-as-coalition-agrees-to-carry-on/ (published 2026-11-17 07:35 UTC, read 2026-12-22T17:58Z). VVD said it would back the plan in the Senate, debate set for 7 December — https://www.dutchnews.nl/2026/11/vvd-will-support-tax-plan-in-senate-as-cabinet-avoids-collapse/ (published 2026-11-17 15:03 UTC, read 2026-12-22T17:58Z). Outcome of the Senate vote not checked tonight.
+
+## Revision history: first vs second estimate of q/q growth (CBS releases)
+Second-estimate releases, each quoting the first estimate (all read 2026-12-22T17:57Z; base https://www.cbs.nl/en-gb/news/):
+| Quarter | First | Second | Second − first | Second-estimate release |
+|---|---|---|---|---|
+| 2022 Q3 | −0.2 | −0.2 | 0.0 | 2022/51/economic-contraction-0-2-percent-in-q3-2022 ("contraction also amounted to 0.2 percent") |
+| 2022 Q4 | 0.6 | 0.6 | 0.0 | 2023/12/economic-growth-of-0-6-percent-in-q4-2022 ("growth also amounted to 0.6 percent") |
+| 2023 Q1 | −0.7 | −0.3 | +0.4 | 2023/25/economic-contraction-of-0-3-percent-in-q1-2023 ("contraction relative to Q4 2022 amounted to 0.7 percent") |
+| 2023 Q2 | −0.3 | −0.2 | +0.1 | 2023/38/economic-contraction-0-2-percent-in-q2-2023 |
+| 2023 Q3 | −0.2 | −0.3 | −0.1 | 2023/51/economic-contraction-0-3-percent-in-q3-2023 |
+| 2023 Q4 | 0.3 | 0.4 | +0.1 | 2024/13/economic-growth-of-0-4-percent-in-q4-2023 ("first estimate, published on 14 February, growth was 0.3 percent") |
+| 2024 Q1 | −0.1 | −0.5 | −0.4 | 2024/26/economic-contraction-of-0-5-percent-in-q1-2024 |
+| 2024 Q2 | 1.0 | 1.0 | 0.0 | 2024/39/economic-growth-of-1-0-percent-in-q2-2024 |
+| 2024 Q3 | 0.8 | 0.8 | 0.0 | 2024/52/economic-growth-of-0-8-percent-in-q3-2024 |
+| 2024 Q4 | 0.4 | 0.4 | 0.0 | 2025/13/economic-growth-of-0-4-percent-in-q4-2024 |
+| 2025 Q1 | 0.1 | 0.4 | +0.3 | 2025/26/economic-growth-of-0-4-percent-in-q1-2025 |
+| 2025 Q2 | 0.1 | 0.2 | +0.1 | 2025/39/economic-growth-of-0-2-percent-in-q2-2025 |
+| 2025 Q3 | 0.4 | 0.5 | +0.1 | 2025/52/economic-growth-of-0-5-percent-in-q3-2025 |
+| 2025 Q4 | 0.5 | 0.5 | 0.0 | 2026/13/economic-growth-of-0-5-percent-in-q4-2025 |
+| 2026 Q1 | 0.1 | 0.2 | +0.1 | 2026/27/economic-growth-of-0-2-percent-in-q1-2026 |
+| 2026 Q2 | 0.4 | 0.6 | +0.2 | 2026/39/economic-growth-of-0-6-percent-in-q2-2026 |
+- **16 quarters (2022 Q3–2026 Q2), second − first: mean +0.056, sample sd 0.175, RMS 0.178, mean absolute 0.119; unchanged 6, up 8, down 2** (own computation).
+- Last 8 quarters (2024 Q3–2026 Q2): mean +0.10, sd 0.107; unchanged 3, up 5, down 0. The last six revisions that moved were all upward (2025 Q1 to 2026 Q2: +0.3, +0.1, +0.1, 0.0, +0.1, +0.2).
+- Third-quarter second estimates (published late December): 2020 +0.1 (7.7 → 7.8), 2021 +0.2 (1.9 → 2.1), 2022 0.0, 2023 −0.1, 2024 0.0, 2025 +0.1 (titles in the series list; 2021–2025 also from the releases).
+- Longer list from the release titles at https://www.cbs.nl/en-gb/series/time/economic-growth (2019 Q4–2026 Q2, 27 quarters; 2022 Q1 first = 0.0 from the second release 2022/25/…): mean +0.085, sd 0.211, unchanged 10, up 14, down 3; includes 2021 Q2 (3.1 → 3.8).
+- **CBS's own statement, current wording:** "On average, over the five-year period of 2021-2025, the difference between the final estimate and the first estimate was 0.2 percentage points in absolute terms, with the two extremes ranging between -0.4 and +0.7 percentage points, in 2024 and 2021 respectively." — https://www.cbs.nl/en-gb/news/2026/44/dutch-economy-grew-by-0-6-percent-in-q3-2026 (same sentence in the Q2 second-estimate release 2026/39/…). Note the change of wording: until 2025 the sentence was about the second estimate and said 0.1 ("the adjustment in the second estimate relative to the first estimate has averaged nearly 0.1 percentage points over the past five years (2018-2022)", 2023/51/…; "over the five-year period of 2020-2024 … 0.1 percentage points, but ranged between -0.4 percentage points (in 2024) and 0.7 percentage points (in 2021)", 2025/52/…). The 2026 wording says "final estimate" and 0.2; the extremes (−0.4 in 2024 Q1, +0.7 in 2021 Q2) are second-minus-first values in the table above.
+
+## Consensus and surprise size
+- **No analysts' consensus for the second estimate was found** (one WebSearch on ING, Rabobank, ABN AMRO and the second estimate returned only commentary on the first estimate; Rabobank's November "Conjunctuurbeeld … economie dendert door" could not be opened, 403). **Reference value: 0.6 = the first estimate.** Adding the 16-quarter mean revision gives 0.66; adding the 8-quarter mean gives 0.70.
+- `node scripts/refdata/series.mjs`: no Dutch GDP series in pipeline/reference-data/series.json (grep for Netherlands/Dutch/CBS finds only an Israeli CPI key).
+- **Scale: 0.18 percentage point = sample sd of (second − first) over the 16 quarters 2022 Q3–2026 Q2** (0.175; RMS 0.178), own computation from the CBS releases listed above; table index https://www.cbs.nl/en-gb/series/time/economic-growth. Basis "published". Alternatives: 0.21 over 27 quarters (with 2021); 0.11 over the last 8.
+- `node scripts/refdata/models.mjs quantiles 0.6 0.18 1.6` → q10 0.23, q50 0.6, q90 0.97. The outcome is published in steps of 0.1.
+
+## Base rate
+- Not a yes/no claim. Direction of the second estimate against the first, 2022 Q3–2026 Q2 (n = 16): unchanged 6, higher 8, lower 2. 2019 Q4–2026 Q2 (n = 27): unchanged 10, higher 14, lower 3. Size: within ±0.1 in 12 of 16; ±0.2 or more in 4 of 16 (+0.4, −0.4, +0.3, +0.2).
+
+## Our record for this kind of question
+### Our record for this kind of question (dossier)
+Class stats-release: 46 resolved claims in our editions before 2026-12-25; 61% came true.
+
+## Case record
+## Case record: nl-economy-2026
+No earlier claim of this case in our editions.
+
+## Schedule slip
+- `node scripts/refdata/slip.mjs stats-release` (run 2026-12-22T17:59Z) → prior 0.01, own 0/123, rate 0.001 [estimate]. The date is announced in the first-estimate release and the item stands in the weekly calendar; second estimates of the last four quarters all appeared on the announced morning. The English text may follow the Dutch one by up to an hour (1 July 2026: Dutch 06:30, English 07:15).
+
+## Risks
+- Monthly evidence since 30 October is thin: only manufacturing output (revised up by 0.3–0.4 points y/y in each Q3 month). Services, construction, public sector and the September trade and consumption data enter unseen.
+- The first estimate leaned on a trade-balance contribution and gas-stock building; both are volatile items (ING called monthly trade figures "very volatile"; ABN AMRO called the stockbuilding temporary). Investment was already −0.1 on aircraft imports.
+- Rounding: the first-estimate indices (108.9 → 109.5) give 0.55%, so a small change in either quarter's level can move the published figure by 0.1 either way; a revision of Q2 (already raised 0.4 → 0.6 → 0.7) moves Q3 growth mechanically.
+- Large misses happen: −0.4 (2024 Q1) and +0.4 (2023 Q1) within the 16 quarters.
+- Seasonal-adjustment re-estimation at each release changes earlier quarters too.
+
+## Sources
+- https://www.cbs.nl/en-gb/news/2026/44/dutch-economy-grew-by-0-6-percent-in-q3-2026 (read 2026-12-22T17:56Z)
+- https://www.cbs.nl/nl-nl/publicatieplanning, https://www.cbs.nl/en-gb/publication-calendar (read 2026-12-22T17:56Z); https://www.cbs.nl/en-gb/publication-planning (404)
+- https://www.cbs.nl/en-gb/series/time/economic-growth, https://www.cbs.nl/nl-nl/reeksen/tijd/economische-groei (read 2026-12-22T17:56–17:57Z)
+- The 16 second-estimate releases in the table, plus 2021/51/economic-growth-of-2-1-percent-in-q3-2021, 2022/12/economic-growth-of-1-0-percent-in-q4-2021, 2022/25/economic-growth-of-0-4-percent-in-q1-2022, 2022/38/economic-growth-of-2-6-percent-in-q2-2022 under https://www.cbs.nl/en-gb/news/ (read 2026-12-22T17:57Z)
+- https://www.cbs.nl/nl-nl/reeksen/tijd/consumptie-huishoudens, …/investeringen, …/productie-industrie, …/export (read 2026-12-22T17:57Z)
+- https://www.cbs.nl/nl-nl/nieuws/2026/50/productie-industrie-in-oktober-12-8-procent-hoger-dan-jaar-eerder; https://www.cbs.nl/nl-nl/nieuws/2026/46/productie-industrie-in-september-11-1-procent-hoger-dan-jaar-eerder; https://www.cbs.nl/nl-nl/nieuws/2026/41/consumptie-huishoudens-groeit-met-ruim-2-procent-in-augustus (read 2026-12-22T17:58Z)
+- https://www.cbs.nl/en-gb/news/2026/39/government-deficit-of-8-billion-euros-in-the-first-half-of-2026; https://www.cbs.nl/nl-nl/nieuws/2025/52/overheidstekort-eerste-drie-kwartalen-2025-bedraagt-11-miljard; https://www.cbs.nl/nl-nl/nieuws/2026/39/beschikbaar-inkomen-huishoudens-0-7-procent-hoger-in-tweede-kwartaal; https://www.cbs.nl/nl-nl/nieuws/2025/52/beschikbaar-inkomen-huishoudens-3-5-procent-hoger-in-derde-kwartaal (read 2026-12-22T17:58Z)
+- https://www.cbs.nl/nl-nl/zoeken?q=overheidstekort+eerste+drie+kwartalen and …?q=reëel+beschikbaar+inkomen+huishoudens+kwartaal (CBS site search, read 2026-12-22T17:58Z); https://www.cbs.nl/nl-nl/rss-feeds/overheid-en-politiek
+- https://think.ing.com/snaps/dutch-economy-looks-set-to-beat-expectations-in-the-third-quarter/; https://www.abnamro.com/research/nl/onze-research/nl-update-bbp-groei-verrassend-veerkrachtig; https://www.abnamro.com/research/en/our-research/prinsjesdag-2026-a-budget-in-search-of-a-majority (read 2026-12-22T17:58Z)
+- https://nltimes.nl/2026/10/30/dutch-economy-grew-06-q3-driven-manufacturing-industry; https://www.dutchnews.nl/2026/11/vvd-will-support-tax-plan-in-senate-as-cabinet-avoids-collapse/; https://www.dutchnews.nl/2026/11/jetten-cabinet-survives-crisis-as-coalition-agrees-to-carry-on/ (read 2026-12-22T17:58Z)
+- WebSearch (4 of 5): "CBS overheidstekort eerste halfjaar 2026 overheidsfinanciën overheidsschuld procent bbp"; "Dutch economy third quarter 2026 GDP 0.6% CBS ING Rabobank ABN AMRO second estimate December"; "CBS reëel beschikbaar inkomen huishoudens tweede kwartaal 2026 OR "derde kwartaal 2025" overheidstekort "eerste drie kwartalen""; "Dutch minority cabinet Jetten 2027 budget austerity December 2026 Senate vote deficit".
+- Unreachable: www.rabobank.nl (403); tradingeconomics.com (403).

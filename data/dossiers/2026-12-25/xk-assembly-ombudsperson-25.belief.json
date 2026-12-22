@@ -1,0 +1,189 @@
+{
+  "claim": "xk-assembly-ombudsperson-25",
+  "model": "claude-opus-5-6",
+  "started_at": "2026-12-22T19:24:38+01:00",
+  "finished_at": "2026-12-22T19:25:21+01:00",
+  "steps": [
+    {
+      "n": 1,
+      "action": "prior",
+      "target": "pipeline/reference-data/schedule-slip.json via slip.mjs other-scheduled",
+      "found": "Slip estimate 0.065 (15/233); the vote-success part of the prior is a judgement, no reference class for it.",
+      "belief": {
+        "p": 0.45,
+        "confidence": "low",
+        "for": [
+          "Slip class other-scheduled: 15/233, estimate 0.065 — scripts/refdata/slip.mjs"
+        ],
+        "against": [
+          "Needs 61 of 120 for one of three candidates in a secret ballot — claim criterion"
+        ],
+        "open": [
+          "Is the item on the 24 Dec agenda?",
+          "Does a bloc of 61 back one name?"
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "action": "search",
+      "target": "Avokati i Popullit Kuvendi votim Safet Beqiri Shqipe Ibraj-Mala Valbona Puka-Gola dhjetor 2026",
+      "found": "Only results about Albania's People's Advocate; nothing on Kosovo.",
+      "belief": {
+        "p": 0.45,
+        "confidence": "low",
+        "for": [
+          "Slip class other-scheduled: 15/233, estimate 0.065 — scripts/refdata/slip.mjs"
+        ],
+        "against": [
+          "Needs 61 of 120 for one of three candidates in a secret ballot — claim criterion"
+        ],
+        "open": [
+          "Is the item on the 24 Dec agenda?",
+          "Does a bloc of 61 back one name?"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "action": "search",
+      "target": "Kosovë Kuvendi seancë 24 dhjetor Avokati i Popullit zgjedhja kandidatët Beqiri Ibraj-Mala Puka-Gola 61 vota",
+      "found": "Headlines from kallxo, Zëri, Epoka e Re and Dukagjini: sitting on 24 December, committee recommended three candidates.",
+      "belief": {
+        "p": 0.47,
+        "confidence": "low",
+        "for": [
+          "Slip class other-scheduled: 15/233, estimate 0.065 — scripts/refdata/slip.mjs",
+          "Headline: Assembly meets on 24 Dec — https://kallxo.com/lajm/kuvendi-mblidhet-me-24-dhjetor-ne-rend-dite-kodi-i-etikes-dhe-projektligjet-per-planin-e-rritjes/"
+        ],
+        "against": [
+          "Needs 61 of 120 for one of three candidates in a secret ballot — claim criterion"
+        ],
+        "open": [
+          "Confirm the agenda on the page",
+          "Committee process and support"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "action": "read",
+      "target": "https://kallxo.com/lajm/kuvendi-mblidhet-me-24-dhjetor-ne-rend-dite-kodi-i-etikes-dhe-projektligjet-per-planin-e-rritjes/",
+      "found": "Speaker Haxhiu: sitting on Thursday 24 December, agenda includes the Ombudsperson election among many bills and a debate.",
+      "belief": {
+        "p": 0.5,
+        "confidence": "low",
+        "for": [
+          "Slip class other-scheduled: 15/233, estimate 0.065 — scripts/refdata/slip.mjs",
+          "21 Dec 2026: Presidency set the plenary for 24 Dec with the Ombudsperson election on the agenda — https://kallxo.com/lajm/kuvendi-mblidhet-me-24-dhjetor-ne-rend-dite-kodi-i-etikes-dhe-projektligjet-per-planin-e-rritjes/"
+        ],
+        "against": [
+          "Needs 61 of 120 for one of three candidates in a secret ballot — claim criterion",
+          "21 Dec 2026: agenda is long (Growth Plan laws, Code of Ethics, other bills, pensions debate), so the item may not be reached or may be continued — https://kallxo.com/lajm/kuvendi-mblidhet-me-24-dhjetor-ne-rend-dite-kodi-i-etikes-dhe-projektligjet-per-planin-e-rritjes/"
+        ],
+        "open": [
+          "Committee process and support",
+          "Size of the majority"
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "action": "read",
+      "target": "https://www.epokaere.com/levizja-fol-safet-beqiri-shqipe-ibraj-mala-dhe-valbona-puka-gola-kandidatet-per-avokat-te-popullit-dergohen-ne-kuvend-per-votim/",
+      "found": "The committee interviewed 13 candidates and sent the three highest scored to the Assembly; no party position given.",
+      "belief": {
+        "p": 0.5,
+        "confidence": "low",
+        "for": [
+          "Slip class other-scheduled: 15/233, estimate 0.065 — scripts/refdata/slip.mjs",
+          "21 Dec 2026: Presidency set the plenary for 24 Dec with the Ombudsperson election on the agenda — https://kallxo.com/lajm/kuvendi-mblidhet-me-24-dhjetor-ne-rend-dite-kodi-i-etikes-dhe-projektligjet-per-planin-e-rritjes/",
+          "Committee sent three candidates to the vote after interviews: Beqiri 9.80, Ibraj-Mala 9.60, Puka-Gola 9.20 (page gives no publication date) — https://www.epokaere.com/levizja-fol-safet-beqiri-shqipe-ibraj-mala-dhe-valbona-puka-gola-kandidatet-per-avokat-te-popullit-dergohen-ne-kuvend-per-votim/"
+        ],
+        "against": [
+          "Needs 61 of 120 for one of three candidates in a secret ballot — claim criterion",
+          "21 Dec 2026: agenda is long (Growth Plan laws, Code of Ethics, other bills, pensions debate), so the item may not be reached or may be continued — https://kallxo.com/lajm/kuvendi-mblidhet-me-24-dhjetor-ne-rend-dite-kodi-i-etikes-dhe-projektligjet-per-planin-e-rritjes/"
+        ],
+        "open": [
+          "Party positions",
+          "Size of the majority"
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "action": "search",
+      "target": "Avokati i Popullit Kosovë zgjedhja në Kuvend Vetëvendosje deputetë shumica votim i fshehtë PDK LDK qëndrimi dhjetor 2026 Naim Qelaj mandati",
+      "found": "No party position on the Ombudsperson vote; older election and seat-count pages only.",
+      "belief": {
+        "p": 0.48,
+        "confidence": "low",
+        "for": [
+          "Slip class other-scheduled: 15/233, estimate 0.065 — scripts/refdata/slip.mjs",
+          "21 Dec 2026: Presidency set the plenary for 24 Dec with the Ombudsperson election on the agenda — https://kallxo.com/lajm/kuvendi-mblidhet-me-24-dhjetor-ne-rend-dite-kodi-i-etikes-dhe-projektligjet-per-planin-e-rritjes/",
+          "Committee sent three candidates to the vote after interviews: Beqiri 9.80, Ibraj-Mala 9.60, Puka-Gola 9.20 (page gives no publication date) — https://www.epokaere.com/levizja-fol-safet-beqiri-shqipe-ibraj-mala-dhe-valbona-puka-gola-kandidatet-per-avokat-te-popullit-dergohen-ne-kuvend-per-votim/"
+        ],
+        "against": [
+          "Needs 61 of 120 for one of three candidates in a secret ballot — claim criterion",
+          "21 Dec 2026: agenda is long (Growth Plan laws, Code of Ethics, other bills, pensions debate), so the item may not be reached or may be continued — https://kallxo.com/lajm/kuvendi-mblidhet-me-24-dhjetor-ne-rend-dite-kodi-i-etikes-dhe-projektligjet-per-planin-e-rritjes/",
+          "No reported party agreement on a candidate in anything found"
+        ],
+        "open": [
+          "Size of the governing majority and attendance"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "action": "search",
+      "target": "Kuvendi i Kosovës legjislatura dhjetë LVV deputetë koalicioni qeveria Kurti 61 vota pro seanca dhjetor 2026 kuorum opozita zgjedhja anëtarëve dështon",
+      "found": "Headline from September 2026: 70 deputies present for the vote on the new Kurti government while PDK and AAK boycotted; page not read.",
+      "belief": {
+        "p": 0.5,
+        "confidence": "low",
+        "for": [
+          "Slip class other-scheduled: 15/233, estimate 0.065 — scripts/refdata/slip.mjs",
+          "21 Dec 2026: Presidency set the plenary for 24 Dec with the Ombudsperson election on the agenda — https://kallxo.com/lajm/kuvendi-mblidhet-me-24-dhjetor-ne-rend-dite-kodi-i-etikes-dhe-projektligjet-per-planin-e-rritjes/",
+          "Committee sent three candidates to the vote after interviews: Beqiri 9.80, Ibraj-Mala 9.60, Puka-Gola 9.20 (page gives no publication date) — https://www.epokaere.com/levizja-fol-safet-beqiri-shqipe-ibraj-mala-dhe-valbona-puka-gola-kandidatet-per-avokat-te-popullit-dergohen-ne-kuvend-per-votim/",
+          "Sept 2026: 70 deputies present for the vote on a new Kurti government, PDK and AAK boycotting (headline only, page not read) — https://lexo.al/2026/09/nis-votimi-per-qeverine-e-re-te-kosoves-70-deputete-te-pranishem-kurti-kthejme-mireqenien-tek-qytetari-pdk-dhe-aleanca-bojkotojne-seancen-proces-jokushtetues-po-luhet-me-shtetin/"
+        ],
+        "against": [
+          "Needs 61 of 120 for one of three candidates in a secret ballot — claim criterion",
+          "21 Dec 2026: agenda is long (Growth Plan laws, Code of Ethics, other bills, pensions debate), so the item may not be reached or may be continued — https://kallxo.com/lajm/kuvendi-mblidhet-me-24-dhjetor-ne-rend-dite-kodi-i-etikes-dhe-projektligjet-per-planin-e-rritjes/",
+          "No reported party agreement on a candidate in anything found"
+        ],
+        "open": [
+          "Whether the majority has agreed on one name",
+          "Exact size of the majority"
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "action": "submit",
+      "target": "p_blind",
+      "found": "Step limit reached.",
+      "belief": {
+        "p": 0.5,
+        "confidence": "low",
+        "for": [
+          "Slip class other-scheduled: 15/233, estimate 0.065 — scripts/refdata/slip.mjs",
+          "21 Dec 2026: Presidency set the plenary for 24 Dec with the Ombudsperson election on the agenda — https://kallxo.com/lajm/kuvendi-mblidhet-me-24-dhjetor-ne-rend-dite-kodi-i-etikes-dhe-projektligjet-per-planin-e-rritjes/",
+          "Committee sent three candidates to the vote after interviews: Beqiri 9.80, Ibraj-Mala 9.60, Puka-Gola 9.20 (page gives no publication date) — https://www.epokaere.com/levizja-fol-safet-beqiri-shqipe-ibraj-mala-dhe-valbona-puka-gola-kandidatet-per-avokat-te-popullit-dergohen-ne-kuvend-per-votim/",
+          "Sept 2026: 70 deputies present for the vote on a new Kurti government, PDK and AAK boycotting (headline only, page not read) — https://lexo.al/2026/09/nis-votimi-per-qeverine-e-re-te-kosoves-70-deputete-te-pranishem-kurti-kthejme-mireqenien-tek-qytetari-pdk-dhe-aleanca-bojkotojne-seancen-proces-jokushtetues-po-luhet-me-shtetin/"
+        ],
+        "against": [
+          "Needs 61 of 120 for one of three candidates in a secret ballot — claim criterion",
+          "21 Dec 2026: agenda is long (Growth Plan laws, Code of Ethics, other bills, pensions debate), so the item may not be reached or may be continued — https://kallxo.com/lajm/kuvendi-mblidhet-me-24-dhjetor-ne-rend-dite-kodi-i-etikes-dhe-projektligjet-per-planin-e-rritjes/",
+          "No reported party agreement on a candidate in anything found"
+        ],
+        "open": [
+          "Whether the majority has agreed on one name",
+          "Exact size of the majority"
+        ]
+      }
+    }
+  ],
+  "p_blind": 0.5,
+  "p": 0.5
+}

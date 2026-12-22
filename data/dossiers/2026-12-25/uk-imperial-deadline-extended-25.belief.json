@@ -1,0 +1,192 @@
+{
+  "claim": "uk-imperial-deadline-extended-25",
+  "model": "claude-opus-5-6",
+  "started_at": "2026-12-22T19:24:38+01:00",
+  "finished_at": "2026-12-22T19:25:15+01:00",
+  "steps": [
+    {
+      "n": 1,
+      "action": "prior",
+      "target": "pipeline/reference-data/ ; node scripts/refdata/slip.mjs company-event",
+      "found": "The company-event slip class (0/52, prior 0.02) covers dated company events, not takeover deadlines, so the prior is a judgement of about half.",
+      "belief": {
+        "p": 0.52,
+        "confidence": "low",
+        "for": [
+          "Judgement, no source looked up: first UK put-up-or-shut-up deadlines are extended in roughly half of cases, usually on the last day or the day before"
+        ],
+        "against": [
+          "An extension needs the target's request and the Panel's consent; a firm offer, a no-bid statement or a lapse all resolve NO"
+        ],
+        "open": [
+          "Current state of the talks"
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "action": "search",
+      "target": "Imperial Brands Altria Japan Tobacco possible offer deadline 24 December 2026 extension Takeover Panel",
+      "found": "Headlines show a rejected first bid and an offer raised to £38; no extension reported.",
+      "belief": {
+        "p": 0.5,
+        "confidence": "low",
+        "for": [
+          "Judgement, no source looked up: first UK put-up-or-shut-up deadlines are extended in roughly half of cases, usually on the last day or the day before",
+          "Bid raised to £38 (headline) - https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/altria-japan-tobacco-raise-imperial-brands-offer-gbp38-share"
+        ],
+        "against": [
+          "An extension needs the target's request and the Panel's consent; a firm offer, a no-bid statement or a lapse all resolve NO",
+          "First bid rejected (headline) - https://virginiabusiness.com/imperial-brands-rejects-initial-altria-and-japan-tobacco-takeover-bid/"
+        ],
+        "open": [
+          "Is the Imperial board engaging with the bidders?",
+          "Is there a further or final proposal?"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "action": "read",
+      "target": "https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/altria-japan-tobacco-raise-imperial-brands-offer-gbp38-share",
+      "found": "Third non-binding proposal at £38.00 on 16 December after two rejections; deadline remains 17:00 GMT on 24 December.",
+      "belief": {
+        "p": 0.52,
+        "confidence": "low",
+        "for": [
+          "Judgement, no source looked up: first UK put-up-or-shut-up deadlines are extended in roughly half of cases, usually on the last day or the day before",
+          "16 Dec: third cash proposal at £38.00 after £36.40 (12 Dec) and £37.40 (15 Dec), so the bidders keep raising - https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/altria-japan-tobacco-raise-imperial-brands-offer-gbp38-share"
+        ],
+        "against": [
+          "An extension needs the target's request and the Panel's consent; a firm offer, a no-bid statement or a lapse all resolve NO",
+          "Two earlier bids rejected - https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/altria-japan-tobacco-raise-imperial-brands-offer-gbp38-share"
+        ],
+        "open": [
+          "Board's response to £38.00",
+          "Is the Imperial board engaging with the bidders?",
+          "Is there a further or final proposal?"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "action": "search",
+      "target": "Imperial Brands response Altria Japan Tobacco £38 proposal board due diligence December 21 22 2026",
+      "found": "Headlines say Imperial rejected the £38 proposal on 17 December.",
+      "belief": {
+        "p": 0.46,
+        "confidence": "low",
+        "for": [
+          "Judgement, no source looked up: first UK put-up-or-shut-up deadlines are extended in roughly half of cases, usually on the last day or the day before",
+          "16 Dec: third cash proposal at £38.00 after £36.40 (12 Dec) and £37.40 (15 Dec), so the bidders keep raising - https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/altria-japan-tobacco-raise-imperial-brands-offer-gbp38-share"
+        ],
+        "against": [
+          "An extension needs the target's request and the Panel's consent; a firm offer, a no-bid statement or a lapse all resolve NO",
+          "£38.00 rejected (headline) - https://global.morningstar.com/en-gb/news/alliance-news/1797498755511780000/imperial-brands-rejects-gbp288-billion-altriajapan-tobacco-bid-plan"
+        ],
+        "open": [
+          "Is the Imperial board engaging with the bidders?",
+          "Is there a further or final proposal?"
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "action": "read",
+      "target": "https://global.morningstar.com/en-gb/news/alliance-news/1797498755511780000/imperial-brands-rejects-gbp288-billion-altriajapan-tobacco-bid-plan",
+      "found": "The board unanimously rejected £38.00 but said it remains willing to consider any further proposal.",
+      "belief": {
+        "p": 0.46,
+        "confidence": "low",
+        "for": [
+          "Judgement, no source looked up: first UK put-up-or-shut-up deadlines are extended in roughly half of cases, usually on the last day or the day before",
+          "16 Dec: third cash proposal at £38.00 after £36.40 (12 Dec) and £37.40 (15 Dec), so the bidders keep raising - https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/altria-japan-tobacco-raise-imperial-brands-offer-gbp38-share",
+          "17 Dec: the chair says the board 'remains willing to consider any further proposal' - https://global.morningstar.com/en-gb/news/alliance-news/1797498755511780000/imperial-brands-rejects-gbp288-billion-altriajapan-tobacco-bid-plan"
+        ],
+        "against": [
+          "An extension needs the target's request and the Panel's consent; a firm offer, a no-bid statement or a lapse all resolve NO",
+          "17 Dec: board unanimously rejected £38.00 as significantly undervaluing the company; bidders complained the first two proposals were rejected without engagement - https://global.morningstar.com/en-gb/news/alliance-news/1797498755511780000/imperial-brands-rejects-gbp288-billion-altriajapan-tobacco-bid-plan"
+        ],
+        "open": [
+          "Is the Imperial board engaging with the bidders?",
+          "Is there a further or final proposal?"
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "action": "search",
+      "target": "Imperial Brands Altria fourth proposal OR \"final\" OR \"engage\" OR \"extension\" shares news 22 December 2026",
+      "found": "Nothing newer than the third proposal and its rejection in the results.",
+      "belief": {
+        "p": 0.45,
+        "confidence": "low",
+        "for": [
+          "Judgement, no source looked up: first UK put-up-or-shut-up deadlines are extended in roughly half of cases, usually on the last day or the day before",
+          "16 Dec: third cash proposal at £38.00 after £36.40 (12 Dec) and £37.40 (15 Dec), so the bidders keep raising - https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/altria-japan-tobacco-raise-imperial-brands-offer-gbp38-share",
+          "17 Dec: the chair says the board 'remains willing to consider any further proposal' - https://global.morningstar.com/en-gb/news/alliance-news/1797498755511780000/imperial-brands-rejects-gbp288-billion-altriajapan-tobacco-bid-plan"
+        ],
+        "against": [
+          "An extension needs the target's request and the Panel's consent; a firm offer, a no-bid statement or a lapse all resolve NO",
+          "17 Dec: board unanimously rejected £38.00 as significantly undervaluing the company; bidders complained the first two proposals were rejected without engagement - https://global.morningstar.com/en-gb/news/alliance-news/1797498755511780000/imperial-brands-rejects-gbp288-billion-altriajapan-tobacco-bid-plan"
+        ],
+        "open": [
+          "Is the Imperial board engaging with the bidders?",
+          "Is there a further or final proposal?"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "action": "search",
+      "target": "Imperial Brands takeover Altria JT shareholders urge talks raised bid put up or shut up deadline extended Christmas Eve this week",
+      "found": "A fourth proposal at £38.50 came on 21 December, and one headline says it was rejected as well; no extension reported.",
+      "belief": {
+        "p": 0.42,
+        "confidence": "low",
+        "for": [
+          "Judgement, no source looked up: first UK put-up-or-shut-up deadlines are extended in roughly half of cases, usually on the last day or the day before",
+          "16 Dec: third cash proposal at £38.00 after £36.40 (12 Dec) and £37.40 (15 Dec), so the bidders keep raising - https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/altria-japan-tobacco-raise-imperial-brands-offer-gbp38-share",
+          "17 Dec: the chair says the board 'remains willing to consider any further proposal' - https://global.morningstar.com/en-gb/news/alliance-news/1797498755511780000/imperial-brands-rejects-gbp288-billion-altriajapan-tobacco-bid-plan",
+          "21 Dec: fourth proposal at £38.50 (headline in search result, page not read) - https://www.bloomberg.com/news/articles/2026-12-21/altria-japan-tobacco-sweeten-bid-for-imperial-to-38-50-a-share"
+        ],
+        "against": [
+          "An extension needs the target's request and the Panel's consent; a firm offer, a no-bid statement or a lapse all resolve NO",
+          "17 Dec: board unanimously rejected £38.00 as significantly undervaluing the company; bidders complained the first two proposals were rejected without engagement - https://global.morningstar.com/en-gb/news/alliance-news/1797498755511780000/imperial-brands-rejects-gbp288-billion-altriajapan-tobacco-bid-plan",
+          "Fourth proposal reported rejected too (headline of a weak source, page not read) - https://que.com/four-bids-four-noes-imperial-brands-rejects-a-37-billion-takeover-and-leaves-altria-and-japan-tobacco-a-christmas-eve-deadline/"
+        ],
+        "open": [
+          "Is the Imperial board engaging with the bidders?",
+          "Is there a further or final proposal?"
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "action": "submit",
+      "target": "",
+      "found": "Step limit reached; whether the board is engaging remains open.",
+      "belief": {
+        "p": 0.42,
+        "confidence": "low",
+        "for": [
+          "Judgement, no source looked up: first UK put-up-or-shut-up deadlines are extended in roughly half of cases, usually on the last day or the day before",
+          "16 Dec: third cash proposal at £38.00 after £36.40 (12 Dec) and £37.40 (15 Dec), so the bidders keep raising - https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/altria-japan-tobacco-raise-imperial-brands-offer-gbp38-share",
+          "17 Dec: the chair says the board 'remains willing to consider any further proposal' - https://global.morningstar.com/en-gb/news/alliance-news/1797498755511780000/imperial-brands-rejects-gbp288-billion-altriajapan-tobacco-bid-plan",
+          "21 Dec: fourth proposal at £38.50 (headline in search result, page not read) - https://www.bloomberg.com/news/articles/2026-12-21/altria-japan-tobacco-sweeten-bid-for-imperial-to-38-50-a-share"
+        ],
+        "against": [
+          "An extension needs the target's request and the Panel's consent; a firm offer, a no-bid statement or a lapse all resolve NO",
+          "17 Dec: board unanimously rejected £38.00 as significantly undervaluing the company; bidders complained the first two proposals were rejected without engagement - https://global.morningstar.com/en-gb/news/alliance-news/1797498755511780000/imperial-brands-rejects-gbp288-billion-altriajapan-tobacco-bid-plan",
+          "Fourth proposal reported rejected too (headline of a weak source, page not read) - https://que.com/four-bids-four-noes-imperial-brands-rejects-a-37-billion-takeover-and-leaves-altria-and-japan-tobacco-a-christmas-eve-deadline/"
+        ],
+        "open": [
+          "Is the Imperial board engaging with the bidders?",
+          "Is there a further or final proposal?"
+        ]
+      }
+    }
+  ],
+  "p_blind": 0.42,
+  "p": 0.36
+}
