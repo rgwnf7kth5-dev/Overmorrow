@@ -652,6 +652,25 @@
          "trace": "data/dossiers/2026-12-26/ru-ua-pow-exchange-26.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-23T20:15:54Z",
+       "providers": [
+        "openai",
+        "google"
+       ],
+       "facts_listed": 16,
+       "facts_confirmed": 5,
+       "added": [
+        "https://www.unian.net/society/tretiy-etap-obmena-plennymi-zaplanirovan-na-30-31-dekabrya-peregovornaya-gruppa-budanova-soglasovala-osvobozhdenie-700-voennosluzhashchih-smi-13600962.html",
+        "https://suspilne.media/1469305-namagaemosa-vstignuti-do-novogo-roku-miz-ukrainou-ta-rf-gotuetsa-obmin-u-formati-700-na-700-arahamia/",
+        "https://en.interfax.com.ua/news/general/1257264.html",
+        "https://belta.by/president/view/lukashenko-podtverdil-gotovnost-belarusi-i-dalee-sodejstvovat-obmenam-plennymi-mezhdu-rossiej-i-816852-2026/",
+        "https://en.interfax.com.ua/news/general/1253481.html"
+       ],
+       "reforecast": false,
+       "before": 0.097,
+       "note": "Facts confirmed by our agent (model claude-opus-5-5, evidence forecaster’s model) on the pages read; none decisive (no cancellation, move or settlement), so no rerun (check.rerun: decisive). Vendors’ probabilities were not shown to the agent. The UNIAN report that the 700-for-700 stage is set for 30–31 December rests on unnamed sources and Arakhamia said the exact date is unknown, so it is material, not decisive."
       }
      }
     }
@@ -1058,6 +1077,26 @@
          "trace": "data/dossiers/2026-12-26/va-urbi-names-iran-26.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-23T20:15:54Z",
+       "providers": [
+        "openai",
+        "google"
+       ],
+       "facts_listed": 15,
+       "facts_confirmed": 6,
+       "added": [
+        "https://press.vatican.va/content/salastampa/en/comunicazioni/2026/12/14/261214a.html",
+        "https://www.vatican.va/content/leo-xiv/en/audiences/2026/documents/20261216-udienza-generale.html",
+        "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/03/261203d.html",
+        "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/05/14/260514e.html",
+        "https://www.vaticanreport.com/flash/86600990-a6de-4dee-8415-c56766a21c34?lang=en",
+        "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+       ],
+       "reforecast": false,
+       "before": 0.379,
+       "note": "Facts confirmed by our agent (model claude-opus-5-5, evidence forecaster’s model) on the pages read; none decisive (no cancellation, move or settlement), so no rerun (check.rerun: decisive). Vendors’ probabilities were not shown to the agent."
       }
      }
     }
@@ -1243,7 +1282,7 @@
      "kind": "binary",
      "label": "EU gas storage below 54.5%",
      "text": "EU gas storage is below 54.50% full at the end of gas day 24 December 2026 (06:00 CET on 25 December), according to Gas Infrastructure Europe's AGSI+ data.",
-     "criterion": "YES if the value that settles eu-gas-storage-level-26 (the EU aggregate 'full' percentage for the gas day labelled 24 December 2026, which ends at 06:00 CET on 25 December, first read by the resolver from AGSI+ or a page or news agency reproducing it between 19:00 CET on 25 December and 05:00 CET on 27 December 2026) is 54.49% or lower; NO if it is 54.50% or higher. Later revisions do not count. If only a one-decimal figure can be read, 54.4 or lower is YES, 54.6 or higher is NO, and 54.5 leaves the claim pending until a two-decimal value is found. Pending while no value for that gas day is shown.",
+     "criterion": "YES if the value that settles eu-gas-storage-level-26 (the EU aggregate 'full' percentage for the gas day labelled 24 December 2026, which ends at 06:00 CET on 25 December, first read by the resolver from AGSI+ or a page or news agency reproducing it between 19:00 CET on 25 December and 05:00 CET on 27 December 2026) is 54.49% or lower; NO if it is 54.50% or higher. The value is taken exactly as eu-gas-storage-level-26 takes it: the earliest reading in that window counts, and AGSI+ itself prevails over a mirror or news agency read at the same time or showing a different figure for the same gas day; a value shown with more than two decimals is rounded to two (54.496 = 54.50); a value readable only to one decimal is taken as it stands (54.5 = 54.50, so NO; 54.4 = YES). Later revisions, and values found only after 05:00 CET on 27 December, do not count. Pending while no value for that gas day is shown in the window; if none is shown by then, the value first published for that gas day decides by the same rules.",
      "resolution_source": "https://agsi.gie.eu/ ; https://gasspeicherkarte.de/gasspeicher-europa ; cross-check https://www.bfe-ogd.ch/ogd102_fuellstand_gasspeicher.csv",
      "schedule": "official",
      "slip_class": "stats-release",
@@ -1258,7 +1297,7 @@
      "cs": {
       "label": "Zásobníky plynu v EU pod 54,5 %",
       "text": "Zásobníky plynu v EU jsou na konci plynárenského dne 24. prosince 2026 (v 6:00 SEČ 25. prosince) naplněny z méně než 54,50 %, vyplývá z údajů platformy AGSI+ sdružení Gas Infrastructure Europe.",
-      "criterion": "ANO, pokud hodnota, která rozhoduje o tvrzení eu-gas-storage-level-26 (souhrnná naplněnost za EU za plynárenský den označený 24. prosince 2026, který končí v 6:00 SEČ 25. prosince, poprvé odečtená vyhodnocovatelem z AGSI+ nebo ze stránky či zpravodajské agentury, která ji přebírá, mezi 19:00 SEČ 25. prosince a 5:00 SEČ 27. prosince 2026), činí 54,49 % nebo méně; NE, pokud činí 54,50 % nebo více. Pozdější revize se nepočítají. Pokud lze odečíst jen údaj na jedno desetinné místo, znamená 54,4 a méně ANO, 54,6 a více NE a 54,5 ponechává tvrzení nerozhodnuté, dokud se nenajde hodnota na dvě desetinná místa. Dokud hodnota za tento plynárenský den není zveřejněna, zůstává tvrzení nerozhodnuté."
+      "criterion": "ANO, pokud hodnota, která rozhoduje o tvrzení eu-gas-storage-level-26 (souhrnná naplněnost za EU za plynárenský den označený 24. prosince 2026, který končí v 6:00 SEČ 25. prosince, poprvé odečtená vyhodnocovatelem z AGSI+ nebo ze stránky či zpravodajské agentury, která ji přebírá, mezi 19:00 SEČ 25. prosince a 5:00 SEČ 27. prosince 2026), činí 54,49 % nebo méně; NE, pokud činí 54,50 % nebo více. Hodnota se bere přesně tak jako u eu-gas-storage-level-26: počítá se nejdřívější odečet v tomto okně a AGSI+ má přednost před zrcadlem či agenturou odečtenými ve stejnou dobu nebo uvádějícími pro týž plynárenský den jiný údaj; hodnota s více než dvěma desetinnými místy se zaokrouhlí na dvě (54,496 = 54,50); hodnota čitelná jen na jedno desetinné místo se bere, jak je (54,5 = 54,50, tedy NE; 54,4 = ANO). Pozdější revize a hodnoty nalezené až po 5:00 SEČ 27. prosince se nepočítají. Dokud v okně není hodnota za tento plynárenský den zveřejněna, zůstává tvrzení nerozhodnuté; pokud do té doby zveřejněna není, rozhoduje podle stejných pravidel první zveřejněná hodnota za tento den."
      },
      "dossier": "data/dossiers/2026-12-26/eu-gas-storage-below-545-26.md",
      "signals": "data/dossiers/2026-12-26/eu-gas-storage-below-545-26.signals.md",
@@ -1317,7 +1356,43 @@
          "trace": "data/dossiers/2026-12-26/eu-gas-storage-below-545-26.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-23T20:15:54Z",
+       "providers": [
+        "openai",
+        "google"
+       ],
+       "facts_listed": 12,
+       "facts_confirmed": 11,
+       "added": [
+        "https://gasalpha.com/eu-storage",
+        "https://www.gaslevel.eu/",
+        "https://gasalpha.com/eu-storage",
+        "https://viborc.com/europe-gas-storage-reserves-capacities-by-country-daily/",
+        "https://energyriskiq.com/gas-storage-levels-in-europe",
+        "https://voltstack.energy/insights/eu-gas-storage-tracker-winter-2026",
+        "https://global-energy-flow.com/storage/trajectory/",
+        "https://sputnikglobe.com/20261222/eu-approaches-christmas-with-half-empty-gas-reserves---gie-1125284736.html",
+        "https://aeternuspower.com/europe-gas-storage-december-2026/",
+        "https://www.ajot.com/news/eu-natural-gas-storage-levels-are-the-lowest-since-2012",
+        "https://www.euinsider.eu/news/europe-gas-storage-record-low-lng-imports-surge-2026"
+       ],
+       "reforecast": false,
+       "before": 0.47,
+       "note": "Facts confirmed by our agent (model claude-opus-5-5, evidence forecaster’s model) on the pages read; none decisive (no cancellation, move or settlement), so no rerun (check.rerun: decisive). Vendors’ probabilities were not shown to the agent. Derived claim: before is the published figure derived from eu-gas-storage-level-26."
       }
+     },
+     "wording_check": {
+      "at": "2026-12-23T20:15:54Z",
+      "flagged_by": [
+       "openai",
+       "google",
+       "xai"
+      ],
+      "changed": true,
+      "was": "YES if the value that settles eu-gas-storage-level-26 (the EU aggregate 'full' percentage for the gas day labelled 24 December 2026, which ends at 06:00 CET on 25 December, first read by the resolver from AGSI+ or a page or news agency reproducing it between 19:00 CET on 25 December and 05:00 CET on 27 December 2026) is 54.49% or lower; NO if it is 54.50% or higher. Later revisions do not count. If only a one-decimal figure can be read, 54.4 or lower is YES, 54.6 or higher is NO, and 54.5 leaves the claim pending until a two-decimal value is found. Pending while no value for that gas day is shown.",
+      "why": "Real scenarios: a one-decimal 54.5 read in the window with a two-decimal value found only after it (the old text both left 54.5 pending and barred later readings), and AGSI+ and a mirror, or a four-decimal export, showing figures on either side of the cutoff. The criterion now follows the settling rules of eu-gas-storage-level-26 (earliest in-window reading, AGSI+ first, rounding to two decimals, one-decimal value as it stands) and says what happens if nothing is shown in the window. The claim and its threshold are unchanged; text and criterion still say the same."
      }
     }
    ]
@@ -1915,6 +1990,26 @@
          "trace": "data/dossiers/2026-12-26/uk-king-broadcast-tops-26.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-23T20:15:54Z",
+       "providers": [
+        "openai",
+        "google"
+       ],
+       "facts_listed": 12,
+       "facts_confirmed": 6,
+       "added": [
+        "https://www.lbc.co.uk/article/when-king-speech-christmas-2026-5Hjdpnx_2/",
+        "https://www.ealingtimes.co.uk/news/national/uk-today/26805478.king-charles-christmas-speech-2026-time-start/",
+        "https://www.bbc.co.uk/mediacentre/articles/2026/christmas-day-on-bbc-tv-iplayer-radio-sounds",
+        "https://www.theguardian.com/media/2025/dec/26/king-charles-annual-message-most-watched-tv-show-uk-christmas-day",
+        "https://informitv.com/2026/01/02/christmas-day-viewing-continues-to-decline/",
+        "https://www.standard.co.uk/showbiz/celebrity-news/delta-goodrem-karen-carney-kelvin-fletcher-stacey-dooley-bill-bailey-b1309702.html"
+       ],
+       "reforecast": false,
+       "before": 0.725,
+       "note": "Facts confirmed by our agent (model claude-opus-5-5, evidence forecaster’s model) on the pages read; none decisive (no cancellation, move or settlement), so no rerun (check.rerun: decisive). Vendors’ probabilities were not shown to the agent."
       }
      }
     }
@@ -2128,6 +2223,22 @@
          "trace": "data/dossiers/2026-12-26/cz-tmobile-data-growth-26.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-23T20:15:54Z",
+       "providers": [
+        "openai",
+        "google"
+       ],
+       "facts_listed": 16,
+       "facts_confirmed": 2,
+       "added": [
+        "https://mobilenet.cz/clanky/t-mobile-vraci-adventni-kalendar-plny-vyhod-dockate-se-uz-1-prosince-55699",
+        "https://mobilenet.cz/clanky/vanocni-statistiky-operatoru-ukazuji-ze-sms-uz-patri-minulosti-data-rostou-47410"
+       ],
+       "reforecast": false,
+       "before": 0.823,
+       "note": "Facts confirmed by our agent (model claude-opus-5-5, evidence forecaster’s model) on the pages read; none decisive (no cancellation, move or settlement), so no rerun (check.rerun: decisive). Vendors’ probabilities were not shown to the agent."
       }
      }
     }
