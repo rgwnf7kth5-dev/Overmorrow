@@ -1,0 +1,32 @@
+{
+ "claim": "Russia and Ukraine carry out a prisoner exchange on Friday 25 December 2026 (Kyiv time), confirmed by both sides or by one side and a mediator.",
+ "runs": [
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-23T19:15:15Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Russia and Ukraine must carry out a two-way exchange involving at least some non-civilian living prisoners whose handover begins on 25 December 2026 (Kyiv time), confirmed by official sources from both sides (or one side and a specified mediator: the US, UAE, or Belarus) and reported by at least one of the listed news outlets.",
+   "decided_by": "Statements from specified Ukrainian official sources, Russian official sources, and mediators (US, UAE, or Belarus), as reported by Ukrinform, Interfax-Ukraine, the Kyiv Independent, TASS, Interfax, R"
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-23T19:15:19Z",
+   "ambiguous": true,
+   "scenario": "Zelensky and the Russian Defence Ministry confirm the same two-way exchange but give different handover dates, 25 and 26 December respectively, even after time-zone conversion. The Ukrainian Coordination Headquarters issues no statement. One reader could count the exchange based on Zelensky's date and Russia's confirmation that it happened; another could withhold YES because Russia did not confirm the qualifying date. The criterion gives no tie-breaker when the Coordination Headquarters is silent.",
+   "yes_requires": "A Russia–Ukraine prisoner exchange must begin on 25 December 2026 Kyiv time and return living prisoners to both sides. Any size counts, and the exchange may finish after midnight. Body returns, one-way releases and civilian-only repatriations do not count. The exchange must be confirmed by both sides or by one side and an eligible mediator.",
+   "decided_by": "Eligible Ukrainian sources are Zelensky, the Office of the President, the Coordination Headquarters for the Treatment of Prisoners of War and the ombudsman. Eligible Russian sources are the Defence Mi"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-23T19:17:01Z",
+   "ambiguous": true,
+   "scenario": "The Coordination Headquarters fully states that living prisoners were handed both ways and that the handover began on 25 December Kyiv time, while the UAE only says it mediated a prisoner exchange that day. One careful reader treats the side's full statement plus the mediator's confirmation as YES; the other requires the mediator also to state the date and both-way living return and resolves NO.",
+   "yes_requires": "A handover of living prisoners between Russia and Ukraine begins on 25 December 2026 Kyiv time, with living prisoners returned to both sides (any number; not bodies, a one-way release, or a civilian-only repatriation). That date and both-way return must be stated by a listed Ukrainian official and a listed Russian official, or by one of those sides and the US, the UAE, or Belarus, in reporting by ",
+   "decided_by": "Those named outlets' reports of the listed officials or mediator. If the qualifying statements conflict on the date or on whether living prisoners went both ways, the official statements control, Ukra"
+  }
+ ]
+}

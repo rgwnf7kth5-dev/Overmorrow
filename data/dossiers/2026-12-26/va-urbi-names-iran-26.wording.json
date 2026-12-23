@@ -1,0 +1,32 @@
+{
+ "claim": "Pope Leo XIV names Iran in his Urbi et Orbi message on 25 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-23T19:15:18Z",
+   "ambiguous": true,
+   "scenario": "If an official translation initially contains 'Iran' but is later corrected to remove it, with no other qualifying mention, one reader could count the initial official publication while another could use only the corrected text. The criterion does not say which version governs.",
+   "yes_requires": "Pope Leo XIV must deliver his Christmas Urbi et Orbi message within the stated 25 December 2026 Rome-time window, and at least one official language version must contain the word Iran, Iranian, Iranians, or a translation of one of those terms. Christmas greetings printed on the same page count. A publication delay keeps the claim pending.",
+   "decided_by": "Whether the message was delivered within the window and the official text published on vatican.va or in the Holy See Press Office bulletin. Other papal remarks and the excluded geographic references d"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-23T19:15:22Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "An official language version of Pope Leo XIV's 25 December 2026 Urbi et Orbi message (including any Christmas greetings printed on the same page), as published on vatican.va or in the Holy See Press Office bulletin, must contain the word 'Iran', 'Iranian', or 'Iranians' (or its equivalent in that language), and the message must be delivered on 25 December 2026 (Europe/Rome).",
+   "decided_by": "The official text published on vatican.va or in the Holy See Press Office bulletin."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-23T19:17:39Z",
+   "ambiguous": true,
+   "scenario": "No Urbi et Orbi address is pronounced on 25 December 2026, but vatican.va and the Holy See Press Office bulletin publish a text labeled as Pope Leo XIV's Urbi et Orbi message of that date that contains Iran. One reader treats publication as delivery and resolves YES; the other treats delivered as requiring the address to be given and resolves NO.",
+   "yes_requires": "Pope Leo XIV's Urbi et Orbi message of 25 December 2026 is delivered that day, and its official text on vatican.va or in the Holy See Press Office bulletin contains Iran, Iranian, Iranians, or an equivalent in another language, in at least one official language version; Christmas greetings on the same page count.",
+   "decided_by": "The official text published on vatican.va or in the Holy See Press Office bulletin"
+  }
+ ]
+}

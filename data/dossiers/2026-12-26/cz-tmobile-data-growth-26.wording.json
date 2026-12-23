@@ -1,0 +1,32 @@
+{
+ "claim": "T-Mobile reports on 25 December 2026 that its customers in the Czech Republic used more mobile data on Christmas Eve 2026 than on Christmas Eve 2025.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-23T19:15:52Z",
+   "ambiguous": true,
+   "scenario": "T-Mobile reports that mobile data traffic rose in the morning but fell in the evening compared with the same periods in 2025, and gives no whole-day figure. Both comparisons qualify as part-day figures, but the criterion does not say which takes precedence. One reader could resolve YES based on the morning increase, while another could resolve NO because the eligible figures conflict.",
+   "yes_requires": "A statement from T-Mobile Czech Republic, first published by the company or quoted by a Czech news outlet on 25 December 2026 within the stated Prague-time window, must say that mobile data traffic on 24 December 2026 exceeded traffic on 24 December 2025 or set a Christmas Eve record. The whole-day figure across all mobile network technologies takes precedence. A part-day figure can count only if ",
+   "decided_by": "T-Mobile Czech Republic’s own statement or its remarks quoted by a Czech news outlet. If reports conflict, T-Mobile’s own release takes precedence, followed by ČTK."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-23T19:16:03Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "A statement from T-Mobile Czech Republic, first published on 25 December 2026 (Prague time) either directly by T-Mobile or quoted by ČTK or another Czech news outlet, reporting that overall mobile data traffic on its Czech network on 24 December 2026 was higher than on 24 December 2025.",
+   "decided_by": "Official statements from T-Mobile Czech Republic (press release, website, social media, or spokesperson) published directly or reported by Czech news outlets (with T-Mobile's own release taking preced"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-23T19:18:27Z",
+   "ambiguous": true,
+   "scenario": "T-Mobile publishes no release of its own and ČTK is silent, while two other Czech outlets quoting the company disagree: one reports that whole-day mobile data on 24 December 2026 rose versus 24 December 2025, and the other reports a decrease or no change. The stated tie-break ends at T-Mobile then ČTK, so one reader can treat the increase report as YES and the other the conflicting report as NO.",
+   "yes_requires": "A statement by T-Mobile Czech Republic, first published on 25 December 2026 between 00:00 and 23:59 Prague time by T-Mobile itself or by ČTK, Novinky, iDNES, Lupa.cz, Mobilmania or another Czech news outlet quoting the company, must say that whole-day mobile data traffic on its network on 24 December 2026 was higher than on 24 December 2025, shown by any positive percentage, a higher volume than i",
+   "decided_by": "T-Mobile Czech Republic’s own release if one is published in the window; otherwise ČTK (ceskenoviny.cz); otherwise another qualifying Czech news outlet quoting the company."
+  }
+ ]
+}

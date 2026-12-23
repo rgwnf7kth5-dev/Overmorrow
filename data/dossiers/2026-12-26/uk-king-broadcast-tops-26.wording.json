@@ -1,0 +1,32 @@
+{
+ "claim": "The King's Christmas broadcast is the most-watched programme on British television on Christmas Day 2026 in the overnight ratings.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-23T19:15:28Z",
+   "ambiguous": true,
+   "scenario": "A published top ten explicitly excludes the King and gives no audience figure for him in the same release, but BBC News separately reports that he was the day’s most-watched programme in the overnights. One reader could apply the fallback because no top ten covering the King exists; another could reject it because a top ten was published, leaving the required same-release comparison impossible.",
+   "yes_requires": "King Charles III’s Christmas broadcast must air on 25 December 2026, London time, and rank first in the qualifying Barb overnight ratings. If the list omits or separates the broadcast, its audience in the same release is compared with the top programme’s, using the BBC One figure if both BBC One and combined figures are given. A shared first counts only if the King is listed first or a more precis",
+   "decided_by": "The Barb overnight top ten as published by the BBC and reported by BBC News, PA or the Guardian on 26 or 27 December 2026. If lists differ, the BBC’s own list takes precedence, followed by PA’s and th"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-23T19:15:58Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "King Charles III's Christmas broadcast must air on 25 December 2026 and take first place in the Christmas Day overnight (Barb) top-ten television ratings (or beat the first-placed programme's audience figure / be stated as most-watched under the criterion's fallback rules) as reported on 26 or 27 December 2026.",
+   "decided_by": "The Christmas Day overnight (Barb) top-ten list and figures published by the BBC and reported by BBC News, the Press Association (PA), or the Guardian on 26 or 27 December 2026, in the priority order "
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-23T19:17:09Z",
+   "ambiguous": true,
+   "scenario": "BBC News publishes a Barb top ten on 26 December with another programme first and the King second, then on 27 December revises that ranking so the King is first. The criterion accepts a BBC list from either day but does not say whether the original or the revised list controls, so one careful reader resolves NO and the other YES.",
+   "yes_requires": "King Charles III's Christmas broadcast airs on 25 December 2026 and is first in the Barb overnight ranking for that day, as shown by the top ten reported by BBC News, PA or the Guardian on 26 or 27 December 2026 (BBC's list prevails, then PA's, then the Guardian's). If those lists omit it or set it aside, the audience printed for the King in the same release must exceed the first-placed programme'",
+   "decided_by": "The Barb overnight ranking for 25 December 2026 as published by the BBC and reported by BBC News, PA or the Guardian on 26 or 27 December 2026, in that source order."
+  }
+ ]
+}

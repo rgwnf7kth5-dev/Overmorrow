@@ -1,0 +1,32 @@
+{
+ "claim": "EU gas storage is below 54.50% full at the end of gas day 24 December 2026 (06:00 CET on 25 December), according to Gas Infrastructure Europe's AGSI+ data.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-23T19:15:21Z",
+   "ambiguous": true,
+   "scenario": "If the resolver can read only 54.5% during the reading window and finds the original, unrevised two-decimal figure of 54.49% after the window closes, one reader could resolve YES because 54.5% was to remain pending until a two-decimal figure was found. Another could keep it pending because the two-decimal figure was not read within the specified window.",
+   "yes_requires": "The first qualifying reading for the EU aggregate storage fullness on AGSI+ gas day 24 December 2026, which ends at 06:00 CET on 25 December, must be 54.49% or lower at two-decimal precision, or 54.4% or lower if only one decimal is available. The specified reading window is 19:00 CET on 25 December to 05:00 CET on 27 December 2026. Later revisions do not count.",
+   "decided_by": "The resolver’s first qualifying reading from Gas Infrastructure Europe’s AGSI+ data or a page or news agency reproducing it."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-23T19:15:46Z",
+   "ambiguous": true,
+   "scenario": "AGSI+ routinely updates provisional storage figures over the 24–48 hours following a gas day as operators submit late data; if the 24 December figure moves from 54.49% on 25 December to 54.50% on 26 December (both inside the 34-hour reading window), or differs between AGSI+'s two-decimal web table, its four-decimal data export (where a value like 54.496% falls between the 54.49% and 54.50% cutoffs), and a news agency reproducing an earlier snapshot, two readers consulting permitted sources would resolve the claim differently.",
+   "yes_requires": "The EU aggregate gas storage 'full' percentage for gas day 24 December 2026 (ending 06:00 CET on 25 December 2026), as first read by the resolver between 19:00 CET on 25 December and 05:00 CET on 27 December 2026 to settle eu-gas-storage-level-26, must be 54.49% or lower (or 54.4% or lower if only a one-decimal figure is available).",
+   "decided_by": "Gas Infrastructure Europe's AGSI+ data, or a page or news agency reproducing it, as first read by the resolver during the specified reading window."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-23T19:17:37Z",
+   "ambiguous": true,
+   "scenario": "AGSI+ and a news reproduction available in the read window disagree across the cutoff (for example 54.48% versus 54.51%), or the only in-window figure is one-decimal 54.5% and a two-decimal value appears only later. Nothing objective fixes which source is the 'first read', and 'pending until a two-decimal value is found' conflicts with 'later revisions do not count' and the read-window cutoff, so one careful reader can resolve YES and another NO on the same publications.",
+   "yes_requires": "The resolver's first reading, between 19:00 CET on 25 December 2026 and 05:00 CET on 27 December 2026, of the AGSI+ EU-aggregate 'full' percentage for the gas day labelled 24 December 2026 (or of a page or news agency reproducing it) is 54.49% or lower, or 54.4% or lower if only one decimal can be read.",
+   "decided_by": "The resolver of eu-gas-storage-level-26, from that first in-window reading of Gas Infrastructure Europe AGSI+ or a reproduction of it; later revisions do not count."
+  }
+ ]
+}
