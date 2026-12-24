@@ -118,3 +118,8 @@ stats-release                 0.01    0/125       0.001  [estimate]
 - https://www.energyconnects.com/news/gas-lng/2026/december/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter/
 - https://www.wetteronline.de/wettertrend ; https://www.wetter.com/deutschland/ ; https://api.open-meteo.com/v1/forecast
 - Unreachable: spglobal.com (403), gie.eu/transparency-platform (403), open-meteo.com for most cities (429), www.bundesnetzagentur.de/…/start.html (404; the artikel.html page works)
+
+## Overnight check (morning of 24 December)
+- Gas day 22 December: EU 54.95% full (bar width "width:54.95%"; text "55,0 % EU gesamt, Gastag 22.12.2026 … 622 von 1.132 TWh · Ausspeicherung (−0,29 Prozentpunkte) · Wert vorläufig") — https://gasspeicherkarte.de/gasspeicher-europa (footer "Letzter Gastag: 22. Dezember 2026. Zuletzt abgeglichen: 23.12.2026, 20:15 Uhr"; read 2026-12-24T04:07Z). Provisional.
+- Gas day 23 December not yet published (AGSI+ publishes it at 19:30 CET on 24 December). AGSI+ itself was not readable: public page script-loaded, API refuses without key ("Invalid or missing API key", read 04:07Z). The Swiss BFE file still ended at gas day 21 (EU 55.2%, 625.5 TWh) at 04:07Z.
+- 54.95% is still above the 2021 comparison figure of 54.7% supplied by the desk (not independently re-read this morning); not to be called a record low on this reading.

@@ -140,3 +140,7 @@ Carried over from yesterday's dossier (read 2026-12-22):
 - data/dossiers/2026-12-24/ru-ua-pow-exchange-24.md and its sources (read 2026-12-21); pipeline/reference-classes.json
 - WebSearch result list for "обмін полоненими до кінця року 700 …" (headlines only: texty.org.ua, istories.media 16 Dec, thepage.ua)
 - Not readable: en.wikipedia.org list pages of prisoner exchanges (404 on the titles tried); pravda.com.ua (403).
+
+## Overnight check (morning of 24 December)
+- No exchange carried out or announced for 24 or 25 December up to 04:10Z on 24 December (Ukrinform EN/UA, Kyiv Independent, BBC, ČT24 checked).
+- Zelensky, just before the ceasefire began (23 Dec): "We also firmly hope that in the near future we will manage to carry out another round of prisoner exchange, as agreed earlier. Preparations are under way" (Czech translation) — ČT24 https://ct24.ceskatelevize.cz/clanek/svet/mezi-ruskem-a-ukrajinou-zacalo-primeri-pise-afp-380729 (modified 2026-12-24T01:43+01:00, read 04:07Z). No date given.

@@ -106,3 +106,7 @@ Earlier claims of this running story in our editions, oldest first (2; 2 still p
 - Every page is linked at its fact above; all were read on 2026-12-23 between 17:55Z and 18:07Z with scripts/read.mjs.
 - WebSearch (8): 25 December winners 2016–2020; Clint Eastwood and programme changes; 25 December 2017; 25 December 2016 and 2014; Nova and Prima on 25 December 2026; Anděl Páně 2 repeats 2023–2024; 25 December 2020 and 2018; 25 December 2014.
 - Unreachable: tv.nova.cz (403); tv.seznam.cz and blesk.cz TV listings (404); tv.sms.cz, tv.novinky.cz (connection failed); csfd.cz (bot check); ČT press releases (.docx) and Rekordy_a_zajimavosti.pdf (not readable by the script). MediaGuru's tables are charts and are not readable by the script.
+
+## Overnight check (morning of 24 December)
+- Listing unchanged: ČT1, Fri 25 Dec, 20:05 Losování Sportky a Šance, 20:10 Anděl Páně 2 (96 min), 21:45 Na samotě u lesa — https://www.ceskatelevize.cz/tv-program/25.12.2026/ (read 2026-12-24T04:07Z).
+- No audience figure for the 24 December fairy tale yet (it airs tonight; overnight figure due 25–26 December).

@@ -68,3 +68,8 @@ Not added: Gasspeicher.app reported EU aggregate storage at 54.95% for gas day 2
 - https://gasspeicherkarte.de/gasspeicher-europa
 - https://www.bfe-ogd.ch/ogd102_fuellstand_gasspeicher.csv
 - https://www.gie.eu/transparency-platform/GIE_API_documentation_v007.pdf
+
+## Overnight check (morning of 24 December)
+- Gas day 22 December: EU 54.95% full (bar width "width:54.95%"; text "55,0 % EU gesamt, Gastag 22.12.2026 … 622 von 1.132 TWh · Ausspeicherung (−0,29 Prozentpunkte) · Wert vorläufig") — https://gasspeicherkarte.de/gasspeicher-europa (footer "Letzter Gastag: 22. Dezember 2026. Zuletzt abgeglichen: 23.12.2026, 20:15 Uhr"; read 2026-12-24T04:07Z). Provisional.
+- Gas day 23 December not yet published (AGSI+ publishes it at 19:30 CET on 24 December). AGSI+ itself was not readable: public page script-loaded, API refuses without key ("Invalid or missing API key", read 04:07Z). The Swiss BFE file still ended at gas day 21 (EU 55.2%, 625.5 TWh) at 04:07Z.
+- 54.95% is still above the 2021 comparison figure of 54.7% supplied by the desk (not independently re-read this morning); not to be called a record low on this reading.
