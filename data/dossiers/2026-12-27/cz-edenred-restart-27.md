@@ -1,0 +1,106 @@
+# cz-edenred-restart-27
+
+**Claim:** Edenred restores its mobile application and client portals in the Czech Republic by 23:59 on Sunday 27 December 2026, as it announced.
+**Criterion:** Decided in this order. (a) YES if Edenred (on edenred.cz, podpora.edenred.cz, its social networks, or in a statement quoted by a Czech news outlet) or a Czech news outlet states that the services suspended on 24 December 2026 (login to accounts on edenred.cz, the Edenred Benefity cafeteria, the Edenred mobile app) were back in operation at some time up to 23:59 CET on Sunday 27 December 2026; the time of the restoration decides, not the time of the report. (b) NO if Edenred or a news outlet reports that the shutdown was extended beyond 23:59 on 27 December or that at 23:59 on 27 December any of the three services was still switched off. (c) If by 05:00 CET on 29 December 2026 there is neither kind of report, the resolver's own readings of https://www.edenred.cz/ decide: YES if the first reading made after 22:00 CET on 27 December returns the normal website (no HTTP 5xx error, no offline or shutdown notice); NO if a reading made after 23:59 CET on 27 December still returns an HTTP 5xx error or an offline or shutdown notice. If the page cannot be read for reasons on the reader's side (refused, unreachable) and nothing is reported, the claim stays pending and is void at 05:00 CET on 30 December 2026. Complaints of single users do not count.
+**Deadline (event window):** 2026-12-25T06:00+01:00 to 2026-12-27T23:59+01:00 (Europe/Prague). Resolves by 2026-12-29T05:00+01:00.
+**Written:** 2026-12-24 19:05 CET (18:05Z). Read times are UTC. Case key: cz-portal-obcana-cyberattack. Slip class: company-event.
+
+**This claim is frozen on Friday morning 25 December, two days before the event: the slip and late-news risk is larger than usual.**
+
+**Status at time of writing:** the shutdown is in force. Every address tried on www.edenred.cz and edenred.cz returns HTTP 502 (17:57Z–17:59Z on 24 December); no shutdown notice is shown, only the error. The company's statement is known only through one outlet (CNN Prima News). The Slovak sister site shows an offline page that promises the return for Monday 28 December, a day later than the Czech statement.
+
+## Schedule
+- Company statement sent to CNN Prima News: shutdown from 24 December 16:00 to 27 December 22:00, and again from 31 December 20:00 to 4 January 0:00 — https://cnn.iprima.cz/pozor-na-zamestnanecke-benefity-velka-spolecnost-se-stravenkami-ohlasila-odstavku-systemu-530592 (published 2026-12-24 13:21, read 2026-12-24T17:57Z) "Odstávky jsou plánovány v termínech od 24. prosince v 16:00 do 27. prosince ve 22:00 a potom od 31. prosince ve 20:00 do 4. ledna v 0:00."
+- The primary source could not be read: https://www.edenred.cz/ and five other paths on it return HTTP 502 (read 2026-12-24T17:57Z–17:59Z); the sweep had the same at 17:49Z. No Czech statement was found on the company's support site https://podpora.edenred.cz/ (reachable, read 2026-12-24T17:59Z; no notice of the shutdown on its front page or index). The company's Facebook and LinkedIn pages were not read (login walls).
+- No other Czech outlet was found carrying the statement (two searches, 24 December about 17:58Z; results listed under Sources).
+
+## Facts
+### The Czech shutdown
+- Reason given: a precaution against a worldwide rise in large cyberattacks — CNN Prima News (above) "Vzhledem k celosvětovému nárůstu rozsáhlých kybernetických útoků, které cílí na společnosti všech typů, se společnost Edenred z preventivních důvodů rozhodla dočasně pozastavit provoz svých aplikací a webových portálů".
+- What is off: login to accounts on edenred.cz, the Edenred Benefity cafeteria, the mobile app — CNN Prima News (above) "Po dobu odstávek se nebudete moci přihlásit ke svým účtům na edenred.cz ani do cafeterie Edenred Benefity. Nedostupná bude také mobilní aplikace Edenred".
+- Card payments keep working — CNN Prima News (above) "Platby kartou však budou fungovat bez omezení."
+- Customer support stays available for urgent cases — CNN Prima News (above) "V naléhavých případech během odstávek kontaktujte naši zákaznickou podporu".
+- State of the Czech site during the shutdown: https://www.edenred.cz/ , https://edenred.cz/ , https://www.edenred.cz/prihlaseni , https://www.edenred.cz/login/ , https://www.edenred.cz/cs/ , https://www.edenred.cz/robots.txt all "HTTP 502" (read 2026-12-24T17:57Z–17:59Z). The server answers with the error; it is not a failure of name resolution (an address that does not exist gives a different error in our reader). Whether the site was readable from our reader before 16:00 on 24 December is not known: no earlier reading of it exists in the repository.
+- Exact URL of the client login page: not established. The login is on www.edenred.cz (support article "Multi-factor authentication on the Edenred.cz account", https://podpora.edenred.cz/docs/en/vicefaktorove-overeni-extranet-en , read 2026-12-24T17:59Z); the guesses /prihlaseni and /login/ return 502 like the rest of the site, so they cannot be told from valid paths tonight.
+### The same measure in Edenred's other countries
+- Slovakia: https://www.edenred.sk/ redirects to an offline page that promises the return for Monday 28 December — https://eczsharedstoragedev.blob.core.windows.net/cafeteria-offline-page/SK_cafeteria_offlinesanta_page_.htm (read 2026-12-24T17:57Z and 17:59Z) "Aplikácia momentálne nie je k dispozícii … Budeme Vám opäť k dispozícii v pondelok 28.12.2026." The page is titled in Czech ("Aplikace je offline") and sits in a storage account named "ecz…", which suggests a shared Czech-Slovak operation (our inference from the address, not a statement).
+- Romania: website off 24 December 20:00 – 28 December 08:00 and 31 December 20:00 – 4 January 08:00 — https://www.edenred.ro/ (read 2026-12-24T17:57Z) "24 decembrie, ora 20:00 – 28 decembrie, ora 08:00 … 31 decembrie, ora 20:00 – 04 ianuarie, ora 08:00".
+- Finland: notice of 22 December on temporary restrictions for preventive maintenance — https://edenred.fi/fi/ (read 2026-12-24T17:58Z) "Tiedote 22.12.2026: Osassa palveluistamme on väliaikaisia käyttörajoituksia ennaltaehkäisevien huoltotöiden vuoksi."
+- Spain: e-mail to clients, parts of apps and platforms off at nights and weekends — Xataka https://www.xataka.com/empresas-y-economia/edenred-decide-apagar-parte-sus-apps-noche-fin-semana-ola-ciberataques-ue-acaba-recomendar-algo-muy-parecido (published 2026-12-22T10:10Z, read 2026-12-24T17:58Z) "desconectará de forma temporal \"parte de sus aplicaciones y plataformas durante los periodos de menor actividad\""; merca2 https://www.merca2.es/2026/12/22/edenred-apaga-apps-noche-ciberataques-2586318/ (published 2026-12-22 12:30, read 2026-12-24T17:58Z).
+- Portugal: notice of an overnight suspension of apps, citing cyberattacks worldwide — Runtime Wire https://runtimewire.com/article/edenred-plans-to-suspend-apps-overnight-in-portugal-over-cyberattacks-worldwide (published 2026-12-22T02:21Z, read 2026-12-24T17:58Z) "The Portuguese-language notice cites cyberattacks worldwide as the reason for the temporary suspension."
+- Sites reading normally tonight (no notice seen): edenred.pl, edenred.fr, edenred.de, edenred.at, edenred.be, edenred.bg, edenred.gr, edenred.es, edenred.com (read 2026-12-24T17:57Z–17:58Z). The group site carries no press release on the measure — https://www.edenred.com/en (read 2026-12-24T17:58Z; latest items 7 and 16 December, unrelated).
+### Incidents inside the Edenred group this month
+- United States, Japan, Poland, 13–17 December — Xataka (above) "Edenred Pay comunicó el 17 de diciembre en su página oficial de estado una \"actividad no autorizada\" que obligó a desconectar por precaución sus sistemas de pagos … Edenred Japón confirmó … una intrusión detectada el domingo 13 … el propio día 17 la filial en Polonia suspendió sus servicios tras otro acceso no autorizado". Xataka adds that the group has not linked the incidents or the Spanish measure to them.
+- Edenred Pay's status page still lists an unresolved critical incident — https://status.edenredpay.com/ (read 2026-12-24T17:59Z) "Dec 23, 2026 Unresolved incident: Production Pay Platform Critical Incident."
+- Poland: charge on a new, unused Edenred card; the company blocks services — money.pl https://www.money.pl/biznes/edenred-blokuje-karty-po-cyberataku-kolejnym-ktory-odnotowano-w-polsce-7362903918930272a.html (published 2026-12-18T09:00Z, read 2026-12-24T17:59Z) "Cyberatak na Edenred – spółka blokuje usługi".
+- Earlier precedent, November 2019: malware in the group's internal systems limited the Czech app and web for several days; the group announced the return to normal on Sunday, some Czech users still had trouble on Monday; cards kept working — Lupa.cz https://www.lupa.cz/aktuality/elektronicke-stravenky-ticket-restaurant-mely-vypadek-edenred-byl-napaden-malwarem/ (published 2019-11-25 14:42, read 2026-12-24T17:58Z) "V neděli firma oznámila návrat k normálnímu provozu, nicméně podle zkušeností některých českých zákazníků problémy ještě někde přetrvávají."
+### Official advice behind the measure
+- CERT-EU guidance of 16 December, as quoted by Xataka (above; the CERT-EU page itself was not found in its publications list, read 2026-12-24T17:59Z) "Apaga lo que no necesites. Un sistema apagado o desconectado no puede ser atacado."
+- NÚKIB, 21 December: more AI-driven attacks expected in the next three to six months; advice to limit exposure of systems — https://nukib.gov.cz/cs/infoservis/aktuality/2501-nukib-upozornuje-na-dalsi-vyvoj-hrozeb-spojenych-s-vyuzivanim-umele-inteligence-pri-kybernetickych-utocich (published 2026-12-21 11:01, read 2026-12-24T17:58Z) "V následujících třech až šesti měsících lze očekávat další nárůst souvisejících kybernetických hrozeb"; "omezovat vystavení systémů útokům". NÚKIB's news list also has a warning on the "NemesIIS" flaw in ASP.NET and the director's statement of 14 December on the Interior Ministry incident — https://nukib.gov.cz/cs/infoservis/aktuality/ (read 2026-12-24T17:58Z).
+- Slovakia's NBÚ, 18 December: disconnect systems that need not be online over Christmas — TASR via noviny.sk https://www.noviny.sk/krimi/1302932-nbu-varovanie-kyberneticke-utoky-vianoce-umela-inteligencia-bezpecnost (published 2026-12-18 14:03, read 2026-12-24T17:58Z) "Ak nie je nevyhnutné, aby bol konkrétny systém dostupný z internetu, NBÚ odporúča jeho dočasné odpojenie."
+### The December wave in Czechia
+- Interior Ministry: precautionary shutdown of registers and public digital services (Portál občana, eDoklady, Identita občana, Czech Point) the week before last; these are restored — ČTK https://www.ceskenoviny.cz/zpravy/2917114 (published 2026-12-18 09:46, read 2026-12-24T17:58Z) "Resort kvůli tomu minulý čtvrtek preventivně odstavil systémy správních evidencí a digitální služby pro veřejnost … Tyto systémy již v tomto týdnu obnovil."
+- SÚKL switched off eRecept on the night to Friday 11 December after unusual behaviour; Prague's TSK switched off the paid-parking zone system — ČTK (above); Forbes https://forbes.cz/podezreni-na-kyberutok-statni-ustav-pro-kontrolu-leciv-odstavil-erecept/ (published 2026-12-12, read 2026-12-24T17:59Z) "Systém eRecept prošel v noci na pátek mimořádnou bezpečnostní odstávkou."
+- Orlen Unipetrol: wholesale terminals hit on 17 December, restored the next morning — ČTK (above) "dnes ráno obnovil provoz velkoobchodních výdejních terminálů".
+- Several towns switched off web servers attacked through the NemesIIS flaw — ČTK https://www.ceskenoviny.cz/zpravy/2918606 (published 2026-12-21 18:54, read 2026-12-24T17:58Z) "Několik měst v Česku muselo v uplynulých dnech kvůli kybernetickým útokům … dočasně odstavit své webové servery."
+- Interior Ministry's internal systems were expected to take weeks — Expats.cz citing Czech Radio https://www.expats.cz/czech-news/article/czechia-reveals-scale-of-government-cyberattack-as-recovery-could-take-weeks (published 2026-12-15 09:30, read 2026-12-24T17:58Z).
+### Size of Edenred in Czechia; competitors
+- No current number of Czech users was found (edenred.cz press releases return 502). Older figures only: over a quarter of a million holders of its meal cards in 2020 — E15, company text https://www.e15.cz/domaci/efektivni-pomoc-edenredu-pomuze-zvysit-navstevnost-restauraci-1376153 (published 2020-11-20, read 2026-12-24T17:59Z) "přes čtvrt milionu majitelů stravenkových karet"; about 190,000 electronic cards issued by 2019 — Lupa.cz (above).
+- Pluxee: no notice of a shutdown on https://www.pluxee.cz/ (read 2026-12-24T17:59Z). Up Česká republika: https://www.upcz.cz/ refused the reader (HTTP 466). No report of a similar step by either was found in the search results.
+
+## Base rate
+- **hint (n = 5)**: claims of our own editions in this running story that a system switched off after the Interior Ministry attack would be back by a given night: 4 of 5 came true (Case record below). They concerned recovery from an actual attack with no announced hour, not a planned shutdown with an announced end.
+- **Wider class (n = 52)**: company events in our editions (results, general meetings, announced corporate steps) held on the announced date: 52 of 52, none slipped (`node scripts/refdata/slip.mjs company-event`, below). How this case differs: those were calendar events; this is the timed end of an IT shutdown ordered for security reasons, whose length the company can change at will and which two sister companies set a day longer.
+- A class of ten or more announced precautionary IT shutdowns (or announced bank maintenance windows) with a recorded on-time or late end **could not be found**; nothing of the kind is in pipeline/reference-data/.
+
+## Our record for this kind of question
+### Our record for this kind of question (dossier)
+Class company-event: 44 resolved claims in our editions before 2026-12-27; 84% came true.
+
+## Case record
+## Case record: cz-portal-obcana-cyberattack
+Earlier claims of this running story in our editions, oldest first (6; 0 still pending). Outcomes are from data/resolutions.
+- edition 2026-12-02 (events of 2026-12-01), cz-portal-1: Portál občana back online by Tuesday night — happened
+- edition 2026-12-03 (events of 2026-12-02), cz-edoklady-1: eDoklady back by Wednesday night — happened
+- edition 2026-12-13 (events of 2026-12-12), cz-mvcr-outage-13: Portál občana is back in operation by Saturday night — happened
+- edition 2026-12-14 (events of 2026-12-13), cz-mvcr-outage-14: Portál občana back by Sunday night — happened
+- edition 2026-12-15 (events of 2026-12-14), cz-mvcr-web-15: Interior Ministry website back by Monday night — did not happen
+- edition 2026-12-22 (events of 2026-12-21), cz-cabinet-cyber-soldiers-22: Cabinet approves soldiers for the cyberattack recovery — happened
+
+Under the block: none of these asked the same question. They concern the Interior Ministry's systems after an attack; this claim concerns a private company's planned shutdown. The case key is reused because the desk treats the December cyberattacks as one running story; the Orlen claims sit under a separate key (cz-orlen-cyberattack-2026: one earlier claim, sk-orlen-reopen-21, happened).
+
+## Schedule slip
+- Class company-event (the nearest in pipeline/reference-data/schedule-slip.json: "Company results, general meeting or announced corporate event on its announced date"). `node scripts/refdata/slip.mjs company-event` (run 2026-12-24T18:00Z): prior 0.02, own record 0/52, current rate 0.003 [estimate].
+- Signs that this event may move: (1) the Slovak sister site, apparently run on shared infrastructure, promises the return for Monday 28 December, and Romania for 28 December 08:00, while the Czech statement says Sunday 22:00; (2) the end is on a Sunday night between two public holidays and a working Monday, when few staff are on duty; (3) three units of the group reported intrusions on 13–17 December and Edenred Pay's incident is still open, so a longer shutdown would be consistent with the group's caution; (4) a second shutdown starts on 31 December in any case; (5) the Czech hours are known from a single outlet and could not be checked against the company's own text.
+- A slip here would be silent: a restart at 22:00 on a Sunday is unlikely to be reported by anyone, and a delay to Monday morning could not be told from an on-time restart by a reading made on Monday.
+
+## Risks
+- The services return only on Monday morning (as in Slovakia and Romania), or the shutdown is extended after a new incident.
+- Partial return: the public website is back while the cafeteria or the app stays off; the fallback reading of the front page would not see it.
+- The 502 error may not be the shutdown at all (we have no reading from before 16:00), or the site may refuse our reader after the restart; then the fallback cannot decide.
+- No report either way appears, and the resolver's first reading is made hours after 23:59, so step (c) cannot prove the hour of the restart.
+- The statement's hours were misquoted by the only outlet that carried them.
+
+## Sources
+- https://cnn.iprima.cz/pozor-na-zamestnanecke-benefity-velka-spolecnost-se-stravenkami-ohlasila-odstavku-systemu-530592
+- https://www.edenred.cz/ , https://edenred.cz/ , https://www.edenred.cz/prihlaseni , https://www.edenred.cz/prihlaseni/ , https://www.edenred.cz/login/ , https://www.edenred.cz/cs/ , https://www.edenred.cz/odstavka , https://www.edenred.cz/robots.txt , https://www.edenred.cz/documents/882/TZ-prumerny-obed-v-cislech-bilance_2025.pdf (all HTTP 502)
+- https://podpora.edenred.cz/ (via https://podpora-edenred.document360.io/), https://podpora.edenred.cz/llms.txt , https://podpora.edenred.cz/docs/en/vicefaktorove-overeni-extranet-en
+- https://www.edenred.sk/ and https://www.edenred.sk/en/blog/docasna-nedostupnost-aplikacie-a-konta-mojedenred/ (both redirect to https://eczsharedstoragedev.blob.core.windows.net/cafeteria-offline-page/SK_cafeteria_offlinesanta_page_.htm)
+- https://www.edenred.ro/ , https://edenred.fi/fi/ , https://edenred.fi/fi/medialle , https://edenred.pl/ , https://www.edenred.fr/ , https://www.edenred.de/ , https://www.edenred.at/ , https://www.edenred.be/fr , https://www.edenred.bg/ , https://www.edenred.gr/ , https://www.edenred.es/ , https://www.edenred.hu/ , https://www.edenred.com/en , https://status.edenredpay.com/
+- https://www.xataka.com/empresas-y-economia/edenred-decide-apagar-parte-sus-apps-noche-fin-semana-ola-ciberataques-ue-acaba-recomendar-algo-muy-parecido
+- https://www.merca2.es/2026/12/22/edenred-apaga-apps-noche-ciberataques-2586318/
+- https://runtimewire.com/article/edenred-plans-to-suspend-apps-overnight-in-portugal-over-cyberattacks-worldwide
+- https://www.redeszone.net/noticias/seguridad/edenred-desconecta-apps-noches-fines-semana/ (only the cookie wall was readable)
+- https://www.money.pl/biznes/edenred-blokuje-karty-po-cyberataku-kolejnym-ktory-odnotowano-w-polsce-7362903918930272a.html
+- https://www.lupa.cz/aktuality/elektronicke-stravenky-ticket-restaurant-mely-vypadek-edenred-byl-napaden-malwarem/
+- https://www.boursorama.com/bourse/actualites/edenred-en-forte-baisse-apres-une-attaque-informatique-355d1d157d97f8e9f7865d3bf81d093f and https://www.tradingsat.com/edenred-FR0010908533/actualites/edenred-victime-d-une-cyberattaque-la-maison-mere-de-ticket-restaurant-recule-en-bourse-889173.html (both 2019, the earlier attack)
+- https://nukib.gov.cz/cs/infoservis/aktuality/ , https://nukib.gov.cz/cs/ , https://nukib.gov.cz/cs/infoservis/aktuality/2501-nukib-upozornuje-na-dalsi-vyvoj-hrozeb-spojenych-s-vyuzivanim-umele-inteligence-pri-kybernetickych-utocich , https://nukib.gov.cz/cs/infoservis/aktuality/2497-stanovisko-reditele-nukib-k-aktualni-verejne-debate-o-kyberneticke-bezpecnosti
+- https://cert.europa.eu/publications/security-guidance/
+- https://www.noviny.sk/krimi/1302932-nbu-varovanie-kyberneticke-utoky-vianoce-umela-inteligencia-bezpecnost
+- https://www.ceskenoviny.cz/zpravy/2917114 , https://www.ceskenoviny.cz/zpravy/2918606 , https://www.ceskenoviny.cz/zpravy/2919206
+- https://forbes.cz/podezreni-na-kyberutok-statni-ustav-pro-kontrolu-leciv-odstavil-erecept/
+- https://www.expats.cz/czech-news/article/czechia-reveals-scale-of-government-cyberattack-as-recovery-could-take-weeks
+- https://www.e15.cz/domaci/efektivni-pomoc-edenredu-pomuze-zvysit-navstevnost-restauraci-1376153 , https://www.e15.cz/domaci/edenred-male-firmy-objevuji-dulezitost-stravenek-a-dalsich-benefitu-1343518 , https://www.newstream.cz/stitek/edenred
+- https://www.pluxee.cz/ ; https://paperjam.lu/article/pluxee-incident-termine-mais-soldes-pas-encore-retablis (2025, unrelated outage)
+- Unreachable or refused: www.edenred.cz and edenred.cz (HTTP 502), www.upcz.cz (HTTP 466), edenred.it and edenred.pt (HTTP 403), web.archive.org and archive.org (connection reset / 503), status.edenred.com, muj.edenred.cz, benefity.edenred.cz, extranet.edenred.cz (no such host from here).
+- Web searches (7): Czech wording of the shutdown; English wording; a second Czech wording; Edenred Poland; Pluxee/Up shutdown; Edenred's Czech user numbers; "do 27. prosince" wording. Only search-result titles, no snippets, were used for the statement that no other Czech outlet carried the story.

@@ -1,0 +1,190 @@
+{
+  "claim": "cz-babis-address-media-27",
+  "model": "claude-opus-5-6",
+  "started_at": "2026-12-24T20:39:04+01:00",
+  "finished_at": "2026-12-24T20:40:00+01:00",
+  "steps": [
+    {
+      "n": 1,
+      "action": "prior",
+      "target": "node scripts/refdata/slip.mjs other-scheduled; reference class: one named policy topic in a prime minister's roughly ten-minute holiday address",
+      "found": "Stated before any search: the address is scheduled and rarely slips; a single named flagship policy appears in perhaps a third to a half of such addresses.",
+      "belief": {
+        "p": 0.38,
+        "confidence": "low",
+        "for": [
+          "Background, unsourced: abolishing the licence fees is a pledge of the Babiš government"
+        ],
+        "against": [
+          "Background, unsourced: holiday addresses centre on household costs, pensions, health and foreign policy; one named topic is often left out"
+        ],
+        "open": [
+          "Is the fee change adopted or due on 1 January 2027?",
+          "Did the previous address (December 2025) mention the fees?",
+          "Has the text or a preview of the 2026 address been published?"
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "action": "search",
+      "target": "Babiš vánoční projev 26. prosince 2026 premiér koncesionářské poplatky Česká televize",
+      "found": "Titles only: the government approved abolishing the fees, the bill reached second reading, protests followed, and Babiš prepared a revised funding proposal; no text of the 2026 address found.",
+      "belief": {
+        "p": 0.45,
+        "confidence": "low",
+        "for": [
+          "Search-result title, undated: government approved abolishing the licence fees — https://www.novinky.cz/clanek/domaci-vlada-schvalila-zruseni-koncesionarskych-poplatku-40583287",
+          "Search-result title, undated: Babiš says the fees go by July 2027 at the latest — https://www.echo24.cz/a/Hy4rZ/zpravy-domov-babis-ct-poplatky-protesty-vlada-rozhovor",
+          "Search-result title, undated: Babiš plans a fixed yearly sum for ČT and ČRo — https://www.blesk.cz/clanek/855433"
+        ],
+        "against": [
+          "Prior: one named topic is left out of most holiday addresses (background, unsourced)"
+        ],
+        "open": [
+          "What did his previous holiday address cover, and did it name the fees? (https://ct24.ceskatelevize.cz/clanek/domaci/babis-doufa-ze-letosni-rok-bude-rokem-miru-368797)",
+          "State of the bill in late December 2026",
+          "Any preview of the 2026 address"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "action": "read",
+      "target": "https://ct24.ceskatelevize.cz/clanek/domaci/babis-doufa-ze-letosni-rok-bude-rokem-miru-368797",
+      "found": "His New Year address of 1 January 2026 ran just over seven minutes and listed approved measures and plans (ETS2, migration pact, building act, budget, wages, pensions, health, schools, flag day, peace); the report mentions no licence fees.",
+      "belief": {
+        "p": 0.4,
+        "confidence": "low",
+        "for": [
+          "His 1 January 2026 address enumerated the cabinet's measures, a format in which a fee abolition would fit — https://ct24.ceskatelevize.cz/clanek/domaci/babis-doufa-ze-letosni-rok-bude-rokem-miru-368797",
+          "Search-result title, undated: government approved abolishing the licence fees — https://www.novinky.cz/clanek/domaci-vlada-schvalila-zruseni-koncesionarskych-poplatku-40583287",
+          "Search-result title, undated: fees to go by July 2027 at the latest — https://www.echo24.cz/a/Hy4rZ/zpravy-domov-babis-ct-poplatky-protesty-vlada-rozhovor"
+        ],
+        "against": [
+          "ČT24's report of the 1 January 2026 address (just over seven minutes) mentions no fees, though the pledge already existed — https://ct24.ceskatelevize.cz/clanek/domaci/babis-doufa-ze-letosni-rok-bude-rokem-miru-368797"
+        ],
+        "open": [
+          "State of the bill in late December 2026: adopted, or stuck?",
+          "Any preview of the 2026 address",
+          "Do Babiš's earlier televised addresses (2018-2020) list policies in detail?"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "action": "search",
+      "target": "zrušení koncesionářských poplatků Sněmovna Senát prosinec 2026 Babiš zákon o médiích veřejné služby třetí čtení",
+      "found": "Titles only: the government bill passed its first reading in the Chamber and awaits or is in the second; no title reports final adoption.",
+      "belief": {
+        "p": 0.4,
+        "confidence": "low",
+        "for": [
+          "His 1 January 2026 address enumerated the cabinet's measures — https://ct24.ceskatelevize.cz/clanek/domaci/babis-doufa-ze-letosni-rok-bude-rokem-miru-368797",
+          "Search-result title, undated: government approved abolishing the fees, 7.8 billion from the state budget instead — https://www.echo24.cz/a/HvqDN/zpravy-domaci-babis-vlada-zmena-financovani-verejnopravni-media-ceska-televize-cesky-rozhlas",
+          "Search-result title, undated: Babiš plans a fixed yearly sum — https://www.blesk.cz/clanek/855433"
+        ],
+        "against": [
+          "ČT24's report of the 1 January 2026 address (just over seven minutes) mentions no fees — https://ct24.ceskatelevize.cz/clanek/domaci/babis-doufa-ze-letosni-rok-bude-rokem-miru-368797",
+          "Search-result titles, undated: bill passed only its first reading, so it is not a finished achievement — https://eurozpravy.cz/domaci/navrh-na-zruseni-koncesionarskych-poplatku-ve-snemovne-uspesne-prosel-prvnim-ctenim.k0q1ji6g"
+        ],
+        "open": [
+          "Date and content of the latest proposal (blesk 855433)",
+          "Any preview of the 2026 address"
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "action": "read",
+      "target": "https://www.blesk.cz/clanek/855433",
+      "found": "On 21 December 2026 the coalition agreed to fund ČT and ČRo from corporate income tax as a fixed sum; talks with opposition club leaders are set for 4 January, second reading follows, effect by 1 July 2027; protests had pushed Babiš to rework the bill.",
+      "belief": {
+        "p": 0.45,
+        "confidence": "low",
+        "for": [
+          "21 Dec 2026: Babiš himself announced the new funding model five days before the address, so the topic is current — https://www.blesk.cz/clanek/855433",
+          "His 1 January 2026 address enumerated the cabinet's measures and plans — https://ct24.ceskatelevize.cz/clanek/domaci/babis-doufa-ze-letosni-rok-bude-rokem-miru-368797"
+        ],
+        "against": [
+          "21 Dec 2026: the bill is unfinished, contested and drew protests; talks with the opposition on 4 January — awkward for a conciliatory holiday address — https://www.blesk.cz/clanek/855433",
+          "ČT24's report of the 1 January 2026 address (just over seven minutes) mentions no fees — https://ct24.ceskatelevize.cz/clanek/domaci/babis-doufa-ze-letosni-rok-bude-rokem-miru-368797"
+        ],
+        "open": [
+          "Any preview of the 2026 address: length, topics, whether pre-recorded",
+          "How detailed his televised addresses of 2018-2020 were"
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "action": "search",
+      "target": "premiér Babiš projev 26. prosince 20:00 ČT1 místo novoročního projevu vánoční projev předsedy vlády o čem bude mluvit",
+      "found": "No preview of the 2026 address; results lead to his earlier addresses, including the televised one of 1 January 2020.",
+      "belief": {
+        "p": 0.44,
+        "confidence": "low",
+        "for": [
+          "21 Dec 2026: Babiš himself announced the new funding model five days before the address — https://www.blesk.cz/clanek/855433",
+          "His 1 January 2026 address enumerated the cabinet's measures and plans — https://ct24.ceskatelevize.cz/clanek/domaci/babis-doufa-ze-letosni-rok-bude-rokem-miru-368797"
+        ],
+        "against": [
+          "21 Dec 2026: the bill is unfinished, contested, talks with the opposition on 4 January — https://www.blesk.cz/clanek/855433",
+          "ČT24's report of the 1 January 2026 address mentions no fees — https://ct24.ceskatelevize.cz/clanek/domaci/babis-doufa-ze-letosni-rok-bude-rokem-miru-368797",
+          "No preview naming the fees as a topic turned up in a search on 24 December 2026"
+        ],
+        "open": [
+          "How detailed his televised address of 1 January 2020 was, the nearest precedent for a year-end balance sheet (https://ct24.ceskatelevize.cz/domaci/3017813-sledujte-novorocni-projev-predsedy-vlady-andreje-babise)"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "action": "read",
+      "target": "https://ct24.ceskatelevize.cz/domaci/3017813-sledujte-novorocni-projev-predsedy-vlady-andreje-babise",
+      "found": "The televised address of 1 January 2020 was a broad policy tour (investment plan, hospitals, army, water, nuclear, building act, budget) in an optimistic tone; the report mentions no public-media funding.",
+      "belief": {
+        "p": 0.42,
+        "confidence": "low",
+        "for": [
+          "21 Dec 2026: Babiš himself announced the new funding model for ČT and ČRo five days before the address — https://www.blesk.cz/clanek/855433",
+          "1 Jan 2020: his televised address ran through many policies, including a pending bill (the building act) — https://ct24.ceskatelevize.cz/domaci/3017813-sledujte-novorocni-projev-predsedy-vlady-andreje-babise",
+          "1 Jan 2026: his address again listed measures and plans — https://ct24.ceskatelevize.cz/clanek/domaci/babis-doufa-ze-letosni-rok-bude-rokem-miru-368797"
+        ],
+        "against": [
+          "21 Dec 2026: the bill is unfinished and contested, talks with the opposition on 4 January — https://www.blesk.cz/clanek/855433",
+          "Reports of both addresses read (2020, 2026) show optimistic, unifying themes and no mention of the fees or of media funding — same ČT24 pages",
+          "No preview naming the fees as a topic turned up in a search on 24 December 2026"
+        ],
+        "open": [
+          "The text itself, not found before broadcast"
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "action": "submit",
+      "target": null,
+      "found": "Submitted at the step limit.",
+      "belief": {
+        "p": 0.42,
+        "confidence": "low",
+        "for": [
+          "21 Dec 2026: Babiš himself announced the new funding model for ČT and ČRo five days before the address — https://www.blesk.cz/clanek/855433",
+          "1 Jan 2020: his televised address ran through many policies, including a pending bill (the building act) — https://ct24.ceskatelevize.cz/domaci/3017813-sledujte-novorocni-projev-predsedy-vlady-andreje-babise",
+          "1 Jan 2026: his address again listed measures and plans — https://ct24.ceskatelevize.cz/clanek/domaci/babis-doufa-ze-letosni-rok-bude-rokem-miru-368797"
+        ],
+        "against": [
+          "21 Dec 2026: the bill is unfinished and contested, talks with the opposition on 4 January — https://www.blesk.cz/clanek/855433",
+          "Reports of both addresses read (2020, 2026) show optimistic, unifying themes and no mention of the fees or of media funding — same ČT24 pages",
+          "No preview naming the fees as a topic turned up in a search on 24 December 2026"
+        ],
+        "open": [
+          "The text itself, not found before broadcast"
+        ]
+      }
+    }
+  ],
+  "p_blind": 0.42,
+  "p": 0.42
+}
