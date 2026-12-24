@@ -1,0 +1,32 @@
+{
+ "claim": "In his Christmas address on 26 December 2026 Andrej Babiš speaks about the television and radio fees or the financing of Česká televize or Český rozhlas.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-24T19:55:33Z",
+   "ambiguous": true,
+   "scenario": "If the address starts at 20:15 Prague time and mentions licence fees, one reader could resolve YES because it starts within the explicit 20:00–20:30 window. Another could read 'broadcast by Česká televize from 20:00' as requiring a 20:00 start and exclude the address.",
+   "yes_requires": "Česká televize broadcasts Andrej Babiš’s Christmas address on 26 December 2026 in the specified Prague-time window, and the address itself refers to television or radio licence fees, the finances of Česká televize, Český rozhlas or public-service media, or a proposed change to their funding. A mention of the media without a reference to fees or money, or a remark made outside the address, does not",
+   "decided_by": "The broadcast recording or the address text published by the Government Office, ČTK or ČT24. If no full text is published, a ČTK or ČT24 report quoting or paraphrasing a qualifying passage can establi"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-24T19:56:04Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Česká televize must broadcast Prime Minister Andrej Babiš's Christmas address starting between 20:00 and 20:30 Prague time on 26 December 2026, and the address itself must include a reference to television or radio licence fees, the financing, budget, or money of Česká televize, Český rozhlas, or public service media, or planned changes to that financing.",
+   "decided_by": "The Česká televize broadcast recording and the text or reporting of the address published by the Government Office (vlada.gov.cz), ČTK (ceskenoviny.cz), or ČT24."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-24T19:57:23Z",
+   "ambiguous": true,
+   "scenario": "The full Government Office transcript and the recording contain no fee or financing passage, while a ČTK or ČT24 report paraphrases the address as discussing public-media financing or quotes a sentence absent from the transcript. One reader treats that report as a listed source and resolves YES; the other treats a paraphrase as enough for YES only when no full text is published, and resolves NO because the full text and recording show no such passage.",
+   "yes_requires": "Česká televize must broadcast a Christmas address by Prime Minister Andrej Babiš starting between 20:00 and 20:30 Europe/Prague on 26 December 2026, and that address—in the Government Office text, a ČTK or ČT24 publication, or the broadcast itself—must include at least one reference to TV or radio licence fees (including their abolition), to the financing, budget or money of Česká televize, Český ",
+   "decided_by": "The text published by the Government Office (vlada.gov.cz), ČTK (ceskenoviny.cz) or ČT24, or the Česká televize broadcast itself, under the criterion's rules on quotes, paraphrases and recordings."
+  }
+ ]
+}

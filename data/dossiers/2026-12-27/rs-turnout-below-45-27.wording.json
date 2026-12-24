@@ -1,0 +1,23 @@
+{
+ "claim": "Turnout in Serbia's presidential election of 27 December 2026 is below 45%, according to the Republic Electoral Commission's preliminary results.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-24T19:55:29Z",
+   "ambiguous": true,
+   "scenario": "If voting takes place as scheduled but some polling stations let voters already in line cast ballots after 20:00, and the deciding turnout is below 45.00%, one reader could resolve YES because the election took place during the window. Another could resolve NO because voting did not finish within it. The wording does not say whether the window requires voting to be completed by 20:00.",
+   "yes_requires": "The presidential election must be held on 27 December 2026 within the stated 07:00–20:00 Belgrade-time window, and turnout in the deciding RIK release must be below 45.00%. Use RIK’s printed turnout figure or, if RIK gives only the counts, divide the number who voted by the number of registered voters at the processed polling stations and round to two decimals.",
+   "decided_by": "The Republic Electoral Commission (RIK). Use its latest preliminary release by 23:59 Belgrade time on 28 December if it covers at least 90% of polling stations. Otherwise, use the first subsequent RIK"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-24T19:55:33Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Serbia's presidential election must take place on 27 December 2026, and the turnout reported in the deciding Republic Electoral Commission (RIK) preliminary results release (the latest release by 23:59 CET on 28 December covering at least 90% of polling stations, or the specified fallback release by 05:00 CET on 30 December) must be strictly below 45.00%.",
+   "decided_by": "Preliminary election results published or announced by Serbia's Republic Electoral Commission (RIK), verified first via RIK's website or session/press conference reports and then by the specified hier"
+  }
+ ]
+}

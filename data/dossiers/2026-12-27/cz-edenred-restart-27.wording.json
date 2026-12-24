@@ -1,0 +1,32 @@
+{
+ "claim": "Edenred restores its mobile application and client portals in the Czech Republic by 23:59 on Sunday 27 December 2026, as it announced.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-24T19:56:07Z",
+   "ambiguous": true,
+   "scenario": "With no qualifying reports by the cutoff, suppose the first homepage reading at 22:30 CET on 27 December is normal, but a second reading at 00:05 CET on 28 December returns an HTTP 503. One reader could resolve YES because the first reading after 22:00 was normal; another could resolve NO because a reading after the deadline returned a 5xx error. The fallback does not say which result takes priority when both tests are met.",
+   "yes_requires": "Under the primary rule, Edenred or a Czech news outlet must report that all three suspended services—edenred.cz account login, the Edenred Benefity cafeteria, and the Edenred mobile app—were restored within the event window, from 06:00 CET on 25 December through 23:59 CET on 27 December 2026. The restoration time, not the publication time, controls. If neither a qualifying YES nor NO report exists",
+   "decided_by": "First, reports from Edenred through its specified websites, social channels, or statements quoted by Czech news outlets, and reports from Czech news outlets themselves. A qualifying restoration report"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-24T19:56:23Z",
+   "ambiguous": true,
+   "scenario": "Maintenance routinely ends without a timestamped announcement, triggering fallback rule (c), where outcome depends on when a reader checks https://www.edenred.cz/: if a check at 22:30 CET on 27 December shows a shutdown notice and a check at 00:05 CET shows the normal site (restored at 23:30), neither the YES rule ('first reading after 22:00 returns normal') nor the NO rule ('reading after 23:59 still returns offline notice') is satisfied, while another reader whose first check after 22:00 is made on 28 December would resolve YES even if restoration occurred after 23:59.",
+   "yes_requires": "All three suspended Edenred Czech Republic services (account login on edenred.cz, Edenred Benefity cafeteria, and the mobile app) must be reported by Edenred or a Czech news outlet as back in operation by 23:59 CET on 27 December 2026, or, lacking any report by 05:00 CET on 29 December, the resolver's first check of https://www.edenred.cz/ after 22:00 CET on 27 December must show the normal site w",
+   "decided_by": "Official statements from Edenred (websites, social media, or quoted in Czech media) or Czech news reports, falling back to the resolver's direct checks of https://www.edenred.cz/ if no report appears "
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-24T19:58:31Z",
+   "ambiguous": true,
+   "scenario": "Edenred states on 27 December that account login and the mobile app are back but that the Benefity cafeteria will stay off until 28 December, and nothing later confirms the state at 23:59. One reader treats that as NO because a listed service’s shutdown was extended past 23:59. Another treats it as neither a statement that all three services were back nor a report that any service was still off at 23:59, then applies the website fallback to a normal edenred.cz page and resolves YES.",
+   "yes_requires": "Either Edenred (on edenred.cz, podpora.edenred.cz, its social networks, or in a statement quoted by a Czech news outlet) or a Czech news outlet states that all three services suspended on 24 December 2026—account login on edenred.cz, the Edenred Benefity cafeteria, and the Edenred mobile app—were back in operation at some time at or before 23:59 CET on 27 December 2026 (the restoration time contro",
+   "decided_by": "Edenred’s own statements or a Czech news outlet under the ordered report rules; if neither a restoration report nor a contrary report exists by 05:00 CET on 29 December 2026, the resolver’s own readin"
+  }
+ ]
+}

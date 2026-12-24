@@ -1,0 +1,32 @@
+{
+ "claim": "Ivica Dačić finishes second in Serbia's presidential election of 27 December 2026, according to the Republic Electoral Commission's preliminary results.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-24T19:55:29Z",
+   "ambiguous": true,
+   "scenario": "If the deciding release gives only rounded percentages and shows Dačić and another candidate at 30.0% behind a candidate at 40.0%, one reader could resolve NO by treating the equal published percentages as a tie. Another could find the result unresolved because equal rounded percentages do not establish the tie in actual votes specified by the NO rule.",
+   "yes_requires": "The presidential election must be held in the stated 07:00–20:00 Belgrade-time window on 27 December 2026, and Ivica Dačić must be on the ballot and rank strictly second in the deciding preliminary results, ahead of one other candidate and behind the other.",
+   "decided_by": "Use the latest RIK preliminary release by 23:59 Belgrade time on 28 December if it covers at least 7,477 of 8,307 polling stations. If that threshold is not met by then, use the first later release th"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-24T19:55:42Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Serbia's presidential election takes place on 27 December 2026, and Ivica Dačić places strictly second in vote count (ahead of one candidate and behind the other, with no tie) in the deciding preliminary results of the Republic Electoral Commission (RIK)—specifically, the latest RIK results covering at least 90% of the 8,307 polling stations published or announced by 23:59 Belgrade time on 28 Dece",
+   "decided_by": "Preliminary results from Serbia's Republic Electoral Commission (RIK) via rik.parlament.gov.rs or an official RIK session or press conference, with conflicting reports resolved in order by RIK's own s"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-24T20:03:21Z",
+   "ambiguous": true,
+   "scenario": "The same qualifying RIK preliminary release is posted on rik.parlament.gov.rs with counts placing Dačić strictly second, while the RIK session report of that release prints different counts placing him third or tied. The source rule ranks 'RIK's own site or session report' together with no further tie-break, so one reader resolves YES from the site and the other NO from the session report.",
+   "yes_requires": "The presidential election is held on 27 December 2026, and in the criterion's deciding RIK preliminary results Ivica Dačić (candidate no. 2) has more votes than exactly one of the other two candidates and fewer than the other, so he is strictly second by the vote counts RIK prints (or by its percentages if no counts are given).",
+   "decided_by": "The Republic Electoral Commission (RIK): the designated preliminary release on rik.parlament.gov.rs or at a RIK session or press conference, with srbija.gov.rs then N1, RTS, Beta, Tanjug, B92, and Nov"
+  }
+ ]
+}
