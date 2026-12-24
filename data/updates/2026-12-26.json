@@ -1,0 +1,165 @@
+{
+ "edition": "2026-12-26",
+ "frozen_at": "2026-12-24T12:33:00+01:00",
+ "summary": "First reports from the Christmas truce lower the expected count of clashes on its last day.",
+ "summary_cs": "První zprávy z vánočního příměří snižují očekávaný počet střetů v jeho posledním dni.",
+ "revisions": [
+  {
+   "claim": "ru-ua-truce-clashes-26",
+   "quantiles": {
+    "q10": 12,
+    "q50": 72,
+    "q90": 196.5
+   },
+   "kind": "forecast",
+   "reason": "On the truce's first morning DeepState saw only isolated drone strikes and some artillery with no massed assaults, Ukraine's marines and a unit near Sloviansk reported Russian troops holding fire, and US European Command began monitoring the truce with both sides; a storm attempt in Kharkiv Oblast and Russia's claim of 346 Ukrainian breaches keep the upper side wide. New ensemble medians 72, 42, 102 (ranges 22–150, 5–160, 30–216), mean 19/72/175, widened to the minimum width; the fact bears on the outcome, not on timing.",
+   "reason_cs": "Prvního rána příměří zaznamenal projekt DeepState jen ojedinělé útoky dronů a dílčí dělostřeleckou palbu bez hromadných útoků, ukrajinská námořní pěchota i jednotka u Slovjansku hlásily, že ruské jednotky nestřílejí, a Evropské velitelství USA začalo příměří s oběma stranami monitorovat; pokus o útok v Charkovské oblasti a ruské tvrzení o 346 ukrajinských porušeních drží horní hranici široko. Nové mediány souboru 72, 42, 102 (rozpětí 22–150, 5–160, 30–216), průměr 19/72/175, rozšířeno na minimální šíři; nová skutečnost se týká výsledku, ne načasování.",
+   "sources": [
+    {
+     "title": "Euromaidan Press, 24 Dec 2026 10:53 UTC: first day of the Christmas truce",
+     "url": "https://euromaidanpress.com/2026/12/24/christmas-truce-begins-after-russia-fires-at-least-76-missiles-at-ukraine-moscow-claims-346-ukrainian-violations-while-a-frontline-ukrainian-city-reports-a-first-day-blackout-after-a-russian-strike/"
+    },
+    {
+     "title": "The Kyiv Independent, 24 Dec 2026: US launches ceasefire monitoring mechanism",
+     "url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/"
+    },
+    {
+     "title": "TASS, 24 Dec 2026: Russian MoD claims 346 breaches",
+     "url": "https://tass.com/politics/2240457"
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "claim": "ru-ua-truce-clashes-26",
+   "at": "2026-12-24T12:33:00+01:00",
+   "agents": [
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-24T12:24:08+01:00",
+     "inputs_blind": [
+      "own-research",
+      "afternoon-facts"
+     ],
+     "q10_blind": 8,
+     "q50_blind": 45,
+     "q90_blind": 135,
+     "reason_blind": "Pre-truce General Staff daily totals in late Dec 2026 run about 88-132 (89 on 20 Dec, 88 on 22 Dec by 22:00, 132 on 23 Dec). In the earlier Easter truces, which Russia declared alone, counts held at roughly 60-70% of normal (96 on 20 Apr 2025; about 91-101 on 11-12 Apr 2026). This truce was agreed through US mediation, has US EUCOM monitoring, and first-day reports (DeepState, the marines, Suspilne) say it is largely holding with no massed assaults, only local shelling and attempted assaults. So I expect a much bigger cut, with a right tail in case it erodes on its last day. Zero is a hard floor, so the range is skewed and somewhat narrower than 170.",
+     "sources_blind": [
+      "https://www.radiosvoboda.org/a/news-genshtab-zsu-vechirne-zvedennja/33925984.html",
+      "https://www.ukrinform.ua/rubric-ato/4197354-na-fronti-89-boezitknen-za-dobu-najbilse-sturmiv-okupanti-zdijsnili-na-pokrovskomu-napramku.html",
+      "https://mezha.net/eng/news/mezha-0169af80a7174da9a5f0c2af_deepstate-_local_shelling/",
+      "https://mezha.net/eng/news/russian_forces_breach/",
+      "https://newsukraine.rbc.ua/news/easter-ceasefire-collapses-as-russia-commits-1775939875.html",
+      "https://pravda.com.ua/eng/news/2025/04/21/7508449",
+      "https://euromaidanpress.com/2026/12/24/christmas-truce-begins-after-russia-fires-at-least-76-missiles-at-ukraine-moscow-claims-346-ukrainian-violations-while-a-frontline-ukrainian-city-reports-a-first-day-blackout-after-a-russian-strike/"
+     ],
+     "at": "2026-12-24T12:24:44+01:00",
+     "inputs": [
+      "own-research",
+      "afternoon-facts",
+      "dossier",
+      "signals"
+     ],
+     "q10": 22,
+     "q50": 72,
+     "q90": 150,
+     "reason": "Pre-truce baseline is about 120-134 (mean of 9-22 Dec 134; 132 on 23 Dec). The dossier's precedents show the General Staff keeps reporting substantial totals even on accepted truce days (96 and 107, about 0.68 of baseline), so my blind median of 45 was too low. I still put the median below the Easter-pattern 85-90 because first-day reports of this US-monitored, bilaterally agreed truce (DeepState, Russian MoD, the marines) describe it as broadly holding with no massed assaults, unlike Easter 2026, when Trehubov said assault intensity did not fall. The range is 128 wide, narrower than 185, because the lower side is pinned by the zero floor and the upper side by the not-observed regime of about 130-150 (May 2026 ratio about 1.07), with only a small chance of a 21-Dec-style spike. From our earlier figures in this case: our wide count ranges have contained the outcomes (186, 153), and our yes/no calls ran about 18 points too high on events happening, so I take care not to overweight a dramatic outcome such as collapse into heavy fighting.",
+     "note": "times corrected to the file write times; the agent had written estimated clock times"
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-24T12:23:27+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "afternoon-facts"
+     ],
+     "q10_blind": 6,
+     "q50_blind": 40,
+     "q90_blind": 146,
+     "reason_blind": "The dossier's reference value (109) rests on unilateral or unobserved truces; this one is bilaterally agreed, US-monitored, and first-morning reports (DeepState: no massed assaults, Russians holding fire near Sloviansk and on the Dnipro, rotation and evacuation instead of attacks) point to a real hold, which no precedent covers and which could push the General Staff count far below the 89-96 floor, to a few dozen or less. Against that: the count is of Russian assaults as Kyiv records them and Kyiv has an incentive to document violations (Kharkiv storm attempt already reported), day two of a truce erodes as mirror responses accumulate, Russia refuses an extension, and the last 59 minutes after 23:01 are ordinary war inside the counted day. I weight roughly 60% hold (5-50), 25% partial erosion (50-100), 15% collapse to an ordinary day (100-150+), giving a median near 40 with a long upper tail; the first-day total (due 08:00 Kyiv 25 Dec) is unknown and would move this a lot.",
+     "at": "2026-12-24T12:25:03+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "afternoon-facts",
+      "signals"
+     ],
+     "q10": 5,
+     "q50": 42,
+     "q90": 160,
+     "reason": "Signals add nothing usable: no market or model prices the daily count, and the ceasefire markets (3% by 31 Dec) concern a general ceasefire, though they hint that traders do not expect this truce to turn durable, which slightly supports erosion on the last day and lifts my upper tail. Our earlier figure in this case for the first truce day (centre 109, range 32-218, pending) was set before the first-morning reports of a real hold with no massed assaults, so I stay well below it, keeping roughly 60% hold (5-50), 25% partial erosion, 15% ordinary day plus the post-23:01 hour. Width is 155 rather than 185 for a specific reason: the count is floored at zero and my median is low, so a 185-wide band would need a q90 near 190, a level only about 1 in 10 ordinary non-truce days reach; the band is already 3.4 scales and strongly right-skewed."
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-24T12:24:00+01:00",
+     "inputs": [
+      "signals",
+      "reference-data",
+      "afternoon-facts"
+     ],
+     "q10": 30,
+     "q50": 102,
+     "q90": 216,
+     "reason": "Start from the dossier reference 109 (134.1 x truce ratio 0.81, scale 45); the first truce morning (no massed assaults, isolated drone strikes, holding fire near Sloviansk and along the Dnipro, US monitoring) points more to the Easter regime (~0.69, about 92, Easter 2026 day 107) than to the unobserved May regime, so the centre moves down to 102, weighting Easter about 0.6. The tails are skewed upward because Russia's 346-breach claim, the Kharkiv storm attempt, possible erosion on day two and the hour of ordinary fighting after 23:01 can push the count back to 130-220, while no accepted truce day has gone below 96; the width of 186 is kept at about 4.1 scales. Our earlier figure in this case was 32-218 centre 109.3 for the first truce day (still pending), and our drone-count ranges in this story (186, 153) both landed inside, so we keep a similarly wide band."
+    }
+   ],
+   "quantiles": {
+    "q10": 12,
+    "q50": 72,
+    "q90": 196.5
+   },
+   "quantiles_mean": {
+    "q10": 19,
+    "q50": 72,
+    "q90": 175.33
+   },
+   "combination": "mean of the three forecasters' quantiles (as in the morning), q50 kept, widened outwards to q90 − q10 = 184.5 (4.1 surprise scales of 45, dossier scale), more on the upper side because the count is floored at zero",
+   "disagreement": {
+    "cause": "genuine",
+    "note": "Same facts, different judgement: medians 42–102. The adversarial forecaster weights a real hold of a bilateral, US-monitored truce (no precedent); the anchor stays near the Easter truce-day ratio (~0.69, 96 and 107). No market involved."
+   },
+   "research": {
+    "at": "2026-12-24T12:27:00+01:00",
+    "question": "Has any Ukrainian official source counted or described front-line fighting since 23:01 on 23 December?",
+    "finding": "No: the General Staff 08:00 report (132 clashes on 23 Dec) predates the truce; its interim count for 24 Dec is due about 16:00–17:00 Kyiv, after this run. Zelensky spoke of \"every hour of quiet\"; Kramatorsk reported a strike on infrastructure. Not decisive; the spread stands.",
+    "sources": [
+     "https://armyinform.com.ua/2026/12/24/genshtab-zsu-nazvav-napryamky-z-najbilshoyu-kilkistyu-vorozhyh-shturmiv-4/",
+     "https://armyinform.com.ua/2026/12/24/volodymyr-zelenskyj-kozhnu-godynu-tyshi-u-vijni-vykorystayut-dlya-zahystu-zhyttya-lyudej/",
+     "https://suspilne.media/donbas/1469520-armia-rf-zavdala-udaru-po-kriticnij-infrastrukturi-kramatorskoi-gromadi-u-persij-den-peremira-nacalnik-mva/"
+    ]
+   },
+   "market_search": {
+    "at": "2026-12-24T12:23:00+01:00",
+    "checked": [
+     "morning search on record (data/editions/2026-12-26.json)"
+    ],
+    "note": "No market on the daily clash count; Polymarket general ceasefire by 31 Dec is a different question and was not used."
+   },
+   "decomposition": {
+    "note": "interval claim; the truce schedule is unchanged (p_held unaffected); the new fact moves only the outcome"
+   },
+   "red_team": "For the morning range: every full truce day on record came in at 0.67–0.69 of the pre-truce level (96, 107), about 90 on a base of 130; Easter 2026 also began with reports of a generally observed truce and still reached 107; a median of 72 rests on half a day of anecdotes that cut both ways (Kharkiv storm attempt, Kramatorsk strike, Russia's 346 claimed breaches) and the hour after 23:01 counts. For a larger cut: this truce is mutual, negotiated and monitored by US European Command (new since the freeze); Russia's own ministry says fighting eased along the whole front and DeepState sees no massed assaults; Kyiv wants an extension. The case for revising is stronger because the structural differences are new facts from several independent outlets; the case for the morning rests on facts the forecasters weighed. Not based on silence or a market. Re-check against the General Staff interim count for 24 Dec in the evening update. Verdict: publish."
+  }
+ ],
+ "added": [],
+ "factcheck": {
+  "flags": 1,
+  "checked": 1,
+  "wrong": 1,
+  "right": 0,
+  "open": 0
+ },
+ "meta": {
+  "unreachable": [
+   "agsi.gie.eu API (access denied: API key required); AGSI data for gas day 23 Dec is published after this run anyway"
+  ],
+  "not_revised": "va-urbi-crowd-26, va-urbi-names-iran-26: no new fact since the freeze (Vatican News front page at 12:21; Parolin–Pezeshkian call of 14 Dec already known). eu-gas-storage-level-26, eu-gas-storage-below-545-26: AGSI+ figures for gas day 23 Dec come about 18:00 CET. cz-andel-pane-2-viewers-26, cz-tmobile-data-growth-26, uk-king-broadcast-bbc1-26, uk-king-broadcast-tops-26: schedules unchanged, no new fact. No newly announced event for 25 December merited an added story (ČT24 and BBC front pages at 12:22).",
+  "factcheck_notes": "va-urbi-et-orbi: \"his message for the World Day of Peace on 1 January, published on 8 December\" — the message is dated 8 December 2026 (vatican.va: \"From the Vatican, 8 December 2026\") but the Holy See Press Office published it on 15 December 2026 (bulletin 261215a): wrong, corrected. Not a premise of either claim."
+ }
+}
