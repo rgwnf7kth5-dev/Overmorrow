@@ -1,9 +1,9 @@
 {
  "_about": "Built by scripts/refdata/series.mjs. Put hand-entered history under extra.<key>.records, each with its source.",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "pooled": {
-  "n": 121,
-  "rms_in_scales": 1.33,
+  "n": 126,
+  "rms_in_scales": 1.321,
   "note": "Size of actual surprises in units of the scale we assumed. Above 1 means our scales were too small."
  },
  "series": {
@@ -301,10 +301,19 @@
      "centre": 40.377,
      "scale_used": 0.4475,
      "source": "No consensus exists; reference = last cap 40.30 (věstník 149) + mean one-step change -0.233 (n=21)"
+    },
+    {
+     "edition": "2026-12-23",
+     "claim": "cz-fuel-diesel-23",
+     "consensus": 39.84,
+     "first": 40.76,
+     "centre": 40.79,
+     "scale_used": 0.6329,
+     "source": "No consensus exists; reference = last known cap 40.30 (věstník 149, valid 19-21 Dec) + mean two-step change of the series -0.465 (n=20, věstníky 127-149) = 39.835. Persistence would give 40.30."
     }
    ],
-   "n": 17,
-   "rms_surprise": 0.4573
+   "n": 18,
+   "rms_surprise": 0.4945
   },
   "us-core-pce-price-index-12-month-change-september-2026-first": {
    "unit": "%",
@@ -1188,10 +1197,19 @@
      "centre": 18.62,
      "scale_used": 5.14,
      "source": "Desk proxy, no published consensus found: Oct 2025 latest value £16.2bn (ONS J5II) + £1.8bn average y/y rise in Aug–Sep 2026 (ONS J5II CSV, https://www.ons.gov.uk/generator?format=csv&uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/timeseries/j5ii/pusf)"
+    },
+    {
+     "edition": "2026-12-23",
+     "claim": "uk-borrowing-nov-23",
+     "consensus": 9.3,
+     "first": 8.7,
+     "centre": 10.6,
+     "scale_used": 4.28,
+     "source": "No analysts' consensus found; reference = OBR October 2026 EFO monthly profile for November, £9.25bn (xlsx of 17 Dec 2026, https://obr.uk/download/october-2026-economic-and-fiscal-outlook-monthly-profiles/). Comparison: Nov 2025 first print 11.7, latest vintage 9.9; 9.9 + October's y/y rise 0.8 = 10.7."
     }
    ],
-   "n": 1,
-   "rms_surprise": 1
+   "n": 2,
+   "rms_surprise": 0.8246
   },
   "euro-area-consumer-confidence-indicator-flash-estimate-novem": {
    "unit": "points (balance)",
@@ -1293,10 +1311,19 @@
      "centre": 91.92,
      "scale_used": 5.02,
      "source": "Econoday, read 2026-11-22T17:55Z, https://us.econoday.com/byevent?fid=681825&cust=global&year=2026&lid=0 (range 91.8-94.7); Nasdaq calendar 92.1"
+    },
+    {
+     "edition": "2026-12-23",
+     "claim": "us-consumer-confidence-23",
+     "consensus": 101.5,
+     "first": 92.2,
+     "centre": 102.933,
+     "scale_used": 5.82,
+     "source": "Econoday consensus, range 98.0-105.0 (https://us.econoday.com/byevent?fid=681826&cust=global&year=2026&lid=0, read 2026-12-20T17:59Z); no second independent December consensus readable (FXStreet, investing.com, MarketWatch refused; CME page mirrors Econoday). November: Econoday 92.1, Bloomberg 92.2."
     }
    ],
-   "n": 1,
-   "rms_surprise": 11.2
+   "n": 2,
+   "rms_surprise": 10.2939
   },
   "ifo-business-climate-index-germany-headline-november-2026": {
    "unit": "",
@@ -1779,6 +1806,38 @@
    ],
    "n": 1,
    "rms_surprise": 4.7
+  },
+  "votes-in-favour-in-the-chamber-s-final-vote-on-the-2027-budg": {
+   "unit": "votes",
+   "records": [
+    {
+     "edition": "2026-12-23",
+     "claim": "it-budget-final-yes-23",
+     "consensus": 203,
+     "first": 210,
+     "centre": 208,
+     "scale_used": 10.5,
+     "source": "No analysts' consensus exists. Stand-in, two routes giving the same figure: (1) yesterday's stand-in for Monday's confidence vote, 210 (219 in Dec 2025 minus Futuro Nazionale's 9), minus the median drop from confidence vote to final vote in the last three budgets (7; drops 24, 7, 3: 221->197 in 2022, 211->204 in 2024, 219->216 in 2025); (2) last year's final count 216 (AGI 30 Dec 2025) minus FNV's 9 minus four further departures from majority groups since October = 203. If FNV votes yes on the final vote, up to 9 more."
+    }
+   ],
+   "n": 1,
+   "rms_surprise": 7
+  },
+  "retail-sales-at-constant-prices-poland-november-2026-year-on": {
+   "unit": "%",
+   "records": [
+    {
+     "edition": "2026-12-23",
+     "claim": "pl-retail-sales-23",
+     "consensus": 4.5,
+     "first": 5.4,
+     "centre": 4.533,
+     "scale_used": 1.26,
+     "source": "NOT a consensus: no poll readable (PAP Biznes, ISBnews, Bankier 403, Trading Economics 403, banks). Own reference value: Oct 2026 seasonally adjusted y/y +3.9% (GUS) plus a calendar effect from one more trading day than Nov 2025 (24 vs 23 Mon-Sat days; in Nov 2025, with one day fewer, NSA +3.1 was 2.4 pt below SA +5.5). m/m route gives +3.5 (repeat of last year's -3.3% m/m) to +4.9 (m/m -2.0%); 12-month mean of first releases +4.3. Replace with a PAP Biznes/Reuters poll if one appears on Monday."
+    }
+   ],
+   "n": 1,
+   "rms_surprise": 0.9
   }
  },
  "extra": {}
