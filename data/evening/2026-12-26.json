@@ -1,0 +1,155 @@
+{
+ "edition": "2026-12-26",
+ "frozen_at": "2026-12-24T21:41:35+01:00",
+ "summary": "On the first full day of the Christmas truce Ukraine’s General Staff still counted 99 combat clashes by 22:00, so the expected count for its last day rises from 72 to 110.",
+ "summary_cs": "Generální štáb Ukrajiny napočítal i v prvním celém dni vánočního příměří do 22:00 už 99 bojových střetů, a odhad počtu střetů za jeho poslední den proto stoupá ze 72 na 110.",
+ "revisions": [
+  {
+   "claim": "ru-ua-truce-clashes-26",
+   "quantiles": {
+    "q10": 38,
+    "q50": 110,
+    "q90": 222.5
+   },
+   "kind": "forecast",
+   "reason": "The General Staff’s 22:00 update for 24 December, the first full day of the truce, counted 99 combat clashes since the start of the day (final totals have run 4–19 higher), about 0.8 of the pre-truce level rather than the quiet front the first reports suggested, and Putin ruled out extending the truce, so it ends at 23:01 on 25 December as scheduled. New ensemble medians 110, 108, 112 (ranges 78–158, 82–150, 80–162), mean 80/110/157, widened to the minimum width; the fact bears on the outcome; the timing is unchanged.",
+   "reason_cs": "Večerní hlášení Generálního štábu ve 22:00 za 24. prosince, první celý den příměří, uvádí od začátku dne 99 bojových střetů (konečné součty bývají o 4 až 19 vyšší), tedy asi 0,8 úrovně před příměřím, a ne klidnou frontu, jak naznačovaly první zprávy; Putin navíc prodloužení příměří odmítl, takže skončí podle plánu 25. prosince ve 23:01. Nové mediány tří prognostiků 110, 108 a 112 (rozpětí 78–158, 82–150, 80–162), průměr 80/110/157, rozšířeno na minimální šíři; nová skutečnost se týká výsledku, načasování se nemění.",
+   "sources": [
+    {
+     "title": "Ukrinform, 24 Dec 2026 22:32 Kyiv: General Staff 22:00 update — 99 combat clashes since the start of the day despite the truce",
+     "url": "https://www.ukrinform.ua/rubric-ato/4198716-na-fronti-99-zitknen-popri-peremira-kostantinivskij-ta-pokrovskij-napramki-zalisautsa-najgaracisimi.html"
+    },
+    {
+     "title": "Ukrinform, 24 Dec 2026 21:16 Kyiv: Putin rejects merging the three short ceasefires into one",
+     "url": "https://www.ukrinform.ua/rubric-polytics/4198708-putin-zapereciv-obednanna-troh-korotkih-pripinen-vognu-v-odne-velike.html"
+    },
+    {
+     "title": "ČTK, 24 Dec 2026: both sides observe the truce, partial violations are not big, Putin said",
+     "url": "https://www.ceskenoviny.cz/zpravy/obe-strany-dodrzuji-primeri-dilci-poruseni-nejsou-velka-rekl-putin/2919276"
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "claim": "ru-ua-truce-clashes-26",
+   "at": "2026-12-24T21:41:35+01:00",
+   "agents": [
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-24T21:39:51+01:00",
+     "q10_blind": 78,
+     "q50_blind": 110,
+     "q90_blind": 158,
+     "reason_blind": "The best evidence is the first full truce day itself: the General Staff's 22:00 interim for 24 Dec was 99 clashes, and finals have run 4-19 above the 22:00 figure in all seven checked cases, so the 24 Dec final is likely about 103-118. That is a ratio of about 0.82 against the 9-22 Dec mean of 134, between the Easter pattern (about 0.68) and an unobserved truce (about 1.0). Day two of the same regime should look much like day one. There is a slight upward tilt from erosion, as violations get answered, and from the last hour after 23:01, when the truce ends without extension (Putin rejected merging the truces and hinted at advances). A small chance of a calmer day sets the lower tail. The range is kept wide (scale 45) because day-to-day swings are large (89, 89, 226, 105 in mid-December) and the per-axis counts are noisy. My own search found no newer data.",
+     "sources_blind": [
+      "https://www.ukrinform.ua/rubric-ato/4198716-na-fronti-99-zitknen-popri-peremira-kostantinivskij-ta-pokrovskij-napramki-zalisautsa-najgaracisimi.html",
+      "https://www.ukrinform.net/rubric-ato/4198633-afu-general-staff-reports-over-100-russian-ceasefire-violations.html",
+      "https://www.ukrinform.ua/rubric-polytics/4198708-putin-zapereciv-obednanna-troh-korotkih-pripinen-vognu-v-odne-velike.html",
+      "https://www.ukrinform.net/rubric-ato/4111801-war-update-107-combat-clashes-on-frontline-over-past-day.html",
+      "https://www.ukrinform.ua/rubric-ato/4198091-na-fronti-za-dobu-105-zitknen-najgaracisim-buv-pokrovskij-napramok.html"
+     ],
+     "inputs_blind": [
+      "dossier",
+      "evening-facts",
+      "own-research"
+     ],
+     "at": "2026-12-24T21:39:58+01:00",
+     "q10": 78,
+     "q50": 110,
+     "q90": 158,
+     "reason": "Unchanged from the blind forecast. The anchor is the 22:00 interim for 24 Dec, the first full truce day: 99 clashes, which implies a final of about 103-118, or roughly 0.82 of the pre-truce mean. Day two of the same regime plus the hour after 23:01 (no extension; Putin hinted at advances) gives a median of about 110, with a slight upward tilt. The signals file changed nothing. No market or model exists for the daily clashes count; the nearest Polymarket questions are on a general ceasefire. Our yes/no record (68% stated, 16 of 21 right; outcomes 18 points more often no) does not apply to a count. Our two past interval claims in this case were very wide and both landed inside, which gives no reason to narrow or widen this range.",
+     "sources": [
+      "https://www.ukrinform.ua/rubric-ato/4198716-na-fronti-99-zitknen-popri-peremira-kostantinivskij-ta-pokrovskij-napramki-zalisautsa-najgaracisimi.html",
+      "https://www.ukrinform.net/rubric-ato/4198633-afu-general-staff-reports-over-100-russian-ceasefire-violations.html",
+      "https://www.ukrinform.ua/rubric-polytics/4198708-putin-zapereciv-obednanna-troh-korotkih-pripinen-vognu-v-odne-velike.html",
+      "https://www.ukrinform.net/rubric-ato/4111801-war-update-107-combat-clashes-on-frontline-over-past-day.html",
+      "https://www.ukrinform.ua/rubric-ato/4198091-na-fronti-za-dobu-105-zitknen-najgaracisim-buv-pokrovskij-napramok.html"
+     ],
+     "inputs": [
+      "dossier",
+      "evening-facts",
+      "own-research",
+      "signals"
+     ],
+     "searches_agent_total": 1
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-24T21:39:41+01:00",
+     "q10_blind": 82,
+     "q50_blind": 108,
+     "q90_blind": 150,
+     "reason_blind": "The obvious reading (truce = quiet front, afternoon medians 42-102) is contradicted by the General Staff's own counting: on the first full truce day it had already logged 99 clashes by 22:00, pointing to a final of about 103-118, i.e. roughly 0.8 of the pre-truce baseline, as in both Easter truces (96, 107). The General Staff keeps counting Russian assault actions as clashes during truces, so the series does not fall near zero; day two should look like day one, with mild upside from erosion (mirror responses, Putin hinting at advances, no extension) and the ordinary-war hour after 23:01, and mild downside if Christmas Day is calmer. Spike days (190+ on 3 of 30 ordinary days) justify a longer upper tail. New facts concern the outcome (intensity: 99 by 22:00, >100 violations) and confirm timing is unchanged (truce holds, ends on schedule, not merged or extended).",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "evening-facts"
+     ],
+     "at": "2026-12-24T21:39:47+01:00",
+     "q10": 82,
+     "q50": 108,
+     "q90": 150,
+     "reason": "Signals changed nothing: no market or model prices the daily clashes count, and the only related item (our own range for 24 Dec, centre 109) agrees with what the 22:00 interim of 99 now implies. Final equals blind: the first truce day is running at about 0.8 of the pre-truce baseline (final for 24 Dec likely 103-118), matching the Easter truces (96, 107), because the General Staff keeps logging Russian assault actions as clashes. Day two should resemble day one; upside from erosion, the ordinary-war hour after 23:01 and occasional spike days, downside from a calmer Christmas Day. Against the low afternoon medians (42-102) I hold the centre near 108 with a longer upper tail.",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "evening-facts",
+      "signals"
+     ]
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-24T21:39:46+01:00",
+     "q10": 80,
+     "q50": 112,
+     "q90": 162,
+     "reason": "Anchor: dossier reference 109 = 134.1 (9-22 Dec mean) x 0.81 mean truce-day ratio, scale 45. New fact: the 22:00 interim for the first full truce day (24 Dec) is 99; adding the usual 4-19 to the final gives about 103-118 (centre ~110), an observed day-1 ratio of ~0.82 to the 134.1 baseline (0.91 to the 7-day mean 120.3), so this truce cuts clashes far less than the Easter truces (0.67-0.69) and the reference value of 109 is confirmed rather than moved down. For 25 Dec I take day 1 (~110), add ~+1 for small second-day erosion (no case of a mirrored truce getting calmer on day two; violations over 100 by mid-afternoon, Putin hinting at advances), and ~+2 for the hour after 23:01 (ordinary rate ~5.6/h vs truce rate ~4.6/h, plus possible early resumption), giving q50 112. Spread: day-to-day noise around a known prior day is about 25-30% (sd 0.33 vs a weekly mean, minus what day 1 now pins down), skewed upward because spikes (192, 203, 226) and a breakdown would push 140-200, while the floor is firm (lowest truce day 96, lowest ordinary day 89, 22 Dec interim was 88); so q10 80, q90 162, an 80% width of 82, a bit under 2 x 45 because day 1 removed the regime uncertainty (Easter-style 0.68 vs unobserved 1.07). Timing: the new facts confirm the truce is holding and ends as scheduled at 23:01 Kyiv 25 Dec (Putin rejected merging/extension); they move the outcome only by narrowing it toward ~110 and removing the Easter-style low scenario, not by shifting the centre.",
+     "inputs": [
+      "signals",
+      "reference-data",
+      "evening-facts"
+     ]
+    }
+   ],
+   "quantiles": {
+    "q10": 38,
+    "q50": 110,
+    "q90": 222.5
+   },
+   "quantiles_mean": {
+    "q10": 80,
+    "q50": 110,
+    "q90": 156.67
+   },
+   "combination": "mean of the three forecasters’ quantiles (as in the morning and afternoon), q50 kept, widened outwards to q90 − q10 = 184.5 (4.1 surprise scales of 45, dossier scale) in proportion to the mean’s own skew (lower 30 : upper 46.67)",
+   "disagreement": {
+    "cause": "none",
+    "note": "The three forecasters agree closely (medians 108–112): all read the 22:00 interim of 99 for the first full truce day as fixing the regime at about 0.8 of the baseline. No market involved; the agreement comes from one shared new fact, not from a shared market."
+   },
+   "market_search": {
+    "at": "2026-12-24T21:41:35+01:00",
+    "checked": [
+     "morning search on record (data/editions/2026-12-26.json, signals file)"
+    ],
+    "note": "No market on the daily clash count."
+   },
+   "decomposition": {
+    "note": "interval claim; timing: the truce holds and ends at 23:01 Kyiv on 25 Dec as scheduled (Putin rejected an extension), so p_held is unchanged; the new fact (99 clashes by 22:00 on 24 Dec) moves only the outcome"
+   },
+   "red_team": "For the afternoon figure: day two of a holiday truce could settle further (Putin: both sides broadly observe it; Zelensky: calm in most sectors; 25 Dec is Christmas in Ukraine). But that is a prior the afternoon forecasters already weighed, not a new fact, and the first actual clash count for a truce day (99 by 22:00, every hour under the truce) contradicts the ‘real hold’ regime on which the median of 72 rested. For a larger move: 25 Dec is a full truce day like 24 Dec (final likely 103–118) plus day-two erosion, no extension (Putin hinted at advances) and the ordinary hour after 23:01, pointing to about 113–118; the red team suggested 43/115/227. Verdict: the case for the revision is much stronger than the case for the afternoon figure; the case for going further is only slightly stronger and rests on the same facts the forecasters weighed, so the three-forecaster mean (median 110) is kept. Not based on silence or on a market. The 22:00 figure is read correctly: it covers 24 Dec from 00:00 Kyiv, an hour after the truce began. Publish."
+  }
+ ],
+ "meta": {
+  "reread_at": "2026-12-24T21:41:35+01:00",
+  "not_revised": "va-urbi-crowd-26, va-urbi-names-iran-26: no material new fact (Vatican News 13:49 CET confirms the Urbi et Orbi from the central Loggia at 12:00; mild, dry weather forecast for Rome; the Midnight Mass homily was not yet out). eu-gas-storage-level-26, eu-gas-storage-below-545-26: event window opened at 06:00 on 24 Dec, out of scope. cz-andel-pane-2-viewers-26: ČT1 slot unchanged (20:10), no new competing premiere. cz-tmobile-data-growth-26: nothing published yet; no change of practice found. uk-king-broadcast-bbc1-26, uk-king-broadcast-tops-26: broadcast at 15:00 on BBC One unchanged, no new fact.",
+  "unreachable": [
+   "t-press.cz (no reply)",
+   "pravda.com.ua (403)",
+   "fanpage.it (403)"
+  ]
+ }
+}
