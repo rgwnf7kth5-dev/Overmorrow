@@ -1,0 +1,98 @@
+{
+  "edition": "2026-12-24",
+  "checked_at": "2026-12-25T05:12:00+01:00",
+  "procedure": "coverage-1",
+  "note": "Events of Wednesday 23 December 2026 (the edition's events_date). Deviation from coverage-1, as in earlier December runs: Reuters World and AP refuse scripted reading, so list (b) is replaced by The Guardian's world page for 23 December (dated URLs) and BBC News World. The BBC page read now (25 Dec) carries 24 December items; its 23 December leading items are taken from the reading recorded in data/coverage/2026-12-23.json (BBC read on 24 Dec: US-China truce extension, Serbia's Student List PM choice, Finland's shot-down object, the deadly Kyiv/Zaporizhzhia strikes, Clint Eastwood's death), plus the undated Singapore bus item still on the page. ČT24's 'SOUHRN: Zásadní události středy 23. prosince' gives its list (the 'Výběr redakce' sidebar is not used, as before). ČTK read from its rolling /svet/, /cr/ and /ekonomika/ pages, items dated 23.12.2026 only. Covered stories in only one list do not qualify and are not listed: Spain's new Cortes and Álvarez de Toledo's election (ČT24 only), Czech business and consumer confidence (ČTK only), Hungary's RRF payment, US PCE and GDP (none of the lists). Single-list items not counted: Hezbollah protests in Beirut (ČTK), Rutte on NATO (ČTK), Pakistani airstrike in Afghanistan (Wikipedia), Kenya declared Ebola-free (Wikipedia), Philippine Congress confirms Sotto as vice-president (Wikipedia), Greek court orders detention of Dimitriadis (Guardian), Meta smart-glasses ban in the Netherlands (BBC; ČT24 sidebar only).",
+  "lists_read": [
+    "wikipedia (Portal:Current events/2026 December 23, read 25 Dec 04:02 UTC)",
+    "guardian (https://www.theguardian.com/world/2026/dec/23/all), substitute for Reuters World",
+    "bbc (https://www.bbc.com/news/world; 23 Dec items as recorded on 24 Dec in data/coverage/2026-12-23.json), substitute for AP",
+    "ct24 (https://ct24.ceskatelevize.cz/clanek/media/souhrn-zasadni-udalosti-stredy-23-prosince-380722)",
+    "ctk (https://www.ceskenoviny.cz/svet/, /cr/ and /ekonomika/, items dated 23.12.2026)"
+  ],
+  "unreachable": [
+    "https://www.reuters.com/world and https://apnews.com: refuse scripted reading (not tried again)."
+  ],
+  "events": [
+    {
+      "title": "Russian mass missile and drone strikes kill about 19 in Kyiv, Zaporizhzhia and elsewhere hours before the Christmas truce takes effect at 23:01 Kyiv time",
+      "scope": "europe",
+      "lists": ["guardian", "bbc", "ct24", "ctk"],
+      "source": "https://www.ceskenoviny.cz/zpravy/pri-ruskych-utocich-na-ukrajinu-kratce-pred-primerim-zahynulo-19-lidi/2919149",
+      "status": "covered",
+      "story": "ru-ua-christmas-truce"
+    },
+    {
+      "title": "Serbia's Student List names former central bank governor Dejan Šoškić as prime minister-designate",
+      "scope": "europe",
+      "lists": ["guardian", "bbc"],
+      "source": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
+      "status": "covered",
+      "story": "rs-pm-designate"
+    },
+    {
+      "title": "Trump announces a six-month extension of the US-China trade truce under the Busan Agreement (tariffs held until 10 July 2027)",
+      "scope": "world",
+      "lists": ["wikipedia", "bbc"],
+      "source": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23",
+      "status": "missed",
+      "note": "Not announced in advance as a dated step; the planning file has only the AI-chip export-control laws and China's threatened response, dropped as having no dated step. No sweep gap."
+    },
+    {
+      "title": "Finnish Air Force shoots down an unmanned aerial object that entered from Russia near Pihtipudas",
+      "scope": "europe",
+      "lists": ["wikipedia", "bbc", "ctk"],
+      "source": "https://www.ceskenoviny.cz/zpravy/finsko-sestrelilo-objekt-ktery-podle-armady-priletel-z-ruska/2919325",
+      "status": "missed",
+      "note": "Not announced in advance (an incident). No sweep gap."
+    },
+    {
+      "title": "Clint Eastwood dies at 96",
+      "scope": "world",
+      "lists": ["bbc", "ct24", "ctk"],
+      "source": "https://www.ceskenoviny.cz/zpravy/zemrel-clint-eastwood-herec-drsnych-roli-a-oscarovy-reziser/2919096",
+      "status": "missed",
+      "note": "A death, not announced in advance and not something the paper forecasts. No sweep gap."
+    },
+    {
+      "title": "Catherine Pollard sworn in as the first woman to lead the UN, as two-month caretaker Secretary-General",
+      "scope": "world",
+      "lists": ["wikipedia", "ctk"],
+      "source": "https://www.ceskenoviny.cz/zpravy/osn-povede-poprve-zena-sefkou-na-dva-mesice-bude-pollardova/2917748",
+      "status": "dropped",
+      "note": "In the planning file's dropped list ('UN: General Assembly to appoint Catherine Pollard caretaker Secretary-General'); the 2026-12-23 edition had already resolved the Security Council step (un-sg-pollard-22)."
+    },
+    {
+      "title": "Singapore: runaway bus damages 45 vehicles on two expressways, 21 injured; driver shot dead by police",
+      "scope": "world",
+      "lists": ["wikipedia", "bbc"],
+      "source": "https://www.bbc.com/news/articles/ckq66lg6p7e0o",
+      "status": "missed",
+      "note": "Not announced in advance (an incident; crime/accident news the paper does not forecast). No sweep gap."
+    },
+    {
+      "title": "Yemen: Houthis say Saudi strikes (156 in 24 hours) kill at least 19 at a civilian camp; Saudi Arabia intercepts Houthi drones",
+      "scope": "world",
+      "lists": ["wikipedia", "guardian"],
+      "source": "https://www.theguardian.com/world/2026/dec/23/yemens-houthis-blame-saudi-strike-oil-prices-rise",
+      "status": "missed",
+      "note": "Running conflict with nothing dated in advance. No sweep gap."
+    },
+    {
+      "title": "Chile keeps Anglo American's Los Bronces mine closed after acid spill contaminated Santiago's water; Santiago governor calls for licence to be withdrawn",
+      "scope": "world",
+      "lists": ["wikipedia", "guardian"],
+      "source": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+      "status": "missed",
+      "note": "A ministry order with no announced date. No sweep gap."
+    },
+    {
+      "title": "Ivan Mahr to replace Radek Haratek as commander of the Czech army's cyber and information forces from 1 January",
+      "scope": "cz",
+      "lists": ["ct24", "ctk"],
+      "source": "https://www.ceskenoviny.cz/zpravy/novym-velitelem-armadnich-kybernetickych-sil-bude-ivan-mahr/2919158",
+      "status": "missed",
+      "note": "Not announced in advance: the defence minister signed the order on Monday and it became public through his ČTK interview and the army's web on Wednesday. No sweep gap."
+    }
+  ]
+}
