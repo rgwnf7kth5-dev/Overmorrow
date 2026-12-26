@@ -1,8 +1,8 @@
 {
   "_about": "Fitted by scripts/calibrate.mjs on resolved morning claims, using the forecasters of config.ensemble_roles. Copy `params` into forecast.combination of every new claim while method is \"calibrated\"; the validator recomputes the probability from it. Do not edit by hand.",
-  "fitted_at": "2026-12-25T04:04:07Z",
-  "version": "2026-12-25",
-  "resolved": 871,
+  "fitted_at": "2026-12-26T04:03:15Z",
+  "version": "2026-12-26",
+  "resolved": 877,
   "thresholds": {
     "weighting": 120,
     "calibration": 50
@@ -12,8 +12,8 @@
     "platt": true
   },
   "gate": {
-    "weights": "off: chronological test 0.1574 against 0.1574 on 773 later claims",
-    "platt": "on: chronological test 0.1517 against 0.1574 on 773 later claims"
+    "weights": "off: chronological test 0.1581 against 0.1581 on 779 later claims",
+    "platt": "on: chronological test 0.1525 against 0.1581 on 779 later claims"
   },
   "params": {
     "method": "calibrated",
@@ -23,49 +23,49 @@
       "anchor": 1
     },
     "platt": {
-      "a": 0.2776,
-      "b": 1.3816
+      "a": 0.2853,
+      "b": 1.3711
     }
   },
   "forecasters": {
     "evidence": {
-      "n": 871,
-      "brier": 0.15771504570608494
+      "n": 877,
+      "brier": 0.15801838889395664
     },
     "adversarial": {
-      "n": 871,
-      "brier": 0.16372045997703782
+      "n": 877,
+      "brier": 0.16462265637400222
     },
     "anchor": {
-      "n": 871,
-      "brier": 0.15538354422502854
+      "n": 877,
+      "brier": 0.15603428508551864
     }
   },
   "diagnostics": {
     "raw_ensemble": {
-      "brier": 0.1565,
-      "log": 0.4776
+      "brier": 0.1572,
+      "log": 0.4789
     },
     "published": {
-      "brier": 0.1546,
-      "log": 0.471
+      "brier": 0.1554,
+      "log": 0.4727
     },
     "platt_leave_one_out": {
-      "brier": 0.1517,
-      "log": 0.4609
+      "brier": 0.1524,
+      "log": 0.4624
     },
     "chronological": {
       "weights": {
-        "n": 773,
-        "editions": 55,
-        "brier": 0.15740685196482643,
-        "reference": 0.15743496946909205
+        "n": 779,
+        "editions": 56,
+        "brier": 0.1581084421118983,
+        "reference": 0.1581399463290937
       },
       "weights_and_platt": {
-        "n": 773,
-        "editions": 55,
-        "brier": 0.15170307514298687,
-        "reference": 0.15743496946909205
+        "n": 779,
+        "editions": 56,
+        "brier": 0.15253322014994203,
+        "reference": 0.1581399463290937
       }
     }
   }
