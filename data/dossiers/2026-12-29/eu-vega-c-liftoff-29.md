@@ -81,3 +81,11 @@ No earlier claim of this case in our editions.
 - https://nextspaceflight.com/launches/details/7121/ (read 2026-12-26T18:02Z; payload description only)
 - data/dossiers/2026-12-24/eu-vega-c-liftoff-24.md (earlier dossier), data/editions/2026-12-24.json (meta.overnight)
 - Unreachable or unusable: spaceflightnow.com/launch-schedule (page loads its table by script: no entries readable), europeanspaceflight.com (HTTP 406), en.wikipedia.org (HTTP 429 on the second reading), italpress.com and teleborsa.it (headline only, body not readable)
+
+## Added after the vendors' search (evening of 2026-12-26)
+
+Facts named by other vendors' models in their own search (12 listed) and confirmed by our own agent on the page it read. Facts already in this dossier, facts that could not be confirmed on a read page, undated pages, forecasts, prices and opinions were left out.
+
+- On 30 November 2026 ESA reported that the first six Nimbus SAR satellites for Italy's IRIDE system had arrived at Europe's Spaceport in French Guiana and were being attached to the Vega-C flight adapter for flight VV31. — https://www.esa.int/media/about-us/directorates/earth-observation-programmes/iride/iride-nimbus-sar-satellites-on-flight-adapter (published 2026-11-30, read 2026-12-26T20:13:08Z) "30 NOV. 2026 publication date ... The first six Nimbus SAR Earth observation satellites for Italy's IRIDE satellite system have arrived at Europe's Spaceport in French Guiana and are being attached to the flight adapter."
+
+Not added: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQ6JSVG8a8dGdHF15LGbbtdlE9nIZX3ur2IVMCAjoBbIk7Kk0vit4ovWp8kJxBLi_IjVY4FKWhKBbmFe5_vQULgvhxDbWkYtUepU5GPj0G06R_emAOtLR4MaguR6XKPyA-foXeYrMCZVEk-IY= (not on page).
