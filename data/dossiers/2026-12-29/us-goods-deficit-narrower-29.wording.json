@@ -1,0 +1,32 @@
+{
+ "claim": "The US goods trade deficit in November 2026 is smaller than the $149.5 billion first published for October, according to the Census Bureau's advance report.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-26T19:23:29Z",
+   "ambiguous": true,
+   "scenario": "If the report is first published on December 29 and shows a $149.4 billion deficit, one reader would resolve YES under the criterion's delayed-publication clause, while another would resolve NO because the report was not published within the event window.",
+   "yes_requires": "The Census Bureau's advance report for November 2026 must first publish a seasonally adjusted, Census-basis goods deficit of $149.4 billion or less, stated to one decimal place. The event-window rule also requires publication between 8:30 a.m. and 11:59 p.m. Eastern time on December 28, 2026, but the criterion expressly says a delayed report still counts.",
+   "decided_by": "The first November 2026 figure in the Census Bureau's Monthly Advance Economic Indicators Report, compared with the fixed $149.5 billion threshold. The report's wording, the revised October figure, an"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-26T19:23:39Z",
+   "ambiguous": true,
+   "scenario": "If publication of the November 2026 advance report is delayed past 23:59 ET on December 28, 2026 (for example, due to a federal closure, shutdown, or technical delay) and later shows a deficit of $149.4 billion or less, the criterion states that the report still decides the claim when it appears, directly contradicting the event window rule that the claim resolves NO if the event does not happen on December 28.",
+   "yes_requires": "The seasonally adjusted US goods trade deficit (Census basis) for November 2026, as first published to one decimal place in the Census Bureau's Monthly Advance Economic Indicators Report for November 2026, must be $149.4 billion or less.",
+   "decided_by": "The US Census Bureau's Monthly Advance Economic Indicators Report for November 2026."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-26T19:24:05Z",
+   "ambiguous": true,
+   "scenario": "If the advance report is not released inside the 28 December 2026 America/New_York window, one reader resolves NO under the event-window rule, while another treats the claim as still pending and resolves it from the figure whenever the November 2026 advance report later appears, as the criterion states.",
+   "yes_requires": "The seasonally adjusted goods deficit on the Census basis for November 2026, in billions of dollars to one decimal, as first published in the Census Bureau's Monthly Advance Economic Indicators Report for November 2026, is $149.4 billion or less.",
+   "decided_by": "That first-published numerical figure in the Census Bureau advance report (not later revisions, not the revised October figure, and not the report's wording)."
+  }
+ ]
+}

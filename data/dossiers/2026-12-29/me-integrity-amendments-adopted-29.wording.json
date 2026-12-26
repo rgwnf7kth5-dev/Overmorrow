@@ -1,0 +1,32 @@
+{
+ "claim": "Montenegro's parliament adopts amendments XXIII and XXIV to the Constitution, which introduce an integrity check of candidates for prime minister-designate and for members of the government, with at least 54 votes in favour by 23:59 on Monday 28 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-26T19:22:51Z",
+   "ambiguous": true,
+   "scenario": "If a qualifying vote is held at 09:30 Podgorica time on 28 December, one reader could resolve YES because the criterion accepts votes held on Monday up to 23:59, while another could resolve NO because the explicit event window starts at 10:00.",
+   "yes_requires": "The Parliament of Montenegro must adopt the proposal for constitutional amendments XXIII and XXIV with at least 54 votes in favour between 10:00 and 23:59 Podgorica time on 28 December 2026. If voted on separately, both amendments must receive at least 54 votes in favour within the window.",
+   "decided_by": "The parliamentary vote count and the time of the vote, as reported by skupstina.me, RTCG, Vijesti, CdM, or MINA. The publication time does not matter. The criterion says a vote reported as taking plac"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-26T19:23:06Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Parliament of Montenegro must hold a vote on 28 December 2026 (between 10:00 and 23:59 Podgorica time) and adopt the Proposal of amendments XXIII and XXIV to the Constitution as a whole with at least 54 votes in favour, or with at least 54 votes in favour of each amendment if voted on separately.",
+   "decided_by": "Reports from the Parliament of Montenegro (skupstina.me), RTCG, Vijesti, CdM, or the MINA news agency."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-26T19:25:34Z",
+   "ambiguous": true,
+   "scenario": "One listed source reports that the proposal was adopted on 28 December with at least 54 votes in favour, while another listed source reports fewer than 54 or that it was not adopted. The criterion names those outlets with 'or' and sets no hierarchy, so one reader treats any qualifying report as YES and another follows the contradicting report to NO.",
+   "yes_requires": "A vote held on 28 December 2026, no earlier than 10:00 and no later than 23:59 Podgorica time, at which the Parliament of Montenegro adopts the Proposal of amendments XXIII and XXIV to the Constitution as a whole with at least 54 votes in favour, or both amendments get at least 54 if voted separately, as reported by a listed source.",
+   "decided_by": "Reports from skupstina.me, RTCG, Vijesti, CdM, or the MINA agency, using the time of the vote in Europe/Podgorica rather than the time of the report."
+  }
+ ]
+}

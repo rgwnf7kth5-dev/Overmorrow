@@ -1,0 +1,32 @@
+{
+ "claim": "All six IRIDE Nimbus SAR satellites separate from the Vega-C launcher of flight VV31 by 23:59 Kourou time on Monday 28 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-26T19:24:06Z",
+   "ambiguous": true,
+   "scenario": "If a named source confirms that the sixth satellite separated at 23:59:30 Kourou time, one reader could resolve NO because the explicit event window ends at 23:59:00, while another could resolve YES by reading 'by 23:59' as including the entire final minute.",
+   "yes_requires": "Vega-C flight VV31 must lift off on 28 December 2026 within the stated Kourou-time window (America/Cayenne, UTC−3), and all six IRIDE Nimbus SAR satellites must separate from the launcher by the cutoff. A named source must confirm the timely separations, but that confirmation may come later. Subsequent satellite health does not count.",
+   "decided_by": "The flight and separation times, with confirmation from at least one of Avio, ESA, the Italian Space Agency (ASI), CNES, or Thales Alenia Space. No liftoff in the window, flight failure, or fewer than"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-26T19:25:01Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Vega-C flight VV31 must lift off between 00:00 and 23:59 Kourou time (America/Cayenne, UTC−3) on 28 December 2026, and all six IRIDE Nimbus SAR satellites must separate from the launcher by 23:59 Kourou time on the same day.",
+   "decided_by": "Confirmation from Avio, ESA, the Italian Space Agency (ASI), CNES, or Thales Alenia Space."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-26T19:25:31Z",
+   "ambiguous": true,
+   "scenario": "VV31 lifts off on 28 December 2026 and all six satellites separate before 23:59 Kourou time, but the vehicle misses the planned orbit. A named agency both confirms the six separations that day and calls the flight a failure. One reader resolves YES because separation was confirmed and later satellite condition is excluded; another resolves NO because the criterion says NO if the flight fails.",
+   "yes_requires": "Vega-C flight VV31 lifts off between 00:00 and 23:59 Kourou time (America/Cayenne, UTC−3) on 28 December 2026, and at least one of Avio, ESA, ASI, CNES, or Thales Alenia Space confirms that all six IRIDE Nimbus SAR satellites separated from that launcher by 23:59 Kourou time the same day.",
+   "decided_by": "Any one of Avio, ESA, the Italian Space Agency (ASI), CNES, or Thales Alenia Space for the separation confirmation, together with whether VV31 actually lifted off inside that Kourou-time window."
+  }
+ ]
+}

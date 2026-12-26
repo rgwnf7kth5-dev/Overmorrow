@@ -1,0 +1,32 @@
+{
+ "claim": "At its extraordinary meeting on Monday 28 December 2026 the Council of the Czech News Agency (Rada ČTK) adopts a resolution that orders or asks that the passages removed from the recording of its meeting of 15 December be made accessible again, in full or in part.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-26T19:21:41Z",
+   "ambiguous": true,
+   "scenario": "If the Council publishes a qualifying resolution but no meeting report or minutes are available by the deadline, one reader could resolve YES because the published resolution is explicitly an accepted source, while another could leave the claim pending because the fallback rule refers only to the absence of a report and minutes.",
+   "yes_requires": "At a meeting held on 28 December 2026, the ČTK Council must vote between 14:00 and 23:59 Prague time to adopt a resolution requesting or ordering that at least some of the passages Jaroslav Kábele removed from the public recording of the 15 December meeting be made public again, or stating that the full recording will be republished. A ČTK report saying the Council made that decision is sufficient",
+   "decided_by": "The ČTK report of the meeting as carried by a Czech outlet, or the Council’s official minutes or published resolution."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-26T19:21:43Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "At a meeting held between 14:00 and 23:59 (Europe/Prague) on Monday 28 December 2026, the Council of ČTK adopts by vote a resolution (usnesení) ordering, asking, or stating that the passages removed by director general Jaroslav Kábele from the public recording of the 15 December 2026 meeting will be made publicly accessible again (in full or in part).",
+   "decided_by": "The ČTK report of the meeting (as carried by ceskenoviny.cz, Mediaguru, Médiář, or another Czech outlet) or the council's official minutes or published resolution."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-26T19:24:01Z",
+   "ambiguous": true,
+   "scenario": "A Czech outlet reports that the council decided the removed passages should be made public again, while the minutes or published resolution record only criticism, or that Kábele restored them himself without a voted council resolution. One reader treats the report as sufficient for YES; another treats the minutes as controlling and resolves NO.",
+   "yes_requires": "At a Council of ČTK meeting held on Monday 28 December 2026 (Europe/Prague), and inside 14:00–23:59 that day, the council adopts by vote a resolution that orders or asks that the passages director general Jaroslav Kábele removed from the public recording of the 15 December 2026 meeting be made public again, in full or in part, or that states the full recording will be published again. A meeting re",
+   "decided_by": "The ČTK report of the meeting as carried by ceskenoviny.cz, Mediaguru, Médiář, or another Czech outlet, or the council’s minutes or published resolution; if no report and no minutes are available by t"
+  }
+ ]
+}

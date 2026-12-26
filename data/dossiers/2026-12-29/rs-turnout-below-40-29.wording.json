@@ -1,0 +1,32 @@
+{
+ "claim": "Turnout in Serbia's presidential election of 27 December 2026 is below 40%, according to the Republic Electoral Commission's preliminary results.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-26T19:21:39Z",
+   "ambiguous": true,
+   "scenario": "If no release reaches 90% by the Monday deadline, RIK might announce 39.98% turnout at 91% coverage at a Tuesday press conference, then post 40.02% at 95% coverage before the final cutoff. One reader could count the announcement as the first qualifying release and resolve YES, since the criterion explicitly accepts RIK announcements. Another could read 'published afterwards' as requiring a written release and resolve NO.",
+   "yes_requires": "The presidential election must be held within the stated 27 December 2026 voting window, and turnout in the deciding preliminary results must be below 40.00%. Use the turnout RIK prints or, if it gives only counts, divide voters who turned out by registered voters at the processed polling stations and round to two decimals.",
+   "decided_by": "Serbia’s Republic Electoral Commission (RIK). Use its latest preliminary release by 23:59 Belgrade time on 28 December if it covers at least 90% of polling stations. Otherwise, use the first later rel"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-26T19:21:41Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Serbia's presidential election is held on 27 December 2026 and the voter turnout reported in the qualifying preliminary results of the Republic Electoral Commission (RIK) is strictly below 40.00%.",
+   "decided_by": "Preliminary results from Serbia's Republic Electoral Commission (RIK) published on rik.parlament.gov.rs or announced at a RIK session/press conference (with a specified fallback hierarchy of Serbian g"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-26T19:47:28Z",
+   "ambiguous": true,
+   "scenario": "For the same deciding release, RIK's website states turnout of 39.8% while the RIK session announcement states 40.1%. The source order ranks 'RIK's own site or session report' as one first tier and does not say which controls when they disagree, so one careful reader resolves YES and the other NO.",
+   "yes_requires": "The presidential election is held on 27 December 2026 in the stated Belgrade window, and the deciding RIK preliminary turnout is below 40.00%: the turnout RIK states, or, if it gives only the two counts, voters who turned out divided by registered voters at processed stations, rounded to two decimals. That publication is the latest RIK preliminary results on rik.parlament.gov.rs or announced at a ",
+   "decided_by": "The Republic Electoral Commission (RIK), via preliminary results on rik.parlament.gov.rs or announced at a RIK session or press conference; if reports of the same release differ: RIK's site or session"
+  }
+ ]
+}

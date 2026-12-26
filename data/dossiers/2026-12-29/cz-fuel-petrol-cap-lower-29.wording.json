@@ -1,0 +1,32 @@
+{
+ "claim": "The Finance Ministry's maximum retail price of petrol Natural 95 valid for 29 December 2026 is lower than the cap valid on 28 December 2026 (39.17 Kč per litre).",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-26T19:22:09Z",
+   "ambiguous": true,
+   "scenario": "If the printed notice says 39.17 Kč per litre but ČTK reports 39.16, one reader could resolve NO because the official notice controls, while another could resolve YES because the criterion expressly accepts ČTK and does not say which source prevails when they disagree.",
+   "yes_requires": "The Finance Ministry must issue a Cenový věstník notice under government regulation 231/2026 Sb. within the stated 28 December 2026 window (Europe/Prague), setting the 29 December maximum retail price for 95-octane petrol ('a) benzinu') at 39.16 Kč per litre including VAT or less.",
+   "decided_by": "The price in the Ministry's notice, as printed there, given on mf.gov.cz, or reported by ČTK. A price of 39.17 Kč per litre or higher, or no qualifying notice issued within the window, means NO. A tim"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-26T19:22:33Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "On Monday 28 December 2026 (by 23:59 Europe/Prague), the Czech Finance Ministry must issue a Cenový věstník notice under government regulation 231/2026 Sb. setting the maximum price of 95-octane petrol ('a) benzinu') for 29 December 2026 at 39.16 CZK per litre (including VAT) or lower.",
+   "decided_by": "The Czech Finance Ministry's Cenový věstník notice, as printed there, published on mf.gov.cz, or reported by ČTK."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-26T19:23:40Z",
+   "ambiguous": true,
+   "scenario": "The printed notice sets the 29 December cap at 39.20 while ČTK or mf.gov.cz reports 39.10. One reader treats the print as controlling and resolves NO; another treats the criterion's 'or' as letting the lower reported figure resolve YES, because no source priority is stated.",
+   "yes_requires": "A Finance Ministry notice issued on 28 December 2026 under government regulation 231/2026 Sb. must set the 95-octane petrol maximum ('a) benzinu'), in CZK per litre including VAT and valid for 29 December 2026, at 39.16 or lower, as printed in Cenový věstník or as given on mf.gov.cz or reported by ČTK, and that figure must be readable.",
+   "decided_by": "The printed Cenový věstník notice, the figure given on mf.gov.cz, or a ČTK report of that cap."
+  }
+ ]
+}

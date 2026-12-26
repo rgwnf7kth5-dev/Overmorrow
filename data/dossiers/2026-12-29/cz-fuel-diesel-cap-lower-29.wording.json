@@ -1,0 +1,32 @@
+{
+ "claim": "The Finance Ministry's maximum retail price of diesel valid for 29 December 2026 is lower than the cap valid on 28 December 2026 (40.92 Kč per litre).",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-26T19:21:45Z",
+   "ambiguous": true,
+   "scenario": "If the notice prints 40.92 Kč per litre but ČTK reports 40.91 Kč per litre for the same date, one reader could resolve NO using the official notice while another could resolve YES using ČTK. The criterion accepts both sources without saying which takes precedence if they conflict.",
+   "yes_requires": "On 28 December 2026, by 23:59 Europe/Prague time, the Finance Ministry must issue a notice under regulation 231/2026 Sb. setting the maximum retail price for B7 diesel ('b) nafty') valid on 29 December at 40.91 Kč per litre or less, including VAT. The price must be verifiable in the notice, on mf.gov.cz, or through ČTK. If the notice was issued on time but cannot yet be read and the price cannot o",
+   "decided_by": "The Czech Finance Ministry sets the cap in its Cenový věstník notice. The criterion also accepts mf.gov.cz and ČTK as sources for the figure."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-26T19:22:05Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Czech Finance Ministry must issue a Cenový věstník notice on 28 December 2026 (by 23:59 Europe/Prague) under government regulation 231/2026 Sb. setting the maximum retail price for B7 diesel ('b) nafty') for 29 December 2026 at 40.91 CZK per litre (including VAT) or lower.",
+   "decided_by": "The Finance Ministry's Cenový věstník notice issued on 28 December 2026, as printed directly, published on mf.gov.cz, or reported by ČTK."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-26T19:22:51Z",
+   "ambiguous": true,
+   "scenario": "The printed Cenový věstník shows 40.93 while mf.gov.cz or ČTK reports 40.90 for the same 28 December notice; the criterion lists those sources with or and no priority, so one reader resolves NO from the gazette and another YES from the website or ČTK.",
+   "yes_requires": "A Finance Ministry notice issued on 28 December 2026 by 23:59 Europe/Prague under regulation 231/2026 Sb. must set the B7 diesel ('b) nafty') maximum price including VAT for 29 December 2026 at 40.91 CZK per litre or lower, as printed in Cenový věstník or as given on mf.gov.cz or reported by ČTK.",
+   "decided_by": "The Finance Ministry notice in Cenový věstník, with the figure on mf.gov.cz or a ČTK report as alternative stated sources."
+  }
+ ]
+}
