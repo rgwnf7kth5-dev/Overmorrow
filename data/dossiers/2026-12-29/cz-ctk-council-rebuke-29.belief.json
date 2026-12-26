@@ -1,0 +1,244 @@
+{
+  "claim": "cz-ctk-council-rebuke-29",
+  "model": "claude-opus-5-6",
+  "started_at": "2026-12-26T19:48:24+01:00",
+  "finished_at": "2026-12-26T19:49:17+01:00",
+  "notes": "Protocol deviations: the limit of 8 steps was overrun by one, because the read at n=8 should have been the forced submit; it brought nothing relevant and did not move p. The belief states after each step were written out together at the end of the loop, before the signals file was opened, not after each action.",
+  "steps": [
+    {
+      "n": 1,
+      "action": "data",
+      "target": "node scripts/refdata/slip.mjs other-scheduled",
+      "found": "Slip rate of the class is 0.059; with a judged 0.4 for a formal rebuke if the meeting is held, the prior is 0.38.",
+      "belief": {
+        "p": 0.38,
+        "confidence": "low",
+        "for": [
+          "Slip class other-scheduled 0.059 (15/254), so about 94% that a scheduled event is held on its day — scripts/refdata/slip.mjs other-scheduled"
+        ],
+        "against": [
+          "Judgement, no counted base rate: bodies often take note, ask for a legal opinion or postpone instead of voting a formal rebuke"
+        ],
+        "open": [
+          "why the meeting was called and by whom",
+          "agenda",
+          "majority in the council"
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "action": "search",
+      "target": "Rada ČTK mimořádné jednání 28. prosince Kábele záznam jednání zásah",
+      "found": "Echo24 and MediaGuru confirm by headline an extraordinary meeting because of the intervention.",
+      "belief": {
+        "p": 0.4,
+        "confidence": "low",
+        "for": [
+          "Slip class other-scheduled 0.059 (15/254), so about 94% that a scheduled event is held on its day — scripts/refdata/slip.mjs other-scheduled",
+          "Headline: the meeting is called because of the intervention — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk"
+        ],
+        "against": [
+          "Judgement, no counted base rate: bodies often take note, ask for a legal opinion or postpone instead of voting a formal rebuke"
+        ],
+        "open": [
+          "agenda wording",
+          "positions of the chairman and the director",
+          "majority in the council"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "action": "read",
+      "target": "https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk",
+      "found": "The agenda assesses reasons, legality and competence; the chairman is openly critical, and Kábele relies on the rule that economic matters are private.",
+      "belief": {
+        "p": 0.47,
+        "confidence": "low",
+        "for": [
+          "Slip class other-scheduled 0.059 (15/254), so about 94% that a scheduled event is held on its day — scripts/refdata/slip.mjs other-scheduled",
+          "21 Dec 2026: extraordinary meeting set for 28 Dec; agenda is to assess the reasons, legal basis and competence of the \"unilateral\" intervention — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk",
+          "21 Dec 2026: chairman Soukup calls it a matter of principle about the council's independence and says Kábele acted two days later without consulting the council — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk",
+          "21 Dec 2026: Kábele himself concedes a \"perhaps non-standard step\" — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk"
+        ],
+        "against": [
+          "Judgement, no counted base rate: bodies often take note, ask for a legal opinion or postpone instead of voting a formal rebuke",
+          "21 Dec 2026: the council's rules say current economic matters are always discussed in private, which supports Kábele's reason and exposes the chairman, who raised the case in public — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk"
+        ],
+        "open": [
+          "positions of the other members",
+          "any detail beyond the ČTK text",
+          "draft resolution"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "action": "read",
+      "target": "https://www.mediaguru.cz/rada-ctk-mimoradne-zasedne-kvuli-zasahu-reditele-do-zaznamu-z-jednani",
+      "found": "Same ČTK text; adds a link to the November re-election of Soukup.",
+      "belief": {
+        "p": 0.46,
+        "confidence": "low",
+        "for": [
+          "Slip class other-scheduled 0.059 (15/254), so about 94% that a scheduled event is held on its day — scripts/refdata/slip.mjs other-scheduled",
+          "21 Dec 2026: extraordinary meeting set for 28 Dec; agenda is to assess the reasons, legal basis and competence of the \"unilateral\" intervention — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk",
+          "21 Dec 2026: chairman Soukup calls it a matter of principle about the council's independence and says Kábele acted two days later without consulting the council — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk",
+          "21 Dec 2026: Kábele himself concedes a \"perhaps non-standard step\" — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk"
+        ],
+        "against": [
+          "Judgement, no counted base rate: bodies often take note, ask for a legal opinion or postpone instead of voting a formal rebuke",
+          "21 Dec 2026: the council's rules say current economic matters are always discussed in private, which supports Kábele's reason and exposes the chairman, who raised the case in public — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk",
+          "21 Dec 2026: Soukup says it is not a personal dispute with the director, which leaves room for a mild outcome — https://www.mediaguru.cz/rada-ctk-mimoradne-zasedne-kvuli-zasahu-reditele-do-zaznamu-z-jednani"
+        ],
+        "open": [
+          "how strong the chairman's majority is",
+          "draft resolution",
+          "quorum"
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "action": "search",
+      "target": "předseda Rady ČTK David Soukup zvolen listopad 2026 hlasů členové rady Kábele spor hlasování",
+      "found": "Found the report of the November 2026 election, but nothing on members' views of this dispute.",
+      "belief": {
+        "p": 0.46,
+        "confidence": "low",
+        "for": [
+          "Slip class other-scheduled 0.059 (15/254), so about 94% that a scheduled event is held on its day — scripts/refdata/slip.mjs other-scheduled",
+          "21 Dec 2026: extraordinary meeting set for 28 Dec; agenda is to assess the reasons, legal basis and competence of the \"unilateral\" intervention — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk",
+          "21 Dec 2026: chairman Soukup calls it a matter of principle about the council's independence and says Kábele acted two days later without consulting the council — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk",
+          "21 Dec 2026: Kábele himself concedes a \"perhaps non-standard step\" — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk"
+        ],
+        "against": [
+          "Judgement, no counted base rate: bodies often take note, ask for a legal opinion or postpone instead of voting a formal rebuke",
+          "21 Dec 2026: the council's rules say current economic matters are always discussed in private, which supports Kábele's reason and exposes the chairman, who raised the case in public — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk",
+          "21 Dec 2026: Soukup says it is not a personal dispute with the director, which leaves room for a mild outcome — https://www.mediaguru.cz/rada-ctk-mimoradne-zasedne-kvuli-zasahu-reditele-do-zaznamu-z-jednani"
+        ],
+        "open": [
+          "how strong the chairman's majority is",
+          "draft resolution",
+          "quorum"
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "action": "read",
+      "target": "https://www.mediaguru.cz/predsedou-rady-ctk-byl-na-dalsi-rok-opet-zvolen-david-soukup",
+      "found": "Soukup (nominated by ANO) was re-elected in a secret ballot, Korte and Gáborová are vice-chairs; no vote count is given.",
+      "belief": {
+        "p": 0.47,
+        "confidence": "low",
+        "for": [
+          "Slip class other-scheduled 0.059 (15/254), so about 94% that a scheduled event is held on its day — scripts/refdata/slip.mjs other-scheduled",
+          "21 Dec 2026: extraordinary meeting set for 28 Dec; agenda is to assess the reasons, legal basis and competence of the \"unilateral\" intervention — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk",
+          "21 Dec 2026: chairman Soukup calls it a matter of principle about the council's independence and says Kábele acted two days later without consulting the council — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk",
+          "21 Dec 2026: Kábele himself concedes a \"perhaps non-standard step\" — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk",
+          "11 Nov 2026: Soukup re-elected chairman by secret ballot, so he had a majority of the seven-member council weeks ago — https://www.mediaguru.cz/predsedou-rady-ctk-byl-na-dalsi-rok-opet-zvolen-david-soukup"
+        ],
+        "against": [
+          "Judgement, no counted base rate: bodies often take note, ask for a legal opinion or postpone instead of voting a formal rebuke",
+          "21 Dec 2026: the council's rules say current economic matters are always discussed in private, which supports Kábele's reason and exposes the chairman, who raised the case in public — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk",
+          "21 Dec 2026: Soukup says it is not a personal dispute with the director, which leaves room for a mild outcome — https://www.mediaguru.cz/rada-ctk-mimoradne-zasedne-kvuli-zasahu-reditele-do-zaznamu-z-jednani",
+          "11 Nov 2026: the vote count was not reported; loyalty of the other members on this issue is unknown — https://www.mediaguru.cz/predsedou-rady-ctk-byl-na-dalsi-rok-opet-zvolen-david-soukup"
+        ],
+        "open": [
+          "positions of the other six members",
+          "whether a draft resolution exists",
+          "quorum between Christmas and New Year"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "action": "search",
+      "target": "ctk.cz Rada ČTK program mimořádného zasedání 28. 12. 2026 posouzení jednostranného zásahu generálního ředitele do audiovizuálního záznamu usnesení",
+      "found": "No agenda page and no draft resolution among the results.",
+      "belief": {
+        "p": 0.47,
+        "confidence": "low",
+        "for": [
+          "Slip class other-scheduled 0.059 (15/254), so about 94% that a scheduled event is held on its day — scripts/refdata/slip.mjs other-scheduled",
+          "21 Dec 2026: extraordinary meeting set for 28 Dec; agenda is to assess the reasons, legal basis and competence of the \"unilateral\" intervention — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk",
+          "21 Dec 2026: chairman Soukup calls it a matter of principle about the council's independence and says Kábele acted two days later without consulting the council — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk",
+          "21 Dec 2026: Kábele himself concedes a \"perhaps non-standard step\" — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk",
+          "11 Nov 2026: Soukup re-elected chairman by secret ballot, so he had a majority of the seven-member council weeks ago — https://www.mediaguru.cz/predsedou-rady-ctk-byl-na-dalsi-rok-opet-zvolen-david-soukup"
+        ],
+        "against": [
+          "Judgement, no counted base rate: bodies often take note, ask for a legal opinion or postpone instead of voting a formal rebuke",
+          "21 Dec 2026: the council's rules say current economic matters are always discussed in private, which supports Kábele's reason and exposes the chairman, who raised the case in public — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk",
+          "21 Dec 2026: Soukup says it is not a personal dispute with the director, which leaves room for a mild outcome — https://www.mediaguru.cz/rada-ctk-mimoradne-zasedne-kvuli-zasahu-reditele-do-zaznamu-z-jednani",
+          "11 Nov 2026: the vote count was not reported; loyalty of the other members on this issue is unknown — https://www.mediaguru.cz/predsedou-rady-ctk-byl-na-dalsi-rok-opet-zvolen-david-soukup"
+        ],
+        "open": [
+          "positions of the other six members",
+          "whether a draft resolution exists",
+          "quorum between Christmas and New Year"
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "action": "read",
+      "target": "https://www.mediaguru.cz/cz-ipi-vyzval-radu-ctk-k-nezasahovani-do-prace-agentury",
+      "found": "A 2019 article about an earlier council and director; irrelevant to this claim.",
+      "belief": {
+        "p": 0.47,
+        "confidence": "low",
+        "for": [
+          "Slip class other-scheduled 0.059 (15/254), so about 94% that a scheduled event is held on its day — scripts/refdata/slip.mjs other-scheduled",
+          "21 Dec 2026: extraordinary meeting set for 28 Dec; agenda is to assess the reasons, legal basis and competence of the \"unilateral\" intervention — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk",
+          "21 Dec 2026: chairman Soukup calls it a matter of principle about the council's independence and says Kábele acted two days later without consulting the council — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk",
+          "21 Dec 2026: Kábele himself concedes a \"perhaps non-standard step\" — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk",
+          "11 Nov 2026: Soukup re-elected chairman by secret ballot, so he had a majority of the seven-member council weeks ago — https://www.mediaguru.cz/predsedou-rady-ctk-byl-na-dalsi-rok-opet-zvolen-david-soukup"
+        ],
+        "against": [
+          "Judgement, no counted base rate: bodies often take note, ask for a legal opinion or postpone instead of voting a formal rebuke",
+          "21 Dec 2026: the council's rules say current economic matters are always discussed in private, which supports Kábele's reason and exposes the chairman, who raised the case in public — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk",
+          "21 Dec 2026: Soukup says it is not a personal dispute with the director, which leaves room for a mild outcome — https://www.mediaguru.cz/rada-ctk-mimoradne-zasedne-kvuli-zasahu-reditele-do-zaznamu-z-jednani",
+          "11 Nov 2026: the vote count was not reported; loyalty of the other members on this issue is unknown — https://www.mediaguru.cz/predsedou-rady-ctk-byl-na-dalsi-rok-opet-zvolen-david-soukup"
+        ],
+        "open": [
+          "positions of the other six members",
+          "whether a draft resolution exists",
+          "quorum between Christmas and New Year"
+        ]
+      }
+    },
+    {
+      "n": 9,
+      "action": "submit",
+      "target": null,
+      "found": "Submitted, one step after the limit.",
+      "belief": {
+        "p": 0.47,
+        "confidence": "low",
+        "for": [
+          "Slip class other-scheduled 0.059 (15/254), so about 94% that a scheduled event is held on its day — scripts/refdata/slip.mjs other-scheduled",
+          "21 Dec 2026: extraordinary meeting set for 28 Dec; agenda is to assess the reasons, legal basis and competence of the \"unilateral\" intervention — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk",
+          "21 Dec 2026: chairman Soukup calls it a matter of principle about the council's independence and says Kábele acted two days later without consulting the council — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk",
+          "21 Dec 2026: Kábele himself concedes a \"perhaps non-standard step\" — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk",
+          "11 Nov 2026: Soukup re-elected chairman by secret ballot, so he had a majority of the seven-member council weeks ago — https://www.mediaguru.cz/predsedou-rady-ctk-byl-na-dalsi-rok-opet-zvolen-david-soukup"
+        ],
+        "against": [
+          "Judgement, no counted base rate: bodies often take note, ask for a legal opinion or postpone instead of voting a formal rebuke",
+          "21 Dec 2026: the council's rules say current economic matters are always discussed in private, which supports Kábele's reason and exposes the chairman, who raised the case in public — https://www.echo24.cz/a/H5zVy/zpravy-domov-mimoradne-zasedani-rady-ctk",
+          "21 Dec 2026: Soukup says it is not a personal dispute with the director, which leaves room for a mild outcome — https://www.mediaguru.cz/rada-ctk-mimoradne-zasedne-kvuli-zasahu-reditele-do-zaznamu-z-jednani",
+          "11 Nov 2026: the vote count was not reported; loyalty of the other members on this issue is unknown — https://www.mediaguru.cz/predsedou-rady-ctk-byl-na-dalsi-rok-opet-zvolen-david-soukup"
+        ],
+        "open": [
+          "positions of the other six members",
+          "whether a draft resolution exists",
+          "quorum between Christmas and New Year"
+        ]
+      }
+    }
+  ],
+  "p_blind": 0.47,
+  "p": 0.47,
+  "searches": 3
+}

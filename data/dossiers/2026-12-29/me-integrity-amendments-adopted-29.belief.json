@@ -1,0 +1,193 @@
+{
+  "claim": "me-integrity-amendments-adopted-29",
+  "model": "claude-opus-5-6",
+  "started_at": "2026-12-26T19:48:23+01:00",
+  "finished_at": "2026-12-26T19:49:14+01:00",
+  "steps": [
+    {
+      "n": 1,
+      "action": "data",
+      "target": "pipeline/reference-data/ ; node scripts/refdata/slip.mjs other-scheduled",
+      "found": "Scheduled events of this class slip in about 6% of cases; the two-thirds requirement is a separate, larger risk.",
+      "belief": {
+        "p": 0.6,
+        "confidence": "low",
+        "for": [
+          "Slip class other-scheduled: 15/254 slipped, rate 0.059 — scripts/refdata/slip.mjs"
+        ],
+        "against": [
+          "A two-thirds vote (54 of 81) normally needs votes beyond the governing majority (general knowledge)"
+        ],
+        "open": [
+          "Who supports the amendments?",
+          "Is the vote on the 28 December agenda?"
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "action": "search",
+      "target": "Skupština Crne Gore ustavni amandmani XXIII XXIV provjera integriteta mandatar glasanje 28. decembar 54 glasa",
+      "found": "Results gave an October debate report in Novosti but nothing on the December vote.",
+      "belief": {
+        "p": 0.6,
+        "confidence": "low",
+        "for": [
+          "Slip class other-scheduled: 15/254 slipped, rate 0.059 — scripts/refdata/slip.mjs"
+        ],
+        "against": [
+          "54 of 81 votes needed (claim text)"
+        ],
+        "open": [
+          "Party positions in the Novosti debate report",
+          "Date and agenda of the final vote"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "action": "read",
+      "target": "https://www.novosti.rs/crna-gora/vesti/1661781/nece-biti-svetih-krava-skupstini-crne-gore-vodjena-visesatna-rasprava-ustavnim-promenama",
+      "found": "In the 19 October debate DPS, DNP and URA said they would not vote for the change.",
+      "belief": {
+        "p": 0.45,
+        "confidence": "low",
+        "for": [
+          "Slip class other-scheduled: 15/254 slipped, rate 0.059 — scripts/refdata/slip.mjs"
+        ],
+        "against": [
+          "19 Oct 2026: DPS, DNP and URA said in debate they would not vote for the change — https://www.novosti.rs/crna-gora/vesti/1661781/nece-biti-svetih-krava-skupstini-crne-gore-vodjena-visesatna-rasprava-ustavnim-promenama"
+        ],
+        "open": [
+          "Did the opposition or minority parties change position?",
+          "Results of earlier stages"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "action": "search",
+      "target": "Skupština ustavne promjene provjera integriteta DPS podrška glasanje ponedjeljak dvotrećinska većina decembar 2026 Vijesti CdM",
+      "found": "RTCG and others report that the proposal to amend the Constitution passed.",
+      "belief": {
+        "p": 0.62,
+        "confidence": "low",
+        "for": [
+          "Slip class other-scheduled: 15/254 slipped, rate 0.059 — scripts/refdata/slip.mjs",
+          "Oct 2026: the constitutional change passed an earlier stage — https://rtcg.me/vijesti/politika/894501/prosle-ustavne-promjene-provjera-integriteta-uz-dvotrecinsku-vecinu-za-poseban-zakon.html"
+        ],
+        "against": [
+          "19 Oct 2026: DPS, DNP and URA said in debate they would not vote for the change — https://www.novosti.rs/crna-gora/vesti/1661781/nece-biti-svetih-krava-skupstini-crne-gore-vodjena-visesatna-rasprava-ustavnim-promenama"
+        ],
+        "open": [
+          "How many votes, and whose?",
+          "Which stage was it?"
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "action": "read",
+      "target": "https://rtcg.me/vijesti/politika/894501/prosle-ustavne-promjene-provjera-integriteta-uz-dvotrecinsku-vecinu-za-poseban-zakon.html",
+      "found": "The proposal passed with 56 votes from the majority, independents, minority parties and one European Alliance MP; DPS was opposed.",
+      "belief": {
+        "p": 0.7,
+        "confidence": "medium",
+        "for": [
+          "Slip class other-scheduled: 15/254 slipped, rate 0.059 — scripts/refdata/slip.mjs",
+          "Oct 2026 (after the 19 Oct debate): proposal to amend adopted with 56 votes: majority, independents, minority parties and B. Nenezić (European Alliance) — https://rtcg.me/vijesti/politika/894501/prosle-ustavne-promjene-provjera-integriteta-uz-dvotrecinsku-vecinu-za-poseban-zakon.html",
+          "The majority ties the amendments to closing EU chapter 23 — https://rtcg.me/vijesti/politika/894501/prosle-ustavne-promjene-provjera-integriteta-uz-dvotrecinsku-vecinu-za-poseban-zakon.html"
+        ],
+        "against": [
+          "19 Oct 2026: DPS, DNP and URA said in debate they would not vote for the change — https://www.novosti.rs/crna-gora/vesti/1661781/nece-biti-svetih-krava-skupstini-crne-gore-vodjena-visesatna-rasprava-ustavnim-promenama",
+          "The October vote was taken late at night after hours of pauses; a vote after midnight would count as NO — https://rtcg.me/vijesti/politika/894501/prosle-ustavne-promjene-provjera-integriteta-uz-dvotrecinsku-vecinu-za-poseban-zakon.html",
+          "Minority parties' support came with promised talks on electoral law and the coastal-zone law — https://rtcg.me/vijesti/politika/894501/prosle-ustavne-promjene-provjera-integriteta-uz-dvotrecinsku-vecinu-za-poseban-zakon.html"
+        ],
+        "open": [
+          "Vote on the draft amendments",
+          "Is the final vote set for 28 December?"
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "action": "search",
+      "target": "poslanici amandmani na Ustav Crne Gore integritet kandidata za mandatara sjednica 28. decembra glasanje Ustavni odbor predlog amandmana Mandić",
+      "found": "Found RTCG's live report on the draft-amendment stage; no report of the final sitting.",
+      "belief": {
+        "p": 0.7,
+        "confidence": "medium",
+        "for": [
+          "Slip class other-scheduled: 15/254 slipped, rate 0.059 — scripts/refdata/slip.mjs",
+          "Oct 2026 (after the 19 Oct debate): proposal to amend adopted with 56 votes: majority, independents, minority parties and B. Nenezić (European Alliance) — https://rtcg.me/vijesti/politika/894501/prosle-ustavne-promjene-provjera-integriteta-uz-dvotrecinsku-vecinu-za-poseban-zakon.html",
+          "The majority ties the amendments to closing EU chapter 23 — https://rtcg.me/vijesti/politika/894501/prosle-ustavne-promjene-provjera-integriteta-uz-dvotrecinsku-vecinu-za-poseban-zakon.html"
+        ],
+        "against": [
+          "19 Oct 2026: DPS, DNP and URA said in debate they would not vote for the change — https://www.novosti.rs/crna-gora/vesti/1661781/nece-biti-svetih-krava-skupstini-crne-gore-vodjena-visesatna-rasprava-ustavnim-promenama",
+          "The October vote was taken late at night after hours of pauses; a vote after midnight would count as NO — https://rtcg.me/vijesti/politika/894501/prosle-ustavne-promjene-provjera-integriteta-uz-dvotrecinsku-vecinu-za-poseban-zakon.html",
+          "Minority parties' support came with promised talks on electoral law and the coastal-zone law — https://rtcg.me/vijesti/politika/894501/prosle-ustavne-promjene-provjera-integriteta-uz-dvotrecinsku-vecinu-za-poseban-zakon.html"
+        ],
+        "open": [
+          "Vote total on the draft amendments",
+          "Final vote date"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "action": "read",
+      "target": "https://rtcg.me/vijesti/politika/903358/uzivo-pocela-rasprava-o-ustavnim-amandmanima.html",
+      "found": "The draft amendments were backed by exactly 54 MPs, with one supporter absent; a public debate and a committee proposal follow before the final vote.",
+      "belief": {
+        "p": 0.71,
+        "confidence": "medium",
+        "for": [
+          "Slip class other-scheduled: 15/254 slipped, rate 0.059 — scripts/refdata/slip.mjs",
+          "Oct 2026 (after the 19 Oct debate): proposal to amend adopted with 56 votes: majority, independents, minority parties and B. Nenezić (European Alliance) — https://rtcg.me/vijesti/politika/894501/prosle-ustavne-promjene-provjera-integriteta-uz-dvotrecinsku-vecinu-za-poseban-zakon.html",
+          "Autumn 2026, after the 21 Oct committee session: draft amendments XXIII and XXIV backed by exactly 54, none against or abstaining; the MP Zenka (DUA) was absent but in support — https://rtcg.me/vijesti/politika/903358/uzivo-pocela-rasprava-o-ustavnim-amandmanima.html",
+          "The majority ties the amendments to closing EU chapter 23 — https://rtcg.me/vijesti/politika/894501/prosle-ustavne-promjene-provjera-integriteta-uz-dvotrecinsku-vecinu-za-poseban-zakon.html"
+        ],
+        "against": [
+          "54 is exactly the threshold, so one absence or defection sinks or delays the vote — https://rtcg.me/vijesti/politika/903358/uzivo-pocela-rasprava-o-ustavnim-amandmanima.html",
+          "The October vote was taken late at night after hours of pauses; a vote after midnight would count as NO — https://rtcg.me/vijesti/politika/894501/prosle-ustavne-promjene-provjera-integriteta-uz-dvotrecinsku-vecinu-za-poseban-zakon.html",
+          "Minority parties' support came with promised talks on electoral law and the coastal-zone law — https://rtcg.me/vijesti/politika/894501/prosle-ustavne-promjene-provjera-integriteta-uz-dvotrecinsku-vecinu-za-poseban-zakon.html",
+          "19 Oct 2026: DPS, DNP and URA said in debate they would not vote for the change — https://www.novosti.rs/crna-gora/vesti/1661781/nece-biti-svetih-krava-skupstini-crne-gore-vodjena-visesatna-rasprava-ustavnim-promenama"
+        ],
+        "open": [
+          "Confirmed agenda and time for 28 December (not found)",
+          "Whether all 54-56 supporters attend"
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "action": "submit",
+      "target": "step limit reached",
+      "found": "Submitted: a coalition that has reached the threshold twice, but with almost no margin and no confirmation found of the sitting on the 28th.",
+      "belief": {
+        "p": 0.71,
+        "confidence": "medium",
+        "for": [
+          "Slip class other-scheduled: 15/254 slipped, rate 0.059 — scripts/refdata/slip.mjs",
+          "Oct 2026 (after the 19 Oct debate): proposal to amend adopted with 56 votes: majority, independents, minority parties and B. Nenezić (European Alliance) — https://rtcg.me/vijesti/politika/894501/prosle-ustavne-promjene-provjera-integriteta-uz-dvotrecinsku-vecinu-za-poseban-zakon.html",
+          "Autumn 2026, after the 21 Oct committee session: draft amendments XXIII and XXIV backed by exactly 54, none against or abstaining; the MP Zenka (DUA) was absent but in support — https://rtcg.me/vijesti/politika/903358/uzivo-pocela-rasprava-o-ustavnim-amandmanima.html",
+          "The majority ties the amendments to closing EU chapter 23 — https://rtcg.me/vijesti/politika/894501/prosle-ustavne-promjene-provjera-integriteta-uz-dvotrecinsku-vecinu-za-poseban-zakon.html"
+        ],
+        "against": [
+          "54 is exactly the threshold, so one absence or defection sinks or delays the vote — https://rtcg.me/vijesti/politika/903358/uzivo-pocela-rasprava-o-ustavnim-amandmanima.html",
+          "The October vote was taken late at night after hours of pauses; a vote after midnight would count as NO — https://rtcg.me/vijesti/politika/894501/prosle-ustavne-promjene-provjera-integriteta-uz-dvotrecinsku-vecinu-za-poseban-zakon.html",
+          "Minority parties' support came with promised talks on electoral law and the coastal-zone law — https://rtcg.me/vijesti/politika/894501/prosle-ustavne-promjene-provjera-integriteta-uz-dvotrecinsku-vecinu-za-poseban-zakon.html",
+          "19 Oct 2026: DPS, DNP and URA said in debate they would not vote for the change — https://www.novosti.rs/crna-gora/vesti/1661781/nece-biti-svetih-krava-skupstini-crne-gore-vodjena-visesatna-rasprava-ustavnim-promenama"
+        ],
+        "open": [
+          "Confirmed agenda and time for 28 December (not found)",
+          "Whether all 54-56 supporters attend"
+        ]
+      }
+    }
+  ],
+  "p_blind": 0.71,
+  "p": 0.7,
+  "searches": 3,
+  "note": "Belief states for steps 1-8 were written out together at submit, before the signals file was opened, not one by one after each action."
+}

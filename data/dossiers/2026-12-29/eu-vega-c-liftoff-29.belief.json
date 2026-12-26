@@ -1,0 +1,192 @@
+{
+  "claim": "eu-vega-c-liftoff-29",
+  "model": "claude-opus-5-6",
+  "started_at": "2026-12-26T19:48:22+01:00",
+  "finished_at": "2026-12-26T19:49:02+01:00",
+  "steps": [
+    {
+      "n": 1,
+      "action": "data",
+      "target": "scripts/refdata/slip.mjs launch",
+      "found": "The launch class slips at an estimated 0.411, shaded down slightly because the date is only two days away.",
+      "belief": {
+        "p": 0.65,
+        "confidence": "low",
+        "for": [
+          "Exact date and hour are given two days ahead — claim text"
+        ],
+        "against": [
+          "Launch class slip rate 0.411 (estimate; own record 5 of 10 slipped) — scripts/refdata/slip.mjs launch"
+        ],
+        "open": [
+          "is 28 Dec still the official date",
+          "why any earlier slip happened"
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "action": "search",
+      "target": "Vega-C VV31 IRIDE launch 28 December 2026 Kourou",
+      "found": "A CNES event page for VV31 turned up, with no launch report or new delay in the result titles.",
+      "belief": {
+        "p": 0.65,
+        "confidence": "low",
+        "for": [
+          "CNES has an event page for VV31 — https://cnes.fr/en/node/3008"
+        ],
+        "against": [
+          "Launch class slip rate 0.411 (estimate; own record 5 of 10 slipped) — scripts/refdata/slip.mjs launch"
+        ],
+        "open": [
+          "date and slip history on the CNES page"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "action": "read",
+      "target": "https://cnes.fr/en/node/3008",
+      "found": "CNES gives 28 December 06:44 Kourou, moved from 23 December because Ariane 6 VA272 was delayed.",
+      "belief": {
+        "p": 0.68,
+        "confidence": "medium",
+        "for": [
+          "CNES page read 26 Dec: Avio-operated VV31 with 6 Nimbus SAR set for 28 Dec 06:44 Kourou — https://cnes.fr/en/node/3008"
+        ],
+        "against": [
+          "Launch class slip rate 0.411 (estimate; own record 5 of 10 slipped) — scripts/refdata/slip.mjs launch",
+          "VV31 already moved from 23 to 28 Dec because Ariane 6 VA272, due before it, was delayed — https://cnes.fr/en/node/3008"
+        ],
+        "open": [
+          "has VA272 flown or does it still block the range",
+          "VV27/VV30-style readiness news: any Avio go-ahead or delay on 24-26 Dec",
+          "upper-level wind and rain forecast at Kourou for 28 Dec"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "action": "search",
+      "target": "VA272 Ariane 6 Metop-SGB1 launch postponed new date Vega-C VV31 Avio 28 December",
+      "found": "Result titles say VA272 slipped repeatedly, for weather and then ground equipment, and moved to early 2027.",
+      "belief": {
+        "p": 0.7,
+        "confidence": "medium",
+        "for": [
+          "CNES page read 26 Dec: Avio-operated VV31 with 6 Nimbus SAR set for 28 Dec 06:44 Kourou — https://cnes.fr/en/node/3008"
+        ],
+        "against": [
+          "Launch class slip rate 0.411 (estimate; own record 5 of 10 slipped) — scripts/refdata/slip.mjs launch",
+          "VV31 already moved from 23 to 28 Dec because Ariane 6 VA272, due before it, was delayed — https://cnes.fr/en/node/3008",
+          "Headline in search results only, page not read: repeated Ariane 6 delays at Kourou in December blamed on weather — https://www.clubic.com/actualite-645472-enieme-report-pour-ariane-6-dont-la-derniere-mission-de-2026-est-decidement-pourrie-par-la-meteo.html"
+        ],
+        "open": [
+          "confirm VA272 moved to January",
+          "VV27/VV30-style readiness news: any Avio go-ahead or delay on 24-26 Dec",
+          "upper-level wind and rain forecast at Kourou for 28 Dec"
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "action": "read",
+      "target": "https://www.meteoweb.eu/2026/12/metop-sg-b1-rimane-in-attesa-rinviato-a-gennaio-il-lancio-del-nuovo-satellite-meteorologico-europeo/1002019179/",
+      "found": "MeteoWeb says VA272 is postponed to early January because of a ground-support problem.",
+      "belief": {
+        "p": 0.72,
+        "confidence": "medium",
+        "for": [
+          "CNES page read 26 Dec: Avio-operated VV31 with 6 Nimbus SAR set for 28 Dec 06:44 Kourou — https://cnes.fr/en/node/3008",
+          "23 Dec: VA272 is now postponed to early January over a ground-support problem, so it should no longer precede VV31 on the range (inference) — https://www.meteoweb.eu/2026/12/metop-sg-b1-rimane-in-attesa-rinviato-a-gennaio-il-lancio-del-nuovo-satellite-meteorologico-europeo/1002019179/"
+        ],
+        "against": [
+          "Launch class slip rate 0.411 (estimate; own record 5 of 10 slipped) — scripts/refdata/slip.mjs launch",
+          "VV31 already moved from 23 to 28 Dec because Ariane 6 VA272, due before it, was delayed — https://cnes.fr/en/node/3008",
+          "Headline in search results only, page not read: repeated Ariane 6 delays at Kourou in December blamed on weather — https://www.clubic.com/actualite-645472-enieme-report-pour-ariane-6-dont-la-derniere-mission-de-2026-est-decidement-pourrie-par-la-meteo.html"
+        ],
+        "open": [
+          "VV27/VV30-style readiness news: any Avio go-ahead or delay on 24-26 Dec",
+          "upper-level wind and rain forecast at Kourou for 28 Dec"
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "action": "search",
+      "target": "Avio Vega-C VV31 Nimbus SAR IRIDE lancio 28 dicembre launch readiness review conferma meteo Kourou",
+      "found": "Several 23 December reports give the new date; no result title shows a later delay or a readiness go-ahead.",
+      "belief": {
+        "p": 0.72,
+        "confidence": "medium",
+        "for": [
+          "CNES page read 26 Dec: Avio-operated VV31 with 6 Nimbus SAR set for 28 Dec 06:44 Kourou — https://cnes.fr/en/node/3008",
+          "23 Dec: VA272 is now postponed to early January over a ground-support problem, so it should no longer precede VV31 on the range (inference) — https://www.meteoweb.eu/2026/12/metop-sg-b1-rimane-in-attesa-rinviato-a-gennaio-il-lancio-del-nuovo-satellite-meteorologico-europeo/1002019179/"
+        ],
+        "against": [
+          "Launch class slip rate 0.411 (estimate; own record 5 of 10 slipped) — scripts/refdata/slip.mjs launch",
+          "VV31 already moved from 23 to 28 Dec because Ariane 6 VA272, due before it, was delayed — https://cnes.fr/en/node/3008",
+          "Headline in search results only, page not read: repeated Ariane 6 delays at Kourou in December blamed on weather — https://www.clubic.com/actualite-645472-enieme-report-pour-ariane-6-dont-la-derniere-mission-de-2026-est-decidement-pourrie-par-la-meteo.html"
+        ],
+        "open": [
+          "what Avio said on 23 Dec",
+          "VV27/VV30-style readiness news: any Avio go-ahead or delay on 24-26 Dec",
+          "upper-level wind and rain forecast at Kourou for 28 Dec"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "action": "read",
+      "target": "https://www.italpress.com/il-28-dicembre-la-nuova-data-di-lancio-per-il-volo-vv31/",
+      "found": "Avio set 28 December 06:44 local and said the rocket and satellites are in safe condition; no weather outlook was given.",
+      "belief": {
+        "p": 0.72,
+        "confidence": "medium",
+        "for": [
+          "CNES page read 26 Dec: Avio-operated VV31 with 6 Nimbus SAR set for 28 Dec 06:44 Kourou — https://cnes.fr/en/node/3008",
+          "23 Dec: VA272 is now postponed to early January over a ground-support problem, so it should no longer precede VV31 on the range (inference) — https://www.meteoweb.eu/2026/12/metop-sg-b1-rimane-in-attesa-rinviato-a-gennaio-il-lancio-del-nuovo-satellite-meteorologico-europeo/1002019179/",
+          "23 Dec: Avio fixed 28 Dec 06:44 local; Vega C and the six satellites in safe condition — https://www.italpress.com/il-28-dicembre-la-nuova-data-di-lancio-per-il-volo-vv31/"
+        ],
+        "against": [
+          "Launch class slip rate 0.411 (estimate; own record 5 of 10 slipped) — scripts/refdata/slip.mjs launch",
+          "VV31 already moved from 23 to 28 Dec because Ariane 6 VA272, due before it, was delayed — https://cnes.fr/en/node/3008",
+          "Headline in search results only, page not read: repeated Ariane 6 delays at Kourou in December blamed on weather — https://www.clubic.com/actualite-645472-enieme-report-pour-ariane-6-dont-la-derniere-mission-de-2026-est-decidement-pourrie-par-la-meteo.html",
+          "No readiness confirmation or weather outlook dated 24-26 Dec was found"
+        ],
+        "open": [
+          "VV27/VV30-style readiness news: any Avio go-ahead or delay on 24-26 Dec",
+          "upper-level wind and rain forecast at Kourou for 28 Dec"
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "action": "submit",
+      "target": "p_blind",
+      "found": "Submitted at the step limit with no new information.",
+      "belief": {
+        "p": 0.72,
+        "confidence": "medium",
+        "for": [
+          "CNES page read 26 Dec: Avio-operated VV31 with 6 Nimbus SAR set for 28 Dec 06:44 Kourou — https://cnes.fr/en/node/3008",
+          "23 Dec: VA272 is now postponed to early January over a ground-support problem, so it should no longer precede VV31 on the range (inference) — https://www.meteoweb.eu/2026/12/metop-sg-b1-rimane-in-attesa-rinviato-a-gennaio-il-lancio-del-nuovo-satellite-meteorologico-europeo/1002019179/",
+          "23 Dec: Avio fixed 28 Dec 06:44 local; Vega C and the six satellites in safe condition — https://www.italpress.com/il-28-dicembre-la-nuova-data-di-lancio-per-il-volo-vv31/"
+        ],
+        "against": [
+          "Launch class slip rate 0.411 (estimate; own record 5 of 10 slipped) — scripts/refdata/slip.mjs launch",
+          "VV31 already moved from 23 to 28 Dec because Ariane 6 VA272, due before it, was delayed — https://cnes.fr/en/node/3008",
+          "Headline in search results only, page not read: repeated Ariane 6 delays at Kourou in December blamed on weather — https://www.clubic.com/actualite-645472-enieme-report-pour-ariane-6-dont-la-derniere-mission-de-2026-est-decidement-pourrie-par-la-meteo.html",
+          "No readiness confirmation or weather outlook dated 24-26 Dec was found"
+        ],
+        "open": [
+          "VV27/VV30-style readiness news: any Avio go-ahead or delay on 24-26 Dec",
+          "upper-level wind and rain forecast at Kourou for 28 Dec"
+        ]
+      }
+    }
+  ],
+  "p_blind": 0.72,
+  "p": 0.69,
+  "searches": 3
+}
