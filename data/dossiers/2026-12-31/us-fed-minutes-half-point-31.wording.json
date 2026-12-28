@@ -1,0 +1,32 @@
+{
+ "claim": "The minutes of the Fed's 8–9 December meeting, published on Wednesday 30 December 2026, say that at least one participant favoured, could have supported or saw a possible case for a rate increase larger than a quarter point.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-28T19:23:11Z",
+   "ambiguous": true,
+   "scenario": "If the minutes say that some participants 'did not rule out' a 50-basis-point increase at a later meeting, one reader could take that as saying they considered it a live option, while another could read it as merely declining to exclude it, without saying it was worth considering.",
+   "yes_requires": "The Fed must publish the official minutes of the 8–9 December 2026 FOMC meeting on federalreserve.gov within the stated 30 December Washington-time window. The minutes must indicate that at least one FOMC participant favored, could have supported, or saw a possible case for a single increase of more than 25 basis points in the federal funds target range, at that meeting or a later one.",
+   "decided_by": "The publication timing on federalreserve.gov and the text of the official minutes, not press summaries. If the minutes were published in the window but cannot yet be read, the claim stays pending."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-28T19:23:50Z",
+   "ambiguous": true,
+   "scenario": "The minutes contain standard optionality or risk-management language about future meetings—for example, stating that some participants stressed the need to 'preserve the option' or 'not rule out' moving in increments larger than 25 basis points if an upside inflation shock occurred—causing readers to disagree on whether routine contingency hedging counts as seeing a larger single increase as 'possibly appropriate, warranted or worth considering'.",
+   "yes_requires": "The minutes of the 8–9 December 2026 FOMC meeting must be published on federalreserve.gov on Wednesday 30 December 2026 (by 23:59 America/New_York time) and state that at least one participant favoured, preferred, could have supported, would have considered, or saw as possibly appropriate, warranted, or worth considering a single-meeting increase of more than 25 basis points in the federal funds t",
+   "decided_by": "The official text of the 8–9 December 2026 FOMC meeting minutes published on federalreserve.gov."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-28T19:26:59Z",
+   "ambiguous": true,
+   "scenario": "The minutes say only that a few participants “raised the possibility” of a 50 basis point increase, or that someone “could see a case for a larger increase” later, without a listed attitude or an explicit single step above 25 basis points. One reader maps that onto “would have considered” or “saw as worth considering”; the other treats it as mere discussion or a faster path with nobody in favour, which the criterion excludes.",
+   "yes_requires": "The minutes of the FOMC meeting of 8–9 December 2026 must be published on federalreserve.gov by 23:59 Washington time on Wednesday 30 December 2026, and their text must say that one or more participants favoured, preferred, could have supported, would have considered, or saw as possibly appropriate, warranted, or worth considering a single increase of more than 25 basis points in the federal funds",
+   "decided_by": "The text of those minutes on federalreserve.gov, not press summaries."
+  }
+ ]
+}

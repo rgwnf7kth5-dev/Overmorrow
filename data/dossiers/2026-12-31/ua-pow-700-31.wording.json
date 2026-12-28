@@ -1,0 +1,32 @@
+{
+ "claim": "At least 700 Ukrainians, prisoners of war and civilians together, return to Ukraine in prisoner exchanges with Russia on Wednesday 30 December 2026 (Kyiv time).",
+ "runs": [
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-28T19:22:57Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "At least 700 living prisoners of war and civilians in total must return to Ukraine from Russian captivity on 30 December 2026 (between 00:00 and 23:59 Kyiv time) in a prisoner exchange with Russia or a release announced together with it.",
+   "decided_by": "Official counts reported by President Zelensky or Ukraine's Coordination Headquarters for the Treatment of Prisoners of War, with the Coordination Headquarters' count prevailing if they differ."
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-28T19:22:59Z",
+   "ambiguous": true,
+   "scenario": "The Headquarters reports that 690 people returned in an exchange and, in the same bulletin, reports that 15 civilians returned that day through a separate release. One reader counts all 705 because the release was announced alongside the exchange. Another counts only 690 because the bulletin lists the release separately and does not present it as part of the same deal.",
+   "yes_requires": "At least 700 living people in total, including both prisoners of war and civilians, must return to Ukraine from Russian captivity on 30 December 2026, Kyiv time, through an exchange with Russia or a release announced together with it. Returned bodies and people who return on 31 December or later do not count.",
+   "decided_by": "The count reported by President Zelensky or Ukraine’s Coordination Headquarters for the Treatment of Prisoners of War. If their counts differ, the Headquarters’ count controls. If an exchange occurred"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-28T19:24:21Z",
+   "ambiguous": true,
+   "scenario": "The Coordination Headquarters reports that 720 people returned in the 30 December exchange, while the same facts show the last group entered Ukraine after midnight on 31 December Kyiv time and is included in that 720. One reader treats the Headquarters' count as decisive and resolves YES; another excludes the 31 December arrivals and resolves NO.",
+   "yes_requires": "At least 700 living people, prisoners of war and civilians combined, return to Ukraine from Russian captivity on 30 December 2026 between 00:00 and 23:59 Kyiv time, in an exchange with Russia or a release announced together with that exchange, and the designated official count for that day is 700 or higher.",
+   "decided_by": "The count given by President Zelensky or Ukraine's Coordination Headquarters for the Treatment of Prisoners of War; if those counts differ, the Coordination Headquarters' count."
+  }
+ ]
+}

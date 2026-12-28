@@ -1,0 +1,32 @@
+{
+ "claim": "In its decision on the 2027 finance law delivered by 23:59 Paris time on Wednesday 30 December 2026, France's Conseil constitutionnel blocks, at least in part, the taxation of severance pay above 48,060 euros already received in 2026, by striking down the provision or by a binding reservation of interpretation.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-28T19:23:54Z",
+   "ambiguous": true,
+   "scenario": "If a qualifying decision is dated and released at 21:00 Paris time on 28 December, a reader applying the criterion’s 19:00 start on 28 December would resolve YES, while a reader applying the event window’s midnight start on 29 December would resolve NO.",
+   "yes_requires": "The Conseil constitutionnel must issue a decision in case 2026-919 DC by 23:59 Paris time on 30 December 2026 that strikes down all or part of Article 2’s one-ceiling cap on the income-tax exemption for severance pay, or imposes a binding reservation excluding at least some severance payments received in 2026 from the cap. Censure of unrelated provisions does not count. The criterion and the event",
+   "decided_by": "The Conseil constitutionnel’s ruling, as documented in its official decision or press release, or reported by AFP, Le Monde, LCP or Public Sénat. If a decision was delivered within the applicable wind"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-28T19:24:10Z",
+   "ambiguous": true,
+   "scenario": "The criterion accepts a decision between 19:00 on 28 December and 23:59 on 30 December 2026, whereas the event window begins at 00:00 on 29 December 2026 and states the claim is NO if the event does not happen in that window. If the Conseil constitutionnel delivers its decision on the evening of 28 December (moreover, decisions are officially dated only by calendar day, without a timestamp), readers would disagree on whether the start-time condition is met.",
+   "yes_requires": "In case 2026-919 DC on the 2027 finance law, delivered by 23:59 Paris time on 30 December 2026, France's Conseil constitutionnel either declares the Article 2 provisions capping the income-tax exemption of severance payments unconstitutional in whole or in part, or upholds them with a reservation of interpretation that excludes at least some severance payments received in 2026.",
+   "decided_by": "France's Conseil constitutionnel, verified via the decision text or press release on conseil-constitutionnel.fr or reports by AFP, Le Monde, LCP, or Public Sénat."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-28T19:26:46Z",
+   "ambiguous": true,
+   "scenario": "The decision declares the cap provisions unconstitutional but only in part, or modulates the effects in time, so the new cap still applies to every severance payment received in 2026 that those provisions cover: one reader treats any whole-or-partial declaration of unconstitutionality as YES under (a), while another applies the NO rule because the cap remains applicable to all covered 2026 payments. Separately, a decision delivered at 20:00 on 28 December is inside the criterion's start time but outside the event window that begins at 00:00 on 29 December and makes the claim NO if the event fa",
+   "yes_requires": "A decision in case 2026-919 DC on the 2027 finance law, dated between 19:00 Paris time on 28 December 2026 and 23:59 Paris time on 30 December 2026, in which the Conseil constitutionnel, regarding the Article 2 provisions that cap the income-tax exemption for severance payments (indemnités de rupture du contrat de travail, CGI art. 80 duodecies) at one annual social-security ceiling, either declar",
+   "decided_by": "The Conseil constitutionnel, as shown by the decision text or the press release on conseil-constitutionnel.fr, or by reports from AFP, Le Monde, LCP or Public Sénat."
+  }
+ ]
+}

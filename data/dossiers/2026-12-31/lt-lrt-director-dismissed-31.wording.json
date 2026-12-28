@@ -1,0 +1,32 @@
+{
+ "claim": "By 23:59 Vilnius time on Wednesday 30 December 2026 the council of the Lithuanian public broadcaster LRT adopts a decision ending Monika Garbačiauskaitė-Budrienė's term as director general early: either it dismisses her, or it approves her departure by mutual agreement with her.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-28T19:25:01Z",
+   "ambiguous": true,
+   "scenario": "If the council adopts a qualifying decision on 29 December, one reader could resolve YES because it was adopted 'by' the 30 December deadline, while another could resolve NO because the explicit event window starts at midnight on 30 December and excludes earlier decisions.",
+   "yes_requires": "The LRT council must adopt a decision dismissing Monika Garbačiauskaitė-Budrienė as director general or approving her departure by mutual agreement on terms she has accepted. A listed source must report the decision; the adoption time, not the reporting time or her last day in office, determines whether it falls within the stated 30 December window.",
+   "decided_by": "The LRT council adopts the qualifying decision. LRT (lrt.lt), BNS, ELTA, Delfi, 15min, or tv3.lt provides the reporting used to verify it."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-28T19:25:21Z",
+   "ambiguous": true,
+   "scenario": "If the LRT council adopts the dismissal or mutual-agreement decision ahead of schedule on 28 or 29 December 2026, the claim and criterion ('By 23:59 Vilnius time on Wednesday 30 December 2026') resolve to YES, whereas the event window starts at 2026-12-30T00:00:00+02:00 and explicitly states that the claim is NO if the event does not happen in that window.",
+   "yes_requires": "The LRT council must adopt a decision dismissing Monika Garbačiauskaitė-Budrienė as director general or approving the end of her employment by mutual agreement on terms she has accepted, by 23:59 Vilnius time on 30 December 2026.",
+   "decided_by": "An official decision of the LRT council, as reported by LRT (lrt.lt), BNS, ELTA, Delfi, 15min, or tv3.lt."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-28T19:26:56Z",
+   "ambiguous": true,
+   "scenario": "The council adopts a qualifying dismissal or accepted mutual-agreement decision on 29 December 2026, or at any other time before 30 December. One reader treats the criterion's 'by 23:59 on 30 December' as a deadline already met and resolves YES; another applies the event window, which covers only 30 December and says the claim is NO if the event falls outside it, and resolves NO.",
+   "yes_requires": "The LRT council adopts a decision that dismisses Monika Garbačiauskaitė-Budrienė as director general, or that approves the end of her employment by mutual agreement on terms she has accepted, and that adoption is reported by LRT (lrt.lt), BNS, ELTA, Delfi, 15min or tv3.lt. Under the criterion this must occur by 23:59 Europe/Vilnius on 30 December 2026; her later last day in office, and any review,",
+   "decided_by": "The LRT council adopts the decision; resolution depends on reporting by LRT (lrt.lt), BNS, ELTA, Delfi, 15min or tv3.lt."
+  }
+ ]
+}

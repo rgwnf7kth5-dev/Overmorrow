@@ -1,0 +1,32 @@
+{
+ "claim": "INE's flash estimate, published on 30 December 2026, puts Spain's annual consumer price inflation (CPI) in December 2026 below November's 4.0%, that is, at 3.9% or lower.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-28T19:24:25Z",
+   "ambiguous": true,
+   "scenario": "If INE publishes the release at 08:55 CET on 30 December and reports 3.9%, one reader could resolve YES because the criterion says publication on that date by 23:59 CET is sufficient, while another could resolve NO because the event window starts at 09:00 CET.",
+   "yes_requires": "INE publishes its December 2026 CPI flash estimate on 30 December 2026, within the stated 09:00–23:59 CET event window, and the release reports an annual general CPI rate of 3.9% or lower to one decimal. If the release was published in time but cannot be read by the deadline, the claim stays pending.",
+   "decided_by": "INE’s official December 2026 CPI flash release, using its publication time and the annual rate for the general CPI as printed. The harmonised index, core inflation, monthly change and later revisions "
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-28T19:24:48Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "INE must publish its flash estimate of the December 2026 CPI (indicador adelantado del IPC) on 30 December 2026 (between 09:00 and 23:59 CET), and the annual rate of the general CPI printed in that release, to one decimal place, must be 3.9% or lower.",
+   "decided_by": "Spain's National Statistics Institute (INE) in its December 2026 flash CPI release (indicador adelantado del IPC)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-28T19:25:37Z",
+   "ambiguous": true,
+   "scenario": "If INE publishes the flash estimate at 08:45 Europe/Madrid on 30 December 2026 with a general CPI annual rate of 3.8%, one reader resolves YES because the criterion counts any publication that day by 23:59 CET, while another resolves NO because the event window starts at 09:00 and says the claim is NO if the event falls outside it.",
+   "yes_requires": "INE publishes the December 2026 CPI flash estimate (indicador adelantado del IPC) on 30 December 2026 by 23:59 CET, and the annual rate of the general CPI printed in it, to one decimal, is 3.9% or lower.",
+   "decided_by": "INE, via the annual general-CPI rate printed in that flash estimate."
+  }
+ ]
+}

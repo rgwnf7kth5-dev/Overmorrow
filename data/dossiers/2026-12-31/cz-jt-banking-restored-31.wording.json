@@ -1,0 +1,32 @@
+{
+ "claim": "By 23:59 (Prague time) on Wednesday 30 December 2026 J&T Banka again makes its internet banking or its mobile banking, restricted after cyberattacks, available to clients in the Czech Republic at least in part, according to the bank or Czech media: clients, or some of them, can log in and view their accounts or make payments.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-28T19:26:52Z",
+   "ambiguous": true,
+   "scenario": "Suppose the bank confirms that access returned at 05:15 on 29 December and stayed available, and its login page was observed offering a login at 06:00. One reader could resolve YES because access was available during the window and the login page was observed then. Another could resolve NO because the actual restoration occurred before 05:30 and the criterion says the restoration time controls.",
+   "yes_requires": "Between 05:30 on 29 December and 23:59 on 30 December 2026, Prague time, J&T Banka must restore either internet or mobile banking for at least some clients in the Czech Republic. Clients must be able to log in and view their accounts or make payments. Read-only access is enough, and a later shutdown does not undo a YES.",
+   "decided_by": "J&T Banka or a Czech news outlet must confirm qualifying access. The bank’s login page counts if it offers a login instead of an outage notice when checked during the window, unless the bank or Czech "
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-28T19:26:56Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Between 05:30 on 29 December and 23:59 on 30 December 2026 (Prague time), J&T Banka's internet banking or mobile banking must be restored for at least some clients in the Czech Republic so that they can log in and at least view their accounts (or the login page ib.jtbank.cz must offer a login screen instead of an outage notice during this window without subsequent reports that logins still failed)",
+   "decided_by": "J&T Banka (via its websites including ib.jtbank.cz, social media, client messages, or quoted statements) or Czech news outlets (such as ČTK, ČT24, Seznam Zprávy, Novinky, or others)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-28T19:29:53Z",
+   "ambiguous": true,
+   "scenario": "The bank states that Czech internet banking was restored for clients at 18:00 on 30 December 2026, while ČTK reports that clients still could not log in through 23:59 that day and that both channels returned only on 31 December. One careful reader treats the bank’s statement as enough for YES under the either-source rule; another treats the contradiction as NO under the still-down example, or as leaving the claim undecided.",
+   "yes_requires": "J&T Banka or a Czech news outlet states that at some time from 05:30 on 29 December 2026 through 23:59 on 30 December 2026 (Europe/Prague) internet banking or mobile banking was again available to clients in the Czech Republic at least in part: one channel is enough, access for only some clients is enough, and logging in and viewing accounts is enough even if payments do not work. A login page tha",
+   "decided_by": "Statements by J&T Banka (its websites including ib.jtbank.cz, social networks, client messages, or quoted statements) or by a Czech news outlet (ČTK, ČT24, Seznam Zprávy, Novinky, or another)."
+  }
+ ]
+}
