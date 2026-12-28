@@ -358,7 +358,7 @@
           "main": true,
           "label": "Ukraine and Russia exchange prisoners on Wednesday",
           "text": "Ukraine and Russia carry out a prisoner exchange on Wednesday 30 December 2026 (Kyiv time).",
-          "criterion": "YES if prisoners are handed over in both directions between Ukraine and Russia on 30 December 2026, between 00:00 and 23:59 Kyiv time, as stated by President Zelensky, Ukraine's Coordination Headquarters for the Treatment of Prisoners of War or Russia's Ministry of Defence. Any number counts, and one stage of a longer exchange is enough. Returns of bodies and one-way releases do not count. NO if no such exchange takes place on 30 December, including when it is moved to 31 December or later. The day of the handover decides, not the time of the report; if an exchange was held that day but the statements cannot yet be read, the claim stays pending.",
+          "criterion": "YES if prisoners are handed over in both directions between Ukraine and Russia on 30 December 2026, between 00:00 and 23:59 Kyiv time, as stated by President Zelensky, Ukraine's Coordination Headquarters for the Treatment of Prisoners of War or Russia's Ministry of Defence. Any number counts, and one stage of a longer exchange is enough. Returns of bodies and one-way releases do not count. If these sources disagree on the day of the handover or on whether prisoners went both ways that day, the Coordination Headquarters' account decides; a day given in Moscow time is converted to Kyiv time where the hour is stated. NO if no such exchange takes place on 30 December, including when it is moved to 31 December or later. The day of the handover decides, not the time of the report; if an exchange was held that day but the statements cannot yet be read, the claim stays pending.",
           "resolution_source": "Statements of President Zelensky and the Coordination Headquarters for the Treatment of Prisoners of War or the Russian Ministry of Defence, as carried by the Kyiv Independent (https://kyivindependent.com/tag/prisoner-exchange/), Ukrinform, Interfax-Ukraine, TASS or Meduza",
           "schedule": "reported",
           "slip_class": "negotiation-round",
@@ -373,7 +373,7 @@
           "cs": {
             "label": "Ukrajina a Rusko si ve středu vymění zajatce",
             "text": "Ukrajina a Rusko uskuteční ve středu 30. prosince 2026 (kyjevského času) výměnu zajatců.",
-            "criterion": "ANO, pokud si Ukrajina a Rusko 30. prosince 2026 mezi 00:00 a 23:59 kyjevského času navzájem předají zajatce, jak uvede prezident Zelenskyj, ukrajinský Koordinační štáb pro zacházení s válečnými zajatci nebo ruské ministerstvo obrany. Počítá se jakýkoli počet a stačí jedna etapa delší výměny. Předání těl a jednostranná propuštění se nepočítají. NE, pokud se taková výměna 30. prosince neuskuteční, a to i když se přesune na 31. prosince nebo později. Rozhoduje den předání, ne čas zprávy; pokud se výměna ten den konala, ale prohlášení zatím nelze přečíst, tvrzení zůstává nevyhodnocené."
+            "criterion": "ANO, pokud si Ukrajina a Rusko 30. prosince 2026 mezi 00:00 a 23:59 kyjevského času navzájem předají zajatce, jak uvede prezident Zelenskyj, ukrajinský Koordinační štáb pro zacházení s válečnými zajatci nebo ruské ministerstvo obrany. Počítá se jakýkoli počet a stačí jedna etapa delší výměny. Předání těl a jednostranná propuštění se nepočítají. Pokud se tyto zdroje rozcházejí v tom, kterého dne k předání došlo nebo zda se ten den předávalo oběma směry, rozhoduje údaj Koordinačního štábu; den uvedený v moskevském čase se převede na kyjevský čas, je-li uvedena hodina. NE, pokud se taková výměna 30. prosince neuskuteční, a to i když se přesune na 31. prosince nebo později. Rozhoduje den předání, ne čas zprávy; pokud se výměna ten den konala, ale prohlášení zatím nelze přečíst, tvrzení zůstává nevyhodnocené."
           },
           "dossier": "data/dossiers/2026-12-31/ua-pow-exchange-31.md",
           "signals": "data/dossiers/2026-12-31/ua-pow-exchange-31.signals.md",
@@ -532,6 +532,17 @@
               "reran": false,
               "note": "Not decisive under EDITOR step 4: the confirmed facts are added to the dossier for the morning run; the forecasters did not rerun and the spread stands."
             }
+          },
+          "wording_check": {
+            "at": "2026-12-28T20:16:06Z",
+            "flagged_by": [
+              "openai",
+              "google",
+              "xai"
+            ],
+            "changed": true,
+            "was": "YES if prisoners are handed over in both directions between Ukraine and Russia on 30 December 2026, between 00:00 and 23:59 Kyiv time, as stated by President Zelensky, Ukraine's Coordination Headquarters for the Treatment of Prisoners of War or Russia's Ministry of Defence. Any number counts, and one stage of a longer exchange is enough. Returns of bodies and one-way releases do not count. NO if no such exchange takes place on 30 December, including when it is moved to 31 December or later. The day of the handover decides, not the time of the report; if an exchange was held that day but the statements cannot yet be read, the claim stays pending.",
+            "why": "xAI's scenario is real: the listed sources could disagree on the day or on whether the swap went both ways that day, and the criterion did not say which decides; the Coordination Headquarters now decides, and a Moscow-time date is converted where the hour is given (Google). OpenAI's 23:59:30 case is not real: 'between 00:00 and 23:59' with 'the day of the handover decides' covers the whole day."
           }
         },
         {
@@ -763,6 +774,24 @@
                   "trace": "data/dossiers/2026-12-31/ua-pow-700-31.research.json"
                 }
               ]
+            },
+            "external_check": {
+              "at": "2026-12-28T20:14:38Z",
+              "providers": [
+                "openai",
+                "google"
+              ],
+              "facts_listed": 14,
+              "facts_confirmed": 4,
+              "added": [
+                "https://t.me/s/David_Arakhamia/447",
+                "https://unn.ua/news/ukraina-hotuietsia-do-novoho-etapu-obminu-polonenymy-na-tli-informatsiinykh-provokatsii-rf-koordshtab",
+                "https://lb.ua/news/2026/12/23/790584_zelenskiy_proviv_telefonnu.html",
+                "https://t.me/s/David_Arakhamia/443"
+              ],
+              "reforecast": false,
+              "before": 0.487,
+              "note": "no decisive fact; confirmed facts added to the dossier for the morning run (PLANNER step 12.4)"
             }
           }
         }
@@ -1008,6 +1037,24 @@
                   "trace": "data/dossiers/2026-12-31/us-fed-minutes-further-rises-31.research.json"
                 }
               ]
+            },
+            "external_check": {
+              "at": "2026-12-28T20:14:38Z",
+              "providers": [
+                "openai",
+                "google"
+              ],
+              "facts_listed": 12,
+              "facts_confirmed": 4,
+              "added": [
+                "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+                "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+                "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
+                "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+              ],
+              "reforecast": false,
+              "before": 0.585,
+              "note": "no decisive fact; confirmed facts added to the dossier for the morning run (PLANNER step 12.4)"
             }
           }
         },
@@ -1017,7 +1064,7 @@
           "main": false,
           "label": "Fed minutes: someone backed or was open to a rise of more than a quarter point",
           "text": "The minutes of the Fed's 8–9 December meeting, published on Wednesday 30 December 2026, say that at least one participant favoured, could have supported or saw a possible case for a rate increase larger than a quarter point.",
-          "criterion": "YES if the minutes of the FOMC meeting of 8–9 December 2026, published on federalreserve.gov by 23:59 Washington time on Wednesday 30 December 2026, say that one or more participants favoured, preferred, could have supported, would have considered, or saw as possibly appropriate, warranted or worth considering a single increase in the target range for the federal funds rate of more than 25 basis points, at the December meeting or at a later one. Words such as \"50 basis points\", \"1/2 percentage point\", \"more than 25 basis points\" or \"a larger increase\" (at one meeting) all count, whatever the quantity word and even if the participant finally backed the quarter point. NO if the published minutes contain no such statement. These do not qualify: several quarter-point steps added together; a call for a higher or faster path that names no larger single step; an argument against a larger step with nobody in favour; statements about staff, market participants, market pricing or surveys. NO also if the minutes are not published in that window. The text of the minutes decides, not press summaries; if they were published in the window but cannot yet be read, the claim stays pending.",
+          "criterion": "YES if the minutes of the FOMC meeting of 8–9 December 2026, published on federalreserve.gov by 23:59 Washington time on Wednesday 30 December 2026, say that one or more participants favoured, preferred, could have supported, would have considered, or saw as possibly appropriate, warranted or worth considering a single increase in the target range for the federal funds rate of more than 25 basis points, at the December meeting or at a later one. Words such as \"50 basis points\", \"1/2 percentage point\", \"more than 25 basis points\" or \"a larger increase\" (at one meeting) all count, whatever the quantity word and even if the participant finally backed the quarter point. Also counted, as seeing such a step as possibly appropriate: participants who \"raised the possibility\" of, \"did not rule out\", \"saw a case for\", or wanted to \"keep open\" or \"preserve the option\" of a single increase of more than 25 basis points, also when tied to a condition such as unfavourable inflation data. Not counted: a general statement that the Committee should be prepared to adjust policy, or to act more forcefully, that names no single step larger than 25 basis points. NO if the published minutes contain no such statement. These do not qualify: several quarter-point steps added together; a call for a higher or faster path that names no larger single step; an argument against a larger step with nobody in favour; statements about staff, market participants, market pricing or surveys. NO also if the minutes are not published in that window. The text of the minutes decides, not press summaries; if they were published in the window but cannot yet be read, the claim stays pending.",
           "resolution_source": "Text of the minutes on federalreserve.gov (https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm, address inferred; linked from https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)",
           "schedule": "official",
           "slip_class": "central-bank-decision",
@@ -1033,7 +1080,7 @@
           "cs": {
             "label": "Zápis Fedu: někdo podporoval nebo připouštěl zvýšení o více než čtvrt bodu",
             "text": "V zápisu ze zasedání Fedu z 8. a 9. prosince, zveřejněném ve středu 30. prosince 2026, stojí, že alespoň jeden účastník upřednostňoval, mohl podpořit nebo považoval za případně vhodné zvýšení sazeb o více než čtvrt procentního bodu.",
-            "criterion": "ANO, pokud zápis ze zasedání FOMC z 8. a 9. prosince 2026, zveřejněný na federalreserve.gov do středy 30. prosince 2026 23:59 washingtonského času, uvádí, že jeden nebo více účastníků upřednostňovalo, preferovalo, mohlo podpořit, bylo by ochotno zvážit nebo považovalo za případně vhodné, opodstatněné či hodné úvahy jednorázové zvýšení cílového pásma základní sazby o více než 25 bazických bodů, a to na prosincovém nebo některém pozdějším zasedání. Počítají se výrazy jako „50 basis points“, „1/2 percentage point“, „more than 25 basis points“ nebo „a larger increase“ (na jednom zasedání), bez ohledu na výraz množství a i tehdy, pokud účastník nakonec podpořil čtvrt bodu. NE, pokud zveřejněný zápis žádné takové tvrzení neobsahuje. Nepočítá se: součet několika čtvrtbodových kroků; požadavek vyšší nebo rychlejší dráhy sazeb bez zmínky o větším jednorázovém kroku; argument proti většímu kroku, pokud nikdo nebyl pro; tvrzení o pracovnících Fedu, účastnících trhu, tržních cenách nebo průzkumech. NE také tehdy, pokud zápis v této lhůtě nevyjde. Rozhoduje text zápisu, ne novinová shrnutí; pokud ve lhůtě vyšel, ale zatím si jej nelze přečíst, tvrzení zůstává nevyhodnocené."
+            "criterion": "ANO, pokud zápis ze zasedání FOMC z 8. a 9. prosince 2026, zveřejněný na federalreserve.gov do středy 30. prosince 2026 23:59 washingtonského času, uvádí, že jeden nebo více účastníků upřednostňovalo, preferovalo, mohlo podpořit, bylo by ochotno zvážit nebo považovalo za případně vhodné, opodstatněné či hodné úvahy jednorázové zvýšení cílového pásma základní sazby o více než 25 bazických bodů, a to na prosincovém nebo některém pozdějším zasedání. Počítají se výrazy jako „50 basis points“, „1/2 percentage point“, „more than 25 basis points“ nebo „a larger increase“ (na jednom zasedání), bez ohledu na výraz množství a i tehdy, pokud účastník nakonec podpořil čtvrt bodu. Jako zvážení takového kroku se počítá také, pokud účastníci „raised the possibility“, „did not rule out“, „saw a case for“ nebo chtěli „keep open“ či „preserve the option“ jednorázového zvýšení o více než 25 bazických bodů, i s podmínkou (například nepříznivá data o inflaci). Nepočítá se obecné tvrzení, že výbor má být připraven politiku upravit nebo jednat důrazněji, které nezmiňuje žádný jednorázový krok větší než 25 bazických bodů. NE, pokud zveřejněný zápis žádné takové tvrzení neobsahuje. Nepočítá se: součet několika čtvrtbodových kroků; požadavek vyšší nebo rychlejší dráhy sazeb bez zmínky o větším jednorázovém kroku; argument proti většímu kroku, pokud nikdo nebyl pro; tvrzení o pracovnících Fedu, účastnících trhu, tržních cenách nebo průzkumech. NE také tehdy, pokud zápis v této lhůtě nevyjde. Rozhoduje text zápisu, ne novinová shrnutí; pokud ve lhůtě vyšel, ale zatím si jej nelze přečíst, tvrzení zůstává nevyhodnocené."
           },
           "dossier": "data/dossiers/2026-12-31/us-fed-minutes-half-point-31.md",
           "signals": "data/dossiers/2026-12-31/us-fed-minutes-half-point-31.signals.md",
@@ -1234,7 +1281,35 @@
                   "trace": "data/dossiers/2026-12-31/us-fed-minutes-half-point-31.research.json"
                 }
               ]
+            },
+            "external_check": {
+              "at": "2026-12-28T20:14:38Z",
+              "providers": [
+                "openai",
+                "google"
+              ],
+              "facts_listed": 11,
+              "facts_confirmed": 3,
+              "added": [
+                "https://news.bloomberglaw.com/banking-law/waller-says-fed-should-consider-half-point-rate-hike-1",
+                "https://stockanalysis.com/news/us-cpi-rises-october-2026/",
+                "https://www.foxbusiness.com/economy/us-jobs-report-november-2026"
+              ],
+              "reforecast": false,
+              "before": 0.624,
+              "note": "no decisive fact; confirmed facts added to the dossier for the morning run (PLANNER step 12.4)"
             }
+          },
+          "wording_check": {
+            "at": "2026-12-28T20:16:06Z",
+            "flagged_by": [
+              "openai",
+              "google",
+              "xai"
+            ],
+            "changed": true,
+            "was": "YES if the minutes of the FOMC meeting of 8–9 December 2026, published on federalreserve.gov by 23:59 Washington time on Wednesday 30 December 2026, say that one or more participants favoured, preferred, could have supported, would have considered, or saw as possibly appropriate, warranted or worth considering a single increase in the target range for the federal funds rate of more than 25 basis points, at the December meeting or at a later one. Words such as \"50 basis points\", \"1/2 percentage point\", \"more than 25 basis points\" or \"a larger increase\" (at one meeting) all count, whatever the quantity word and even if the participant finally backed the quarter point. NO if the published minutes contain no such statement. These do not qualify: several quarter-point steps added together; a call for a higher or faster path that names no larger single step; an argument against a larger step with nobody in favour; statements about staff, market participants, market pricing or surveys. NO also if the minutes are not published in that window. The text of the minutes decides, not press summaries; if they were published in the window but cannot yet be read, the claim stays pending.",
+            "why": "Real: all three named hedged phrasings ('raised the possibility', 'did not rule out', 'preserve the option') that the list of attitudes did not settle. They are now counted, as the claim text already covers anyone who 'saw a possible case' for a larger step, and the October minutes' conditional wording ('could warrant consideration ... if') was of this kind; generic readiness language without a larger single step stays out. What is forecast is unchanged."
           }
         }
       ],
@@ -1294,7 +1369,7 @@
           "main": true,
           "label": "France's Conseil constitutionnel rules on the 2027 budget by Wednesday",
           "text": "France's Conseil constitutionnel delivers its decision on the 2027 finance law (loi de finances pour 2027, case 2026-919 DC) by 23:59 Paris time on Wednesday 30 December 2026.",
-          "criterion": "YES if the Conseil constitutionnel delivers its decision in case 2026-919 DC (loi de finances pour 2027) between 19:00 on Monday 28 December and 23:59 on Wednesday 30 December 2026, Paris time, whatever the decision says about the law; the date the decision bears (its title date, \"rendu public le\") decides, as shown on conseil-constitutionnel.fr or in the Conseil's press release, or as reported by AFP, Le Monde, LCP or Public Sénat. NO if no decision in that case has been delivered by 23:59 on 30 December, for example because it is delivered on 31 December. A decision on the social-security financing law (2026-918 DC) or on any other law does not count. If a decision was delivered in the window but cannot yet be read, the claim stays pending.",
+          "criterion": "YES if the Conseil constitutionnel delivers its decision in case 2026-919 DC (loi de finances pour 2027) between 00:00 on Tuesday 29 December and 23:59 on Wednesday 30 December 2026, Paris time, whatever the decision says about the law; the day on which it is made public (\"rendu public le\", or the day of the Conseil's press release) decides, and the date in its title only where no such day is shown, as shown on conseil-constitutionnel.fr or in the Conseil's press release, or as reported by AFP, Le Monde, LCP or Public Sénat. NO if no decision in that case has been delivered by 23:59 on 30 December, for example because it is delivered on 31 December. (No decision had been made public by 21:13 Paris time on 28 December; one made public later that evening would come before this edition and fall outside the window.) A decision on the social-security financing law (2026-918 DC) or on any other law does not count. If a decision was delivered in the window but cannot yet be read, the claim stays pending.",
           "kind": "binary",
           "resolution_source": "Decision 2026-919 DC and press release on https://www.conseil-constitutionnel.fr/ ; reports by AFP, Le Monde, LCP (https://lcp.fr/) or Public Sénat (https://www.publicsenat.fr/)",
           "schedule": "reported",
@@ -1310,7 +1385,7 @@
           "cs": {
             "label": "Francouzská Ústavní rada do středy rozhodne o rozpočtu na rok 2027",
             "text": "Francouzská Ústavní rada (Conseil constitutionnel) vydá do středy 30. prosince 2026 23:59 pařížského času rozhodnutí o finančním zákoně na rok 2027 (loi de finances pour 2027, věc 2026-919 DC).",
-            "criterion": "ANO, pokud Ústavní rada vydá rozhodnutí ve věci 2026-919 DC (loi de finances pour 2027) mezi pondělím 28. prosince 19:00 a středou 30. prosince 2026 23:59 pařížského času, ať o zákoně rozhodne jakkoli; rozhoduje datum, které rozhodnutí nese (datum v názvu, „rendu public le“), podle webu conseil-constitutionnel.fr nebo tiskové zprávy rady, případně podle AFP, Le Monde, LCP nebo Public Sénat. NE, pokud v této věci do 30. prosince 23:59 žádné rozhodnutí nepadne, například proto, že je rada vydá 31. prosince. Rozhodnutí o zákoně o financování sociálního zabezpečení (2026-918 DC) ani o jiném zákoně se nepočítá. Pokud rozhodnutí ve lhůtě padlo, ale ještě si je nelze přečíst, zůstává tvrzení otevřené."
+            "criterion": "ANO, pokud Ústavní rada vydá rozhodnutí ve věci 2026-919 DC (loi de finances pour 2027) mezi úterým 29. prosince 00:00 a středou 30. prosince 2026 23:59 pařížského času, ať o zákoně rozhodne jakkoli; rozhoduje den, kdy bylo rozhodnutí zveřejněno („rendu public le“ nebo den tiskové zprávy rady), a datum v názvu jen tam, kde takový den uveden není, podle webu conseil-constitutionnel.fr nebo tiskové zprávy rady, případně podle AFP, Le Monde, LCP nebo Public Sénat. NE, pokud v této věci do 30. prosince 23:59 žádné rozhodnutí nepadne, například proto, že je rada vydá 31. prosince. (Do 28. prosince 21:13 pařížského času žádné rozhodnutí zveřejněno nebylo; rozhodnutí zveřejněné později téhož večera by předešlo tomuto vydání a do lhůty by nespadalo.) Rozhodnutí o zákoně o financování sociálního zabezpečení (2026-918 DC) ani o jiném zákoně se nepočítá. Pokud rozhodnutí ve lhůtě padlo, ale ještě si je nelze přečíst, zůstává tvrzení otevřené."
           },
           "dossier": "data/dossiers/2026-12-31/fr-conseil-plf-ruling-31.md",
           "signals": "data/dossiers/2026-12-31/fr-conseil-plf-ruling-31.signals.md",
@@ -1435,6 +1510,17 @@
               "note": "The forecasters' p_held (geometric mean 0.952) is below the published figure after the calibration; p_held is raised to keep the product equal to the published figure."
             },
             "disagreement": null
+          },
+          "wording_check": {
+            "at": "2026-12-28T20:16:06Z",
+            "flagged_by": [
+              "openai",
+              "google",
+              "xai"
+            ],
+            "changed": true,
+            "was": "YES if the Conseil constitutionnel delivers its decision in case 2026-919 DC (loi de finances pour 2027) between 19:00 on Monday 28 December and 23:59 on Wednesday 30 December 2026, Paris time, whatever the decision says about the law; the date the decision bears (its title date, \"rendu public le\") decides, as shown on conseil-constitutionnel.fr or in the Conseil's press release, or as reported by AFP, Le Monde, LCP or Public Sénat. NO if no decision in that case has been delivered by 23:59 on 30 December, for example because it is delivered on 31 December. A decision on the social-security financing law (2026-918 DC) or on any other law does not count. If a decision was delivered in the window but cannot yet be read, the claim stays pending.",
+            "why": "Real: the criterion opened at 19:00 on 28 December while the event window (and the validator's rule that the event falls on day D or later) opens at 00:00 on 29 December, so a decision on the evening of 28 December could be read either way; the criterion now matches the window, and none had been made public by 21:13 on 28 December (conseil-constitutionnel.fr checked by this run). Google's second point is also real: title date and day made public could differ; the day made public now decides."
           }
         },
         {
@@ -1442,7 +1528,7 @@
           "main": false,
           "label": "France's Conseil constitutionnel blocks the retroactive tax on severance pay",
           "text": "In its decision on the 2027 finance law delivered by 23:59 Paris time on Wednesday 30 December 2026, France's Conseil constitutionnel blocks, at least in part, the taxation of severance pay above 48,060 euros already received in 2026, by striking down the provision or by a binding reservation of interpretation.",
-          "criterion": "YES if, in a decision in case 2026-919 DC (loi de finances pour 2027) dated between 19:00 on 28 December and 23:59 on 30 December 2026, Paris time, the Conseil constitutionnel does either of the following about the provisions of Article 2 that cap the income-tax exemption of severance payments (indemnités de rupture du contrat de travail, Article 80 duodecies of the tax code) at one annual social-security ceiling: (a) declares them contrary to the Constitution in whole or in part, or (b) declares them conform only under a reservation of interpretation (réserve d'interprétation) that excludes from the new cap at least some severance payments received in 2026. NO if the decision leaves the new cap applicable to all the 2026 payments it covers (the provisions are declared conform without such a reservation, or are not censured), or if no decision in the case has been delivered by 23:59 on 30 December. Censure of other parts of Article 2 (for example the income-tax scale or sick-pay taxation) or of other articles does not count. Source: the text of the decision or the press release on conseil-constitutionnel.fr, or reports by AFP, Le Monde, LCP or Public Sénat. If a decision was delivered in the window but cannot yet be read, the claim stays pending.",
+          "criterion": "YES if, in a decision in case 2026-919 DC (loi de finances pour 2027) made public between 00:00 on 29 December and 23:59 on 30 December 2026, Paris time (the day it is made public decides, as for the decision itself), the Conseil constitutionnel does either of the following about the provisions of Article 2 that cap the income-tax exemption of severance payments (indemnités de rupture du contrat de travail, Article 80 duodecies of the tax code) at one annual social-security ceiling: (a) declares them contrary to the Constitution in whole or in part, so that the new cap no longer applies to at least some severance payments received in 2026 (a partial censure, or one whose effect is deferred, that still leaves the cap applying to all the 2026 payments it covered is NO), or (b) declares them conform only under a reservation of interpretation (réserve d'interprétation) that excludes from the new cap at least some severance payments received in 2026. NO if the decision leaves the new cap applicable to all the 2026 payments it covers (the provisions are declared conform without such a reservation, or are not censured), or if no decision in the case has been delivered by 23:59 on 30 December. Censure of other parts of Article 2 (for example the income-tax scale or sick-pay taxation) or of other articles does not count. Source: the text of the decision or the press release on conseil-constitutionnel.fr, or reports by AFP, Le Monde, LCP or Public Sénat. If a decision was delivered in the window but cannot yet be read, the claim stays pending.",
           "kind": "binary",
           "resolution_source": "Decision 2026-919 DC and press release on https://www.conseil-constitutionnel.fr/ ; reports by AFP, Le Monde, LCP (https://lcp.fr/) or Public Sénat (https://www.publicsenat.fr/)",
           "schedule": "reported",
@@ -1458,7 +1544,7 @@
           "cs": {
             "label": "Francouzská Ústavní rada zablokuje zpětné zdanění odstupného",
             "text": "Francouzská Ústavní rada (Conseil constitutionnel) v rozhodnutí o finančním zákoně na rok 2027, které vydá do středy 30. prosince 2026 23:59 pařížského času, alespoň zčásti zablokuje zdanění odstupného nad 48 060 eur vyplaceného už v roce 2026, a to zrušením ustanovení, nebo závaznou interpretační výhradou.",
-            "criterion": "ANO, pokud Ústavní rada v rozhodnutí ve věci 2026-919 DC (loi de finances pour 2027) s datem mezi 28. prosincem 19:00 a 30. prosincem 2026 23:59 pařížského času učiní s ustanoveními článku 2, která omezují osvobození odstupného od daně z příjmů (indemnités de rupture du contrat de travail, článek 80 duodecies daňového zákoníku) na jeden roční strop sociálního zabezpečení, jedno z následujícího: a) prohlásí je zcela nebo zčásti za protiústavní, nebo b) prohlásí je za ústavní jen s interpretační výhradou (réserve d'interprétation), která z nového stropu vyjímá alespoň část odstupného vyplaceného v roce 2026. NE, pokud podle rozhodnutí nový strop platí pro všechny výplaty z roku 2026, na které se vztahuje (rada ustanovení potvrdí bez takové výhrady nebo je nezruší), nebo pokud v této věci do 30. prosince 23:59 žádné rozhodnutí nepadne. Zrušení jiných částí článku 2 (například daňových pásem nebo zdanění nemocenských dávek) nebo jiných článků se nepočítá. Zdroj: text rozhodnutí nebo tisková zpráva na conseil-constitutionnel.fr, případně zprávy AFP, Le Monde, LCP nebo Public Sénat. Pokud rozhodnutí ve lhůtě padlo, ale ještě si je nelze přečíst, zůstává tvrzení otevřené."
+            "criterion": "ANO, pokud Ústavní rada v rozhodnutí ve věci 2026-919 DC (loi de finances pour 2027) zveřejněném mezi 29. prosincem 00:00 a 30. prosincem 2026 23:59 pařížského času (rozhoduje den zveřejnění, jako u rozhodnutí samotného) učiní s ustanoveními článku 2, která omezují osvobození odstupného od daně z příjmů (indemnités de rupture du contrat de travail, článek 80 duodecies daňového zákoníku) na jeden roční strop sociálního zabezpečení, jedno z následujícího: a) prohlásí je zcela nebo zčásti za protiústavní tak, že se nový strop přestane vztahovat alespoň na část odstupného vyplaceného v roce 2026 (částečné zrušení nebo zrušení s odloženou účinností, po kterém strop dál platí pro všechny výplaty z roku 2026, na které se vztahoval, je NE), nebo b) prohlásí je za ústavní jen s interpretační výhradou (réserve d'interprétation), která z nového stropu vyjímá alespoň část odstupného vyplaceného v roce 2026. NE, pokud podle rozhodnutí nový strop platí pro všechny výplaty z roku 2026, na které se vztahuje (rada ustanovení potvrdí bez takové výhrady nebo je nezruší), nebo pokud v této věci do 30. prosince 23:59 žádné rozhodnutí nepadne. Zrušení jiných částí článku 2 (například daňových pásem nebo zdanění nemocenských dávek) nebo jiných článků se nepočítá. Zdroj: text rozhodnutí nebo tisková zpráva na conseil-constitutionnel.fr, případně zprávy AFP, Le Monde, LCP nebo Public Sénat. Pokud rozhodnutí ve lhůtě padlo, ale ještě si je nelze přečíst, zůstává tvrzení otevřené."
           },
           "dossier": "data/dossiers/2026-12-31/fr-conseil-severance-struck-31.md",
           "signals": "data/dossiers/2026-12-31/fr-conseil-severance-struck-31.signals.md",
@@ -1634,7 +1720,36 @@
                   "trace": "data/dossiers/2026-12-31/fr-conseil-severance-struck-31.research.json"
                 }
               ]
+            },
+            "external_check": {
+              "at": "2026-12-28T20:14:38Z",
+              "providers": [
+                "openai",
+                "google"
+              ],
+              "facts_listed": 12,
+              "facts_confirmed": 5,
+              "added": [
+                "https://www.senat.fr/rap/r26-284/r26-2847.html",
+                "https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites",
+                "https://cpmeparis.fr/loi-de-finances-pour-2027-cession-reprise-et-remuneration-du-dirigeant-de-pme/",
+                "https://www.senat.fr/dossier-legislatif/ppl26-289.html"
+              ],
+              "reforecast": false,
+              "before": 0.41,
+              "note": "no decisive fact; confirmed facts added to the dossier for the morning run (PLANNER step 12.4)"
             }
+          },
+          "wording_check": {
+            "at": "2026-12-28T20:16:06Z",
+            "flagged_by": [
+              "openai",
+              "google",
+              "xai"
+            ],
+            "changed": true,
+            "was": "YES if, in a decision in case 2026-919 DC (loi de finances pour 2027) dated between 19:00 on 28 December and 23:59 on 30 December 2026, Paris time, the Conseil constitutionnel does either of the following about the provisions of Article 2 that cap the income-tax exemption of severance payments (indemnités de rupture du contrat de travail, Article 80 duodecies of the tax code) at one annual social-security ceiling: (a) declares them contrary to the Constitution in whole or in part, or (b) declares them conform only under a reservation of interpretation (réserve d'interprétation) that excludes from the new cap at least some severance payments received in 2026. NO if the decision leaves the new cap applicable to all the 2026 payments it covers (the provisions are declared conform without such a reservation, or are not censured), or if no decision in the case has been delivered by 23:59 on 30 December. Censure of other parts of Article 2 (for example the income-tax scale or sick-pay taxation) or of other articles does not count. Source: the text of the decision or the press release on conseil-constitutionnel.fr, or reports by AFP, Le Monde, LCP or Public Sénat. If a decision was delivered in the window but cannot yet be read, the claim stays pending.",
+            "why": "Two real scenarios. All three: the 19:00 start on 28 December conflicted with the event window opening at 00:00 on 29 December; aligned (no decision by 21:13 on 28 December). xAI: a partial censure, or one deferred in time, could leave every 2026 payment capped, so (a) and the NO rule pointed different ways; (a) now requires that at least some 2026 payments escape the cap, which is what the claim text says ('blocks, at least in part, the taxation ... already received in 2026')."
           }
         }
       ],
@@ -1938,13 +2053,13 @@
           "main": true,
           "label": "The council of Lithuania's LRT ends the director general's term on Wednesday",
           "text": "By 23:59 Vilnius time on Wednesday 30 December 2026 the council of the Lithuanian public broadcaster LRT adopts a decision ending Monika Garbačiauskaitė-Budrienė's term as director general early: either it dismisses her, or it approves her departure by mutual agreement with her.",
-          "criterion": "YES if, by 23:59 Vilnius time on Wednesday 30 December 2026, the LRT council adopts a decision that dismisses Monika Garbačiauskaitė-Budrienė as director general, or approves the end of her employment by mutual agreement on terms she has accepted, as reported by LRT (lrt.lt), BNS, ELTA, Delfi, 15min or tv3.lt. The adoption of the decision counts, whatever the date on which she leaves office and whatever any later request for review, appeal or court case. NO if by then the council has adopted no such decision: the proposal does not get the required votes, the vote or the meeting is postponed or cancelled, there is no quorum, or the council only approves terms she has not accepted, continues talks, or adopts a warning, reprimand, suspension or call to resign; a resignation she submits on her own without a council decision on a mutual agreement does not count as YES. The day of the decision decides, not the time of the report: if a decision was taken in the window but its content is not yet known, the claim stays pending.",
+          "criterion": "YES if, between 00:00 on Tuesday 29 December and 23:59 on Wednesday 30 December 2026, Vilnius time, the LRT council adopts a decision that dismisses Monika Garbačiauskaitė-Budrienė as director general, or approves the end of her employment by mutual agreement on terms she has accepted, as reported by LRT (lrt.lt), BNS, ELTA, Delfi, 15min or tv3.lt. The adoption of the decision counts, whatever the date on which she leaves office and whatever any later request for review, appeal or court case. NO if by then the council has adopted no such decision: the proposal does not get the required votes, the vote or the meeting is postponed or cancelled, there is no quorum, or the council only approves terms she has not accepted, continues talks, or adopts a warning, reprimand, suspension or call to resign; a resignation she submits on her own without a council decision on a mutual agreement does not count as YES. The day of the decision decides, not the time of the report: if a decision was taken in the window but its content is not yet known, the claim stays pending.",
           "resolution_source": "LRT (lrt.lt, lrt.lt/en), BNS, ELTA, Delfi, 15min, tv3.lt",
           "schedule": "official",
           "slip_class": "other-scheduled",
           "tz": "Europe/Vilnius",
           "event_window": {
-            "start": "2026-12-30T00:00:00+02:00",
+            "start": "2026-12-29T00:00:00+02:00",
             "end": "2026-12-30T23:59:00+02:00"
           },
           "publishes": "Closed remote meeting, 13:00 Vilnius time (12:00 Paris) according to a journalists' campaign page; no publication time announced. In September and October the chairman gave the result to agencies the same day, between mid-afternoon and 20:00 Vilnius time.",
@@ -1953,7 +2068,7 @@
           "cs": {
             "label": "Rada litevské LRT ve středu ukončí funkční období generální ředitelky",
             "text": "Rada litevského veřejnoprávního vysílatele LRT do středy 30. prosince 2026 23:59 vilniuského času přijme rozhodnutí, kterým předčasně ukončí funkční období generální ředitelky Moniky Garbačiauskaitė-Budrienė: buď ji odvolá, nebo schválí její odchod dohodou.",
-            "criterion": "ANO, pokud rada LRT do středy 30. prosince 2026 23:59 vilniuského času přijme rozhodnutí, kterým Moniku Garbačiauskaitė-Budrienė odvolá z funkce generální ředitelky, nebo schválí ukončení jejího pracovního poměru dohodou za podmínek, které ona přijala, jak o tom informuje LRT (lrt.lt), BNS, ELTA, Delfi, 15min nebo tv3.lt. Počítá se přijetí rozhodnutí bez ohledu na den, kdy ředitelka funkci opustí, a na pozdější žádost o přezkum, odvolání nebo soudní spor. NE, pokud rada do té doby žádné takové rozhodnutí nepřijme: návrh nezíská potřebný počet hlasů, hlasování nebo zasedání se odloží či zruší, rada není usnášeníschopná, nebo jen schválí podmínky, které ředitelka nepřijala, pokračuje v jednání či přijme upozornění, důtku, dočasné zproštění výkonu funkce nebo výzvu k rezignaci; rezignace, kterou by ředitelka podala sama bez rozhodnutí rady o dohodě, se jako ANO nepočítá. Rozhoduje den rozhodnutí, ne čas zprávy: pokud rozhodnutí v této době padne, ale jeho obsah ještě není znám, tvrzení zůstává nevyhodnocené."
+            "criterion": "ANO, pokud rada LRT mezi úterým 29. prosince 00:00 a středou 30. prosince 2026 23:59 vilniuského času přijme rozhodnutí, kterým Moniku Garbačiauskaitė-Budrienė odvolá z funkce generální ředitelky, nebo schválí ukončení jejího pracovního poměru dohodou za podmínek, které ona přijala, jak o tom informuje LRT (lrt.lt), BNS, ELTA, Delfi, 15min nebo tv3.lt. Počítá se přijetí rozhodnutí bez ohledu na den, kdy ředitelka funkci opustí, a na pozdější žádost o přezkum, odvolání nebo soudní spor. NE, pokud rada do té doby žádné takové rozhodnutí nepřijme: návrh nezíská potřebný počet hlasů, hlasování nebo zasedání se odloží či zruší, rada není usnášeníschopná, nebo jen schválí podmínky, které ředitelka nepřijala, pokračuje v jednání či přijme upozornění, důtku, dočasné zproštění výkonu funkce nebo výzvu k rezignaci; rezignace, kterou by ředitelka podala sama bez rozhodnutí rady o dohodě, se jako ANO nepočítá. Rozhoduje den rozhodnutí, ne čas zprávy: pokud rozhodnutí v této době padne, ale jeho obsah ještě není znám, tvrzení zůstává nevyhodnocené."
           },
           "dossier": "data/dossiers/2026-12-31/lt-lrt-director-dismissed-31.md",
           "signals": "data/dossiers/2026-12-31/lt-lrt-director-dismissed-31.signals.md",
@@ -2164,7 +2279,35 @@
                   "trace": "data/dossiers/2026-12-31/lt-lrt-director-dismissed-31.research.json"
                 }
               ]
+            },
+            "external_check": {
+              "at": "2026-12-28T20:14:38Z",
+              "providers": [
+                "openai",
+                "google"
+              ],
+              "facts_listed": 12,
+              "facts_confirmed": 3,
+              "added": [
+                "https://apie.lrt.lt/tarybos-posedzio-darbotvarke",
+                "https://apie.lrt.lt/api/uploads/Tarybos_neeilinio_posedzio_darbotvarke_12_30_33e4c4d763.docx",
+                "https://www.vz.lt/rinkodara/2026/12/28/kulturos-komiteto-posedis-be-kvorumo-su-apribotais-pasisakymais-4-tarybos-nariai-nepalaiko-sprendimu-594674"
+              ],
+              "reforecast": false,
+              "before": 0.527,
+              "note": "no decisive fact; confirmed facts added to the dossier for the morning run (PLANNER step 12.4)"
             }
+          },
+          "wording_check": {
+            "at": "2026-12-28T20:16:06Z",
+            "flagged_by": [
+              "openai",
+              "google",
+              "xai"
+            ],
+            "changed": true,
+            "was": "YES if, by 23:59 Vilnius time on Wednesday 30 December 2026, the LRT council adopts a decision that dismisses Monika Garbačiauskaitė-Budrienė as director general, or approves the end of her employment by mutual agreement on terms she has accepted, as reported by LRT (lrt.lt), BNS, ELTA, Delfi, 15min or tv3.lt. The adoption of the decision counts, whatever the date on which she leaves office and whatever any later request for review, appeal or court case. NO if by then the council has adopted no such decision: the proposal does not get the required votes, the vote or the meeting is postponed or cancelled, there is no quorum, or the council only approves terms she has not accepted, continues talks, or adopts a warning, reprimand, suspension or call to resign; a resignation she submits on her own without a council decision on a mutual agreement does not count as YES. The day of the decision decides, not the time of the report: if a decision was taken in the window but its content is not yet known, the claim stays pending.",
+            "why": "Real: the criterion said 'by 23:59 on 30 December' while the event window opened at 00:00 on 30 December, so a decision on 29 December would be YES by one reading and NO by the other. The window now opens at 00:00 on 29 December (day D, the earliest the validator allows) and the criterion names it; the scheduled meeting is on 30 December, so what is forecast is unchanged."
           }
         }
       ],
@@ -2450,6 +2593,23 @@
                   "trace": "data/dossiers/2026-12-31/ro-budget-promulgated-31.research.json"
                 }
               ]
+            },
+            "external_check": {
+              "at": "2026-12-28T20:14:38Z",
+              "providers": [
+                "openai",
+                "google"
+              ],
+              "facts_listed": 12,
+              "facts_confirmed": 3,
+              "added": [
+                "https://adevarul.ro/adevarul-juridic/este-constitutionala-asumarea-raspunderii-2580689.html",
+                "https://vremeanoua.ro/guvernul-a-scapat-de-motiunea-de-cenzura-buget-2027/",
+                "https://agerpres.ro/politic/2026/12/28/peiu-aur-argumentul-constitutional-al-sezizarii-noastre-la-ccr-privind-modalitatea-de-adoptare-a-leg--1625918"
+              ],
+              "reforecast": false,
+              "before": 0.687,
+              "note": "no decisive fact; confirmed facts added to the dossier for the morning run (PLANNER step 12.4)"
             }
           }
         }
