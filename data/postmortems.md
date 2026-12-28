@@ -69,6 +69,8 @@ We said the unemployment-benefit cut would stay stuck in the Chamber on 23 Octob
 
 ## Claim design
 
+- 2026-12-28 · eu-gas-storage-level-26 (edition 2026-12-26): the criterion took "the value as first read by the resolver" in a window (25 Dec 19:00 – 27 Dec 05:00) that ended before the resolver's run, and the mirrors show only the latest gas day, so no resolver reading existed and the desk's in-window reading (54.74%, gasspeicherkarte.de, recorded in the planning file) had to stand in; tie a daily-overwritten value to a source with a dated archive (AGSI+ by gas day, BFE CSV) or to "first published for that gas day", not to the resolver's reading time.
+
 - 2026-11-30 · il-utj-30 (edition 2026-11-30): "formally open coalition negotiations with that approval" did not say whether further meetings in talks already under way before the window (JPost, 28 Nov) count as a formal opening, and the one report calling the 29 Nov meeting the first formal talks (Times of Israel) could not be read; name a datable act (a published rabbinic ruling, a signed negotiating framework) and say that talks begun before the window do not count.
 
 - 2026-11-01: us-midterms-early-40m-28 was voided: its criterion needed the figure of a tracker update that the source does not keep (no history, no archive), so the claim could not be checked after the fact. A criterion must name a figure that will still be readable when the resolver comes, or name the archive (Wayback) and require it at freeze.

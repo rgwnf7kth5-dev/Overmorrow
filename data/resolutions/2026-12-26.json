@@ -1,0 +1,129 @@
+{
+  "edition": "2026-12-26",
+  "meta": {
+    "unreachable": [
+      "apnews.com (refuses scripted reading; AP copy read on pbs.org)",
+      "gasspeicher.app (403)"
+    ],
+    "pending": []
+  },
+  "results": [
+    {
+      "claim": "ru-ua-truce-clashes-26",
+      "outcome": "measured",
+      "value": 74,
+      "evidence": "https://www.ukrinform.net/rubric-ato/4199034-general-staff-reports-74-combat-clashes-on-front-line-over-past-day.html",
+      "note": "Ukrinform, citing the General Staff's Facebook update as of 08:00 on Saturday 26 December, reports 74 combat clashes over the past day.",
+      "resolved_at": "2026-12-28T05:12:00+01:00",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both read 74 clashes from the same 08:00 update."
+      }
+    },
+    {
+      "claim": "va-urbi-crowd-26",
+      "outcome": "measured",
+      "value": 25,
+      "evidence": "https://www.pbs.org/newshour/world/pope-leo-xivs-christmas-message-decries-suffering-of-children-in-ukraine-gaza-and-sudan",
+      "note": "No figure attributed to the Holy See Press Office, Gendarmerie or police was found and ANSA, LaPresse and AGI gave none, so the unattributed AP figure ('some 25,000 faithful gathered in St. Peter's Square', AP copy carried by PBS; apnews.com refuses scripted reading) counts ahead of Vatican News's 'circa 30 mila'.",
+      "resolved_at": "2026-12-28T05:12:00+01:00",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "I had first taken Vatican News's 30,000; on a second look the AP report (via PBS) gives some 25,000 in the square, and AP ranks before Vatican News in the criterion's fallback order, so I changed the value to 25."
+      }
+    },
+    {
+      "claim": "va-urbi-names-iran-26",
+      "outcome": "no",
+      "evidence": "https://www.vatican.va/content/leo-xiv/en/messages/urbi/documents/20261225-urbi-et-orbi-natale.html",
+      "note": "The official English and Italian texts of the 25 December Urbi et Orbi name Ukraine, Gaza and Sudan but contain no 'Iran', 'Iranian' or 'Iranians', including in the greetings.",
+      "resolved_at": "2026-12-28T05:12:00+01:00",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both find no mention of Iran in the official text."
+      }
+    },
+    {
+      "claim": "eu-gas-storage-level-26",
+      "outcome": "measured",
+      "value": 54.74,
+      "evidence": "https://gasspeicherkarte.de/gasspeicher-europa",
+      "note": "The earliest reading in the window, taken by the desk from gasspeicherkarte.de (AGSI+ mirror) on 26 December and recorded in the planning file, was 54.74% (provisional) for gas day 24 December; the BFE cross-check CSV gives 54.7 for that gas day; the resolver made no reading of his own inside the window, so the recorded in-window reading was taken as the first reading.",
+      "resolved_at": "2026-12-28T05:12:00+01:00",
+      "held": true,
+      "ambiguous": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both report 54.74% for gas day 24 December from AGSI+ mirrors published on 25 December, matching the recorded reading."
+      }
+    },
+    {
+      "claim": "eu-gas-storage-below-545-26",
+      "outcome": "no",
+      "evidence": "https://gasspeicherkarte.de/gasspeicher-europa",
+      "note": "The value settling eu-gas-storage-level-26 is 54.74% (BFE cross-check 54.7), which is above 54.50%, so the claim is NO.",
+      "resolved_at": "2026-12-28T05:12:00+01:00",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both give 54.74% / 54.7% for gas day 24 December, above the threshold."
+      }
+    },
+    {
+      "claim": "cz-andel-pane-2-viewers-26",
+      "outcome": "measured",
+      "value": 1.53,
+      "evidence": "https://www.lupa.cz/aktuality/jistota-je-jistota-na-bozi-hod-nejvic-divaku-prilakal-andel-pane-2/",
+      "note": "Lupa.cz (10:57, 26 December) and MediaGuru report from the ATO overnight data that Anděl Páně 2 on ČT1 averaged 1.53 million viewers aged four and over (reach 2.2 million does not count); Česká televize's press release gives the same 1.53 million.",
+      "resolved_at": "2026-12-28T05:12:00+01:00",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both give 1.53 million from the ČT press release and MediaGuru."
+      }
+    },
+    {
+      "claim": "cz-tmobile-data-growth-26",
+      "outcome": "yes",
+      "evidence": "https://www.ceskenoviny.cz/zpravy/cesi-si-letos-na-stedry-den-volali-mene-nez-loni-prali-si-pres-socialni-site/2919632",
+      "note": "ČTK on 25 December quotes T-Mobile's Johana Valtrová that data traffic in T-Mobile's network on Christmas Eve rose by eight percent year on year (T-Mobile's release gives 8.36%).",
+      "resolved_at": "2026-12-28T05:12:00+01:00",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both cite T-Mobile's 25 December release showing an increase."
+      }
+    }
+  ]
+}
