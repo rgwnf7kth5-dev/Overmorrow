@@ -1,0 +1,592 @@
+{
+ "edition": "2026-12-31",
+ "frozen_at": "2026-12-29T21:46:50+01:00",
+ "summary": "Both sides and the US now say the last 700-for-700 prisoner exchange will be split over 30 and 31 December, so the chance that at least 700 Ukrainians return on Wednesday alone falls from 55% to 2%.",
+ "summary_cs": "Obě strany i USA teď uvádějí, že poslední výměna zajatců v poměru 700 za 700 se rozdělí na 30. a 31. prosince, a šance, že se jen ve středu vrátí aspoň 700 Ukrajinců, proto klesá z 55 na 2 %.",
+ "revisions": [
+  {
+   "claim": "ua-pow-700-31",
+   "probability": 0.02,
+   "kind": "forecast",
+   "reason": "On 29 December Ukraine’s Coordination Headquarters said the 700-for-700 exchange will be carried out in two stages, on 30 and 31 December, and Russia’s chief negotiator Vladimir Medinsky and President Trump then named the same two days for the final 1,400 prisoners, so the 700 are the total over two days rather than Wednesday’s figure. New ensemble 0.04, 0.04, 0.05 (calibrated 0.018); the fact bears on how many return on the day (p_if_held from 0.70 to about 0.05), not on whether an exchange takes place on Wednesday.",
+   "reason_cs": "Koordinační štáb Ukrajiny pro zacházení s válečnými zajatci 29. prosince oznámil, že výměna 700 za 700 proběhne ve dvou etapách, 30. a 31. prosince, a stejné dva dny pro posledních 1 400 zajatců pak uvedli i hlavní ruský vyjednavač Vladimir Medinskij a prezident Trump; 700 je tedy součet za dva dny, ne počet za středu. Nové odhady tří prognostiků 0,04, 0,04 a 0,05 (po kalibraci 0,018); nová skutečnost se týká počtu vrácených v ten den (podmíněná pravděpodobnost z 0,70 na zhruba 0,05), nikoli toho, zda se ve středu výměna uskuteční.",
+   "sources": [
+    {
+     "title": "RBC-Ukraine, 29 Dec 2026 13:28 Kyiv (modified 16:48): Coordination Headquarters — the 700-for-700 exchange is planned in two stages, 30 and 31 December",
+     "url": "https://www.rbc.ua/ukr/news/obmin-polonenimi-formati-700-700-provedut-1798543101.html"
+    },
+    {
+     "title": "TASS, 29 Dec 2026 12:43 UTC: Medinsky — another exchange under the 700-for-700 formula on December 30-31",
+     "url": "https://tass.com/politics/2242841"
+    },
+    {
+     "title": "Interfax-Ukraine, 29 Dec 2026 17:18 Kyiv: Trump — the remaining 1,400 prisoners (700 from each side) will be exchanged in Belarus on December 30 and 31",
+     "url": "https://en.interfax.com.ua/news/general/1259411.html"
+    },
+    {
+     "title": "LB.ua / Ukrainska Pravda, 29 Dec 2026 17:22 Kyiv: the next stage, 700 for 700, is planned for 30 and 31 December",
+     "url": "https://lb.ua/society/2026/12/29/791856_perednovorichniy_obmin.html"
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "claim": "ua-pow-exchange-31",
+   "at": "2026-12-29T21:39:20+01:00",
+   "agents": [
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-29T21:38:22+01:00",
+     "inputs_blind": [
+      "new-facts",
+      "own-research"
+     ],
+     "p_blind": 0.85,
+     "reason_blind": "The Coordination Headquarters, Medinsky and Trump all name 30 December as the first of two stages, and the 15–16 December precedent (two provisional days named ahead, one stage on each) held exactly. Risks: a one-day slip (Medinsky: hard logistically and in agreeing terms), a large Russian strike, or both stages merged into 31 December; base rate for a named day 7/10, pushed up by three-way official agreement.",
+     "sources_blind": [
+      "https://www.rbc.ua/ukr/news/obmin-polonenimi-formati-700-700-provedut-1798543101.html",
+      "https://tass.com/politics/2242841",
+      "https://en.interfax.com.ua/news/general/1259411.html",
+      "https://www.interfax.ru/world/1139640"
+     ],
+     "at": "2026-12-29T21:38:27+01:00",
+     "inputs": [
+      "new-facts",
+      "own-research",
+      "dossier",
+      "signals"
+     ],
+     "p": 0.86,
+     "reason": "Polymarket 0.96 for any exchange by 31 December is a ceiling: read on 28 December before the two-stage news, and a day longer. About 0.90 for the first stage on 30 December given an exchange by 31 December gives about 0.86; our record on this kind of question is no reason to move.",
+     "sources": [
+      "https://www.rbc.ua/ukr/news/obmin-polonenimi-formati-700-700-provedut-1798543101.html",
+      "https://tass.com/politics/2242841",
+      "https://en.interfax.com.ua/news/general/1259411.html",
+      "https://www.interfax.ru/world/1139640",
+      "https://polymarket.com/event/russia-x-ukraine-prisoner-exchange-by-20261216"
+     ],
+     "searches_agent_total": 5
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-29T21:37:58+01:00",
+     "inputs_blind": [
+      "new-facts",
+      "dossier",
+      "own-research"
+     ],
+     "p_held_blind": 0.87,
+     "p_if_held_blind": 0.99,
+     "p_blind": 0.86,
+     "reason_blind": "Both sides and the US name 30–31 December and the December stages held on their named days. Against: Medinsky says the process is hard logistically and in agreeing terms with Kyiv, a two-day window lets a one-day slip still meet the \"30–31\" wording with everything on the 31st, and the named-day base rate is 7 of 10; a big strike is a lesser risk (May 2025).",
+     "sources_blind": [
+      "https://www.rbc.ua/ukr/news/obmin-polonenimi-formati-700-700-provedut-1798543101.html",
+      "https://lb.ua/society/2026/12/29/791856_perednovorichniy_obmin.html",
+      "https://tass.com/politics/2242841",
+      "https://www.interfax.ru/world/1139640",
+      "https://en.interfax.com.ua/news/general/1259411.html"
+     ],
+     "at": "2026-12-29T21:38:05+01:00",
+     "inputs": [
+      "new-facts",
+      "dossier",
+      "own-research",
+      "signals"
+     ],
+     "p_held": 0.87,
+     "p_if_held": 0.99,
+     "p": 0.86,
+     "reason": "The Polymarket 0.96 runs to the end of 31 December ET and predates the two-stage wording, so it does not lift 30 December alone. No late report of a delay, but no hours or place either; the two-day window makes \"all on the 31st\" a clean fallback if terms slip.",
+     "sources": [
+      "https://www.rbc.ua/ukr/news/obmin-polonenimi-formati-700-700-provedut-1798543101.html",
+      "https://tass.com/politics/2242841",
+      "https://en.interfax.com.ua/news/general/1259411.html",
+      "https://polymarket.com/event/russia-x-ukraine-prisoner-exchange-by-20261216"
+     ],
+     "searches_agent_total": 3
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-29T21:38:05+01:00",
+     "inputs": [
+      "new-facts",
+      "dossier",
+      "reference-data",
+      "signals"
+     ],
+     "p_held": 0.82,
+     "p_if_held": 0.995,
+     "p": 0.82,
+     "reason": "Anchor: named-day reference class 7/10, raised because 30 December is named by the Coordination Headquarters, Medinsky, Trump and Arakhamia, the US is present as on 15–16 December, and the truce at 23:01 gives a reason to keep the date. Polymarket 0.96 differs from the claim (deadline 31 December 23:59 ET, any exchange, read 28 December): 0.96 × about 0.85 for stage one on 30 December ≈ 0.82.",
+     "sources": [
+      "https://www.rbc.ua/ukr/news/obmin-polonenimi-formati-700-700-provedut-1798543101.html",
+      "https://tass.com/politics/2242841",
+      "https://en.interfax.com.ua/news/general/1259411.html",
+      "https://polymarket.com/event/russia-x-ukraine-prisoner-exchange-by-20261216"
+     ],
+     "searches_agent_total": 0,
+     "note": "The anchor read the brief, signals included, in one pass and wrote down the reference-class anchor (0.70) before using any signal; no separate blind figure was recorded."
+    }
+   ],
+   "combined": 0.9336,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1
+    },
+    "platt": {
+     "a": 0.2748,
+     "b": 1.3804
+    },
+    "version": "2026-12-29",
+    "geo_mean": 0.8476,
+    "published_note": "combined 0.934 against 0.92 in force: 1.4 points and 0.20 in log-odds, below the display threshold; the figure in force stands."
+   },
+   "decomposition": {
+    "afternoon": {
+     "p_held": 0.925,
+     "p_if_held": 0.995,
+     "note": "no afternoon checks; morning figures (p_held raised in the morning to keep the product equal to the calibrated figure)"
+    },
+    "evening": {
+     "p_held": 0.851,
+     "p_if_held": 0.993,
+     "note": "geometric mean of the forecasters’ factors before calibration"
+    },
+    "moved": "p_held",
+    "note": "The two-stage schedule (30 and 31 December) confirms 30 December as a stage day from Ukraine, Russia and the US, but also gives a one-day slip a clean fallback (everything on the 31st); the forecasters’ p_held is about where it was (0.79 in the morning), so the calibrated figure hardly moves."
+   },
+   "new_fact": {
+    "source": "https://tass.com/politics/2242841",
+    "published": "2026-12-29T13:43:00+01:00",
+    "note": "Medinsky (13:43 Paris) and Trump (about 15:00 Paris) came after the afternoon freeze; the Coordination Headquarters statement to RBC-Ukraine was published at 12:28 Paris, 27 minutes before it, but the afternoon update recorded no checks and did not use it."
+   },
+   "market": {
+    "p": 0.9605,
+    "read_at": "2026-12-28T17:56:46Z",
+    "url": "https://polymarket.com/event/russia-x-ukraine-prisoner-exchange-by-20261216",
+    "note": "Not matched: any exchange by 31 December 23:59 ET, a day longer than the claim; not blended."
+   },
+   "disagreement": {
+    "note": "0.82–0.86; the anchor is lower because it applies a 0.85 factor for stage one falling on 30 December given an exchange by 31 December."
+   },
+   "red_team": {
+    "at": "2026-12-29T21:39:20+01:00",
+    "model": "claude-opus-5-5",
+    "for_earlier": "Medinsky’s warning that the logistics and terms are hard is the kind of remark that precedes a one-day slip, and only 7 of 10 exchanges in the reference class were held on the day named in advance; a slip to 31 December makes the claim NO even though the Polymarket market would still pay.",
+    "for_larger": "Ukraine’s Coordination Headquarters, Russia’s chief negotiator and the US President all named 30 December as the first day on the eve, with talks at the crossing under way, as for 15–16 December, which held; 0.93–0.95 is defensible.",
+    "verdict": "The two cases roughly cancel; the calibrated 0.934 is close to 0.92. No revision.",
+    "send_back": false
+   }
+  },
+  {
+   "claim": "ua-pow-700-31",
+   "at": "2026-12-29T21:39:20+01:00",
+   "agents": [
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-29T21:38:22+01:00",
+     "inputs_blind": [
+      "new-facts",
+      "own-research"
+     ],
+     "p_held_blind": 0.85,
+     "p_if_held_blind": 0.05,
+     "p_blind": 0.04,
+     "reason_blind": "\"700 for 700\" is the total over both days: Trump writes \"the final 1,400 (700 from each side)\" and the Coordination Headquarters says two stages, 30 and 31 December. Day one reaches 700 only if the second stage collapses into the first or civilians are added outside the 700; every past multi-day exchange split its total (390/307/303, 200/300, 500/502), so day one is most likely 300–400.",
+     "sources_blind": [
+      "https://www.rbc.ua/ukr/news/obmin-polonenimi-formati-700-700-provedut-1798543101.html",
+      "https://lb.ua/society/2026/12/29/791856_perednovorichniy_obmin.html",
+      "https://tass.com/politics/2242841",
+      "https://en.interfax.com.ua/news/general/1259411.html"
+     ],
+     "at": "2026-12-29T21:38:27+01:00",
+     "inputs": [
+      "new-facts",
+      "own-research",
+      "dossier",
+      "signals"
+     ],
+     "p_held": 0.86,
+     "p_if_held": 0.05,
+     "p": 0.04,
+     "reason": "No market on 30 December alone or on 700 in one day; the ≥1,000 market adds stages up to 31 December. The record does not justify moving away from a split the structure of the deal forces.",
+     "sources": [
+      "https://www.rbc.ua/ukr/news/obmin-polonenimi-formati-700-700-provedut-1798543101.html",
+      "https://lb.ua/society/2026/12/29/791856_perednovorichniy_obmin.html",
+      "https://tass.com/politics/2242841",
+      "https://en.interfax.com.ua/news/general/1259411.html",
+      "https://polymarket.com/event/russia-x-ukraine-prisoner-exchange-by-20261216"
+     ],
+     "searches_agent_total": 5
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-29T21:37:58+01:00",
+     "inputs_blind": [
+      "new-facts",
+      "dossier",
+      "own-research"
+     ],
+     "p_held_blind": 0.87,
+     "p_if_held_blind": 0.04,
+     "p_blind": 0.035,
+     "reason_blind": "The Coordination Headquarters, which decides the count, plans the 700-for-700 in two stages on 30 and 31 December; Medinsky and Trump agree, and 1,702 less 500 and 502 leaves exactly 700, so 700 is the two-day total. Every past multi-day exchange split the number, so 700 on the 30th needs the plan to collapse into one day and land on the first.",
+     "sources_blind": [
+      "https://www.rbc.ua/ukr/news/obmin-polonenimi-formati-700-700-provedut-1798543101.html",
+      "https://lb.ua/society/2026/12/29/791856_perednovorichniy_obmin.html",
+      "https://tass.com/politics/2242841",
+      "https://en.interfax.com.ua/news/general/1259411.html"
+     ],
+     "at": "2026-12-29T21:38:05+01:00",
+     "inputs": [
+      "new-facts",
+      "dossier",
+      "own-research",
+      "signals"
+     ],
+     "p_held": 0.87,
+     "p_if_held": 0.04,
+     "p": 0.04,
+     "reason": "Nothing in the signals bears on the split. The strongest case the other way, Arakhamia’s 28 December post naming 30 December for all 700, is superseded by the later Coordination Headquarters statement; the few percent left cover a merge into one day before the truce starts at 23:01.",
+     "sources": [
+      "https://www.rbc.ua/ukr/news/obmin-polonenimi-formati-700-700-provedut-1798543101.html",
+      "https://lb.ua/society/2026/12/29/791856_perednovorichniy_obmin.html",
+      "https://tass.com/politics/2242841",
+      "https://en.interfax.com.ua/news/general/1259411.html"
+     ],
+     "searches_agent_total": 3
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-29T21:38:05+01:00",
+     "inputs": [
+      "new-facts",
+      "dossier",
+      "reference-data",
+      "signals"
+     ],
+     "p_held": 0.82,
+     "p_if_held": 0.06,
+     "p": 0.05,
+     "reason": "Model: P(exchange on 30 December) 0.82 × P(≥700 that day | exchange) about 0.06. The remainder is exactly 700 a side, so day one reaches 700 only if the announced two-day plan collapses into one day; past splits were even (390/307/303, 200/300, 500/502). No market covers 700 in one day; the ≥1,000 market adds stages to 31 December.",
+     "sources": [
+      "https://www.rbc.ua/ukr/news/obmin-polonenimi-formati-700-700-provedut-1798543101.html",
+      "https://lb.ua/society/2026/12/29/791856_perednovorichniy_obmin.html",
+      "https://tass.com/politics/2242841",
+      "https://en.interfax.com.ua/news/general/1259411.html"
+     ],
+     "searches_agent_total": 0,
+     "note": "No separate blind figure: the anchor read the signals with the brief; the anchor is a structural model, not a market."
+    }
+   ],
+   "combined": 0.0179,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1
+    },
+    "platt": {
+     "a": 0.2748,
+     "b": 1.3804
+    },
+    "version": "2026-12-29",
+    "geo_mean": 0.0431,
+    "published_note": "calibrated 0.018, published at 0.02"
+   },
+   "decomposition": {
+    "afternoon": {
+     "p_held": 0.787,
+     "p_if_held": 0.699,
+     "note": "no afternoon checks; morning figures"
+    },
+    "evening": {
+     "p_held": 0.851,
+     "p_if_held": 0.051,
+     "note": "geometric means of the forecasters’ factors before calibration"
+    },
+    "moved": "p_if_held",
+    "note": "The new fact is about how the 700 are divided between 30 and 31 December, so it moves the count on the day, not whether an exchange is held on Wednesday."
+   },
+   "new_fact": {
+    "source": "https://tass.com/politics/2242841",
+    "published": "2026-12-29T13:43:00+01:00",
+    "note": "Medinsky (13:43 Paris), Trump (about 15:00 Paris) and the Coordination Headquarters via Ukrainska Pravda (16:22 Paris) after the afternoon freeze; the Coordination Headquarters’ first statement to RBC-Ukraine (12:28 Paris) preceded it by 27 minutes but was not used by the afternoon update, which recorded no checks."
+   },
+   "market": null,
+   "market_note": "No market on 30 December alone or on 700 in one day; the Polymarket ≥1,000 market adds stages up to 31 December (0.925, read 2026-12-28T17:56Z).",
+   "disagreement": {
+    "note": "0.04–0.05; all three rest on the same three statements (Coordination Headquarters, Medinsky, Trump) and on the arithmetic 1,702 − 500 − 502 = 700."
+   },
+   "red_team": {
+    "at": "2026-12-29T21:39:20+01:00",
+    "model": "claude-opus-5-5",
+    "for_earlier": "Two stages on 30–31 December is a plan, and plans get squeezed: the truce starts at 23:01 Kyiv on 30 December, a big missile strike is expected and Medinsky calls the logistics hard, which could push both sides into one handover on Wednesday; the count also includes civilians, and Arakhamia, Ukraine’s own negotiator, had said 700 on 30 December. Even so this gives at most 5–8%, nowhere near 0.55.",
+    "for_larger": "The 700 are exactly what remains of the 1,702 deal and Trump calls them \"the final 1,400\", so 700 on Wednesday means the whole remainder crossing on day one against three independent statements of two days; no earlier multi-day exchange put everything on day one (first-day shares 39%, 40%, 50%), and the exchange must also happen that day. The honest figure is about 0.01; the difference from 0.02 is too small to matter.",
+    "verdict": "The case for going further is slightly stronger but does not justify changing 0.02. The case for 0.55 rests on Arakhamia’s 28 December post, which the forecasters weighed and which later statements from both governments and the US replace. Publish 0.02.",
+    "send_back": false
+   }
+  },
+  {
+   "claim": "cz-fuel-diesel-cap-31",
+   "at": "2026-12-29T21:45:00+01:00",
+   "agents": [
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-29T21:44:22+01:00",
+     "inputs_blind": [
+      "new-facts",
+      "own-research",
+      "dossier"
+     ],
+     "q10_blind": 40.37,
+     "q50_blind": 40.54,
+     "q90_blind": 40.7,
+     "reason_blind": "Věstník 155 diesel columns: ČEPRO 31.56, MOL 31.16, Unipetrol 31.197, Platts 30.84, mean 31.19 (cap 40.76). From the printed averages P28 ≈ 30.09 and P22 ≈ 31.54, so dropping 22 December takes about 0.15 off the cap if P29 ≈ P28; replacing the 23 December offers (local high, 31.45) with 30 December at the 29 December level (~31.23) takes about 0.07. Base 40.55.",
+     "sources_blind": [
+      "https://mf.gov.cz/assets/attachments/2026-12-29_Cenovy-vestnik-155-2026.pdf",
+      "https://www.ceskenoviny.cz/zpravy/cenovy-strop-na-naftu-o-sest-haleru-klesne-u-benzinu-se-zvysi/2920283"
+     ],
+     "at": "2026-12-29T21:44:39+01:00",
+     "inputs": [
+      "new-facts",
+      "own-research",
+      "dossier",
+      "signals"
+     ],
+     "q10": 40.38,
+     "q50": 40.55,
+     "q90": 40.71,
+     "reason": "No market or outside forecast. Our recent centres were low because pass-through came slower than modelled, but this estimate is built from the printed columns; a softer Brent on 29 December (oilprice.com headline) points slightly down, so the two roughly cancel.",
+     "sources": [
+      "https://mf.gov.cz/assets/attachments/2026-12-29_Cenovy-vestnik-155-2026.pdf",
+      "https://www.ceskenoviny.cz/zpravy/cenovy-strop-na-naftu-o-sest-haleru-klesne-u-benzinu-se-zvysi/2920283"
+     ],
+     "searches_agent_total": 6
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-29T21:43:54+01:00",
+     "inputs_blind": [
+      "new-facts",
+      "dossier",
+      "own-research"
+     ],
+     "q10_blind": 40.3,
+     "q50_blind": 40.57,
+     "q90_blind": 40.84,
+     "reason_blind": "Tuesday’s −0.06 pins the new inputs; holding them flat for Wednesday, the drop-out of the 22 December Platts and 23 December offer highs gives about −0.21, so about 40.55, whichever way Tuesday’s fall splits. Shaded up slightly because wholesalers have under-passed the 24 December gasoil fall and event risk (tanker attacks, Cuba) is upward.",
+     "sources_blind": [
+      "https://www.ceskenoviny.cz/zpravy/cenovy-strop-na-naftu-o-sest-haleru-klesne-u-benzinu-se-zvysi/2920283",
+      "https://mf.gov.cz/cs/kontrola-a-regulace/cenova-regulace-a-kontrola/maximalni-pripustne-ceny-benzinu-a-nafty"
+     ],
+     "at": "2026-12-29T21:43:57+01:00",
+     "inputs": [
+      "new-facts",
+      "dossier",
+      "own-research",
+      "signals"
+     ],
+     "q10": 40.33,
+     "q50": 40.6,
+     "q90": 40.87,
+     "reason": "The signals show our last two published centres below the outcome (by 0.38 and 0.22), so the flat-input reconstruction has run low; centre up 0.03. The mechanical drop-out still makes a fall much likelier than a rise (about 85% below 40.76).",
+     "sources": [
+      "https://www.ceskenoviny.cz/zpravy/cenovy-strop-na-naftu-o-sest-haleru-klesne-u-benzinu-se-zvysi/2920283",
+      "https://mf.gov.cz/cs/kontrola-a-regulace/cenova-regulace-a-kontrola/maximalni-pripustne-ceny-benzinu-a-nafty"
+     ],
+     "searches_agent_total": 3
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-29T21:44:16+01:00",
+     "inputs": [
+      "new-facts",
+      "dossier",
+      "signals"
+     ],
+     "q10": 40.35,
+     "q50": 40.56,
+     "q90": 40.75,
+     "q10_published_width": 39.64,
+     "q90_published_width": 41.48,
+     "reason": "Anchor: the known cap 40.76 plus the window roll: ΔI = (o30 − o23)/4 + (P29 − P22)/12; with the newest days flat, ΔI = −0.173 and the cap 40.555, nearly independent of how Tuesday’s fall split. +0.01 for our recent low centres, offset by possible further pass-through of the 24 December fall; autocorrelation (0.67) and the last two changes (−0.10, −0.06) also point to a small fall. Own 80% range 40.35–40.75; 39.64–41.48 at the one-step minimum width.",
+     "sources": [
+      "https://www.ceskenoviny.cz/zpravy/cenovy-strop-na-naftu-o-sest-haleru-klesne-u-benzinu-se-zvysi/2920283",
+      "https://mf.gov.cz/assets/attachments/2026-12-29_Cenovy-vestnik-155-2026.pdf"
+     ],
+     "searches_agent_total": 1
+    }
+   ],
+   "quantiles": {
+    "q10": 39.653,
+    "q50": 40.57,
+    "q90": 41.487
+   },
+   "combination": {
+    "method": "mean of the three forecasters' own quantiles (40.353/40.57/40.777), widened about the median to 4.1 one-step surprise scales (0.4475, as in this case on 21 December) since one notice remains",
+    "mean_quantiles": {
+     "q10": 40.353,
+     "q50": 40.57,
+     "q90": 40.777
+    }
+   },
+   "new_fact": {
+    "source": "https://www.ceskenoviny.cz/zpravy/cenovy-strop-na-naftu-o-sest-haleru-klesne-u-benzinu-se-zvysi/2920283",
+    "published": "2026-12-29T14:17:00+01:00",
+    "note": "Cenový věstník 155 (29 December 14:00): diesel cap for 30 December 40.76, down 0.06 from 40.82; columns ČEPRO 31.56, MOL 31.16, Unipetrol 31.197, Platts 30.84 (PDF read by the evidence forecaster)."
+   },
+   "market": null,
+   "not_revised": "Centre 40.57 against 40.553 in force (0.03 of a surprise scale): the known cap for 30 December confirms the morning path (the drop-out of the 22–23 December highs), so the figure in force stands; the range would narrow from 39.30–41.81 to 39.653–41.487, which changes no central figure readers see. Interval revisions in this paper have moved the centre by at least about half a surprise scale.",
+   "disagreement": {
+    "note": "Medians 40.55–40.60; nobody could read a 29 December gasoil or Platts close."
+   }
+  },
+  {
+   "claim": "pt-easyjet-cancelled-31",
+   "at": "2026-12-29T21:45:00+01:00",
+   "agents": [
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-29T21:44:22+01:00",
+     "inputs_blind": [
+      "new-facts",
+      "own-research",
+      "dossier"
+     ],
+     "q10_blind": 47,
+     "q50_blind": 58,
+     "q90_blind": 70,
+     "reason_blind": "easyJet’s 280 advance cancellations at 61% operated imply about 718 planned flights, about 144 a day. In October day one carried 21% of the five-day cancellations (76 of 358); 30 December is a busy pre-New-Year day while 31 December and 1 January are probably lighter, so a 20–22% share gives 56–62; small on-the-day effects net out.",
+     "sources_blind": [
+      "https://dinheirovivo.dn.pt/empresas/easyjet-cancela-280-voos-e-prev-operar-61-dos-voos-programados-durante-a-greve",
+      "https://postal.pt/nacional/greve-da-easyjet-na-passagem-de-ano-leva-companhia-a-cancelar-280-voos/",
+      "https://radiocomercial.pt/noticia/easyjet-cancela-280-voos-devido-a-greve"
+     ],
+     "at": "2026-12-29T21:44:39+01:00",
+     "inputs": [
+      "new-facts",
+      "own-research",
+      "dossier",
+      "signals"
+     ],
+     "q10": 44,
+     "q50": 59,
+     "q90": 71,
+     "reason": "No market or model; our record of overconfidence on strike questions widens the low tail (a union count on a narrower basis or a lighter 30 December). Centre 59 because 30 December should carry slightly more than the average day (56).",
+     "sources": [
+      "https://dinheirovivo.dn.pt/empresas/easyjet-cancela-280-voos-e-prev-operar-61-dos-voos-programados-durante-a-greve",
+      "https://postal.pt/nacional/greve-da-easyjet-na-passagem-de-ano-leva-companhia-a-cancelar-280-voos/",
+      "https://radiocomercial.pt/noticia/easyjet-cancela-280-voos-devido-a-greve"
+     ],
+     "searches_agent_total": 0
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-29T21:43:54+01:00",
+     "inputs_blind": [
+      "new-facts",
+      "dossier"
+     ],
+     "q10_blind": 46,
+     "q50_blind": 57,
+     "q90_blind": 69,
+     "reason_blind": "The company’s 280 over five days settles the programme-size question behind the morning width; what remains is the per-day split and small day-of effects. Minimum services put 24 of 118 flights on 30 December (20.3%), an average day; lighter 31 December and 1 January push it slightly above 56. Against: a back-loaded split (return peak 2–3 January), Cape Verde flights counted differently, union count on another base.",
+     "sources_blind": [
+      "https://dinheirovivo.dn.pt/empresas/easyjet-cancela-280-voos-e-prev-operar-61-dos-voos-programados-durante-a-greve",
+      "https://postal.pt/nacional/greve-da-easyjet-na-passagem-de-ano-leva-companhia-a-cancelar-280-voos/",
+      "https://radiocomercial.pt/noticia/easyjet-cancela-280-voos-devido-a-greve"
+     ],
+     "at": "2026-12-29T21:43:57+01:00",
+     "inputs": [
+      "new-facts",
+      "dossier",
+      "signals"
+     ],
+     "q10": 46,
+     "q50": 57,
+     "q90": 69,
+     "reason": "The signals file has no market and no outside estimate; its overconfidence warning concerns yes/no strike claims, while here the company’s own five-day total anchors the figure. Unchanged.",
+     "sources": [
+      "https://dinheirovivo.dn.pt/empresas/easyjet-cancela-280-voos-e-prev-operar-61-dos-voos-programados-durante-a-greve",
+      "https://postal.pt/nacional/greve-da-easyjet-na-passagem-de-ano-leva-companhia-a-cancelar-280-voos/",
+      "https://radiocomercial.pt/noticia/easyjet-cancela-280-voos-devido-a-greve"
+     ],
+     "searches_agent_total": 0
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-29T21:44:16+01:00",
+     "inputs": [
+      "new-facts",
+      "dossier",
+      "signals"
+     ],
+     "q10": 49,
+     "q50": 60,
+     "q90": 73,
+     "q10_published_width": 36,
+     "q90_published_width": 85,
+     "reason": "Anchor: easyJet’s figures, 280 cancelled in advance over five days, about 718 planned, 56 a day; in October day one took about 1.06–1.08 times the daily average (74 of 344 advance, 76 of 358 in all), so about 59–60, with +2 to +4 on the day and a few extra flights from other bases. Own 80% range 49–73; 36–85 at the minimum width on scale 12.",
+     "sources": [
+      "https://dinheirovivo.dn.pt/empresas/easyjet-cancela-280-voos-e-prev-operar-61-dos-voos-programados-durante-a-greve",
+      "https://postal.pt/nacional/greve-da-easyjet-na-passagem-de-ano-leva-companhia-a-cancelar-280-voos/"
+     ],
+     "searches_agent_total": 0
+    }
+   ],
+   "quantiles": {
+    "q10": 34.067,
+    "q50": 58.667,
+    "q90": 83.267
+   },
+   "combination": {
+    "method": "mean of the three forecasters' own quantiles (46.333/58.667/71), widened about the median to the minimum 4.1 surprise scales on the claim's scale of 12",
+    "mean_quantiles": {
+     "q10": 46.333,
+     "q50": 58.667,
+     "q90": 71
+    }
+   },
+   "new_fact": {
+    "source": "https://dinheirovivo.dn.pt/empresas/easyjet-cancela-280-voos-e-prev-operar-61-dos-voos-programados-durante-a-greve",
+    "published": "2026-12-29T17:29:20Z",
+    "note": "easyJet to Lusa (also Rádio Comercial 17:17, Postal 17:40 Lisbon): 280 flights to and from Portugal cancelled in advance for the five strike days, about 61% of the scheduled flights to be operated; no split by day."
+   },
+   "market": null,
+   "not_revised": "Centre 58.667 against 53.667 in force, a move of 5 flights or 0.42 of a surprise scale; at the minimum width the published range would go from 28.7–81.3 to 34.067–83.267. The company's figure settles the morning's low-versus-high reading near the morning centre, so the figure in force stands; below the half-scale move at which interval claims have been revised.",
+   "disagreement": {
+    "note": "Medians 57–60; the forecasters’ own 80% ranges (about 44–73) are much narrower than the method’s minimum width."
+   }
+  }
+ ],
+ "meta": {
+  "unreachable": [
+   "usnews.com",
+   "borba.me",
+   "pobjeda.me (empty page)"
+  ],
+  "not_rechecked": "us-fed-minutes (no new fact before the 14:00 ET release), es-cpi-flash-dec-31 and es-cpi-below-nov-31 (no new fact found), me-pension-contributions-readopted-31 (vote set for 30 December was reported before the afternoon freeze; no later news of a change found). fr-conseil, lt-lrt and ro-budget claims: event windows opened on 29 December, not revisable in the evening.",
+  "run": {
+   "agents": 7,
+   "searches_total": 47
+  }
+ }
+}
