@@ -1,0 +1,32 @@
+{
+ "claim": "By 23:59 (Prague time) on Thursday 31 December 2026 J&T Banka again makes its internet banking or its mobile banking, restricted after cyberattacks, available to clients in the Czech Republic at least in part, according to the bank or Czech media: clients, or some of them, can log in and view their accounts or make payments.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-29T20:10:50Z",
+   "ambiguous": true,
+   "scenario": "If access returned at 05:00 on 30 December and remained available at 05:30, one reader could resolve YES because the criterion says banking must be available again at some time during the window. Another could resolve NO because the criterion also says the time of restoration decides, and the restoration happened before the window opened.",
+   "yes_requires": "Between 05:30 on 30 December and 23:59 on 31 December 2026, Prague time, J&T Banka must restore Czech clients’ access to internet or mobile banking. Access for only some clients is enough if they can log in and view accounts or make payments. A later shutdown does not undo a YES.",
+   "decided_by": "A statement from J&T Banka or a report from a Czech news outlet establishes when access returned. The bank’s login page offering a login instead of the outage notice also counts if observed during the"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-29T20:11:21Z",
+   "ambiguous": true,
+   "scenario": "J&T Banka restores internet or mobile banking after publication on 29 December (or early on 30 December) before the window opens at 05:30 on 30 December: if the service goes back down before 05:30 and stays down, the claim ('By 23:59... on Thursday 31 December') and the NO condition ('neither channel was available again by 23:59') conflict with the YES condition requiring availability after 05:30 on 30 December; even if the service stays up, readers may disagree on whether ongoing availability during the window counts as YES or whether 'The time of the restoration decides' and the event-window",
+   "yes_requires": "J&T Banka (via its websites, social media, client messages, quoted statements, or by restoring the login form on ib.jtbank.cz without contradicting reports) or a Czech news outlet states that between 05:30 on 30 December and 23:59 on 31 December 2026 (Prague time) at least some Czech clients could again log in to the bank's internet or mobile banking and at least view their accounts.",
+   "decided_by": "Official communications or the ib.jtbank.cz login page of J&T Banka, and reports by Czech news outlets."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-29T20:13:00Z",
+   "ambiguous": true,
+   "scenario": "A Czech outlet reports on 31 December that some clients could log in and view accounts that afternoon, but the bank later says both channels stayed down until 1 January 2027 and the report was wrong. One reader treats the outlet's statement as enough for YES; another treats the bank's later statement as the specified NO case. The criterion makes both kinds of statement decisive and does not say which prevails, or whether a retraction cancels the earlier one.",
+   "yes_requires": "A bank source or a Czech news outlet states that at some time from 05:30 Prague time on 30 December 2026 through 23:59 Prague time on 31 December 2026, J&T Banka internet banking or mobile banking was again available to clients in the Czech Republic at least in part: one channel, some clients, or the ability to log in and view accounts is enough, and payments are not required. The login page offer",
+   "decided_by": "J&T Banka, via its websites including ib.jtbank.cz, social networks, messages to clients, or statements quoted by the media, or a Czech news outlet (ČTK, ČT24, Seznam Zprávy, Novinky, or another)."
+  }
+ ]
+}

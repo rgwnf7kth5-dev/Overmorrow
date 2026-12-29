@@ -1,0 +1,32 @@
+{
+ "claim": "France's 2027 finance law (loi de finances pour 2027) is promulgated and published in the Journal officiel de la République française by 23:59 Paris time on Thursday 31 December 2026.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-29T20:03:46Z",
+   "ambiguous": true,
+   "scenario": "If the law is published at 05:00 Paris time in an issue dated 30 December, one reader could resolve YES because the criterion says the issue date decides, while another could resolve NO because publication preceded the explicit 05:30 start.",
+   "yes_requires": "The President must promulgate the 2027 finance law, and it must be published in a Journal officiel issue dated 30 or 31 December 2026, including a special or second issue. The criterion also states a 05:30 Paris-time start on 30 December. Partial constitutional invalidation does not prevent YES; a special law, an ordinance, or the social-security financing law does not count.",
+   "decided_by": "The date printed on the Journal officiel issue, as shown on Légifrance, the Senate or Vie publique law page, or as reported by AFP or Le Monde. If timely publication occurred but the issue cannot yet "
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-29T20:04:04Z",
+   "ambiguous": true,
+   "scenario": "The daily Journal officiel is routinely posted online overnight before 05:30 Paris time. If the 2027 finance law appears in the regular issue dated 30 December 2026 posted at, say, 02:00 Paris time on 30 December (or in an issue dated 29 December, or an issue dated 31 December posted slightly after 23:59), one reader would resolve YES under the clause 'the date of the Journal officiel issue decides, so an issue dated 30 or 31 December 2026 ... means YES', while another would resolve NO because actual publication occurred outside the 05:30 Dec 30 to 23:59 Dec 31 event window.",
+   "yes_requires": "France's 2027 finance law (loi de finances pour 2027), promulgated by the President, is published in the Journal officiel de la République française in an issue dated 30 or 31 December 2026 within the window from 05:30 on 30 December to 23:59 on 31 December 2026, Paris time.",
+   "decided_by": "The issue date of the Journal officiel de la République française as shown on legifrance.gouv.fr, senat.fr, or vie-publique.fr, or as reported by AFP or Le Monde."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-29T20:11:40Z",
+   "ambiguous": true,
+   "scenario": "Légifrance shows the law only in a JORF dated 1 January 2027 that was posted online on 31 December, while the statute is titled 31 December 2026 and senat.fr or AFP/Le Monde report 31 December as the publication date. One reader treats the JORF issue date as decisive and resolves NO; another treats the listed senat.fr or press date as sufficient and resolves YES.",
+   "yes_requires": "The President-promulgated loi de finances pour 2027 appears in a Journal officiel issue dated 30 or 31 December 2026 (including a special or second issue), which the criterion treats as publication in the Paris-time window; partial Conseil constitutionnel censure still counts, but a loi spéciale, an ordinance, or the social-security financing law does not.",
+   "decided_by": "The Journal officiel issue date, as shown on legifrance.gouv.fr (JORF n° … du …) or the law’s page on senat.fr or vie-publique.fr, or as reported by AFP or Le Monde."
+  }
+ ]
+}

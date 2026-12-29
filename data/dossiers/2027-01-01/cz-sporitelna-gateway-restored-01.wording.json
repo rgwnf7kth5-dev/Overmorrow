@@ -1,0 +1,32 @@
+{
+ "claim": "By 23:59 (Prague time) on Thursday 31 December 2026 Česká spořitelna again makes payments from accounts through online payment gateways available to its clients, at least in part, according to the bank or Czech media.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-29T20:10:19Z",
+   "ambiguous": true,
+   "scenario": "During the window, the notice disappears from the homepage, but the original December 28 notice remains accessible at its direct URL and still says the payments are unavailable, with no update or other statement. One reader could count the homepage removal as YES and treat the old notice as historical; another could treat the still-public notice as the bank saying the payments remain down and therefore not count the removal.",
+   "yes_requires": "Payments directly from Česká spořitelna clients’ accounts through the affected online payment gateways must be restored, even for only some gateways, merchants or clients, between 05:30 on 30 December and 23:59 on 31 December 2026, Prague time. A later outage does not undo a qualifying restoration. Card payments, PLATBA 24, transfers entered in George and restored access to account data alone do n",
+   "decided_by": "An announcement from Česká spořitelna or a report from a Czech news outlet. The restoration time controls, not the reporting time. If the bank gives no restoration time, the first observation within t"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-29T20:10:46Z",
+   "ambiguous": true,
+   "scenario": "Because today is 29 December and the event window only opens at 05:30 on 30 December, if the bank restores the service on 29 December or early on 30 December before 05:30, readers would disagree: if it stays up, 'payments were again available' during the window and 'by 23:59 on 31 December' point to YES, whereas 'The time of the restoration decides' combined with 'NO if the event does not happen in this window' points to NO (and if it briefly returns on 29 December and fails again before 05:30 on 30 December, the YES and NO clauses directly conflict).",
+   "yes_requires": "Česká spořitelna (including via removal of the outage notice from www.csas.cz read within the window) or a Czech news outlet must state that direct account payments via third-party online payment gateways ('platby z účtu prostřednictvím online platebních bran') were at least partially available again between 05:30 on 30 December and 23:59 on 31 December 2026 (Prague time).",
+   "decided_by": "Statements or front-page outage notice removal by Česká spořitelna, or reports by Czech news outlets (such as ČTK, ČT24, Novinky, or Seznam Zprávy)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-29T20:11:42Z",
+   "ambiguous": true,
+   "scenario": "The bank’s outage notice is still up and the bank says the service stayed down through 31 December, while a Czech report—possibly only an English-language Prague site or a trade blog—says some merchants could take these account payments again inside the window. One reader treats any such report as YES under the outlet rule and the “at least in part” rule; another treats the bank’s denial as NO, or rejects that outlet as not a qualifying Czech news source.",
+   "yes_requires": "A statement by Česká spořitelna (its site, outage notice, social networks, client message, or a quoted statement) or by a Czech news outlet that, at some time from 05:30 on 30 December 2026 through 23:59 on 31 December 2026 (Europe/Prague), non-card payments straight from clients’ accounts via online payment gateways—the service the 28 December notice calls “platby z účtu prostřednictvím online pl",
+   "decided_by": "Česká spořitelna’s own communications, or a Czech news outlet such as ČTK, ČT24, Novinky, Seznam Zprávy, or another Czech news outlet—not individual clients, card or George transfers, PLATBA 24, read-"
+  }
+ ]
+}

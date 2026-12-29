@@ -1,0 +1,32 @@
+{
+ "claim": "The Czech National Bank's interest-rate statistics published on 31 December 2026 put the average interest rate on new housing loans to households in November 2026 at 5.30% or more.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-29T20:07:56Z",
+   "ambiguous": true,
+   "scenario": "If the ČNB publishes a qualifying figure before 10:00 CET on December 31, one reader could resolve YES because the criterion requires publication that day by 23:59 CET, while another could resolve NO because the release occurred before the event window opened.",
+   "yes_requires": "The Czech National Bank must publish its November 2026 MFI interest-rate statistics within the December 31 event window (10:00–23:59 CET), and the first-published average rate on new koruna housing loans to households must be at least 5.30% to two decimals.",
+   "decided_by": "The figure in the ČNB’s MFI interest-rate commentary, or, if the commentary omits it, the first-published value of ARAD series SMIRNOOBUVMIRS305CZK011111. Later revisions and other loan-rate measures "
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-29T20:08:00Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The Czech National Bank must publish its November 2026 MFI interest-rate statistics on 31 December 2026 (between 10:00 and 23:59 CET), and the reported average interest rate on new koruna housing loans to households (in the MFI interest-rate commentary or, if absent there, ARAD series SMIRNOOBUVMIRS305CZK011111) as first published to two decimal places must be 5.30% or higher.",
+   "decided_by": "The Czech National Bank's commentary on MFI interest rates (Komentář k úrokovým sazbám MFI) or its ARAD database series SMIRNOOBUVMIRS305CZK011111."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-29T20:10:11Z",
+   "ambiguous": true,
+   "scenario": "The named rate is published at 09:00 CET on 31 December 2026 at 5.30% or higher. One reader follows the criterion, which counts any publication that day by 23:59 CET, and resolves YES; another follows the event window, which begins at 10:00 and says the claim is NO if the event falls outside it, and resolves NO.",
+   "yes_requires": "On 31 December 2026, by 23:59 CET, the Czech National Bank publishes its November 2026 MFI interest-rate statistics, and the first-published two-decimal average interest rate on new koruna housing loans to households (úvěry na bydlení, nové obchody; ARAD SMIRNOOBUVMIRS305CZK011111) is 5.30% or higher, using the figure in the MFI interest-rate commentary if printed there, otherwise the first value ",
+   "decided_by": "The Czech National Bank's commentary on MFI interest rates (Komentář k úrokovým sazbám MFI), or, if that commentary does not print the figure, the named ARAD series as first published."
+  }
+ ]
+}

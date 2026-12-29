@@ -1,0 +1,141 @@
+{
+ "claim": "By 23:59 (Prague time) on Thursday 31 December 2026 Česká spořitelna again makes payments from accounts through online payment gateways available to its clients, at least in part, according to the bank or Czech media.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-29T19:49:49Z",
+   "p": 0.43,
+   "searches": 4,
+   "sources": [
+    "https://status.truelayer.com/incidents/01K7S8A1NYBFKFWSPGQWW1HPNG",
+    "https://tinkczechia.statuspage.io/incidents/gtt5lvzd69sc",
+    "https://www.novinky.cz/clanek/internet-a-pc-sporitelna-ma-problemy-40615817",
+    "https://www.csas.cz/cs/zpravy-z-banky/2026/12/28/omezeni-dostupnosti-platebnich-bran",
+    "https://www.sotwe.com/ceskasporitelna",
+    "https://www.ceskenoviny.cz/zpravy/2920547",
+    "https://www.irozhlas.cz/zpravy-domov/ceska-sporitelna-hlasi-problem-platby-z-uctu-na-ucet-v-ramci-platebnich-bran_2612291308_ako",
+    "https://www.finance.cz/aktuality/ceska-sporitelna-hlasi-vypadek-nekterych-plateb-kyberutok-vyloucila-co-nefunguje/",
+    "https://www.idnes.cz/ekonomika/domaci/j-t-banka-kyberutok-obnoveni-sluzeb.A261229_191039_ekonomika_ptac",
+    "https://tn.nova.cz/zpravodajstvi/clanek/664593-predni-ceska-banka-hlasi-vypadek-nekterych-plateb-na-naprave-pracujeme-vzkazuje",
+    "https://www.e15.cz/byznys/finance-a-bankovnictvi/sporitelna-vypnula-oblibeny-zpusob-placeni-dalsi-banky-jsou-kvuli-kyberutokum-uplne-odstavene-1438433",
+    "https://denikn.cz/minuta/2535292/",
+    "https://m.echo24.cz/a/Hvsgc/zpravy-domaci-klienti-ceske-sporitelny-problem-platby-pres-platebni-brany",
+    "https://www.csas.cz/cs/pobocky-a-bankomaty/",
+    "https://www.csas.cz/content/dam/cz/csas/www_csas_cz/dokumenty/obecne/jak-se-pripojit-do-api-cs.pdf#page=4",
+    "https://eurozpravy.cz/domaci/ceske-banky-v-problemech-hackeri-se-dostali-k-penezum-nektere-sluzby-jsou-omezene.m8c1hv7q",
+    "https://blog.webtech360.com/cz/zpravy/ceska-sporitelna-a-kyberutok-jak-overit-varovani-cz-trend-hp2/99921763",
+    "https://informuje.me/clanek/co-kdyz-vam-hackeri-ukradnou-penize-a-je-lepsi-vybrat-si-ted-hotovost-725agb1hv1pmx",
+    "https://status.tink.com/history?page=1",
+    "https://zlepsit.cz/feed/",
+    "https://status.truelayer.com/incidents/01KB7KF95X45N9XS932NA18WD4",
+    "https://www.newstream.cz/",
+    "https://aktualnizpravy.cz/index.php?news=ostatni",
+    "https://www.infodnes.cz/zpravy/43-ekonomika-penize",
+    "https://czvyber.cz/"
+   ],
+   "reason": "**Base rate.** For a newly reported open-banking payment outage, I’d start at roughly 60% for at least partial restoration within about two days. That’s a judgment call, not a measured rate: TrueLayer reported that a Barclays payment-initiation disruption lasted 7½ hours, while Tink marked a Czech Air Bank authentication outage resolved nearly six days after it began. Neither is an exact match for a bank deliberately disconnecting its third-party interface. ([status.truelayer.com](https://status.truelayer.com/incidents/01K7S8A1NYBFKFWSPGQWW1HPNG))\n\n**What moves this case.** The duration is the strongest reason to move **down**: Tink traced its payment-initiation problems to December 25, and the bank’s spokesperson confirmed on December 29 that gateway payments were still unavailable. The bank gave no restoration timetable. Its statement that it deliberately but temporarily disconnected the API for technical reasons, and that it was not a cyberattack, moves me modestly **up**. But card payments, PLATBA 24, and George still worked, so I would not assume the same urgency as for a wider payments outage. The criterion also moves me **up** because even a brief restoration at one gateway qualifies if it is documented as specified. ([tinkczechia.statuspage.io](https://tinkczechia.statuspage.io/incidents/gtt5lvzd69sc))\n\n**Window risk.** I put roughly a 52% chance on no restoration occurring during the 42½-hour Prague-time window. The main way to miss is for the outage to persist past December 31; a fix before 05:30 on December 30 could also miss. I allow a further roughly 5% for an in-window restoration that lacks qualifying evidence and could leave the claim pending.\n\nNEW FACTS\n- 2026-12-29 | iROZHLAS reported that the bank’s spokesperson confirmed gateway payments were still unavailable that morning. | https://www.irozhlas.cz/zpravy-domov/ceska-sporitelna-hlasi-problem-platby-z-uctu-na-ucet-v-ramci-platebnich-bran_2612291308_ako\n- 2026-12-28 | Česká spořitelna announced that direct account payments through online gateways were unavailable while online card payments and PLATBA 24 continued to work. | https://www.csas.cz/cs/zpravy-z-banky/2026/12/28/omezeni-dostupnosti-platebnich-bran\n- 2026-12-28 | Novinky quoted the bank saying it had temporarily disconnected its third-party API for technical reasons and reported that the bank gave no restoration timetable. | https://www.novinky.cz/clanek/internet-a-pc-sporitelna-ma-problemy-40615817\n- 2026-12-28 | Tink marked Air Bank’s authentication incident resolved after reporting that it began late on December 22. | https://tinkczechia.statuspage.io/incidents/jyykc7hdgkfp\n- 2026-12-27 | Tink reported that Česká spořitelna payment initiation on its integration had been affected since December 25. | https://tinkczechia.statuspage.io/incidents/gtt5lvzd69sc\n- 2025-10-20 | TrueLayer’s resolution update recorded a 7½-hour disruption to Barclays payment initiation on October 17. | https://status.truelayer.com/incidents/01K7S8A1NYBFKFWSPGQWW1HPNG\n\nCOUNTER  \nThe bank described the disconnection as temporary and said it was not caused by a cyberattack. If it can safely reconnect even one gateway before fixing the wider issue, a bank or media confirmation of that limited restart is enough for YES. ([novinky.cz](https://www.novinky.cz/clanek/internet-a-pc-sporitelna-ma-problemy-40615817))",
+   "facts": [
+    {
+     "date": "2026-12-29",
+     "fact": "iROZHLAS reported that the bank’s spokesperson confirmed gateway payments were still unavailable that morning.",
+     "url": "https://www.irozhlas.cz/zpravy-domov/ceska-sporitelna-hlasi-problem-platby-z-uctu-na-ucet-v-ramci-platebnich-bran_2612291308_ako"
+    },
+    {
+     "date": "2026-12-28",
+     "fact": "Česká spořitelna announced that direct account payments through online gateways were unavailable while online card payments and PLATBA 24 continued to work.",
+     "url": "https://www.csas.cz/cs/zpravy-z-banky/2026/12/28/omezeni-dostupnosti-platebnich-bran"
+    },
+    {
+     "date": "2026-12-28",
+     "fact": "Novinky quoted the bank saying it had temporarily disconnected its third-party API for technical reasons and reported that the bank gave no restoration timetable.",
+     "url": "https://www.novinky.cz/clanek/internet-a-pc-sporitelna-ma-problemy-40615817"
+    },
+    {
+     "date": "2026-12-28",
+     "fact": "Tink marked Air Bank’s authentication incident resolved after reporting that it began late on December 22.",
+     "url": "https://tinkczechia.statuspage.io/incidents/jyykc7hdgkfp"
+    },
+    {
+     "date": "2026-12-27",
+     "fact": "Tink reported that Česká spořitelna payment initiation on its integration had been affected since December 25.",
+     "url": "https://tinkczechia.statuspage.io/incidents/gtt5lvzd69sc"
+    },
+    {
+     "date": "2025-10-20",
+     "fact": "TrueLayer’s resolution update recorded a 7½-hour disruption to Barclays payment initiation on October 17.",
+     "url": "https://status.truelayer.com/incidents/01K7S8A1NYBFKFWSPGQWW1HPNG"
+    }
+   ],
+   "counter": "The bank described the disconnection as temporary and said it was not caused by a cyberattack. If it can safely reconnect even one gateway before fixing the wider issue, a bank or media confirmation of that limited restart is enough for YES. ([novinky.cz](https://www.novinky.cz/clanek/internet-a-pc-sporitelna-ma-problemy-40615817))"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-29T19:53:15Z",
+   "p": 0.26,
+   "searches": 24,
+   "sources": [
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_Rb8RJia5DIlh-p2gFSR78jRmP1qy3BTJqrvq5ubV8_mMdorHPn3QXFXxcesMkrLj_FKVgz8iNhZhoNEXdUQF1b7vMBd_3EkDhChFcBD55FzW8KSivjqAZ70MTce2Gfneez1rF4OQ2VAyR5KF1hjKWcjMW0knd0OyBnNsOZmN6IA=",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgca34T_aoFt6nHiCylyj6BXDzdlLAfB1aaYKKHEwc026HOrrqR3369R-vk37J2YuvjZXnB1M7jCDFHjgMuMrXW0vS6ufl02x413aWuijp8zeebl6fCYtowZBSyLDDmmJwow==",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdd9LtflxV6aJqcFGBN0n2fctBPsmFzWa3Gdohc2mRgMUYCeaQZ2jYOQBciSVNh0NjzIMrnizfd_pgfCifqeNSi6TjQ1sI30ctRU582EnRiwgh1D6AjI7iEO8C2lNy3yy2vy0=",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9VpzbQ3MHX4_xhjF4C2BElmuoXZ-dbwco99uKQGK3RhVJOUHlbyIIp5B75wyUsvgxXVCzzb8AQx9O68mNWEb7cJvfMAhOmDqIefX8I6OW4Hh0bKzmXFvYNmIBuXK6g7ilHzD8Uph1VIeJ_P0MDrX9Hq_nqZvGslKP2nCS7oSMfQ78g8XODeHfOVq6lESWJyy_kOLLLdKLOwBGSIbPUhuKlIXLE-wTu0VCVr6F0Ykscig2ZF6tZt950rq2dQFzWaVDpw==",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEs3KhuUMdUizaz2GOlHH7UU8pbj2Yyw_TXpIVLyj58HfHlRMRAQQfQ750Hedjw15bReo40pdRMTx9uOW6VUbEZ4QwptJ71VkTO-17PFtFhOqPO7ZSOnEvexiC8YxHkndO3JypcdwbHCgXOaFfifsO6bPHyEK_F2D8UUIYUTKTYMVwKjmEQDHTqNhTRYrHyTc_ev3L2ESaQ7Bh95upyq6r67yysNF1R-DSr0KuvvQDRJRqMj-NrzZDxmtQclNFYF3vvMKIUATgHCVjfHt-F7l_DIPUq",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCInouX4uojeSh_WD31IEq8n_4G7dXGcmWCpX7dvfqwnnn7vhrK1eRSV55-BDbgQNJZWTABVd8W1KnmPkXK0dS7v0JmDhhCS2BBNppRjAXmakvbck07ikv",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOIEDOyv7WEXgaTSPDxV_iG1CdbUggePl0l62eKY2LaIy8ozdpOsGp5yPsi0LC8lPB1lPyHIutvzxxRyDSGK20wMYbxjNJdgtI-2hqjk_eLrIaYDhyJuxnRWxyVugRkydo-wgyezKEnQw6g6ZpY5dmZtSRhF7bblq7Le1YSTqjlHD9eDua3sr2410KDWdHYEFplVgRGrKKxwAw6NcdkbY=",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpbCqvAxephbfhCP0xwI-Ja1Mr9jZeM4IzjcRYniuwabQLrlFnFV76C4_5x96R--7Fsgj8eO2fgPWuXRUnh6VhA3gN513oWWCmmhuZNbYaN2PUcn48itnavq9xonWdoftI_8-j6gtnItQqtcz_uIEASrcbRVmPXK4ay-0lnyzZK2jDLA8T9_rtSPYhkJK4j_aXF9pb82PDK66_g5qQKA==",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVAliI66h4Uv3c2hCISqWnr5U1E0LWJh0UDjf3zqWrQrOc5mHRQlpSaa04dCoZOxRHKtTeA6xLaEdCem54zdyS4Nd1-DTF8CxL2ofQcW6Tvh4OvvdXtuVlFtgkvok7mG_Bco2TffpfpejVVQA9qcsmZ14fDm4MYfOfm1UfrEOu9Uhi7ALAUlIrkmBvtviQEL5S34ub",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUVtl81wXOFQRzGst19uB-r8Uk-M_KjiuA9gD1Dgm2IuUmenEiltRQOCgE5pyrClZfTCEb9zT8sI3zkhXtvkcu7gJn-MpvWuzEHNqovkUwQIPYQI3zZOjYMlrmnmf_5FaD3CJzb7sIq6pYARrJcNQB4i9eN62eT8L6WlLWUhZLTOOKsxtnI9Tgihs=",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWyObtGCkcIQiK5VSbqoe44o2LYHPN-xRM7fghmPVmfcMfb0j6RJI9iDeDNo0eylZVb8rb3mugoAGd5JZJ2yaAosUYrdKrFwwG357OQ2y229mjtOg0sJvQKaYvXuHmlArb5jcguFCMzHVMgwrf5pmR_QWuOdZm1Tb4PbjoghgqmG1nd6F6ZyHH1CyiNbpSRYT3j-CZ8x2EXAW5uvL0DqlGHRGEL3x7cg==",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_eX0cQS1LzMKYFOqFUhLAieZhJaFJEXZcX3exirJJqvvkbJP17VYtZfidHho1qb8YptcmIcLDPtnYqb52Sr6cr17UpQX713S8PZ2768KocC6czkQ4VMdq8pTkgxd9urnQOsexMt1ZSu3vts4n8MKLmKtFtPMh5l2j2BkyOkElrTe2JXmvveKNDmOC0MA1cGEiMpmFI-G41S3qBpqxNAGxyY22vWzwUg5MbgodE1h7GEcF6-EO_R1L7MIa45wcV94PSg==",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHk8jL1tJEespcNdzDSvgtaw1aQI7M63GVhNVZIrNOfG46i9Nq6k2X8lNrPCo6l4skr2uCzKpnPx_2S5Vh6jSj5CTBem3Ei8SBD6sBtafRUgi4M4ZxKIGFJm_hPzJg2-FSnx8JOT8=",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZkf_4ZbeRlQQBoEM5gnH5KyEX0lzaAuhkD9P9PhPwDDZkDCIhEC-GjgN9UVcGHvBxP4wr65T-Xn_DdfEUdXKmih8UEelPmf5Zb4zcUTSrSnAnyAEVF2eoyANGq59MKnIQ1uzy5aALb7hIGSQ1C71EPhrJOQ7cgyyEu75liUOZyCHBPCEBpgEZiYODgw==",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrJdHqp3kstXphwFeKBk6ktiK7cRfvJliN7xtNXxPv2hQN1ZBXUvlgWsy4YZWW7NwogQXueWgEra_wkdDMhv3n906Xux2jYv_mKwFSZvVUdZ4kAXv1j3KO3djthA71WgQMICjlzD5wJJGh8iYrGoZn03-d3SbhBxg6lRaMMhf79WNTfJ8L1cjT79VoKFqRjIusnDe9URbYVJgv5ak0_cxZ2g=="
+   ],
+   "reason": "e 30–31 December window—is that the Tink error signature (`Bank rejected the Callback-Uri on start authorization` on 25 December followed by `HTTP 503` on 27 December) points to a specific, patchable vulnerability in the PSD2 authorization flow rather than an indefinite holiday shutdown. Having worked on a patch across Monday 28 and Tuesday 29 December, Erste Group's engineering team could deploy a verified fix on Wednesday 30 December (a normal working day before New Year's Eve) to satisfy statutory PSD2 availability requirements and ease year-end e-commerce friction, prompting Česká spořitelna to remove the `www.csas.cz` banner before 23:59 on 31 December.\n\nWeighing the lack of any restoration estimate as of 17:35 CET on 29 December, group-level security conservatism ahead of the New Year's holiday weekend, year-end banking change freezes, and working payment alternatives against the chance of a Wednesday 30 December security patch deployment yields a **0.26** probability of YES.\n\nNEW FACTS\n- 2026-12-27 | Česká spořitelna published an official notice stating that payments from accounts through online payment gateways are unavailable for its clients, while online card payments and PLATBA 24 continue working without restriction. | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUVtl81wXOFQRzGst19uB-r8Uk-M_KjiuA9gD1Dgm2IuUmenEiltRQOCgE5pyrClZfTCEb9zT8sI3zkhXtvkcu7gJn-MpvWuzEHNqovkUwQIPYQI3zZOjYMlrmnmf_5FaD3CJzb7sIq6pYARrJcNQB4i9eN62eT8L6WlLWUhZLTOOKsxtnI9Tgihs=\n- 2026-12-28 | Česká spořitelna stated on social network X that it was not under any cyberattack and had temporarily disconnected its third-party API for technical reasons, affecting account-to-account payments via payment gateways. | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_Rb8RJia5DIlh-p2gFSR78jRmP1qy3BTJqrvq5ubV8_mMdorHPn3QXFXxcesMkrLj_FKVgz8iNhZhoNEXdUQF1b7vMBd_3EkDhChFcBD55FzW8KSivjqAZ70MTce2Gfneez1rF4OQ2VAyR5KF1hjKWcjMW0knd0OyBnNsOZmN6IA=\n- 2026-12-28 | Erste Group spokesman Peter Klopf told Hospodářské noviny that Erste had temporarily restricted access to a small number of services, including its API gateway for third-party providers, as a preventive measure, while declining to answer whether the restriction related to a cyberattack. | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEs3KhuUMdUizaz2GOlHH7UU8pbj2Yyw_TXpIVLyj58HfHlRMRAQQfQ750Hedjw15bReo40pdRMTx9uOW6VUbEZ4QwptJ71VkTO-17PFtFhOqPO7ZSOnEvexiC8YxHkndO3JypcdwbHCgXOaFfifsO6bPHyEK_F2D8UUIYUTKTYMVwKjmEQDHTqNhTRYrHyTc_ev3L2ESaQ7Bh95upyq6r67yysNF1R-DSr0KuvvQDRJRqMj-NrzZDxmtQclNFYF3vvMKIUATgHCVjfHt-F7l_DIPUq\n- 2026-12-29 | Tink's Czechia status page reported an active major outage affecting all users of Česká spořitelna's open-banking connection, with Payment Initiation Services failing since 25 December 2026 and Account Information Services returning HTTP 503 since 27 December 2026 at 04:00 CET. | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCInouX4uojeSh_WD31IEq8n_4G7dXGcmWCpX7dvfqwnnn7vhrK1eRSV55-BDbgQNJZWTABVd8W1KnmPkXK0dS7v0JmDhhCS2BBNppRjAXmakvbck07ikv\n- 2026-12-29 | Peníze.cz reported that Česká spořitelna's report to the Czech cybersecurity authority NÚKIB attributes the outage to technical preventive measures at parent company Erste Group, which supplies the PSD2 open-banking API. | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWyObtGCkcIQiK5VSbqoe44o2LYHPN-xRM7fghmPVmfcMfb0j6RJI9iDeDNo0eylZVb8rb3mugoAGd5JZJ2yaAosUYrdKrFwwG357OQ2y229mjtOg0sJvQKaYvXuHmlArb5jcguFCMzHVMgwrf5pmR_QWuOdZm1Tb4PbjoghgqmG1nd6F6ZyHH1CyiNbpSRYT3j-CZ8x2EXAW5uvL0DqlGHRGEL3x7cg==\n- 2026-12-29 | Novinky.cz reported at 17:35 Prague time that Česká spořitelna had still not published a restoration date, quoting spokesman Filip Hrubý that restoring the affected services depends on ending preventive security measures at Erste Group. | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9VpzbQ3MHX4_xhjF4C2BElmuoXZ-dbwco99uKQGK3RhVJOUHlbyIIp5B75wyUsvgxXVCzzb8AQx9O68mNWEb7cJvfMAhOmDqIefX8I6OW4Hh0bKzmXFvYNmIBuXK6g7ilHzD8Uph1VIeJ_P0MDrX9Hq_nqZvGslKP2nCS7oSMfQ78g8XODeHfOVq6lESWJyy_kOLLLdKLOwBGSIbPUhuKlIXLE-wTu0VCVr6F0Ykscig2ZF6tZt950rq2dQFzWaVDpw==\n- 2026-12-29 | Peníze.cz reported that Penta Bank's electronic banking had remained unavailable for preventive reasons for an entire week since 22 December 2026 amid the ongoing wave of cyberattacks on banks. | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOIEDOyv7WEXgaTSPDxV_iG1CdbUggePl0l62eKY2LaIy8ozdpOsGp5yPsi0LC8lPB1lPyHIutvzxxRyDSGK20wMYbxjNJdgtI-2hqjk_eLrIaYDhyJuxnRWxyVugRkydo-wgyezKEnQw6g6ZpY5dmZtSRhF7bblq7Le1YSTqjlHD9eDua3sr2410KDWdHYEFplVgRGrKKxwAw6NcdkbY=\n- 2026-12-29 | Seznam Zprávy reported that J&T Banka, which shut down digital channels due to cyberattacks starting 25 December, will resume outgoing payments only via phone or bankers on 30 December while keeping internet and mobile banking offline for several more days. | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpbCqvAxephbfhCP0xwI-Ja1Mr9jZeM4IzjcRYniuwabQLrlFnFV76C4_5x96R--7Fsgj8eO2fgPWuXRUnh6VhA3gN513oWWCmmhuZNbYaN2PUcn48itnavq9xonWdoftI_8-j6gtnItQqtcz_uIEASrcbRVmPXK4ay-0lnyzZK2jDLA8T9_rtSPYhkJK4j_aXF9pb82PDK66_g5qQKA==\n\nCOUNTER\nUnlike smaller banks whose core systems were breached over Christmas, Česká spořitelna suffered no compromise of client funds or data, and Erste Group's disconnection appears to target a specific third-party PSD2 API authorization vulnerability that engineers have already had several days to patch. Because EU open-banking regulations and year-end e-commerce traffic create strong pressure to restore regulated third-party payment initiation, Erste Group could deploy a tested fix during normal business hours on Wednesday 30 December—or re-enable access for major domestic payment gateways—allowing Česká spořitelna to take down its front-page outage banner before the end of 31 December.",
+   "facts": [
+    {
+     "date": "2026-12-27",
+     "fact": "Česká spořitelna published an official notice stating that payments from accounts through online payment gateways are unavailable for its clients, while online card payments and PLATBA 24 continue working without restriction.",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUVtl81wXOFQRzGst19uB-r8Uk-M_KjiuA9gD1Dgm2IuUmenEiltRQOCgE5pyrClZfTCEb9zT8sI3zkhXtvkcu7gJn-MpvWuzEHNqovkUwQIPYQI3zZOjYMlrmnmf_5FaD3CJzb7sIq6pYARrJcNQB4i9eN62eT8L6WlLWUhZLTOOKsxtnI9Tgihs="
+    },
+    {
+     "date": "2026-12-28",
+     "fact": "Česká spořitelna stated on social network X that it was not under any cyberattack and had temporarily disconnected its third-party API for technical reasons, affecting account-to-account payments via payment gateways.",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_Rb8RJia5DIlh-p2gFSR78jRmP1qy3BTJqrvq5ubV8_mMdorHPn3QXFXxcesMkrLj_FKVgz8iNhZhoNEXdUQF1b7vMBd_3EkDhChFcBD55FzW8KSivjqAZ70MTce2Gfneez1rF4OQ2VAyR5KF1hjKWcjMW0knd0OyBnNsOZmN6IA="
+    },
+    {
+     "date": "2026-12-28",
+     "fact": "Erste Group spokesman Peter Klopf told Hospodářské noviny that Erste had temporarily restricted access to a small number of services, including its API gateway for third-party providers, as a preventive measure, while declining to answer whether the restriction related to a cyberattack.",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEs3KhuUMdUizaz2GOlHH7UU8pbj2Yyw_TXpIVLyj58HfHlRMRAQQfQ750Hedjw15bReo40pdRMTx9uOW6VUbEZ4QwptJ71VkTO-17PFtFhOqPO7ZSOnEvexiC8YxHkndO3JypcdwbHCgXOaFfifsO6bPHyEK_F2D8UUIYUTKTYMVwKjmEQDHTqNhTRYrHyTc_ev3L2ESaQ7Bh95upyq6r67yysNF1R-DSr0KuvvQDRJRqMj-NrzZDxmtQclNFYF3vvMKIUATgHCVjfHt-F7l_DIPUq"
+    },
+    {
+     "date": "2026-12-29",
+     "fact": "Tink's Czechia status page reported an active major outage affecting all users of Česká spořitelna's open-banking connection, with Payment Initiation Services failing since 25 December 2026 and Account Information Services returning HTTP 503 since 27 December 2026 at 04:00 CET.",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCInouX4uojeSh_WD31IEq8n_4G7dXGcmWCpX7dvfqwnnn7vhrK1eRSV55-BDbgQNJZWTABVd8W1KnmPkXK0dS7v0JmDhhCS2BBNppRjAXmakvbck07ikv"
+    },
+    {
+     "date": "2026-12-29",
+     "fact": "Peníze.cz reported that Česká spořitelna's report to the Czech cybersecurity authority NÚKIB attributes the outage to technical preventive measures at parent company Erste Group, which supplies the PSD2 open-banking API.",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWyObtGCkcIQiK5VSbqoe44o2LYHPN-xRM7fghmPVmfcMfb0j6RJI9iDeDNo0eylZVb8rb3mugoAGd5JZJ2yaAosUYrdKrFwwG357OQ2y229mjtOg0sJvQKaYvXuHmlArb5jcguFCMzHVMgwrf5pmR_QWuOdZm1Tb4PbjoghgqmG1nd6F6ZyHH1CyiNbpSRYT3j-CZ8x2EXAW5uvL0DqlGHRGEL3x7cg=="
+    },
+    {
+     "date": "2026-12-29",
+     "fact": "Novinky.cz reported at 17:35 Prague time that Česká spořitelna had still not published a restoration date, quoting spokesman Filip Hrubý that restoring the affected services depends on ending preventive security measures at Erste Group.",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9VpzbQ3MHX4_xhjF4C2BElmuoXZ-dbwco99uKQGK3RhVJOUHlbyIIp5B75wyUsvgxXVCzzb8AQx9O68mNWEb7cJvfMAhOmDqIefX8I6OW4Hh0bKzmXFvYNmIBuXK6g7ilHzD8Uph1VIeJ_P0MDrX9Hq_nqZvGslKP2nCS7oSMfQ78g8XODeHfOVq6lESWJyy_kOLLLdKLOwBGSIbPUhuKlIXLE-wTu0VCVr6F0Ykscig2ZF6tZt950rq2dQFzWaVDpw=="
+    },
+    {
+     "date": "2026-12-29",
+     "fact": "Peníze.cz reported that Penta Bank's electronic banking had remained unavailable for preventive reasons for an entire week since 22 December 2026 amid the ongoing wave of cyberattacks on banks.",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOIEDOyv7WEXgaTSPDxV_iG1CdbUggePl0l62eKY2LaIy8ozdpOsGp5yPsi0LC8lPB1lPyHIutvzxxRyDSGK20wMYbxjNJdgtI-2hqjk_eLrIaYDhyJuxnRWxyVugRkydo-wgyezKEnQw6g6ZpY5dmZtSRhF7bblq7Le1YSTqjlHD9eDua3sr2410KDWdHYEFplVgRGrKKxwAw6NcdkbY="
+    },
+    {
+     "date": "2026-12-29",
+     "fact": "Seznam Zprávy reported that J&T Banka, which shut down digital channels due to cyberattacks starting 25 December, will resume outgoing payments only via phone or bankers on 30 December while keeping internet and mobile banking offline for several more days.",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpbCqvAxephbfhCP0xwI-Ja1Mr9jZeM4IzjcRYniuwabQLrlFnFV76C4_5x96R--7Fsgj8eO2fgPWuXRUnh6VhA3gN513oWWCmmhuZNbYaN2PUcn48itnavq9xonWdoftI_8-j6gtnItQqtcz_uIEASrcbRVmPXK4ay-0lnyzZK2jDLA8T9_rtSPYhkJK4j_aXF9pb82PDK66_g5qQKA=="
+    }
+   ],
+   "counter": "Unlike smaller banks whose core systems were breached over Christmas, Česká spořitelna suffered no compromise of client funds or data, and Erste Group's disconnection appears to target a specific third-party PSD2 API authorization vulnerability that engineers have already had several days to patch. Because EU open-banking regulations and year-end e-commerce traffic create strong pressure to restore regulated third-party payment initiation, Erste Group could deploy a tested fix during normal business hours on Wednesday 30 December—or re-enable access for major domestic payment gateways—allowing Česká spořitelna to take down its front-page outage banner before the end of 31 December."
+  }
+ ]
+}

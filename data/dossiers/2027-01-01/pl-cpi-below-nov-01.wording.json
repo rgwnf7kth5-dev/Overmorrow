@@ -1,0 +1,32 @@
+{
+ "claim": "GUS's flash estimate, published on 31 December 2026, puts Poland's annual consumer price inflation (CPI) in December 2026 below November's 3.1%, that is, at 3.0% or lower.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-29T20:04:10Z",
+   "ambiguous": true,
+   "scenario": "If GUS publishes the release at 09:00 CET on 31 December and reports 3.0%, a reader applying the criterion's date and deadline would resolve YES, while a reader enforcing the event window's 09:30 start would resolve NO.",
+   "yes_requires": "Statistics Poland (GUS) must publish its December 2026 CPI flash estimate between 09:30 and 23:59 CET on 31 December 2026, and the published all-items year-over-year rate, as printed to one decimal place, must be 3.0% or lower.",
+   "decided_by": "The publication time and printed all-items annual rate in the official GUS flash release. A timely release that cannot be read by the deadline leaves the claim pending."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-29T20:04:22Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Statistics Poland (GUS) publishes its December 2026 CPI flash estimate on 31 December 2026 (by 23:59 CET) showing an all-items annual inflation rate of 3.0% or lower (to one decimal place).",
+   "decided_by": "Statistics Poland's (GUS) official flash estimate release ('Szybki szacunek wskaźnika cen towarów i usług konsumpcyjnych w grudniu 2026 r.') published on 31 December 2026."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-29T20:06:07Z",
+   "ambiguous": true,
+   "scenario": "If GUS publishes the flash estimate on 31 December 2026 before 09:30 Europe/Warsaw with an all-items annual rate of 3.0% or lower, the criterion treats it as YES (published that day by 23:59 CET) while the event-window rule treats it as NO because it falls outside 09:30–23:59.",
+   "yes_requires": "Statistics Poland (GUS) publishes the December 2026 CPI flash estimate ('Szybki szacunek wskaźnika cen towarów i usług konsumpcyjnych w grudniu 2026 r.') on 31 December 2026 by 23:59 CET, and the all-items annual rate printed in it, to one decimal place, is 3.0% or lower.",
+   "decided_by": "The all-items annual CPI rate printed in that GUS flash estimate."
+  }
+ ]
+}

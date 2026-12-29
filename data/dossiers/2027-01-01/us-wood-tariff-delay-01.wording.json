@@ -1,0 +1,32 @@
+{
+ "claim": "By 23:59 Eastern time on Thursday 31 December 2026, the White House publishes a presidential proclamation or order that postpones or cancels the increase in US duties on kitchen cabinets, vanities or upholstered wooden furniture due on 1 January 2027.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-29T20:06:12Z",
+   "ambiguous": true,
+   "scenario": "A qualifying proclamation appears in the Federal Register on December 31 but on whitehouse.gov on January 1, with no qualifying fact sheet. One reader could resolve YES because the criterion explicitly accepts Federal Register publication; another could resolve NO because it says the whitehouse.gov publication date and time decide.",
+   "yes_requires": "A presidential proclamation or executive order published in the event window must postpone or cancel, for imports generally, the January 1, 2027 Section 232 duty increase for at least one of kitchen cabinets, vanities, or upholstered wooden furniture. A White House fact sheet published in the window confirming that the President signed such an action also qualifies. Any postponement counts, but me",
+   "decided_by": "Official publication on whitehouse.gov or in the Federal Register, and the published document's description of the signed action. The criterion says the White House publication timestamp controls and "
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-29T20:07:09Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Between 05:30 CET on 30 December 2026 and 23:59 US Eastern time on 31 December 2026, a presidential proclamation, an executive order, or a White House fact sheet stating that the President has signed such an action must be published on whitehouse.gov or in the Federal Register that postpones (for any length of time) or cancels, for imports in general, the 1 January 2027 Section 232 duty increase o",
+   "decided_by": "Official publications and their displayed publication dates and times on whitehouse.gov or in the Federal Register."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-29T20:12:08Z",
+   "ambiguous": true,
+   "scenario": "The proclamation is published in the Federal Register, or placed on its public-inspection desk, with a 31 December 2026 date, but whitehouse.gov posts it only on 1 January 2027 or not at all. One reader treats Federal Register publication inside the window as enough for YES; the other treats the rule that the whitehouse.gov date and time decide as controlling and resolves NO.",
+   "yes_requires": "Between 05:30 Central European Time on 30 December 2026 and 23:59 US Eastern time on 31 December 2026, a presidential proclamation or executive order is published on whitehouse.gov or in the Federal Register that postpones for any length, or cancels, for imports in general, the Section 232 duty increase due on 1 January 2027 for at least one of kitchen cabinets (25% to 50%), vanities (25% to 50%),",
+   "decided_by": "The publication date and time displayed on whitehouse.gov, or publication in the Federal Register, applied under the written criterion."
+  }
+ ]
+}

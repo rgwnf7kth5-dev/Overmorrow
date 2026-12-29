@@ -1,0 +1,45 @@
+{
+ "claim": "The average price of diesel at Czech filling stations on Wednesday 30 December 2026 according to CCS, the figure ČTK is due to report on Thursday 31 December, is 39.50 CZK per litre or more.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-29T19:53:33Z",
+   "p": 0.54,
+   "searches": 2,
+   "sources": [
+    "https://www.ceskenoviny.cz/zpravy/benzin-v-cesku-za-uplynuly-tyden-o-pul-koruny-zdrazil-nafta-zlevnila/2913598",
+    "https://www.kurzy.cz/grafy/obecne-nafta-maximalni-ceny/",
+    "https://www.ceskenoviny.cz/zpravy/2919262",
+    "https://www.kurzy.cz/grafy/obecne-nafta-maximalni-ceny%28minx_20260928%29/",
+    "https://www.ccs.cz/prumerne-mesicni-ceny-phm",
+    "https://www.kurzy.cz/komodity/phm-maximalni-ceny/",
+    "https://www.ceskenoviny.cz/zpravy/cenove-stropy-na-pohonne-hmoty-ve-stredu-opet-vzrostou-benzin-bude-pres-39-kc/2918439",
+    "https://www.kurzy.cz/grafy/obecne-nafta-marze-cepro-unipetrol%28mena_CZK%29/",
+    "https://www.kurzy.cz/grafy/obecne-ropa-benzin-nafta%28mena_CZK%2Cminx_20260928%29/",
+    "https://www.kurzy.cz/komodity/motorova-nafta-graf-vyvoje-ceny/?sort=-date1",
+    "https://www.kurzy.cz/komodity/benzin-nafta-cena/1000?ndb=30&page=1&sort=-date1",
+    "https://www.ccs.cz/faq-vyhlasovana-cena",
+    "https://www.kurzy.cz/grafy/obecne-cepro-nafta%28minx_20260630%29/",
+    "https://www.ccs.cz/files/3obchodni-podminky-a-ceniky/podminky-pouzivani-mobilni-aplikace-ccs-navigator_cz.pdf#page=1",
+    "https://www.ceskenoviny.cz/zpravy/2916980",
+    "https://www.mbenzin.cz/app/?retezec=HERST",
+    "https://www.mbenzin.cz/?q=afac2026%25u8d5b%25u9898%25u4e8cb%25u699c%25u6570%25u636e&r=1"
+   ],
+   "reason": "**Base rate.** One of the three most recent ČTK weekly reports put the national CCS diesel average at or above 39.50 CZK/L: 41.33 on December 9, 39.49 on December 16, and 39.26 on December 22. That small sample favors NO, but it misses the rebound visible in the more recent daily data. ([ceskenoviny.cz](https://www.ceskenoviny.cz/zpravy/benzin-v-cesku-za-uplynuly-tyden-o-pul-koruny-zdrazil-nafta-zlevnila/2913598?utm_source=openai))\n\n**What moves the estimate.** Toward YES: the specified Kurzy.cz series rose from 39.26 on December 22 to 39.36 on December 24 and 39.47 on December 28. The last reading needs only a three-haléř increase over two days. Toward NO: the series was flat from December 27 to 28, and the regulated ceiling falls from 40.92 on December 28 to 40.76 on December 30. The ceiling is not the qualifying price, but it weakens the case for simply extending the rebound. On balance, I narrowly favor YES. ([kurzy.cz](https://www.kurzy.cz/grafy/obecne-nafta-maximalni-ceny/))\n\n**Publication risk.** The December 23 bulletin used December 22 data, so a holiday schedule can shift the observation date. I assign about a 5% chance that neither specified source supplies a usable December 30 figure by the cutoff. Under the detailed criterion, a missing figure leaves the claim pending rather than establishing a below-threshold reading; it does not contribute to the YES probability by the deadline. ([ceskenoviny.cz](https://www.ceskenoviny.cz/zpravy/2919262))\n\nNEW FACTS\n- 2026-12-23 | ČTK published its holiday-week fuel bulletin on Wednesday at 12:29, using CCS observations from Tuesday, December 22. | https://www.ceskenoviny.cz/zpravy/2919262\n- 2026-12-23 | ČTK reported that the government had decided to keep fuel-price regulation in force through the end of the year. | https://www.ceskenoviny.cz/zpravy/2919262\n\nCOUNTER  \nThe last two daily readings were both 39.47 CZK/L, so the rebound may already have stalled just below the threshold as the regulated ceiling edged down. A holiday-shifted ČTK bulletin could also use the wrong observation date, leaving the daily table as the only route to a qualifying figure. ([kurzy.cz](https://www.kurzy.cz/grafy/obecne-nafta-maximalni-ceny/))",
+   "facts": [
+    {
+     "date": "2026-12-23",
+     "fact": "ČTK published its holiday-week fuel bulletin on Wednesday at 12:29, using CCS observations from Tuesday, December 22.",
+     "url": "https://www.ceskenoviny.cz/zpravy/2919262"
+    },
+    {
+     "date": "2026-12-23",
+     "fact": "ČTK reported that the government had decided to keep fuel-price regulation in force through the end of the year.",
+     "url": "https://www.ceskenoviny.cz/zpravy/2919262"
+    }
+   ],
+   "counter": "The last two daily readings were both 39.47 CZK/L, so the rebound may already have stalled just below the threshold as the regulated ceiling edged down. A holiday-shifted ČTK bulletin could also use the wrong observation date, leaving the daily table as the only route to a qualifying figure. ([kurzy.cz](https://www.kurzy.cz/grafy/obecne-nafta-maximalni-ceny/))"
+  }
+ ]
+}

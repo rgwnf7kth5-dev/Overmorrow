@@ -1,0 +1,32 @@
+{
+ "claim": "Ukraine and Russia carry out a prisoner exchange on Thursday 31 December 2026 (Kyiv time).",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-29T20:03:44Z",
+   "ambiguous": true,
+   "scenario": "Zelensky says prisoners were handed over in both directions on 31 December Kyiv time, but Russia's Ministry of Defence dates that same handover to 30 December Kyiv time, and the Coordination Headquarters never addresses it. One reader could resolve YES based on Zelensky's statement; another could leave the claim pending because the designated tie-breaker has not spoken. The criterion gives no fallback for that conflict.",
+   "yes_requires": "Ukraine and Russia must each hand over at least one prisoner to the other on 31 December 2026 between 00:00 and 23:59 Kyiv time. One stage of a longer exchange qualifies; returns of bodies and one-way releases do not. The handover date, not the reporting date, controls.",
+   "decided_by": "Statements from President Zelensky, Ukraine's Coordination Headquarters for the Treatment of Prisoners of War, or Russia's Ministry of Defence. The Coordination Headquarters' account controls disagree"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-29T20:03:57Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Live prisoners must be handed over in both directions between Ukraine and Russia on 31 December 2026 between 00:00 and 23:59 Kyiv time (including as a single stage of a multi-day exchange, excluding one-way releases and returns of bodies).",
+   "decided_by": "Official statements by President Zelensky, Ukraine's Coordination Headquarters for the Treatment of Prisoners of War, or Russia's Ministry of Defence, with the Coordination Headquarters' account preva"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-29T20:08:55Z",
+   "ambiguous": true,
+   "scenario": "The listed sources agree that Ukraine handed prisoners to Russia on 31 December 2026 Kyiv time and that Russia handed prisoners to Ukraine only on 1 January, calling the 31 December handover one stage of a reciprocal exchange. One reader counts that stage as enough for YES; another treats it as a one-way handover on the 31st, which does not count, and resolves NO.",
+   "yes_requires": "Prisoners are handed over in both directions between Ukraine and Russia on 31 December 2026, between 00:00 and 23:59 Kyiv time, as stated by President Zelensky, Ukraine's Coordination Headquarters for the Treatment of Prisoners of War, or Russia's Ministry of Defence. Any number counts and one stage of a longer exchange is enough; returns of bodies and one-way releases do not.",
+   "decided_by": "President Zelensky, Ukraine's Coordination Headquarters for the Treatment of Prisoners of War, or Russia's Ministry of Defence, with the Coordination Headquarters' account deciding if those sources di"
+  }
+ ]
+}

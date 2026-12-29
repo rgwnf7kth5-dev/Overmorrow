@@ -1,0 +1,32 @@
+{
+ "claim": "By 23:59 Eastern time on Thursday 31 December 2026, the White House publishes a presidential proclamation or order that raises the US tariff on cars imported from Canada to 50% from 1 January 2027.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-29T20:07:14Z",
+   "ambiguous": true,
+   "scenario": "Suppose a qualifying order is published in the Federal Register on December 31 but is not posted on whitehouse.gov until January 1, and no qualifying fact sheet appears in the window. One reader could resolve YES because the criterion expressly accepts Federal Register publication. Another could resolve NO because the criterion also says the publication date and time on whitehouse.gov decide.",
+   "yes_requires": "A presidential proclamation or executive order must be published on whitehouse.gov or in the Federal Register between 05:30 CET on December 30, 2026, and 23:59 US Eastern time on December 31, 2026, setting the headline additional US duty on passenger cars imported from Canada at 50% or more effective January 1, 2027. A White House fact sheet published in that window confirming that the President s",
+   "decided_by": "The official proclamation, order, or qualifying White House fact sheet establishes the rate and effective date. For whitehouse.gov, the posted publication timestamp controls; if only a date is shown, "
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-29T20:07:51Z",
+   "ambiguous": true,
+   "scenario": "The claim says 'raises the US tariff... to 50%', while the criterion requires setting 'the additional US duty... at 50% or more'. If an order brings the total tariff to 50% without imposing a new 50% surcharge—for example, by adding 25% on top of an existing 25% tariff, adding 47.5% on top of the 2.5% MFN rate, or setting a flat 50% total duty in place of existing rates—two careful readers could disagree on whether the 'additional US duty' and 'headline rate' conditions are satisfied.",
+   "yes_requires": "Between 05:30 CET on 30 December 2026 and 23:59 EST on 31 December 2026, whitehouse.gov or the Federal Register publishes a presidential proclamation, executive order, or White House fact sheet confirming a signed action that sets an additional US duty of 50% or more on passenger cars imported from Canada, effective 1 January 2027.",
+   "decided_by": "Official publications and publication timestamps (or dates of 30 or 31 December if no time is shown) on whitehouse.gov or in the Federal Register."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-29T20:10:36Z",
+   "ambiguous": true,
+   "scenario": "A 31 December 2026 whitehouse.gov proclamation or fact sheet headlines a 50% tariff on Canadian passenger cars from 1 January 2027, while the operative text only imposes an additional duty below 50% that brings a pre-existing rate up to a 50% combined rate. One reader treats the headline rate as decisive and resolves YES; the other treats the additional duty actually set as below 50% and resolves NO.",
+   "yes_requires": "A presidential proclamation or executive order is published on whitehouse.gov or in the Federal Register between 05:30 CET on 30 December 2026 and 23:59 US Eastern time on 31 December 2026 and sets the additional US duty on passenger cars imported from Canada at 50% or more effective 1 January 2027, or a White House fact sheet published in that window states that the President has signed such an a",
+   "decided_by": "The text and the publication date or time on whitehouse.gov, or publication in the Federal Register, under the criterion; the claim stays pending if the White House pages cannot be read."
+  }
+ ]
+}

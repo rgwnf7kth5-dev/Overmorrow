@@ -1,0 +1,32 @@
+{
+ "claim": "The average price of diesel at Czech filling stations on Wednesday 30 December 2026 according to CCS, the figure ČTK is due to report on Thursday 31 December, is 39.50 CZK per litre or more.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-29T20:08:59Z",
+   "ambiguous": true,
+   "scenario": "If neither source provides a readable figure for 30 December by the end of the window, one reader could leave the claim pending under the explicit no-data rule, while another could resolve it NO under the closing rule that the claim is NO if the event does not happen within the window.",
+   "yes_requires": "An eligible source reports a Czech national average diesel price of at least 39.50 CZK per litre for 30 December 2026.",
+   "decided_by": "ČTK’s weekly fuel report on ceskenoviny.cz takes precedence if it is published between 05:30 on 30 December and 23:59 on 31 December 2026, Prague time, and gives the national CCS average for 30 Decemb"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-29T20:09:23Z",
+   "ambiguous": true,
+   "scenario": "If ČTK does not publish a 30 December figure by 23:59 on 31 December 2026 (New Year's Eve) and the kurzy.cz table is either updated with the 30.12.2026 figure after 23:59 on 31 December or lacks an entry for that date, readers would disagree on whether to resolve NO at the end of the event window ('The claim is NO if the event does not happen in this window') or follow the criterion (which sets no publication deadline for kurzy.cz and states that if no figure can be read from either source, 'the claim stays pending'). Additionally, a gap exists between 39.49 and 39.50 if the fallback table dis",
+   "yes_requires": "The CCS national average price of diesel in the Czech Republic for 30 December 2026 must be 39.50 CZK per litre or more, taken from ČTK's weekly fuel report on ceskenoviny.cz published between 05:30 on 30 December and 23:59 on 31 December 2026 (Europe/Prague), or, if ČTK does not publish a 30 December figure in that period, from the 30.12.2026 'Nafta reálné ceny' entry on the specified kurzy.cz pa",
+   "decided_by": "CCS figures as published by ČTK (ceskenoviny.cz), with kurzy.cz as the fallback source."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-29T20:10:47Z",
+   "ambiguous": true,
+   "scenario": "If neither source shows a readable national average for 30 December by the end of the window, one reader leaves the claim pending as the criterion states, while another resolves NO because the event-window rule says the claim is NO if the event does not happen in the window.",
+   "yes_requires": "The CCS national average diesel price in the Czech Republic for 30 December 2026 is 39.50 CZK/l or more, read from ČTK’s weekly fuel report on ceskenoviny.cz if one published in the window gives that average for 30 December (row ČR of the table headed ‘k 30. prosinci 2026’, or the text); otherwise from the 30.12.2026 entry in the column ‘Nafta reálné ceny’ on the named kurzy.cz page. If both give ",
+   "decided_by": "ČTK’s weekly fuel report on ceskenoviny.cz, with the specified kurzy.cz daily table as fallback; ČTK prevails if the two figures differ."
+  }
+ ]
+}
