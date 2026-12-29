@@ -114,3 +114,10 @@ stats-release                 0.01    0/139       0.001  [estimate]
 - Daily table and ČEPRO prices: addresses in the signals file.
 - Unreachable: ccs.cz (403), mbenzin.cz (connection error).
 - Web searches: 4 (2026-12-29).
+
+
+## Added after the vendors' search (evening of 2026-12-29)
+
+Confirmed on the pages below by our own agent (claude-opus-5-5, finished 2026-12-29T20:45:29Z). Leads came from other vendors' models; none of their figures is used. Nothing here is decisive (no cancellation, move out of the window or settled outcome).
+
+- ČTK's fuel report of 23 December 2026 said the state has regulated fuel prices since the start of October and, under the cabinet's decision of Monday 21 December, will keep doing so until the end of the year. — https://www.ceskenoviny.cz/zpravy/2919262 (published 2026-12-23T12:29 (Prague), read 2026-12-29T21:42:01+01:00) "Od počátku října stát reguluje ceny paliv a bude tak činit podle pondělního rozhodnutí vlády do konce roku."

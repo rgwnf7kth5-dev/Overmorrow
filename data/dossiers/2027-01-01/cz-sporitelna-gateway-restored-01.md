@@ -82,3 +82,12 @@ No earlier claim of this case in our editions.
 - https://www.cnb.cz/cs/ ; https://nukib.gov.cz/cs/infoservis/aktuality/
 - https://cnn.iprima.cz/pozor-na-zamestnanecke-benefity-velka-spolecnost-se-stravenkami-ohlasila-odstavku-systemu-530592
 - Not readable: irozhlas.cz (403), status pages of GoPay and ThePay (not reachable), hn.cz (paywall, opening only).
+
+
+## Added after the vendors' search (evening of 2026-12-29)
+
+Confirmed on the pages below by our own agent (claude-opus-5-5, finished 2026-12-29T20:45:29Z). Leads came from other vendors' models; none of their figures is used. Nothing here is decisive (no cancellation, move out of the window or settled outcome).
+
+- Seznam Zprávy, citing a J&T Banka press release, reported that from Wednesday 30 December J&T Banka clients can make outgoing payments only through their banker or the client line and that the bank expects internet and mobile banking back in the following few days (context: the wider wave of bank outages). — https://www.seznamzpravy.cz/clanek/ekonomika-j-t-banka-od-stredy-obnovi-cast-sluzeb-po-kyberutoku-323944 (published 2026-12-29T18:47:36Z, read 2026-12-29T21:42:29+01:00) "Spuštění internetového a mobilního bankovnictví banka očekává v následujících několika dnech."
+- Penta Bank shut down its electronic banking without warning on Tuesday 22 December for preventive reasons, and it was still unavailable on 27 December, the sixth day. — https://cnn.iprima.cz/banky-celi-kybernetickym-utokum-klienti-penty-uz-sesty-den-nemohou-na-sve-ucty-530718 (published 2026-12-27T20:03:53+01:00, read 2026-12-29T21:43:00+01:00) "Klienti Penta Bank se už šestý den nedostanou do elektronického bankovnictví. Penta ho neplánovaně odstavila v úterý 22. prosince."
+- Reference case: TrueLayer's status page records that payment initiation with Barclays was disrupted on 17 October 2025 from 07:00 to 14:30 UTC (7.5 hours) and then resolved. — https://status.truelayer.com/incidents/01K7S8A1NYBFKFWSPGQWW1HPNG (published 2025-10-17T10:13:48-04:00, read 2026-12-29T21:42:06+01:00) "Impact start time : 17/10/2025, 07:00 UTC Impact end time : 17/10/2025, 14:30 UTC"

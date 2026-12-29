@@ -138,3 +138,11 @@ negotiation-round             0.15    5/28        0.174  [estimate]
 - https://zona.media/news/2026/03/05/obmen
 - Carried over from the dossiers of 31 December (pages of past exchanges linked under Base rate).
 - Not readable: pravda.com.ua (HTTP 403), koordshtab.gov.ua (403 on 28 December).
+
+
+## Added after the vendors' search (evening of 2026-12-29)
+
+Confirmed on the pages below by our own agent (claude-opus-5-5, finished 2026-12-29T20:45:29Z). Leads came from other vendors' models; none of their figures is used. Nothing here is decisive (no cancellation, move out of the window or settled outcome).
+
+- On 29 December Zelensky said that, according to Ukrainian intelligence, Russia has prepared around 70 missiles for a massive strike just before the New Year and the second phase of the ceasefire. — https://www.thejournal.ie/zelenskyy-says-russia-is-planning-massive-strike-ahead-of-new-year-ceasefire-7270996-Dec2026/ (published 2026-12-29T15:53:46Z, read 2026-12-29T21:42:07+01:00) "Russia is preparing another massive strike against our cities and communities – just ahead of the New Year and the second phase of the ceasefire. ... Russia has prepared around 70 missiles."
+- An OSCE/ODIHR interim report covering 1 June to 31 October 2026 says two parity-based exchange rounds were held in that period, in which Ukraine received 709 POWs and ten civilian detainees and returned 718 POWs to Russia. — https://odihr.osce.org/sites/default/files/documents/publications/2026/12/Interim%2010%20ENG%20web.pdf (published 2026-12-15 (PDF creation date), read 2026-12-29T21:44:00+01:00) "During the reporting period, two parity-based POW exchange rounds were held, mediated by third parties, and again included civilians. Ukraine received 709 POWs and ten civilian detainees"

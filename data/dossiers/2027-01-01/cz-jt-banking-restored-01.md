@@ -100,3 +100,10 @@ No earlier claim of this case in our editions.
 - https://www.newstream.cz/zpravy-z-firem/hackeri-se-dostali-i-k-osobnim-udajum-klientu-j-t-banky-klienti-musi-byt-na-pozoru-pred-zneuzitim (read 28 December)
 - https://www.cnb.cz/cs/ ; https://nukib.gov.cz/cs/infoservis/aktuality/
 - Not readable: https://www.jtbank.cz/ and https://www.jtbank.sk/ (503, the outage itself), https://www.roklen360.cz/ (connection reset), hn.cz (paywall).
+
+
+## Added after the vendors' search (evening of 2026-12-29)
+
+Confirmed on the pages below by our own agent (claude-opus-5-5, finished 2026-12-29T20:45:29Z). Leads came from other vendors' models; none of their figures is used. Nothing here is decisive (no cancellation, move out of the window or settled outcome).
+
+- J&T Banka paid out on Tuesday 29 December, one day late, the quarterly coupon of EMMA Capital's EMMA FINCZ 7.00/31 bonds due on 28 December; spokesman Martin Tesař blamed the delay on the temporary restriction of transaction processing (processing without client access, which does not count under the criterion). — https://www.e15.cz/byznys/finance-a-bankovnictvi/kyberutoky-na-j-t-banku-dopadaji-i-na-skupinu-emma-capital-investori-cekaji-na-vyplatu-uroku-z-dluhopisu-1438446 (published 2026-12-29T17:15:00+01:00 (modified 19:43:09), read 2026-12-29T21:42:09+01:00) "Výplatu zdrželo dočasné omezení zpracování transakcí, které jsme zavedli v rámci mimořádných bezpečnostních opatření kvůli kybernetickým útokům"
