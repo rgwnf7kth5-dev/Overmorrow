@@ -39,6 +39,73 @@
         "disagree": [],
         "note": "Both give 311 from the same ČTK report."
       }
+    },
+    {
+      "claim": "cz-babis-address-viewers-27",
+      "outcome": "measured",
+      "value": 0.731,
+      "evidence": "https://www.mediaguru.cz/na-stepana-zvitezila-filmova-komedie-jak-dostat-tatinka-do-polepsovny",
+      "note": "MediaGuru's ATO table for Saturday 26 December 2026 (published 27 December) lists 'Vánoční projev předsedy vlády Andreje Babiše', ČT1, 20:00:00, 731 thousand viewers 15+ (share 21.26 %); neither ČT's press releases of 26 and 28 December nor Lupa.cz gives a figure for the address and no ČT24 figure was published by 28 December, so the criterion's ČT1-only fallback applies.",
+      "resolved_at": "2026-12-29T05:04:00+01:00",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both cite the same MediaGuru table and reach 0.731 million by the same ČT1-only fallback."
+      }
+    },
+    {
+      "claim": "eu-gas-storage-level-27",
+      "outcome": "measured",
+      "value": 54.84,
+      "evidence": "https://gasspeicherkarte.de/gasspeicher-europa",
+      "note": "The AGSI+ API needs a key, so mirrors were read: gasspeicherkarte.de shows EU gesamt for Gastag 26.12.2026 with bar width 54.84%, and Voltstack's record of the first AGSI+ reading for gas day 26 December (620.9356 TWh of 1,132.36 TWh) also gives 54.84%; the later revision to 620.7457 TWh (54.82%) does not count.",
+      "resolved_at": "2026-12-29T05:04:00+01:00",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both report 54.84% (620.9356 TWh) for gas day 26 December from other AGSI+ mirrors, which matches the first reading."
+      }
+    },
+    {
+      "claim": "eu-gas-storage-below-54-27",
+      "outcome": "no",
+      "evidence": "https://gasspeicherkarte.de/gasspeicher-europa",
+      "note": "The value that settles eu-gas-storage-level-27 is 54.84% for gas day 26 December 2026 (first AGSI+ reading 620.9356 TWh), which is above the fixed 54.10% threshold.",
+      "resolved_at": "2026-12-29T05:04:00+01:00",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both read 54.84% and answer no."
+      }
+    },
+    {
+      "claim": "uk-boxing-day-footfall-27",
+      "outcome": "measured",
+      "value": -9.4,
+      "evidence": "https://retailtechinnovationhub.com/home/2026/12/27/uk-high-street-retailers-hit-hard-as-boxing-day-footfall-drops-94-mri-software",
+      "note": "MRI Software's full-day figure, published on 27 December, shows footfall across all UK retail destinations on Boxing Day 2026 down 9.4% on Boxing Day 2025 (part-day readings were -0.2% by midday and -11% by 5pm), and it supersedes the part-day readings.",
+      "resolved_at": "2026-12-29T05:04:00+01:00",
+      "held": true,
+      "second_opinion": {
+        "agree": [
+          "openai",
+          "google"
+        ],
+        "disagree": [],
+        "note": "Both cite the Guardian of 27 December reporting MRI's full-day -9.4%, the same figure."
+      }
     }
   ]
 }
