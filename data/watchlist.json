@@ -23399,7 +23399,13 @@
           "note_cs": "Týdenní přepočet. Senát zákon 16. prosince vrátil a Sněmovna znovu zasedá až 12. ledna, takže zákon do 31. prosince ve Sbírce zákonů vyjít nemůže; otázka zůstává otevřená do svého termínu."
         }
       ],
-      "result": null
+      "result": {
+        "outcome": "no",
+        "evidence": "https://www.psp.cz/sqw/historie.sqw?o=10&t=311",
+        "note": "The Senate returned the refinery-tax bill (print 311) and the Chamber received it on 21 December 2026; a new Chamber vote is admissible only from 1 January 2027 and the Chamber does not sit until 12 January, so the law cannot be promulgated in the Collection of Laws by 31 December 2026 (PSP history of print 311, desk snapshot of 29 December 16:58).",
+        "note_cs": "Senát vrátil návrh zákona o mimořádné dani pro rafinerie (tisk 311) a Sněmovna jej obdržela 21. prosince 2026; nové hlasování je přípustné až od 1. ledna 2027 a Sněmovna zasedá až 12. ledna, zákon tedy nemůže být do 31. prosince 2026 vyhlášen ve Sbírce zákonů (historie tisku 311 na psp.cz, snímek z 29. prosince 16:58).",
+        "resolved_at": "2026-12-29T20:46:14+01:00"
+      }
     },
     {
       "id": "cz-zuna-out-jan",
@@ -24540,6 +24546,38 @@
           ],
           "note": "Re-forecast after material news: in his Christmas speech on 24 December the King called the fall of the government a collective failure and spoke of elections only conditionally; the MR blocks the constitutional route and an election on 14 March would put the dissolution in February.",
           "note_cs": "Přepočet po podstatné zprávě: král ve vánočním projevu 24. prosince označil pád vlády za kolektivní selhání a o volbách mluvil jen podmíněně; MR blokuje ústavní cestu a volby 14. března by znamenaly rozpuštění sněmovny až v únoru."
+        },
+        {
+          "at": "2026-12-29T20:46:14+01:00",
+          "p": 0.19,
+          "combined": 0.189,
+          "agents": [
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-6",
+              "p": 0.1,
+              "reason": "On 29 December Vooruit rejected De Wever's revised budget proposal, and RTBF calls the relaunch plans apparently buried. De Wever sketched the Article 195 route to elections in the Chamber on 17 December, but the MR still opposes it, the Chamber is in recess and no vote is scheduled. An election on 14 March, the date in circulation, would put the dissolution in February.",
+              "at": "2026-12-29T20:43:43+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.14,
+              "reason": "The obvious reading after the failed relaunch is elections, but the criterion needs the dissolution act itself by 31 January. The MR blocks the Article 195 route, no vote is scheduled, parliament is in recess, the King spoke of elections only conditionally, and an election in mid-March would place the dissolution in February because of the 40-day rule. A yes needs a quick majority for a revision declaration in the second half of January, which is possible but not the likely path.",
+              "at": "2026-12-29T20:43:02+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-6",
+              "p": 0.41,
+              "reason": "Start at 0.71 (log-odds +0.9). Subtract 1.0 because the MR opposes the constitutional-revision route, subtract 0.6 because 17 days have passed without a scheduled vote and parliament is in recess until January, and add 0.3 because Vooruit's refusal removes the coalition restart: about 0.41. The markets end on 31 December and are only lower bounds.",
+              "at": "2026-12-29T20:44:28+01:00",
+              "anchor": "Reference class: about 5 of 7 outright-accepted resignations led to dissolution within weeks (0.71)"
+            }
+          ],
+          "market": null,
+          "note": "On 29 December Vooruit rejected Bart De Wever’s new budget proposal, so a restart of the coalition looks buried (VRT, RTBF); MR still opposes dissolution and no Chamber vote is scheduled. The forecasters disagree (0.10, 0.14, 0.41): the anchor weighs the collapse of the talks more heavily than the missing route to dissolution; the evidence is mixed.",
+          "note_cs": "Vooruit 29. prosince odmítl nový rozpočtový návrh Barta De Wevera, obnovení koalice se tak zdá pohřbené (VRT, RTBF); MR je dál proti rozpuštění sněmovny a žádné hlasování není naplánováno. Odhady se rozcházejí (0,10, 0,14, 0,41), důkazy jsou smíšené."
         }
       ]
     },
@@ -25693,6 +25731,69 @@
       ],
       "result": null,
       "base_rate": null
+    },
+    {
+      "id": "cz-budget-deficit-2026-310",
+      "scope": "cz",
+      "topic": "Czech state budget 2026",
+      "question": "Will the Czech state budget for 2026 end with a deficit of CZK 310 billion or less, according to the Finance Ministry’s first published full-year result?",
+      "question_cs": "Skončí český státní rozpočet za rok 2026 podle prvního zveřejněného celoročního výsledku ministerstva financí schodkem nejvýše 310 miliard korun?",
+      "criterion": "YES if the first full-year cash result of the 2026 state budget published by the Czech Ministry of Finance (expected on 6 January 2027) shows a deficit of CZK 310.0 billion or less (the approved plan is CZK 310 billion). NO if the deficit is larger. If the ministry has not published the result by the deadline, the question stays open until it does.",
+      "criterion_cs": "ANO, pokud první celoroční pokladní výsledek státního rozpočtu za rok 2026 zveřejněný ministerstvem financí (očekává se 6. ledna 2027) ukáže schodek 310,0 miliardy korun nebo nižší (schválený plán je 310 miliard). NE, pokud bude schodek vyšší. Nezveřejní-li ministerstvo výsledek do termínu, zůstává otázka otevřená, dokud tak neučiní.",
+      "resolution_source": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy",
+      "opened": "2026-12-29",
+      "resolves_by": "2027-01-08T12:00:00+01:00",
+      "background": "The deficit stood at CZK 304bn on 20 December 2026 against a plan of 310bn; for most of December it was above the plan until about CZK 20bn arrived from the EU. Prime Minister Andrej Babiš and Finance Minister Alena Schillerová say the plan will be kept. The Finance Ministry publishes the full-year result on 6 January 2027 (ČT24, 29 December 2026).",
+      "sources": [
+        {
+          "title": "Vláda dle Babiše dodrží letošní plánovaný schodek rozpočtu, pomohou i peníze z EU (ČT24, 29 Dec 2026)",
+          "url": "https://ct24.ceskatelevize.cz/clanek/ekonomika/vlada-dle-babise-dodrzi-letosni-planovany-schodek-rozpoctu-pomohou-i-penize-z-eu-380803"
+        },
+        {
+          "title": "NRR: Dodržení schodku bude záležet na zálohách daní a investicích (ČTK / České noviny, 3 Dec 2026)",
+          "url": "https://www.ceskenoviny.cz/zpravy/nrr-dodrzeni-schodku-bude-zalezet-na-zalohach-dani-a-investicich/2910053"
+        }
+      ],
+      "base_rate": {
+        "class": "No counted class in the reference data",
+        "rate": null,
+        "n": null,
+        "source": "The forecasters’ reasons give the year-end pattern they used"
+      },
+      "history": [
+        {
+          "at": "2026-12-29T20:46:14+01:00",
+          "p": 0.74,
+          "combined": 0.735,
+          "agents": [
+            {
+              "role": "evidence",
+              "model": "claude-opus-5-6",
+              "p": 0.54,
+              "reason": "The deficit was CZK 304bn on 20 December, after a peak of 337bn on 9 December, and about CZK 20bn of EU money had already arrived, so only 6bn of room was left. In 2025 the deficit grew from about 275bn on 19 December to 290.7bn at year-end, and ČT24 says December usually adds about 20bn, which from 297.6bn at the end of November would overshoot. Against that, Schillerová and Babiš say the plan will be kept, VAT receipts are strong, more EU money may come and ministries can hold back late spending.",
+              "at": "2026-12-29T20:43:43+01:00"
+            },
+            {
+              "role": "adversarial",
+              "model": "claude-fable-5-2",
+              "p": 0.8,
+              "reason": "The cushion on 20 December was only CZK 6bn, the budget was above plan for most of the month, and the last days of December bring heavy investment and transfer payments, so an overshoot of a few billion is quite possible; the threshold is exact at 310.0. Against that, the ministry controls the timing of year-end spending and transfers to reserve funds and unspent claims, late December also brings tax and EU receipts, both ministers have staked their word on the plan, and Czech finance ministries almost always steer the cash result to or just under the approved figure.",
+              "at": "2026-12-29T20:43:02+01:00"
+            },
+            {
+              "role": "anchor",
+              "model": "claude-opus-5-6",
+              "p": 0.82,
+              "reason": "The deficit was CZK 304bn on 20 December, leaving a 6bn margin with the year's last payments still to come. The model gives 0.79. I add about 0.2 in log-odds because the ministry can time year-end payments and both the prime minister and the finance minister publicly say the plan will hold. The late-December flows are not visible, which limits confidence.",
+              "at": "2026-12-29T20:44:28+01:00",
+              "anchor": "Release model: central CZK 306bn, threshold 310bn, standard deviation 5bn (my inputs) gives 0.79; no market found"
+            }
+          ],
+          "market": null,
+          "note": "New question. The deficit stood at CZK 304bn on 20 December against a plan of 310bn; ministers say the plan will be kept, the result is due on 6 January. The evidence forecaster (0.54) weighs the spending of the last days of December more heavily than the others (0.80, 0.82).",
+          "note_cs": "Nová otázka. Schodek byl 20. prosince 304 miliard korun při plánu 310 miliard; ministři tvrdí, že plán dodrží, výsledek vyjde 6. ledna. Odhad založený na vlastní rešerši (0,54) přikládá větší váhu výdajům posledních prosincových dnů než ostatní dva (0,80 a 0,82)."
+        }
+      ]
     }
   ]
 }

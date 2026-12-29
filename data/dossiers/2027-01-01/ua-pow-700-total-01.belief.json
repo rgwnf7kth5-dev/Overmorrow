@@ -1,0 +1,192 @@
+{
+ "claim": "ua-pow-700-total-01",
+ "model": "claude-opus-5-6",
+ "started_at": "2026-12-29T20:42:15+01:00",
+ "finished_at": "2026-12-29T20:43:01+01:00",
+ "note": "Steps 4 and 5 were issued in the same call, so the search of step 5 was not conditioned on the page read in step 4. Belief states were written out together at submit, not after each action.",
+ "steps": [
+  {
+   "n": 1,
+   "action": "prior",
+   "target": "slip.mjs negotiation-round; pipeline/reference-classes.json",
+   "found": "Slip rate 0.174; exchange in any two-day window 0.069; announced large swaps started on time 2/2.",
+   "belief": {
+    "p": 0.35,
+    "confidence": "low",
+    "for": [
+     "own record: large swaps announced days ahead started on the stated day 2/2 — pipeline/reference-classes.json"
+    ],
+    "against": [
+     "negotiation-round slip rate 0.174 — scripts/refdata/slip.mjs",
+     "exchange in a given two-day window: 0.069 — pipeline/reference-classes.json"
+    ],
+    "open": [
+     "is a swap announced for 30-31 December, and of what size?"
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "action": "search",
+   "target": "обмін полоненими 30 31 грудня 2026 Координаційний штаб скільки українців",
+   "found": "Only titles of earlier swaps; nothing on 30-31 December.",
+   "belief": {
+    "p": 0.35,
+    "confidence": "low",
+    "for": [
+     "own record: large swaps announced days ahead started on the stated day 2/2 — pipeline/reference-classes.json"
+    ],
+    "against": [
+     "negotiation-round slip rate 0.174 — scripts/refdata/slip.mjs"
+    ],
+    "open": [
+     "is a swap announced for 30-31 December, and of what size?"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "action": "search",
+   "target": "Russia Ukraine prisoner exchange December 30 31 2026 New Year swap announced number stages Umerov Zelensky Medinsky",
+   "found": "Titles show a record 1,002-each swap completed on 15-16 December.",
+   "belief": {
+    "p": 0.4,
+    "confidence": "low",
+    "for": [
+     "own record: large swaps announced days ahead started on the stated day 2/2 — pipeline/reference-classes.json",
+     "15-16 Dec 2026: 1,002 each exchanged (title) — https://aa.com.tr/en/world/russia-ukraine-complete-large-prisoner-exchange-returning-1-002-people-each/4161549"
+    ],
+    "against": [
+     "negotiation-round slip rate 0.174 — scripts/refdata/slip.mjs"
+    ],
+    "open": [
+     "was a further swap agreed before year-end?"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "action": "read",
+   "target": "https://meduza.io/en/news/2026/12/16/russia-and-ukraine-complete-largest-prisoner-exchange-of-the-war",
+   "found": "Second stage brought the total to 1,002; about 700 more each tentatively agreed before year-end.",
+   "belief": {
+    "p": 0.6,
+    "confidence": "medium",
+    "for": [
+     "own record: large swaps announced days ahead started on the stated day 2/2 — pipeline/reference-classes.json",
+     "15-16 Dec 2026: 500 + 502 = 1,002 each, delivered in two days — https://meduza.io/en/news/2026/12/16/russia-and-ukraine-complete-largest-prisoner-exchange-of-the-war",
+     "16 Dec: Arakhamia says about 700 each tentatively agreed before end-2026; Trump's total was 1,702 — https://meduza.io/en/news/2026/12/16/russia-and-ukraine-complete-largest-prisoner-exchange-of-the-war"
+    ],
+    "against": [
+     "negotiation-round slip rate 0.174 — scripts/refdata/slip.mjs",
+     "threshold equals the planned figure, so a shortfall of one is NO (claim text)"
+    ],
+    "open": [
+     "exact dates; whether both sides confirm"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "action": "search",
+   "target": "новий обмін полоненими до Нового року Зеленський Буданов Умєров 29 грудня 2026 обмін 1000 на 1000",
+   "found": "Titles: Budanov plans 700 more by year-end; Zelensky said Russia was slowing the process.",
+   "belief": {
+    "p": 0.62,
+    "confidence": "medium",
+    "for": [
+     "own record: large swaps announced days ahead started on the stated day 2/2 — pipeline/reference-classes.json",
+     "15-16 Dec 2026: 500 + 502 = 1,002 each, delivered in two days — https://meduza.io/en/news/2026/12/16/russia-and-ukraine-complete-largest-prisoner-exchange-of-the-war",
+     "16 Dec: Arakhamia says about 700 each tentatively agreed before end-2026; Trump's total was 1,702 — https://meduza.io/en/news/2026/12/16/russia-and-ukraine-complete-largest-prisoner-exchange-of-the-war",
+     "headline: Budanov says Ukraine plans to return 700 more by year-end (not opened) — https://militarnyi.com/uk/news/povernuty-z-polonu-shhe-700-ukrayintsiv/"
+    ],
+    "against": [
+     "negotiation-round slip rate 0.174 — scripts/refdata/slip.mjs",
+     "threshold equals the planned figure, so a shortfall of one is NO (claim text)",
+     "title, date not checked: Russia slowing the New Year swap — https://news.liga.net/ua/politics/news/zelenskyy-anonsuvav-velykyy-obmin-polonenymy-do-novoho-roku-ale-rosiia-halmuie-protsesy"
+    ],
+    "open": [
+     "exact dates of the 700 swap"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "action": "search",
+   "target": "обмен пленными Россия Украина 30 декабря 31 декабря 700 на 700 перед Новым годом Мединский Москалькова Арахамия этапы",
+   "found": "Several outlets' titles: Russia says a 700-for-700 swap takes place on 30-31 December.",
+   "belief": {
+    "p": 0.8,
+    "confidence": "medium",
+    "for": [
+     "own record: large swaps announced days ahead started on the stated day 2/2 — pipeline/reference-classes.json",
+     "15-16 Dec 2026: 500 + 502 = 1,002 each, delivered in two days — https://meduza.io/en/news/2026/12/16/russia-and-ukraine-complete-largest-prisoner-exchange-of-the-war",
+     "16 Dec: Arakhamia says about 700 each tentatively agreed before end-2026; Trump's total was 1,702 — https://meduza.io/en/news/2026/12/16/russia-and-ukraine-complete-largest-prisoner-exchange-of-the-war",
+     "headline: Budanov says Ukraine plans to return 700 more by year-end (not opened) — https://militarnyi.com/uk/news/povernuty-z-polonu-shhe-700-ukrayintsiv/",
+     "title: Russia announces 700-for-700 on 30-31 December — https://ru.interfax.com.ua/news/general/1259236.html"
+    ],
+    "against": [
+     "negotiation-round slip rate 0.174 — scripts/refdata/slip.mjs",
+     "threshold equals the planned figure, so a shortfall of one is NO (claim text)"
+    ],
+    "open": [
+     "Kyiv's confirmation; civilians on top of 700"
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "action": "read",
+   "target": "https://www.unian.net/war/obmen-plennymi-700-na-700-sostoitsya-30-i-31-dekabrya-13606476.html",
+   "found": "UNIAN, 29 December: Medinsky quoted on 700-for-700 on 30-31 December; Lubinets had discussed including many civilians.",
+   "belief": {
+    "p": 0.82,
+    "confidence": "medium",
+    "for": [
+     "own record: large swaps announced days ahead started on the stated day 2/2 — pipeline/reference-classes.json",
+     "15-16 Dec 2026: 500 + 502 = 1,002 each, delivered in two days — https://meduza.io/en/news/2026/12/16/russia-and-ukraine-complete-largest-prisoner-exchange-of-the-war",
+     "16 Dec: Arakhamia says about 700 each tentatively agreed before end-2026; Trump's total was 1,702 — https://meduza.io/en/news/2026/12/16/russia-and-ukraine-complete-largest-prisoner-exchange-of-the-war",
+     "headline: Budanov says Ukraine plans to return 700 more by year-end (not opened) — https://militarnyi.com/uk/news/povernuty-z-polonu-shhe-700-ukrayintsiv/",
+     "29 Dec: Medinsky says 700-for-700 swap on 30-31 December — https://www.unian.net/war/obmen-plennymi-700-na-700-sostoitsya-30-i-31-dekabrya-13606476.html",
+     "Lubinets: talks on including many civilians, possibly additional — https://www.unian.net/war/obmen-plennymi-700-na-700-sostoitsya-30-i-31-dekabrya-13606476.html"
+    ],
+    "against": [
+     "negotiation-round slip rate 0.174 — scripts/refdata/slip.mjs",
+     "threshold equals the planned figure, so a shortfall of one is NO (claim text)",
+     "UNIAN piece quotes only the Russian side on the dates — https://www.unian.net/war/obmen-plennymi-700-na-700-sostoitsya-30-i-31-dekabrya-13606476.html"
+    ],
+    "open": [
+     "whether the two stages sum to 700 or just under; slip of stage two to January"
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "action": "submit",
+   "target": "",
+   "found": "Blind figure fixed.",
+   "belief": {
+    "p": 0.82,
+    "confidence": "medium",
+    "for": [
+     "own record: large swaps announced days ahead started on the stated day 2/2 — pipeline/reference-classes.json",
+     "15-16 Dec 2026: 500 + 502 = 1,002 each, delivered in two days — https://meduza.io/en/news/2026/12/16/russia-and-ukraine-complete-largest-prisoner-exchange-of-the-war",
+     "16 Dec: Arakhamia says about 700 each tentatively agreed before end-2026; Trump's total was 1,702 — https://meduza.io/en/news/2026/12/16/russia-and-ukraine-complete-largest-prisoner-exchange-of-the-war",
+     "headline: Budanov says Ukraine plans to return 700 more by year-end (not opened) — https://militarnyi.com/uk/news/povernuty-z-polonu-shhe-700-ukrayintsiv/",
+     "29 Dec: Medinsky says 700-for-700 swap on 30-31 December — https://www.unian.net/war/obmen-plennymi-700-na-700-sostoitsya-30-i-31-dekabrya-13606476.html",
+     "Lubinets: talks on including many civilians, possibly additional — https://www.unian.net/war/obmen-plennymi-700-na-700-sostoitsya-30-i-31-dekabrya-13606476.html"
+    ],
+    "against": [
+     "negotiation-round slip rate 0.174 — scripts/refdata/slip.mjs",
+     "threshold equals the planned figure, so a shortfall of one is NO (claim text)",
+     "UNIAN piece quotes only the Russian side on the dates — https://www.unian.net/war/obmen-plennymi-700-na-700-sostoitsya-30-i-31-dekabrya-13606476.html"
+    ],
+    "open": [
+     "whether the two stages sum to 700 or just under; slip of stage two to January"
+    ]
+   }
+  }
+ ],
+ "p_blind": 0.82,
+ "p": 0.85
+}
