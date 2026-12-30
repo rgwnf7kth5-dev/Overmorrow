@@ -1,0 +1,217 @@
+{
+ "edition": "2027-01-01",
+ "frozen_at": "2026-12-30T12:28:27+01:00",
+ "revisions": [],
+ "checks": [
+  {
+   "claim": "cz-ccs-diesel-01",
+   "at": "2026-12-30T12:28:27+01:00",
+   "agents": [
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-30T12:26:32+01:00",
+     "inputs_blind": [
+      "own-research",
+      "afternoon-facts",
+      "dossier"
+     ],
+     "q10_blind": 38.66,
+     "q50_blind": 39.49,
+     "q90_blind": 40.32,
+     "reason_blind": "CCS diesel averaged 39.48 on Tue 29 Dec after 39.47 on 27-28 Dec, so the late-December level is flat with tiny daily moves (+0.00/+0.01 lately); the target is only one day ahead. The 30 Dec cap fell 6 hellers to 40.76 and ČEPRO's list price dropped about 0.30 with VAT after 24 Dec, a mild downward push, offset by possible pre-duty demand on the last capped day; the cap limits any big rise. True one-day uncertainty is about ±0.1-0.2, so the median sits essentially at 39.49 with p(>=39.50) just under a half; the interval is widened to the mandated minimum width of 1.64 (actual 1.66).",
+     "sources_blind": [
+      "https://www.ceskenoviny.cz/zpravy/2920283",
+      "https://www.ceskenoviny.cz/zpravy/maximalni-ceny-nafty-a-benzinu-v-utery-o-desitky-haleru-vzrostou/2918439",
+      "https://www.xtb.com/cz/trzni-analyzy/zpravy-z-trhu/nafta-zlevnila-pod-40-korun-po-novem-roce-vsak-zdrazi",
+      "https://denikn.cz/minuta/2536234"
+     ],
+     "at": "2026-12-30T12:27:00+01:00",
+     "inputs": [
+      "own-research",
+      "afternoon-facts",
+      "dossier",
+      "signals"
+     ],
+     "q10": 38.67,
+     "q50": 39.5,
+     "q90": 40.33,
+     "reason": "The day being forecast is one step past the known 39.48 for 29 Dec, and the average has barely moved since 27 Dec (39.47, 39.47, 39.48). The slight upward drift in late December (two-day changes of +0.05 to +0.10, XTB's call of diesel 'towards 40', demand on the last capped day before the duty rise) roughly cancels the 6-heller cut in the cap and ČEPRO's lower list price, so I nudge the median up one heller to 39.50 and make p(>=39.50) a coin flip. From our earlier figures in this case I take that all 13 measured intervals fell inside and were if anything too wide, so I keep the interval at the minimum width; I do not go further on the threshold, because the 'too timid' record comes from binary calls on bigger moves, and here the threshold sits within 2 hellers of the expected value. The signals file has no matching market, and the only outside estimate is Tyleček's qualitative one."
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-30T12:26:20+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "afternoon-facts"
+     ],
+     "q10_blind": 38.67,
+     "q50_blind": 39.49,
+     "q90_blind": 40.31,
+     "reason_blind": "CCS diesel was 39.48 on Tue 29 Dec after 39.47 on 27 and 28 Dec, so the upward drift of 20-27 Dec (+0.02 to +0.08 a day) has flattened to +0.01, and ČEPRO's list price fell 0.25 (0.30 with VAT) between 24 and 29 Dec, which argues for a flat or slightly lower Wednesday. The underweighted case is upward: stations repricing early before the caps end and duty rises 2.35 CZK on 1 January, with strong pre-New-Year demand and a cap (40.76) 1.28 above the average leaving room, as Tyleček's 'towards 40' call implies; but no report of early repricing was found and the higher duty does not apply to stock sold on 30 Dec. The threshold 39.50 needs +0.02 in one day; recent one-day changes of 0.00 and +0.01 put that just under even odds. The interval is as wide as the method rule requires (1.64), far wider than my real one-day uncertainty of about ±0.15. Resolution risk: ČTK's report already appeared on Wednesday with Tuesday's figure, so 30 Dec will most likely come from the daily table, which can be late (pending) but does not change the value.",
+     "at": "2026-12-30T12:27:17+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "afternoon-facts",
+      "signals"
+     ],
+     "q10": 38.68,
+     "q50": 39.5,
+     "q90": 40.32,
+     "reason": "The signals file adds no market and no new price data: only Tyleček's 'towards 40' call, already in the dossier, so the anchor stays Tuesday's 39.48 with recent one-day moves of 0.00 and +0.01 against a 0.30 (with VAT) fall in ČEPRO's list price. The derived claim needs +0.02 in one day and is close to a coin flip; I stay just under even because the drift has flattened and wholesale eased, and the timidity note does not apply since there is no evidence to justify a confident call either way. From our earlier figures in this case I take that every interval contained the outcome but the last four measured values (18 to 23 Dec) all landed above our centre once the slide stopped, which with pre-New-Year demand and possible early repricing ahead of the 2.35 CZK duty rise moves me up 0.01 on the median and 4 points on the probability from my blind figures. The interval is the method minimum of 1.64 wide; my real one-day uncertainty is about ±0.15. ČTK already reported on Wednesday with Tuesday's figure, so 30 Dec most likely resolves from the daily table, which may be late but does not change the value."
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-30T12:26:17+01:00",
+     "inputs": [
+      "signals",
+      "reference-data",
+      "afternoon-facts"
+     ],
+     "q10": 38.67,
+     "q50": 39.49,
+     "q90": 40.31,
+     "reason": "Start from the last observed CCS diesel average, 39.48 CZK on Tue 29 Dec, plus the typical one-day change: late-December daily moves have been +0.00 to +0.08 with a slight upward drift (39.22 on 21 Dec to 39.48 on 29 Dec), so I nudge the centre one heller up to 39.49. Pre-duty-hike demand before 1 January argues up, while ČEPRO's list price fall of about 0.30 CZK with VAT since 24 Dec and the 6-heller lower cap (40.76, still 1.28 above the average, so not binding) argue down; these roughly offset. From our earlier figures in this case I take that our ranges have always held the outcome, with centres running slightly low, so I do not shade below the last value. The band is the method minimum (scale 0.40, widen 1.6), far wider than the one-day sd of 0.23, so p(>=39.50) of 0.50 is read off that band; on daily moves alone I would put it nearer 0.45."
+    }
+   ],
+   "quantiles": {
+    "q10": 38.673,
+    "q50": 39.497,
+    "q90": 40.32
+   },
+   "quantiles_mean": {
+    "q10": 38.673,
+    "q50": 39.497,
+    "q90": 40.32
+   },
+   "combination": "mean of the three forecasters quantiles (as in the morning); q90 − q10 = 1.647 meets the minimum 1.64 (4.1 scales of 0.40)",
+   "disagreement": null,
+   "market_search": {
+    "at": "2026-12-30T12:28:27+01:00",
+    "checked": [
+     "morning search on record (data/editions/2027-01-01.json)"
+    ],
+    "note": "No market on Czech pump prices."
+   },
+   "decomposition": {
+    "note": "stats-release interval; the release schedule is unchanged (ČTK carried Tuesday 29 December on Wednesday, so the 30 December figure may come from the daily CCS table); the new fact moves only the outcome"
+   },
+   "red_team": {
+    "most_likely_error": "The mandated band is far wider than one-day uncertainty and the median may be a heller or two high: the cap for 30 December fell 6 hellers and ČEPRO list prices have eased since 24 December.",
+    "case_morning": "39.473 was almost exactly right: 29 December came in at 39.48, and with the cap and wholesale prices down, 30 December should hold flat or slip, 39.46–39.49, below 39.50.",
+    "case_further": "Filling up before the 1 January duty rise and the end of the caps, and the weekly rise of 22 hellers, could add 2–3 hellers, to about 39.51.",
+    "stronger": "The case for the morning figure: the cap and ČEPRO cuts are confirmed, the pre-duty demand is a guess. Derived probability about 40–45%, either way within the display threshold of the morning 49%.",
+    "decisive_new_fact": null,
+    "model": "claude-opus-5-5",
+    "at": "2026-12-30T12:28:27+01:00"
+   },
+   "below_threshold": "interval centre 39.473 → 39.497; not revised (the derived claim moves 1 point)"
+  },
+  {
+   "claim": "cz-ccs-diesel-3950-01",
+   "at": "2026-12-30T12:28:27+01:00",
+   "agents": [
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-30T12:26:32+01:00",
+     "p_blind": 0.48,
+     "inputs_blind": [
+      "own-research",
+      "afternoon-facts",
+      "dossier"
+     ],
+     "at": "2026-12-30T12:27:00+01:00",
+     "p": 0.5,
+     "inputs": [
+      "own-research",
+      "afternoon-facts",
+      "dossier",
+      "signals"
+     ]
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-30T12:26:20+01:00",
+     "p_blind": 0.43,
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "afternoon-facts"
+     ],
+     "at": "2026-12-30T12:27:17+01:00",
+     "p": 0.47,
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "afternoon-facts",
+      "signals"
+     ]
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-30T12:26:17+01:00",
+     "p": 0.5,
+     "inputs": [
+      "signals",
+      "reference-data",
+      "afternoon-facts"
+     ]
+    }
+   ],
+   "combined": 0.5,
+   "derived": {
+    "from": "cz-ccs-diesel-01",
+    "event": ">",
+    "x": 39.495,
+    "p": 0.5012
+   },
+   "combination": {
+    "method": "derived from the combined interval (two-piece normal through q10/q50/q90), as in the morning"
+   },
+   "decomposition": {
+    "note": "stats-release interval; the release schedule is unchanged (ČTK carried Tuesday 29 December on Wednesday, so the 30 December figure may come from the daily CCS table); the new fact moves only the outcome"
+   },
+   "red_team": {
+    "most_likely_error": "The mandated band is far wider than one-day uncertainty and the median may be a heller or two high: the cap for 30 December fell 6 hellers and ČEPRO list prices have eased since 24 December.",
+    "case_morning": "39.473 was almost exactly right: 29 December came in at 39.48, and with the cap and wholesale prices down, 30 December should hold flat or slip, 39.46–39.49, below 39.50.",
+    "case_further": "Filling up before the 1 January duty rise and the end of the caps, and the weekly rise of 22 hellers, could add 2–3 hellers, to about 39.51.",
+    "stronger": "The case for the morning figure: the cap and ČEPRO cuts are confirmed, the pre-duty demand is a guess. Derived probability about 40–45%, either way within the display threshold of the morning 49%.",
+    "decisive_new_fact": null,
+    "model": "claude-opus-5-5",
+    "at": "2026-12-30T12:28:27+01:00"
+   },
+   "below_threshold": "morning 49% → 50%: below 5 points and 0.5 in log-odds; the morning figure stands"
+  }
+ ],
+ "factcheck": {
+  "flags": 6,
+  "checked": 6,
+  "wrong": 2,
+  "right": 2,
+  "open": 2
+ },
+ "meta": {
+  "unreachable": [
+   "president.gov.ua (HTTP 403, refuses scripted reading)",
+   "eur-lex.europa.eu (returned empty page for Regulation 2026/261)",
+   "raw.githubusercontent.com agsi_storage_daily.csv and bfe-ogd.ch CSV (read.mjs does not render CSV data files)",
+   "agsi.gie.eu API (requires API key)"
+  ],
+  "not_revised": "cz-ccs-diesel-01 and cz-ccs-diesel-3950-01 recomputed on the CCS diesel average of 39.48 CZK for 29 December (ČTK via Deník N, 30 Dec 11:56): centre 39.473 → 39.497, derived 49% → 50%, below the display threshold. ua-pow-exchange-01, ua-pow-700-total-01: Witkoff (30 Dec, RBC-Ukraine 09:17 Kyiv) repeats the 30–31 December schedule; no report of the 30 December stage by 12:25 CET; not material. fr-plf-journal-officiel-01: no Conseil constitutionnel decision yet (decisions page at 12:24 CET), expected on 30 December as reported; silence is not a fact. us-wood-tariff-delay-01, us-canada-auto-tariff-order-01: nothing new on the White House presidential actions page since 24 December; about 7 of 48 window hours gone, at night in the US (UPDATE 2a.1). osce-chairs-adopted-01: no objection reported. eu-gas-storage-*: AGSI+ data for gas day 29 December come about 18:00 CET. pl-cpi-*, cz-housing-loan-rate-*, cn-pmi-*: releases on 31 December, no new fact. No newly announced event for 31 December cleared the selection bar, so no story was added.",
+  "factcheck_notes": [
+   "ua-prisoner-exchange: WRONG — Medinsky's Telegram post 4059 (29 Dec, t.me/s/vr_medinskiy?before=4060/4070) says: '16 дек. на Родину были возвращены 1002 военнослужащих ВС РФ. Процесс идет непросто. И логистически, и по обсуждению условий с Киевом.' The difficulty is said in the present tense about the ongoing process, not about ",
+   "ua-prisoner-exchange: OPEN — The ~70 missiles figure was first given on Monday 28 Dec, in a social-media post after a conference call with intelligence chief Ivashchenko (UNN, LIGA.net, The Defense Post, 28 Dec). That was a midday post, not a Monday evening address as the flag says. RTÉ (story source, 29 Dec) ties the 70 figure",
+   "eu-gas-storage: OPEN — The story's date is gas day 30 December. The flag's figures (53.4% on 30 Dec 2021, 53.52% on 28 Dec 2021) are plausible, but both data sources are CSV files: the flag's GitHub CSV and the story's own BFE CSV. read.mjs will not render them ('not a web page'), and the AGSI API needs a key. No page I c",
+   "eu-gas-storage: RIGHT — This matches the story's source word for word (Bloomberg via Energy Connects, 18 Dec: 'including shipments under long-term contracts that were exempt so far'). EUR-Lex returned an empty page, so I could not read Article 4(3). Even if the exemption was limited to unamended contracts concluded before ",
+   "cz-fuel-prices: RIGHT — Kurzy.cz confirms the small upticks the flag cites (44.60 on 16 Nov to 44.68 on 18 Nov; 41.85 on 29 Nov to 41.96 on 3 Dec). Against a fall from 48.21 (2 Nov) to 39.21 (20 Dec), blips of 8 to 11 hellers do not make 'steadily' false. No correction.",
+   "cz-fuel-prices: WRONG — The MF page says the maximum price is the sum of: the average of the daily wholesale indices of ČEPRO, ORLEN and MOL and the daily Platts quotation (incl. excise duty) + 2.50 CZK/l margin + VAT. This is the same error already corrected in cz-fuel-cap (corrections 2026-12-31). The ČTK story source (2"
+  ]
+ }
+}
