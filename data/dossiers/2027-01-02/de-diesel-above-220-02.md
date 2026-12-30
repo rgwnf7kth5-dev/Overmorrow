@@ -40,3 +40,15 @@ Earlier claims of this running story in our editions, oldest first (2; 0 still p
 
 ## Sources
 - As in data/dossiers/2027-01-02/de-diesel-average-jan01-02.md.
+
+
+## Added after the vendors' search (evening of 2026-12-30)
+
+Confirmed on the pages below by our own agent (claude-opus-5-5, finished 2026-12-30T20:16:34Z). Leads came from other vendors' models; none of their figures is used. Nothing here is decisive (no cancellation, move out of the window or settled outcome).
+
+- ADAC said the nationwide diesel average on 30 June 2026, the last day of the earlier rebate, was 1.859 euros, 7.5 cents more than the day before (the 1.859 is already in the table; the one-day change of 7.5 cents is new). — https://presse.adac.de/meldungen/adac-ev/verkehr/kraftstoffpreise-springen-schon-vor-ende-des-tankrabatts-nach-oben.html (published 2026-07-01 (no date metadata; the text calls 30 June "gestern"), read 2026-12-30T20:12:36Z) "Für einen Liter mussten die Autofahrerinnen und Autofahrer gestern 1,859 Euro bezahlen und damit 7,5 Cent mehr als am Tag zuvor."
+- ADAC published a nationwide daily average for the last New Year's Day, Thursday 1 January 2026: diesel 1.658 euros, up 4 cents on 31 December, reported by dpa on 2 January at 14:30. This fills the gap "whether ADAC published averages for 1 January 2026". — https://www.autohaus.de/nachrichten/autohandel/neue-co2-bepreisung-spritpreis-legt-zum-jahreswechsel-kraeftig-zu-3753160 (published 2026-01-02T14:30:08+01:00, read 2026-12-30T20:13:18Z) "Bei Diesel ging es um 4 Cent auf 1,658 Euro pro Liter nach oben."
+- Germany's national CO2 price corridor stays at 55 to 65 euros a tonne in 2027 (law promulgated 2 December 2026, BGBl. 2026 I Nr. 359), so no CO2 step adds to the price on 1 January. Secondary explainer site; the Bundesgesetzblatt itself was not opened. — https://globaloilshock.com/de/co2-preis-2027/ (published 2026-11-20 (modified 2026-12-24), read 2026-12-30T20:13:04Z) "Der Korridor von 55 bis 65 Euro je Tonne gilt ein weiteres Jahr"
+- On the morning of 30 December 2026 last-minute buyers queued at petrol stations; one East Frisian station sold 13,000 litres in the morning against 4,000 on a normal full day. — https://www.sat1regional.de/artikel/lange-schlangen-wegen-last-minute-tankern (published 2026-12-30T14:45:29Z, read 2026-12-30T20:13:06Z) "An einer Tankstelle seien statt der üblichen 4.000 Liter am Tag allein am Vormittag 13.000 Liter verkauft worden."
+
+Not confirmed: a rise of 10.9 cents on 30 June and 8.4 cents on 1 July 2026 (the cited aktiencheck.de page has no such figures and ADAC gives 7.5 for 30 June). Crude-oil remarks dropped as market prices.

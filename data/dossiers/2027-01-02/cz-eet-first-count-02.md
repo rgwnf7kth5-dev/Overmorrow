@@ -85,3 +85,14 @@ Question: Is a count of recorded sales, a briefing or on-call communication plan
 - Tax offices close at 11:00 on 31 December; cash desks reopen on 6 January — https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/financni-urady-na-konci-roku-upravi-provoz (published 2026-12-08, read 2026-12-30T18:16:30Z) "Na Silvestra, ve čtvrtek 31. prosince 2026, pak budou otevřeny do 11:00."
 - In January 2017 finance minister Babiš announced the 100-millionth receipt himself on Twitter, the same day — https://www.podnikatel.cz/clanky/eet-ma-novy-rekord-pochlubil-se-babis/ (published 2017-01-11T16:22:37+01:00, read 2026-12-30T18:15:43Z) "Dneska ve 12.30 byla zpracovaná stomiliontá účtenka"
 - The official site's home page lists normal operation from 1 January; no statistics section or counter on it — https://eet.gov.cz/ (published not shown, read 2026-12-30T18:14:58Z) "Zahájení běžného provozu EET 2.0"
+
+
+## Added after the vendors' search (evening of 2026-12-30)
+
+Confirmed on the pages below by our own agent (claude-opus-5-5, finished 2026-12-30T20:16:34Z). Leads came from other vendors' models; none of their figures is used. Nothing here is decisive (no cancellation, move out of the window or settled outcome).
+
+- The government approved the EET 2.0 bill on 4 May 2026. — https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/vlada-schvalila-eet-2-0 (published 2026-05-04, read 2026-12-30T20:12:34Z) "Vláda v pondělí 4. května 2026 schválila návrh zákona o evidenci tržeb"
+- The site eet.gov.cz and a dedicated helpline started on 2 September 2026. — https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/vse-o-eet-2-0-na-jednom-miste (published 2026-09-02, read 2026-12-30T20:12:44Z) "Od středy 2. září 2026 funguje na adrese eet.gov.cz nový web k elektronické evidenci tržeb"
+- A private company blog says Act No. 180/2026 Sb. requires recording from 1 January 2027 and that eligible flat-rate taxpayers have until 11 January 2027 to sign up for EET OFF (not an official page). — https://nexana.ai/cs/blog/eet-2-0-od-2027 (published 2026-12-09, read 2026-12-30T20:12:51Z) "Přihlásit se ale musí do 11. ledna 2027."
+
+Not confirmed: tax offices closed until 4 January (table unreadable) and a next-day first-day count in the 2016 trial (tn.nova.cz refused, 403).

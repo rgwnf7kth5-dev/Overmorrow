@@ -115,3 +115,13 @@ stats-release                 0.01    0/139       0.001  [estimate]
 - Daily table, one-year price history and ČEPRO prices: addresses in the signals file.
 - Unreachable: penize.cz (403); ccs.cz (403, per the earlier dossier and the sweep).
 - Web searches for this story: 5 (2026-12-30).
+
+
+## Added after the vendors' search (evening of 2026-12-30)
+
+Confirmed on the pages below by our own agent (claude-opus-5-5, finished 2026-12-30T20:16:34Z). Leads came from other vendors' models; none of their figures is used. Nothing here is decisive (no cancellation, move out of the window or settled outcome).
+
+- The Finance Ministry's release of 21 December 2026: the cabinet decided that fuel-price regulation and the diesel excise waiver of 1.939 CZK/l (2.35 CZK with VAT) both end on 31 December; from 1 January the ministry stops setting maximum prices. — https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/vlada-rozhodla-o-ukonceni-regulace-cen-pohonnych-h-66310 (published 2026-12-21T14:45+01:00, read 2026-12-30T20:12:44Z) "Od 1. ledna 2027 tak Ministerstvo financí přestane vyhlašovat maximální přípustné ceny benzinu a nafty"
+- Excise liability arises when fuel is released into free tax circulation, not at the pump, so stations can still sell in January diesel taxed at the lower rate (a source for the risk already named in the dossier). — https://www.arecenze.cz/clanky/stat-konci-s-regulaci-cen-paliv-dotkne-se-to-vsech-ridici-dieselu-navic-prijdou-od-1-ledna-o-vyhodu/ (published 2026-12-27T12:17:47Z, read 2026-12-30T20:12:51Z) "Čerpací stanice tak mohou ještě v lednu prodávat zásoby nafty, které byly zdaněny nižší sazbou."
+
+Dropped as undated: the kurzy.cz table value for 2 January 2026 (32.33 CZK/l). Other facts were already in the dossier.

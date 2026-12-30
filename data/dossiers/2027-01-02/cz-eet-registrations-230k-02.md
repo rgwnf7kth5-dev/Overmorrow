@@ -71,3 +71,17 @@ Class none: the registered number exists whatever is published; only the publica
 - https://www.businessinfo.cz/clanky/tesne-pred-startem-druhe-vlny-eet-se-prodejci-pokladen-obavaji-chaosu/
 - https://www.denik.cz/ekonomika/oteviraci-doma-obchodu-silvestr-novy-rok-kdy-je-otevreno-kdy-zavreno/
 - Not readable: x.com/financnisprava (needs JavaScript), www.eet.gov.cz (502; eet.gov.cz opens), hlidaceet.cz (403), irozhlas.cz (403).
+
+
+## Added after the vendors' search (evening of 2026-12-30)
+
+Confirmed on the pages below by our own agent (claude-opus-5-5, finished 2026-12-30T20:16:34Z). Leads came from other vendors' models; none of their figures is used. Nothing here is decisive (no cancellation, move out of the window or settled outcome).
+
+- The Financial Administration recorded over 194,000 active EET 2.0 registrations as of 28 December 2026 (the vendor model gave "182,000 as of 27 December"; the page says this). — https://www.novinky.cz/clanek/ekonomika-eet-se-vraci-na-co-si-dat-pozor-40615899/ (published 2026-12-30T06:06:51Z, read 2026-12-30T20:12:32Z) "K 28. prosinci evidovala Finanční správa přes 194 tisíc aktivních registrací"
+- The ministry's update, carried by a regional outlet, gave over 166,000 active registrations as of 22 December 2026. — https://www.report.cz/nova-podoba-eet-se-blizi-podnikatele-uz-se-mohou-registrovat (published 2026-12-26T11:11:00+01:00, read 2026-12-30T20:12:58Z) "Finanční správa aktuálně eviduje přes 166 tisíc aktivních registrací (k 22.12.2026)"
+- The "over 111,000" count published on 16 December refers to 13 December 2026, not 16 December. — https://www.businessinfo.cz/clanky/eet-2-0-startuje-1-ledna-2027-registraci-je-pres-111-tisic-a-podnikatelum-radi-web-i-infolinka/ (published 2026-12-16T07:11:00Z, read 2026-12-30T20:12:34Z) "přes 111 tisíc aktivních registrací (k 13. 12. 2026)"
+- Registration for EET 2.0 opened in DIS+ on MOJE daně on 2 November 2026. — https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/eet-2-0-podnikatele-se-jiz-mohou-prihlasit (published 2026-11-02, read 2026-12-30T20:13:19Z) "zpřístupnila funkce EET 2.0 v Daňové informační schránce plus (DIS+) na portálu MOJE daně"
+- E15 reported that the methodology was still being refined (Schillerová) and headlined that most businesses put off registration until January; the headline is the outlet's own judgement, with no figure. — https://www.e15.cz/byznys/obchod-a-sluzby/eet-ma-mouchy-postupne-se-resi-vetsina-podnikatelu-odklada-registraci-na-leden-1438283 (published 2026-12-27T16:20:00+01:00, read 2026-12-30T20:12:58Z) "Většina podnikatelů odkládá registraci na leden"
+- The Financial Administration announced at 13:43 on 30 December 2026 that DIS+ login was restored after about an hour's outage. — https://zpravy.aktualne.cz/ekonomika/registraci-k-eet-zastavil-vypadek-portalu-moje-dane/r~aaa2955f37f0b7c687f6b70ffc7ac3a4/ (published 2026-12-30T14:11:00+01:00, read 2026-12-30T20:12:59Z) "ve 13:43 oznámila obnovení služeb"
+
+Note: 194,000 as of 28 December does not fit podnikatel.cz's 182,000 published on 29 December (no reference day). Undated pages (18 December trial notice, 2017 precedent) dropped.

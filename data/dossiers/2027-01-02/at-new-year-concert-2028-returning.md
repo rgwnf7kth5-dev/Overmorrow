@@ -84,3 +84,14 @@ No earlier claim of this case in our editions.
 ## Sources
 All pages linked above; also opened: https://slippedisc.com/2026/12/new-years-conductor-to-putin-stop-the-war/ , https://slippedisc.com/2026/12/an-israeli-arab-will-lead-vienna-philharmonic-on-new-years-day/ (about the concertmasters, not the conductor), https://www.news.at/menschen/philharmoniker-froschauer-bladerer-interview-2025 , https://kurier.at/kultur/lettland-neujahrskonzert-oesterreich/403216317 , https://kurier.at/kultur/musik-klassik-neujahrskonzert-tugan-sokhiev-russland-ukraine/403216177 , https://www.sn.at/kultur/musik/das-neujahrskonzert-zwischen-politik-und-programm-art-691644 , https://www.weekend.at/chronik/neujahrskonzert-2027-russischer-dirigent-eklat , https://www.vol.at/tugan-sokhiev-will-conduct-the-vienna-new-years-concert-2027/9897989 , https://wien.orf.at/stories/3316929/ .
 Unreachable for scripted reading: article texts of derstandard.at (consent wall), de.wikipedia.org page on the Summer Night Concert (HTTP 429).
+
+
+## Added after the vendors' search (evening of 2026-12-30)
+
+Confirmed on the pages below by our own agent (claude-opus-5-5, finished 2026-12-30T20:16:34Z). Leads came from other vendors' models; none of their figures is used. Nothing here is decisive (no cancellation, move out of the window or settled outcome).
+
+- Vienna Philharmonic CEO Michael Bladerer said in an interview that the orchestra has about ten conductors for its subscription concerts and that he was working on the 2028 programme; the article says only three people know the conductor three years ahead. — https://klassik-begeistert.de/pathys-stehplatz-61-die-macht-der-wiener-philharmoniker-teil-ii-neujahrskonzert-2026-mit-yannick-nezet-seguin/ (published 2025-10-05T15:26:17Z, read 2026-12-30T20:12:53Z) "„Rund 10 Dirigenten gibt es für die Abokonzerte.“ Heute müsse er noch am Programm für 2028 arbeiten."
+- The orchestra announced body scanners at the 30 and 31 December concerts and the New Year's Concert on 1 January 2027, with ID checks of personalised tickets on 1 January. — https://www.wienerphilharmoniker.at/en/magazin/security-measures-for-the-2027-new-years-concert/6235 (published 2026-12-15 (date from the orchestra's news list), read 2026-12-30T20:12:43Z) "body scanners will be used during the preview performance on December 30, the New Year’s Eve concert on December 31, and the New Year’s Day concert on January 1"
+- A ticket agency (not the orchestra) listing for the concert of 1 January 2028 says the conductor and programme are still to be announced. — https://www.oneevent.at/event/vienna-philharmonic-new-years-concert-2028/ (published 2026-12-26T12:14:28Z, read 2026-12-30T20:12:44Z) "Conductor and programme will be announced by the Vienna Philharmonic."
+
+Not confirmed: a Spiegel report of 29–30 December on the defence of Sokhiev (redirect 404, no article found). No page names the 2028 conductor.
