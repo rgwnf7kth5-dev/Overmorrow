@@ -1,0 +1,177 @@
+{
+ "edition": "2027-01-01",
+ "frozen_at": "2026-12-30T21:42:26+01:00",
+ "summary": "The first 350-for-350 stage of the New Year prisoner exchange went ahead on Wednesday and Kyiv says the remaining 350 are due on Thursday, so the chance of an exchange on 31 December rises from 94% to 97%.",
+ "summary_cs": "První etapa novoroční výměny zajatců v poměru 350 za 350 proběhla ve středu a Kyjev uvádí, že zbývajících 350 přijde na řadu ve čtvrtek; šance na výměnu 31. prosince proto stoupá z 94 na 97 %.",
+ "revisions": [
+  {
+   "claim": "ua-pow-exchange-01",
+   "probability": 0.97,
+   "kind": "forecast",
+   "reason": "On 30 December the first stage of the 700-for-700 exchange took place as scheduled with exactly half the agreed number, 350 prisoners each way (Russia's Ministry of Defence, Zelensky), and Ukrainian officials and the Kyiv Independent say the remaining 350 each are expected on 31 December, which removes the morning risk that all 700 would cross on Wednesday. New ensemble 0.92, 0.91, 0.93 (calibrated 0.975, capped at 0.97); the fact bears on timing (p_held), not on how the exchange comes out.",
+   "reason_cs": "První etapa výměny 700 za 700 proběhla 30. prosince podle plánu a přesně s polovinou dohodnutého počtu, 350 zajatců na každou stranu (ruské ministerstvo obrany, Zelenskyj), a ukrajinští představitelé i Kyiv Independent uvádějí, že zbývajících 350 na každé straně se očekává 31. prosince; padá tím ranní riziko, že se všech 700 vymění už ve středu. Nové odhady tří prognostiků 0,92, 0,91 a 0,93 (po kalibraci 0,975, omezeno na 0,97); nová skutečnost se týká načasování (zda se výměna ve čtvrtek uskuteční), nikoli jejího výsledku.",
+   "sources": [
+    {
+     "title": "TASS, 30 Dec 2026 13:39 UTC: Russian MoD — 350 Russian servicemen returned, 350 Ukrainian POWs handed over",
+     "url": "https://tass.com/politics/2243493"
+    },
+    {
+     "title": "Ukrinform, 30 Dec 2026 17:59 Kyiv: Zelensky — 350 Ukrainians are returning home; next phase scheduled for 31 December",
+     "url": "https://www.ukrinform.net/rubric-society/4200380-third-phase-of-major-exchange-brings-350-ukrainians-home.html"
+    },
+    {
+     "title": "Kyiv Independent, 30 Dec 2026 14:44 UTC (updated 17:30 UTC): 350 each in first stage of 700-for-700 swap; another 350 each expected on Dec. 31",
+     "url": "https://kyivindependent.com/ukraine-russia-swap-350-pows-each-in-first-stage-of-new-years-exchange/"
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "claim": "ua-pow-exchange-01",
+   "at": "2026-12-30T21:42:26+01:00",
+   "agents": [
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-30T21:40:08+01:00",
+     "inputs_blind": [
+      "own-research",
+      "evening-facts",
+      "dossier"
+     ],
+     "p_blind": 0.92,
+     "p_held_blind": 0.93,
+     "p_if_held_blind": 0.985,
+     "reason_blind": "Stage one took place on 30 Dec at exactly 350 per side, half of the 700-for-700. Arakhamia, the Kyiv Independent and Trump ('702 on each side', to finish before New Year) all put the remaining ~350 on 31 Dec, and nobody has reported a postponement or a dispute. In our reference class, second days of multi-day exchanges whose first day went through were held 4 of 4 times, and 31 Dec falls inside the truce. The remaining risk is a late hitch over the lists or logistics (Medinsky called the process difficult) that pushes the stage into January. A POW stage that does happen is almost certain to be two-way.",
+     "sources_blind": [
+      "https://kyivindependent.com/ukraine-russia-swap-350-pows-each-in-first-stage-of-new-years-exchange/",
+      "https://www.ukrinform.net/rubric-society/4200380-third-phase-of-major-exchange-brings-350-ukrainians-home.html",
+      "https://tass.com/politics/2243493",
+      "https://tass.com/politics/2243577",
+      "https://www.rbc.ua/ukr/news/obmin-polonenimi-formati-700-700-provedut-1798543101.html"
+     ],
+     "at": "2026-12-30T21:40:12+01:00",
+     "inputs": [
+      "own-research",
+      "evening-facts",
+      "dossier",
+      "signals"
+     ],
+     "p": 0.92,
+     "p_held": 0.93,
+     "p_if_held": 0.985,
+     "reason": "The signals left my number unchanged. The Polymarket markets do not match the claim and were last read on 29 Dec, before stage one. The 'major exchange' market (at least 1,000 people in total, 0.987) can now settle YES only if a second day happens, because stage one moved just 700 people; that is slight, stale support for day two. Our own record in this case is well calibrated and says nothing specific about 31 Dec.",
+     "searches_agent_total": 1
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-30T21:40:04+01:00",
+     "inputs_blind": [
+      "evening-facts",
+      "dossier",
+      "reference-data"
+     ],
+     "p_blind": 0.91,
+     "p_held_blind": 0.93,
+     "p_if_held_blind": 0.98,
+     "reason_blind": "Case for NO: the second stage has no fresh official confirmation after day one (the TASS explainer only repeats Medinsky's 29 Dec words; the Coordination Headquarters and president.gov.ua were unreadable this evening), Medinsky called the process difficult, Trump's 702 per side does not quite match 700, the stage falls inside a truce where a violation accusation could be used as leverage, and a late list dispute or a slip to 1 January would make it NO; the class slip rate is about 0.17. Against that: stage one was exactly half (350 of 700), which rules out the 'all on 30 Dec' trap, delegations are in Belarus, Arakhamia and the Kyiv Independent repeat 31 Dec after the first handover, a further stage of 500 is agreed for 7 January, Trump tied completion to the New Year, and second days named after a successful first day held 4 of 4. Slip risk about 7% (below the class rate, as this continues a running operation) and 2% for a one-way or uncounted handover or day-boundary ambiguity.",
+     "at": "2026-12-30T21:40:07+01:00",
+     "inputs": [
+      "evening-facts",
+      "dossier",
+      "reference-data",
+      "signals"
+     ],
+     "p": 0.91,
+     "p_held": 0.93,
+     "p_if_held": 0.98,
+     "reason": "The signals changed nothing. The market reads date from 29 Dec 18:00Z, before stage one, and both Polymarket questions are upper bounds already settled or stale. Our own record on named second days (2 of 2, understated at 57% on average) mildly supports staying high; I keep 0.91."
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-30T21:40:04+01:00",
+     "inputs": [
+      "evening-facts",
+      "dossier",
+      "signals",
+      "reference-data"
+     ],
+     "anchor": "No liquid market matches the claim, so the anchor is the closest reference class: later named days of multi-day exchanges held 4 of 4, Laplace-smoothed 5/6 = 0.83, which agrees with 1 minus the negotiation-round slip rate 0.174.",
+     "market_rules_note": "Polymarket 'prisoner exchange by December 31' resolves YES on any reciprocal exchange from 16 Dec to 1 Jan 06:59 Kyiv; the 30 Dec stage settled it, so it says nothing about 31 Dec. The 'major' market (at least 1,000 people in total) now depends on a second stage before 1 Jan 06:59 Kyiv, seven hours after our deadline, and its 29 Dec price predates the split. Neither is used.",
+     "p": 0.93,
+     "p_held": 0.935,
+     "p_if_held": 0.995,
+     "reason": "Start at 0.83 (log-odds +1.59). Add +0.5 because the first stage was held on its named day with exactly half (350 of 700), so the 'all 700 on 30 Dec' risk is gone. Add +0.4 because after the first stage Arakhamia (via Ukrinform) and the Kyiv Independent still name 31 Dec for the next 350, and nothing points to postponement or a dispute. Add +0.3 because Trump said after the handover that the swap will be completed before the New Year (702 per side); all of 31 Dec lies inside the truce and a further stage of 500 is agreed for 7 January. Subtract 0.2 because Russia's MoD made no new statement on day two, Medinsky called the process difficult, and the Coordination Headquarters' and Zelensky's pages could not be read this evening. The sum is +2.59, p about 0.93."
+    }
+   ],
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1
+    },
+    "platt": {
+     "a": 0.2758,
+     "b": 1.3826
+    }
+   },
+   "combined": 0.975,
+   "new_facts": "First stage held 30 Dec, 350 for 350 (Russian MoD 14:39 CET; Zelensky 16:59 CET); Arakhamia via Ukrinform and the Kyiv Independent name 31 Dec for the remaining 350 each; Trump: 702 each completed before the New Year; no postponement reported.",
+   "sources": [
+    "https://tass.com/politics/2243493",
+    "https://www.ukrinform.net/rubric-society/4200380-third-phase-of-major-exchange-brings-350-ukrainians-home.html",
+    "https://kyivindependent.com/ukraine-russia-swap-350-pows-each-in-first-stage-of-new-years-exchange/"
+   ],
+   "market": null,
+   "market_note": "No matching market (signals file): the 'any exchange by 31 December' market was settled by the 30 December stage; the 'major' market's 29 December price predates the split. Market blend does not apply.",
+   "decomposition": {
+    "morning": {
+     "p_held": 0.97,
+     "p_if_held": 0.969
+    },
+    "evening": {
+     "p_held": 0.983,
+     "p_if_held": 0.987
+    },
+    "forecasters_geomean": {
+     "p_held": 0.932,
+     "p_if_held": 0.987
+    },
+    "note": "The new fact moves p_held only. As in the morning, the forecasters' p_held (geometric mean 0.932) is below the published figure after the calibration; p_held is raised to keep the product equal to the published figure."
+   },
+   "disagreement": {
+    "spread": 0.02,
+    "note": "All three moved to 0.91–0.93; none rests on a market."
+   },
+   "red_team": {
+    "at": "2026-12-30T21:40:38+01:00",
+    "model": "claude-opus-5-5",
+    "for_earlier": "The move to 0.97 comes from the calibration map (b = 1.38) stretching high inputs: all three forecasters sit at 0.91–0.93, below the 0.94 already published, and p_held × p_if_held is about 0.92. Day two rests on Ukrainian repetitions of earlier statements (Arakhamia via Ukrinform; the Kyiv Independent says 'expected'); Russia's MoD gave no statement on day two, Trump changed the count to 702 each and said only 'before the New Year', a stage of 500 agreed for 7 January offers a way to fold the remaining 350 into January, and Budanov's demand on civilians is a possible new snag. A slip risk of 3–6% points to 0.94–0.96.",
+    "for_larger": "Both morning risks are mostly gone: stage one was exactly half and confirmed by both sides, so 'all 700 on 30 Dec' is ruled out, and the day ran smoothly. Every named later day after a successful first day was held (4 of 4, including 16 December at the same crossing); lists are agreed; Ukraine names 31 Dec and Russia has not contradicted it; Trump tied completion to the New Year after speaking to Putin; 31 Dec lies inside the truce. On this view p_held is 0.97–0.98 and only the cap holds the figure at 0.97.",
+    "verdict": "Moving up is right; the red team found the case for 0.94 stronger on how far and suggested 0.95–0.96, but named no fact the forecasters had not weighed. The desk keeps the published recipe (calibrated combination, capped), as for the morning figure, whose forecasters stood at 0.90, 0.72 and 0.90; the forecasters' own judgement is about 0.92.",
+    "unweighed_fact": "none",
+    "factor": "p_held"
+   }
+  }
+ ],
+ "research": {
+  "searches_used": 52,
+  "agents": 2,
+  "note": "No material new fact after 12:28 CET for osce-chairs-adopted-01 (only a Sybiha–Eide call mentioning Norway's chairmanship, Interfax-Ukraine 21:21 CET), pl-cpi-flash-dec-01 / pl-cpi-below-nov-01 or cz-housing-loan-rate-nov-01 / cz-housing-loan-rate-above-01: no recomputation. Claims whose event window had already opened (ua-pow-700-total-01, fr-plf-journal-officiel-01, eu-gas-storage-*, cz-ccs-diesel-*, cn-pmi-*, us-*-01) cannot be revised in the evening."
+ },
+ "meta": {
+  "unreachable": [
+   "president.gov.ua",
+   "pravda.com.ua",
+   "osce.org",
+   "regjeringen.no",
+   "bankier.pl",
+   "t.me/s/koordshtab",
+   "cnb.cz (calendar pages 404)"
+  ]
+ }
+}
