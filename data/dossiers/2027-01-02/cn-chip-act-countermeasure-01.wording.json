@@ -1,0 +1,32 @@
+{
+ "claim": "China publishes, by 23:59 Beijing time on 1 January 2027, a formal countermeasure that it officially links to the US Export Controls Modernization Act.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-30T19:26:07Z",
+   "ambiguous": true,
+   "scenario": "If an otherwise qualifying measure is published at 10:00 Beijing time on December 31, one reader could count it because the criterion includes December 31, while another could reject it because the explicit event window does not open until 12:30 Beijing time that day.",
+   "yes_requires": "A Chinese central government body must publish a qualifying concrete countermeasure against the United States or foreign companies or persons within the stated event window, from 12:30 Beijing time on December 31, 2026, through 23:59 on January 1, 2027. The measure itself or a Chinese ministry or State Council statement published by the deadline must cite S.6088 or the U.S. chip export-control leg",
+   "decided_by": "The official publication and its Beijing-time timestamp establish whether and when a qualifying measure was published. The measure's text or an official ministry or State Council statement establishes"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-30T19:26:27Z",
+   "ambiguous": true,
+   "scenario": "First, the criterion includes all of 31 December 2026 Beijing time (starting 00:00+08:00), whereas the event window begins at 2026-12-31T05:30:00+01:00 (12:30+08:00 Beijing time), so an announcement made during Beijing morning business hours on 31 December meets the criterion but falls outside the event window. Second, Chinese official notices routinely avoid naming foreign statutes; if a ministry announces a measure and blames 'recent US abuse of chip export controls'—or a spokesperson confirms the link only in response to a reporter's question that names the December 2026 legislation—readers",
+   "yes_requires": "A Chinese central government body publishes a concrete countermeasure (such as an export control, tariff, port fee, import ban, entity/sanctions listing, or formal investigation) against the United States or foreign companies/persons by 23:59 Beijing time on 1 January 2027, and the measure's text or an official ministry/State Council statement published by that deadline cites the US Export Control",
+   "decided_by": "Official publications and statements issued by Chinese central government bodies (such as the Ministry of Commerce, customs administration, State Council, or Foreign Ministry)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-30T19:28:46Z",
+   "ambiguous": true,
+   "scenario": "At 15:00 Beijing time on 1 January 2027, MOFCOM publishes a new export control on shipments to US firms whose text says it answers 'semiconductor export restrictions the US Congress recently adopted,' without naming the Export Controls Modernization Act, S.6088, or December 2026. One careful reader treats that as giving the December 2026 chip export-control legislation as a reason and resolves YES; another treats the reference as too indefinite to identify that Act rather than another congressional or executive control and resolves NO.",
+   "yes_requires": "Within the event window (from 12:30 Beijing time on 31 December 2026 through 23:59 Beijing time on 1 January 2027), China's Commerce Ministry, customs administration, State Council, Foreign Ministry, or another central government body publishes a new, widened, or reinstated export control, tariff, port fee, or import ban, an entity or sanctions listing, or the opening of a trade, antitrust, cybers",
+   "decided_by": "The text of that measure or statement as published by the Chinese central government body itself; media, analysts, warnings, statements of intent, consultations, and court or WTO filings do not decide"
+  }
+ ]
+}

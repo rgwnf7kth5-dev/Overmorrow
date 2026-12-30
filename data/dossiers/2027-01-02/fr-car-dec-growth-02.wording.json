@@ -1,0 +1,32 @@
+{
+ "claim": "The Plateforme automobile (PFA) reports more new passenger cars registered in France in December 2026 than in December 2025 (172,927), that is, a year-on-year change above zero.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-30T19:28:54Z",
+   "ambiguous": true,
+   "scenario": "If the first release appears on 2 January 2027 and reports an increase, a reader following the criterion would keep the claim pending until publication and then resolve YES. A reader treating the 1 January Paris-time window as a hard deadline would resolve NO.",
+   "yes_requires": "The PFA’s first December 2026 release must show more than 172,927 new passenger cars registered in France, using raw, unadjusted figures. A total at or below 172,927 does not qualify.",
+   "decided_by": "The Plateforme automobile (PFA)’s first December 2026 release, or, if that document cannot be read, the figure quoted from it by a news agency or newspaper. The criterion and the event window give con"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-30T19:29:11Z",
+   "ambiguous": true,
+   "scenario": "If the PFA publishes the release after 1 January 2027 (New Year's Day) showing an increase, the criterion states that its later first publication still decides (YES), directly contradicting the event window rule that resolves the claim to NO if the event does not occur by 23:59 on 1 January 2027; readers would also differ if a revision to the December 2025 baseline or percentage rounding causes 'above 0.00%' and 'more than 172,927' to conflict.",
+   "yes_requires": "The first Plateforme automobile (PFA) release for December 2026 must report a raw year-on-year increase above 0.00% (more than 172,927) in French new passenger car (voitures particulières) registrations.",
+   "decided_by": "The Plateforme automobile's first December 2026 release, or figures quoted from it by a news agency or newspaper if the document is unreadable."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-30T19:29:38Z",
+   "ambiguous": true,
+   "scenario": "If no release appears on 1 January 2027 but a later first publication shows a positive raw change, the criterion says that publication decides YES while the event window says NO. Readers could also differ if a rounded change of 0.00% accompanies a raw count above 172,927, or if a revised December 2025 base makes the percentage and the comparison with 172,927 disagree.",
+   "yes_requires": "The first PFA release covering December 2026 must give a raw year-on-year change in new passenger-car registrations (voitures particulières) above 0.00%, i.e. more than 172,927 in December 2025. Working-day-adjusted figures, light vans, and the full-year total do not count. If that document cannot be read, the same figure quoted by a news agency or newspaper may be used.",
+   "decided_by": "The first Plateforme automobile (PFA) release, or a news agency or newspaper quoting it if the PFA document cannot be read."
+  }
+ ]
+}

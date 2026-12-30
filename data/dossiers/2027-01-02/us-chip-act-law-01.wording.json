@@ -1,0 +1,32 @@
+{
+ "claim": "The ten-day period for President Trump to act on the Export Controls Modernization Act ends at midnight Washington time on 1 January 2027 with neither a signature nor a veto, so the act becomes law without his signature.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-30T19:25:35Z",
+   "ambiguous": true,
+   "scenario": "If the bill becomes law unsigned at exactly midnight between January 1 and January 2 in Washington, one reader could count that as the end of January 1, as the claim’s wording suggests. Another could treat midnight as the beginning of January 2, outside the event window ending at 23:59, and read the January 2 allowance as applying only to the date on the record.",
+   "yes_requires": "S.6088 must become law without President Trump’s signature within the event window. He must neither sign it nor return it to Congress with objections by the January 1 cutoff, and the bill must not lapse by pocket veto. Without qualifying evidence, the claim stays pending.",
+   "decided_by": "The official bill record on govinfo.gov or congress.gov, or reporting from AP, Reuters, Bloomberg, or the White House. Confirmation may appear later, and the official record may carry a January 2 date"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-30T19:26:13Z",
+   "ambiguous": true,
+   "scenario": "First, because 1 January 2027 falls at the end of a congressional session, Trump could neither sign nor return the bill and the White House could declare it dead by pocket veto (preventing NARA/govinfo.gov from issuing a Public Law number), while Congress maintains it was not adjourned and congress.gov lists it as becoming law; the criterion resolves a disputed return as NO, but gives no rule for a disputed unreturned pocket veto when its listed sources conflict. Second, a bill's ten-day period legally expires at midnight (00:00:00 on 2 January)—or could actually expire at the end of 2 January",
+   "yes_requires": "By 23:59 Eastern time on 1 January 2027, President Trump neither signs nor vetoes (returns with objections) the Export Controls Modernization Act of 2026 (S.6088), and the bill becomes law without his signature rather than lapsing by a pocket veto.",
+   "decided_by": "The official bill record on govinfo.gov or congress.gov, or a report by AP, Reuters, Bloomberg, or the White House."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-30T19:28:04Z",
+   "ambiguous": true,
+   "scenario": "Trump neither signs nor sends a veto message by 23:59 Eastern on 1 January 2027 while Congress is adjourned. congress.gov records S.6088 as having become public law unsigned, but the White House or an approved wire service calls the result a pocket veto. One reader treats the official unsigned-law record as YES; another treats the pocket-veto report as NO. The criterion does not rank conflicting approved sources and, unlike a disputed return, does not say how a disputed pocket veto is resolved.",
+   "yes_requires": "By 23:59 Eastern time on Friday 1 January 2027, President Trump has neither signed the Export Controls Modernization Act of 2026 (S.6088) nor returned it to Congress with his objections, and that inaction causes the bill to become law without his signature, as shown by the govinfo.gov or congress.gov bill record (whatever date it carries, including 2 January) or by a report from AP, Reuters, Bloom",
+   "decided_by": "The official bill record on govinfo.gov or congress.gov, or a report by AP, Reuters, Bloomberg, or the White House; no source is given priority if they disagree."
+  }
+ ]
+}

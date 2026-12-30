@@ -1,0 +1,32 @@
+{
+ "claim": "In his New Year address on Friday 1 January 2027, President Petr Pavel mentions Charter 77 by name.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-30T19:25:18Z",
+   "ambiguous": true,
+   "scenario": "If hrad.cz has no transcript and two eligible fallback outlets publish conflicting full texts—one includes “Charta 77” and the other omits it—the criterion does not say which version controls.",
+   "yes_requires": "Petr Pavel delivers his New Year address on 1 January 2027 between 13:00 and 23:59 Prague time, and the address names Charter 77, either as “Charta 77” in any grammatical form or as “Charta” in any grammatical form that refers to Charter 77. Indirect references do not count.",
+   "decided_by": "The hrad.cz transcript takes precedence. If it is unavailable, the full text published by ČTK, ČT24, or Novinky is used, with no stated priority among those three. A summary or partial quotation can e"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-30T19:25:29Z",
+   "ambiguous": true,
+   "scenario": "The Criterion accepts an address delivered anywhere on 1 January 2027 (Prague time), whereas the Event Window requires the event to occur between 13:00 and 23:59 on 1 January 2027; if the address is broadcast or delivered earlier that day (for example at noon, or beginning slightly before 13:00) and mentions Charter 77, readers will disagree on whether it resolves YES or NO.",
+   "yes_requires": "President Petr Pavel delivers his New Year address on 1 January 2027 (within the specified Prague-time window) and its official transcript contains 'Charta 77' or 'Charta' (in any grammatical form) referring to Charter 77.",
+   "decided_by": "The official transcript of the address on hrad.cz, or if unavailable there, the full text published by ČTK, ČT24, or Novinky (with partial quotes or summaries sufficient only to prove YES)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-30T19:54:03Z",
+   "ambiguous": true,
+   "scenario": "The full deciding transcript contains only bare \"Charta\" or an inflected form such as \"Chartu\", and the surrounding sentences can reasonably be read as referring either to Charter 77 or to another charter. One careful reader treats it as meaning Charter 77 and resolves YES; the other does not and resolves NO.",
+   "yes_requires": "President Petr Pavel delivers his New Year address on 1 January 2027 within 13:00–23:59 Europe/Prague, and the deciding full text contains \"Charta 77\" in any grammatical form, or \"Charta\" alone in a form that means Charter 77. Words such as signatář, chartista or disident, a remark on 1977 without that name, and any other charter do not count; if that address is not delivered in the window, the re",
+   "decided_by": "The transcript of the address on hrad.cz; if it is not available there, the full text published by ČTK, ČT24 or Novinky. A summary or partial quotation can establish YES but not NO, and the claim stay"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "claim": "Diesel in Germany costs more than 2.20 euros a litre on 1 January 2027 according to ADAC's nationwide daily average.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-30T19:28:12Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "ADAC’s nationwide average price for one litre of diesel over the full day of 1 January 2027 in Europe/Berlin must be €2.201 or higher at three-decimal precision.",
+   "decided_by": "The first publication of that full-day figure by ADAC or by a media outlet quoting ADAC. If it is first reported only as €2.20, the claim stays pending until the three-decimal figure is published. Lat"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-30T19:28:54Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "ADAC's nationwide full-day average price ('bundesweiter Tagesdurchschnitt') for one litre of diesel in Germany on 1 January 2027, as first published, must be at least 2.201 euros.",
+   "decided_by": "The first publication of ADAC's nationwide daily average for 1 January 2027 by ADAC itself or by media quoting ADAC (to three decimal places if first rounded to 2.20 euros)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-30T19:31:09Z",
+   "ambiguous": true,
+   "scenario": "ADAC first posts a nationwide diesel figure of 2.187 euros for 1 January, labeled as that day's average from reports received by early evening, then the next morning posts 2.203 as the completed whole-day Tagesdurchschnitt. One reader treats 2.187 as the first publication and 2.203 as a later correction that does not count, resolving NO; the other treats 2.187 as an excluded intraday estimate and 2.203 as the first qualifying whole-day figure, resolving YES.",
+   "yes_requires": "ADAC's nationwide whole-day average price of one litre of diesel for 1 January 2027 (bundesweiter Tagesdurchschnitt), in the figure first published by ADAC or by media quoting it, is 2.201 euros or more.",
+   "decided_by": "The first publication of that ADAC daily average, either by ADAC itself or by media quoting it; a later three-decimal figure controls only if the first report was merely 2.20."
+  }
+ ]
+}

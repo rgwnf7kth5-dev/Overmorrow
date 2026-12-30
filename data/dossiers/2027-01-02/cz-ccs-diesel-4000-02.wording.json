@@ -1,0 +1,32 @@
+{
+ "claim": "The average price of diesel at Czech filling stations on Friday 1 January 2027, the first day without price caps and with the full excise duty, is 40.00 CZK per litre or more according to CCS.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-30T19:26:30Z",
+   "ambiguous": true,
+   "scenario": "If the two Kurzy.cz tables first show different figures on opposite sides of the threshold and ČTK never publishes a figure, one reader could resolve YES and another NO. The criterion gives ČTK precedence but does not say which table takes precedence when neither can be established as first.",
+   "yes_requires": "The first qualifying CCS national average for diesel in the Czech Republic for 1 January 2027 must be 40.00 CZK per litre or higher, to two decimal places. It may be published after that date.",
+   "decided_by": "ČTK or a Czech news outlet quoting CCS, or the 01.01.2027 entry in either specified Kurzy.cz daily table. The ČTK figure takes precedence if sources disagree."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-30T19:27:23Z",
+   "ambiguous": true,
+   "scenario": "kurzy.cz or another Czech medium quoting CCS is first to publish a 1 January 2027 national average of 39.99 CZK/l or less, and ČTK later quotes CCS at 40.00 or more for that day: one reader treats the first published figure as decisive and resolves NO, while another treats ČTK as overriding and resolves YES.",
+   "yes_requires": "The CCS national average price of diesel (nafta) in the Czech Republic for 1 January 2027 is 40.00 CZK per litre or higher, to two decimals, as given by the first qualifying figure from ČTK (ceskenoviny.cz or a medium carrying ČTK), another Czech news medium quoting CCS, or the 01.01.2027 entry on the named kurzy.cz tables (column 'Nafta reálné ceny' or the motorová nafta series).",
+   "decided_by": "CCS as reported by ČTK, other Czech news media quoting CCS, or the specified kurzy.cz tables; if those figures differ, ČTK decides."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-30T19:27:25Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The national average price of standard diesel in the Czech Republic for 1 January 2027 according to CCS must be at least 40.00 CZK per litre (to two decimal places).",
+   "decided_by": "The first CCS national average figure for 1 January 2027 published by ČTK (on ceskenoviny.cz or a medium carrying ČTK), another Czech news medium quoting CCS, or the specified daily tables on kurzy.cz"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "claim": "At least 230,000 active registrations for EET 2.0 are on record at the Czech Financial Administration on Friday 1 January 2027.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-30T19:27:34Z",
+   "ambiguous": true,
+   "scenario": "Suppose neither agency publishes a count on 1 January, but on 4 January the Financial Administration reports 232,000 active registrations as of 1 January. One reader would resolve YES because the count is for the target date and the criterion says to wait for a deciding figure. Another could apply the event-window clause as a publication deadline and resolve NO.",
+   "yes_requires": "The first official count for 1 January 2027 must show at least 230,000 active EET 2.0 registrations. An undated count published that day counts as a 1 January count. If no count is given for that date, an official count of at least 230,000 as of an earlier date also qualifies.",
+   "decided_by": "Figures from the Czech Finance Ministry or the Czech Financial Administration, with priority given to the first figure for 1 January 2027."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-30T19:27:56Z",
+   "ambiguous": true,
+   "scenario": "The criterion equates 'active registrations' with 'registered businesses', so if the Financial Administration reports 215,000 registered businesses (taxpayers) with 245,000 active registrations (for example across multiple establishments or certificates) as of 1 January 2027, one reader would resolve YES and another NO.",
+   "yes_requires": "The Czech Finance Ministry or Financial Administration reports that active EET 2.0 registrations (registered businesses) are at least 230,000 as of 1 January 2027, or as of an earlier date if no 1 January figure is given.",
+   "decided_by": "Official figures published by the Czech Finance Ministry or the Czech Financial Administration."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-30T19:28:51Z",
+   "ambiguous": true,
+   "scenario": "No figure is given for 1 January 2027, but the same authority has reported 250,000 active registrations as of an earlier day and 200,000 as of a later day. One reader applies the earlier-day rule and resolves YES; the other applies the later-day rule and resolves NO.",
+   "yes_requires": "The Czech Finance Ministry or Financial Administration publishes a figure of at least 230,000 active EET 2.0 registrations (registered businesses) as of 1 January 2027; the first such figure decides, 'over 230,000' counts, and a figure published that day with no stated date counts as of that day. If no 1 January figure is given, a figure of at least 230,000 as of an earlier day is also YES.",
+   "decided_by": "The Czech Finance Ministry or the Financial Administration, via the first published figure the criterion treats as decisive"
+  }
+ ]
+}

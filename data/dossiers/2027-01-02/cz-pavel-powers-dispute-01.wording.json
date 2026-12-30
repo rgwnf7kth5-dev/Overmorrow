@@ -1,0 +1,32 @@
+{
+ "claim": "In his New Year address on Friday 1 January 2027, President Petr Pavel mentions the Constitutional Court, a dispute over powers or a summit.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-30T19:25:23Z",
+   "ambiguous": true,
+   "scenario": "If hrad.cz has no transcript and two fallback outlets publish different versions as the full text—for example, one includes “summit” and the other omits that sentence—readers could reach different results because the fallback sources have no stated order of precedence.",
+   "yes_requires": "Petr Pavel delivers his New Year address on 1 January 2027 between 13:00 and 23:59 Prague time, and the text contains at least one qualifying expression: “Ústavní soud,” “kompetenční,” “spor” in the same sentence as “kompetence” or “pravomoc,” or “summit.” Inflected forms count.",
+   "decided_by": "The transcript on hrad.cz takes priority. If it is unavailable, the fallback is the full text published by ČTK, ČT24, or Novinky. A summary or partial quotation can establish YES but cannot establish "
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-30T19:26:02Z",
+   "ambiguous": true,
+   "scenario": "If Pavel uses the word 'kompetenční' outside the context of a dispute—such as referring to the Competence Act ('kompetenční zákon') on organizing ministries or to competency-based education—one reader would resolve YES under the explicit word rule ('that is the word \"kompetenční\"') while another would resolve NO under the exclusion ('powers mentioned without a dispute do not count'). Readers would also differ if the address is delivered earlier on 1 January 2027 before 13:00 Prague time, satisfying the criterion's full-day rule but failing the event window.",
+   "yes_requires": "President Petr Pavel delivers a New Year address on 1 January 2027 (within the 13:00–23:59 Europe/Prague event window) whose text contains, in any inflected form, 'Ústavní soud', 'kompetenční', 'spor' in the same sentence as 'kompetence' or 'pravomoc', or 'summit'.",
+   "decided_by": "The transcript of the address on hrad.cz, or if unavailable there, the full text published by ČTK, ČT24, or Novinky (summaries or partial quotations may establish YES, while NO requires a full text)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-30T19:29:16Z",
+   "ambiguous": true,
+   "scenario": "The address runs from 12:50 to 13:10 Prague time on 1 January 2027, and the hrad.cz transcript contains “summit”, spoken before 13:00. One reader resolves YES because it was delivered that calendar day, overlaps the window, and the deciding text matches; another resolves NO because the address began, or the triggering word was spoken, outside 13:00–23:59.",
+   "yes_requires": "President Petr Pavel delivers his New Year address on 1 January 2027 (Europe/Prague), and the deciding text contains at least one inflected form of “Ústavní soud”, or of “kompetenční”, or of “spor” in the same sentence as “kompetence” or “pravomoc”, or of “summit”. Names of constitutional judges, the Constitution alone, or powers without that dispute wording do not count. The event-window note als",
+   "decided_by": "The transcript of the address on hrad.cz; if none is available there, the full text published by ČTK, ČT24, or Novinky. A summary or partial quotation can establish YES only, and the claim stays pendi"
+  }
+ ]
+}

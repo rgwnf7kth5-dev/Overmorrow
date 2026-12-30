@@ -1,0 +1,32 @@
+{
+ "claim": "By 23:59 Kyiv time on Friday 1 January 2027, Russia and Ukraine, or the United States as mediator, announce that the New Year truce continues beyond its scheduled end at 23:01 Kyiv time (22:01 CET) that day.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-30T19:25:19Z",
+   "ambiguous": true,
+   "scenario": "Suppose the White House announces the agreed extension at 18:00 CET on 31 December, it remains in force on 1 January, and no qualifying announcement is made during the event window. One reader resolves YES under the explicit earlier-announcement exception; another resolves NO because the event-window instruction says the claim is NO if the event does not happen within that window.",
+   "yes_requires": "A qualifying public announcement that Russia and Ukraine agreed to continue the New Year truce without interruption beyond 23:01 Kyiv time (22:01 CET) on 1 January 2027, for any duration. It must be announced between 05:30 CET and 23:59 Kyiv time (22:59 CET) that day, although the criterion also says an announcement made after 30 December 2026 but before the window opens counts if it is still in f",
+   "decided_by": "Public announcements from eligible sources on both sides, or an eligible U.S. announcement stating that both sides agreed. Eligible sources are Russia’s president, Kremlin, foreign ministry or defence"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-30T19:25:31Z",
+   "ambiguous": true,
+   "scenario": "An extension is announced on 31 December 2026 (or early on 1 January before 05:30 CET) and remains in force without being re-announced after 05:30 CET: the criterion explicitly counts an announcement made 'after 30 December 2026' (also without specifying a time zone for that cutoff), whereas the event window states the claim resolves NO if the event does not happen between 05:30 CET and 23:59 Kyiv time on 1 January. Readers could also differ if an announcement is made between 23:01 and 23:59 Kyiv time after the truce technically lapsed at 23:01, leaving unclear whether that counts as continuin",
+   "yes_requires": "A public announcement by both designated Russian and Ukrainian authorities, or by designated U.S. authorities stating that both sides agreed, that the New Year truce continues without a break past 23:01 Kyiv time on 1 January 2027 (made between 05:30 CET and 23:59 Kyiv time on 1 January 2027, or after 30 December 2026 and still in force on 1 January).",
+   "decided_by": "Public announcements from specified official Russian and Ukrainian representatives, or specified official U.S. representatives."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-30T19:26:27Z",
+   "ambiguous": true,
+   "scenario": "On 31 December 2026 the Kremlin and the Ukrainian president publicly announce that the truce will run without a break past 23:01 Kyiv time on 1 January, and that decision is not withdrawn, but nobody repeats it on 1 January. One reader applies the criterion’s earlier-announcement clause and resolves YES; another applies the event-window rule that the claim is NO unless the event occurs inside 1 January 05:30 CET–23:59 Kyiv and resolves NO.",
+   "yes_requires": "A public announcement that the New Year truce continues with no break past 23:01 Kyiv time on 1 January 2027, for any duration, either by prolongation or by a new truce that starts immediately. It must come from both an authorized Russian source and an authorized Ukrainian source, or from an authorized US source presenting it as agreed by both sides, and either be made from 05:30 CET to 23:59 Kyiv",
+   "decided_by": "The public statements of the listed Russian and Ukrainian offices, or of the listed US offices if they present the continuation as agreed by both sides; no other adjudicator is named."
+  }
+ ]
+}

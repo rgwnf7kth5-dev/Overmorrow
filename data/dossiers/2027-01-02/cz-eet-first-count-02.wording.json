@@ -1,0 +1,32 @@
+{
+ "claim": "By 23:59 Prague time on Friday 1 January 2027, the Czech Finance Ministry or the Financial Administration publishes a number of sales recorded in the EET 2.0 system since its launch that day.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-30T19:27:30Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Between 00:00:00 and 23:59:00 Prague time on 1 January 2027, an eligible source must publicly give a numerical count of sales, receipts, or transactions recorded in EET 2.0 since its launch that day. A rounded figure, a lower bound, or a partial-day count qualifies. Counts of registered businesses and pre-launch test data do not.",
+   "decided_by": "A timestamped public release, social media post, or statement to the media from the Czech Finance Ministry, the Financial Administration, or a minister, head, or spokesperson of either. If no qualifyi"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-30T19:27:30Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "On 1 January 2027, by 23:59 Prague time, the Czech Finance Ministry, the Financial Administration, or a minister, head, or spokesperson of either publicly provides a numerical count (including rounded numbers or lower bounds) of sales, receipts, or transactions recorded in the EET 2.0 system since its launch on 1 January 2027.",
+   "decided_by": "Public communications (via websites, social networks, or media statements) from the Czech Finance Ministry, the Financial Administration, or their respective minister, head, or spokespersons."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-30T19:29:35Z",
+   "ambiguous": true,
+   "scenario": "EET 2.0 does not launch on 1 January, and that evening a Financial Administration spokesperson tells reporters that zero receipts were recorded because the launch was postponed. One reader treats zero as a publicly given number of sales; the other says the criterion requires sales recorded since a launch on 1 January, which did not occur, and resolves NO.",
+   "yes_requires": "By 23:59 Prague time on 1 January 2027, the Czech Finance Ministry, the Financial Administration, or a minister, head, or spokesperson of either publicly gives a number of sales, receipts, or transactions recorded in EET 2.0 since its launch that day. A rounded figure, a lower bound, or a figure covering only part of the day counts, whether on a website, a social network, or in a statement to the ",
+   "decided_by": "Public statements or publications of the Finance Ministry or the Financial Administration, or of a minister, head, or spokesperson of either, judged against this criterion and the Prague-time window."
+  }
+ ]
+}

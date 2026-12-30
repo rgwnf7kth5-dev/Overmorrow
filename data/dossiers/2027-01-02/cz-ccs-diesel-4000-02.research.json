@@ -1,0 +1,129 @@
+{
+ "claim": "The average price of diesel at Czech filling stations on Friday 1 January 2027, the first day without price caps and with the full excise duty, is 40.00 CZK per litre or more according to CCS.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-30T19:15:09Z",
+   "p": 0.76,
+   "searches": 5,
+   "sources": [
+    "https://auto-mania.cz/konec-regulace-se-u-cerpacich-stanic-projevil-hned-nafta-zdrazila-o-77-haleru-benzin-o-desetnik/",
+    "https://www.ceskenoviny.cz/zpravy/2920912",
+    "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/vlada-rozhodla-o-ukonceni-regulace-cen-pohonnych-h-66310",
+    "https://mf.gov.cz/cs/kontrola-a-regulace/cenova-regulace-a-kontrola/maximalni-pripustne-ceny-benzinu-a-nafty",
+    "https://www.ceskenoviny.cz/zpravy/maximalni-cena-nafty-v-posledni-den-roku-klesne-benzin-mirne-zdrazi-/2920283",
+    "https://www.kurzy.cz/grafy/obecne-nafta-maximalni-ceny%28minx_20260928%29/",
+    "https://www.kurzy.cz/grafy/obecne-nafta-maximalni-ceny%28minx_20260929%29/",
+    "https://www.penize.cz/doprava/502034-ceny-pohonnych-hmot-na-stredu-30-prosince",
+    "https://autotrip.cz/pohonne-hmoty-prestaly-zlevnovat-2026/",
+    "https://www.penize.cz/doprava/501976-ceny-pohonnych-hmot-na-utery-29-prosince",
+    "https://ratum.cz/dnes/pohonne-hmoty/",
+    "https://mf.gov.cz/assets/attachments/2026-12-30_Cenovy-vestnik-156-2026.pdf#page=2",
+    "https://www.kurzy.cz/komodity/benzin-nafta-cena/1000?ndb=30&page=1",
+    "https://mf.gov.cz/assets/attachments/2026-12-29_Cenovy-vestnik-155-2026.pdf#page=2",
+    "https://www.kurzy.cz/grafy/obecne-nafta-maximalni-ceny%28mena_CZK%2Cminx_20260920%29/",
+    "https://mf.gov.cz/assets/attachments/2026-11-30_Cenovy-vestnik-135-2026.pdf#page=2",
+    "https://mf.gov.cz/assets/attachments/2026-11-25_Cenovy-vestnik-132-2026.pdf#page=2",
+    "https://mf.gov.cz/assets/attachments/2026-12-04_Cenovy-vestnik-139-2026.pdf#page=2",
+    "https://www.kurzy.cz/grafy/obecne-nafta-maximalni-ceny/",
+    "https://www.kurzy.cz/komodity/motorova-nafta-graf-vyvoje-ceny/",
+    "https://www.mbenzin.cz/Prumerne-ceny-benzinu",
+    "https://csu.gov.cz/docs/107508/5905d8f7-02ec-4a17-3734-f04a4304f50d/012018261108.pdf?version=1.0#page=1",
+    "https://uty.cz/doprava/",
+    "https://www.benzinmapa.cz/vyvoj-ceny/",
+    "https://www.portalridice.cz/clanek/benzin-a-nafta-od-31-prosince-posledni-den-regulovanych-cen"
+   ],
+   "reason": "**Base rate.** In the two closest Czech precedents I found, the CCS national diesel average rose by more than the 0.52 CZK/L needed here. It rose 0.77 CZK/L on July 20, 2026, when both the price cap and the tax relief ended, and 0.71 CZK/L on August 1, 2023, when an earlier excise-duty cut expired. That’s two out of two, but too small a sample to treat as a reliable probability. ([auto-mania.cz](https://auto-mania.cz/konec-regulace-se-u-cerpacich-stanic-projevil-hned-nafta-zdrazila-o-77-haleru-benzin-o-desetnik/))\n\n**What moves this case.** The December 30 ČTK report put the December 29 CCS average at **39.48 CZK/L**, up 0.22 from a week earlier. The recent rise favors YES, and only about 22% of the **2.35 CZK/L** tax increase including VAT needs to reach the pump on day one, assuming no other price change. The countervailing signal is that the final diesel cap fell by 0.24 CZK/L to 40.52 for December 31. That cap is not the CCS average, but its decline suggests some easing in the wholesale inputs just before the tax change. ([ceskenoviny.cz](https://www.ceskenoviny.cz/zpravy/2920912))\n\n**Window risk.** I put the chance of a last-minute policy reversal preventing the scheduled January 1 change below 1%, given the cabinet decision and the December 31 pricing notice. The larger risk is that stations reprice too slowly on New Year’s Day. A qualifying figure published later still counts if it measures January 1; no figure leaves the claim pending, not NO. ([mf.gov.cz](https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/vlada-rozhodla-o-ukonceni-regulace-cen-pohonnych-h-66310))\n\nNEW FACTS\n- 2026-12-30 | The Finance Ministry set the December 31 diesel price ceiling at 40.52 CZK per litre including VAT. | https://mf.gov.cz/assets/attachments/2026-12-30_Cenovy-vestnik-156-2026.pdf#page=2\n- 2026-12-21 | The Czech cabinet decided to end both fuel-price regulation and the temporary diesel excise-duty reduction after December 31. | https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/vlada-rozhodla-o-ukonceni-regulace-cen-pohonnych-h-66310\n- 2026-07-22 | The previous Czech fuel-price cap and temporary diesel tax relief ended together, with the full excise rate restored on July 20. | https://auto-mania.cz/konec-regulace-se-u-cerpacich-stanic-projevil-hned-nafta-zdrazila-o-77-haleru-benzin-o-desetnik/\n\nCOUNTER  \nStations can keep selling stock acquired under the lower duty and wait for fresh deliveries before raising prices, so the holiday may slow the first day’s increase. If the easing wholesale inputs also pull the December 31 average below the December 29 reading, even a rise comparable to July’s could leave January 1 under 40.00 CZK/L. ([auto-mania.cz](https://auto-mania.cz/konec-regulace-se-u-cerpacich-stanic-projevil-hned-nafta-zdrazila-o-77-haleru-benzin-o-desetnik/))",
+   "facts": [
+    {
+     "date": "2026-12-30",
+     "fact": "The Finance Ministry set the December 31 diesel price ceiling at 40.52 CZK per litre including VAT.",
+     "url": "https://mf.gov.cz/assets/attachments/2026-12-30_Cenovy-vestnik-156-2026.pdf#page=2"
+    },
+    {
+     "date": "2026-12-21",
+     "fact": "The Czech cabinet decided to end both fuel-price regulation and the temporary diesel excise-duty reduction after December 31.",
+     "url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/vlada-rozhodla-o-ukonceni-regulace-cen-pohonnych-h-66310"
+    },
+    {
+     "date": "2026-07-22",
+     "fact": "The previous Czech fuel-price cap and temporary diesel tax relief ended together, with the full excise rate restored on July 20.",
+     "url": "https://auto-mania.cz/konec-regulace-se-u-cerpacich-stanic-projevil-hned-nafta-zdrazila-o-77-haleru-benzin-o-desetnik/"
+    }
+   ],
+   "counter": "Stations can keep selling stock acquired under the lower duty and wait for fresh deliveries before raising prices, so the holiday may slow the first day’s increase. If the easing wholesale inputs also pull the December 31 average below the December 29 reading, even a rise comparable to July’s could leave January 1 under 40.00 CZK/L. ([auto-mania.cz](https://auto-mania.cz/konec-regulace-se-u-cerpacich-stanic-projevil-hned-nafta-zdrazila-o-77-haleru-benzin-o-desetnik/))"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-30T19:46:38Z",
+   "p": 0.81,
+   "searches": 23,
+   "sources": [
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLsKINe9t2YQs1gOYwcirpmV9vW78YW4RnTQfywdnpdzQk3UjiF_WPWnl2hvPZQTvZWfOqwW5cIS2FZ1AaAuIcvjda2-ya1DnH8cfLRLfBXlUjSIC2AifG2QAuvYaAn0H3FEoFEL973sfpk85s7QugmAgTCguwEoVwa-pTdXSTXKz61GfUL949JgSp55oCUTnFyZ6FLyxCQQtJ6J1mLxzjslRQ8WeQZjuxZ2wTDQ==",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXDHmKdvzTmL9qW1dtiyGT8iHAR0i8beR4MthIqXTW0mCvlH_eYxVErxHQLfSmNk9OhjeXVguhBH-63t3ZGLNbIQUpHsTqvTmZ4AYRRQ0zNgSaim6SRIJa6HooZ2wpkR6pb44gfwg11iqFCWRLv9QokwN7p5f69VOPH7i-DX3y9egu-YeNWKn9e80ym-4=",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtwmT6R0sQ0uizUewJ5DgbhU9z1wwu5bBa5n9ll4mIVtOq2AnQ_oTuo51175hv_s5upfgKPk8U_P2QNVSPrnGsRERMTBRE30V7z_9fo7QZvs8gntG6ohzO6bOHvZKf8XmdyNbznC0K",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFy_k_s2-miRP9S2dblUm9PHtm2ZyNFaW8qcYE3n6C9KINipECDZOzDKG4PZAsni2-3T_P8EYv_-1wj5rwBjOTrZ6d4w8Dh0p88iKgAZ8PlhC2vKB9AK-wm33fa7ieGbPjasbdnmZyodqDJOkdtHK_kuMT-ocKtkwdFX9RpFfS6Dcfl4f7qCT36iCLt",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCJuW3CJ8LNlpBXeAD7UsOJulPbacUUbzCZcRhK4akqzKneRrFwnsJ35VEfjrj1qPWYQcUoBif72yuBom_9Nn3KNW4RHtwEkxmmzfJfpt768xTgGmaluIqNA==",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4PBiWFh75z68gYVDzPjQYB4ealY0o7Q6KvkqlTVY1psGrF_HW3uReFRalKnkGIdUxMcDufHH_xUgB8yc-Y77ONaGhZlmMnTrtTaEnWY5o9COyVVD1Se5qo2i1YzurOjk0b2yVL7MQubyCeTvAfrxar_DMAxuwIojqGx_J-oNzgGxqYyt-WIxx1KbE_hilpipRoYMs4yRpw2Kk6QSu31Q6dxTDeT6dfiHMOlkE",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2rsnzVO71LM62-2DFoWWZIwAUugcRhAZhdad_oCyBGP8GyLaUUG7C0SfEaImuPU21pOD44xriVV793yUfyF8EHpDt-hSGkqc5wLm-2g41QKkoXG3tDXPTG-MYwM9fQ0sABkQ_wdq2SZrS9knGuushuU0QP6vzsCXQuRyA6mHyUjfbYMYCgDhi9mUHd6k7dkgmgj3hXC2xh0U=",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPCKCOLU9-ygCc01kaWoAMjbrZNULZOGSVvRjXzDkex3w-qXyik6C-MUCN_Xe99jfNWdbKnkKpitAJFcxAf-fdrS7oJ7yXri2WiaKJan_RKy_GbaC8xFNwGPr_YowMPAlLGj-oposBsgbPEwyhC2HJaIMWnUueBDJqpyGujZEcUpg=",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBdJdANzssrO4Hsn_1tqnr-gOb2BRGexaB936FMf3kKrKPzBSiNt-t-Phzw0lYzSL05PrWKfMt4ygfgzyQsODiNyg6GE768DwOdySV6Ewk-U3ckoAGdaiHglZDuKsjmRZuo4BmtrYXD80pNz1xnIeGqXicE_bxOT5ZHJGtVMgGsQs=",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKFfmXHD0cTyyA0cnJKFnoy9uEUCX0SJCrupYXGY2nDB3RBhVVzvYg53cZa-9KPaM4Q6f9vd3WWqpHoAdOaH2cca9jZ5ofYvcrVWPGT1_3meVHyyEp3igz83QT2dUimgRrrYpmM4wDtI-HULRilv6Dk9QhMc7cJkkGcTBF_um_jwz16819Q-H0-7Rz1YADzZ8REILv5U8S6PYrz-unYbgPLbXiCS6_cBGw4A==",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvWKUxu3SV8DO0ja8HN-_KgMyW9eNbycGJEtRNCgYm-fS7Inp7v9JVruPYGZbr_iofhK2Xm-5JwdZSv676IRBm5Td9ov9u99w0PicwILpuDulGbvYvvZCT9kxzO9ZuIqkDeIUm7yFBFQwbtuPIKKEgm5dt0xm1sAxhJcDHqzVeO3dpB-x1ygUA6CZdwojl7ZnpjHLdzuZrA-w6HFnh",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_bxFyUZljE4db7ev2o_t2Noe52jfvSwPh_OrYDCajBZ4oaIFjfWroK_HhJWIFeeqykTEjNy6Jeh_4KwyM-Y9MIhXGVyWMa67kBGSE-UFdgOT2QryQziSJeiF59gsHZlRJIRfyDJuEtRZN5UwxAmk9",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF28tkIgocNxOhWVNSziI0JXtLsP6s-_uIXcvB41agGdq3xn3yKn51Dx9JkJTgGSrbbDRgj9xCn98vvgFrvv7bji5yUcnBdGUwzqpB9poQK2M3BN6rH7JQEw5ErkD0i_E52NIi_z3jl0Ec4kR0JpknfVb7v7fMGOYpXuFDft1jdV8cdcGEWUni6ex7qtlzG9YlbojEhMNaC",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHentS4o8xKG8SSAb13gEL9cFTvTivyxskYX4GlMxeJlCvL-_m-49Fc_GRk131UOWPKZ94BguAMkqGgg0gXOEEFcBvPBiSkdJVw0O-SrKOFUzqplor_VAGWmKdh-bzeobu5Qvh6iEtAhEXj_pSZuKfcajc6TKfUi4qrIS3P-gFh1RBuGYzNTkNrd9rGWC1swCwmaok_yPV8FV8kAhKEcETS94VxJFKAnKHMd6PpJ3SxJwVF4nQ-",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZIklCC-kvsMrW6N8JmFWRYSdF6w5rffL4u-Tgwo923ovVf0mdBGtZyBeMdZPo99nRo6sRzOTCm9Mo5hRRKIHrK2POH2M0CWyM3g5lVeSSnfBv9TLzWqxCjg0fkGfjUHsxfOR_CG1Qdv2tDfn0CNlCeKtQxyFopbuWXDcs74sdkO1tsopIWNfZUt-aa1bk2cwveyDFhepK7mDRdHuGomV08nx2VF6KpZtpw7x2VRNpqooqsYF556hyzvdigO18mrFVow8zsQg=",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzl-Mh7qT7gppuMAgi_G7irf-v-84uoRxzjEZO8zJy0dSp908nH6urc5YtBlx_v3A2Y_QRrBEQthv7kyfuo8yPpYf6miSs2ysgct_mugBJW-EqDC-MfC_dhjHT1gpenenHOYcqF09bEDymQr3H1UwGZCEMr7UPFhIO",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpvbtQ7L1P2tnLuDsg4c8qGZukn8LRsiH9TziZmGFrjmeurXSAinYLHXy0mOzlW-j5miBMPaB7CqNbTc6vG4zaochKBkrNN80oichNrg3tMW4T-5ouD6B-EGYrjgQtfJWH4jXIiQi61oD8GuuzjLOcwSaimQ==",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIil8bvdJzPwxQr4dswv8VXvwmTzSK5AH6hyAanxAHXVDmiGkHAIjRGzKwRRrz7rTESfJXYty31c8jKCequkWEkB4_BIUTLVv0YQsAoliuSDTRcvR0MfBK7HAtt6AzZCUv1pnOcdVEriDQd59TO_gyOHdA9U3y4JTOotJej7FRqTN8yWicWFcGNPLk",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHH0KarfKfHR_gnrjRG7EUJfOAR4PeOz7zrLBCvLyYwpZnAbzCCaFBWmTnMaU2OqY4BnrLPtHUcDaZWKFxXPYwrCcZlAN85BgCqa1Zklg6elHH1YZpDsoUu06f1KBHrVM1pRS3APMO9IiD-kJFTJ1F3Ux7pCreYA5-Q5UOKVhKEJFpj8Q==",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFj4j3EB4Pn1_dBGYfdjSKQ-8aGxBqeS44Qj7YAzj1x0dzOBnKs6lpopAPGo2J8-Y-F3EslMaQYkDV_Onx9fDHydaXofCOpVV_cNBDhTnFtw67lBPi8ldxh_DYrKPPsHizA7j9t48jNjV47SNlOp1lYWzrq",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBefXoo3lEW0cyLh6R035sIqmvpFPuEZ861t2kZJbjw5wKuolvmbFCl_G8Q1Rh8j-mYZmpQ6Qbwqc5UPNR067vADQWPhjx_unHt9IBDUwLG5cpHRhIGZEcam7N0Ss_FoG1TQaFmZTHe_m12mSygrsFhAUGDCOKla74Q6NP5MX3MGFFhaZH6t14CjJD8ebob4v85BhDeAqHN-lTdTdk-ODb5TyKuH7YhbVchJV2y3v8Fcb6QsuYvBpQqEA=",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_IODLA1Aw3vJi3mqAtYgM87YDoQuKsvtd50pVsWHSq8LnyMornIDzU0_sjFCFvoVFpWJLbVi-3hB-60Cxe-gIxTJiD_Iup4awmKqpip4_tbQklJvoJXP3E36GpnOSq8n5jg==",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXeY3ioxpBGsePsUPTI-2pCh8Yf038150ICDZyY2qcdwlZIayI1d19Q2twTkZxB1ghUsCEk-23vaSBSuAqRquufvyt16Od4Dob_Ppf130BOFMOlx4wq3kNbTf77y8FLEyzZfXnAH-7rq8Xc7iC8W7dERhiQmPUzNCLEnzNmK7BxYyaO5c59rYLr4NK1e7fb9aKTwo7iDnPCiK_JyZj9cjMZetqNC7iAGLIOk22nY9t_bkp8f4gQCogHvo="
+   ],
+   "reason": ".30 CZK/l on 2 January 2026.\n\n---\n\n### (3) Strongest Reason the Obvious Outcome Might Fail (Including Window Risk)\n\n1. **Window / event non-occurrence risk (~1%):** The claim specifies Friday 1 January 2027 as \"the first day without price caps and with the full excise duty\" and resolves NO if the event does not happen in the 1 January 2027 window. Given the government's final decision on 21 December 2026 and today's publication of the final daily cap bulletin for 31 December 2026, an emergency cabinet reversal on New Year's Eve is exceedingly unlikely (<1%). While Kurzy.cz sometimes delays publishing Friday/holiday CCS rows by several days, the criterion explicitly states that a delayed figure for 1 January still counts and a missing figure keeps the claim pending rather than making it NO.\n2. **Economic failure mode (~18%):** Unlike the July 2026 expiry (which occurred on a working Monday amid surging crude oil), 1 January 2027 is New Year's Day and follows a 0.69 CZK/l ex-VAT drop in Čepro wholesale diesel over 29–30 December. If retail prices plateau or dip slightly to ~39.40–39.45 CZK/l on 30–31 December and enough stations continue selling pre-taxed December inventory without changing totem prices on the public holiday, the Day-1 CCS increase could come in at only +0.35 to +0.50 CZK/l (around 15–20% pass-through instead of the historical 33–39%), leaving the 1 January average at 39.80–39.99 CZK/l before crossing 40.00 CZK/l on 2–4 January.\n\nWeighing the small +0.52 CZK/l gap against the +2.35 CZK/l tax hike, margin uncapping, historical +0.71/+0.77 CZK/l Day-1 jumps, and the New Year's Day highway/major-chain CCS transaction mix — tempered by holiday repricing inertia and the 29–30 December wholesale dip — I estimate a **0.81** probability of YES.\n\nNEW FACTS\n- 2023-08-02 | Following the 1.50 CZK per litre diesel excise duty increase on 1 August 2023, the national average diesel price tracked by CCS rose by 0.71 CZK per litre on the first day. | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXDHmKdvzTmL9qW1dtiyGT8iHAR0i8beR4MthIqXTW0mCvlH_eYxVErxHQLfSmNk9OhjeXVguhBH-63t3ZGLNbIQUpHsTqvTmZ4AYRRQ0zNgSaim6SRIJa6HooZ2wpkR6pb44gfwg11iqFCWRLv9QokwN7p5f69VOPH7i-DX3y9egu-YeNWKn9e80ym-4=\n- 2026-01-01 | According to CCS data on Kurzy.cz, the daily national average price of diesel on New Year's Day, 1 January 2026, was recorded at 32.63 CZK per litre, followed by 32.33 CZK per litre on 2 January 2026. | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPCKCOLU9-ygCc01kaWoAMjbrZNULZOGSVvRjXzDkex3w-qXyik6C-MUCN_Xe99jfNWdbKnkKpitAJFcxAf-fdrS7oJ7yXri2WiaKJan_RKy_GbaC8xFNwGPr_YowMPAlLGj-oposBsgbPEwyhC2HJaIMWnUueBDJqpyGujZEcUpg=\n- 2026-07-22 | On Monday 20 July 2026, the first day after the previous Czech fuel price caps and diesel tax relief ended, the CCS national average price of diesel increased by 0.77 CZK per litre against Sunday to 40.76 CZK per litre. | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4PBiWFh75z68gYVDzPjQYB4ealY0o7Q6KvkqlTVY1psGrF_HW3uReFRalKnkGIdUxMcDufHH_xUgB8yc-Y77ONaGhZlmMnTrtTaEnWY5o9COyVVD1Se5qo2i1YzurOjk0b2yVL7MQubyCeTvAfrxar_DMAxuwIojqGx_J-oNzgGxqYyt-WIxx1KbE_hilpipRoYMs4yRpw2Kk6QSu31Q6dxTDeT6dfiHMOlkE\n- 2026-12-21 | On 21 December 2026, the Czech government decided that extraordinary fuel price caps and the temporary diesel excise duty reduction of 1.939 CZK per litre (2.35 CZK including VAT) end on 31 December 2026. | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKFfmXHD0cTyyA0cnJKFnoy9uEUCX0SJCrupYXGY2nDB3RBhVVzvYg53cZa-9KPaM4Q6f9vd3WWqpHoAdOaH2cca9jZ5ofYvcrVWPGT1_3meVHyyEp3igz83QT2dUimgRrrYpmM4wDtI-HULRilv6Dk9QhMc7cJkkGcTBF_um_jwz16819Q-H0-7Rz1YADzZ8REILv5U8S6PYrz-unYbgPLbXiCS6_cBGw4A==\n- 2026-12-27 | Because Czech excise duty liability arises when fuel is released into free tax circulation rather than at retail sale, filling stations can continue selling existing diesel stocks taxed at the reduced 8.011 CZK per litre rate into early January. | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBefXoo3lEW0cyLh6R035sIqmvpFPuEZ861t2kZJbjw5wKuolvmbFCl_G8Q1Rh8j-mYZmpQ6Qbwqc5UPNR067vADQWPhjx_unHt9IBDUwLG5cpHRhIGZEcam7N0Ss_FoG1TQaFmZTHe_m12mSygrsFhAUGDCOKla74Q6NP5MX3MGFFhaZH6t14CjJD8ebob4v85BhDeAqHN-lTdTdk-ODb5TyKuH7YhbVchJV2y3v8Fcb6QsuYvBpQqEA=\n- 2026-12-30 | According to CCS data reported on 30 December 2026, the national average price of diesel on Tuesday 29 December 2026 stood at 39.48 CZK per litre, up 0.22 CZK from a week earlier. | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZIklCC-kvsMrW6N8JmFWRYSdF6w5rffL4u-Tgwo923ovVf0mdBGtZyBeMdZPo99nRo6sRzOTCm9Mo5hRRKIHrK2POH2M0CWyM3g5lVeSSnfBv9TLzWqxCjg0fkGfjUHsxfOR_CG1Qdv2tDfn0CNlCeKtQxyFopbuWXDcs74sdkO1tsopIWNfZUt-aa1bk2cwveyDFhepK7mDRdHuGomV08nx2VF6KpZtpw7x2VRNpqooqsYF556hyzvdigO18mrFVow8zsQg=\n- 2026-12-30 | In its final price bulletin published on 30 December 2026, the Ministry of Finance lowered the regulated maximum retail price of diesel for Thursday 31 December 2026 by 0.24 CZK to 40.52 CZK per litre. | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF28tkIgocNxOhWVNSziI0JXtLsP6s-_uIXcvB41agGdq3xn3yKn51Dx9JkJTgGSrbbDRgj9xCn98vvgFrvv7bji5yUcnBdGUwzqpB9poQK2M3BN6rH7JQEw5ErkD0i_E52NIi_z3jl0Ec4kR0JpknfVb7v7fMGOYpXuFDft1jdV8cdcGEWUni6ex7qtlzG9YlbojEhMNaC\n\nCOUNTER\nBecause Czech excise duty is assessed when fuel enters free tax circulation rather than at the retail pump, many filling stations will enter Friday 1 January 2027 still selling diesel inventory purchased in late December at the lower tax rate and at falling wholesale prices. Combined with New Year's Day being a major public holiday—unlike prior working-day tax transitions—delayed repricing across independent and competitive stations could hold the first-day national average increase below 0.52 CZK per litre, leaving the CCS figure at 39.99 CZK or less on 1 January before rising above 40.00 CZK in subsequent days.",
+   "facts": [
+    {
+     "date": "2023-08-02",
+     "fact": "Following the 1.50 CZK per litre diesel excise duty increase on 1 August 2023, the national average diesel price tracked by CCS rose by 0.71 CZK per litre on the first day.",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXDHmKdvzTmL9qW1dtiyGT8iHAR0i8beR4MthIqXTW0mCvlH_eYxVErxHQLfSmNk9OhjeXVguhBH-63t3ZGLNbIQUpHsTqvTmZ4AYRRQ0zNgSaim6SRIJa6HooZ2wpkR6pb44gfwg11iqFCWRLv9QokwN7p5f69VOPH7i-DX3y9egu-YeNWKn9e80ym-4="
+    },
+    {
+     "date": "2026-01-01",
+     "fact": "According to CCS data on Kurzy.cz, the daily national average price of diesel on New Year's Day, 1 January 2026, was recorded at 32.63 CZK per litre, followed by 32.33 CZK per litre on 2 January 2026.",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPCKCOLU9-ygCc01kaWoAMjbrZNULZOGSVvRjXzDkex3w-qXyik6C-MUCN_Xe99jfNWdbKnkKpitAJFcxAf-fdrS7oJ7yXri2WiaKJan_RKy_GbaC8xFNwGPr_YowMPAlLGj-oposBsgbPEwyhC2HJaIMWnUueBDJqpyGujZEcUpg="
+    },
+    {
+     "date": "2026-07-22",
+     "fact": "On Monday 20 July 2026, the first day after the previous Czech fuel price caps and diesel tax relief ended, the CCS national average price of diesel increased by 0.77 CZK per litre against Sunday to 40.76 CZK per litre.",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4PBiWFh75z68gYVDzPjQYB4ealY0o7Q6KvkqlTVY1psGrF_HW3uReFRalKnkGIdUxMcDufHH_xUgB8yc-Y77ONaGhZlmMnTrtTaEnWY5o9COyVVD1Se5qo2i1YzurOjk0b2yVL7MQubyCeTvAfrxar_DMAxuwIojqGx_J-oNzgGxqYyt-WIxx1KbE_hilpipRoYMs4yRpw2Kk6QSu31Q6dxTDeT6dfiHMOlkE"
+    },
+    {
+     "date": "2026-12-21",
+     "fact": "On 21 December 2026, the Czech government decided that extraordinary fuel price caps and the temporary diesel excise duty reduction of 1.939 CZK per litre (2.35 CZK including VAT) end on 31 December 2026.",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKFfmXHD0cTyyA0cnJKFnoy9uEUCX0SJCrupYXGY2nDB3RBhVVzvYg53cZa-9KPaM4Q6f9vd3WWqpHoAdOaH2cca9jZ5ofYvcrVWPGT1_3meVHyyEp3igz83QT2dUimgRrrYpmM4wDtI-HULRilv6Dk9QhMc7cJkkGcTBF_um_jwz16819Q-H0-7Rz1YADzZ8REILv5U8S6PYrz-unYbgPLbXiCS6_cBGw4A=="
+    },
+    {
+     "date": "2026-12-27",
+     "fact": "Because Czech excise duty liability arises when fuel is released into free tax circulation rather than at retail sale, filling stations can continue selling existing diesel stocks taxed at the reduced 8.011 CZK per litre rate into early January.",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBefXoo3lEW0cyLh6R035sIqmvpFPuEZ861t2kZJbjw5wKuolvmbFCl_G8Q1Rh8j-mYZmpQ6Qbwqc5UPNR067vADQWPhjx_unHt9IBDUwLG5cpHRhIGZEcam7N0Ss_FoG1TQaFmZTHe_m12mSygrsFhAUGDCOKla74Q6NP5MX3MGFFhaZH6t14CjJD8ebob4v85BhDeAqHN-lTdTdk-ODb5TyKuH7YhbVchJV2y3v8Fcb6QsuYvBpQqEA="
+    },
+    {
+     "date": "2026-12-30",
+     "fact": "According to CCS data reported on 30 December 2026, the national average price of diesel on Tuesday 29 December 2026 stood at 39.48 CZK per litre, up 0.22 CZK from a week earlier.",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZIklCC-kvsMrW6N8JmFWRYSdF6w5rffL4u-Tgwo923ovVf0mdBGtZyBeMdZPo99nRo6sRzOTCm9Mo5hRRKIHrK2POH2M0CWyM3g5lVeSSnfBv9TLzWqxCjg0fkGfjUHsxfOR_CG1Qdv2tDfn0CNlCeKtQxyFopbuWXDcs74sdkO1tsopIWNfZUt-aa1bk2cwveyDFhepK7mDRdHuGomV08nx2VF6KpZtpw7x2VRNpqooqsYF556hyzvdigO18mrFVow8zsQg="
+    },
+    {
+     "date": "2026-12-30",
+     "fact": "In its final price bulletin published on 30 December 2026, the Ministry of Finance lowered the regulated maximum retail price of diesel for Thursday 31 December 2026 by 0.24 CZK to 40.52 CZK per litre.",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF28tkIgocNxOhWVNSziI0JXtLsP6s-_uIXcvB41agGdq3xn3yKn51Dx9JkJTgGSrbbDRgj9xCn98vvgFrvv7bji5yUcnBdGUwzqpB9poQK2M3BN6rH7JQEw5ErkD0i_E52NIi_z3jl0Ec4kR0JpknfVb7v7fMGOYpXuFDft1jdV8cdcGEWUni6ex7qtlzG9YlbojEhMNaC"
+    }
+   ],
+   "counter": "Because Czech excise duty is assessed when fuel enters free tax circulation rather than at the retail pump, many filling stations will enter Friday 1 January 2027 still selling diesel inventory purchased in late December at the lower tax rate and at falling wholesale prices. Combined with New Year's Day being a major public holiday—unlike prior working-day tax transitions—delayed repricing across independent and competitive stations could hold the first-day national average increase below 0.52 CZK per litre, leaving the CCS figure at 39.99 CZK or less on 1 January before rising above 40.00 CZK in subsequent days."
+  }
+ ]
+}
