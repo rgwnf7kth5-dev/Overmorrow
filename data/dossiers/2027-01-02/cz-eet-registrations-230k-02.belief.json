@@ -1,0 +1,194 @@
+{
+ "claim": "cz-eet-registrations-230k-02",
+ "model": "claude-opus-5-6",
+ "started_at": "2026-12-30T19:16:53+01:00",
+ "finished_at": "2026-12-30T19:17:57+01:00",
+ "steps": [
+  {
+   "n": 1,
+   "action": "prior",
+   "target": "no reference class for a registration count; ministry release seen in the previous claim",
+   "found": "No class applies. The threshold is probably set near the latest count plus growth, so the prior is even; the first figure given as of 1 January decides.",
+   "at": "2026-12-30T19:16:53+01:00",
+   "belief": {
+    "p": 0.5,
+    "confidence": "low",
+    "for": [
+     "registrations usually rise fastest just before a deadline — judgement"
+    ],
+    "against": [
+     "the threshold was probably set above the latest known count — judgement"
+    ],
+    "open": [
+     "the latest count and its daily pace (updates of 21, 23, 28 and 30 December)",
+     "how many businesses are expected in all?"
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "action": "read",
+   "target": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-startuje-1-ledna-2027-registraci-je-pres-1-66243",
+   "found": "The ministry updates the count of active registrations in this release (last on 30 December 12:00), but the figure itself did not appear in the text the reader returned.",
+   "at": "2026-12-30T19:16:59+01:00",
+   "belief": {
+    "p": 0.5,
+    "confidence": "low",
+    "for": [
+     "registrations usually rise fastest just before a deadline — judgement",
+     "the ministry updates the count every 2-5 days, so a figure near 1 January is likely — https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-startuje-1-1-2027-podnikatele-necekejte-a-66243"
+    ],
+    "against": [
+     "the threshold was probably set above the latest known count — judgement"
+    ],
+    "open": [
+     "the count of 30 December and of 28 December (ČTK items)",
+     "how many businesses are expected in all?"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "action": "read",
+   "target": "https://www.ceskenoviny.cz/zpravy/prihlasovani-do-danove-schranky-ktera-slouzi-i-pro-eet-dnes-kratce-nefungovalo/2920973",
+   "found": "30 December: the login to the tax box used for registration was down for about an hour after midday; no count given.",
+   "at": "2026-12-30T19:17:09+01:00",
+   "belief": {
+    "p": 0.5,
+    "confidence": "low",
+    "for": [
+     "registrations usually rise fastest just before a deadline — judgement",
+     "the ministry updates the count every 2-5 days, so a figure near 1 January is likely — https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-startuje-1-1-2027-podnikatele-necekejte-a-66243"
+    ],
+    "against": [
+     "the threshold was probably set above the latest known count — judgement",
+     "login to the registration portal was down about an hour on 30 Dec — https://www.ceskenoviny.cz/zpravy/prihlasovani-do-danove-schranky-ktera-slouzi-i-pro-eet-dnes-kratce-nefungovalo/2920973"
+    ],
+    "open": [
+     "the counts of 21, 23, 28 and 30 December",
+     "how many businesses are expected in all?"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "action": "search",
+   "target": "EET 2.0 počet aktivních registrací tisíc podnikatelů 30. prosince 28. prosince 2026 Finanční správa registrováno",
+   "found": "Titles put the count at over 111,000 around the 16 December release; no later number in the titles.",
+   "at": "2026-12-30T19:17:16+01:00",
+   "belief": {
+    "p": 0.35,
+    "confidence": "low",
+    "for": [
+     "registrations usually rise fastest just before a deadline — judgement",
+     "the ministry updates the count every 2-5 days, so a figure near 1 January is likely — https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-startuje-1-1-2027-podnikatele-necekejte-a-66243"
+    ],
+    "against": [
+     "over 111,000 registrations about 16 Dec (title); 230,000 needs a doubling in 16 days — https://www.businessinfo.cz/clanky/eet-2-0-startuje-1-ledna-2027-registraci-je-pres-111-tisic-a-podnikatelum-radi-web-i-infolinka/",
+     "login to the registration portal was down about an hour on 30 Dec — https://www.ceskenoviny.cz/zpravy/prihlasovani-do-danove-schranky-ktera-slouzi-i-pro-eet-dnes-kratce-nefungovalo/2920973"
+    ],
+    "open": [
+     "the counts of 23, 28 and 30 December",
+     "how many businesses are expected in all?"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "action": "read",
+   "target": "https://www.ceskenoviny.cz/zpravy/nova-eet-zacne-platit-v-patek-od-predchozi-verze-se-bude-lisit/2920135",
+   "found": "28 December: no count. January runs in pilot mode without sanctions and small businesses on the flat tax may opt out until 11 January.",
+   "at": "2026-12-30T19:17:25+01:00",
+   "belief": {
+    "p": 0.33,
+    "confidence": "low",
+    "for": [
+     "registrations usually rise fastest just before a deadline — judgement",
+     "the ministry updates the count every 2-5 days, so a figure near 1 January is likely — https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-startuje-1-1-2027-podnikatele-necekejte-a-66243"
+    ],
+    "against": [
+     "over 111,000 registrations about 16 Dec (title); 230,000 needs a doubling in 16 days — https://www.businessinfo.cz/clanky/eet-2-0-startuje-1-ledna-2027-registraci-je-pres-111-tisic-a-podnikatelum-radi-web-i-infolinka/",
+     "no sanctions in January and an opt-out open to 11 Jan weaken the deadline — https://www.ceskenoviny.cz/zpravy/nova-eet-zacne-platit-v-patek-od-predchozi-verze-se-bude-lisit/2920135",
+     "login to the registration portal was down about an hour on 30 Dec — https://www.ceskenoviny.cz/zpravy/prihlasovani-do-danove-schranky-ktera-slouzi-i-pro-eet-dnes-kratce-nefungovalo/2920973"
+    ],
+    "open": [
+     "the counts of 23, 28 and 30 December"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "action": "search",
+   "target": "k EET se zaregistrovalo už přes 200 tisíc podnikatelů Schillerová konec prosince 2026 registrace EET 2.0",
+   "found": "No title gives a count above 111,000; the later updates sit only in the ministry's release.",
+   "at": "2026-12-30T19:17:33+01:00",
+   "belief": {
+    "p": 0.32,
+    "confidence": "low",
+    "for": [
+     "registrations usually rise fastest just before a deadline — judgement",
+     "the ministry updates the count every 2-5 days, so a figure near 1 January is likely — https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-startuje-1-1-2027-podnikatele-necekejte-a-66243"
+    ],
+    "against": [
+     "over 111,000 registrations about 16 Dec (title); 230,000 needs a doubling in 16 days — https://www.businessinfo.cz/clanky/eet-2-0-startuje-1-ledna-2027-registraci-je-pres-111-tisic-a-podnikatelum-radi-web-i-infolinka/",
+     "no sanctions in January and an opt-out open to 11 Jan weaken the deadline — https://www.ceskenoviny.cz/zpravy/nova-eet-zacne-platit-v-patek-od-predchozi-verze-se-bude-lisit/2920135",
+     "login to the registration portal was down about an hour on 30 Dec — https://www.ceskenoviny.cz/zpravy/prihlasovani-do-danove-schranky-ktera-slouzi-i-pro-eet-dnes-kratce-nefungovalo/2920973",
+     "no title with a count of 200,000 found by 30 Dec"
+    ],
+    "open": [
+     "the count of 30 December, probably in a part of the ministry release the reader dropped"
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "action": "read",
+   "target": "https://www.ceskenoviny.cz/zpravy/novy-rok-prinese-obnoveni-eet-vrati-se-skolkovne-nebo-sleva-na-studenta/2919938",
+   "found": "27 December: advisers warn against leaving certificates to the end of December; no registration count. Figure raised on re-weighing a last-minute rush, not on new data.",
+   "at": "2026-12-30T19:17:50+01:00",
+   "belief": {
+    "p": 0.4,
+    "confidence": "low",
+    "for": [
+     "registrations usually rise fastest just before a deadline: at 7,500 a day from 111,000 on 16 Dec the count would reach 230,000 on 1 Jan — own arithmetic, pace not observed",
+     "a claim threshold is normally set within reach of the latest known count — judgement",
+     "the ministry updates the count every 2-5 days, so a figure near 1 January is likely — https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-startuje-1-1-2027-podnikatele-necekejte-a-66243"
+    ],
+    "against": [
+     "over 111,000 registrations about 16 Dec (title); 230,000 needs a doubling in 16 days that include Christmas — https://www.businessinfo.cz/clanky/eet-2-0-startuje-1-ledna-2027-registraci-je-pres-111-tisic-a-podnikatelum-radi-web-i-infolinka/",
+     "no sanctions in January and an opt-out open to 11 Jan weaken the deadline — https://www.ceskenoviny.cz/zpravy/nova-eet-zacne-platit-v-patek-od-predchozi-verze-se-bude-lisit/2920135",
+     "login to the registration portal was down about an hour on 30 Dec — https://www.ceskenoviny.cz/zpravy/prihlasovani-do-danove-schranky-ktera-slouzi-i-pro-eet-dnes-kratce-nefungovalo/2920973"
+    ],
+    "open": [
+     "the counts of 21-30 December were never seen; they would move the figure most"
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "action": "submit",
+   "target": "",
+   "found": "Blind figure fixed (step limit).",
+   "at": "2026-12-30T19:17:50+01:00",
+   "belief": {
+    "p": 0.4,
+    "confidence": "low",
+    "for": [
+     "registrations usually rise fastest just before a deadline: at 7,500 a day from 111,000 on 16 Dec the count would reach 230,000 on 1 Jan — own arithmetic, pace not observed",
+     "a claim threshold is normally set within reach of the latest known count — judgement",
+     "the ministry updates the count every 2-5 days, so a figure near 1 January is likely — https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-startuje-1-1-2027-podnikatele-necekejte-a-66243"
+    ],
+    "against": [
+     "over 111,000 registrations about 16 Dec (title); 230,000 needs a doubling in 16 days that include Christmas — https://www.businessinfo.cz/clanky/eet-2-0-startuje-1-ledna-2027-registraci-je-pres-111-tisic-a-podnikatelum-radi-web-i-infolinka/",
+     "no sanctions in January and an opt-out open to 11 Jan weaken the deadline — https://www.ceskenoviny.cz/zpravy/nova-eet-zacne-platit-v-patek-od-predchozi-verze-se-bude-lisit/2920135",
+     "login to the registration portal was down about an hour on 30 Dec — https://www.ceskenoviny.cz/zpravy/prihlasovani-do-danove-schranky-ktera-slouzi-i-pro-eet-dnes-kratce-nefungovalo/2920973"
+    ],
+    "open": [
+     "the counts of 21-30 December were never seen; they would move the figure most"
+    ]
+   }
+  }
+ ],
+ "p_blind": 0.4,
+ "p": 0.4
+}

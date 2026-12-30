@@ -1,0 +1,213 @@
+{
+ "claim": "cz-pavel-charter77-01",
+ "model": "claude-opus-5-6",
+ "started_at": "2026-12-30T19:15:06+01:00",
+ "finished_at": "2026-12-30T19:17:57+01:00",
+ "steps": [
+  {
+   "n": 1,
+   "action": "prior",
+   "target": "pipeline/reference-classes.json (no class for a named mention in a presidential address); slip.mjs other-scheduled",
+   "found": "Address delivery is near certain (other-scheduled slips 0.057; the address is a fixed annual tradition); no recorded class for a named mention. Judgement: the 50th anniversary falls on the very day, but a named mention in a short address is optional.",
+   "at": "2026-12-30T19:15:06+01:00",
+   "belief": {
+    "p": 0.55,
+    "confidence": "low",
+    "for": [
+     "1 January 2027 is the 50th anniversary of Charter 77 (dated 1 January 1977) — general knowledge",
+     "other-scheduled slip rate 0.057, a fixed annual address slips less — scripts/refdata/slip.mjs"
+    ],
+    "against": [
+     "short address, usually about current themes; a named mention is optional — judgement"
+    ],
+    "open": [
+     "did Pavel announce themes or link the address to the anniversary?",
+     "did his past New Year addresses name anniversaries?",
+     "is he attending or hosting Charter 77 anniversary events?"
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "action": "search",
+   "target": "prezident Pavel novoroční projev 1. ledna 2027 Charta 77 výročí 50 let",
+   "found": "Only links to the texts of earlier New Year addresses (2026 and before); nothing on the 2027 one.",
+   "at": "2026-12-30T19:15:11+01:00",
+   "belief": {
+    "p": 0.55,
+    "confidence": "low",
+    "for": [
+     "1 January 2027 is the 50th anniversary of Charter 77 (dated 1 January 1977) — general knowledge",
+     "other-scheduled slip rate 0.057, a fixed annual address slips less — scripts/refdata/slip.mjs"
+    ],
+    "against": [
+     "short address, usually about current themes; a named mention is optional — judgement"
+    ],
+    "open": [
+     "did his past New Year addresses name anniversaries? (full text of 1 Jan 2026 at novinky.cz)",
+     "is he attending or hosting Charter 77 anniversary events?",
+     "did the Castle announce themes?"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "action": "read",
+   "target": "https://www.novinky.cz/clanek/domaci-novorocni-projev-prezidenta-petra-pavla-40555566",
+   "found": "The 1 January 2026 address, as summarised by Novinky, looked back at 2025 and praised civil society; the summary shows no historical anniversary.",
+   "at": "2026-12-30T19:15:20+01:00",
+   "belief": {
+    "p": 0.52,
+    "confidence": "low",
+    "for": [
+     "1 January 2027 is the 50th anniversary of Charter 77 (dated 1 January 1977) — general knowledge",
+     "1 Jan 2026 address centred on civil society and democracy, a natural frame for the Charter — https://www.novinky.cz/clanek/domaci-novorocni-projev-prezidenta-petra-pavla-40555566",
+     "other-scheduled slip rate 0.057, a fixed annual address slips less — scripts/refdata/slip.mjs"
+    ],
+    "against": [
+     "1 Jan 2026 address, as summarised, looked at the past year and the present, with no historical anniversary shown — https://www.novinky.cz/clanek/domaci-novorocni-projev-prezidenta-petra-pavla-40555566"
+    ],
+    "open": [
+     "is Pavel attending, hosting or sponsoring Charter 77 anniversary events, or has he spoken about it lately?",
+     "did the Castle announce themes of the address?",
+     "did the 2024 and 2025 addresses name anniversaries?"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "action": "search",
+   "target": "50. výročí Charty 77 prezident Petr Pavel Hrad signatáři prosinec 2026 leden 2027 oslavy záštita",
+   "found": "Titles show heavy anniversary coverage (ČTK on Czech Television and Czech Radio programmes) but nothing tying Pavel to it.",
+   "at": "2026-12-30T19:15:27+01:00",
+   "belief": {
+    "p": 0.54,
+    "confidence": "low",
+    "for": [
+     "1 January 2027 is the 50th anniversary of Charter 77 (dated 1 January 1977) — general knowledge",
+     "the anniversary is prominent in public media: many programmes on ČT and ČRo (title) — https://www.ceskenoviny.cz/zpravy/2914871",
+     "1 Jan 2026 address centred on civil society and democracy, a natural frame for the Charter — https://www.novinky.cz/clanek/domaci-novorocni-projev-prezidenta-petra-pavla-40555566",
+     "other-scheduled slip rate 0.057, a fixed annual address slips less — scripts/refdata/slip.mjs"
+    ],
+    "against": [
+     "1 Jan 2026 address, as summarised, looked at the past year and the present, with no historical anniversary shown — https://www.novinky.cz/clanek/domaci-novorocni-projev-prezidenta-petra-pavla-40555566"
+    ],
+    "open": [
+     "does the ČTK programme piece mention the president's part?",
+     "did the 2024 and 2025 addresses name anniversaries?",
+     "did the Castle announce themes?"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "action": "read",
+   "target": "https://www.ceskenoviny.cz/zpravy/2914871",
+   "found": "13 December: a Concert for Charter 77 is to be held on 7 January in the Riding Hall of Prague Castle and broadcast live; the president's role is not mentioned. The same page's headlines include a Constitutional Court ruling on Pavel's competence suit due 6 January.",
+   "at": "2026-12-30T19:15:36+01:00",
+   "belief": {
+    "p": 0.62,
+    "confidence": "medium",
+    "for": [
+     "Charter 77's founding declaration was officially issued on 1 January 1977, so the address falls on its 50th anniversary — https://www.ceskenoviny.cz/zpravy/2914871",
+     "13 Dec 2026: Concert for Charter 77 set for 7 Jan at Prague Castle's Riding Hall, i.e. on the president's premises — https://www.ceskenoviny.cz/zpravy/2914871",
+     "13 Dec 2026: ČT and ČRo run many anniversary programmes — https://www.ceskenoviny.cz/zpravy/2914871",
+     "1 Jan 2026 address centred on civil society and democracy, a natural frame for the Charter — https://www.novinky.cz/clanek/domaci-novorocni-projev-prezidenta-petra-pavla-40555566",
+     "other-scheduled slip rate 0.057, a fixed annual address slips less — scripts/refdata/slip.mjs"
+    ],
+    "against": [
+     "1 Jan 2026 address, as summarised, looked at the past year and the present, with no historical anniversary shown — https://www.novinky.cz/clanek/domaci-novorocni-projev-prezidenta-petra-pavla-40555566",
+     "dispute with the government and the court ruling due 6 Jan compete for space (headline) — https://www.ceskenoviny.cz/zpravy/2914871"
+    ],
+    "open": [
+     "is Pavel patron of the 7 January concert or has he spoken about the Charter lately?",
+     "did the 2024 and 2025 addresses name anniversaries?",
+     "did the Castle announce themes?"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "action": "search",
+   "target": "Pavel novoroční projev 2027 téma prezident promluví Hrad natáčení projevu Koncert pro Chartu 77 Jízdárna Pražského hradu",
+   "found": "No preview of the 2027 address and no patronage found; only pieces on the earlier addresses.",
+   "at": "2026-12-30T19:15:45+01:00",
+   "belief": {
+    "p": 0.61,
+    "confidence": "medium",
+    "for": [
+     "Charter 77's founding declaration was officially issued on 1 January 1977, so the address falls on its 50th anniversary — https://www.ceskenoviny.cz/zpravy/2914871",
+     "13 Dec 2026: Concert for Charter 77 set for 7 Jan at Prague Castle's Riding Hall, i.e. on the president's premises — https://www.ceskenoviny.cz/zpravy/2914871",
+     "13 Dec 2026: ČT and ČRo run many anniversary programmes — https://www.ceskenoviny.cz/zpravy/2914871",
+     "1 Jan 2026 address centred on civil society and democracy, a natural frame for the Charter — https://www.novinky.cz/clanek/domaci-novorocni-projev-prezidenta-petra-pavla-40555566",
+     "other-scheduled slip rate 0.057, a fixed annual address slips less — scripts/refdata/slip.mjs"
+    ],
+    "against": [
+     "1 Jan 2026 address, as summarised, looked at the past year and the present, with no historical anniversary shown — https://www.novinky.cz/clanek/domaci-novorocni-projev-prezidenta-petra-pavla-40555566",
+     "dispute with the government and the court ruling due 6 Jan compete for space (headline) — https://www.ceskenoviny.cz/zpravy/2914871",
+     "no preview linking the address to the Charter found in 3 searches by 30 Dec"
+    ],
+    "open": [
+     "did the 2024 address (round anniversaries of NATO and EU entry) name anniversaries?",
+     "is Pavel patron of the concert?"
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "action": "read",
+   "target": "https://www.seznamzpravy.cz/clanek/domaci-dokument-novorocni-projev-prezidenta-petra-pavla-242789",
+   "found": "Full text of the 1 January 2024 address: about 1,300 words, broad, and it named the year's round anniversaries of EU and NATO entry.",
+   "at": "2026-12-30T19:15:59+01:00",
+   "belief": {
+    "p": 0.66,
+    "confidence": "medium",
+    "for": [
+     "Charter 77's founding declaration was officially issued on 1 January 1977, so the address falls on its 50th anniversary — https://www.ceskenoviny.cz/zpravy/2914871",
+     "13 Dec 2026: Concert for Charter 77 set for 7 Jan at Prague Castle's Riding Hall, i.e. on the president's premises — https://www.ceskenoviny.cz/zpravy/2914871",
+     "1 Jan 2024 address named that year's round anniversaries (20 years in the EU, 25 in NATO) — https://www.seznamzpravy.cz/clanek/domaci-dokument-novorocni-projev-prezidenta-petra-pavla-242789",
+     "1 Jan 2026 address centred on civil society and democracy, a natural frame for the Charter — https://www.novinky.cz/clanek/domaci-novorocni-projev-prezidenta-petra-pavla-40555566",
+     "other-scheduled slip rate 0.057, a fixed annual address slips less — scripts/refdata/slip.mjs"
+    ],
+    "against": [
+     "1 Jan 2026 address, as summarised, showed no historical anniversary — https://www.novinky.cz/clanek/domaci-novorocni-projev-prezidenta-petra-pavla-40555566",
+     "2024 anniversaries were tied to current policy (defence spending, euro), not to dissent history — https://www.seznamzpravy.cz/clanek/domaci-dokument-novorocni-projev-prezidenta-petra-pavla-242789",
+     "dispute with the government and the court ruling due 6 Jan compete for space (headline) — https://www.ceskenoviny.cz/zpravy/2914871",
+     "no preview linking the address to the Charter found in 3 searches by 30 Dec"
+    ],
+    "open": [
+     "whether the address names the Charter or only alludes to dissidents"
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "action": "submit",
+   "target": "",
+   "found": "Blind figure fixed.",
+   "at": "2026-12-30T19:15:59+01:00",
+   "belief": {
+    "p": 0.66,
+    "confidence": "medium",
+    "for": [
+     "Charter 77's founding declaration was officially issued on 1 January 1977, so the address falls on its 50th anniversary — https://www.ceskenoviny.cz/zpravy/2914871",
+     "13 Dec 2026: Concert for Charter 77 set for 7 Jan at Prague Castle's Riding Hall, i.e. on the president's premises — https://www.ceskenoviny.cz/zpravy/2914871",
+     "1 Jan 2024 address named that year's round anniversaries (20 years in the EU, 25 in NATO) — https://www.seznamzpravy.cz/clanek/domaci-dokument-novorocni-projev-prezidenta-petra-pavla-242789",
+     "1 Jan 2026 address centred on civil society and democracy, a natural frame for the Charter — https://www.novinky.cz/clanek/domaci-novorocni-projev-prezidenta-petra-pavla-40555566",
+     "other-scheduled slip rate 0.057, a fixed annual address slips less — scripts/refdata/slip.mjs"
+    ],
+    "against": [
+     "1 Jan 2026 address, as summarised, showed no historical anniversary — https://www.novinky.cz/clanek/domaci-novorocni-projev-prezidenta-petra-pavla-40555566",
+     "2024 anniversaries were tied to current policy (defence spending, euro), not to dissent history — https://www.seznamzpravy.cz/clanek/domaci-dokument-novorocni-projev-prezidenta-petra-pavla-242789",
+     "dispute with the government and the court ruling due 6 Jan compete for space (headline) — https://www.ceskenoviny.cz/zpravy/2914871",
+     "no preview linking the address to the Charter found in 3 searches by 30 Dec"
+    ],
+    "open": [
+     "whether the address names the Charter or only alludes to dissidents"
+    ]
+   }
+  }
+ ],
+ "p_blind": 0.66,
+ "p": 0.66
+}

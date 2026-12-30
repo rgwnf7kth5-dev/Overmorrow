@@ -1,0 +1,205 @@
+{
+ "claim": "cz-eet-first-count-02",
+ "model": "claude-opus-5-6",
+ "started_at": "2026-12-30T19:15:59+01:00",
+ "finished_at": "2026-12-30T19:17:57+01:00",
+ "steps": [
+  {
+   "n": 1,
+   "action": "prior",
+   "target": "slip.mjs launch (0.411); no reference class for a first-day usage count",
+   "found": "Launch slip class 0.411, but this launch is fixed by law. Judgement: ministries like to publish first-day counts, but the day is a public holiday with most shops shut, so the first figure could come on 2 January or later.",
+   "at": "2026-12-30T19:15:59+01:00",
+   "belief": {
+    "p": 0.5,
+    "confidence": "low",
+    "for": [
+     "a launch fixed by law gives ministers a reason to report the first numbers — judgement"
+    ],
+    "against": [
+     "launch slip rate 0.411 — scripts/refdata/slip.mjs",
+     "1 January is a public holiday; low sales and few officials at work — judgement"
+    ],
+    "open": [
+     "what did the ministry do on 1 December 2016, the first EET launch day?",
+     "is a press briefing or a running counter announced for 1 January 2027?",
+     "how is the pilot's data being reported?"
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "action": "search",
+   "target": "EET 2.0 spuštění 1. ledna 2027 ministerstvo financí Schillerová první den počet evidovaných tržeb tisková konference",
+   "found": "The ministry has a recent press release on the 1 January start (with a registration count in its address); no first-day briefing visible in titles.",
+   "at": "2026-12-30T19:16:06+01:00",
+   "belief": {
+    "p": 0.5,
+    "confidence": "low",
+    "for": [
+     "the ministry reports counts in releases before the start (title/URL) — https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-startuje-1-ledna-2027-registraci-je-pres-1-66243"
+    ],
+    "against": [
+     "launch slip rate 0.411 — scripts/refdata/slip.mjs",
+     "1 January is a public holiday; low sales and few officials at work — judgement"
+    ],
+    "open": [
+     "what does the ministry's start release promise for 1 January?",
+     "what did the ministry do on 1 December 2016, the first EET launch day?"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "action": "read",
+   "target": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-startuje-1-1-2027-podnikatele-necekejte-a-66243",
+   "found": "Release of 16 December, updated with registration counts on 21, 23, 28 and 30 December; January is a pilot month without fines; no promise of first-day sales figures.",
+   "at": "2026-12-30T19:16:15+01:00",
+   "belief": {
+    "p": 0.52,
+    "confidence": "low",
+    "for": [
+     "the ministry's press team updated the registration count on 21, 23, 28 and 30 Dec 2026, so it likes counts — https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-startuje-1-1-2027-podnikatele-necekejte-a-66243",
+     "the duty to record applies from 1 January 2027 itself — same page"
+    ],
+    "against": [
+     "counts were updated on working days only — https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-startuje-1-1-2027-podnikatele-necekejte-a-66243",
+     "launch slip rate 0.411 — scripts/refdata/slip.mjs",
+     "1 January is a public holiday; low sales and few officials at work — judgement"
+    ],
+    "open": [
+     "what did the ministry do on 1 December 2016, the first EET launch day?",
+     "is a briefing announced for 1 January?"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "action": "search",
+   "target": "EET první den 1. prosince 2016 počet účtenek evidováno milion tržeb Babiš finanční správa odpoledne",
+   "found": "Titles: an early e15 item says businesses had already sent 138,000 receipts to EET (date not seen); Podnikatel.cz has a report on the first day in 2016.",
+   "at": "2026-12-30T19:16:22+01:00",
+   "belief": {
+    "p": 0.55,
+    "confidence": "low",
+    "for": [
+     "an early count of 138,000 receipts was published in the 2016 system (title, date unchecked) — https://www.e15.cz/domaci/podnikatele-uz-babisovi-do-eet-poslali-138-tisic-uctenek-1324949",
+     "the ministry's press team updated the registration count on 21, 23, 28 and 30 Dec 2026 — https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-startuje-1-1-2027-podnikatele-necekejte-a-66243",
+     "the duty to record applies from 1 January 2027 itself — same page"
+    ],
+    "against": [
+     "counts were updated on working days only — https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-startuje-1-1-2027-podnikatele-necekejte-a-66243",
+     "launch slip rate 0.411 — scripts/refdata/slip.mjs",
+     "1 January is a public holiday; low sales and few officials at work — judgement"
+    ],
+    "open": [
+     "was a same-day count given on 1 December 2016?",
+     "is a briefing announced for 1 January 2027?"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "action": "read",
+   "target": "https://www.podnikatel.cz/clanky/1-den-eet-system-bez-potizi-ale-i-nefunkcni-pokladny-a-chybujici-podnikatele/",
+   "found": "On 1 December 2016, a working Thursday, the receipts count passed one million by early afternoon and was reported the same day, with the tax directorate's spokeswoman briefing on the system.",
+   "at": "2026-12-30T19:16:31+01:00",
+   "belief": {
+    "p": 0.67,
+    "confidence": "medium",
+    "for": [
+     "1 Dec 2016 launch: over 1 million receipts by just after noon, reported the same day — https://www.podnikatel.cz/clanky/1-den-eet-system-bez-potizi-ale-i-nefunkcni-pokladny-a-chybujici-podnikatele/",
+     "the ministry's press team updated the registration count on 21, 23, 28 and 30 Dec 2026 — https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-startuje-1-1-2027-podnikatele-necekejte-a-66243",
+     "the duty to record applies from 1 January 2027 itself — same page"
+    ],
+    "against": [
+     "1 Dec 2016 was a working Thursday, 1 Jan 2027 is a holiday — calendar",
+     "counts were updated on working days only — https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-startuje-1-1-2027-podnikatele-necekejte-a-66243",
+     "launch slip rate 0.411 — scripts/refdata/slip.mjs"
+    ],
+    "open": [
+     "is a briefing or first-day figure announced for 1 January 2027?"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "action": "search",
+   "target": "EET 2.0 Schillerová 30. prosince 2026 registrací start systému první údaje o tržbách zveřejní Finanční správa Nový rok",
+   "found": "No announcement of a first-day figure or briefing; a public test operation has been open since 18 December.",
+   "at": "2026-12-30T19:16:39+01:00",
+   "belief": {
+    "p": 0.64,
+    "confidence": "medium",
+    "for": [
+     "1 Dec 2016 launch: over 1 million receipts by just after noon, reported the same day — https://www.podnikatel.cz/clanky/1-den-eet-system-bez-potizi-ale-i-nefunkcni-pokladny-a-chybujici-podnikatele/",
+     "the ministry's press team updated the registration count on 21, 23, 28 and 30 Dec 2026 — https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-startuje-1-1-2027-podnikatele-necekejte-a-66243",
+     "the duty to record applies from 1 January 2027 itself — same page"
+    ],
+    "against": [
+     "1 Dec 2016 was a working Thursday, 1 Jan 2027 is a holiday — calendar",
+     "counts were updated on working days only — https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-startuje-1-1-2027-podnikatele-necekejte-a-66243",
+     "launch slip rate 0.411 — scripts/refdata/slip.mjs",
+     "no announced first-day briefing found in 3 searches by 30 Dec"
+    ],
+    "open": [
+     "do today's Czech agency reports say when the first figures will come?"
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "action": "read",
+   "target": "https://www.ceskenoviny.cz/ekonomika/ (--links)",
+   "found": "ČTK front page lists three EET items since 27 December, including a short login outage on 30 December; none is headlined with a planned first-day figure.",
+   "at": "2026-12-30T19:16:53+01:00",
+   "belief": {
+    "p": 0.65,
+    "confidence": "medium",
+    "for": [
+     "1 Dec 2016 launch: over 1 million receipts by just after noon, reported the same day — https://www.podnikatel.cz/clanky/1-den-eet-system-bez-potizi-ale-i-nefunkcni-pokladny-a-chybujici-podnikatele/",
+     "the ministry's press team updated the registration count on 21, 23, 28 and 30 Dec 2026 — https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-startuje-1-1-2027-podnikatele-necekejte-a-66243",
+     "ČTK follows the launch closely, with items on 27, 28 and 30 Dec (headlines), so it is likely to ask for a figure — https://www.ceskenoviny.cz/ekonomika/",
+     "the duty to record applies from 1 January 2027 itself — ministry release above"
+    ],
+    "against": [
+     "1 Dec 2016 was a working Thursday, 1 Jan 2027 is a holiday — calendar",
+     "counts were updated on working days only — ministry release above",
+     "launch slip rate 0.411 — scripts/refdata/slip.mjs",
+     "no announced first-day briefing found in 3 searches by 30 Dec"
+    ],
+    "open": [
+     "whether officials choose same-day or weekend/Monday for the first sales count"
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "action": "submit",
+   "target": "",
+   "found": "Blind figure fixed (step limit).",
+   "at": "2026-12-30T19:16:53+01:00",
+   "belief": {
+    "p": 0.65,
+    "confidence": "medium",
+    "for": [
+     "1 Dec 2016 launch: over 1 million receipts by just after noon, reported the same day — https://www.podnikatel.cz/clanky/1-den-eet-system-bez-potizi-ale-i-nefunkcni-pokladny-a-chybujici-podnikatele/",
+     "the ministry's press team updated the registration count on 21, 23, 28 and 30 Dec 2026 — https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-startuje-1-1-2027-podnikatele-necekejte-a-66243",
+     "ČTK follows the launch closely, with items on 27, 28 and 30 Dec (headlines), so it is likely to ask for a figure — https://www.ceskenoviny.cz/ekonomika/",
+     "the duty to record applies from 1 January 2027 itself — ministry release above"
+    ],
+    "against": [
+     "1 Dec 2016 was a working Thursday, 1 Jan 2027 is a holiday — calendar",
+     "counts were updated on working days only — ministry release above",
+     "launch slip rate 0.411 — scripts/refdata/slip.mjs",
+     "no announced first-day briefing found in 3 searches by 30 Dec"
+    ],
+    "open": [
+     "whether officials choose same-day or weekend/Monday for the first sales count"
+    ]
+   }
+  }
+ ],
+ "p_blind": 0.65,
+ "p": 0.65
+}
