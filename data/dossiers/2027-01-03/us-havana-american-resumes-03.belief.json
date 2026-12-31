@@ -1,0 +1,192 @@
+{
+  "claim": "us-havana-american-resumes-03",
+  "model": "claude-opus-5-6",
+  "started_at": "2026-12-31T18:23:19Z",
+  "finished_at": "2026-12-31T18:24:14.480Z",
+  "steps": [
+    {
+      "n": 1,
+      "action": "prior",
+      "target": "slip class other-scheduled",
+      "found": "The class slips rarely, but a restart after a suspension is less certain than an ordinary scheduled event.",
+      "belief": {
+        "p": 0.6,
+        "confidence": "low",
+        "for": [
+          "Slip class other-scheduled: 15/270 slipped, smoothed rate 0.056 (read 31 Dec 2026) — scripts/refdata/slip.mjs"
+        ],
+        "against": [
+          "A suspended service often has its restart date extended (judgement, no source)"
+        ],
+        "open": [
+          "Why the flights were suspended and whether 2 January is a firm restart date"
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "action": "search",
+      "target": "American Airlines Havana flights suspension January 2027 resume",
+      "found": "Headlines tie the suspension to US strikes on Havana and an FAA airspace ban, with a pause through New Year's Day.",
+      "belief": {
+        "p": 0.6,
+        "confidence": "low",
+        "for": [
+          "Slip class other-scheduled: 15/270 slipped, smoothed rate 0.056 (read 31 Dec 2026) — scripts/refdata/slip.mjs",
+          "Rustourismnews headline 29 Dec: suspension until 2 January — https://www.rustourismnews.com/2026/12/29/american-airlines-suspends-cuba-flights-until-january-2/"
+        ],
+        "against": [
+          "28 Dec headline: flights suspended through 1 Jan after US strikes on Havana — https://political.org/2026/12/28/american-airlines-suspends-cuba-flights-through-jan-1-after-us-strikes-on-havana/"
+        ],
+        "open": [
+          "Status of the FAA ban and American's stated conditions"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "action": "read",
+      "target": "https://aerocorner.com/news/cuba-flights-canceled-airline-status/",
+      "found": "American expects full operations on 2 January subject to the FAA reopening the airspace.",
+      "belief": {
+        "p": 0.65,
+        "confidence": "low",
+        "for": [
+          "Slip class other-scheduled: 15/270 slipped, smoothed rate 0.056 (read 31 Dec 2026) — scripts/refdata/slip.mjs",
+          "29 Dec: American cancelled Cuba flights through 1 Jan, expects full operations on 2 Jan if the FAA reopens the airspace — https://aerocorner.com/news/cuba-flights-canceled-airline-status/"
+        ],
+        "against": [
+          "28 Dec: US strikes on Havana led to an FAA ban; EASA advises avoiding Cuban airspace until 4 Jan — https://aerocorner.com/news/cuba-flights-canceled-airline-status/"
+        ],
+        "open": [
+          "Whether the FAA ban was lifted after 29 December"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "action": "search",
+      "target": "FAA Cuba airspace NOTAM Havana December 31 2026 American Airlines January 2 flights extended lifted",
+      "found": "Headlines say the FAA reopened Cuban airspace to US airlines except in the east.",
+      "belief": {
+        "p": 0.82,
+        "confidence": "medium",
+        "for": [
+          "Slip class other-scheduled: 15/270 slipped, smoothed rate 0.056 (read 31 Dec 2026) — scripts/refdata/slip.mjs",
+          "29 Dec: American cancelled Cuba flights through 1 Jan, expects full operations on 2 Jan if the FAA reopens the airspace — https://aerocorner.com/news/cuba-flights-canceled-airline-status/",
+          "30 Dec headline: FAA reopened the airspace to US airlines except in the east — https://www.air-journal.fr/en/2026-12-30-cuba-the-faa-reopens-its-airspace-to-us-airlines-except-in-the-east-whilst-easa-maintains-its-alert-5286312.html"
+        ],
+        "against": [
+          "28 Dec: US strikes on Havana led to an FAA ban; EASA advises avoiding Cuban airspace until 4 Jan — https://aerocorner.com/news/cuba-flights-canceled-airline-status/"
+        ],
+        "open": [
+          "Whether American still keeps 2 January as of 31 December"
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "action": "read",
+      "target": "https://nonrevtravelnews.com/2026/12/31/hav-update-faa-extends-eastern-cuba-restriction-to-january-1-as-charters-return-to-havana/",
+      "found": "A 31 December update says American still plans to return on 2 January and Havana is outside the restricted zone.",
+      "belief": {
+        "p": 0.9,
+        "confidence": "medium",
+        "for": [
+          "Slip class other-scheduled: 15/270 slipped, smoothed rate 0.056 (read 31 Dec 2026) — scripts/refdata/slip.mjs",
+          "29 Dec: American cancelled Cuba flights through 1 Jan, expects full operations on 2 Jan if the FAA reopens the airspace — https://aerocorner.com/news/cuba-flights-canceled-airline-status/",
+          "30 Dec headline: FAA reopened the airspace to US airlines except in the east — https://www.air-journal.fr/en/2026-12-30-cuba-the-faa-reopens-its-airspace-to-us-airlines-except-in-the-east-whilst-easa-maintains-its-alert-5286312.html",
+          "31 Dec 09:22 CST: American still plans to return on Saturday 2 Jan; Havana is outside the restricted zone — https://nonrevtravelnews.com/2026/12/31/hav-update-faa-extends-eastern-cuba-restriction-to-january-1-as-charters-return-to-havana/",
+          "30 Dec: two American jets crossed central Cuba; two charter operators restarted flights — https://nonrevtravelnews.com/2026/12/31/hav-update-faa-extends-eastern-cuba-restriction-to-january-1-as-charters-return-to-havana/"
+        ],
+        "against": [
+          "28 Dec: US strikes on Havana led to an FAA ban; EASA advises avoiding Cuban airspace until 4 Jan — https://aerocorner.com/news/cuba-flights-canceled-airline-status/",
+          "Eastern Cuba closed until 1 Jan 19:00 UTC, can be extended; EASA advice to 4 Jan — https://nonrevtravelnews.com/2026/12/31/hav-update-faa-extends-eastern-cuba-restriction-to-january-1-as-charters-return-to-havana/"
+        ],
+        "open": [
+          "Any later extension by American or new strikes"
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "action": "search",
+      "target": "American Airlines vuelos La Habana 2 de enero reanuda cancelados aeropuerto Miami 31 diciembre",
+      "found": "Headlines show charters resuming and Air Europa extending cancellations; none says American moved its date.",
+      "belief": {
+        "p": 0.9,
+        "confidence": "medium",
+        "for": [
+          "Slip class other-scheduled: 15/270 slipped, smoothed rate 0.056 (read 31 Dec 2026) — scripts/refdata/slip.mjs",
+          "29 Dec: American cancelled Cuba flights through 1 Jan, expects full operations on 2 Jan if the FAA reopens the airspace — https://aerocorner.com/news/cuba-flights-canceled-airline-status/",
+          "30 Dec headline: FAA reopened the airspace to US airlines except in the east — https://www.air-journal.fr/en/2026-12-30-cuba-the-faa-reopens-its-airspace-to-us-airlines-except-in-the-east-whilst-easa-maintains-its-alert-5286312.html",
+          "31 Dec 09:22 CST: American still plans to return on Saturday 2 Jan; Havana is outside the restricted zone — https://nonrevtravelnews.com/2026/12/31/hav-update-faa-extends-eastern-cuba-restriction-to-january-1-as-charters-return-to-havana/",
+          "30 Dec: two American jets crossed central Cuba; two charter operators restarted flights — https://nonrevtravelnews.com/2026/12/31/hav-update-faa-extends-eastern-cuba-restriction-to-january-1-as-charters-return-to-havana/"
+        ],
+        "against": [
+          "28 Dec: US strikes on Havana led to an FAA ban; EASA advises avoiding Cuban airspace until 4 Jan — https://aerocorner.com/news/cuba-flights-canceled-airline-status/",
+          "Eastern Cuba closed until 1 Jan 19:00 UTC, can be extended; EASA advice to 4 Jan — https://nonrevtravelnews.com/2026/12/31/hav-update-faa-extends-eastern-cuba-restriction-to-january-1-as-charters-return-to-havana/",
+          "Air Europa extended its cancellations — https://www.cubanet.org/se-reanudan-algunos-vuelos-charter-de-miami-a-cuba-mientras-air-europa-amplia-cancelaciones/"
+        ],
+        "open": [
+          "Whether local Miami reporting confirms American's date"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "action": "read",
+      "target": "https://www.telemundo51.com/noticias/local/siguen-las-limitaciones-con-viajes-a-cuba-desde-miami-pese-a-reanudacion-de-algunos-vuelos/2865156/",
+      "found": "Telemundo 51 with EFE reports American plans to resume on 2 January if the authorities allow, while charters already fly.",
+      "belief": {
+        "p": 0.91,
+        "confidence": "medium",
+        "for": [
+          "Slip class other-scheduled: 15/270 slipped, smoothed rate 0.056 (read 31 Dec 2026) — scripts/refdata/slip.mjs",
+          "29 Dec: American cancelled Cuba flights through 1 Jan, expects full operations on 2 Jan if the FAA reopens the airspace — https://aerocorner.com/news/cuba-flights-canceled-airline-status/",
+          "30 Dec headline: FAA reopened the airspace to US airlines except in the east — https://www.air-journal.fr/en/2026-12-30-cuba-the-faa-reopens-its-airspace-to-us-airlines-except-in-the-east-whilst-easa-maintains-its-alert-5286312.html",
+          "31 Dec 09:22 CST: American still plans to return on Saturday 2 Jan; Havana is outside the restricted zone — https://nonrevtravelnews.com/2026/12/31/hav-update-faa-extends-eastern-cuba-restriction-to-january-1-as-charters-return-to-havana/",
+          "30 Dec: two American jets crossed central Cuba; two charter operators restarted flights — https://nonrevtravelnews.com/2026/12/31/hav-update-faa-extends-eastern-cuba-restriction-to-january-1-as-charters-return-to-havana/",
+          "30 Dec: Miami airport showed eight charter-operator flights to Havana still scheduled while six American ones were suspended — https://www.telemundo51.com/noticias/local/siguen-las-limitaciones-con-viajes-a-cuba-desde-miami-pese-a-reanudacion-de-algunos-vuelos/2865156/"
+        ],
+        "against": [
+          "28 Dec: US strikes on Havana led to an FAA ban; EASA advises avoiding Cuban airspace until 4 Jan — https://aerocorner.com/news/cuba-flights-canceled-airline-status/",
+          "Eastern Cuba closed until 1 Jan 19:00 UTC, can be extended; EASA advice to 4 Jan — https://nonrevtravelnews.com/2026/12/31/hav-update-faa-extends-eastern-cuba-restriction-to-january-1-as-charters-return-to-havana/",
+          "30 Dec: American's return is conditional on the aviation authorities — https://www.telemundo51.com/noticias/local/siguen-las-limitaciones-con-viajes-a-cuba-desde-miami-pese-a-reanudacion-de-algunos-vuelos/2865156/"
+        ],
+        "open": [
+          "New US military action or an FAA re-closure on 1-2 January; a late extension by American"
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "action": "submit",
+      "target": "p_blind",
+      "found": "Step limit reached; the airspace over Havana is open and the airline keeps its date.",
+      "belief": {
+        "p": 0.91,
+        "confidence": "medium",
+        "for": [
+          "Slip class other-scheduled: 15/270 slipped, smoothed rate 0.056 (read 31 Dec 2026) — scripts/refdata/slip.mjs",
+          "29 Dec: American cancelled Cuba flights through 1 Jan, expects full operations on 2 Jan if the FAA reopens the airspace — https://aerocorner.com/news/cuba-flights-canceled-airline-status/",
+          "30 Dec headline: FAA reopened the airspace to US airlines except in the east — https://www.air-journal.fr/en/2026-12-30-cuba-the-faa-reopens-its-airspace-to-us-airlines-except-in-the-east-whilst-easa-maintains-its-alert-5286312.html",
+          "31 Dec 09:22 CST: American still plans to return on Saturday 2 Jan; Havana is outside the restricted zone — https://nonrevtravelnews.com/2026/12/31/hav-update-faa-extends-eastern-cuba-restriction-to-january-1-as-charters-return-to-havana/",
+          "30 Dec: two American jets crossed central Cuba; two charter operators restarted flights — https://nonrevtravelnews.com/2026/12/31/hav-update-faa-extends-eastern-cuba-restriction-to-january-1-as-charters-return-to-havana/",
+          "30 Dec: Miami airport showed eight charter-operator flights to Havana still scheduled while six American ones were suspended — https://www.telemundo51.com/noticias/local/siguen-las-limitaciones-con-viajes-a-cuba-desde-miami-pese-a-reanudacion-de-algunos-vuelos/2865156/"
+        ],
+        "against": [
+          "28 Dec: US strikes on Havana led to an FAA ban; EASA advises avoiding Cuban airspace until 4 Jan — https://aerocorner.com/news/cuba-flights-canceled-airline-status/",
+          "Eastern Cuba closed until 1 Jan 19:00 UTC, can be extended; EASA advice to 4 Jan — https://nonrevtravelnews.com/2026/12/31/hav-update-faa-extends-eastern-cuba-restriction-to-january-1-as-charters-return-to-havana/",
+          "30 Dec: American's return is conditional on the aviation authorities — https://www.telemundo51.com/noticias/local/siguen-las-limitaciones-con-viajes-a-cuba-desde-miami-pese-a-reanudacion-de-algunos-vuelos/2865156/"
+        ],
+        "open": [
+          "New US military action or an FAA re-closure on 1-2 January; a late extension by American"
+        ]
+      }
+    }
+  ],
+  "p_blind": 0.91,
+  "p": 0.91,
+  "searches": 3
+}

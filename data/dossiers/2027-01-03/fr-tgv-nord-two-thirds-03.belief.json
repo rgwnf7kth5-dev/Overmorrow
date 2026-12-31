@@ -1,0 +1,197 @@
+{
+ "claim": "fr-tgv-nord-two-thirds-03",
+ "model": "claude-opus-5-6",
+ "started_at": "2026-12-31T19:23:19+01:00",
+ "finished_at": "2026-12-31T19:24:23+01:00",
+ "steps": [
+  {
+   "n": 1,
+   "action": "prior",
+   "target": "scripts/refdata/slip.mjs strike-or-protest",
+   "found": "The slip rate says the strike will almost certainly go ahead; the share of trains run in such strikes is left near even.",
+   "belief": {
+    "p": 0.5,
+    "confidence": "low",
+    "for": [],
+    "against": [
+     "Slip class strike-or-protest: called strikes rarely slip (rate 0.081) — scripts/refdata/slip.mjs"
+    ],
+    "open": [
+     "SNCF traffic plan for Saturday (due Friday 1 January 17:00)",
+     "Share of TGVs run in earlier train-manager strikes on the northern axis"
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "action": "read",
+   "target": "https://www.actu-alt-plus.com/idees-solutions/greve-tgv-nord-2-3-janvier-2027-controleurs-billet/51519/",
+   "found": "The call stands for all train managers of the axis, and no SNCF forecast existed on 30 December.",
+   "belief": {
+    "p": 0.5,
+    "confidence": "low",
+    "for": [
+     "30 Dec 2026: only two unions, local notice — https://www.actu-alt-plus.com/idees-solutions/greve-tgv-nord-2-3-janvier-2027-controleurs-billet/51519/"
+    ],
+    "against": [
+     "Slip class strike-or-protest: called strikes rarely slip (rate 0.081) — scripts/refdata/slip.mjs",
+     "30 Dec 2026: SUD-Rail and FO Lille maintain the call, addressed to all train managers of the axis — https://www.actu-alt-plus.com/idees-solutions/greve-tgv-nord-2-3-janvier-2027-controleurs-billet/51519/"
+    ],
+    "open": [
+     "SNCF traffic plan for Saturday (due Friday 1 January 17:00)",
+     "Share of TGVs run in earlier train-manager strikes on the northern axis",
+     "Whether management offers more posts and the notice is lifted"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "action": "search",
+   "target": "grève TGV axe Nord 2 janvier 2027 SNCF prévisions trafic Lille Paris contrôleurs trains sur",
+   "found": "Only strike announcements were found, no traffic plan and no sign of withdrawal.",
+   "belief": {
+    "p": 0.5,
+    "confidence": "low",
+    "for": [
+     "30 Dec 2026: only two unions, local notice — https://www.actu-alt-plus.com/idees-solutions/greve-tgv-nord-2-3-janvier-2027-controleurs-billet/51519/"
+    ],
+    "against": [
+     "Slip class strike-or-protest: called strikes rarely slip (rate 0.081) — scripts/refdata/slip.mjs",
+     "30 Dec 2026: SUD-Rail and FO Lille maintain the call, addressed to all train managers of the axis — https://www.actu-alt-plus.com/idees-solutions/greve-tgv-nord-2-3-janvier-2027-controleurs-billet/51519/"
+    ],
+    "open": [
+     "SNCF traffic plan for Saturday (due Friday 1 January 17:00)",
+     "Share of TGVs run in earlier train-manager strikes on the northern axis",
+     "Whether management offers more posts and the notice is lifted"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "action": "read",
+   "target": "https://www.cestlagreve.fr/greve/tgv-sncf-axe-nord-janvier-2027/",
+   "found": "The Saturday plan is due on 1 January at 17:00; the strike is still listed.",
+   "belief": {
+    "p": 0.5,
+    "confidence": "low",
+    "for": [
+     "30 Dec 2026: only two unions, local notice — https://www.actu-alt-plus.com/idees-solutions/greve-tgv-nord-2-3-janvier-2027-controleurs-billet/51519/"
+    ],
+    "against": [
+     "Slip class strike-or-protest: called strikes rarely slip (rate 0.081) — scripts/refdata/slip.mjs",
+     "30 Dec 2026: SUD-Rail and FO Lille maintain the call, addressed to all train managers of the axis — https://www.actu-alt-plus.com/idees-solutions/greve-tgv-nord-2-3-janvier-2027-controleurs-billet/51519/"
+    ],
+    "open": [
+     "Share of TGVs run in earlier train-manager strikes on the northern axis",
+     "Whether management offers more posts and the notice is lifted"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "action": "search",
+   "target": "grève chefs de bord contrôleurs TGV axe Nord Lille Paris \"TGV sur\" SNCF trains supprimés week-end Sud-Rail Lille précédente grève 2025 2026",
+   "found": "A headline says an earlier train-manager strike disturbed TGV traffic little; a France 3 page on this strike turned up.",
+   "belief": {
+    "p": 0.54,
+    "confidence": "low",
+    "for": [
+     "30 Dec 2026: only two unions, local notice — https://www.actu-alt-plus.com/idees-solutions/greve-tgv-nord-2-3-janvier-2027-controleurs-billet/51519/",
+     "Undated in the search result, headline only: a train-manager strike disturbed TGV traffic little — https://lecourrier.vn/sncf-la-greve-des-chefs-de-bord-perturbe-peu-le-trafic-tgv/1282741.html"
+    ],
+    "against": [
+     "Slip class strike-or-protest: called strikes rarely slip (rate 0.081) — scripts/refdata/slip.mjs",
+     "30 Dec 2026: SUD-Rail and FO Lille maintain the call, addressed to all train managers of the axis — https://www.actu-alt-plus.com/idees-solutions/greve-tgv-nord-2-3-janvier-2027-controleurs-billet/51519/"
+    ],
+    "open": [
+     "Share of TGVs run in earlier train-manager strikes on the northern axis",
+     "Whether management offers more posts and the notice is lifted"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "action": "read",
+   "target": "https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/greve-a-la-sncf-pourquoi-la-circulation-des-tgv-risque-d-etre-perturbee-pour-le-dernier-week-end-des-vacances-de-noel-3473360.html",
+   "found": "The union itself expects management to run trains with non-strikers and occasional train managers.",
+   "belief": {
+    "p": 0.58,
+    "confidence": "low",
+    "for": [
+     "30 Dec 2026: only two unions, local notice — https://www.actu-alt-plus.com/idees-solutions/greve-tgv-nord-2-3-janvier-2027-controleurs-billet/51519/",
+     "Undated in the search result, headline only: a train-manager strike disturbed TGV traffic little — https://lecourrier.vn/sncf-la-greve-des-chefs-de-bord-perturbe-peu-le-trafic-tgv/1282741.html",
+     "30 Dec 2026: the SUD-Rail representative expects management to use non-strikers and occasional managers acting as crew — https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/greve-a-la-sncf-pourquoi-la-circulation-des-tgv-risque-d-etre-perturbee-pour-le-dernier-week-end-des-vacances-de-noel-3473360.html",
+     "30 Dec 2026: about 85% of trains have two train managers, so there may be some slack in single crewing (inference) — https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/greve-a-la-sncf-pourquoi-la-circulation-des-tgv-risque-d-etre-perturbee-pour-le-dernier-week-end-des-vacances-de-noel-3473360.html"
+    ],
+    "against": [
+     "Slip class strike-or-protest: called strikes rarely slip (rate 0.081) — scripts/refdata/slip.mjs",
+     "30 Dec 2026: SUD-Rail and FO Lille maintain the call, addressed to all train managers of the axis — https://www.actu-alt-plus.com/idees-solutions/greve-tgv-nord-2-3-janvier-2027-controleurs-billet/51519/",
+     "30 Dec 2026: staffing already short; only four or five extra posts planned against 20 demanded — https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/greve-a-la-sncf-pourquoi-la-circulation-des-tgv-risque-d-etre-perturbee-pour-le-dernier-week-end-des-vacances-de-noel-3473360.html"
+    ],
+    "open": [
+     "Share of TGVs run in earlier train-manager strikes on the northern axis",
+     "Whether management offers more posts and the notice is lifted"
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "action": "search",
+   "target": "grève contrôleurs axe TGV Nord SNCF \"TGV Nord\" \"deux TGV sur trois\" OR \"un TGV sur deux\" OR \"trois TGV sur quatre\" OR \"un TGV sur trois\" chefs de bord Lille",
+   "found": "A headline says two in three TGVs ran on the northern axis in an earlier weekend strike.",
+   "belief": {
+    "p": 0.62,
+    "confidence": "medium",
+    "for": [
+     "30 Dec 2026: only two unions, local notice — https://www.actu-alt-plus.com/idees-solutions/greve-tgv-nord-2-3-janvier-2027-controleurs-billet/51519/",
+     "Undated in the search result, headline only: a train-manager strike disturbed TGV traffic little — https://lecourrier.vn/sncf-la-greve-des-chefs-de-bord-perturbe-peu-le-trafic-tgv/1282741.html",
+     "30 Dec 2026: the SUD-Rail representative expects management to use non-strikers and occasional managers acting as crew — https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/greve-a-la-sncf-pourquoi-la-circulation-des-tgv-risque-d-etre-perturbee-pour-le-dernier-week-end-des-vacances-de-noel-3473360.html",
+     "30 Dec 2026: about 85% of trains have two train managers, so there may be some slack in single crewing (inference) — https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/greve-a-la-sncf-pourquoi-la-circulation-des-tgv-risque-d-etre-perturbee-pour-le-dernier-week-end-des-vacances-de-noel-3473360.html",
+     "Undated in the search result, headline only: in an earlier northern-axis strike two in three TGVs ran at the weekend — https://www.msn.com/fr-fr/finance/economie/grève-à-la-sncf-sur-laxe-nord-deux-tgv-sur-trois-circuleront-ce-week-end/ar-AARVqua"
+    ],
+    "against": [
+     "Slip class strike-or-protest: called strikes rarely slip (rate 0.081) — scripts/refdata/slip.mjs",
+     "30 Dec 2026: SUD-Rail and FO Lille maintain the call, addressed to all train managers of the axis — https://www.actu-alt-plus.com/idees-solutions/greve-tgv-nord-2-3-janvier-2027-controleurs-billet/51519/",
+     "30 Dec 2026: staffing already short; only four or five extra posts planned against 20 demanded — https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/greve-a-la-sncf-pourquoi-la-circulation-des-tgv-risque-d-etre-perturbee-pour-le-dernier-week-end-des-vacances-de-noel-3473360.html",
+     "The same precedent sits exactly on the threshold, so slightly stronger turnout gives NO — https://www.msn.com/fr-fr/finance/economie/grève-à-la-sncf-sur-laxe-nord-deux-tgv-sur-trois-circuleront-ce-week-end/ar-AARVqua"
+    ],
+    "open": [
+     "SNCF traffic plan for Saturday (due Friday 1 January 17:00)",
+     "Whether management offers more posts and the notice is lifted"
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "action": "submit",
+   "target": "step limit",
+   "found": "Submitted without the traffic plan, which is not yet published.",
+   "belief": {
+    "p": 0.62,
+    "confidence": "medium",
+    "for": [
+     "30 Dec 2026: only two unions, local notice — https://www.actu-alt-plus.com/idees-solutions/greve-tgv-nord-2-3-janvier-2027-controleurs-billet/51519/",
+     "Undated in the search result, headline only: a train-manager strike disturbed TGV traffic little — https://lecourrier.vn/sncf-la-greve-des-chefs-de-bord-perturbe-peu-le-trafic-tgv/1282741.html",
+     "30 Dec 2026: the SUD-Rail representative expects management to use non-strikers and occasional managers acting as crew — https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/greve-a-la-sncf-pourquoi-la-circulation-des-tgv-risque-d-etre-perturbee-pour-le-dernier-week-end-des-vacances-de-noel-3473360.html",
+     "30 Dec 2026: about 85% of trains have two train managers, so there may be some slack in single crewing (inference) — https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/greve-a-la-sncf-pourquoi-la-circulation-des-tgv-risque-d-etre-perturbee-pour-le-dernier-week-end-des-vacances-de-noel-3473360.html",
+     "Undated in the search result, headline only: in an earlier northern-axis strike two in three TGVs ran at the weekend — https://www.msn.com/fr-fr/finance/economie/grève-à-la-sncf-sur-laxe-nord-deux-tgv-sur-trois-circuleront-ce-week-end/ar-AARVqua"
+    ],
+    "against": [
+     "Slip class strike-or-protest: called strikes rarely slip (rate 0.081) — scripts/refdata/slip.mjs",
+     "30 Dec 2026: SUD-Rail and FO Lille maintain the call, addressed to all train managers of the axis — https://www.actu-alt-plus.com/idees-solutions/greve-tgv-nord-2-3-janvier-2027-controleurs-billet/51519/",
+     "30 Dec 2026: staffing already short; only four or five extra posts planned against 20 demanded — https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/greve-a-la-sncf-pourquoi-la-circulation-des-tgv-risque-d-etre-perturbee-pour-le-dernier-week-end-des-vacances-de-noel-3473360.html",
+     "The same precedent sits exactly on the threshold, so slightly stronger turnout gives NO — https://www.msn.com/fr-fr/finance/economie/grève-à-la-sncf-sur-laxe-nord-deux-tgv-sur-trois-circuleront-ce-week-end/ar-AARVqua"
+    ],
+    "open": [
+     "SNCF traffic plan for Saturday (due Friday 1 January 17:00)",
+     "Whether management offers more posts and the notice is lifted"
+    ]
+   }
+  }
+ ],
+ "p_blind": 0.62,
+ "p": 0.6,
+ "searches": 3,
+ "signals_note": "No market. The record shows overconfidence on this kind of question, so the figure comes down slightly.",
+ "process_note": "The belief states of steps 2-7 were written down together at submit, not after each action. Step 6 needed two fetches of the same page, and the second was issued together with the step 7 search. The two precedent pages were seen only as search headlines, not read."
+}

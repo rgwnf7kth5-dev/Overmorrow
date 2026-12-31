@@ -1,0 +1,56 @@
+# us-santiago-american-resumes-03
+
+- **Claim (second, depends on us-havana-american-resumes-03, binary):** At least one scheduled American Airlines passenger flight from the United States lands in Santiago de Cuba on Saturday 2 January 2027.
+- **Criterion:** YES if at least one scheduled passenger flight operated by American Airlines or its regional carriers (American Eagle) from the United States lands at Santiago de Cuba's Antonio Maceo International Airport between 00:00 and 23:59 local time on Saturday 2 January 2027. Decided by the flight's entry for 2 January on its Flightradar24 history page (AA1519, or any other American flight to that airport): a flight counts as landed if the entry says "Landed", or if it shows an actual departure time and an estimated arrival with no cancellation, diversion or return. A report by a news agency, an airport or the airline that such a flight landed also suffices; where they conflict with the flight page, a report that explicitly says whether the flights landed decides. Charter flights, flights of other airlines and flights that only cross Cuban airspace do not count. NO if no such flight lands there on that day, for whatever reason. If no source shows what happened, the claim stays pending.
+- **Event window:** 2027-01-02T00:00:00-05:00 to 2027-01-02T23:59:00-05:00 (America/Havana, the same time as Miami; the end is 05:59 on 3 January in Prague and Paris). Resolves by 2027-01-04T05:00:00+01:00.
+- **Written:** 2026-12-31T19:03:01+01:00 (Europe/Paris). Case key: us-cuba-strike-2026. Slip class: other-scheduled.
+
+## Schedule
+- American said on 28–29 December that it expects to resume on 2 January — https://kutv.com/news/nation-world/american-airlines-extends-cuba-flight-pause-beyond-faa-federal-aviation-administration-airspace-ban-havan-naval-shipyard-strikes-us-military-president-trump-war-powers (published 2026-12-29T13:37Z, read 2026-12-31T18:00Z) "it expects to resume normal operations Jan. 2, depending on the FAA reopening Cuban airspace. The airline is conducting a safety and security review"
+- AP: American expects to resume on 2 January — https://abcnews.com/US/wireStory/us-eases-restrictions-flights-cuba-flight-disruptions-persist-139244452 (AP, published 2026-12-29T20:51Z, read 2026-12-31T17:57Z) "expects to resume flights on Jan. 2. American operates about two dozen daily flights between Cuba and its Miami hub."
+- AirlineGeeks words it as the earliest date — https://airlinegeeks.com/2026/12/29/american-pauses-cuba-flights-through-new-year/ (published 2026-12-29T14:48Z, read 2026-12-31T17:57Z) "it will restart flights to Cuba on Jan. 2, 2027, at the earliest"
+- American's travel alert still covers Cuban airports only for travel up to 1 January — https://www.aa.com/web/i18n/travel-info/travel-alerts.html (dated 29 December 2026, read 2026-12-31T17:58Z) "Are scheduled to travel December 28, 2026 - January 1, 2027"
+- FAA: only the eastern end remains closed, until 1 January 14:00 ET — https://edition.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout (published 2026-12-30T10:07Z, modified 2026-12-31T10:29Z, read 2026-12-31T17:57Z) "restrictions for US air carriers and commercial operators remain in place only on the eastern end of the island. That ban is scheduled to be lifted on January 1 at 2 p.m. ET." CNN adds: "It's unclear whether the FAA intends to further extend its ban."
+- The eastern ban was first set to end on 30 December at 14:00 ET and was then prolonged — https://abcnews.com/US/wireStory/us-eases-restrictions-flights-cuba-flight-disruptions-persist-139244452 (AP, published 2026-12-29T20:51Z, read 2026-12-31T17:57Z) "until 2 p.m. EST Wednesday"
+- The FAA page lists the notice in force as A0064/26 — https://www.faa.gov/air_traffic/publications/us_restrictions (read 2026-12-31T17:59Z) "Prohibition Against Certain Flights in Portions of the Territory and Airspace of Cuba"
+- American already flies through Cuban airspace — https://edition.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout (published 2026-12-30T10:07Z, modified 2026-12-31T10:29Z, read 2026-12-31T17:57Z) "American Airlines said it resumed flying over Cuban airspace today after the Federal Aviation Administration eased its flight restrictions."
+- American's flight AA1519 Miami–Santiago de Cuba is listed for 2 January, arrival 10:15 local time, aircraft N711UW — https://www.flightradar24.com/data/flights/aa1519 (read 2026-12-31T17:59Z) "Scheduled"; it is "Canceled" from 28 December to 1 January and "Landed 11:04 AM" on 27 December. No other American flight to Santiago was found.
+
+## Facts
+- Santiago lies in the area that stayed closed after 29 December — https://abcnews.com/US/wireStory/us-eases-restrictions-flights-cuba-flight-disruptions-persist-139244452 (AP, published 2026-12-29T20:51Z, read 2026-12-31T17:57Z) "covers an area including Santiago de Cuba and Guantanamo Bay"
+- The claim needs three things: American restarts at all (the main claim), the eastern ban ends on Friday and is not prolonged a second time, and the single daily flight operates.
+- American's other flight to the east, AA1491 to Holguín, is also "Scheduled" for 2 January — https://www.flightradar24.com/data/flights/aa1491 (read 2026-12-31T17:59Z)
+- Southwest named the same date — https://edition.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout (published 2026-12-30T10:07Z, modified 2026-12-31T10:29Z, read 2026-12-31T17:57Z) "Southwest said it expects to resume its sole roundtrip between Tampa and Havana on January 2. Delta didn't specify when it would restart"
+- But Southwest's Saturday flight is shown as cancelled — https://www.flightradar24.com/data/flights/wn3952 (read 2026-12-31T17:59Z) "02 Jan 2027 … Tampa … Havana … Canceled"; its flights from 3 January are "Scheduled". Southwest's own page (https://www.southwest.com/travel-advisory/, read 2026-12-31T17:59Z) lists cancellations "Monday, December 28, 2026 - Friday, January 1, 2027" and says "We will provide another update on December 31, 2026."
+- Havana airport works — https://abcnews.com/US/us-state-department-issues-rare-regional-warning-caribbean/story?id=139281803 (published 2026-12-31T16:37Z, read 2026-12-31T17:57Z) "José Martí International Airport (HAV/MUHA) remains operational and some flights have resumed (both inbound and outbound)."
+- Copa has flown again since 30 December, in daylight only — https://www.14ymedio.com/cuba/ee-uu-flexibiliza-restricciones-aereas_1_1135129.html (published 2026-12-30T04:14-05:00, read 2026-12-31T17:59Z) "para operar únicamente en horario diurno"; CM371 landed in Havana on 31 December — https://www.flightradar24.com/data/flights/cm371 (read 2026-12-31T18:01Z) "Landed 10:29 AM"
+- A Miami–Havana flight of a small operator landed on 31 December — https://www.flightradar24.com/data/flights/k53915 (read 2026-12-31T18:01Z) "Miami … Havana … B734 … N733CK … Landed 11:45 AM"
+- EASA advises European airlines to avoid Cuban airspace until 4 January — https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-10 (read 2026-12-31T18:00Z) "the risk of miscalculation and/or misidentification is assessed as high within FIR Habana (MUFH)". Air Europa has cancelled Madrid–Havana until 4 January (https://www.14ymedio.com/cuba/ee-uu-flexibiliza-restricciones-aereas_1_1135129.html) "Air Europa prolonga la cancelación de sus vuelos a la Isla hasta el 4 de enero"
+- Cuba severed diplomatic ties — AirlineGeeks (above) "It is not clear if that decision will delay or possibly block the resumption of U.S.-Cuba flights."
+
+## Base rate
+- No counted class was found for an airline restarting on its announced date after a military strike; no rate is given. Comparable single cases (hint, not a rate):
+- January 2026, US action in Venezuela: the FAA let its Caribbean closure expire on 4 January and Delta planned its normal schedule for that day — https://news.delta.com/delta-adds-flights-caribbean-operations-after-airspace-closure (published 2026-01-04, read 2026-12-31T18:01Z) "Delta expects to operate its normal Caribbean schedule on Jan. 4". There the destinations were not in the country that was struck.
+- American's own suspensions in the Middle East in 2026 lasted long: its waiver for Tel Aviv covers travel from 28 February 2026 to 26 March 2027, and for Doha from 28 February 2026 to 6 January 2027 — https://www.aa.com/web/i18n/travel-info/travel-alerts.html (dated 29 December 2026, read 2026-12-31T17:58Z) "Are scheduled to travel February 28, 2026 - March 26, 2027". The page does not give the reason; it shows only that its suspensions can be prolonged for months.
+
+## Our record for this kind of question
+### Our record for this kind of question (dossier)
+Class other-scheduled: 233 resolved claims in our editions before 2027-01-03; 63% came true.
+
+## Case record: us-cuba-strike-2026
+No earlier claim of this case in our editions.
+
+## Schedule slip
+- Class other-scheduled: 15 of 270 events of this kind slipped in our own record, current rate 0.056 (`node scripts/refdata/slip.mjs other-scheduled`). The class covers any scheduled event; this one depends on a security review and on a military situation, so it differs from most cases in it.
+- The edition is frozen on Friday morning, 1 January; this Saturday event is forecast more than a day ahead. After the freeze these can still change: the FAA's eastern ban ends or is extended on Friday at 14:00 Washington time (20:00 CET); American may cancel or extend its suspension on Friday; the military situation may change overnight.
+
+## Risks
+- American's security review may end with a further suspension; no confirmation of the 2 January date newer than 29 December was found.
+- The FAA may close the airspace again. A naval warning area north of Havana, active on the three nights before the strike, was reactivated on 30 December — https://www.cibercuba.com/noticias/2026-12-30-u1-e208933-s27061-nid349698-eeuu-vuelve-activar-esta-noche-zona-advertencia (published 2026-12-30T20:37+01:00, read 2026-12-31T17:59Z) "Su activación no supone el establecimiento de una zona de exclusión aérea ni el cierre automático del espacio aéreo" (it does not close the airspace).
+- Cuba broke off relations and could refuse US airlines permission to land; no report of such a refusal was found.
+- Southwest's Saturday flight is already shown as cancelled although the company had named the same date.
+- Status pages can err; a second source is named in the criterion.
+- Here a single flight decides: a technical fault or a second extension of the eastern ban is enough for NO.
+
+## Sources
+CNN live page; AP via ABC News; ABC News on the State Department warning; The National News Desk via KUTV; AirlineGeeks; AeroCorner; American Airlines travel alerts; Southwest travel advisory; Delta news page and advisories; FAA list of restrictions; EASA CZIB-2026-10; Flightradar24 (Havana arrivals and departures; AA2699, AA17, AA242, AA2705, AA837, AA252, AA2706, AA838, AA1519, AA1491, AA1755, AA1579, WN3952, WN3953, CM371, K53915, DL1789); Airportia (Havana arrivals); Miami airport newsroom; 14ymedio; CiberCuba; Guardian; Roll Call; NBC News. Refused or unreachable: FlightAware airport page, Flightera, CubaNet, Miami Herald, miami-airport.com, FourWeekMBA.
