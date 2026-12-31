@@ -1,0 +1,415 @@
+{
+ "edition": "2027-01-02",
+ "frozen_at": "2026-12-31T12:27:00+01:00",
+ "revisions": [
+  {
+   "claim": "de-diesel-average-jan01-02",
+   "quantiles": {
+    "q10": 2.1403,
+    "q50": 2.2347,
+    "q90": 2.3297
+   },
+   "kind": "forecast",
+   "reason": "Oil rebounded by about 5% on the morning of 31 December (Brent near 88.70 dollars) and pump prices were already a cent higher early that day, so the expected first-day average moves up by about a cent (forecasters: 2.229, 2.240, 2.235).",
+   "reason_cs": "Ropa ráno 31. prosince podražila asi o 5 % (Brent kolem 88,70 dolaru) a ceny u pump byly už brzy ráno o cent výš, očekávaný průměr prvního dne se proto zvyšuje zhruba o cent (prognostici: 2,229, 2,240, 2,235).",
+   "sources": [
+    {
+     "title": "ČTK, 31 December 2026: oil prices jump on talk of US strikes on Iran (in Czech)",
+     "url": "https://www.ceskenoviny.cz/zpravy/ropa-prudce-zdrazuje-trh-spekuluje-o-moznych-utocich-usa-na-iran/2921249"
+    },
+    {
+     "title": "Tankerkönig, daily market briefing, 31 December 2026 (in German)",
+     "url": "https://www.tankerkoenig.de/marktbriefing"
+    }
+   ]
+  },
+  {
+   "claim": "de-diesel-above-220-02",
+   "probability": 0.68,
+   "kind": "forecast",
+   "reason": "Derived from the revised range: oil rebounded by about 5% on 31 December and pump prices were a cent higher early that day (forecasters 65%, 70%, 68%).",
+   "reason_cs": "Odvozeno z upraveného rozpětí: ropa 31. prosince podražila asi o 5 % a ceny u pump byly brzy ráno o cent výš (prognostici 65 %, 70 %, 68 %).",
+   "sources": [
+    {
+     "title": "ČTK, 31 December 2026: oil prices jump on talk of US strikes on Iran (in Czech)",
+     "url": "https://www.ceskenoviny.cz/zpravy/ropa-prudce-zdrazuje-trh-spekuluje-o-moznych-utocich-usa-na-iran/2921249"
+    },
+    {
+     "title": "Tankerkönig, daily market briefing, 31 December 2026 (in German)",
+     "url": "https://www.tankerkoenig.de/marktbriefing"
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "claim": "de-diesel-average-jan01-02",
+   "at": "2026-12-31T12:27:00+01:00",
+   "agents": [
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-31T12:25:16+01:00",
+     "inputs_blind": [
+      "dossier",
+      "afternoon-facts",
+      "own-research"
+     ],
+     "q10_blind": 2.135,
+     "q50_blind": 2.229,
+     "q90_blind": 2.325,
+     "reason_blind": "Stand-in 2.224 (2.075 + 0.89 x 16.7 ct). The oil jump is mostly a rebound: ADAC put Brent at 'rund 88' on the morning of 30 Dec and it is 88.7 now, so the level pumps were pricing off has barely changed. Tankerkönig's +1.0 ct on 31 Dec fits an early pre-tax drift and a slightly firmer oil and product cost. I move the centre up by about 0.6 ct and keep a width of about 0.19 (above the 4.1-scale minimum of about 0.185).",
+     "sources_blind": [
+      "https://www.ceskenoviny.cz/zpravy/ropa-prudce-zdrazuje-trh-spekuluje-o-moznych-utocich-usa-na-iran/2921249",
+      "https://www.tankerkoenig.de/marktbriefing",
+      "https://www.adac.de/news/aktueller-spritpreis/"
+     ],
+     "at": "2026-12-31T12:25:17+01:00",
+     "inputs": [
+      "dossier",
+      "afternoon-facts",
+      "own-research",
+      "signals"
+     ],
+     "q10": 2.135,
+     "q50": 2.229,
+     "q90": 2.325,
+     "p": 0.6512,
+     "reason": "The signals file has no market and no outside probability, only the stand-in quantiles, so the blind figures stand. Crude up about 4 USD/bbl from Wednesday's close is worth about 2.5 ct/l with VAT at full pass-through; about a quarter of that is likely to reach pumps by 1 Jan, because it only restores the roughly 88 USD level of 30 Dec morning and the tax step dominates the day. Net shift +0.6 ct on the centre."
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-31T12:25:24+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "afternoon-facts"
+     ],
+     "q10_blind": 2.146,
+     "q50_blind": 2.24,
+     "q90_blind": 2.334,
+     "reason_blind": "The underweighted case is on the high side: the two 2026 episodes gave three-day changes of 19.4 and 18.1 cents, above the 14.9 mean, while the low 2022 case followed a 15-cent run-up that is absent now; increases are allowed from midnight, the GHG quota and CO2 price come on top, Brent is back near 88.70 and Tankerkönig is already +1 ct. Against this: low-tax stock, a holiday with weak demand, and today's oil move largely a rebound, so the centre goes only 1.6 cents above the 2.224 stand-in.",
+     "at": "2026-12-31T12:25:28+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "afternoon-facts",
+      "signals"
+     ],
+     "q10": 2.146,
+     "q50": 2.24,
+     "q90": 2.334,
+     "p": 0.7049,
+     "reason": "The signals file holds no matching market or outside probability, so the blind estimate stands: centre 2.240, width 0.188, just above the 0.1845 minimum. The main downside is a slow holiday pass-through as in 2022 (+10 cents, about 2.17-2.18)."
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-31T12:25:14+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "afternoon-facts"
+     ],
+     "q10_blind": 2.14,
+     "q50_blind": 2.235,
+     "q90_blind": 2.33,
+     "reason_blind": "Start from the dossier's stand-in of 2.224 (ADAC 2.075 on 29 Dec plus 0.89 x 16.7 ct), scale 0.045. Tankerkönig shows diesel +1.0 ct day-on-day at 05:01 on 31 Dec. Brent's 5% rebound (about +2.5 ct/l with VAT at full pass-through) is partly a recovery from Wednesday's dip and reaches the pump with a lag, so I credit about +1 ct of it by 1 Jan: centre 2.235, 0.24 scales from the stand-in; width 0.19.",
+     "at": "2026-12-31T12:25:15+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "afternoon-facts",
+      "signals"
+     ],
+     "q10": 2.14,
+     "q50": 2.235,
+     "q90": 2.33,
+     "p": 0.6792,
+     "reason": "The signals file has no matching market (only Polymarket questions on EU diesel stocks and IEA stock releases, whose question, deadline and settlement all differ) and no outside model, so the blind estimate stands."
+    }
+   ],
+   "quantiles": {
+    "q10": 2.1403,
+    "q50": 2.2347,
+    "q90": 2.3297
+   },
+   "quantiles_mean": {
+    "q10": 2.1403,
+    "q50": 2.2347,
+    "q90": 2.3297
+   },
+   "combination": "mean of the three forecasters quantiles (as in the morning); q90 − q10 = 0.189 meets the minimum 0.1845 (4.1 scales of 0.045)",
+   "disagreement": {
+    "spread_p": 0.054,
+    "note": "All three forecasters moved up by 0.6-1.6 ct on the same two inputs (the oil rebound reported by ČTK/Reuters and Tankerkönig +1.0 ct) from the same base; their spread reflects weight on one headline, so they are close to one opinion, not three. No prediction market was used."
+   },
+   "market_search": {
+    "at": "2026-12-31T12:27:00+01:00",
+    "checked": [
+     "morning search on record (data/editions/2027-01-02.json)"
+    ],
+    "note": "No market on German pump prices."
+   },
+   "decomposition": {
+    "p_held_morning": 0.99,
+    "p_held_afternoon": 0.99,
+    "note": "slip_class none; the new facts move only the outcome (level of the price); morning P(>2.20) 0.62, afternoon 0.68"
+   },
+   "red_team": {
+    "model": "claude-opus-5-5",
+    "at": "2026-12-31T12:26:11+01:00",
+    "case_morning": "Most of the +5.1% in Brent is a rebound to the roughly 88 USD that ADAC noted on 30 December, a level the 29 December pump average already reflected; Tankerkönig's +1.0 ct is a 05:01 snapshot; the 1 January level is set by the 16.7-cent tax step times pass-through, and crude adds at most about a cent in a day; one headline in a thin holiday market could reverse by the evening when New Year prices are set.",
+    "case_further": "Even 2.235 is below full pass-through (2.242); the latest comparable end of a rebate, 1 July 2026, overshot the tax step (+19.4 ct in three days), midnight rises are allowed this time, the quota and CO2 price come on top and ADAC speaks of about 20 cents (2.275): the centre could be 2.25-2.26, P about 0.75.",
+    "stronger": "The case for going further is slightly stronger: the crude effect is small, as the morning case says, but the 0.89 pass-through average holds the centre down while the latest episode overshot; the two roughly cancel and 0.65-0.70 is defensible, so 0.68 stands.",
+    "unweighed_facts": "The red team suspected the forecasters read the oil jump as a new rise rather than a rebound; their recorded reasons show all three weighed ADAC's 'rund 88' note and credited only 0.6-1.6 ct, so the claim did not go back to step 2.1.",
+    "factor": "Outcome (p_if_held) only; the tax step applies by law (slip_class none) and ADAC has published holiday averages the next morning.",
+    "most_likely_error": "Treating the Brent rebound as new upward pressure on a base that already reflected about 88 USD, partly offset by the opposite error of anchoring on the 0.89 average pass-through."
+   }
+  },
+  {
+   "claim": "de-diesel-above-220-02",
+   "at": "2026-12-31T12:27:00+01:00",
+   "agents": [
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-31T12:25:17+01:00",
+     "inputs": [
+      "dossier",
+      "afternoon-facts",
+      "own-research",
+      "signals"
+     ],
+     "p": 0.6512,
+     "reason": "Derived from the forecaster's interval 2.135/2.229/2.325 as P(value > 2.2005)."
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at": "2026-12-31T12:25:28+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "afternoon-facts",
+      "signals"
+     ],
+     "p": 0.7049,
+     "reason": "Derived from the forecaster's interval 2.146/2.24/2.334 as P(value > 2.2005)."
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-31T12:25:15+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "afternoon-facts",
+      "signals"
+     ],
+     "p": 0.6792,
+     "reason": "Derived from the forecaster's interval 2.14/2.235/2.33 as P(value > 2.2005)."
+    }
+   ],
+   "combined": 0.6788,
+   "derived_from": "de-diesel-average-jan01-02",
+   "derived_p": 0.6788,
+   "red_team": {
+    "model": "claude-opus-5-5",
+    "at": "2026-12-31T12:26:11+01:00",
+    "case_morning": "Most of the +5.1% in Brent is a rebound to the roughly 88 USD that ADAC noted on 30 December, a level the 29 December pump average already reflected; Tankerkönig's +1.0 ct is a 05:01 snapshot; the 1 January level is set by the 16.7-cent tax step times pass-through, and crude adds at most about a cent in a day; one headline in a thin holiday market could reverse by the evening when New Year prices are set.",
+    "case_further": "Even 2.235 is below full pass-through (2.242); the latest comparable end of a rebate, 1 July 2026, overshot the tax step (+19.4 ct in three days), midnight rises are allowed this time, the quota and CO2 price come on top and ADAC speaks of about 20 cents (2.275): the centre could be 2.25-2.26, P about 0.75.",
+    "stronger": "The case for going further is slightly stronger: the crude effect is small, as the morning case says, but the 0.89 pass-through average holds the centre down while the latest episode overshot; the two roughly cancel and 0.65-0.70 is defensible, so 0.68 stands.",
+    "unweighed_facts": "The red team suspected the forecasters read the oil jump as a new rise rather than a rebound; their recorded reasons show all three weighed ADAC's 'rund 88' note and credited only 0.6-1.6 ct, so the claim did not go back to step 2.1.",
+    "factor": "Outcome (p_if_held) only; the tax step applies by law (slip_class none) and ADAC has published holiday averages the next morning.",
+    "most_likely_error": "Treating the Brent rebound as new upward pressure on a base that already reflected about 88 USD, partly offset by the opposite error of anchoring on the 0.89 average pass-through."
+   }
+  },
+  {
+   "claim": "cz-ccs-diesel-02",
+   "at": "2026-12-31T12:27:00+01:00",
+   "agents": [
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-31T12:25:16+01:00",
+     "inputs_blind": [
+      "dossier",
+      "afternoon-facts",
+      "own-research"
+     ],
+     "q10_blind": 39.27,
+     "q50_blind": 40.22,
+     "q90_blind": 41.2,
+     "reason_blind": "The average stayed flat at 39.48 on 30 Dec, so the base is unchanged. The morning centre of 40.10 sat below the stand-in 40.22 because ČEPRO wholesale had fallen; today's oil rebound (about 0.65 CZK/l with VAT at full pass-through) largely cancels that argument, so I return to the stand-in (39.48 + 0.74 first-day mean). Width 1.93, above the 1.85 minimum.",
+     "sources_blind": [
+      "https://www.ceskenoviny.cz/zpravy/ropa-prudce-zdrazuje-trh-spekuluje-o-moznych-utocich-usa-na-iran/2921249",
+      "https://www.kurzy.cz/grafy/obecne-nafta-maximalni-ceny/"
+     ],
+     "at": "2026-12-31T12:25:17+01:00",
+     "inputs": [
+      "dossier",
+      "afternoon-facts",
+      "own-research",
+      "signals"
+     ],
+     "q10": 39.27,
+     "q50": 40.22,
+     "q90": 41.2,
+     "p": 0.6193,
+     "reason": "The signals file has no market and nothing new on the first day, so the blind figures stand. Of the roughly 0.65 CZK oil effect maybe 0.1-0.2 reaches the 1 Jan average: stations reprice that day mainly for the excise. The CCS table may have no row for Friday 1 Jan (resolution risk, not value risk)."
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2026-12-31T12:25:24+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "afternoon-facts"
+     ],
+     "q10_blind": 39.25,
+     "q50_blind": 40.05,
+     "q90_blind": 41.15,
+     "reason_blind": "The underweighted case is on the low side: both precedent first-day rises came with climbing wholesale prices and an average pinned at the cap; now the average has been flat at 39.48 for three days, 1.04 below the cap, wholesale has been falling and 1 January is a holiday with low-tax stock in the tanks. The oil jump reaches Czech pumps with a lag of days. Centre 40.05, with a longer upper tail for midnight repricing.",
+     "at": "2026-12-31T12:25:28+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "afternoon-facts",
+      "signals"
+     ],
+     "q10": 39.22,
+     "q50": 40.02,
+     "q90": 41.1,
+     "p": 0.516,
+     "reason": "The signals file has no market. Own check (kurzy.cz, 11:25Z): the ČEPRO diesel list price for 31 Dec fell again to 30.68 from 31.03, so the oil spike is not yet in wholesale and the tax step lands on a falling cost base. Centre shaded to 40.02, width 1.88."
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at_blind": "2026-12-31T12:25:14+01:00",
+     "inputs_blind": [
+      "dossier",
+      "reference-data",
+      "afternoon-facts"
+     ],
+     "q10_blind": 39.3,
+     "q50_blind": 40.2,
+     "q90_blind": 41.2,
+     "reason_blind": "The stand-in is 40.22 (39.48 + 0.74). The 30 Dec average is confirmed at 39.48. The morning leaned below the stand-in because ČEPRO wholesale had fallen and 1 Jan is a holiday; the oil rebound offsets part of that, so I centre at 40.20 with a slight right skew. Width 1.90.",
+     "at": "2026-12-31T12:25:15+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "afternoon-facts",
+      "signals"
+     ],
+     "q10": 39.3,
+     "q50": 40.2,
+     "q90": 41.2,
+     "p": 0.6148,
+     "reason": "No matching market: the nearest, a Kalshi contract on the US diesel price on 4 Jan 2027, is another country, date and settlement. Analysts' +1 to +2.5 CZK are for 'the first days or weeks'. The blind estimate stands."
+    }
+   ],
+   "quantiles": {
+    "q10": 39.2633,
+    "q50": 40.1467,
+    "q90": 41.1667
+   },
+   "quantiles_mean": {
+    "q10": 39.2633,
+    "q50": 40.1467,
+    "q90": 41.1667
+   },
+   "combination": "mean of the three forecasters quantiles; q90 − q10 = 1.903 meets the minimum 1.845; derived binary 0.587 against 0.57 in the morning, below the display threshold, so neither claim is revised",
+   "market_search": {
+    "at": "2026-12-31T12:27:00+01:00",
+    "checked": [
+     "morning search on record"
+    ],
+    "note": "No market on Czech pump prices."
+   },
+   "decomposition": {
+    "note": "stats-release; schedule unchanged (no row is promised for Friday 1 January); the new facts move only the outcome"
+   },
+   "red_team": {
+    "model": "claude-opus-5-5",
+    "at": "2026-12-31T12:26:11+01:00",
+    "most_likely_error": "The 1 January ČEPRO list price may carry the 31 December crude jump.",
+    "case_morning": "ČEPRO's list price fell again (31.03 to 30.68) and CCS stayed flat at 39.48, offsetting the Brent rebound.",
+    "case_further": "The oil rebound and midnight repricing after the caps end could lift the first day above the stand-in.",
+    "stronger": "Not revising is correct: 40.147 and 0.587 are within noise of the morning figures."
+   }
+  },
+  {
+   "claim": "cz-ccs-diesel-4000-02",
+   "at": "2026-12-31T12:27:00+01:00",
+   "agents": [
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-31T12:25:17+01:00",
+     "inputs": [
+      "dossier",
+      "afternoon-facts",
+      "own-research",
+      "signals"
+     ],
+     "p": 0.6193,
+     "reason": "Derived from the forecaster's interval 39.27/40.22/41.2 as P(value > 39.995)."
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at": "2026-12-31T12:25:28+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "afternoon-facts",
+      "signals"
+     ],
+     "p": 0.516,
+     "reason": "Derived from the forecaster's interval 39.22/40.02/41.1 as P(value > 39.995)."
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-5",
+     "at": "2026-12-31T12:25:15+01:00",
+     "inputs": [
+      "dossier",
+      "reference-data",
+      "afternoon-facts",
+      "signals"
+     ],
+     "p": 0.6148,
+     "reason": "Derived from the forecaster's interval 39.3/40.2/41.2 as P(value > 39.995)."
+    }
+   ],
+   "combined": 0.5871,
+   "derived_from": "cz-ccs-diesel-02",
+   "derived_p": 0.5871,
+   "red_team": {
+    "model": "claude-opus-5-5",
+    "at": "2026-12-31T12:26:11+01:00",
+    "most_likely_error": "The 1 January ČEPRO list price may carry the 31 December crude jump.",
+    "case_morning": "ČEPRO's list price fell again (31.03 to 30.68) and CCS stayed flat at 39.48, offsetting the Brent rebound.",
+    "case_further": "The oil rebound and midnight repricing after the caps end could lift the first day above the stand-in.",
+    "stronger": "Not revising is correct: 40.147 and 0.587 are within noise of the morning figures."
+   }
+  }
+ ],
+ "factcheck": {
+  "flags": 6,
+  "checked": 6,
+  "wrong": 4,
+  "right": 1,
+  "open": 1
+ },
+ "meta": {
+  "facts": "work/2027-01-02/afternoon.md",
+  "unreachable": [],
+  "note": "Ukraine (114 clashes for the whole of 30 December, Russian claims of 420 truce violations), the chip act, the Pavel address, EET, French registrations and the Vienna concert: no material new fact, no recomputation."
+ }
+}
