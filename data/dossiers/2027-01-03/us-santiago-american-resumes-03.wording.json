@@ -1,0 +1,32 @@
+{
+ "claim": "At least one scheduled American Airlines passenger flight from the United States lands in Santiago de Cuba on Saturday 2 January 2027.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-31T19:16:23Z",
+   "ambiguous": true,
+   "scenario": "Flightradar24 could show that the flight landed, while the airport explicitly reports that it did not and the airline explicitly reports that it did. Both reports outrank the flight entry, but the criterion gives no tie-breaker between them, so readers could reach opposite resolutions.",
+   "yes_requires": "At least one scheduled passenger flight operated by American Airlines or American Eagle from the United States must qualify as landed at Santiago de Cuba’s Antonio Maceo International Airport on 2 January 2027 between 00:00 and 23:59 Havana time. Charters, other airlines, and overflights do not count.",
+   "decided_by": "The 2 January Flightradar24 history entry for AA1519 or another qualifying flight counts if it says “Landed” or shows an actual departure time and an estimated arrival without a cancellation, diversio"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-31T19:16:32Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "At least one scheduled passenger flight from the United States operated by American Airlines or American Eagle must land at Antonio Maceo International Airport in Santiago de Cuba between 00:00 and 23:59 local time on Saturday, 2 January 2027.",
+   "decided_by": "Flightradar24 flight history pages (counting an entry showing 'Landed', or showing an actual departure and estimated arrival without cancellation, diversion, or return) or reports from a news agency, "
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-31T19:18:02Z",
+   "ambiguous": true,
+   "scenario": "Flightradar24's 2 January history entry says Landed because the page is dated by departure, but the arrival timestamp is 00:30 on 3 January in America/Havana. One reader treats the 2 January Landed entry as YES; the other treats the Havana arrival as outside the window and resolves NO.",
+   "yes_requires": "At least one scheduled passenger flight operated by American Airlines or American Eagle, from the United States and not a charter, lands at Santiago de Cuba's Antonio Maceo International Airport between 00:00 and 23:59 America/Havana time on 2 January 2027.",
+   "decided_by": "That flight's 2 January Flightradar24 history entry (Landed, or an actual departure plus estimated arrival with no cancellation, diversion, or return), or a news-agency, airport, or airline report; if"
+  }
+ ]
+}

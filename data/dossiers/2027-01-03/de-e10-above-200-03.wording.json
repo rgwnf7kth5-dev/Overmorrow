@@ -1,0 +1,32 @@
+{
+ "claim": "Super E10 petrol in Germany costs more than 2.00 euros a litre on 2 January 2027 according to ADAC's nationwide daily average.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-31T19:16:40Z",
+   "ambiguous": true,
+   "scenario": "Suppose ADAC first publishes another day’s average and a change that imply €2.001 for 2 January, then later publishes a direct figure of €2.000 for 2 January without calling it a correction. One reader could count the inferred figure as the first qualifying publication and resolve YES; another could treat the calculation as a fallback that no longer applies once a direct figure exists and resolve NO.",
+   "yes_requires": "ADAC’s nationwide average price for one litre of Super E10 over the full day of Saturday, 2 January 2027 (Europe/Berlin), must be at least €2.001.",
+   "decided_by": "The first qualifying figure published by ADAC or by media quoting ADAC. If ADAC does not give the day’s average directly, it can be calculated from another day’s ADAC average and the published change "
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-31T19:17:50Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "ADAC's nationwide whole-day average price ('bundesweiter Tagesdurchschnitt') for one litre of Super E10 petrol on Saturday, 2 January 2027—as first published directly (or via another day's daily average plus the change from 2 January) by ADAC or media quoting it—must be 2.001 euros or more.",
+   "decided_by": "ADAC's nationwide daily average figure as first published by ADAC itself or by media quoting ADAC (using the three-decimal figure once published if initially reported only as 2.00 euros)."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-31T19:18:01Z",
+   "ambiguous": true,
+   "scenario": "The completed whole-day average cannot be published inside the window, which ends at 23:59 on 2 January, while the criterion says the claim stays pending until publication. If ADAC or media first report 2.049 on 3 January, one reader resolves YES from that figure and another resolves NO because the resolving publication did not occur inside the window.",
+   "yes_requires": "ADAC's nationwide whole-day average price of one litre of Super E10 for Saturday 2 January 2027, as first published by ADAC or by media quoting it, is 2.001 euros or more. A figure first given only as 2.00 is decided by the three-decimal value once published. If no direct figure is given, the Saturday price calculated from another day's ADAC daily average and the stated change versus 2 January cou",
+   "decided_by": "ADAC's first published bundesweiter Tagesdurchschnitt for that day, or the first media report quoting it, including a figure calculated from an ADAC day-to-day change"
+  }
+ ]
+}

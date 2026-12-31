@@ -1,0 +1,32 @@
+{
+ "claim": "Die Linke, the Greens and the SPD conclude their coalition negotiations in Berlin by the end of Sunday 3 January 2027, reaching agreement on the coalition treaty by 23:59 Berlin time.",
+ "runs": [
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-31T19:16:27Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Die Linke, the Greens, and the SPD must settle all open points (including the division of senate departments) and reach agreement on their Berlin coalition treaty between 05:30 Berlin time on 1 January 2027 and 23:59 Berlin time on 3 January 2027, leaving at most final text editing, senator names, and party approvals outstanding.",
+   "decided_by": "Statements by a negotiator or one of the three parties, or reporting by dpa, rbb, Tagesspiegel, or tagesschau."
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-31T19:16:27Z",
+   "ambiguous": true,
+   "scenario": "If a qualifying source reports that agreement was reached at 23:59:30 on Sunday, one reader could resolve NO because the exact event window ends at 23:59:00. Another could resolve YES because the criterion treats midnight as the dividing line and could be read as including the entire 23:59 minute.",
+   "yes_requires": "Die Linke, the Greens and the SPD must finish their Berlin coalition talks, agree on the coalition treaty, or settle all open negotiating points within the stated Berlin-time window, from 05:30 on 1 January through the cutoff on 3 January 2027. Final editing, the naming of senators and party approvals may remain outstanding. A later report counts if it establishes that the agreement was reached in",
+   "decided_by": "A statement by a negotiator or one of the three parties, or reporting by dpa, rbb, Tagesspiegel or tagesschau, including reports citing negotiating circles. A Sunday end date without an exact time suf"
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-31T19:17:38Z",
+   "ambiguous": true,
+   "scenario": "Before midnight a party figure or tagesschau says the treaty is agreed, while rbb or Tagesspiegel reports that the division of senate departments was still being negotiated after midnight. One careful reader treats the YES trigger as met; another treats the explicit NO rule for open points past midnight as controlling; the text sets no priority when both are true.",
+   "yes_requires": "By 23:59 Europe/Berlin on Sunday 3 January 2027, Die Linke, the Greens and the SPD have reached agreement on the Berlin coalition treaty, as shown by a negotiator or one of the three parties saying, or by dpa, rbb, Tagesspiegel or tagesschau reporting (including from negotiating circles), that the talks are finished, the treaty is agreed, or all open points are settled. The time the agreement was ",
+   "decided_by": "Statements by a negotiator or by Die Linke, the Greens or the SPD, or reports by dpa, rbb, Tagesspiegel or tagesschau, not a court, electoral body or formal signature."
+  }
+ ]
+}

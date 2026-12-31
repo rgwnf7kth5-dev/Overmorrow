@@ -1,0 +1,32 @@
+{
+ "claim": "Tesla sets an annual delivery record for 2026: by the end of Sunday 3 January 2027 it reports at least 483,901 vehicles delivered in the fourth quarter, which lifts the year above the 1,808,581 of 2023.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-31T19:18:22Z",
+   "ambiguous": true,
+   "scenario": "If Tesla first publishes a qualifying total on January 1, one reader could resolve YES because it was published by the January 3 deadline, while another could resolve NO because it was published before the event window opened on January 2.",
+   "yes_requires": "Tesla’s first published worldwide delivery total for Q4 2026 must be at least 483,901 vehicles and, under the stated event window, must be published between 00:00 Central Time on January 2 and 23:59 Central Time on January 3, 2027.",
+   "decided_by": "Tesla’s first publication of the Q4 worldwide delivery total, using Tesla’s publication time rather than the time of later coverage. Corrections and revisions to earlier quarters do not count."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-31T19:19:05Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "Tesla must publish an initial fourth-quarter 2026 worldwide vehicle delivery total of at least 483,901 during the window ending at 23:59 Central Time on Sunday, 3 January 2027.",
+   "decided_by": "Tesla's first published fourth-quarter 2026 vehicle delivery report."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-31T19:20:22Z",
+   "ambiguous": true,
+   "scenario": "Tesla publishes a qualifying total on 1 January 2027, before the event window opens at 2 January 00:00 CT but still before the 3 January 23:59 CT deadline. One reader applies the criterion's 'by 23:59 on 3 January' and resolves YES; the other applies the event-window rule that the claim is NO unless publication occurs inside 2-3 January 2027 and resolves NO.",
+   "yes_requires": "Tesla publishes, by 23:59 Central Time (Austin) on 3 January 2027, a first fourth-quarter figure of at least 483,901 vehicles delivered worldwide in Q4 2026, which with the stated 1,324,681 for the first three quarters exceeds 1,808,581. Later corrections and revisions of earlier quarters do not count.",
+   "decided_by": "Tesla's own first published Q4 2026 worldwide delivery total; no separate judge or outlet is named."
+  }
+ ]
+}

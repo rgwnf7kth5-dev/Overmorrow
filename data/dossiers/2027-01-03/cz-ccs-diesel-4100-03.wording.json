@@ -1,0 +1,32 @@
+{
+ "claim": "The average price of diesel at Czech filling stations on Sunday 3 January 2027, the third day without price caps and with the full excise duty, is 41.00 CZK per litre or more according to CCS.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-31T19:16:31Z",
+   "ambiguous": true,
+   "scenario": "If Kurzy.cz publishes 41.00 first and ČTK later reports 40.99 for the same date, one reader could resolve YES under the first-publication rule while another could resolve NO under the ČTK priority rule.",
+   "yes_requires": "A qualifying CCS figure puts the nationwide average price of standard diesel at Czech filling stations for Sunday 3 January 2027 at 41.00 CZK per litre or higher. The date refers to the price, not the publication date.",
+   "decided_by": "The 3 January CCS figure in either specified Kurzy.cz table or in a Czech news report quoting CCS. The criterion says the first published figure counts and also gives ČTK priority if sources disagree."
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-31T19:17:06Z",
+   "ambiguous": false,
+   "scenario": "",
+   "yes_requires": "The national average price of standard diesel at Czech filling stations for Sunday, 3 January 2027 according to CCS must be 41.00 CZK per litre or higher (to two decimal places).",
+   "decided_by": "CCS data for 03.01.2027 as reported in the specified kurzy.cz daily tables, by ČTK, or by another Czech news medium quoting CCS, using the first published figure for that date and with ČTK prevailing "
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-31T19:17:23Z",
+   "ambiguous": true,
+   "scenario": "Kurzy.cz first publishes 40.95 CZK for 03.01.2027, and ČTK later quotes CCS's national average for that Sunday as 41.10 CZK. One reader applies 'the first figure published counts' and resolves NO; the other applies 'if they differ, ČTK decides' and resolves YES.",
+   "yes_requires": "CCS's national average diesel price for the Czech Republic on 3 January 2027 is 41.00 CZK per litre or more, to two decimal places.",
+   "decided_by": "The 03.01.2027 entry in the named kurzy.cz tables (column 'Nafta reálné ceny'), or the national average for that Sunday that ČTK or another Czech medium attributes to CCS; if the figures differ, ČTK d"
+  }
+ ]
+}

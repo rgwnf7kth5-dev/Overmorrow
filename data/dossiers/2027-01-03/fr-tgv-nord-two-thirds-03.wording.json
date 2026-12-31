@@ -1,0 +1,32 @@
+{
+ "claim": "SNCF runs at least two in three TGV trains on its northern axis on Saturday 2 January 2027, by its own traffic figures.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-31T19:17:27Z",
+   "ambiguous": true,
+   "scenario": "If no qualifying figure or description is found by the cutoff, one reader would leave the claim pending under the criterion, while another would resolve it NO under the event-window instruction.",
+   "yes_requires": "SNCF's last qualifying figure by 23:59 Paris time on Saturday, 2 January 2027, must show that at least 66% of scheduled northern-axis TGV trains run. A figure covering the whole weekend qualifies. If SNCF gives only scheduled and cancelled counts, calculate the share from those counts. If it gives no figure, its description of Saturday's traffic as normal, nearly normal, or slightly disrupted also",
+   "decided_by": "SNCF's traffic plan or statement, published by SNCF or quoted by news media. TGV Inoui decides if Inoui and Ouigo figures are separate; Paris–Lille decides if figures are given only by route. Eurostar"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-31T19:17:54Z",
+   "ambiguous": true,
+   "scenario": "If SNCF gives no numerical figure for the northern axis (for instance, giving only a nationwide TGV average, or describing northern-axis traffic qualitatively as 'disrupted' or 'heavily disrupted'), 'NO if the figure is lower' does not literally apply, and the criterion's instruction that the claim 'stays pending' conflicts with both an intuitive NO for heavy disruption and the event window rule that the claim is NO if the event does not happen in the window. Readers could also differ if SNCF states a range, such as 'between 1 in 2 and 2 in 3 trains'.",
+   "yes_requires": "By 23:59 Paris time on 2 January 2027, the last SNCF traffic figure (published by SNCF or quoted in news media) for Saturday 2 January 2027—or for the weekend as a whole—shows at least two in three (66% or more) scheduled TGV trains running on the northern axis (using TGV Inoui or Paris-Lille if only split figures exist), or if no figure is given, SNCF describes TGV traffic on that axis as normal,",
+   "decided_by": "SNCF's own traffic plans or statements, as published by SNCF or quoted by news media up to 23:59 Paris time on 2 January 2027."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-31T19:20:50Z",
+   "ambiguous": true,
+   "scenario": "SNCF gives no percentage and describes Saturday's northern-axis TGV traffic only as \"trafic perturbé\" or \"perturbations limitées\". One careful reader treats that as outside \"normal\", \"nearly normal\", or \"slightly disrupted\" and leaves the claim pending; another treats it as slight disruption and resolves YES.",
+   "yes_requires": "By 23:59 Paris time on Saturday 2 January 2027, SNCF's last stated figure in a traffic plan or statement, published by SNCF or quoted by news media (including a figure covering the whole weekend), shows that SNCF runs two in three, or 66% or more, of scheduled TGV trains that day on the northern axis (Paris–Hauts-de-France and other TGV serving that region; Eurostar and regional trains excluded). ",
+   "decided_by": "SNCF, via its own traffic plan or statement as published by SNCF or quoted by news media."
+  }
+ ]
+}

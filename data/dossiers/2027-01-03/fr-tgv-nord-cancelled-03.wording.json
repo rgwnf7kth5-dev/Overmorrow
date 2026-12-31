@@ -1,0 +1,32 @@
+{
+ "claim": "The train managers' strike cancels at least one TGV on SNCF's northern axis on Saturday 2 January 2027.",
+ "runs": [
+  {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "at": "2026-12-31T19:17:55Z",
+   "ambiguous": true,
+   "scenario": "SNCF publishes a weekend strike timetable cutting northern-axis TGV service, then the strike is called off before Saturday and all trains run. One reader could resolve YES because the published plan explicitly counts; another could resolve NO because the strike was called off and no trains were cancelled. The criterion does not say whether the later update overrides the earlier plan.",
+   "yes_requires": "SNCF, or a news report quoting SNCF or its traffic information, must attribute at least one cancellation of a TGV Inoui or Ouigo scheduled on the northern axis for Saturday, 2 January 2027 (Paris time), to the train managers’ strike. A published strike timetable showing reduced TGV service on that axis for Saturday or for the whole weekend also qualifies. Storm-only cancellations, delays, Eurostar",
+   "decided_by": "SNCF announcements and traffic information, either directly or as quoted in news reports. A strike called off before Saturday with no cancellations, or a report that all northern-axis TGVs run or that"
+  },
+  {
+   "provider": "google",
+   "model": "gemini-4-carbon",
+   "at": "2026-12-31T19:18:35Z",
+   "ambiguous": true,
+   "scenario": "SNCF publishes an overall weekend traffic plan showing reduced TGV service on the northern axis (satisfying YES under the weekend-plan rule), while Saturday-specific updates report that all northern-axis TGVs ran on Saturday because cancellations occurred only on Friday or Sunday (satisfying NO); or SNCF publishes a Saturday strike plan on Thursday evening showing cancellations before a Friday agreement calls off the strike and restores full Saturday service (triggering both YES and NO).",
+   "yes_requires": "SNCF, a news report quoting SNCF or its traffic information, or a published strike traffic plan covering Saturday 2 January 2027 (or the whole weekend) indicates that at least one TGV Inoui or Ouigo on SNCF's northern axis is cancelled—or that fewer than all scheduled TGVs on that axis run—because of the train managers' strike.",
+   "decided_by": "SNCF official communications and published strike traffic plans, or news media quoting SNCF or its traffic information."
+  },
+  {
+   "provider": "xai",
+   "model": "grok-4.7",
+   "at": "2026-12-31T19:18:58Z",
+   "ambiguous": true,
+   "scenario": "After 2 January 2027 no source shows either a strike cancellation of an axe Nord TGV or that all such TGVs ran. One reader leaves the claim pending under the no-source rule; another resolves NO because the window says the claim is NO if the event does not happen in it.",
+   "yes_requires": "SNCF, or a news report quoting SNCF or its traffic information, says that at least one TGV Inoui or Ouigo scheduled on the axe Nord for Saturday 2 January 2027 is cancelled because of the train managers' strike, or a published strike traffic plan for that day or the whole weekend shows fewer than all TGV trains running on that axis.",
+   "decided_by": "SNCF or its traffic information, directly or as quoted by a news report; news media can also support a NO if they report that all axis TGVs ran or that the strike cancelled none."
+  }
+ ]
+}
