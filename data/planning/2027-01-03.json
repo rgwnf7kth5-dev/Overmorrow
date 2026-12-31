@@ -616,12 +616,12 @@
      "main": true,
      "label": "American Airlines flies to Havana again",
      "text": "At least one scheduled American Airlines passenger flight from the United States lands in Havana on Saturday 2 January 2027, the first day after the airline's suspension.",
-     "criterion": "YES if at least one scheduled passenger flight operated by American Airlines or its regional carriers (American Eagle) from the United States lands at Havana's José Martí International Airport between 00:00 and 23:59 local time on Saturday 2 January 2027. Decided by the flight's entry for 2 January on its Flightradar24 history page (AA2699, AA17, AA242, AA2705, AA837 and AA252): a flight counts as landed if the entry says \"Landed\", or if it shows an actual departure time and an estimated arrival with no cancellation, diversion or return. A report by a news agency, an airport or the airline that such a flight landed also suffices; where they conflict with the flight page, a report that explicitly says whether the flights landed decides. Charter flights, flights of other airlines and flights that only cross Cuban airspace do not count. NO if no such flight lands there on that day, for whatever reason. If no source shows what happened, the claim stays pending.",
+     "criterion": "YES if at least one scheduled passenger flight operated by American Airlines or its regional carriers (American Eagle) from the United States lands at Havana's José Martí International Airport between 00:00:00 and 23:59:59 Havana local time on Saturday 2 January 2027; the actual landing time decides, so a flight listed under 2 January that lands after midnight does not count. Decided by the flight's entry for 2 January on its Flightradar24 history page (AA2699, AA17, AA242, AA2705, AA837 and AA252, or any other American flight from the United States to that airport): a flight counts as landed if the entry says \"Landed\", or if it shows an actual departure time and an estimated arrival with no cancellation, diversion or return. A report by a news agency, an airport or the airline that such a flight landed also suffices; where they conflict with the flight page, a report that explicitly says whether the flights landed decides; if such reports contradict each other, a statement by the airline or by Havana airport about the flight decides over a news report. Charter flights, flights of other airlines and flights that only cross Cuban airspace do not count. NO if no such flight lands there on that day, for whatever reason. If no source shows what happened, the claim stays pending.",
      "resolution_source": "Flightradar24 flight history, https://www.flightradar24.com/data/flights/aa2699 , https://www.flightradar24.com/data/flights/aa17 , https://www.flightradar24.com/data/flights/aa242 , https://www.flightradar24.com/data/flights/aa2705 , https://www.flightradar24.com/data/flights/aa837 , https://www.flightradar24.com/data/flights/aa252 (read by script on 31 December; about seven days of history are kept); second source: news agency reports or a statement by American Airlines",
      "cs": {
       "label": "American Airlines opět létají do Havany",
       "text": "V sobotu 2. ledna 2027, první den po skončení přerušení provozu, přistane v Havaně alespoň jeden pravidelný osobní let společnosti American Airlines ze Spojených států.",
-      "criterion": "ANO, pokud v sobotu 2. ledna 2027 mezi 00:00 a 23:59 místního času přistane na havanském mezinárodním letišti Josého Martího alespoň jeden pravidelný osobní let ze Spojených států provozovaný společností American Airlines nebo jejími regionálními dopravci (American Eagle). Rozhoduje záznam letu za 2. ledna na jeho stránce s historií na Flightradar24 (AA2699, AA17, AA242, AA2705, AA837 a AA252): let se počítá jako přistálý, pokud je u něj uvedeno „Landed“, nebo pokud záznam ukazuje skutečný čas odletu a odhadovaný čas příletu bez zrušení, odklonění či návratu. Stačí také zpráva tiskové agentury, letiště nebo aerolinky, že takový let přistál; pokud by si se stránkou letu odporovaly, rozhoduje zpráva, která výslovně uvádí, zda lety přistály. Charterové lety, lety jiných společností a pouhé přelety kubánského vzdušného prostoru se nepočítají. NE, pokud tam ten den žádný takový let z jakéhokoli důvodu nepřistane. Pokud žádný zdroj neukazuje, co se stalo, tvrzení zůstává nevyhodnocené."
+      "criterion": "ANO, pokud v sobotu 2. ledna 2027 mezi 00:00:00 a 23:59:59 havanského místního času přistane na havanském mezinárodním letišti Josého Martího alespoň jeden pravidelný osobní let ze Spojených států provozovaný společností American Airlines nebo jejími regionálními dopravci (American Eagle); rozhoduje skutečný čas přistání, takže let vedený pod 2. lednem, který přistane po půlnoci, se nepočítá. Rozhoduje záznam letu za 2. ledna na jeho stránce s historií na Flightradar24 (AA2699, AA17, AA242, AA2705, AA837 a AA252, nebo kterýkoli jiný let American Airlines ze Spojených států na toto letiště): let se počítá jako přistálý, pokud je u něj uvedeno „Landed“, nebo pokud záznam ukazuje skutečný čas odletu a odhadovaný čas příletu bez zrušení, odklonění či návratu. Stačí také zpráva tiskové agentury, letiště nebo aerolinky, že takový let přistál; pokud by si se stránkou letu odporovaly, rozhoduje zpráva, která výslovně uvádí, zda lety přistály; pokud si takové zprávy navzájem odporují, rozhoduje prohlášení aerolinky nebo havanského letiště o daném letu před zprávou médií. Charterové lety, lety jiných společností a pouhé přelety kubánského vzdušného prostoru se nepočítají. NE, pokud tam ten den žádný takový let z jakéhokoli důvodu nepřistane. Pokud žádný zdroj neukazuje, co se stalo, tvrzení zůstává nevyhodnocené."
      },
      "schedule": "reported",
      "slip_class": "other-scheduled",
@@ -829,9 +829,39 @@
        ],
        "searches": 5,
        "model": "claude-opus-5-6"
+      },
+      "external_check": {
+       "at": "2026-12-31T20:25:00Z",
+       "providers": [
+        "openai",
+        "google"
+       ],
+       "facts_listed": 11,
+       "facts_confirmed": 5,
+       "added": [
+        "https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/central-america-and-caribbean/caribbean/american-airlines-assesses-the-risks-of-flying-to-cuba-and-expects-to-resume-operations-on-january-2_a6b33d42f5854ea63b18c7b5c",
+        "https://clashreport.com/world/articles/faa-suspends-u-s-flights-in-cuban-airspace-until-at-least-2-p-m-et-6lzc4399umt",
+        "https://cu.usembassy.gov/es/alerta-de-seguridad-embajada-de-los-estados-unidos-en-la-habana-cuba-30-de-diciembre-de-2026/",
+        "https://www.japantimes.co.jp/news/2026/12/31/world/us-cuban-army-enterprise-facility/",
+        "https://en.cibercuba.com/noticias/2026-12-31-u1-e43231-s27061-nid349754-aqui-naci-aqui-voy-estar-cubanos-vuelan-habana-fin"
+       ],
+       "reforecast": false,
+       "before": 0.671,
+       "note": "no decisive fact; confirmed facts added to the dossier for the morning run (PLANNER step 12.4)"
       }
      },
-     "probability": 0.78
+     "probability": 0.78,
+     "wording_check": {
+      "at": "2026-12-31T20:35:00Z",
+      "flagged_by": [
+       "openai",
+       "google",
+       "xai"
+      ],
+      "changed": true,
+      "was": "YES if at least one scheduled passenger flight operated by American Airlines or its regional carriers (American Eagle) from the United States lands at Havana's José Martí International Airport between 00:00 and 23:59 local time on Saturday 2 January 2027. Decided by the flight's entry for 2 January on its Flightradar24 history page (AA2699, AA17, AA242, AA2705, AA837 and AA252): a flight counts as landed if the entry says \"Landed\", or if it shows an actual departure time and an estimated arrival with no cancellation, diversion or return. A report by a news agency, an airport or the airline that such a flight landed also suffices; where they conflict with the flight page, a report that explicitly says whether the flights landed decides. Charter flights, flights of other airlines and flights that only cross Cuban airspace do not count. NO if no such flight lands there on that day, for whatever reason. If no source shows what happened, the claim stays pending.",
+      "why": "Real: Google saw that the list of six flight numbers could be read as exhaustive if American resumes under another number, and that a late flight listed under 2 January could land after midnight; xAI saw no rule for an airline statement that contradicts a news report; OpenAI asked about the last minute. Added 'or any other American flight to that airport' (as the Santiago claim already has), made the actual landing time in Havana local time decide up to 23:59:59, and ranked the airline's or airport's statement above a news report. What is forecast is unchanged."
+     }
     },
     {
      "id": "us-santiago-american-resumes-03",
@@ -1031,6 +1061,25 @@
          "trace": "data/dossiers/2027-01-03/us-santiago-american-resumes-03.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-31T20:25:00Z",
+       "providers": [
+        "openai",
+        "google"
+       ],
+       "facts_listed": 9,
+       "facts_confirmed": 6,
+       "added": [
+        "https://www.cbsnews.com/news/american-airlines-resumes-flights-over-cuban-airspace/",
+        "https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0064_26_CUBA.pdf",
+        "https://en.cibercuba.com/noticias/2026-12-30-u1-e208933-s27061-nid349712-vuelven-despegar-aviones-miami-hacia-cuba-aerolineas",
+        "https://flightpoints.com/blogs/cuba-flight-cancellations-waivers-refunds/",
+        "https://cubanosporelmundo.com/en/us-tanker-aircraft-eastern-cuba-faa/"
+       ],
+       "reforecast": false,
+       "before": 0.355,
+       "note": "no decisive fact; confirmed facts added to the dossier for the morning run (PLANNER step 12.4)"
       }
      },
      "probability": 0.41
@@ -1290,6 +1339,24 @@
        ],
        "searches": 5,
        "model": "claude-opus-5-6"
+      },
+      "external_check": {
+       "at": "2026-12-31T20:25:00Z",
+       "providers": [
+        "openai",
+        "google"
+       ],
+       "facts_listed": 10,
+       "facts_confirmed": 4,
+       "added": [
+        "https://gruene.berlin/nachrichten/auf-ein-hoffnungsfrohes-2027_3921",
+        "https://www.welt.de/politik/deutschland/article6b34ad3ca11b8fcd3184e7e2/berlin-aktivisten-sperren-linkspartei-aus-eralps-buero-aus-und-fordern-abbruch-der-koalitionsgespraeche.html",
+        "https://www.tagesspiegel.de/berlin/am-4-januar-soll-der-vertrag-stehen-bei-den-berliner-koalitionsverhandlungen-gehts-jetzt-ans-eingemachte-16428276.html",
+        "https://www.tagesspiegel.de/berlin/koalitionsverhandlungen-in-berlin-die-innenpolitik-ist-die-sollbruchstelle-von-rot-grun-rot-16422251.html"
+       ],
+       "reforecast": false,
+       "before": 0.694,
+       "note": "no decisive fact; confirmed facts added to the dossier for the morning run (PLANNER step 12.4)"
       }
      },
      "probability": 0.8
@@ -1876,6 +1943,24 @@
          "trace": "data/dossiers/2027-01-03/de-e10-above-200-03.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-31T20:25:00Z",
+       "providers": [
+        "openai",
+        "google"
+       ],
+       "facts_listed": 10,
+       "facts_confirmed": 4,
+       "added": [
+        "https://www.stuttgarter-nachrichten.de/politik/lange-schlangen-an-tankstellen-vor-ende-des-tankrabatts-vorgezogene-preiserhoehungen-79909807.html",
+        "https://www.welt.de/politik/deutschland/article6b366b25a11b8fcd318505ef/tankrabatt-endet-duennhaeutige-kunden-chaos-an-den-zapfsaeulen-autofahrer-befuerchten-im-neuen-jahr-preis-schock.html",
+        "https://globaloilshock.com/de/spritpreise-2027/",
+        "https://vogtlandstreicher.de/aktuell/die-zwei-vor-dem-komma-ist-zurueck-warum-tanken-im-vogtland-ploetzlich-wieder-so-teuer-ist/"
+       ],
+       "reforecast": false,
+       "before": 0.49,
+       "note": "no decisive fact; confirmed facts added to the dossier for the morning run (PLANNER step 12.4); derived claim, so before is the published figure 0.49"
       }
      },
      "probability": 0.49
@@ -1931,7 +2016,7 @@
      "main": true,
      "label": "At least two in three TGV run on the northern axis on Saturday",
      "text": "SNCF runs at least two in three TGV trains on its northern axis on Saturday 2 January 2027, by its own traffic figures.",
-     "criterion": "The figure is the share of scheduled TGV trains that SNCF runs on its northern axis (axe Nord, the TGV lines between Paris and the Hauts-de-France region and other TGV serving that region) on Saturday 2 January 2027, as given by SNCF in its traffic plan or a statement and published by SNCF or quoted by news media; the last figure SNCF states by 23:59 Paris time on that Saturday counts, including one covering the whole weekend. YES if it is two in three trains, 66% or more; if SNCF gives no figure, YES also if it describes TGV traffic on the axis that day as normal, nearly normal or slightly disrupted, including after the strike is called off. NO if the figure is lower. If only the numbers of cancelled and scheduled trains are given, the share is calculated from them. If TGV Inoui and Ouigo have separate figures, Inoui decides; if figures are given only by route, Paris-Lille decides. The cause of cancellations (strike or storm) does not matter; Eurostar and regional trains do not count. If no such figure or description is found, the claim stays pending.",
+     "criterion": "The figure is the share of scheduled TGV trains that SNCF runs on its northern axis (axe Nord, the TGV lines between Paris and the Hauts-de-France region and other TGV serving that region) on Saturday 2 January 2027, as given by SNCF in its traffic plan or a statement and published by SNCF or quoted by news media; the last figure SNCF states by 23:59 Paris time on that Saturday counts, including one covering the whole weekend. YES if it is two in three trains, 66% or more; if SNCF gives no figure, YES also if it describes TGV traffic on the axis that day as normal, nearly normal or slightly disrupted, including after the strike is called off. NO if the figure is lower, or if, with no figure, SNCF describes that day's TGV traffic on the axis as heavily or very disrupted (\"fortement\" or \"très perturbé\"); \"perturbations limitées\" or \"légèrement perturbé\" counts as slightly disrupted, while \"perturbé\" without a qualifier decides neither way. If SNCF gives a range (such as one in two to two in three trains), its lower end decides. A nationwide TGV figure does not count for the axis. If only the numbers of cancelled and scheduled trains are given, the share is calculated from them. If TGV Inoui and Ouigo have separate figures, Inoui decides; if figures are given only by route, Paris-Lille decides. The cause of cancellations (strike or storm) does not matter; Eurostar and regional trains do not count. If no such figure or description is found, the claim stays pending; the end of the event window does not by itself make it NO.",
      "resolution_source": "Regional media quoting SNCF's traffic plan, readable by script: https://www.actu-alt-plus.com/idees-solutions/greve-tgv-nord-2-3-janvier-2027-controleurs-billet/51519/ (the site says it adds SNCF's forecast to each strike's page) ; https://www.ici.fr/hauts-de-france/nord-59 ; https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/ ; https://www.horizonactu.fr/ ; SNCF's own pages refuse scripted reading",
      "schedule": "reported",
      "slip_class": "strike-or-protest",
@@ -1946,7 +2031,7 @@
      "cs": {
       "label": "Na severní ose jedou v sobotu nejméně dva ze tří TGV",
       "text": "Francouzské dráhy SNCF v sobotu 2. ledna 2027 na severní ose vypraví podle vlastních údajů o provozu nejméně dva ze tří vlaků TGV.",
-      "criterion": "Rozhoduje podíl plánovaných vlaků TGV, které francouzské dráhy SNCF vypraví v sobotu 2. ledna 2027 na severní ose (axe Nord, tedy linky TGV mezi Paříží a regionem Hauts-de-France a další TGV obsluhující tento region), jak ho SNCF uvede v dopravním plánu nebo prohlášení a zveřejní ho sama nebo citují média; platí poslední údaj, který SNCF uvede do 23:59 pařížského času této soboty, včetně údaje za celý víkend. ANO, pokud jde o dva vlaky ze tří, 66 procent nebo více; neuvede-li SNCF číslo, platí ANO i tehdy, když provoz TGV na této ose v daný den označí za normální, téměř normální nebo mírně narušený, a to i po odvolání stávky. NE, pokud je údaj nižší. Jsou-li uvedeny jen počty zrušených a plánovaných vlaků, podíl se z nich vypočte. Mají-li TGV Inoui a Ouigo oddělené údaje, rozhoduje Inoui; jsou-li údaje jen za jednotlivé tratě, rozhoduje Paříž–Lille. Na příčině rušení (stávka či bouře) nezáleží; vlaky Eurostar a regionální vlaky se nepočítají. Nenajde-li se takový údaj ani popis, zůstává tvrzení nerozhodnuté."
+      "criterion": "Rozhoduje podíl plánovaných vlaků TGV, které francouzské dráhy SNCF vypraví v sobotu 2. ledna 2027 na severní ose (axe Nord, tedy linky TGV mezi Paříží a regionem Hauts-de-France a další TGV obsluhující tento region), jak ho SNCF uvede v dopravním plánu nebo prohlášení a zveřejní ho sama nebo citují média; platí poslední údaj, který SNCF uvede do 23:59 pařížského času této soboty, včetně údaje za celý víkend. ANO, pokud jde o dva vlaky ze tří, 66 procent nebo více; neuvede-li SNCF číslo, platí ANO i tehdy, když provoz TGV na této ose v daný den označí za normální, téměř normální nebo mírně narušený, a to i po odvolání stávky. NE, pokud je údaj nižší, nebo pokud SNCF bez čísla označí provoz TGV na ose v daný den za silně či velmi narušený („fortement“ nebo „très perturbé“); „perturbations limitées“ nebo „légèrement perturbé“ se počítá jako mírně narušený, kdežto „perturbé“ bez dalšího určení nerozhoduje ani jedním směrem. Uvede-li SNCF rozpětí (například jeden ze dvou až dva ze tří vlaků), rozhoduje jeho dolní mez. Celostátní údaj za TGV se pro osu nepočítá. Jsou-li uvedeny jen počty zrušených a plánovaných vlaků, podíl se z nich vypočte. Mají-li TGV Inoui a Ouigo oddělené údaje, rozhoduje Inoui; jsou-li údaje jen za jednotlivé tratě, rozhoduje Paříž–Lille. Na příčině rušení (stávka či bouře) nezáleží; vlaky Eurostar a regionální vlaky se nepočítají. Nenajde-li se takový údaj ani popis, zůstává tvrzení nerozhodnuté; konec časového okna samo o sobě neznamená NE."
      },
      "dossier": "data/dossiers/2027-01-03/fr-tgv-nord-two-thirds-03.md",
      "signals": "data/dossiers/2027-01-03/fr-tgv-nord-two-thirds-03.signals.md",
@@ -2120,9 +2205,36 @@
          "trace": "data/dossiers/2027-01-03/fr-tgv-nord-two-thirds-03.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-31T20:25:00Z",
+       "providers": [
+        "openai",
+        "google"
+       ],
+       "facts_listed": 10,
+       "facts_confirmed": 2,
+       "added": [
+        "https://www.horizonactu.fr/actualite-51071-sncf-tempete-eric-decouvrez-les-lignes-ter-a-l-arret-le-1er-janvier-dans-les-hauts-de-france",
+        "https://entrevue.fr/meteo/tempete-eric-63-departements-en-vigilance-orange-des-rafales-jusqua-130-km/"
+       ],
+       "reforecast": false,
+       "before": 0.607,
+       "note": "no decisive fact; confirmed facts added to the dossier for the morning run (PLANNER step 12.4)"
       }
      },
-     "probability": 0.71
+     "probability": 0.71,
+     "wording_check": {
+      "at": "2026-12-31T20:35:00Z",
+      "flagged_by": [
+       "openai",
+       "google",
+       "xai"
+      ],
+      "changed": true,
+      "was": "The figure is the share of scheduled TGV trains that SNCF runs on its northern axis (axe Nord, the TGV lines between Paris and the Hauts-de-France region and other TGV serving that region) on Saturday 2 January 2027, as given by SNCF in its traffic plan or a statement and published by SNCF or quoted by news media; the last figure SNCF states by 23:59 Paris time on that Saturday counts, including one covering the whole weekend. YES if it is two in three trains, 66% or more; if SNCF gives no figure, YES also if it describes TGV traffic on the axis that day as normal, nearly normal or slightly disrupted, including after the strike is called off. NO if the figure is lower. If only the numbers of cancelled and scheduled trains are given, the share is calculated from them. If TGV Inoui and Ouigo have separate figures, Inoui decides; if figures are given only by route, Paris-Lille decides. The cause of cancellations (strike or storm) does not matter; Eurostar and regional trains do not count. If no such figure or description is found, the claim stays pending.",
+      "why": "Real: xAI and Google saw that SNCF may describe traffic only qualitatively ('perturbé', 'perturbations limitées', 'fortement perturbé') or give a range or only a nationwide figure, which the criterion did not settle; OpenAI and Google saw a clash between 'stays pending' and the event window. Mapped the usual SNCF wordings, made the lower end of a range decide, excluded nationwide figures, and said the window's end does not make it NO. What is forecast is unchanged."
+     }
     },
     {
      "id": "fr-tgv-nord-cancelled-03",
@@ -2130,7 +2242,7 @@
      "main": false,
      "label": "Strike cancels at least one TGV on the northern axis",
      "text": "The train managers' strike cancels at least one TGV on SNCF's northern axis on Saturday 2 January 2027.",
-     "criterion": "YES if SNCF, or a news report quoting SNCF or its traffic information, says that at least one TGV (Inoui or Ouigo) scheduled on SNCF's northern axis (axe Nord) for Saturday 2 January 2027 is cancelled because of the train managers' strike; a published strike traffic plan for that day with fewer than all TGV trains running on the axis also counts. A plan covering the whole weekend counts for Saturday. NO if the strike is called off before Saturday with no cancellation, or if SNCF or news media report that all TGV on the axis run that day or that the strike cancels none. Cancellations attributed only to the storm, delays, Eurostar trains and regional trains do not count. If no source shows either outcome, the claim stays pending.",
+     "criterion": "YES if SNCF, or a news report quoting SNCF or its traffic information, says that at least one TGV (Inoui or Ouigo) scheduled on SNCF's northern axis (axe Nord) for Saturday 2 January 2027 is cancelled because of the train managers' strike; a published strike traffic plan for that day with fewer than all TGV trains running on the axis also counts. A plan covering the whole weekend counts for Saturday unless SNCF states separately that all Saturday TGV on the axis run. If SNCF first publishes a strike plan and then, before Saturday's first scheduled TGV on the axis, says the strike is lifted and all Saturday TGV on the axis run, the later statement decides (NO unless trains are still reported cancelled because of the strike). NO if the strike is called off before Saturday with no cancellation, or if SNCF or news media report that all TGV on the axis run that day or that the strike cancels none. Cancellations attributed only to the storm, delays, Eurostar trains and regional trains do not count. If no source shows either outcome, the claim stays pending; the end of the event window does not by itself make it NO.",
      "resolution_source": "Regional media quoting SNCF's traffic plan, readable by script: https://www.actu-alt-plus.com/idees-solutions/greve-tgv-nord-2-3-janvier-2027-controleurs-billet/51519/ (the site says it adds SNCF's forecast to each strike's page) ; https://www.ici.fr/hauts-de-france/nord-59 ; https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/ ; https://www.horizonactu.fr/ ; SNCF's own pages refuse scripted reading",
      "schedule": "reported",
      "slip_class": "strike-or-protest",
@@ -2145,7 +2257,7 @@
      "cs": {
       "label": "Stávka zruší nejméně jeden vlak TGV na severní ose",
       "text": "Stávka vedoucích vlaků v sobotu 2. ledna 2027 zruší nejméně jeden vlak TGV na severní ose SNCF.",
-      "criterion": "ANO, pokud SNCF nebo média s odvoláním na SNCF či její informace o provozu uvedou, že nejméně jeden vlak TGV (Inoui nebo Ouigo) plánovaný na severní ose SNCF (axe Nord) na sobotu 2. ledna 2027 je zrušen kvůli stávce vedoucích vlaků; počítá se i zveřejněný stávkový dopravní plán na tento den, podle něhož na ose nejedou všechny vlaky TGV. Plán za celý víkend platí i pro sobotu. NE, pokud je stávka před sobotou odvolána bez zrušených vlaků nebo pokud SNCF či média uvedou, že na ose v ten den jedou všechny TGV nebo že stávka žádný nezrušila. Vlaky zrušené jen kvůli bouři, zpoždění, vlaky Eurostar a regionální vlaky se nepočítají. Neukáže-li žádný zdroj jeden ani druhý výsledek, zůstává tvrzení nerozhodnuté."
+      "criterion": "ANO, pokud SNCF nebo média s odvoláním na SNCF či její informace o provozu uvedou, že nejméně jeden vlak TGV (Inoui nebo Ouigo) plánovaný na severní ose SNCF (axe Nord) na sobotu 2. ledna 2027 je zrušen kvůli stávce vedoucích vlaků; počítá se i zveřejněný stávkový dopravní plán na tento den, podle něhož na ose nejedou všechny vlaky TGV. Plán za celý víkend platí i pro sobotu, pokud SNCF zvlášť neuvede, že v sobotu na ose jedou všechny TGV. Zveřejní-li SNCF nejprve stávkový plán a poté, ještě před prvním plánovaným sobotním TGV na ose, oznámí, že stávka je odvolána a v sobotu na ose jedou všechny TGV, rozhoduje pozdější oznámení (NE, ledaže jsou vlaky i nadále hlášeny jako zrušené kvůli stávce). NE, pokud je stávka před sobotou odvolána bez zrušených vlaků nebo pokud SNCF či média uvedou, že na ose v ten den jedou všechny TGV nebo že stávka žádný nezrušila. Vlaky zrušené jen kvůli bouři, zpoždění, vlaky Eurostar a regionální vlaky se nepočítají. Neukáže-li žádný zdroj jeden ani druhý výsledek, zůstává tvrzení nerozhodnuté; konec časového okna samo o sobě neznamená NE."
      },
      "depends": {
       "on": "fr-tgv-nord-two-thirds-03",
@@ -2299,7 +2411,18 @@
        ]
       }
      },
-     "probability": 0.79
+     "probability": 0.79,
+     "wording_check": {
+      "at": "2026-12-31T20:35:00Z",
+      "flagged_by": [
+       "openai",
+       "google",
+       "xai"
+      ],
+      "changed": true,
+      "was": "YES if SNCF, or a news report quoting SNCF or its traffic information, says that at least one TGV (Inoui or Ouigo) scheduled on SNCF's northern axis (axe Nord) for Saturday 2 January 2027 is cancelled because of the train managers' strike; a published strike traffic plan for that day with fewer than all TGV trains running on the axis also counts. A plan covering the whole weekend counts for Saturday. NO if the strike is called off before Saturday with no cancellation, or if SNCF or news media report that all TGV on the axis run that day or that the strike cancels none. Cancellations attributed only to the storm, delays, Eurostar trains and regional trains do not count. If no source shows either outcome, the claim stays pending.",
+      "why": "Real: OpenAI and Google saw that a published strike plan followed by the strike being called off and full service restored would meet both YES and NO, and Google that a weekend plan could cut only Sunday trains; xAI saw a clash between 'stays pending' and the event window. A later SNCF statement before Saturday's first TGV now overrides an earlier plan, a weekend plan counts for Saturday unless SNCF says Saturday runs in full, and the window's end does not make it NO. What is forecast is unchanged."
+     }
     }
    ],
    "rank": 6
@@ -2491,7 +2614,7 @@
      "main": false,
      "label": "New Year's Concert below one million viewers on ORF 2",
      "text": "The second part of the New Year's Concert of 1 January 2027 on ORF 2 averages fewer than one million viewers in Austria, according to ORF.",
-     "criterion": "YES if the average number of viewers in Austria (average audience, \"Durchschnittsreichweite\", aged 12 and over) of the second part of the Vienna Philharmonic's New Year's Concert, broadcast live on ORF 2 on Friday 1 January 2027, as first published by ORF (press release on ots.at or der.orf.at) or by the news agency APA, is below 1,000,000. NO if it is 1,000,000 or more. Publication is expected on Saturday 2 January. The peak audience (\"bis zu\"), the first part, the interval film, the average of the whole concert, the overall reach, streaming views and repeats do not count. Later corrections and final weightings do not count. The claim stays pending while the average of the second part has not been published.",
+     "criterion": "YES if the average number of viewers in Austria (average audience, \"Durchschnittsreichweite\", aged 12 and over) of the second part of the Vienna Philharmonic's New Year's Concert, broadcast live on ORF 2 on Friday 1 January 2027, as first published by ORF (press release on ots.at or der.orf.at) or by the news agency APA, is below 1,000,000. NO if it is 1,000,000 or more. Publication is expected on Saturday 2 January. The peak audience (\"bis zu\"), the first part, the interval film, the average of the whole concert, the overall reach, streaming views and repeats do not count. Later corrections and final weightings do not count. A rounded figure that does not show on which side of 1,000,000 the average lies (such as \"rund eine Million\" or \"1,0 Millionen\") does not decide; the first published figure that does decides. The claim stays pending while the average of the second part has not been published; a figure first published after 3 January still decides, and the end of the event window does not by itself make the claim NO.",
      "resolution_source": "https://www.ots.at/suche?query=Neujahrskonzert+Marktanteil",
      "schedule": "speculative",
      "slip_class": "other-scheduled",
@@ -2508,7 +2631,7 @@
      "cs": {
       "label": "Novoroční koncert v ORF pod milionem diváků",
       "text": "Druhou část Novoročního koncertu 1. ledna 2027 sledovalo na stanici ORF 2 podle ORF průměrně méně než milion diváků v Rakousku.",
-      "criterion": "ANO, pokud je průměrný počet diváků v Rakousku (průměrná sledovanost, „Durchschnittsreichweite“, diváci od 12 let) druhé části Novoročního koncertu Vídeňských filharmoniků, vysílané živě na ORF 2 v pátek 1. ledna 2027, jak jej poprvé zveřejní ORF (tisková zpráva na ots.at nebo der.orf.at) nebo agentura APA, nižší než 1 000 000. NE, pokud činí 1 000 000 nebo více. Zveřejnění se čeká v sobotu 2. ledna. Nepočítá se nejvyšší okamžitá sledovanost („bis zu“), první část, přestávkový film, průměr celého koncertu, celkový zásah, zhlédnutí na internetu ani reprízy. K pozdějším opravám a konečnému převážení dat se nepřihlíží. Dokud průměr druhé části nebude zveřejněn, zůstává tvrzení nerozhodnuté."
+      "criterion": "ANO, pokud je průměrný počet diváků v Rakousku (průměrná sledovanost, „Durchschnittsreichweite“, diváci od 12 let) druhé části Novoročního koncertu Vídeňských filharmoniků, vysílané živě na ORF 2 v pátek 1. ledna 2027, jak jej poprvé zveřejní ORF (tisková zpráva na ots.at nebo der.orf.at) nebo agentura APA, nižší než 1 000 000. NE, pokud činí 1 000 000 nebo více. Zveřejnění se čeká v sobotu 2. ledna. Nepočítá se nejvyšší okamžitá sledovanost („bis zu“), první část, přestávkový film, průměr celého koncertu, celkový zásah, zhlédnutí na internetu ani reprízy. K pozdějším opravám a konečnému převážení dat se nepřihlíží. Zaokrouhlený údaj, z něhož nelze poznat, na které straně hranice 1 000 000 průměr leží (například „rund eine Million“ nebo „1,0 Millionen“), nerozhoduje; rozhoduje první zveřejněný údaj, z něhož to poznat lze. Dokud průměr druhé části nebude zveřejněn, zůstává tvrzení nerozhodnuté; údaj zveřejněný poprvé až po 3. lednu stále rozhoduje a konec časového okna samo o sobě neznamená NE."
      },
      "derived": {
       "from": "at-concert-audience-03",
@@ -2550,7 +2673,18 @@
        "from": "at-concert-audience-03"
       }
      },
-     "probability": 0.85
+     "probability": 0.85,
+     "wording_check": {
+      "at": "2026-12-31T20:35:00Z",
+      "flagged_by": [
+       "openai",
+       "google",
+       "xai"
+      ],
+      "changed": true,
+      "was": "YES if the average number of viewers in Austria (average audience, \"Durchschnittsreichweite\", aged 12 and over) of the second part of the Vienna Philharmonic's New Year's Concert, broadcast live on ORF 2 on Friday 1 January 2027, as first published by ORF (press release on ots.at or der.orf.at) or by the news agency APA, is below 1,000,000. NO if it is 1,000,000 or more. Publication is expected on Saturday 2 January. The peak audience (\"bis zu\"), the first part, the interval film, the average of the whole concert, the overall reach, streaming views and repeats do not count. Later corrections and final weightings do not count. The claim stays pending while the average of the second part has not been published.",
+      "why": "Real: OpenAI saw that a first report of 'around one million' would not show which side of the threshold the average lies; Google and xAI saw a clash between 'stays pending' and the window ending on 3 January if ORF publishes the second-part figure late. Said a rounded figure that does not settle the side does not decide, and that a later first publication still decides. What is forecast is unchanged."
+     }
     }
    ],
    "rank": 7
@@ -2881,6 +3015,22 @@
          "trace": "data/dossiers/2027-01-03/us-tesla-annual-record-03.research.json"
         }
        ]
+      },
+      "external_check": {
+       "at": "2026-12-31T20:25:00Z",
+       "providers": [
+        "openai",
+        "google"
+       ],
+       "facts_listed": 13,
+       "facts_confirmed": 4,
+       "added": [
+        "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf",
+        "https://live.euronext.com/en/financial-news/musks-tesla-set-end-delivery-slump-europe-gains-offset-china-us-declines"
+       ],
+       "reforecast": false,
+       "before": 0.54,
+       "note": "no decisive fact; confirmed facts added to the dossier for the morning run (PLANNER step 12.4); derived claim, so before is the published figure 0.54"
       }
      },
      "coherence_note": "The range is conditional on publication inside the window; this claim is NO if nothing is published by then, so its figure is the derived 0.591 × the chance of publication in the window 0.916.",
