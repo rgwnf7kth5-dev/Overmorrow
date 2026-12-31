@@ -1,0 +1,633 @@
+{
+  "edition": "2027-01-02",
+  "frozen_at": "2026-12-31T21:49:00+01:00",
+  "summary": "By the evening of 30 December French registrations already stood 12.3% above the whole of December 2025, so a rise in December is all but certain; the Ukrainian truce, Czech and German diesel were rechecked and stay as they were.",
+  "summary_cs": "Registrace nových aut ve Francii byly už večer 30. prosince o 12,3 % nad celým loňským prosincem, takže prosincový růst je téměř jistý; ukrajinské příměří a cena nafty v Česku a Německu byly přepočítány a zůstávají beze změny.",
+  "revisions": [
+    {
+      "claim": "fr-car-reg-dec-02",
+      "quantiles": {
+        "q10": 16.8,
+        "q50": 19.3,
+        "q90": 22.7667
+      },
+      "kind": "confirmation",
+      "reason": "L'argus and NGC-Data counted 194,112 new cars in December by the evening of 30 December, already 12.3% above the whole of December 2025 (172,927), and NGC's final counts have matched the PFA's within a few cars; only the last day (9,100 cars in 2025, 12,431 in 2024) remains. The page was first posted at 11:38 and last changed at 14:06 on 31 December; the afternoon update did not have it. New ensemble medians 19.2, 19.4 and 19.3 (ranges 16.4–23.0, 17.0–22.8, 17.0–22.5); the range is narrower than usual because the month is all but counted. The fact bears on the outcome; the release date is unchanged.",
+      "reason_cs": "L'argus a NGC-Data napočítaly do večera 30. prosince 194 112 nových aut za prosinec, už o 12,3 % víc než za celý prosinec 2025 (172 927), a konečné součty NGC se s údaji PFA dosud lišily jen o několik vozů; chybí jen poslední den (loni 9100 aut, předloni 12 431). Stránka vyšla 31. prosince v 11:38 a naposledy se změnila ve 14:06; odpolední aktualizace ji neměla. Nové mediány tří prognostiků 19,2, 19,4 a 19,3 (rozpětí 16,4–23,0, 17,0–22,8, 17,0–22,5); rozpětí je užší než obvykle, protože měsíc je téměř sečten. Nová skutečnost se týká výsledku, termín zveřejnění se nemění.",
+      "sources": [
+        {
+          "title": "L'argus, 31 Dec 2026: Les chiffres clés et les grands enseignements du marché automobile français en 2026 (NGC-Data count to the evening of 30 Dec)",
+          "url": "https://www.largus.fr/pros/actualite-automobile/les-chiffres-cles-et-les-grands-enseignements-du-marche-automobile-francais-en-2026-40024088.html"
+        }
+      ]
+    },
+    {
+      "claim": "fr-car-dec-growth-02",
+      "probability": 0.97,
+      "kind": "confirmation",
+      "reason": "Derived from the revised range: by the evening of 30 December December registrations (194,112, L'argus/NGC-Data) already exceeded the whole of December 2025 (172,927) by 12.3%, so the PFA's figure can only fall below zero through a counting error (forecasters' ranges all lie above +16%; capped at 97%).",
+      "reason_cs": "Odvozeno z upraveného rozpětí: prosincové registrace (194 112, L'argus/NGC-Data) už večer 30. prosince převyšovaly celý prosinec 2025 (172 927) o 12,3 %, takže údaj PFA může klesnout pod nulu jen chybou v počtech (rozpětí všech prognostiků leží nad +16 %; omezeno na 97 %).",
+      "sources": [
+        {
+          "title": "L'argus, 31 Dec 2026: NGC-Data count of December registrations to the evening of 30 Dec",
+          "url": "https://www.largus.fr/pros/actualite-automobile/les-chiffres-cles-et-les-grands-enseignements-du-marche-automobile-francais-en-2026-40024088.html"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "claim": "ua-clashes-count-02",
+      "at": "2026-12-31T21:42:40+01:00",
+      "agents": [
+        {
+          "role": "evidence",
+          "model": "claude-opus-5-5",
+          "at_blind": "2026-12-31T21:41:49+01:00",
+          "inputs_blind": [
+            "dossier",
+            "evening-facts"
+          ],
+          "q10_blind": 58,
+          "q50_blind": 90,
+          "q90_blind": 135,
+          "reason_blind": "The 22:00 interim for 31 Dec (first full truce day) is 96 and finals run 4-19 above it, so 31 Dec should end near 108, a little above Christmas day 1 (101). Christmas day 2 fell to 0.73 of day 1, which gives about 79; parity with day 1 gives about 108; centre between, near 90, with a wider upper tail for the hour after 23:01.",
+          "at": "2026-12-31T21:42:12+01:00",
+          "inputs": [
+            "dossier",
+            "evening-facts",
+            "signals"
+          ],
+          "q10": 52,
+          "q50": 87,
+          "q90": 133,
+          "reason": "Same arithmetic; shaded down because our centres for both Christmas truce days (109, 98) were above the outcomes (101, 74). Narrower than 4.1 scales because this truce's day-1 level is now measured and no breakdown is reported. The fact bears on the outcome, not on timing.",
+          "sources": [
+            "https://www.ukrinform.ua/rubric-ato/4200820-na-fronti-stalosa-96-zitknen-najbilse-na-pokrovskomu-napramku.html",
+            "https://www.ukrinform.net/rubric-ato/4200811-russia-has-violated-new-year-ceasefire-nearly-4000-times-general-staff.html"
+          ],
+          "factor": "outcome"
+        },
+        {
+          "role": "adversarial",
+          "model": "claude-fable-5-2",
+          "at_blind": "2026-12-31T21:42:12+01:00",
+          "inputs_blind": [
+            "dossier",
+            "reference-data",
+            "evening-facts"
+          ],
+          "q10_blind": 58,
+          "q50_blind": 88,
+          "q90_blind": 128,
+          "reason_blind": "Day 1 stood at 96 at 22:00, so it ends near 105, the 24 Dec level. Christmas day 2 was 0.73 of day 1 (about 77); against that, violations run at the first truce's rate, 30 Dec was 114 and the pre-truce level about 150, so day 2 may repeat day 1 (about 100). Centre 88, longer upper tail for erosion and the post-truce hour.",
+          "at": "2026-12-31T21:42:15+01:00",
+          "inputs": [
+            "dossier",
+            "reference-data",
+            "evening-facts",
+            "signals"
+          ],
+          "q10": 57,
+          "q50": 87,
+          "q90": 127,
+          "reason": "The truce runs at the Christmas level, so day 2 centres between 77 and 100; case record (centres 109 and 98 above outcomes 101 and 74) argues one clash lower. Range 2.0 scales because truce days scatter far less than ordinary days. Bears on the outcome.",
+          "p_held": 0.97,
+          "factor": "outcome"
+        },
+        {
+          "role": "anchor",
+          "model": "claude-opus-5-5",
+          "at": "2026-12-31T21:42:34+01:00",
+          "inputs": [
+            "dossier",
+            "reference-data",
+            "evening-facts",
+            "signals"
+          ],
+          "q10": 55,
+          "q50": 86,
+          "q90": 135,
+          "reason": "Anchor: day 1 closes near 106 (96 + usual 4-19); Christmas day-2 ratio 0.73 gives about 77; 0.60 x pre-truce 150 gives 90; dossier reference 95; blend about 86. Fat upper tail for the hour after 23:01 and a breakdown. Case record argues against centring higher. Bears on the outcome.",
+          "p_held": 0.95,
+          "sources": [
+            "https://www.ukrinform.ua/rubric-ato/4200820-na-fronti-stalosa-96-zitknen-najbilse-na-pokrovskomu-napramku.html",
+            "https://www.ukrinform.net/rubric-ato/4200811-russia-has-violated-new-year-ceasefire-nearly-4000-times-general-staff.html",
+            "https://www.ukrinform.net/rubric-ato/4199034-general-staff-reports-74-combat-clashes-on-front-line-over-past-day.html"
+          ],
+          "factor": "outcome"
+        }
+      ],
+      "quantiles": {
+        "q10": 54.6667,
+        "q50": 86.6667,
+        "q90": 131.6667
+      },
+      "note": "New fact: the General Staff's 22:00 update counted 96 clashes on 31 December, the first full truce day (final likely 100-115), about the Christmas day-1 level; no extension or collapse. Medians 87, 87, 86 against 89.7 in force: the centre barely moves; the forecasters' narrower range (2.2 scales) is below the 4.1-scale minimum, and widened to it the range is the one in force. No revision.",
+      "sources": [
+        "https://www.ukrinform.ua/rubric-ato/4200820-na-fronti-stalosa-96-zitknen-najbilse-na-pokrovskomu-napramku.html",
+        "https://www.ukrinform.net/rubric-ato/4200811-russia-has-violated-new-year-ceasefire-nearly-4000-times-general-staff.html"
+      ]
+    },
+    {
+      "claim": "fr-car-reg-dec-02",
+      "at": "2026-12-31T21:46:40+01:00",
+      "agents": [
+        {
+          "role": "evidence",
+          "model": "claude-opus-5-5",
+          "at_blind": "2026-12-31T21:41:49+01:00",
+          "inputs_blind": [
+            "dossier",
+            "evening-facts"
+          ],
+          "q10_blind": 16,
+          "q50_blind": 19.2,
+          "q90_blind": 22.8,
+          "reason_blind": "NGC counted 194,112 by the evening of 30 Dec, already +12.3% on the whole of Dec 2025. 31 Dec added 9,100 (2025) and 12,431 (2024); in 2024 the 30 Dec evening count plus the 31st equalled the final. That gives +17.5% to +19.4%, more with the malus and premium deadline.",
+          "at": "2026-12-31T21:45:48+01:00",
+          "inputs": [
+            "dossier",
+            "evening-facts",
+            "signals"
+          ],
+          "q10": 16.4,
+          "q50": 19.2,
+          "q90": 23,
+          "reason": "Final = (194,112 + about 12k on the last day) / 172,927 - 1 = about +19.2%; upper tail widened after the red team for a 15-19k last day (malus, premium top-up, Tesla quarter-end), not to an ordinary month-end because 31 Dec was a working day in 2024 and 2025 too. Narrow range because about 94% of the month is counted and NGC tracks PFA within a few cars. Bears on the outcome.",
+          "rounds": [
+            {
+              "at": "2026-12-31T21:42:12+01:00",
+              "q10": 16.4,
+              "q50": 19.1,
+              "q90": 22.4
+            }
+          ],
+          "sources": [
+            "https://www.largus.fr/pros/actualite-automobile/les-chiffres-cles-et-les-grands-enseignements-du-marche-automobile-francais-en-2026-40024088.html"
+          ],
+          "factor": "outcome"
+        },
+        {
+          "role": "adversarial",
+          "model": "claude-fable-5-2",
+          "at_blind": "2026-12-31T21:42:12+01:00",
+          "inputs_blind": [
+            "dossier",
+            "reference-data",
+            "evening-facts"
+          ],
+          "q10_blind": 17,
+          "q50_blind": 19.2,
+          "q90_blind": 22,
+          "reason_blind": "194,112/172,928 = 1.1225, consistent. Last day scaled for a 12% larger market and the 1 Jan deadlines: 12,000 (8,900-16,200) gives +19.2% (+17.4% to +21.6%). The NGC-vs-PFA gap is a few cars; slightly wider tails for a misread of what the count covers.",
+          "at": "2026-12-31T21:46:04+01:00",
+          "inputs": [
+            "dossier",
+            "reference-data",
+            "evening-facts",
+            "signals"
+          ],
+          "q10": 17,
+          "q50": 19.4,
+          "q90": 22.8,
+          "reason": "Last day centre 12,500 (+19.5%, shaded to 19.4), low 8,500, high 18,000 (+22.7%) after the red team; a full 19k month-end has not occurred on a 31 Dec in the two years we have. We have been too timid on stats releases; here the count is all but in. Range 0.77 scales. Bears on the outcome.",
+          "p_held": 0.87,
+          "rounds": [
+            {
+              "at": "2026-12-31T21:42:15+01:00",
+              "q10": 17,
+              "q50": 19.2,
+              "q90": 22
+            }
+          ],
+          "factor": "outcome"
+        },
+        {
+          "role": "anchor",
+          "model": "claude-opus-5-5",
+          "at": "2026-12-31T21:46:29+01:00",
+          "inputs": [
+            "dossier",
+            "reference-data",
+            "evening-facts",
+            "signals"
+          ],
+          "q10": 17,
+          "q50": 19.3,
+          "q90": 22.5,
+          "reason": "Anchor: 194,112 plus a last day of about 12,200 = 206,300, +19.3%; q90 widened after the red team to about 17,800 on the day (+22.5%), q10 about 8,300 (+17.0%). NGC finals match PFA within a few cars. Bears on the outcome; PFA posted on 7 of 8 holiday 1sts.",
+          "p_held": 0.95,
+          "rounds": [
+            {
+              "at": "2026-12-31T21:42:34+01:00",
+              "q10": 17,
+              "q50": 19.2,
+              "q90": 21.8
+            }
+          ],
+          "sources": [
+            "https://www.largus.fr/pros/actualite-automobile/les-chiffres-cles-et-les-grands-enseignements-du-marche-automobile-francais-en-2026-40024088.html"
+          ],
+          "factor": "outcome"
+        }
+      ],
+      "quantiles": {
+        "q10": 16.8,
+        "q50": 19.3,
+        "q90": 22.7667
+      },
+      "red_team": {
+        "model": "claude-opus-5-5",
+        "at": "2026-12-31T21:44:43+01:00",
+        "case_morning": "Almost nothing is left of it: only an unreliable interim count or a different PFA definition would save -3.67/12.17/27.33, and NGC finals matched PFA within 1-12 cars in three checked months; the month is already +12.25% with one day to go and days do not subtract registrations.",
+        "case_further": "The top may be too tight: ordinary month-ends add 19-20k and 1 Jan brings the malus step and the end of the premium top-up, plus Tesla's quarter-end; a 19k day gives +23.3%. Suggested 16.5/19.3/23.2, binary at the 97% cap.",
+        "stronger": "The revision is clearly right; the case for going further is stronger only at the top. The forecasters reran with that point and widened q90 to 22.5-23.0 (31 Dec was a working day in 2024 and 2025 too, with 12,431 and 9,100).",
+        "unweighed_facts": "Ordinary month-end weights and the 1 Jan deadlines were not used to size the upper tail: sent back, the three widened q90. Timing (PFA posted 1 May 2026 a day late; the claim then waits for first publication) and the 2019-comparison format do not change the figure.",
+        "factor": "outcome"
+      },
+      "sources": [
+        "https://www.largus.fr/pros/actualite-automobile/les-chiffres-cles-et-les-grands-enseignements-du-marche-automobile-francais-en-2026-40024088.html"
+      ]
+    },
+    {
+      "claim": "fr-car-dec-growth-02",
+      "at": "2026-12-31T21:46:40+01:00",
+      "agents": [
+        {
+          "role": "evidence",
+          "model": "claude-opus-5-5",
+          "at": "2026-12-31T21:45:48+01:00",
+          "inputs": [
+            "dossier",
+            "evening-facts",
+            "signals"
+          ],
+          "p": 1,
+          "reason": "Derived from the forecaster's interval 16.4/19.2/23 as P(value > 0.005)."
+        },
+        {
+          "role": "adversarial",
+          "model": "claude-fable-5-2",
+          "at": "2026-12-31T21:46:04+01:00",
+          "inputs": [
+            "dossier",
+            "reference-data",
+            "evening-facts",
+            "signals"
+          ],
+          "p": 1,
+          "reason": "Derived from the forecaster's interval 17/19.4/22.8 as P(value > 0.005)."
+        },
+        {
+          "role": "anchor",
+          "model": "claude-opus-5-5",
+          "at": "2026-12-31T21:46:29+01:00",
+          "inputs": [
+            "dossier",
+            "reference-data",
+            "evening-facts",
+            "signals"
+          ],
+          "p": 1,
+          "reason": "Derived from the forecaster's interval 17/19.3/22.5 as P(value > 0.005)."
+        }
+      ],
+      "combined": 0.97,
+      "derived_from": "fr-car-reg-dec-02",
+      "derived_p": 1,
+      "decomposition": {
+        "morning": {
+          "p_held": null,
+          "p_if_held": 0.84
+        },
+        "evening": {
+          "p_held": 0.91,
+          "p_if_held": 0.97
+        },
+        "note": "Geometric mean of the adversarial (0.87) and anchor (0.95) chances that the PFA posts on 1 January; a later post leaves the claim pending until first publication, so a slip does not make it fail. The new fact moves p_if_held only."
+      }
+    },
+    {
+      "claim": "cz-ccs-diesel-02",
+      "at": "2026-12-31T21:46:40+01:00",
+      "agents": [
+        {
+          "role": "evidence",
+          "model": "claude-opus-5-5",
+          "at_blind": "2026-12-31T21:41:49+01:00",
+          "inputs_blind": [
+            "dossier",
+            "evening-facts"
+          ],
+          "q10_blind": 39.45,
+          "q50_blind": 39.95,
+          "q90_blind": 40.7,
+          "reason_blind": "39.48 on 30 Dec; wholesale falling, so 31 Dec about 39.45. Earlier excise rises gave +0.71/+0.77 on day one, with rising wholesale; now a holiday, low-tax stock and Globus delaying, so about +0.45.",
+          "at": "2026-12-31T21:45:48+01:00",
+          "inputs": [
+            "dossier",
+            "evening-facts",
+            "signals"
+          ],
+          "q10": 39.45,
+          "q50": 39.98,
+          "q90": 40.7,
+          "reason": "After the red team: in July the big networks repriced on day one (+0.77 average) and Globus weighs little, so the centre goes up from 39.90; not to 40.03 because margins are about 1.2 wider since 23 Dec with wholesale down. Bears on the outcome.",
+          "rounds": [
+            {
+              "at": "2026-12-31T21:42:12+01:00",
+              "q10": 39.4,
+              "q50": 39.9,
+              "q90": 40.65
+            }
+          ],
+          "sources": [
+            "https://www.ceskenoviny.cz/zpravy/prodeje-nafty-na-cerpacich-stanicich-pred-koncem-regulace-mirne-vzrostly/2921316"
+          ],
+          "factor": "outcome"
+        },
+        {
+          "role": "adversarial",
+          "model": "claude-fable-5-2",
+          "at_blind": "2026-12-31T21:42:12+01:00",
+          "inputs_blind": [
+            "dossier",
+            "reference-data",
+            "evening-facts"
+          ],
+          "q10_blind": 39.58,
+          "q50_blind": 40.05,
+          "q90_blind": 40.88,
+          "reason_blind": "Base 39.48; July's +0.77 partly cap release while the average now sits 1.04 below the cap; wholesale slipping, holiday, low-tax stock, Globus not raising on 1 Jan: 20-30% first-day pass-through, +0.57 = 40.05.",
+          "at": "2026-12-31T21:46:04+01:00",
+          "inputs": [
+            "dossier",
+            "reference-data",
+            "evening-facts",
+            "signals"
+          ],
+          "q10": 39.58,
+          "q50": 40.05,
+          "q90": 40.92,
+          "reason": "The red team's points pull both ways and roughly cancel; centre unchanged at 40.05, q90 up for Brent-sized network repricing. P(>=40.00) about 54%. Bears on the outcome, weakly.",
+          "p_held": 0.6,
+          "rounds": [
+            {
+              "at": "2026-12-31T21:42:15+01:00",
+              "q10": 39.58,
+              "q50": 40.05,
+              "q90": 40.88
+            }
+          ],
+          "factor": "outcome"
+        },
+        {
+          "role": "anchor",
+          "model": "claude-opus-5-5",
+          "at": "2026-12-31T21:46:29+01:00",
+          "inputs": [
+            "dossier",
+            "reference-data",
+            "evening-facts",
+            "signals"
+          ],
+          "q10": 39.38,
+          "q50": 40.08,
+          "q90": 41,
+          "reason": "Stand-in 40.22 (39.48 + mean first-day +0.74). Round 1 cut pass-through to 22% for Globus (40.02); the red team showed Globus was overweighted against July's network repricing, while margins are about 1.2 wider: halfway, +0.60, centre 40.08, P about 55%. Bears on the outcome.",
+          "p_held": 0.75,
+          "rounds": [
+            {
+              "at": "2026-12-31T21:42:34+01:00",
+              "q10": 39.35,
+              "q50": 40.02,
+              "q90": 40.95
+            }
+          ],
+          "sources": [
+            "https://www.ceskenoviny.cz/zpravy/prodeje-nafty-na-cerpacich-stanicich-pred-koncem-regulace-mirne-vzrostly/2921316"
+          ],
+          "factor": "outcome"
+        }
+      ],
+      "quantiles": {
+        "q10": 39.47,
+        "q50": 40.0367,
+        "q90": 40.8733
+      },
+      "red_team": {
+        "model": "claude-opus-5-5",
+        "at": "2026-12-31T21:44:43+01:00",
+        "case_morning": "Globus has about 15 stations and little weight in a CCS card average; on the July 2026 day one after the same +2.35 duty the big networks repriced at once (MOL +3.60, Orlen and EuroOil +2.00, OMV +1.00) and the average rose +0.77 despite low-tax stock; 40.00 needs only +0.52 (22%), below every earlier episode; holiday and falling wholesale were already in the morning 40.10.",
+        "case_further": "July's +0.77 followed a +3 CZK wholesale week; since 23 Dec ČEPRO is down about 0.97 with VAT while CCS rose 0.20, so margins are about 1.2 wider; holiday, low-tax stock and analysts all speak of the first days: day one +0.25 to +0.45, P about 40%.",
+        "stronger": "Neither wins clearly; the proposed 7-point cut (to 50%) rests mainly on Globus and goes too far. About a quarter of it is justified: centre about 40.03, P about 53%.",
+        "unweighed_facts": "July day-one network repricing (against Globus) and the widened retail margin (for Globus) were not quantified; sent back, the three forecasters reran: 39.98, 40.05, 40.08, P 49/56/56%, combined 54% against 57% in force, below the threshold. Timing risk unchanged: the CCS table has skipped every Friday since 1 December.",
+        "factor": "outcome"
+      },
+      "note": "Round 1 (39.4433/39.99/40.8267, derived 50%) was sent back by the red team; round 2 gives 54% for >= 40.00 against 57% in force: below the threshold, no revision.",
+      "sources": [
+        "https://www.ceskenoviny.cz/zpravy/prodeje-nafty-na-cerpacich-stanicich-pred-koncem-regulace-mirne-vzrostly/2921316"
+      ]
+    },
+    {
+      "claim": "cz-ccs-diesel-4000-02",
+      "at": "2026-12-31T21:46:40+01:00",
+      "agents": [
+        {
+          "role": "evidence",
+          "model": "claude-opus-5-5",
+          "at": "2026-12-31T21:45:48+01:00",
+          "inputs": [
+            "dossier",
+            "evening-facts",
+            "signals"
+          ],
+          "p": 0.4893,
+          "reason": "Derived from the forecaster's interval 39.45/39.98/40.7 as P(value > 39.995)."
+        },
+        {
+          "role": "adversarial",
+          "model": "claude-fable-5-2",
+          "at": "2026-12-31T21:46:04+01:00",
+          "inputs": [
+            "dossier",
+            "reference-data",
+            "evening-facts",
+            "signals"
+          ],
+          "p": 0.5596,
+          "reason": "Derived from the forecaster's interval 39.58/40.05/40.92 as P(value > 39.995)."
+        },
+        {
+          "role": "anchor",
+          "model": "claude-opus-5-5",
+          "at": "2026-12-31T21:46:29+01:00",
+          "inputs": [
+            "dossier",
+            "reference-data",
+            "evening-facts",
+            "signals"
+          ],
+          "p": 0.5618,
+          "reason": "Derived from the forecaster's interval 39.38/40.08/41 as P(value > 39.995)."
+        }
+      ],
+      "combined": 0.5376,
+      "derived_from": "cz-ccs-diesel-02",
+      "derived_p": 0.5376,
+      "decomposition": {
+        "evening": {
+          "p_held": 0.67,
+          "p_if_held": 0.5376
+        },
+        "note": "p_held (adversarial 0.6, anchor 0.75): the CCS table has skipped Fridays since 1 December, so a figure for 1 January may come only through ČTK; the Globus statement bears on p_if_held (the level), not on timing."
+      }
+    },
+    {
+      "claim": "de-diesel-average-jan01-02",
+      "at": "2026-12-31T21:42:40+01:00",
+      "agents": [
+        {
+          "role": "evidence",
+          "model": "claude-opus-5-5",
+          "at_blind": "2026-12-31T21:41:49+01:00",
+          "inputs_blind": [
+            "dossier",
+            "evening-facts"
+          ],
+          "q10_blind": 2.16,
+          "q50_blind": 2.228,
+          "q90_blind": 2.29,
+          "reason_blind": "Tankerkönig 2.089 at 17:01 (+2.0 ct); ADAC 31 Dec near 2.09. Three-day pass-through of 14.9 ct from 29 Dec: 2.075 + 0.149 = 2.224.",
+          "at": "2026-12-31T21:42:12+01:00",
+          "inputs": [
+            "dossier",
+            "evening-facts",
+            "signals"
+          ],
+          "q10": 2.152,
+          "q50": 2.232,
+          "q90": 2.308,
+          "reason": "2.224 plus a little for the extra cent of pre-rise; pre-rise mostly substitutes for the jump on the day, so the move is small. Bears on the outcome.",
+          "sources": [
+            "https://www.tankerkoenig.de/marktbriefing"
+          ],
+          "factor": "outcome"
+        },
+        {
+          "role": "adversarial",
+          "model": "claude-fable-5-2",
+          "at_blind": "2026-12-31T21:42:12+01:00",
+          "inputs_blind": [
+            "dossier",
+            "reference-data",
+            "evening-facts"
+          ],
+          "q10_blind": 2.145,
+          "q50_blind": 2.22,
+          "q90_blind": 2.3,
+          "reason_blind": "ADAC 31 Dec about 2.087; day-of-change moves +8.7/+10.0 at endings, 13.6/14.6 at starts: 2.087 + 13.5 = 2.222. Low case slow holiday pass-through 2.175; high case midnight rises and quota 2.29-2.30.",
+          "at": "2026-12-31T21:42:15+01:00",
+          "inputs": [
+            "dossier",
+            "reference-data",
+            "evening-facts",
+            "signals"
+          ],
+          "q10": 2.145,
+          "q50": 2.22,
+          "q90": 2.3,
+          "reason": "The +2.0 ct confirms a modest pre-rise, so 1 Jan depends on the day's own jump: 2.22, slightly under the figure in force; Brent only keeps the upper tail. P(>2.2005) about 62%.",
+          "p_held": 0.85,
+          "factor": "outcome"
+        },
+        {
+          "role": "anchor",
+          "model": "claude-opus-5-5",
+          "at": "2026-12-31T21:42:34+01:00",
+          "inputs": [
+            "dossier",
+            "reference-data",
+            "evening-facts",
+            "signals"
+          ],
+          "q10": 2.15,
+          "q50": 2.237,
+          "q90": 2.322,
+          "reason": "Stand-in 2.224; pre-tax level for 31 Dec about 2.085; day-of jumps at rebate starts or full pass-through give 2.22-2.25, endings alone 2.18; centre up 0.2 ct. Bears on the outcome.",
+          "p_held": 0.88,
+          "sources": [
+            "https://www.tankerkoenig.de/marktbriefing"
+          ],
+          "factor": "outcome"
+        }
+      ],
+      "quantiles": {
+        "q10": 2.149,
+        "q50": 2.2297,
+        "q90": 2.31
+      },
+      "note": "New fact: Tankerkönig 2.089 at 17:01 on 31 Dec, +2.0 ct on the day (the afternoon used +1.0 ct at 05:01). Medians 2.232, 2.220, 2.237 against 2.2347 in force; derived P(>2.2005) 67.9% against 68%. No revision.",
+      "sources": [
+        "https://www.tankerkoenig.de/marktbriefing"
+      ]
+    },
+    {
+      "claim": "de-diesel-above-220-02",
+      "at": "2026-12-31T21:42:40+01:00",
+      "agents": [
+        {
+          "role": "evidence",
+          "model": "claude-opus-5-5",
+          "at": "2026-12-31T21:42:12+01:00",
+          "inputs": [
+            "dossier",
+            "evening-facts",
+            "signals"
+          ],
+          "p": 0.6931,
+          "reason": "Derived from the forecaster's interval 2.152/2.232/2.308 as P(value > 2.2005)."
+        },
+        {
+          "role": "adversarial",
+          "model": "claude-fable-5-2",
+          "at": "2026-12-31T21:42:15+01:00",
+          "inputs": [
+            "dossier",
+            "reference-data",
+            "evening-facts",
+            "signals"
+          ],
+          "p": 0.6305,
+          "reason": "Derived from the forecaster's interval 2.145/2.22/2.3 as P(value > 2.2005)."
+        },
+        {
+          "role": "anchor",
+          "model": "claude-opus-5-5",
+          "at": "2026-12-31T21:42:34+01:00",
+          "inputs": [
+            "dossier",
+            "reference-data",
+            "evening-facts",
+            "signals"
+          ],
+          "p": 0.7046,
+          "reason": "Derived from the forecaster's interval 2.15/2.237/2.322 as P(value > 2.2005)."
+        }
+      ],
+      "combined": 0.6786,
+      "derived_from": "de-diesel-average-jan01-02",
+      "derived_p": 0.6786
+    }
+  ],
+  "meta": {
+    "facts": "Evening sweep 21:37-21:39 CET by three research agents (about 57 searches and page reads), plus one check of the L'argus page; ensemble 21:41-21:47; red team 21:44.",
+    "unreachable": [
+      "https://www.pravda.com.ua (403)",
+      "https://www.irozhlas.cz (exit 2)",
+      "novinky.cz economy section (404)"
+    ],
+    "note": "Pavel address (no Castle preview; broadcast unchanged), EET 2.0 (no new count or briefing notice; latest registrations over 206,000 on 29 Dec), the chip act, China's countermeasure and the Vienna concert (windows already open): no material new fact, no recomputation."
+  }
+}
