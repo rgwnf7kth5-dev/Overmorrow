@@ -1,0 +1,458 @@
+{
+ "edition": "2027-01-03",
+ "frozen_at": "2027-01-01T12:28:00+01:00",
+ "summary": "ADAC reports the full tax rise in German petrol prices on New Year's morning; the E10 forecast for Saturday moves up.",
+ "summary_cs": "ADAC hlásí, že ceny benzinu v Německu už na Nový rok ráno obsahují celé zvýšení daně; odhad pro sobotní E10 roste.",
+ "revisions": [
+  {
+   "claim": "de-e10-average-jan02-03",
+   "quantiles": {
+    "q10": 1.9631,
+    "q50": 2.0287,
+    "q90": 2.0943
+   },
+   "kind": "forecast",
+   "reason": "ADAC reported on New Year's morning that the whole tax rise was already in pump prices, with Super E10 at 2.053 euros at 08:15, so the expected Saturday daily average moves up by about three cents (forecasters' medians: 2.028, 2.03, 2.028).",
+   "reason_cs": "ADAC na Nový rok ráno uvedl, že ceny u pump už obsahují celé zvýšení daně a Super E10 stál v 8.15 v průměru 2,053 eura; očekávaný sobotní denní průměr se proto zvyšuje zhruba o tři centy (mediány prognostiků: 2,028; 2,03; 2,028).",
+   "sources": [
+    {
+     "title": "ADAC, 1 January 2027: Preissprung an Neujahr (E10 2.053 euros at 08:15)",
+     "url": "https://www.adac.de/news/aktueller-spritpreis/"
+    }
+   ]
+  },
+  {
+   "claim": "de-e10-above-200-03",
+   "probability": 0.71,
+   "kind": "forecast",
+   "reason": "ADAC reported that Super E10 already cost 2.053 euros at 08:15 on 1 January, with the whole tax rise passed on; derived from the revised range (forecasters: 0.85, 0.83, 0.704).",
+   "reason_cs": "ADAC uvedl, že Super E10 stál 1. ledna v 8.15 už 2,053 eura a celé zvýšení daně se promítlo do cen; odvozeno z upraveného rozpětí (prognostici: 0,85; 0,83; 0,704).",
+   "sources": [
+    {
+     "title": "ADAC, 1 January 2027: Preissprung an Neujahr (E10 2.053 euros at 08:15)",
+     "url": "https://www.adac.de/news/aktueller-spritpreis/"
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "claim": "de-e10-average-jan02-03",
+   "at": "2027-01-01T12:28:00+01:00",
+   "agents": [
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-6",
+     "at_blind": "2027-01-01T12:23:52+01:00",
+     "inputs_blind": [
+      "own-research",
+      "dossier",
+      "afternoon-facts"
+     ],
+     "q10_blind": 1.993,
+     "q50_blind": 2.028,
+     "q90_blind": 2.063,
+     "reason_blind": "see work/2027-01-03/agents/evidence-blind.json",
+     "sources_blind": [
+      "https://www.tagesspiegel.de/wirtschaft/dpa-autofahren-adac-spritpreise-sind-zum-jahresende-gestiegen-16465476.html",
+      "https://web.de/magazine/wirtschaft/rekordtankjahr-endet-2027-43060638",
+      "https://www.ceskenoviny.cz/zpravy/pohonne-hmoty-u-cerpacich-stanic-v-cesku-prestaly-zlevnovat/2920912",
+      "https://www.novinky.cz/clanek/ekonomika-cas-natankovat-regulace-cen-u-pump-konci-zdrazi-hlavne-nafta-40615685",
+      "https://www.adac.de/news/aktueller-spritpreis/",
+      "https://www.kurzy.cz/grafy/obecne-nafta-maximalni-ceny/"
+     ],
+     "at": "2027-01-01T12:24:25+01:00",
+     "inputs": [
+      "own-research",
+      "dossier",
+      "afternoon-facts",
+      "signals"
+     ],
+     "q10": 1.994,
+     "q50": 2.028,
+     "q90": 2.062,
+     "p": 0.85,
+     "reason": "DE: ADAC's 08:15 New Year reading (2.053, almost 17 ct above the previous evening) shows that the whole tax step had already passed through on day one. The claim counts a daily average, which is probably a couple of cents below a morning reading now that the noon rule is gone, and competition may erode a little by Saturday; Brent's +7% on 31 Dec pushes the other way. Centre 2.028, sd about 2.6 ct, so P(>=2.001) is 0.85. The signals add no market or outside probability, and the case record holds no petrol claim (2 resolved binaries, both unrelated), so I take almost nothing from it beyond a slight nudge toward confidence. CZ: the CCS average for 31 Dec was 39.43. ČEPRO's wholesale list price passed on the full duty plus 0.27 on 1 Jan, and crude jumped. Against that, stations hold fuel taxed at the lower rate, it is a holiday weekend, and Globus guides to a mild, gradual rise, so I expect partial pass-through by Sunday. Centre 41.10. From our earlier figures: 12 of 12 CCS and cap ranges in this case landed inside, with centres within about 0.4, so I narrowed the interval slightly (sd about 0.67). The 'too timid' note does not justify going further on the binary, because 41.00 sits almost at my median and no 1-Jan pump data exist yet, so P(>=41.00) is 0.56."
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2027-01-01T12:23:48+01:00",
+     "inputs_blind": [
+      "dossier",
+      "afternoon-facts"
+     ],
+     "q10_blind": 1.99,
+     "q50_blind": 2.029,
+     "q90_blind": 2.062,
+     "reason_blind": "DE E10: the snapshot shows full pass-through at 08:15 (evening base ~1.885 + 17 ct), and in both earlier rebate endings day two was not below day one (2.027 in 2022; about 2.03 on 2 July 2026), while Brent rose 7% on 31 Dec and quota costs add upward pressure; so the morning centre of 1.999 is too low. I shade the centre about 2.5 ct under the snapshot for a returning intraday decline and Saturday competition, giving 2.029 and about 19% at or below 2.000. CZ diesel: ČEPRO passed the full duty plus 0.27 into the list price on 1 January and crude jumped, so direction is clear, but timing over a holiday weekend is not; starting 5 haléř lower with no evidence of repricing, I put the centre a little under 41 (about +1.50, 64% of the step) with a wide band, and 46% for 41.00 or more, below the morning's 56%.",
+     "at": "2027-01-01T12:24:53+01:00",
+     "inputs": [
+      "dossier",
+      "afternoon-facts",
+      "signals"
+     ],
+     "q10": 1.992,
+     "q50": 2.03,
+     "q90": 2.062,
+     "p": 0.83,
+     "reason": "DE E10: full pass-through was already in prices at 08:15 on day one, day two was not below day one after either earlier rebate ending (2.027 in 2022, about 2.03 on 2 July 2026), and Brent rose 7% on 31 Dec, so the morning centre of 1.999 is too low; I keep about 2.5 ct of discount to the snapshot for a returning intraday decline and Saturday competition, centre 2.030, 83% above 2.000. The signals add no market or outside probability; from our earlier figures in this case I take that outcomes ran about 11 points more often yes than we said (only 2 resolved), which supports not shading the German figure further down, so I moved it up 2 points from my blind 81%. CZ diesel: ČEPRO put the full duty plus 0.27 into its list price on 1 January and crude jumped, so direction is clear but timing over a holiday weekend is not; centre 40.95 (+1.52, 65% of the step), 47% for 41.00 or more, below the morning's 56%. From our earlier figures I take that every one of 14 resolved ranges in this case held the outcome (so I narrow the band slightly rather than widen it) and that we have been 12 points too low on yes and too timid in this class; but that record comes from cap-setting days, not a tax step over a holiday weekend, and with the centre 5 haléř from the threshold there is no honest basis for a bolder call, so I add only 1 point to my blind 46%. p_held 0.99: the price exists whatever happens and a missing table row leaves the claim pending, not NO.",
+     "case_against": "DE: 2.053 is one 08:15 snapshot on the first morning, not a daily average; with the 12-Uhr rule gone the old pattern (morning peak, slide through the day, evening low, daily mean some cents under the morning level) can return, so 2.00-2.02 on Saturday is reachable without a real retreat. ADAC calls the tax-justified rise 'ausgereizt'; stations hold low-tax stock, traffic is thin after the 31 Dec rush, and the price cap from 6 Jan discourages overshoot. ADAC may publish no Saturday figure (claim then pending). CZ: the last average fell again to 39.43, so +1.57 (67% of the 2.35 step) is needed by day three and no report of actual repricing on 1 January exists; the fast precedents (July 2026, Aug 2023) were working days with soaring wholesale, this is a holiday Friday plus weekend with few deliveries, low-duty stock, Globus 'not on 1 January, only mild', XTB +1 to +2 at first, and only 1.42 of 2.35 arrived by day three in the October reverse case. The table may carry no Sunday row."
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-6",
+     "at": "2027-01-01T12:23:44+01:00",
+     "inputs": [
+      "dossier",
+      "signals",
+      "afternoon-facts",
+      "models.mjs"
+     ],
+     "q10": 1.9624,
+     "q50": 2.028,
+     "q90": 2.0936,
+     "p": 0.704,
+     "reason": "E10: the centre moves from the 1.854 + 0.819 x 16.7 ct stand-in to ADAC's 08:15 snapshot on 1 Jan, 2.053, where the tax is fully passed through (ADAC says the rise is 'ausgereizt'). Less 3.0 ct, my estimate of how far the daily average sits below an early-morning snapshot now that the noon rule is gone and the old pattern (morning highs, evening lows) can come back. Plus 0.5 ct drift to Saturday: Brent +7% on 31 Dec and TIV's call for further rises, partly offset by competition after the jump and by stock bought at the lower tax. Centre 2.028, scale 0.032, factor 1.6; P(>2.0005) 70.4% from the same two-piece normal. Slip class none, so no p_held; the risk that ADAC publishes no Saturday figure only leaves the claim pending. CZ diesel: re-base the stand-in on 39.43 (31 Dec) instead of 39.48 (-0.05). Other things move it too: the overnight ČEPRO list price makes the evening's -0.31 wholesale deduction obsolete (+0.31), and ČEPRO passed on 0.27 CZK ex VAT above the duty step (0.33 incl. VAT x 65% = +0.21). In other words 39.43 + 0.65 x 2.67 (full ČEPRO step incl. VAT) = 41.17. Scale 0.60, factor 1.6 as in the dossier; P(>=41.00, cut 40.995) 57.2%, conditional on publication, with stats-release p_held ~0.99. No pump reports for 1 Jan yet. Case record: the earlier claims in both cases were mostly right. In CZ our yes/no calls ran about 12 points short of yes and the type record says we were too timid, but with the centre only 0.3 sd above the cut and no 1 Jan pump data, I hold at 57% rather than push further.",
+     "missing_blind": "the anchor works from the signals and has no blind estimate"
+    }
+   ],
+   "quantiles": {
+    "q10": 1.9631,
+    "q50": 2.0287,
+    "q90": 2.0943
+   },
+   "quantiles_mean": {
+    "q10": 1.9828,
+    "q50": 2.0287,
+    "q90": 2.0725
+   },
+   "combination": "mean of the three forecasters' quantiles, widened symmetrically about the mean median to the minimum width 0.1312 (4.1 scales)",
+   "disagreement": {
+    "spread_p": 0.146,
+    "note": "All three moved on the same ADAC 08:15 snapshot and differ mainly on the gap between a morning reading and the daily average (2.5-3 ct); close to one opinion. No market exists."
+   },
+   "market_search": {
+    "at": "2027-01-01T12:28:00+01:00",
+    "checked": [
+     "morning search on record (data/editions/2027-01-03.json)"
+    ],
+    "note": "No market on German pump prices."
+   },
+   "decomposition": {
+    "p_held_morning": 0.99,
+    "p_held_afternoon": 0.99,
+    "note": "slip_class none; the new fact moves only the outcome (the price level). Morning P(>2.000) 0.49, afternoon 0.71."
+   },
+   "red_team": {
+    "model": "claude-opus-5-6",
+    "case_morning": "2.053 is one snapshot taken at 08:15, near the top of the day. The claim counts ADAC's all-day average for Saturday. With the noon rule gone, the pre-2020s pattern (high overnight and in the early morning, falling through the day to an evening low) can come back, and its daily range was often near 10 ct. A daily average 3-5 ct below the morning reading puts Saturday at 2.00-2.02, right on the threshold. The rise was 'over 20 ct' against Silvester morning, more than the 16.7 ct tax step, and ADAC itself calls the justified rise 'ausgereizt'. So 1 January holds some overshoot, and competition, thin holiday demand, stations' stock bought at the lower tax and the cap from 6 Jan can erode it by Saturday. Tankerkoenig's automated briefing (data at 01.01 05:01) had E10 at 2.069 instantaneous. That is above ADAC's 2.053 at 08:15, although Tankerkoenig normally reads about 1.2 ct BELOW ADAC, so prices seem to have been sliding already between 05:00 and 08:15. If that slide continues through the day and into Saturday, the morning's coin flip near 1.999 was nearer the truth than 71%.",
+    "case_further": "Full pass-through had already happened on day one, before fully taxed deliveries and before any rise for the greenhouse-gas quota (12 to 17.5% in 2027). In both earlier rebate endings the second day was not below the first: 2.02 then 2.027 in 2022, and 2.016 then about 2.03 in July 2026. The old baseline gives 1.854 (29 Dec) + 0.167 = 2.021 even before the brought-forward rises of 31 Dec and Brent's jump. TIV expects prices to keep rising in the first days. All three forecasters put their medians at 2.028-2.030, and two of them gave 0.83-0.85. The published 71% comes lower only because of the mechanical symmetric widening to the minimum width, not from any evidence, so the revision undershoots the forecasters' own view.",
+    "stronger": "On the centre, case_further is somewhat stronger: the precedents point to day 2 >= day 1, and the underlying arithmetic (2.02+) points the same way. But the Tankerkoenig 05:01 vs ADAC 08:15 comparison is real evidence of a morning peak that is already fading, which pulls the daily average below 2.053. So a median near 2.02-2.03 and P(>2.000) of about 70-78% are defensible. Returning to 49% is not: it ignores a directly observed full pass-through. Going above about 80% is not either, because the gap between snapshot and daily average is unmeasured and 2.000 is only about 5 ct below the snapshot. Keep 71%, or at most go to about 75%.",
+    "unweighed_facts": "All three forecasters weighed the intraday pattern (discounts of 2.5-3 ct), Brent, the 'ausgereizt' remark, low-tax stock and the precedents. Not weighed: (a) Tankerkoenig's 05:01 reading of E10 2.069 (https://www.tankerkoenig.de/marktbriefing, data 01.01 05:01, automated and unchecked). Against Tankerkoenig's usual -1.2 ct bias to ADAC, it implies prices about 2-3 ct higher at 05:00 than at 08:15, so the intraday decline had already started and the 2.5-3 ct discount may be too small. (b) ADAC's own 'over 20 ct vs Silvester morning' means some overshoot above the tax step, and it could be competed away. Neither is decisive. Only the adversarial forecaster explicitly cited the two day-2 precedents. Czech diesel: the revision to about 41.07 / 53% rests on the 39.43 re-base and ČEPRO's list price, both weighed. No 1 Jan pump data exist, so there is no basis to challenge it.",
+    "factor": "Outcome (p_if_held). Timing is not at issue: the price exists by law, and a missing ADAC Saturday figure leaves the claim pending, not NO, so p_held stays about 0.99 and unchanged. The only question is where the all-day average lands relative to 2.0005.",
+    "most_likely_error": "The gap between the 08:15 snapshot and the Saturday all-day average. If the old intraday slide plus erosion of the overshoot exceeds about 5 ct (the evidence shows prices already falling before 08:15 on day one), the average lands at or below 2.000 despite full tax pass-through.",
+    "new_decisive_fact": null,
+    "at": "2027-01-01T12:26:41+01:00"
+   },
+   "new_facts": "work/2027-01-03/afternoon-facts.md"
+  },
+  {
+   "claim": "de-e10-above-200-03",
+   "at": "2027-01-01T12:28:00+01:00",
+   "agents": [
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-6",
+     "at": "2027-01-01T12:24:25+01:00",
+     "at_blind": "2027-01-01T12:23:52+01:00",
+     "inputs": [
+      "own-research",
+      "dossier",
+      "afternoon-facts",
+      "signals"
+     ],
+     "inputs_blind": [
+      "own-research",
+      "dossier",
+      "afternoon-facts"
+     ],
+     "p": 0.85,
+     "p_blind": 0.84,
+     "reason": "derived from this forecaster's quantiles for de-e10-average-jan02-03 (1.994/2.028/2.062)"
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at": "2027-01-01T12:24:53+01:00",
+     "at_blind": "2027-01-01T12:23:48+01:00",
+     "inputs": [
+      "dossier",
+      "afternoon-facts",
+      "signals"
+     ],
+     "inputs_blind": [
+      "dossier",
+      "afternoon-facts"
+     ],
+     "p": 0.83,
+     "p_blind": 0.81,
+     "reason": "derived from this forecaster's quantiles for de-e10-average-jan02-03 (1.992/2.03/2.062)"
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-6",
+     "at": "2027-01-01T12:23:44+01:00",
+     "inputs": [
+      "dossier",
+      "signals",
+      "afternoon-facts",
+      "models.mjs"
+     ],
+     "p": 0.704,
+     "reason": "derived from this forecaster's quantiles for de-e10-average-jan02-03 (1.9624/2.028/2.0936)"
+    }
+   ],
+   "combined": 0.8015,
+   "calibrated": 0.9021,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1
+    },
+    "platt": {
+     "a": 0.2821,
+     "b": 1.3894
+    },
+    "version": "2027-01-01"
+   },
+   "derived_probability": 0.7092,
+   "published": 0.71,
+   "note": "Published figure is derived from the revised interval (EDITOR 6a), as in the morning.",
+   "disagreement": {
+    "spread_p": 0.146,
+    "note": "All three moved on the same ADAC 08:15 snapshot and differ mainly on the gap between a morning reading and the daily average (2.5-3 ct); close to one opinion. No market exists."
+   },
+   "market_search": {
+    "at": "2027-01-01T12:28:00+01:00",
+    "checked": [
+     "morning search on record (data/editions/2027-01-03.json)"
+    ],
+    "note": "No market on German pump prices."
+   },
+   "decomposition": {
+    "p_held_morning": 0.99,
+    "p_held_afternoon": 0.99,
+    "note": "slip_class none; the new fact moves only the outcome (the price level). Morning P(>2.000) 0.49, afternoon 0.71."
+   },
+   "red_team": {
+    "model": "claude-opus-5-6",
+    "case_morning": "2.053 is one snapshot taken at 08:15, near the top of the day. The claim counts ADAC's all-day average for Saturday. With the noon rule gone, the pre-2020s pattern (high overnight and in the early morning, falling through the day to an evening low) can come back, and its daily range was often near 10 ct. A daily average 3-5 ct below the morning reading puts Saturday at 2.00-2.02, right on the threshold. The rise was 'over 20 ct' against Silvester morning, more than the 16.7 ct tax step, and ADAC itself calls the justified rise 'ausgereizt'. So 1 January holds some overshoot, and competition, thin holiday demand, stations' stock bought at the lower tax and the cap from 6 Jan can erode it by Saturday. Tankerkoenig's automated briefing (data at 01.01 05:01) had E10 at 2.069 instantaneous. That is above ADAC's 2.053 at 08:15, although Tankerkoenig normally reads about 1.2 ct BELOW ADAC, so prices seem to have been sliding already between 05:00 and 08:15. If that slide continues through the day and into Saturday, the morning's coin flip near 1.999 was nearer the truth than 71%.",
+    "case_further": "Full pass-through had already happened on day one, before fully taxed deliveries and before any rise for the greenhouse-gas quota (12 to 17.5% in 2027). In both earlier rebate endings the second day was not below the first: 2.02 then 2.027 in 2022, and 2.016 then about 2.03 in July 2026. The old baseline gives 1.854 (29 Dec) + 0.167 = 2.021 even before the brought-forward rises of 31 Dec and Brent's jump. TIV expects prices to keep rising in the first days. All three forecasters put their medians at 2.028-2.030, and two of them gave 0.83-0.85. The published 71% comes lower only because of the mechanical symmetric widening to the minimum width, not from any evidence, so the revision undershoots the forecasters' own view.",
+    "stronger": "On the centre, case_further is somewhat stronger: the precedents point to day 2 >= day 1, and the underlying arithmetic (2.02+) points the same way. But the Tankerkoenig 05:01 vs ADAC 08:15 comparison is real evidence of a morning peak that is already fading, which pulls the daily average below 2.053. So a median near 2.02-2.03 and P(>2.000) of about 70-78% are defensible. Returning to 49% is not: it ignores a directly observed full pass-through. Going above about 80% is not either, because the gap between snapshot and daily average is unmeasured and 2.000 is only about 5 ct below the snapshot. Keep 71%, or at most go to about 75%.",
+    "unweighed_facts": "All three forecasters weighed the intraday pattern (discounts of 2.5-3 ct), Brent, the 'ausgereizt' remark, low-tax stock and the precedents. Not weighed: (a) Tankerkoenig's 05:01 reading of E10 2.069 (https://www.tankerkoenig.de/marktbriefing, data 01.01 05:01, automated and unchecked). Against Tankerkoenig's usual -1.2 ct bias to ADAC, it implies prices about 2-3 ct higher at 05:00 than at 08:15, so the intraday decline had already started and the 2.5-3 ct discount may be too small. (b) ADAC's own 'over 20 ct vs Silvester morning' means some overshoot above the tax step, and it could be competed away. Neither is decisive. Only the adversarial forecaster explicitly cited the two day-2 precedents. Czech diesel: the revision to about 41.07 / 53% rests on the 39.43 re-base and ČEPRO's list price, both weighed. No 1 Jan pump data exist, so there is no basis to challenge it.",
+    "factor": "Outcome (p_if_held). Timing is not at issue: the price exists by law, and a missing ADAC Saturday figure leaves the claim pending, not NO, so p_held stays about 0.99 and unchanged. The only question is where the all-day average lands relative to 2.0005.",
+    "most_likely_error": "The gap between the 08:15 snapshot and the Saturday all-day average. If the old intraday slide plus erosion of the overshoot exceeds about 5 ct (the evidence shows prices already falling before 08:15 on day one), the average lands at or below 2.000 despite full tax pass-through.",
+    "new_decisive_fact": null,
+    "at": "2027-01-01T12:26:41+01:00"
+   }
+  },
+  {
+   "claim": "cz-ccs-diesel-03",
+   "at": "2027-01-01T12:28:00+01:00",
+   "agents": [
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-6",
+     "at_blind": "2027-01-01T12:23:52+01:00",
+     "inputs_blind": [
+      "own-research",
+      "dossier",
+      "afternoon-facts"
+     ],
+     "q10_blind": 40.15,
+     "q50_blind": 41.1,
+     "q90_blind": 42.15,
+     "reason_blind": "see work/2027-01-03/agents/evidence-blind.json",
+     "sources_blind": [
+      "https://www.tagesspiegel.de/wirtschaft/dpa-autofahren-adac-spritpreise-sind-zum-jahresende-gestiegen-16465476.html",
+      "https://web.de/magazine/wirtschaft/rekordtankjahr-endet-2027-43060638",
+      "https://www.ceskenoviny.cz/zpravy/pohonne-hmoty-u-cerpacich-stanic-v-cesku-prestaly-zlevnovat/2920912",
+      "https://www.novinky.cz/clanek/ekonomika-cas-natankovat-regulace-cen-u-pump-konci-zdrazi-hlavne-nafta-40615685",
+      "https://www.adac.de/news/aktueller-spritpreis/",
+      "https://www.kurzy.cz/grafy/obecne-nafta-maximalni-ceny/"
+     ],
+     "at": "2027-01-01T12:24:25+01:00",
+     "inputs": [
+      "own-research",
+      "dossier",
+      "afternoon-facts",
+      "signals"
+     ],
+     "q10": 40.25,
+     "q50": 41.1,
+     "q90": 42,
+     "p": 0.56,
+     "reason": "DE: ADAC's 08:15 New Year reading (2.053, almost 17 ct above the previous evening) shows that the whole tax step had already passed through on day one. The claim counts a daily average, which is probably a couple of cents below a morning reading now that the noon rule is gone, and competition may erode a little by Saturday; Brent's +7% on 31 Dec pushes the other way. Centre 2.028, sd about 2.6 ct, so P(>=2.001) is 0.85. The signals add no market or outside probability, and the case record holds no petrol claim (2 resolved binaries, both unrelated), so I take almost nothing from it beyond a slight nudge toward confidence. CZ: the CCS average for 31 Dec was 39.43. ČEPRO's wholesale list price passed on the full duty plus 0.27 on 1 Jan, and crude jumped. Against that, stations hold fuel taxed at the lower rate, it is a holiday weekend, and Globus guides to a mild, gradual rise, so I expect partial pass-through by Sunday. Centre 41.10. From our earlier figures: 12 of 12 CCS and cap ranges in this case landed inside, with centres within about 0.4, so I narrowed the interval slightly (sd about 0.67). The 'too timid' note does not justify going further on the binary, because 41.00 sits almost at my median and no 1-Jan pump data exist yet, so P(>=41.00) is 0.56."
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at_blind": "2027-01-01T12:23:48+01:00",
+     "inputs_blind": [
+      "dossier",
+      "afternoon-facts"
+     ],
+     "q10_blind": 40.05,
+     "q50_blind": 40.93,
+     "q90_blind": 41.8,
+     "reason_blind": "DE E10: the snapshot shows full pass-through at 08:15 (evening base ~1.885 + 17 ct), and in both earlier rebate endings day two was not below day one (2.027 in 2022; about 2.03 on 2 July 2026), while Brent rose 7% on 31 Dec and quota costs add upward pressure; so the morning centre of 1.999 is too low. I shade the centre about 2.5 ct under the snapshot for a returning intraday decline and Saturday competition, giving 2.029 and about 19% at or below 2.000. CZ diesel: ČEPRO passed the full duty plus 0.27 into the list price on 1 January and crude jumped, so direction is clear, but timing over a holiday weekend is not; starting 5 haléř lower with no evidence of repricing, I put the centre a little under 41 (about +1.50, 64% of the step) with a wide band, and 46% for 41.00 or more, below the morning's 56%.",
+     "at": "2027-01-01T12:24:53+01:00",
+     "inputs": [
+      "dossier",
+      "afternoon-facts",
+      "signals"
+     ],
+     "q10": 40.1,
+     "q50": 40.95,
+     "q90": 41.75,
+     "p": 0.47,
+     "reason": "DE E10: full pass-through was already in prices at 08:15 on day one, day two was not below day one after either earlier rebate ending (2.027 in 2022, about 2.03 on 2 July 2026), and Brent rose 7% on 31 Dec, so the morning centre of 1.999 is too low; I keep about 2.5 ct of discount to the snapshot for a returning intraday decline and Saturday competition, centre 2.030, 83% above 2.000. The signals add no market or outside probability; from our earlier figures in this case I take that outcomes ran about 11 points more often yes than we said (only 2 resolved), which supports not shading the German figure further down, so I moved it up 2 points from my blind 81%. CZ diesel: ČEPRO put the full duty plus 0.27 into its list price on 1 January and crude jumped, so direction is clear but timing over a holiday weekend is not; centre 40.95 (+1.52, 65% of the step), 47% for 41.00 or more, below the morning's 56%. From our earlier figures I take that every one of 14 resolved ranges in this case held the outcome (so I narrow the band slightly rather than widen it) and that we have been 12 points too low on yes and too timid in this class; but that record comes from cap-setting days, not a tax step over a holiday weekend, and with the centre 5 haléř from the threshold there is no honest basis for a bolder call, so I add only 1 point to my blind 46%. p_held 0.99: the price exists whatever happens and a missing table row leaves the claim pending, not NO.",
+     "case_against": "DE: 2.053 is one 08:15 snapshot on the first morning, not a daily average; with the 12-Uhr rule gone the old pattern (morning peak, slide through the day, evening low, daily mean some cents under the morning level) can return, so 2.00-2.02 on Saturday is reachable without a real retreat. ADAC calls the tax-justified rise 'ausgereizt'; stations hold low-tax stock, traffic is thin after the 31 Dec rush, and the price cap from 6 Jan discourages overshoot. ADAC may publish no Saturday figure (claim then pending). CZ: the last average fell again to 39.43, so +1.57 (67% of the 2.35 step) is needed by day three and no report of actual repricing on 1 January exists; the fast precedents (July 2026, Aug 2023) were working days with soaring wholesale, this is a holiday Friday plus weekend with few deliveries, low-duty stock, Globus 'not on 1 January, only mild', XTB +1 to +2 at first, and only 1.42 of 2.35 arrived by day three in the October reverse case. The table may carry no Sunday row."
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-6",
+     "at": "2027-01-01T12:23:44+01:00",
+     "inputs": [
+      "dossier",
+      "signals",
+      "afternoon-facts",
+      "models.mjs"
+     ],
+     "q10": 39.94,
+     "q50": 41.17,
+     "q90": 42.4,
+     "p": 0.572,
+     "reason": "E10: the centre moves from the 1.854 + 0.819 x 16.7 ct stand-in to ADAC's 08:15 snapshot on 1 Jan, 2.053, where the tax is fully passed through (ADAC says the rise is 'ausgereizt'). Less 3.0 ct, my estimate of how far the daily average sits below an early-morning snapshot now that the noon rule is gone and the old pattern (morning highs, evening lows) can come back. Plus 0.5 ct drift to Saturday: Brent +7% on 31 Dec and TIV's call for further rises, partly offset by competition after the jump and by stock bought at the lower tax. Centre 2.028, scale 0.032, factor 1.6; P(>2.0005) 70.4% from the same two-piece normal. Slip class none, so no p_held; the risk that ADAC publishes no Saturday figure only leaves the claim pending. CZ diesel: re-base the stand-in on 39.43 (31 Dec) instead of 39.48 (-0.05). Other things move it too: the overnight ČEPRO list price makes the evening's -0.31 wholesale deduction obsolete (+0.31), and ČEPRO passed on 0.27 CZK ex VAT above the duty step (0.33 incl. VAT x 65% = +0.21). In other words 39.43 + 0.65 x 2.67 (full ČEPRO step incl. VAT) = 41.17. Scale 0.60, factor 1.6 as in the dossier; P(>=41.00, cut 40.995) 57.2%, conditional on publication, with stats-release p_held ~0.99. No pump reports for 1 Jan yet. Case record: the earlier claims in both cases were mostly right. In CZ our yes/no calls ran about 12 points short of yes and the type record says we were too timid, but with the centre only 0.3 sd above the cut and no 1 Jan pump data, I hold at 57% rather than push further.",
+     "missing_blind": "the anchor works from the signals and has no blind estimate"
+    }
+   ],
+   "quantiles": {
+    "q10": 39.8433,
+    "q50": 41.0733,
+    "q90": 42.3033
+   },
+   "quantiles_mean": {
+    "q10": 40.0967,
+    "q50": 41.0733,
+    "q90": 42.05
+   },
+   "combination": "mean of the three forecasters' quantiles, widened symmetrically about the mean median to the minimum width 2.4600 (4.1 scales)",
+   "below_threshold": "median 41.133 → 41.0733: no revision published",
+   "red_team": {
+    "model": "claude-opus-5-6",
+    "at": "2027-01-01T12:26:41+01:00",
+    "note": "All three forecasters weighed the intraday pattern (discounts of 2.5-3 ct), Brent, the 'ausgereizt' remark, low-tax stock and the precedents. Not weighed: (a) Tankerkoenig's 05:01 reading of E10 2.069 (https://www.tankerkoenig.de/marktbriefing, data 01.01 05:01, automated and unchecked). Against Tankerkoenig's usual -1.2 ct bias to ADAC, it implies prices about 2-3 ct higher at 05:00 than at 08:15, so the intraday decline had already started and the 2.5-3 ct discount may be too small. (b) ADAC's own 'over 20 ct vs Silvester morning' means some overshoot above the tax step, and it could be competed away. Neither is decisive. Only the adversarial forecaster explicitly cited the two day-2 precedents. Czech diesel: the revision to about 41.07 / 53% rests on the 39.43 re-base and ČEPRO's list price, both weighed. No 1 Jan pump data exist, so there is no basis to challenge it."
+   }
+  },
+  {
+   "claim": "cz-ccs-diesel-4100-03",
+   "at": "2027-01-01T12:28:00+01:00",
+   "agents": [
+    {
+     "role": "evidence",
+     "model": "claude-opus-5-6",
+     "at": "2027-01-01T12:24:25+01:00",
+     "at_blind": "2027-01-01T12:23:52+01:00",
+     "inputs": [
+      "own-research",
+      "dossier",
+      "afternoon-facts",
+      "signals"
+     ],
+     "inputs_blind": [
+      "own-research",
+      "dossier",
+      "afternoon-facts"
+     ],
+     "p": 0.56,
+     "p_blind": 0.55,
+     "reason": "derived from this forecaster's quantiles for cz-ccs-diesel-03 (40.25/41.1/42)"
+    },
+    {
+     "role": "adversarial",
+     "model": "claude-fable-5-2",
+     "at": "2027-01-01T12:24:53+01:00",
+     "at_blind": "2027-01-01T12:23:48+01:00",
+     "inputs": [
+      "dossier",
+      "afternoon-facts",
+      "signals"
+     ],
+     "inputs_blind": [
+      "dossier",
+      "afternoon-facts"
+     ],
+     "p": 0.47,
+     "p_blind": 0.46,
+     "reason": "derived from this forecaster's quantiles for cz-ccs-diesel-03 (40.1/40.95/41.75)"
+    },
+    {
+     "role": "anchor",
+     "model": "claude-opus-5-6",
+     "at": "2027-01-01T12:23:44+01:00",
+     "inputs": [
+      "dossier",
+      "signals",
+      "afternoon-facts",
+      "models.mjs"
+     ],
+     "p": 0.572,
+     "reason": "derived from this forecaster's quantiles for cz-ccs-diesel-03 (39.94/41.17/42.4)"
+    }
+   ],
+   "combined": 0.5342,
+   "calibrated": 0.616,
+   "combination": {
+    "method": "calibrated",
+    "weights": {
+     "evidence": 1,
+     "adversarial": 1,
+     "anchor": 1
+    },
+    "platt": {
+     "a": 0.2821,
+     "b": 1.3894
+    },
+    "version": "2027-01-01"
+   },
+   "derived_probability": 0.5325,
+   "below_threshold": "morning 0.56, afternoon 0.53: below 5 points and 0.5 log-odds, not published",
+   "decomposition": {
+    "p_held_morning": 0.99,
+    "p_held_afternoon": 0.99,
+    "p_if_held_afternoon": 0.5379,
+    "note": "stats-release; the new fact (31 Dec average 39.43) is about the level, not timing."
+   }
+  }
+ ],
+ "factcheck": {
+  "flags": 1,
+  "checked": 1,
+  "wrong": 0,
+  "right": 1,
+  "open": 0,
+  "note": "us-house-speaker: \"Before it could do anything else the House had to choose its Speaker\" — the quorum call is conducted by the Clerk before the House is organised; electing the Speaker is the House's first business (House Practice, Assembly of Congress). No correction."
+ },
+ "meta": {
+  "run": {
+   "started_at": "2027-01-01T12:20:38+01:00",
+   "agents": 5,
+   "finished_at": "2027-01-01T12:29:00+01:00"
+  },
+  "unreachable": []
+ }
+}
