@@ -116,3 +116,8 @@ Earlier claims of this running story in our editions, oldest first (30; 5 still 
 - Read only by yesterday's desk (2026-12-30), taken over from its dossier: ČTK 2918249 and 2396556, the ministry's release, and the one-year history for July and October 2026.
 - Unreachable: mbenzin.cz (connection error). The Tank Ono price page opens without its prices.
 - Web searches for this story: 3.
+
+## Added overnight (morning of 1 January 2027)
+- ČEPRO's diesel list (wholesale) price for 1 January 2027 is 32.89 CZK per litre without VAT, against 30.68 on 31 December: +2.21 CZK, while the excise step is +1.94 CZK without VAT, so the wholesaler passed on the whole duty rise and about 0.27 CZK more. The evening's argument that wholesale prices were falling (ČEPRO −0.96 incl. VAT from 29 to 31 December) no longer holds. [ČEPRO list price table, address in the signals file] (read 2027-01-01T03:59Z).
+- Brent crude rose 7.1% to about 90.3 USD a barrel on 31 December on reports that President Trump is weighing new strikes on Iran. ČTK — https://www.ceskenoviny.cz/zpravy/cena-ropy-brent-se-dnes-zvysila-o-7-za-rok-stoupla-temer-o-polovinu/2 (published 2026-12-31 21:58); Novinky — https://www.novinky.cz/clanek/ekonomika-ceny-ropy-prudce-vzrostly-40616326.
+- The CCS average for 31 December had not been published by 04:00Z on 1 January; the last average remains 39.48 for 30 December (the cap for 31 December was 40.52). [address 1 in the signals file].
