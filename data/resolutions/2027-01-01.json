@@ -1,0 +1,273 @@
+{
+ "edition": "2027-01-01",
+ "meta": {
+  "unreachable": [
+   "legifrance.gouv.fr (403)",
+   "publikacje.new.stat.gov.pl (connection reset)",
+   "agsi.gie.eu API (key required)"
+  ],
+  "pending": []
+ },
+ "results": [
+  {
+   "claim": "ua-pow-700-total-01",
+   "outcome": "yes",
+   "evidence": "https://kyivindependent.com/ukraine-returns-350-pows-from-russian-captivity-in-2nd-stage-of-new-years-exchange/",
+   "note": "350 Ukrainian POWs returned on 30 December (first stage, Kyiv Independent citing BelTA and Ukrainian officials) and 350 more on 31 December (Zelensky, Coordination Headquarters), 700 in total, meeting the threshold.",
+   "held": true,
+   "second_opinion": {
+    "agree": [
+     "openai",
+     "google"
+    ],
+    "disagree": [],
+    "note": "Both give 350 + 350 = 700 from Ukrainian official counts."
+   },
+   "resolved_at": "2027-01-02T05:12:00+01:00"
+  },
+  {
+   "claim": "ua-pow-exchange-01",
+   "outcome": "yes",
+   "evidence": "https://kyivindependent.com/ukraine-returns-350-pows-from-russian-captivity-in-2nd-stage-of-new-years-exchange/",
+   "note": "Zelensky announced and Russia's Defence Ministry confirmed a 350-for-350 exchange on 31 December, the second stage of the New Year swap.",
+   "held": true,
+   "second_opinion": {
+    "agree": [
+     "openai",
+     "google"
+    ],
+    "disagree": [],
+    "note": "Both cite Zelensky and the Russian Defence Ministry on the 31 December stage."
+   },
+   "resolved_at": "2027-01-02T05:12:00+01:00"
+  },
+  {
+   "claim": "fr-plf-journal-officiel-01",
+   "outcome": "yes",
+   "evidence": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
+   "note": "The Senate file records the loi de finances pour 2027 as Loi n° 2026-1330 du 30 décembre 2026, published in JO n° 305 of 31 December 2026 (Conseil constitutionnel decision 2026-919 DC, partially conforming); Légifrance refuses scripted reading.",
+   "held": true,
+   "second_opinion": {
+    "agree": [
+     "openai",
+     "google"
+    ],
+    "disagree": [],
+    "note": "Both give JO n° 305 of 31 December 2026."
+   },
+   "resolved_at": "2027-01-02T05:12:00+01:00"
+  },
+  {
+   "claim": "osce-chairs-adopted-01",
+   "outcome": "yes",
+   "evidence": "https://www.nau.ch/politik/international/vorsitz-der-osze-ist-bis-2030-geregelt-67220544",
+   "note": "Keystone-SDA quotes the Swiss foreign ministry (EDA): the five-day silence procedure ended on 31 December (17:00 CET, per APA) with no written objection from any of the 57 states, so Norway chairs the OSCE in 2027.",
+   "held": true,
+   "second_opinion": {
+    "agree": [
+     "openai",
+     "google"
+    ],
+    "disagree": [],
+    "note": "Both cite the Swiss chairmanship's 31 December announcement."
+   },
+   "resolved_at": "2027-01-02T05:12:00+01:00"
+  },
+  {
+   "claim": "pl-cpi-flash-dec-01",
+   "outcome": "measured",
+   "value": 3.2,
+   "evidence": "https://www.wnp.pl/rynki/inflacja-w-grudniu-2026-r-wyniosla-3-2-proc-gus-podal-wstepne-dane,1134685.html",
+   "note": "GUS's flash estimate of 31 December puts December 2026 CPI at 3.2% y/y (PAP via WNP, 09:34); the GUS portal was unreachable from the run.",
+   "held": true,
+   "second_opinion": {
+    "agree": [
+     "openai",
+     "google"
+    ],
+    "disagree": [],
+    "note": "Both give 3.2% from the GUS flash estimate."
+   },
+   "resolved_at": "2027-01-02T05:12:00+01:00"
+  },
+  {
+   "claim": "pl-cpi-below-nov-01",
+   "outcome": "no",
+   "evidence": "https://www.wnp.pl/rynki/inflacja-w-grudniu-2026-r-wyniosla-3-2-proc-gus-podal-wstepne-dane,1134685.html",
+   "note": "The GUS flash estimate of 31 December gives 3.2%, above November's 3.1%, not 3.0% or lower.",
+   "held": true,
+   "second_opinion": {
+    "agree": [
+     "openai",
+     "google"
+    ],
+    "disagree": [],
+    "note": "Both give 3.2%."
+   },
+   "resolved_at": "2027-01-02T05:12:00+01:00"
+  },
+  {
+   "claim": "eu-gas-storage-level-01",
+   "outcome": "measured",
+   "value": 54.44,
+   "evidence": "https://gasspeicherkarte.de/gasspeicher-europa",
+   "note": "AGSI+ needs an API key and could not be read, so the mirror was used: gasspeicherkarte.de shows the EU aggregate for gas day 30.12.2026 at 54,4 % with a fill bar of 54.44% (616 of 1,132 TWh), matching BFE's CSV (EU 616.4 TWh, 54.4%); read at 05:03 on 2 January, just after the reading window, as the value first published for that gas day.",
+   "held": true,
+   "ambiguous": true,
+   "second_opinion": {
+    "agree": [
+     "openai",
+     "google"
+    ],
+    "disagree": [],
+    "note": "Both give 54.44% for gas day 30 December from the AGSI+ mirror."
+   },
+   "resolved_at": "2027-01-02T05:12:00+01:00"
+  },
+  {
+   "claim": "eu-gas-storage-below-01",
+   "outcome": "yes",
+   "evidence": "https://gasspeicherkarte.de/gasspeicher-europa",
+   "note": "The value that settles eu-gas-storage-level-01 is 54.44%, below 54.50%.",
+   "held": true,
+   "ambiguous": true,
+   "second_opinion": {
+    "agree": [
+     "openai",
+     "google"
+    ],
+    "disagree": [],
+    "note": "Both give 54.44%, below the threshold."
+   },
+   "resolved_at": "2027-01-02T05:12:00+01:00"
+  },
+  {
+   "claim": "cz-housing-loan-rate-nov-01",
+   "outcome": "measured",
+   "value": 5.27,
+   "evidence": "https://www.cnb.cz/cs/statistika/menova-a-financni-statistika/urokova-statistika/komentar-urokove-sazby-mfi/",
+   "note": "ČNB's commentary on the November 2026 MFI rates says the rate on new housing loans to households rose to 5.27%.",
+   "held": true,
+   "second_opinion": {
+    "agree": [
+     "openai",
+     "google"
+    ],
+    "disagree": [],
+    "note": "Both give 5.27% from the ČNB commentary."
+   },
+   "resolved_at": "2027-01-02T05:12:00+01:00"
+  },
+  {
+   "claim": "cz-housing-loan-rate-above-01",
+   "outcome": "no",
+   "evidence": "https://www.cnb.cz/cs/statistika/menova-a-financni-statistika/urokova-statistika/komentar-urokove-sazby-mfi/",
+   "note": "The ČNB commentary gives 5.27% for new housing loans in November 2026, below 5.30%.",
+   "held": true,
+   "second_opinion": {
+    "agree": [
+     "openai",
+     "google"
+    ],
+    "disagree": [],
+    "note": "Both give 5.27%."
+   },
+   "resolved_at": "2027-01-02T05:12:00+01:00"
+  },
+  {
+   "claim": "cz-ccs-diesel-01",
+   "outcome": "measured",
+   "value": 39.48,
+   "evidence": "https://www.kurzy.cz/grafy/obecne-nafta-maximalni-ceny/",
+   "note": "ČTK's weekly report of 30 December gave the CCS average for Tuesday 29 December (39.48), another day, so the kurzy.cz entry for 30.12.2026 decides: 39.48 CZK/l in 'Nafta reálné ceny'.",
+   "held": true,
+   "second_opinion": {
+    "agree": [
+     "openai",
+     "google"
+    ],
+    "disagree": [],
+    "note": "Both use the kurzy.cz fallback entry of 39.48 CZK/l."
+   },
+   "resolved_at": "2027-01-02T05:12:00+01:00"
+  },
+  {
+   "claim": "cz-ccs-diesel-3950-01",
+   "outcome": "no",
+   "evidence": "https://www.kurzy.cz/grafy/obecne-nafta-maximalni-ceny/",
+   "note": "The kurzy.cz CCS average for 30.12.2026 is 39.48 CZK/l (ČTK's 30 December report covered 29 December), below 39.50.",
+   "held": true,
+   "second_opinion": {
+    "agree": [
+     "openai"
+    ],
+    "disagree": [],
+    "note": "Google answered not_yet, but kurzy.cz does show the 30.12.2026 entry (39.48), which the criterion names as the fallback."
+   },
+   "resolved_at": "2027-01-02T05:12:00+01:00"
+  },
+  {
+   "claim": "cn-pmi-mfg-dec-01",
+   "outcome": "measured",
+   "value": 49.5,
+   "evidence": "https://stockanalysis.com/news/china-official-manufacturing-pmi-december-2026/",
+   "note": "NBS released the December PMI on 31 December: the manufacturing index rose to 49.5 from 49.4 (also Reuters via Business Recorder); the NBS English page had not yet posted it when read.",
+   "held": true,
+   "second_opinion": {
+    "agree": [
+     "openai",
+     "google"
+    ],
+    "disagree": [],
+    "note": "Both give 49.5 from the NBS release."
+   },
+   "resolved_at": "2027-01-02T05:12:00+01:00"
+  },
+  {
+   "claim": "cn-pmi-above-nov-01",
+   "outcome": "yes",
+   "evidence": "https://www.brecorder.com/news/40456154/chinas-factory-slump-persists-in-december-as-demand-sags",
+   "note": "The official manufacturing PMI released on 31 December was 49.5, one tenth above November's 49.4.",
+   "held": true,
+   "second_opinion": {
+    "agree": [
+     "openai",
+     "google"
+    ],
+    "disagree": [],
+    "note": "Both give 49.5."
+   },
+   "resolved_at": "2027-01-02T05:12:00+01:00"
+  },
+  {
+   "claim": "us-wood-tariff-delay-01",
+   "outcome": "no",
+   "evidence": "https://www.whitehouse.gov/presidential-actions/",
+   "note": "The White House actions and fact sheets of 30–31 December cover cars, copper, AGOA, Somalia and Cuba but nothing on cabinets, vanities or upholstered furniture; the increase to 50% and 30% took effect on 1 January (Daily Letter, 1 January).",
+   "second_opinion": {
+    "agree": [
+     "openai",
+     "google"
+    ],
+    "disagree": [],
+    "note": "Both find no qualifying action."
+   },
+   "resolved_at": "2027-01-02T05:12:00+01:00"
+  },
+  {
+   "claim": "us-canada-auto-tariff-order-01",
+   "outcome": "no",
+   "evidence": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+   "note": "The proclamation signed on 31 December raises the tariff on Canadian passenger vehicles from 25% to 35%, not 50%, effective within a week of a Commerce Federal Register notice, not from 1 January.",
+   "second_opinion": {
+    "agree": [
+     "openai",
+     "google"
+    ],
+    "disagree": [],
+    "note": "Both read the 25% to 35% proclamation as below the 50% threshold."
+   },
+   "resolved_at": "2027-01-02T05:12:00+01:00"
+  }
+ ]
+}

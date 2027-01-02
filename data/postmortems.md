@@ -69,6 +69,8 @@ We said the unemployment-benefit cut would stay stuck in the Chamber on 23 Octob
 
 ## Claim design
 
+- 2027-01-02 · eu-gas-storage-level-01 / eu-gas-storage-below-01 (edition 2027-01-01): the same flaw again: the reading window (31 Dec 19:00 – 2 Jan 05:00) closed as the resolver's run began, AGSI+ needs an API key, so the value was read from gasspeicherkarte.de (fill bar 54.44%, agreeing with the BFE CSV's 616.4 TWh / 54.4%) at 05:03 under the "first published for that gas day" fallback and marked ambiguous; the 28 Dec note has not reached the evening desk's template: make the BFE CSV (dated by gas day) the primary source and drop the resolver's reading time.
+
 - 2026-12-28 · eu-gas-storage-level-26 (edition 2026-12-26): the criterion took "the value as first read by the resolver" in a window (25 Dec 19:00 – 27 Dec 05:00) that ended before the resolver's run, and the mirrors show only the latest gas day, so no resolver reading existed and the desk's in-window reading (54.74%, gasspeicherkarte.de, recorded in the planning file) had to stand in; tie a daily-overwritten value to a source with a dated archive (AGSI+ by gas day, BFE CSV) or to "first published for that gas day", not to the resolver's reading time.
 
 - 2026-11-30 · il-utj-30 (edition 2026-11-30): "formally open coalition negotiations with that approval" did not say whether further meetings in talks already under way before the window (JPost, 28 Nov) count as a formal opening, and the one report calling the 29 Nov meeting the first formal talks (Times of Israel) could not be read; name a datable act (a published rabbinic ruling, a signed negotiating framework) and say that talks begun before the window do not count.
